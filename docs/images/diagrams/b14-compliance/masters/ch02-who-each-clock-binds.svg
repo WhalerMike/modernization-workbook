@@ -4,7 +4,8 @@
 <desc id="figure-desc">Whose deadline is it? Three kinds of clocks, and only one of them is yours to meet. The provider&#x27;s: FedRAMP&#x27;s 2026 rules; they send you new reports and you read each one. Yours: CISA directives and OMB memoranda; patch on time, retire old edge devices and plan for new encryption. The world&#x27;s: standards and vendors; a product loses support, or an old cryptographic module ages out. All three end up in the same package, and each one changes what you can show.</desc>
 <metadata id="figure-record">
   <fmw:id>b14-compliance/ch02-who-each-clock-binds</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b14-compliance/02-the-federal-clock.md</fmw:used-in>

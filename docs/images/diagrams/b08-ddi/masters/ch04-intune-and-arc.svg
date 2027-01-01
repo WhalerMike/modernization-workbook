@@ -4,7 +4,8 @@
 <desc id="figure-desc">Intune and Azure Arc know the name of a device, and they do not put it in DNS. Intune, for laptops and desktops: sets the hostname, can set the DNS suffix, and can turn self-registration on or off. It writes no record. Azure Arc, for servers outside Azure: keeps the name the server has, and reports the hostname and the full name. It writes no record. For comparison, Azure can write the A record for its own VMs, only for VMs in a linked network and only if autoregistration is on. So for laptops and desktops the DHCP server writes the record, because it hands out the address and knows both halves. For servers, Arc included, the build pipeline or IPAM writes it in the same run that builds the server. A PC that left the domain cannot sign its own DNS update, and a zone set to secure only will refuse it, as it should.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch04-intune-and-arc</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/04-active-directory-dns-departure.md</fmw:used-in>

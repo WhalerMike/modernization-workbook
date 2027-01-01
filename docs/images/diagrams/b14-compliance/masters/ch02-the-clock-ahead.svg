@@ -4,7 +4,8 @@
 <desc id="figure-desc">The dates to put on your calendar, for the agency, checked against the sources on October 21, 2026. February 5, 2027: old edge devices on CISA&#x27;s list are gone, BOD 26-02. February 16, 2027: logging level 2, M-26-14. March 7, 2027: check your providers, because their FedRAMP grace period for the vulnerability rules ends. July 6, 2027: logging level 3, M-26-14. August 5, 2027: all old edge devices are gone, BOD 26-02. January 2, 2030: everything can use TLS 1.3, M-26-15. December 31, 2030: quantum risk is cut as far as you can, M-26-15. Every January to March, update the list of cloud tenants under BOD 25-01. Some dates are counted from a stated number of days, so check the source before you rely on one. Dates before 2027 are in the chapter&#x27;s tables.</desc>
 <metadata id="figure-record">
   <fmw:id>b14-compliance/ch02-the-clock-ahead</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b14-compliance/02-the-federal-clock.md</fmw:used-in>

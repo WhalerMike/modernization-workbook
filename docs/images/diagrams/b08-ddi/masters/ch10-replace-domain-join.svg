@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Replace what domain join did for DNS: the PC used to write its own record, and now something else has to. Part 1, before, the PC is in the domain: it has a domain account, it signs its own update with Kerberos, and the zone accepts it and the PC owns its name. Part 2, while you still have domain controllers, Windows DHCP can do it: make a new zone for clients and leave the old one alone; DHCP writes every record with its own account; sort by name, so names in the old domain go to the old zone and all others go to the new zone; and stop PCs from trying by turning it off in Intune. Part 3, after the last domain controller is gone, Windows can no longer do it safely: move to a DNS and DHCP platform that does not need Active Directory, sign with a shared key, called TSIG, accept only that key and refuse everyone else, and for servers use the pipeline to add and remove the record. Test before you move anyone: does a new PC&#x27;s name work both ways, is a renamed PC&#x27;s old name gone, is the record gone when a lease ends, and is an unsigned update refused? Watch out for these: many VPN clients, which do not register; IPv6 addresses a PC makes itself, which DHCP never sees; and names written by the old DHCP server, which the new one may not own. Never open the zone to unsigned updates to make it work.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch10-replace-domain-join</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/10-migration-sequence.md</fmw:used-in>

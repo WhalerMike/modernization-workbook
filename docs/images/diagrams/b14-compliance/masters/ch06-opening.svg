@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. When it breaks: who decides, what comes first, and how you get back. Part 1, ask the mission before you buy anything: how long can you wait, the MTD; how fast must it be back, the RTO; how much work can you lose, the RPO. Part 2, get ready and have two of what matters: backups kept apart and not just a live copy, a second place to run, and a second way to connect. Part 3, write the plan for people, not machines: who declares it, who gets a call, what comes back first, and when it is over. Part 4, practice at least once a year: train the team, restore a backup, and fix what went wrong. What comes back first: network and names, sign-in, what the public uses, logs, then the rest. The order is an example, and yours comes from your own impact analysis. If you have never tested it, you do not have a plan, you have a hope.</desc>
 <metadata id="figure-record">
   <fmw:id>b14-compliance/ch06-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b14-compliance/06-contingency-and-continuity.md</fmw:used-in>

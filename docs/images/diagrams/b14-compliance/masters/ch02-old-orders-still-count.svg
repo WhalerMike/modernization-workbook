@@ -4,7 +4,8 @@
 <desc id="figure-desc">Old orders still count: their deadlines passed and their rules did not. BOD 18-01: protect email and websites, so that fake mail from your domain is rejected. BOD 23-01: find every device every 7 days and scan for flaws every 14 days. BOD 23-02: hide administration pages from the internet within 14 days of finding one. BOD 25-01: keep cloud settings safe and report all the time or every three months. Every 7 days needs a record for every 7 days; one good report does not prove it.</desc>
 <metadata id="figure-record">
   <fmw:id>b14-compliance/ch02-old-orders-still-count</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b14-compliance/02-the-federal-clock.md</fmw:used-in>

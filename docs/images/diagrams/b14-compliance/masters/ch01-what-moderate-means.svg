@@ -4,7 +4,8 @@
 <desc id="figure-desc">How a system becomes moderate: three NIST documents, one after the other. Rate the harm if information leaks, is wrong or is down, under FIPS 199. Take the highest: one moderate and no high makes it a moderate-impact system, under FIPS 200. Start with the list in SP 800-53B, 287 controls and enhancements in release 5.2.0, then fit them to the system. Sign it: the authorizing official accepts what is left. FedRAMP Class C is a different fact: it says how a cloud provider was certified and does not rate your system.</desc>
 <metadata id="figure-record">
   <fmw:id>b14-compliance/ch01-what-moderate-means</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b14-compliance/01-proof-not-a-promise.md</fmw:used-in>

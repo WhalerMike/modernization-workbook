@@ -4,7 +4,8 @@
 <desc id="figure-desc">Everything needs a person, because servers, applications and robots cannot answer for themselves. A server, an application, a certificate and an AI system each point to a named person who works here, and HR can confirm it. If it has an owner, somebody can say yes or turn it off. If it has none, it is an orphan, and nobody can approve a change to it. When the owner leaves, the thing needs a new one. Treat it like a person: it joins, it moves, it leaves.</desc>
 <metadata id="figure-record">
   <fmw:id>b14-compliance/ch04-everything-needs-a-person</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b14-compliance/04-closure-with-proof.md</fmw:used-in>

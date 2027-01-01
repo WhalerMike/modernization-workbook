@@ -4,7 +4,8 @@
 <desc id="figure-desc">How much risk is too much? Leaders answer this once, and everyone uses the answer. The risk tolerance statement is signed by the head of the agency, with one line for each kind of risk. It is used to decide when to fix it, because it sets the due date; when to accept it, because it says what is allowed; and when to send it up, because it says who must decide. If nobody points to it, nobody is using it: each accepted risk should name the line that allowed it.</desc>
 <metadata id="figure-record">
   <fmw:id>b14-compliance/ch05-how-much-risk</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b14-compliance/05-program-management-controls.md</fmw:used-in>

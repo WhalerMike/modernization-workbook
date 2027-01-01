@@ -4,7 +4,8 @@
 <desc id="figure-desc">How fast must we patch? CISA asks four questions about each flaw under BOD 26-04. One: can the internet reach it? Two: is it being used now, on the Known Exploited Vulnerabilities list? Three: can a program do it, can it be automated? Four: how much do they get, part of it or all of it? The worst answers give 3 days, and look for signs that someone got in. The mildest answers give until the next upgrade. The clock starts the day CISA lists it or you find it, whichever comes first. Book 12, Chapter 06 has every row.</desc>
 <metadata id="figure-record">
   <fmw:id>b14-compliance/ch02-how-fast-to-patch</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b14-compliance/02-the-federal-clock.md</fmw:used-in>

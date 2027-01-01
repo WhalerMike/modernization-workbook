@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. What is on the list, and where to read about it. Part 1, two lists that look alike and are not: NIST Moderate, 287 controls and enhancements for your system; FedRAMP Class C, 322 for a provider&#x27;s service; say which one you mean every time. Part 2, one index of 152 controls: it tells you where to read, it names the proof to expect, and it does not say you are done. Part 3, one question list about what you own: every product you run, its FedRAMP status and the day you looked, and where it runs, inside your boundary or not. What the index leaves out: written policies, buildings and repair, and many smaller add-ons. FedRAMP&#x27;s 46 indicators are for providers, and you read the results every three months. The index helps you find your way, and your security plan does the work. Counts are as of October 21, 2026.</desc>
 <metadata id="figure-record">
   <fmw:id>b14-compliance/ch03-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b14-compliance/03-the-baseline-and-the-crosswalk.md</fmw:used-in>

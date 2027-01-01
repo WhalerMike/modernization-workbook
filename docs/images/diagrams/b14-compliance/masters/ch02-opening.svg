@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. The federal clock: who set the date, who must meet it, and what you must show. Part 1, dates for providers, from FedRAMP: January 1, 2027, the 2026 rules are required; March 7, 2027, the grace period for the vulnerability rules ends; June 11, 2027, no new Rev5 applications. Part 2, dates for your agency, from CISA and OMB: patch on time, as fast as 3 days; logging levels in February and July 2027; old edge devices gone in February and August 2027; new encryption by the end of 2030. Part 3, dates from the world, NIST and vendors: FIPS 140-2 modules are no longer for new systems, SP 800-53 can change twice a year, and end of support becomes an open finding. Old orders that never ended: BOD 18-01 for email and web, BOD 23-01 to find devices every 7 days, BOD 23-02 to hide administration pages, and BOD 25-01 for cloud settings. Keep one list of dates: the exact words, who must do it, printed or counted, and when you last checked. Dates were checked against the sources on October 21, 2026.</desc>
 <metadata id="figure-record">
   <fmw:id>b14-compliance/ch02-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b14-compliance/02-the-federal-clock.md</fmw:used-in>

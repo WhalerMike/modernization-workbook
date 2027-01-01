@@ -4,7 +4,8 @@
 <desc id="figure-desc">A copy is not a backup, because a live copy copies your mistakes too. With a live copy, or replica, somebody deletes a file and it is gone here; a second later it is gone there too, and ransomware spreads the same way. With a backup, somebody deletes a file and it is gone here; go back to last night and the file is still there, kept apart where nobody can change it. You need both: the copy gets you running and the backup gets you back. Test the backup: if you never restored it, you do not know that it works.</desc>
 <metadata id="figure-record">
   <fmw:id>b14-compliance/ch06-copy-is-not-backup</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b14-compliance/06-contingency-and-continuity.md</fmw:used-in>

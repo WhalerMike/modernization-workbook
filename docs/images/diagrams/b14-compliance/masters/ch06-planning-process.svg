@@ -4,7 +4,8 @@
 <desc id="figure-desc">Seven steps to a recovery plan, from NIST SP 800-34, and the plan comes fifth, not first. Policy: say who is in charge, CP-1. Impact: how long can we be down, in the business impact analysis, CP-2. Prevent: stop what you can. Strategy: backups and a second site, CP-6 to CP-9. Plan: write it down, CP-2. Test, and train people, CP-3 and CP-4. Update: fix what the test found. Do not start with the technology; start by asking the mission owner how long they can wait.</desc>
 <metadata id="figure-record">
   <fmw:id>b14-compliance/ch06-planning-process</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b14-compliance/06-contingency-and-continuity.md</fmw:used-in>

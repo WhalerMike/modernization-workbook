@@ -4,7 +4,8 @@
 <desc id="figure-desc">Who owes the proof? Ask this first; it saves a lot of work. The cloud provider owes proof for its service and is bound by FedRAMP&#x27;s rules. Your agency owes proof for your settings, people and data and is bound by the law, OMB, NIST and CISA. The assessor owes a fair test of both and is bound by the rules they test against. Our provider is certified does not finish your part: you still authorize your own system.</desc>
 <metadata id="figure-record">
   <fmw:id>b14-compliance/ch01-who-owes-the-proof</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b14-compliance/01-proof-not-a-promise.md</fmw:used-in>

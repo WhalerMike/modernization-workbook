@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Program management controls are the agency&#x27;s own homework, and no provider can do it for you. Part 1, the plan for the whole agency: the security program plan, PM-1; a leader with the means, PM-2; and how systems get authorized, PM-10. Part 2, three strategies signed by senior leaders: how much risk is too much, PM-9; what do we watch, PM-31; and which suppliers do we trust, PM-30. Part 3, the daily work, kept up to date: every system on one list, PM-5; one way to track fixes, PM-4; numbers that show progress, PM-6; and test, train and watch, PM-14. Also in the family: enterprise architecture, PM-7; mission and business processes, PM-11; and groups and contacts, PM-15. Every system stands on these, and if they are weak, every system is weak.</desc>
 <metadata id="figure-record">
   <fmw:id>b14-compliance/ch05-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b14-compliance/05-program-management-controls.md</fmw:used-in>

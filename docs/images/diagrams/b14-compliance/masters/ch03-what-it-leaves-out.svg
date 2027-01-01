@@ -4,7 +4,8 @@
 <desc id="figure-desc">What the index leaves out: it helps with part of the list, and your plan must cover all of it. Of the 287 controls and enhancements in NIST Moderate, 122 are in this index and 165 are not. What is missing: policies, because each family wants a written policy; doors, power and repair, meaning physical protection and maintenance; and smaller add-ons, covered under the main control or not at all. Finding it in the index does not mean it is done: it tells you where to read, and your plan says what you did. Counts are as of October 21, 2026.</desc>
 <metadata id="figure-record">
   <fmw:id>b14-compliance/ch03-what-it-leaves-out</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b14-compliance/03-the-baseline-and-the-crosswalk.md</fmw:used-in>

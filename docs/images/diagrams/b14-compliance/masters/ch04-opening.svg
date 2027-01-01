@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. When can you say a control is done? Part 1, two tests, and it must pass both: is it there and working today, not on a roadmap; and is there a record of what was checked, when and by what? Part 2, what does not count, even if people mean well: we bought it, the vendor announced it, the ticket says done, it is in the document. Part 3, what does count, because a machine can check it: the check was run again, with the date and time, and any edit to it would show. Three rules: name the kind of tool and not the brand; put a date on vendor claims and ask again before you decide; and one path for every change. Everything needs one place that is right and one person who answers for it. Closed without proof is worse than open, because it hides the gap. The assessor and the authorizing official still decide.</desc>
 <metadata id="figure-record">
   <fmw:id>b14-compliance/ch04-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b14-compliance/04-closure-with-proof.md</fmw:used-in>

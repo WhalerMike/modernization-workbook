@@ -4,7 +4,8 @@
 <desc id="figure-desc">What comes back first? The order comes from what depends on what. One, network and names: nothing works without them. Two, sign-in: nobody can fix anything without it. Three, what the public uses: phones, then case work. Four, logs, to find out what happened. Five, everything else: people can wait or use paper. A system cannot come back before the thing it needs, so draw the lines before the bad day. The order is the workbook&#x27;s example; each agency sets its own from its impact analysis.</desc>
 <metadata id="figure-record">
   <fmw:id>b14-compliance/ch06-what-comes-first</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b14-compliance/06-contingency-and-continuity.md</fmw:used-in>
