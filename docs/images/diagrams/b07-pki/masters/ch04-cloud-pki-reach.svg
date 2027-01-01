@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="684" viewBox="0 0 1536 684" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Cloud PKI serves devices, not servers</title>
+<desc id="figure-desc">Cloud PKI can issue to Windows and macOS computers, iPhone, iPad and Android devices enrolled in Intune, and to users on those devices for Wi-Fi and VPN sign-in. It cannot issue to domain controllers or any other Windows Server; to RADIUS, VPN and web servers, whose TLS certificates come from another CA; or to anything not enrolled, such as network gear, code signing and PIV cards.</desc>
+<metadata id="figure-record">
+  <fmw:id>b07-pki/ch04-cloud-pki-reach</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b07-pki/04-the-target-pki.md</fmw:used-in>
+  <fmw:source>docs/books/b07-pki/04-the-target-pki.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient></defs>
+<rect id="background" width="1536" height="684" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Cloud PKI Serves Devices, Not Servers</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">If Intune does not enroll it, Cloud PKI cannot issue to it.</text>
+</g>
+<g id="it-can-issue-to-30" data-name="it-can-issue-to-30">
+<rect x="30" y="134" width="716" height="520" rx="13" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="54" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">It can issue to</text>
+</g>
+<g id="windows-and-macos-54-196" data-name="windows-and-macos-54-196">
+<rect x="53" y="198" width="670" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="197.5" width="668" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="196" width="668" height="130" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(74 218) scale(1.58)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-green)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#08734b"/></g>
+<text x="168" y="265.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">Windows and macOS</text>
+<text x="168" y="301.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Enrolled in Intune</text>
+</g>
+<g id="iphone-ipad-and-android-54-344" data-name="iphone-ipad-and-android-54-344">
+<rect x="53" y="346" width="670" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="345.5" width="668" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="344" width="668" height="130" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-phone-48-filled-1" data-fmw-icon="fluent/phone_48_filled.svg" data-fmw-icon-sha256="540bb9e7d487ad55d9f0acd7ee4703cabb091517c033671c142411c70e231e52" transform="translate(67.04 359.04) scale(1.87340)" fill="url(#ci-green)"><path d="M16.25 4A4.25 4.25 0 0 0 12 8.25v31.5C12 42.1 13.9 44 16.25 44h15.5C34.1 44 36 42.1 36 39.75V8.25C36 5.9 34.1 4 31.75 4zm5 31.5h5.5a1.25 1.25 0 1 1 0 2.5h-5.5a1.25 1.25 0 1 1 0-2.5"/></g>
+<text x="168" y="413.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">iPhone, iPad and Android</text>
+<text x="168" y="449.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Enrolled in Intune</text>
+</g>
+<g id="users-on-those-devices-54-492" data-name="users-on-those-devices-54-492">
+<rect x="53" y="494" width="670" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="493.5" width="668" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="492" width="668" height="130" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(74 514) scale(1.58)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-green)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-green)"/></g>
+<text x="168" y="561.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">Users on those devices</text>
+<text x="168" y="597.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">For Wi-Fi and VPN sign-in</text>
+</g>
+<g id="it-cannot-issue-to-790" data-name="it-cannot-issue-to-790">
+<rect x="790" y="134" width="716" height="520" rx="13" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="814" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">It cannot issue to</text>
+</g>
+<g id="domain-controllers-814-196" data-name="domain-controllers-814-196">
+<rect x="813" y="198" width="670" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="814" y="197.5" width="668" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="814" y="196" width="668" height="130" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="863.12" cy="289.8" rx="28.09" ry="2.17" fill="#0b1a33" opacity=".16"/>
+<path d="M837.04 221.19L860.11 216.15V290.96L837.04 285.15Z" fill="url(#tw-side)"/><path d="M837.04 221.19L859.11 213.44L887.2 216.15V217.51H860.11Z" fill="#5a667a"/>
+<path d="M860.11 216.15H887.2V288.63L860.11 290.96Z" fill="url(#tw-front)"/><path d="M860.11 216.15V290.96" stroke="#7b889d" stroke-width="0.6"/>
+<rect x="862.82" y="221.19" width="21.67" height="5.27" rx="0.4" fill="#0a0e15" stroke="#3d4859" stroke-width="0.25"/>
+<rect x="863.69" y="225.07" width="19.94" height="0.85" rx="0.31" fill="url(#tw-led)"/>
+<rect x="862.82" y="227.55" width="21.67" height="5.27" rx="0.4" fill="#0a0e15" stroke="#3d4859" stroke-width="0.25"/>
+<rect x="863.69" y="231.42" width="19.94" height="0.85" rx="0.31" fill="url(#tw-led)"/>
+<rect x="862.82" y="233.91" width="21.67" height="5.27" rx="0.4" fill="#0a0e15" stroke="#3d4859" stroke-width="0.25"/>
+<rect x="863.69" y="237.78" width="19.94" height="0.85" rx="0.31" fill="url(#tw-led)"/>
+<rect x="862.82" y="240.26" width="21.67" height="5.27" rx="0.4" fill="#0a0e15" stroke="#3d4859" stroke-width="0.25"/>
+<rect x="863.69" y="244.14" width="19.94" height="0.85" rx="0.31" fill="url(#tw-led)"/>
+<rect x="862.82" y="246.62" width="21.67" height="5.27" rx="0.4" fill="#0a0e15" stroke="#3d4859" stroke-width="0.25"/>
+<rect x="863.69" y="250.49" width="19.94" height="0.85" rx="0.31" fill="url(#tw-led)"/>
+<rect x="862.82" y="254.53" width="21.67" height="25.58" rx="0.4" fill="#0a0e15" stroke="#323c4b" stroke-width="0.25"/>
+<rect x="863.91" y="255.92" width="19.5" height="0.7" rx="0.16" fill="#2b3442"/>
+<rect x="863.91" y="258.05" width="19.5" height="0.7" rx="0.16" fill="#2b3442"/>
+<rect x="863.91" y="260.18" width="19.5" height="0.7" rx="0.16" fill="#2b3442"/>
+<rect x="863.91" y="262.32" width="19.5" height="0.7" rx="0.16" fill="#2b3442"/>
+<rect x="863.91" y="264.45" width="19.5" height="0.7" rx="0.16" fill="#2b3442"/>
+<rect x="863.91" y="266.58" width="19.5" height="0.7" rx="0.16" fill="#2b3442"/>
+<rect x="863.91" y="268.71" width="19.5" height="0.7" rx="0.16" fill="#2b3442"/>
+<rect x="863.91" y="270.84" width="19.5" height="0.7" rx="0.16" fill="#2b3442"/>
+<rect x="863.91" y="272.98" width="19.5" height="0.7" rx="0.16" fill="#2b3442"/>
+<rect x="863.91" y="275.11" width="19.5" height="0.7" rx="0.16" fill="#2b3442"/>
+<rect x="863.91" y="277.24" width="19.5" height="0.7" rx="0.16" fill="#2b3442"/>
+<circle cx="873.66" cy="284.76" r="1.3" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.55"/></g>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(859.84 243.84) scale(1.14)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="928" y="265.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Domain controllers</text>
+<text x="928" y="301.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Or any other Windows Server</text>
+</g>
+<g id="radius-vpn-and-web-servers-814-344" data-name="radius-vpn-and-web-servers-814-344">
+<rect x="813" y="346" width="670" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="814" y="345.5" width="668" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="814" y="344" width="668" height="130" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(827.04 359.04) scale(3.74680)" fill="url(#ci-red)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="928" y="413.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">RADIUS, VPN and web servers</text>
+<text x="928" y="449.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Their TLS comes from another CA</text>
+</g>
+<g id="anything-not-enrolled-814-492" data-name="anything-not-enrolled-814-492">
+<rect x="813" y="494" width="670" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="814" y="493.5" width="668" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="814" y="492" width="668" height="130" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(827.04 507.04) scale(1.87340)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="928" y="561.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Anything not enrolled</text>
+<text x="928" y="597.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Network gear, code signing, PIV cards</text>
+</g>
+</svg>

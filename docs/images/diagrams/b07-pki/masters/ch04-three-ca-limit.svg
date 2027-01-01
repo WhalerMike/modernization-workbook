@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="598" viewBox="0 0 1536 598" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">You get three CAs, so plan first</title>
+<desc id="figure-desc">Cloud PKI allows three CAs per tenant, and a CA&#x27;s purposes cannot be edited later. A new cloud hierarchy uses two, a cloud root and a cloud issuing CA, and leaves one. Bring your own CA uses one cloud issuing CA and leaves two.</desc>
+<metadata id="figure-record">
+  <fmw:id>b07-pki/ch04-three-ca-limit</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b07-pki/04-the-target-pki.md</fmw:used-in>
+  <fmw:source>docs/books/b07-pki/04-the-target-pki.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient></defs>
+<rect id="background" width="1536" height="598" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">You Get Three CAs, So Plan First</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Cloud PKI allows three per tenant, and a CA&#x27;s purposes cannot be edited later.</text>
+</g>
+<g id="a-new-cloud-hierarchy-uses-two-30" data-name="a-new-cloud-hierarchy-uses-two-30">
+<rect x="30" y="134" width="1476" height="204" rx="13" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="54" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">A new cloud hierarchy uses two</text>
+</g>
+<g id="1340" data-name="1340">
+<rect x="53" y="196" width="462" height="123" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="195.5" width="460" height="121.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="194" width="460" height="120" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-ribbon-1" data-fmw-original="fmw:color:ribbon" transform="translate(85 219) scale(1.46)"><path d="M14 25L9 45L17.5 41L24 46L30.5 41L39 45L34 25Z" fill="#0d55d8"/><circle cx="24" cy="17.5" r="15" fill="url(#ci-blue)"/><path d="M24 8.5L26.8 14.2L33 15.1L28.5 19.5L29.6 25.7L24 22.8L18.4 25.7L19.5 19.5L15 15.1L21.2 14.2Z" fill="#fff"/></g>
+<text x="176" y="264" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Cloud root</text>
+</g>
+<g id="1341" data-name="1341">
+<rect x="537" y="196" width="462" height="123" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="538" y="195.5" width="460" height="121.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="538" y="194" width="460" height="120" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-ribbon-2" data-fmw-original="fmw:color:ribbon" transform="translate(569 219) scale(1.46)"><path d="M14 25L9 45L17.5 41L24 46L30.5 41L39 45L34 25Z" fill="#0d55d8"/><circle cx="24" cy="17.5" r="15" fill="url(#ci-blue)"/><path d="M24 8.5L26.8 14.2L33 15.1L28.5 19.5L29.6 25.7L24 22.8L18.4 25.7L19.5 19.5L15 15.1L21.2 14.2Z" fill="#fff"/></g>
+<text x="660" y="264" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Cloud issuing CA</text>
+</g>
+<g id="1342" data-name="1342">
+<rect x="1022" y="194" width="460" height="120" rx="11" fill="#fff" stroke="#8fa3bd" stroke-width="2.2" stroke-dasharray="9 8"/>
+<g id="icon-fluent-box-48-filled-1" data-fmw-icon="fluent/box_48_filled.svg" data-fmw-icon-sha256="45ccd66377ea6d4fcfd4fb1c157fa835a8319cf381e31ef488904b6198acbac1" transform="translate(1046.59 212.59) scale(1.72550)" fill="url(#ci-slate)"><path d="M26.32 4.83a6.3 6.3 0 0 0-4.64 0l-5.3 2.12 18.75 7.5 7.34-2.93a4 4 0 0 0-1.14-.69zm5.44 10.97L13.02 8.3l-6.35 2.53q-.63.26-1.14.69L24 18.9zM4 14.78q0-.58.15-1.12l18.6 7.44v22.39a6 6 0 0 1-1.07-.32l-15-6A4.25 4.25 0 0 1 4 33.21zm22.32 28.39q-.52.2-1.07.32v-22.4l18.6-7.43q.15.54.15 1.12v18.44c0 1.74-1.06 3.3-2.67 3.94z"/></g>
+<text x="1144" y="264" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Free</text>
+</g>
+<g id="bring-your-own-ca-uses-one-30" data-name="bring-your-own-ca-uses-one-30">
+<rect x="30" y="364" width="1476" height="204" rx="13" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="54" y="404" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Bring your own CA uses one</text>
+</g>
+<g id="3640" data-name="3640">
+<rect x="53" y="426" width="462" height="123" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="425.5" width="460" height="121.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="424" width="460" height="120" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-ribbon-3" data-fmw-original="fmw:color:ribbon" transform="translate(85 449) scale(1.46)"><path d="M14 25L9 45L17.5 41L24 46L30.5 41L39 45L34 25Z" fill="#08734b"/><circle cx="24" cy="17.5" r="15" fill="url(#ci-green)"/><path d="M24 8.5L26.8 14.2L33 15.1L28.5 19.5L29.6 25.7L24 22.8L18.4 25.7L19.5 19.5L15 15.1L21.2 14.2Z" fill="#fff"/></g>
+<text x="176" y="494" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">Cloud issuing CA</text>
+</g>
+<g id="3641" data-name="3641">
+<rect x="538" y="424" width="460" height="120" rx="11" fill="#fff" stroke="#8fa3bd" stroke-width="2.2" stroke-dasharray="9 8"/>
+<g id="icon-fluent-box-48-filled-2" data-fmw-icon="fluent/box_48_filled.svg" data-fmw-icon-sha256="45ccd66377ea6d4fcfd4fb1c157fa835a8319cf381e31ef488904b6198acbac1" transform="translate(562.59 442.59) scale(1.72550)" fill="url(#ci-slate)"><path d="M26.32 4.83a6.3 6.3 0 0 0-4.64 0l-5.3 2.12 18.75 7.5 7.34-2.93a4 4 0 0 0-1.14-.69zm5.44 10.97L13.02 8.3l-6.35 2.53q-.63.26-1.14.69L24 18.9zM4 14.78q0-.58.15-1.12l18.6 7.44v22.39a6 6 0 0 1-1.07-.32l-15-6A4.25 4.25 0 0 1 4 33.21zm22.32 28.39q-.52.2-1.07.32v-22.4l18.6-7.43q.15.54.15 1.12v18.44c0 1.74-1.06 3.3-2.67 3.94z"/></g>
+<text x="660" y="494" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Free</text>
+</g>
+<g id="3642" data-name="3642">
+<rect x="1022" y="424" width="460" height="120" rx="11" fill="#fff" stroke="#8fa3bd" stroke-width="2.2" stroke-dasharray="9 8"/>
+<g id="icon-fluent-box-48-filled-3" data-fmw-icon="fluent/box_48_filled.svg" data-fmw-icon-sha256="45ccd66377ea6d4fcfd4fb1c157fa835a8319cf381e31ef488904b6198acbac1" transform="translate(1046.59 442.59) scale(1.72550)" fill="url(#ci-slate)"><path d="M26.32 4.83a6.3 6.3 0 0 0-4.64 0l-5.3 2.12 18.75 7.5 7.34-2.93a4 4 0 0 0-1.14-.69zm5.44 10.97L13.02 8.3l-6.35 2.53q-.63.26-1.14.69L24 18.9zM4 14.78q0-.58.15-1.12l18.6 7.44v22.39a6 6 0 0 1-1.07-.32l-15-6A4.25 4.25 0 0 1 4 33.21zm22.32 28.39q-.52.2-1.07.32v-22.4l18.6-7.43q.15.54.15 1.12v18.44c0 1.74-1.06 3.3-2.67 3.94z"/></g>
+<text x="1144" y="494" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Free</text>
+</g>
+</svg>

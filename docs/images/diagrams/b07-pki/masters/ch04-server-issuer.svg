@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="828" viewBox="0 0 1536 828" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Who issues a server&#x27;s certificate?</title>
+<desc id="figure-desc">Who issues a server&#x27;s certificate depends on who has to trust the name. If the internet must trust it, a public CA issues it and the lifecycle platform renews it, because public lifetimes keep getting shorter. If only the agency must trust it, such as web, SQL Server, RADIUS or a VPN gateway, retained AD CS issues it and the lifecycle platform renews it, with an owner and an alert for every certificate. For a domain controller, including LDAPS, retained AD CS issues it through autoenrollment until the last domain controller retires. When Active Directory is gone, server certificates move to a standalone CA under the same root, so no new trust is needed.</desc>
+<metadata id="figure-record">
+  <fmw:id>b07-pki/ch04-server-issuer</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b07-pki/04-the-target-pki.md</fmw:used-in>
+  <fmw:source>docs/books/b07-pki/04-the-target-pki.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="828" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Who Issues a Server&#x27;s Certificate?</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Ask who has to trust the name.</text>
+</g>
+<g id="the-internet-36-134" data-name="the-internet-36-134">
+<rect x="35" y="136" width="622" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="620" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="620" height="150" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(56 156) scale(1.5)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#33486e" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#33486e" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#33486e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="146" y="201.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">The internet</text>
+<text x="146" y="237.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">A public website or service</text>
+</g>
+<g id="renewed-by-the-lifecycle-platform-780-134" data-name="renewed-by-the-lifecycle-platform-780-134">
+<rect x="779" y="136" width="722" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="135.5" width="720" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="134" width="720" height="150" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-sync-24-filled-1" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(793.40 149.40) scale(3.54960)" fill="url(#ci-blue)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<text x="890" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Public CA</text>
+<text x="890" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Renewed by the lifecycle platform</text>
+<text x="890" y="234" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Public lifetimes keep getting shorter</text>
+</g>
+<g id="only-the-agency-36-310" data-name="only-the-agency-36-310">
+<rect x="35" y="312" width="622" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="311.5" width="620" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="310" width="620" height="150" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(56 332) scale(1.5)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-slate)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
+<text x="146" y="377.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Only the agency</text>
+<text x="146" y="413.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Web, SQL Server, RADIUS, VPN gateway</text>
+</g>
+<g id="renewed-by-the-lifecycle-platform-780-310" data-name="renewed-by-the-lifecycle-platform-780-310">
+<rect x="779" y="312" width="722" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="311.5" width="720" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="310" width="720" height="150" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-sync-24-filled-2" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(793.40 325.40) scale(3.54960)" fill="url(#ci-green)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<text x="890" y="344" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Retained AD CS</text>
+<text x="890" y="374" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">Renewed by the lifecycle platform</text>
+<text x="890" y="410" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Every certificate has an owner and an alert</text>
+</g>
+<g id="the-domain-36-486" data-name="the-domain-36-486">
+<rect x="35" y="488" width="622" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="487.5" width="620" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="486" width="620" height="150" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="83.59" cy="576.02" rx="26.61" ry="2.06" fill="#0b1a33" opacity=".16"/>
+<path d="M58.88 511.02L80.74 506.25V577.12L58.88 571.61Z" fill="url(#tw-side)"/><path d="M58.88 511.02L79.79 503.68L106.4 506.25V507.54H80.74Z" fill="#5a667a"/>
+<path d="M80.74 506.25H106.4V574.92L80.74 577.12Z" fill="url(#tw-front)"/><path d="M80.74 506.25V577.12" stroke="#7b889d" stroke-width="0.57"/>
+<rect x="83.31" y="511.02" width="20.53" height="4.99" rx="0.38" fill="#0a0e15" stroke="#3d4859" stroke-width="0.24"/>
+<rect x="84.13" y="514.7" width="18.89" height="0.81" rx="0.29" fill="url(#tw-led)"/>
+<rect x="83.31" y="517.05" width="20.53" height="4.99" rx="0.38" fill="#0a0e15" stroke="#3d4859" stroke-width="0.24"/>
+<rect x="84.13" y="520.72" width="18.89" height="0.81" rx="0.29" fill="url(#tw-led)"/>
+<rect x="83.31" y="523.07" width="20.53" height="4.99" rx="0.38" fill="#0a0e15" stroke="#3d4859" stroke-width="0.24"/>
+<rect x="84.13" y="526.74" width="18.89" height="0.81" rx="0.29" fill="url(#tw-led)"/>
+<rect x="83.31" y="529.09" width="20.53" height="4.99" rx="0.38" fill="#0a0e15" stroke="#3d4859" stroke-width="0.24"/>
+<rect x="84.13" y="532.76" width="18.89" height="0.81" rx="0.29" fill="url(#tw-led)"/>
+<rect x="83.31" y="535.11" width="20.53" height="4.99" rx="0.38" fill="#0a0e15" stroke="#3d4859" stroke-width="0.24"/>
+<rect x="84.13" y="538.78" width="18.89" height="0.81" rx="0.29" fill="url(#tw-led)"/>
+<rect x="83.31" y="542.6" width="20.53" height="24.24" rx="0.38" fill="#0a0e15" stroke="#323c4b" stroke-width="0.24"/>
+<rect x="84.33" y="543.93" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="84.33" y="545.94" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="84.33" y="547.96" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="84.33" y="549.98" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="84.33" y="552" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="84.33" y="554.02" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="84.33" y="556.04" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="84.33" y="558.06" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="84.33" y="560.08" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="84.33" y="562.1" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="84.33" y="564.12" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<circle cx="93.57" cy="571.24" r="1.24" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.52"/></g>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(80.48 532.48) scale(1.08)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="146" y="553.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">The domain</text>
+<text x="146" y="589.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">A domain controller, including LDAPS</text>
+</g>
+<g id="renewed-by-autoenrollment-780-486" data-name="renewed-by-autoenrollment-780-486">
+<rect x="779" y="488" width="722" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="487.5" width="720" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="486" width="720" height="150" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(793.40 501.40) scale(1.77480)" fill="url(#ci-orange)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="890" y="520" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Retained AD CS</text>
+<text x="890" y="550" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Renewed by autoenrollment</text>
+<text x="890" y="586" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Until the last domain controller retires</text>
+</g>
+<g id="when-active-directory-is-gone-36-672" data-name="when-active-directory-is-gone-36-672">
+<rect x="35" y="674" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="673.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="672" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-rocket-48-filled-1" data-fmw-icon="fluent/rocket_48_filled.svg" data-fmw-icon-sha256="0d2b53b75c16ca861dcbeedb3bacd8d2deb1846f1a8216d7abc76b5b14a13d31" transform="translate(48.86 686.86) scale(1.92270)" fill="url(#ci-purple)"><path d="M14.37 38.87a1.25 1.25 0 0 1 1.76 1.76l-2.5 2.5a1.25 1.25 0 1 1-1.76-1.76zm-3.5-3.5a1.25 1.25 0 0 1 1.76 1.76l-4.5 4.5a1.25 1.25 0 1 1-1.76-1.76zM36.75 5C40.2 5 43 7.8 43 11.25v1.54c0 4.3-1.71 8.44-4.76 11.49l-1.35 1.34a7.25 7.25 0 0 1-1 9l-3 3.01c-.5.5-1.29.5-1.77 0l-3.14-3.13c-1.27.98-3.11.89-4.28-.28l-.42-.43-2.21 3.61a1.25 1.25 0 0 1-1.95.23l-8.75-8.75a1.25 1.25 0 0 1 .23-1.95l3.6-2.2-.42-.43a3.25 3.25 0 0 1-.28-4.28l-3.13-3.14a1.25 1.25 0 0 1 0-1.76l3-3.01a7.25 7.25 0 0 1 9-1l1.35-1.35A16.3 16.3 0 0 1 35.22 5zM7.37 31.87a1.25 1.25 0 1 1 1.76 1.76l-2.5 2.5a1.25 1.25 0 1 1-1.76-1.76zM35.2 7.5c-3.64 0-7.14 1.45-9.72 4.03l-9.94 9.94c-.3.3-.3.77 0 1.06l9.92 9.92c.3.3.77.3 1.06 0l9.94-9.94a13.8 13.8 0 0 0 4.03-9.72v-1.54a3.75 3.75 0 0 0-3.75-3.75zm-5.71 6a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
+<text x="152" y="742.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">When Active Directory is gone</text>
+<text x="152" y="779.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Server certificates move to a standalone CA under the same root, so no new trust is needed</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M660 209L757.8 209" stroke="#1158dc" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M755.0 195.0L776 209.0L755.0 223.0Z" fill="#1158dc"/>
+<path d="M660 385L757.8 385" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M755.0 371.0L776 385.0L755.0 399.0Z" fill="#0a7a4b"/>
+<path d="M660 561L757.8 561" stroke="#d96a10" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M755.0 547.0L776 561.0L755.0 575.0Z" fill="#d96a10"/>
+</g>
+</svg>

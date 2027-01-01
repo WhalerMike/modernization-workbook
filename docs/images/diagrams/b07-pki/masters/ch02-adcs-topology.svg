@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1026" viewBox="0 0 1536 1026" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">What a typical AD CS hierarchy looks like</title>
+<desc id="figure-desc">A typical two-tier AD CS deployment. Tier 1, the offline root CA, is standalone and not domain-joined, and is online only to sign issuing CAs and its CRL. Tier 2, the enterprise issuing CAs, are domain-joined and issue from templates stored in AD. The issuing CAs publish to Public Key Services in the forest configuration partition: Certificate Templates, Enrollment Services, NTAuthCertificates, AIA and CDP, KRA and OID. There are three ways to enroll: autoenrollment for domain members every eight hours; NDES using SCEP for devices without domain credentials; and CES and CEP over HTTPS, off-network or from other forests. Both tiers publish to CRL and AIA locations, where relying parties check status and build the chain; the Online Responder for OCSP is optional.</desc>
+<metadata id="figure-record">
+  <fmw:id>b07-pki/ch02-adcs-topology</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b07-pki/02-what-ad-cs-holds-up.md</fmw:used-in>
+  <fmw:source>docs/books/b07-pki/02-what-ad-cs-holds-up.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b07-pki/svg/ch02-adcs-topology.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="cl-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f08a35"/><stop offset="1" stop-color="#ea6f0c"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="1026" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">What a Typical AD CS Hierarchy Looks Like</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Two tiers of CAs, the forest that publishes them, and three ways to enroll.</text>
+</g>
+<g id="offline-root-ca-36-134" data-name="offline-root-ca-36-134">
+<rect x="35" y="136" width="702" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="700" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="700" height="170" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-lock-closed-48-filled-1" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(47.94 147.94) scale(2.16920)" fill="url(#ci-slate)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text x="162" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Tier 1</text>
+<text x="162" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#33475f">Offline root CA</text>
+<circle cx="169.5" cy="225.74" r="3.74" fill="#5b6f8c"/>
+<text x="184.9" y="233" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Standalone, not domain-joined</text>
+<circle cx="169.5" cy="260.5" r="3.74" fill="#5b6f8c"/>
+<text x="184.9" y="267.76" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Online only to sign issuing CAs and its CRL</text>
+</g>
+<g id="enterprise-issuing-cas-36-374" data-name="enterprise-issuing-cas-36-374">
+<rect x="35" y="376" width="702" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="375.5" width="700" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="374" width="700" height="170" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(47.94 387.94) scale(4.33840)" fill="url(#ci-blue)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="162" y="408" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Tier 2</text>
+<text x="162" y="438" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#0b3fb8">Enterprise issuing CAs</text>
+<circle cx="169.5" cy="465.74" r="3.74" fill="#1158dc"/>
+<text x="184.9" y="473" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Domain-joined</text>
+<circle cx="169.5" cy="500.5" r="3.74" fill="#1158dc"/>
+<text x="184.9" y="507.76" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Issue from templates stored in AD</text>
+</g>
+<g id="public-key-services" data-name="public-key-services">
+<rect x="899" y="136" width="602" height="413" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="900" y="135.5" width="600" height="411.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="900" y="134" width="600" height="410" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M900 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hP)"/>
+<text x="1200" y="176.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">Public Key Services</text>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(1148 218) scale(2.17)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="1200" y="352.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="600" fill="#5a1fcf" text-anchor="middle">In the forest configuration partition</text>
+<circle cx="927.62" cy="382.88" r="3.83" fill="#6a35e0"/>
+<text x="943.38" y="390.3" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Certificate Templates, Enrollment Services</text>
+<circle cx="927.62" cy="422.48" r="3.83" fill="#6a35e0"/>
+<text x="943.38" y="429.9" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">NTAuthCertificates</text>
+<circle cx="927.62" cy="462.08" r="3.83" fill="#6a35e0"/>
+<text x="943.38" y="469.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">AIA and CDP</text>
+<circle cx="927.62" cy="501.68" r="3.83" fill="#6a35e0"/>
+<text x="943.38" y="509.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">KRA and OID</text>
+</g>
+<g id="three-ways-to-enroll-30" data-name="three-ways-to-enroll-30">
+<rect x="30" y="610" width="1476" height="232" rx="13" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<text x="54" y="650" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">Three ways to enroll</text>
+</g>
+<g id="autoenrollment-54-672" data-name="autoenrollment-54-672">
+<rect x="53" y="674" width="462" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="673.5" width="460" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="672" width="460" height="150" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-sync-24-filled-1" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(67.59 687.59) scale(3.45100)" fill="url(#ci-orange)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<text x="162" y="738" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#a04a00">Autoenrollment</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="162" y="772" font-weight="400" fill="#1f2a44">Domain members, every eight</tspan><tspan x="162" y="799.3" font-weight="400" fill="#1f2a44">hours</tspan></text>
+</g>
+<g id="ndes-using-scep-538-672" data-name="ndes-using-scep-538-672">
+<rect x="537" y="674" width="462" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="538" y="673.5" width="460" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="538" y="672" width="460" height="150" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-apps-1" data-fmw-original="fmw:color:apps" transform="translate(558 694) scale(1.46)"><rect x="4" y="4" width="18.5" height="18.5" rx="3" fill="url(#ci-orange)"/><rect x="25.5" y="4" width="18.5" height="18.5" rx="3" fill="url(#cl-orange)"/><rect x="4" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#cl-orange)"/><rect x="25.5" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#ci-orange)"/></g>
+<text x="646" y="738" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#a04a00">NDES, using SCEP</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="646" y="772" font-weight="400" fill="#1f2a44">Devices without domain</tspan><tspan x="646" y="799.3" font-weight="400" fill="#1f2a44">credentials</tspan></text>
+</g>
+<g id="ces-and-cep-1022-672" data-name="ces-and-cep-1022-672">
+<rect x="1021" y="674" width="462" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1022" y="673.5" width="460" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1022" y="672" width="460" height="150" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(1042 694) scale(1.46)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#cf5200" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#cf5200" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#cf5200" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1130" y="738" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#a04a00">CES and CEP</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="1130" y="772" font-weight="400" fill="#1f2a44">Over HTTPS, off-network or other</tspan><tspan x="1130" y="799.3" font-weight="400" fill="#1f2a44">forests</tspan></text>
+</g>
+<g id="crl-aia-and-ocsp-36-868" data-name="crl-aia-and-ocsp-36-868">
+<rect x="35" y="870" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="869.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="868" width="1464" height="126" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(56 890) scale(1.62)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#33486e" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#33486e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="938.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">CRL, AIA and OCSP</text>
+<text x="152" y="975.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Where relying parties check status and build the chain. The Online Responder is optional.</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M386 308L386 353.1" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M373 350.5L386 370L399 350.5Z" fill="#5b6f8c"/>
+<rect x="397" y="325.56" width="73.47" height="31.9" rx="5" fill="#fff"/>
+<text x="406" y="348" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#33475f">signs</text>
+<path d="M756.9 459L879.1 459" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M876.5 446L896 459L876.5 472Z" fill="#6a35e0"/>
+<path d="M759.5 446L740 459L759.5 472Z" fill="#6a35e0"/>
+<text x="818" y="440" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#5a1fcf" text-anchor="middle">publishes</text>
+<path d="M386 548L386 589.1" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M373 586.5L386 606L399 586.5Z" fill="#1158dc"/>
+<path d="M24 219H14V931H24" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M24 459H14" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M17.5 920L34 931L17.5 942Z" fill="#5b6f8c"/>
+</g>
+</svg>

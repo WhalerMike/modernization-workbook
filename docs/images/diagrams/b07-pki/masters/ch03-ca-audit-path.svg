@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="926" viewBox="0 0 1536 926" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">How a CA leaves evidence</title>
+<desc id="figure-desc">How CA audit evidence reaches the SIEM. Two settings are needed together: the CA audit filter, AuditFilter 127, selects which operations are audited, and the Certification Services audit subcategory, set by Group Policy, lets Windows write the events. The CA&#x27;s Security log is sized to survive a collection outage. Windows Event Forwarding sends events to a collector and then to the SIEM, which alerts on ten baseline events: 4870, 4882, 4885 to 4888, 4890, 4892, 4896 and 4897. Domain controllers also send event 5136, from directory change auditing and a SACL on Public Key Services. A Defender for Identity sensor on the CA reads the same evidence for its posture assessments and alerts.</desc>
+<metadata id="figure-record">
+  <fmw:id>b07-pki/ch03-ca-audit-path</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b07-pki/03-hardening-what-stays.md</fmw:used-in>
+  <fmw:source>docs/books/b07-pki/03-hardening-what-stays.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b07-pki/svg/ch03-ca-audit-path.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="926" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">How a CA Leaves Evidence</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Two settings switch it on. Neither works without the other.</text>
+</g>
+<g id="ca-audit-filter-36-134" data-name="ca-audit-filter-36-134">
+<rect x="35" y="136" width="402" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="400" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="400" height="170" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-filter-32-filled-1" data-fmw-icon="fluent/filter_32_filled.svg" data-fmw-icon-sha256="a7d1ff6570cad8574a046441709c9e120e3218a26c02e1e58713af321e63ef3e" transform="translate(49.04 149.04) scale(2.81010)" fill="url(#ci-blue)"><path d="M3 9.25C3 8.56 3.56 8 4.25 8h23.5a1.25 1.25 0 1 1 0 2.5H4.25C3.56 10.5 3 9.94 3 9.25m4 7c0-.69.56-1.25 1.25-1.25h15.5a1.25 1.25 0 1 1 0 2.5H8.25c-.69 0-1.25-.56-1.25-1.25M12.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="150" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Setting 1</text>
+<text x="150" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">CA audit filter</text>
+<text x="58" y="262" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">AuditFilter 127: which operations</text>
+</g>
+<g id="audit-subcategory-36-334" data-name="audit-subcategory-36-334">
+<rect x="35" y="336" width="402" height="193" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="335.5" width="400" height="191.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="334" width="400" height="190" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(56 356) scale(1.58)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-blue)" fill-rule="evenodd"/></g>
+<text x="150" y="368" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Setting 2</text>
+<text x="150" y="398" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Audit subcategory</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="58" y="462" font-weight="400" fill="#1f2a44">Certification Services, set by Group</tspan><tspan x="58" y="490.6" font-weight="400" fill="#1f2a44">Policy</tspan></text>
+</g>
+<g id="ca" data-name="ca">
+<rect x="529" y="136" width="302" height="393" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="530" y="135.5" width="300" height="391.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="530" y="134" width="300" height="390" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M530 200V144a10 10 0 0 1 10-10H820a10 10 0 0 1 10 10V200Z" fill="url(#hSl)"/>
+<text x="680" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">CA</text>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(614.92 207.92) scale(5.42300)" fill="url(#ci-slate)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="680" y="358" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#33475f" text-anchor="middle">Security log</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" text-anchor="middle"><tspan x="680" y="394.16" font-weight="400" fill="#1f2a44">Sized to survive a</tspan><tspan x="680" y="424.08" font-weight="400" fill="#1f2a44">collection outage</tspan></text>
+</g>
+<g id="collector" data-name="collector">
+<rect x="913" y="136" width="262" height="393" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="914" y="135.5" width="260" height="391.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="914" y="134" width="260" height="390" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M914 200V144a10 10 0 0 1 10-10H1164a10 10 0 0 1 10 10V200Z" fill="url(#hP)"/>
+<text x="1044" y="176" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#fff" text-anchor="middle">Collector</text>
+<g id="icon-fluent-arrow-up-48-filled-1" data-fmw-icon="fluent/arrow_up_48_filled.svg" data-fmw-icon-sha256="3fc5a91d61c9848b1f0aa62796ae29846e719692378afa41ce41f7a84cf47089" transform="translate(984.84 208.84) scale(2.46500)" fill="url(#ci-purple)"><path d="M24 44.25a1.5 1.5 0 0 1-1.5-1.5V10.91l-12.18 12.4a1.5 1.5 0 1 1-2.14-2.11l14.75-15 .02-.02a1.5 1.5 0 0 1 2.14.04L39.82 21.2a1.5 1.5 0 1 1-2.14 2.1L25.5 10.91v31.84c0 .83-.67 1.5-1.5 1.5"/></g>
+<text x="1044" y="348" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#5a1fcf" text-anchor="middle">Gathers events</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" text-anchor="middle"><tspan x="1044" y="384.16" font-weight="400" fill="#1f2a44">By Windows Event</tspan><tspan x="1044" y="414.08" font-weight="400" fill="#1f2a44">Forwarding</tspan></text>
+</g>
+<g id="siem" data-name="siem">
+<rect x="1257" y="136" width="244" height="393" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1258" y="135.5" width="242" height="391.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1258" y="134" width="242" height="390" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M1258 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hP)"/>
+<text x="1379" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">SIEM</text>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(1319.84 208.84) scale(2.46500)" fill="url(#ci-purple)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="1379" y="348" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#5a1fcf" text-anchor="middle">Alerts</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" text-anchor="middle"><tspan x="1379" y="384.16" font-weight="400" fill="#1f2a44">On ten baseline</tspan><tspan x="1379" y="414.08" font-weight="400" fill="#1f2a44">events</tspan></text>
+</g>
+<g id="event-5136-36-580" data-name="event-5136-36-580">
+<rect x="35" y="582" width="722" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="581.5" width="720" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="580" width="720" height="160" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="88.19" cy="681.35" rx="31.05" ry="2.4" fill="#0b1a33" opacity=".16"/>
+<path d="M59.36 605.53L84.86 599.96V682.64L59.36 676.21Z" fill="url(#tw-side)"/><path d="M59.36 605.53L83.75 596.96L114.8 599.96V601.46H84.86Z" fill="#5a667a"/>
+<path d="M84.86 599.96H114.8V680.07L84.86 682.64Z" fill="url(#tw-front)"/><path d="M84.86 599.96V682.64" stroke="#7b889d" stroke-width="0.67"/>
+<rect x="87.86" y="605.53" width="23.95" height="5.83" rx="0.44" fill="#0a0e15" stroke="#3d4859" stroke-width="0.28"/>
+<rect x="88.81" y="609.81" width="22.03" height="0.94" rx="0.34" fill="url(#tw-led)"/>
+<rect x="87.86" y="612.55" width="23.95" height="5.83" rx="0.44" fill="#0a0e15" stroke="#3d4859" stroke-width="0.28"/>
+<rect x="88.81" y="616.84" width="22.03" height="0.94" rx="0.34" fill="url(#tw-led)"/>
+<rect x="87.86" y="619.58" width="23.95" height="5.83" rx="0.44" fill="#0a0e15" stroke="#3d4859" stroke-width="0.28"/>
+<rect x="88.81" y="623.86" width="22.03" height="0.94" rx="0.34" fill="url(#tw-led)"/>
+<rect x="87.86" y="626.61" width="23.95" height="5.83" rx="0.44" fill="#0a0e15" stroke="#3d4859" stroke-width="0.28"/>
+<rect x="88.81" y="630.89" width="22.03" height="0.94" rx="0.34" fill="url(#tw-led)"/>
+<rect x="87.86" y="633.63" width="23.95" height="5.83" rx="0.44" fill="#0a0e15" stroke="#3d4859" stroke-width="0.28"/>
+<rect x="88.81" y="637.92" width="22.03" height="0.94" rx="0.34" fill="url(#tw-led)"/>
+<rect x="87.86" y="642.37" width="23.95" height="28.27" rx="0.44" fill="#0a0e15" stroke="#323c4b" stroke-width="0.28"/>
+<rect x="89.05" y="643.91" width="21.56" height="0.77" rx="0.17" fill="#2b3442"/>
+<rect x="89.05" y="646.27" width="21.56" height="0.77" rx="0.17" fill="#2b3442"/>
+<rect x="89.05" y="648.63" width="21.56" height="0.77" rx="0.17" fill="#2b3442"/>
+<rect x="89.05" y="650.98" width="21.56" height="0.77" rx="0.17" fill="#2b3442"/>
+<rect x="89.05" y="653.34" width="21.56" height="0.77" rx="0.17" fill="#2b3442"/>
+<rect x="89.05" y="655.69" width="21.56" height="0.77" rx="0.17" fill="#2b3442"/>
+<rect x="89.05" y="658.05" width="21.56" height="0.77" rx="0.17" fill="#2b3442"/>
+<rect x="89.05" y="660.41" width="21.56" height="0.77" rx="0.17" fill="#2b3442"/>
+<rect x="89.05" y="662.76" width="21.56" height="0.77" rx="0.17" fill="#2b3442"/>
+<rect x="89.05" y="665.12" width="21.56" height="0.77" rx="0.17" fill="#2b3442"/>
+<rect x="89.05" y="667.47" width="21.56" height="0.77" rx="0.17" fill="#2b3442"/>
+<circle cx="99.83" cy="675.79" r="1.44" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.61"/></g>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(84.56 630.56) scale(1.26)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="158" y="614" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Domain controllers</text>
+<text x="158" y="644" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Event 5136</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="158" y="679" font-weight="400" fill="#1f2a44">Directory change auditing, and a SACL on Public Key</tspan><tspan x="158" y="707.6" font-weight="400" fill="#1f2a44">Services</tspan></text>
+</g>
+<g id="4870-4882-4885-to-4888-780-580" data-name="4870-4882-4885-to-4888-780-580">
+<rect x="779" y="582" width="722" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="581.5" width="720" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="580" width="720" height="160" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(800 602) scale(1.67)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-orange)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="898" y="614" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Ten baseline events</text>
+<text x="898" y="644" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">4870, 4882, 4885 to 4888</text>
+<text x="898" y="681" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">4890, 4892, 4896 and 4897</text>
+</g>
+<g id="defender-for-identity-sensor-on-the-ca-36-770" data-name="defender-for-identity-sensor-on-the-ca-36-770">
+<rect x="35" y="772" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="771.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="770" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-radar-20-filled-1" data-fmw-icon="fluent/radar_20_filled.svg" data-fmw-icon-sha256="d4e02bf5a2057e74bacaa2faafafad8e7d4d7ffe6e5ca38add8e88f6e50d34a9" transform="translate(48.86 784.86) scale(4.61448)" fill="url(#ci-purple)"><path d="m14.28 3.24-1.09 1.1a6.5 6.5 0 1 0 1.4 10.26.75.75 0 0 1 1.07 1.06 8 8 0 1 1-1.38-12.42m-3.3 3.3 1.17-1.17a5.1 5.1 0 1 0 1.46 8.24.75.75 0 1 0-1.06-1.06 3.6 3.6 0 1 1-1.56-6.01m4.8-2.32c.3.3.3.77 0 1.06l-4.33 4.33a1.5 1.5 0 1 1-1.06-1.06l4.33-4.33c.3-.3.77-.3 1.06 0m1.47 9.03a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0M16.5 7.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5m1.5 3.75a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0m-.75-1.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5M15 11.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0m-.75-1.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5"/></g>
+<text x="152" y="840.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Defender for Identity sensor on the CA</text>
+<text x="152" y="877.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Reads the same evidence for its posture assessments and alerts</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M440 219L509.1 219" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M506.5 206L526 219L506.5 232Z" fill="#1158dc"/>
+<path d="M440 429L509.1 429" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M506.5 416L526 429L506.5 442Z" fill="#1158dc"/>
+<path d="M834 329L893.1 329" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M890.5 316L910 329L890.5 342Z" fill="#5b6f8c"/>
+<path d="M1178 329L1237.1 329" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1234.5 316L1254 329L1234.5 342Z" fill="#6a35e0"/>
+<path d="M396 576L396 552L1379 552L1379 543.6" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1367 546.0L1379 528L1391 546.0Z" fill="#5b6f8c"/>
+</g>
+</svg>

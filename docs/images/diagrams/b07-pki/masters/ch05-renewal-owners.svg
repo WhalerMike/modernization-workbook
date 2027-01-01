@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="882" viewBox="0 0 1536 882" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">One owner answers for each expiry</title>
+<desc id="figure-desc">Five certificate classes, what renews each, and who answers for its expiry. Device and user certificates for Wi-Fi, VPN and S/MIME are renewed by Intune; endpoint engineering answers. PIV cards are renewed by the card system; the PIV office answers. Domain controllers are renewed by autoenrollment; the PKI administrators answer. Internal and public TLS is renewed by the lifecycle platform; the server, network or application team answers. Code signing is renewed by request, never unattended; the application owner answers.</desc>
+<metadata id="figure-record">
+  <fmw:id>b07-pki/ch05-renewal-owners</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b07-pki/05-who-owns-the-certificate-estate.md</fmw:used-in>
+  <fmw:source>docs/books/b07-pki/05-who-owns-the-certificate-estate.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="882" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">One Owner Answers for Each Expiry</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Even when a machine does the renewing.</text>
+</g>
+<g id="device-and-user-certificates-36-134" data-name="device-and-user-certificates-36-134">
+<rect x="35" y="136" width="622" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="620" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="620" height="128" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(56 156) scale(1.5)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-blue)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#0d55d8"/></g>
+<text x="146" y="201.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Device and user certificates</text>
+<text x="146" y="237.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Wi-Fi, VPN, S/MIME</text>
+</g>
+<g id="endpoint-engineering-780-134" data-name="endpoint-engineering-780-134">
+<rect x="779" y="136" width="722" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="135.5" width="720" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="134" width="720" height="128" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(800 156) scale(1.5)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-green)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-green)"/></g>
+<text x="890" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Renewed by Intune</text>
+<text x="890" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">Endpoint engineering</text>
+</g>
+<g id="piv-cards-36-280" data-name="piv-cards-36-280">
+<rect x="35" y="282" width="622" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="281.5" width="620" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="280" width="620" height="128" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-card-1" data-fmw-original="fmw:color:card" transform="translate(56 302) scale(1.5)"><rect x="2" y="8" width="44" height="32" rx="4.5" fill="url(#ci-purple)"/><rect x="7" y="15" width="11" height="9" rx="1.8" fill="#ffd35c"/><path d="M7 19.5H18M12.5 15V24" fill="none" stroke="#b98a12" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><rect x="7" y="30" width="18" height="3" rx="1.5" fill="#fff"/><circle cx="36" cy="18" r="4.4" fill="#fff"/><path d="M28.5 31.5C28.5 26.5 31.5 24.6 36 24.6S43.5 26.5 43.5 31.5Z" fill="#fff"/></g>
+<text x="146" y="347.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">PIV cards</text>
+</g>
+<g id="piv-office-780-280" data-name="piv-office-780-280">
+<rect x="779" y="282" width="722" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="281.5" width="720" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="280" width="720" height="128" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-person-2" data-fmw-original="fmw:color:person" transform="translate(800 302) scale(1.5)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-green)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-green)"/></g>
+<text x="890" y="314" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Renewed by the card system</text>
+<text x="890" y="344" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">PIV office</text>
+</g>
+<g id="domain-controllers-36-426" data-name="domain-controllers-36-426">
+<rect x="35" y="428" width="622" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="427.5" width="620" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="426" width="620" height="128" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="83.59" cy="516.02" rx="26.61" ry="2.06" fill="#0b1a33" opacity=".16"/>
+<path d="M58.88 451.02L80.74 446.25V517.12L58.88 511.61Z" fill="url(#tw-side)"/><path d="M58.88 451.02L79.79 443.68L106.4 446.25V447.54H80.74Z" fill="#5a667a"/>
+<path d="M80.74 446.25H106.4V514.92L80.74 517.12Z" fill="url(#tw-front)"/><path d="M80.74 446.25V517.12" stroke="#7b889d" stroke-width="0.57"/>
+<rect x="83.31" y="451.02" width="20.53" height="4.99" rx="0.38" fill="#0a0e15" stroke="#3d4859" stroke-width="0.24"/>
+<rect x="84.13" y="454.7" width="18.89" height="0.81" rx="0.29" fill="url(#tw-led)"/>
+<rect x="83.31" y="457.05" width="20.53" height="4.99" rx="0.38" fill="#0a0e15" stroke="#3d4859" stroke-width="0.24"/>
+<rect x="84.13" y="460.72" width="18.89" height="0.81" rx="0.29" fill="url(#tw-led)"/>
+<rect x="83.31" y="463.07" width="20.53" height="4.99" rx="0.38" fill="#0a0e15" stroke="#3d4859" stroke-width="0.24"/>
+<rect x="84.13" y="466.74" width="18.89" height="0.81" rx="0.29" fill="url(#tw-led)"/>
+<rect x="83.31" y="469.09" width="20.53" height="4.99" rx="0.38" fill="#0a0e15" stroke="#3d4859" stroke-width="0.24"/>
+<rect x="84.13" y="472.76" width="18.89" height="0.81" rx="0.29" fill="url(#tw-led)"/>
+<rect x="83.31" y="475.11" width="20.53" height="4.99" rx="0.38" fill="#0a0e15" stroke="#3d4859" stroke-width="0.24"/>
+<rect x="84.13" y="478.78" width="18.89" height="0.81" rx="0.29" fill="url(#tw-led)"/>
+<rect x="83.31" y="482.6" width="20.53" height="24.24" rx="0.38" fill="#0a0e15" stroke="#323c4b" stroke-width="0.24"/>
+<rect x="84.33" y="483.93" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="84.33" y="485.94" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="84.33" y="487.96" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="84.33" y="489.98" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="84.33" y="492" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="84.33" y="494.02" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="84.33" y="496.04" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="84.33" y="498.06" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="84.33" y="500.08" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="84.33" y="502.1" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="84.33" y="504.12" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<circle cx="93.57" cy="511.24" r="1.24" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.52"/></g>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(80.48 472.48) scale(1.08)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="146" y="493.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Domain controllers</text>
+</g>
+<g id="pki-administrators-780-426" data-name="pki-administrators-780-426">
+<rect x="779" y="428" width="722" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="427.5" width="720" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="426" width="720" height="128" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-person-3" data-fmw-original="fmw:color:person" transform="translate(800 448) scale(1.5)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-green)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-green)"/></g>
+<text x="890" y="460" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Renewed by autoenrollment</text>
+<text x="890" y="490" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">PKI administrators</text>
+</g>
+<g id="internal-and-public-tls-36-572" data-name="internal-and-public-tls-36-572">
+<rect x="35" y="574" width="622" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="573.5" width="620" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="572" width="620" height="128" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(49.40 587.40) scale(3.54960)" fill="url(#ci-orange)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="146" y="639.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Internal and public TLS</text>
+</g>
+<g id="server-network-or-application-team-780-572" data-name="server-network-or-application-team-780-572">
+<rect x="779" y="574" width="722" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="573.5" width="720" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="572" width="720" height="128" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-person-4" data-fmw-original="fmw:color:person" transform="translate(800 594) scale(1.5)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-green)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-green)"/></g>
+<text x="890" y="606" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Renewed by the lifecycle platform</text>
+<text x="890" y="636" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">Server, network or application team</text>
+</g>
+<g id="code-signing-36-718" data-name="code-signing-36-718">
+<rect x="35" y="720" width="622" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="719.5" width="620" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="718" width="620" height="128" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-signature-32-filled-1" data-fmw-icon="fluent/signature_32_filled.svg" data-fmw-icon-sha256="90315fe1985179d59b299339e3adbf09ef143ba56dbe47f0598f5e70ea27602a" transform="translate(49.40 733.40) scale(2.66220)" fill="url(#ci-red)"><path d="M24.54 3.46a5 5 0 0 0-7.07 0L4.39 16.54a3 3 0 0 0-.8 1.45l-1.56 6.79a1 1 0 0 0 1.2 1.2L10 24.41a3 3 0 0 0 1.45-.8l10.87-10.88.2.2a1.5 1.5 0 0 1 0 2.12l-3.24 3.23a1 1 0 0 0 1.42 1.42l3.23-3.23a3.5 3.5 0 0 0 0-4.95l-.2-.2.8-.8a5 5 0 0 0 0-7.07M8.56 29.9a8.8 8.8 0 0 1-4.71-2.53l2.42-.55c.7.5 1.61.93 2.62 1.1 1.54.27 3.43-.07 5.4-2.03a33 33 0 0 1 2.85-2.57c.78-.6 1.5-1.05 2.19-1.23.76-.2 1.5-.08 2.09.44.5.45.8 1.12 1.03 1.78l.03.1c.41 1.22.62 1.84.83 2.22q.14.24.2.28t.3.14s.12.04.45-.13q.47-.26 1.18-.83l.27-.22c.38-.3.8-.65 1.23-.94a6 6 0 0 1 1.82-.9 1 1 0 0 1 .48 1.94q-.48.12-1.16.6-.53.38-1.08.83l-.31.25c-.47.37-1 .78-1.52 1.05a2.55 2.55 0 0 1-2.92-.25q-.44-.36-.69-.85c-.3-.55-.56-1.34-.92-2.38l-.09-.27c-.2-.59-.36-.83-.46-.92-.02-.02-.05-.06-.24 0-.3.07-.76.31-1.48.87q-1.04.81-2.67 2.41c-2.42 2.4-4.94 2.96-7.14 2.59"/></g>
+<text x="146" y="785.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Code signing</text>
+</g>
+<g id="application-owner-780-718" data-name="application-owner-780-718">
+<rect x="779" y="720" width="722" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="719.5" width="720" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="718" width="720" height="128" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-person-5" data-fmw-original="fmw:color:person" transform="translate(800 740) scale(1.5)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-green)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-green)"/></g>
+<text x="890" y="752" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Renewed by request, never unattended</text>
+<text x="890" y="782" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">Application owner</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M660 198L757.8 198" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M755.0 184.0L776 198.0L755.0 212.0Z" fill="#0a7a4b"/>
+<path d="M660 344L757.8 344" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M755.0 330.0L776 344.0L755.0 358.0Z" fill="#0a7a4b"/>
+<path d="M660 490L757.8 490" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M755.0 476.0L776 490.0L755.0 504.0Z" fill="#0a7a4b"/>
+<path d="M660 636L757.8 636" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M755.0 622.0L776 636.0L755.0 650.0Z" fill="#0a7a4b"/>
+<path d="M660 782L757.8 782" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M755.0 768.0L776 782.0L755.0 796.0Z" fill="#0a7a4b"/>
+</g>
+</svg>
