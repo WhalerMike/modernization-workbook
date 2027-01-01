@@ -4,7 +4,8 @@
 <desc id="figure-desc">Practice before you block, and find the mistakes before they stop someone&#x27;s work. One, only watch: nothing happens and nobody is told. Two, watch and tell people: they see a tip and nothing is blocked. Three, look at the mistakes: how often was it wrong? Four, turn it on for a small group first and then everyone. After that, watch the send anyway button: someone who overrides the policy again and again needs a closer look.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch09-practice-first</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/09-data-protection-and-classification.md</fmw:used-in>

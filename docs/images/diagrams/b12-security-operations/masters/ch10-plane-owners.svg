@@ -4,7 +4,8 @@
 <desc id="figure-desc">Who keeps each log coming: the team that runs the platform turns it on and keeps it on. Identity engineering sends sign-ins and role changes. The cloud platform team sends changes and resource logs. The collaboration platform team sends the Microsoft 365 audit log. Endpoint and server teams send Defender and patch data. Network and DNS teams send DNS, firewall and web gateway logs. The data office and data platform team send Purview, database and key vault logs. The DNS and address team gives one name for each machine. Security engineering collects it all and the SOC watches it. What the SOC finds goes back to the team that runs it: they fix it, and the SOC checks.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch10-plane-owners</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/10-who-runs-security-operations.md</fmw:used-in>

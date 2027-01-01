@@ -4,7 +4,8 @@
 <desc id="figure-desc">Which settings list do we have to use for a system at Moderate? SCuBA, for Microsoft 365 and Google Workspace: civilian agencies must, under BOD 25-01. A CIS Benchmark, for servers, networks, clouds and more: you may choose it. A STIG, written for the military: you may choose it, and it needs tailoring. The vendor&#x27;s guide for that vendor&#x27;s product: you may choose it. Whatever you choose, write down why, test it first, and list every setting you left out.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch07-which-list</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/07-patch-configuration-and-baselines.md</fmw:used-in>

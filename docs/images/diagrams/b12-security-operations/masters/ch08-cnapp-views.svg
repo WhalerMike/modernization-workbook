@@ -4,7 +4,8 @@
 <desc id="figure-desc">Five views of the same cloud, each asking a different question. Settings: is it set up wrong, supporting CM-6. Workloads: is there a known flaw, RA-5. Exposure: who can reach it, SC-7. Rights: is there too much access, AC-6. Code: is it wrong before it ships, SA-11. Put together they can show a road for an attacker: open to the internet, with a known flaw, and with rights to the database is one urgent finding. It goes into the same queue as everything else, with the asset&#x27;s name and the time.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch08-cnapp-views</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/08-cloud-native-posture.md</fmw:used-in>

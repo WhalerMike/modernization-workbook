@@ -4,7 +4,8 @@
 <desc id="figure-desc">One label and three places that obey it, because the label travels with the file. It starts with a file or a message, and the network cannot tell what is in it. Then a Microsoft Purview sensitivity label says what it is, put on by a person or by a rule and kept inside the file. In Microsoft 365, across mail, files and Teams, it blocks sharing outside and finds Social Security numbers. On the laptop, Windows and Mac, it blocks print and USB and watches network copies. In other cloud applications, Defender for Cloud Apps checks uploads and downloads. The label can also lock the file with encryption, so it stays protected wherever it goes. Every block and every override is logged.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch09-label-signal-surfaces</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/09-data-protection-and-classification.md</fmw:used-in>

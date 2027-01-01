@@ -4,7 +4,8 @@
 <desc id="figure-desc">Small clicks, big decisions: each takes a minute and each can erase proof. Keep logs for less time is a slider, and the records officer decides. Turn off a noisy rule for now is a switch, and the CISO decides, with an end date. Turn off a rule for good is the same switch, and the authorizing official decides. Leave one system out of the logs is one line of code, and the authorizing official decides. The person who can click it is rarely the person who may decide it, so write down who decided each time.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch10-small-clicks</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/10-who-runs-security-operations.md</fmw:used-in>

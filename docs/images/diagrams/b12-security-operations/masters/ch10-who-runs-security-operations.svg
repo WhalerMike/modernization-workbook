@@ -4,7 +4,8 @@
 <desc id="figure-desc">Who runs security operations: it is more than the SOC. The sponsor and CIO decide the money and which SOC leads. The CISO and ISSOs decide what to log and what to prove, and the CISO decides if an incident is major. The authorizing official accepts the risk of what you miss. The SOC watches and answers, decides what is an incident and tells CISA. Security engineering builds the tools and owns the rules, the playbooks and the log store, and sends incidents to the SOC. Platform owners for identity, cloud and Microsoft 365, laptops and servers, network and data keep the logs coming and fix what is found: logs go up and findings come back. Records, privacy and legal decide how long, whose data and what is allowed. Assessors check, and they are not part of the SOC.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch10-who-runs-security-operations</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/10-who-runs-security-operations.md</fmw:used-in>

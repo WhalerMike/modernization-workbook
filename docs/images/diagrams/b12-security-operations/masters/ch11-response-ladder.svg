@@ -4,7 +4,8 @@
 <desc id="figure-desc">How much may the computer do by itself? The surer it is, the more it may prepare, and a person still decides. Level 1, watch: for any alert, open an incident and save the evidence. Level 2, help: when fairly sure, gather the facts and a person decides. Level 3, get ready: when very sure, prepare the action and a named person says go; this is the normal limit. Level 4, act alone: only from a short, signed list, such as closing a known false alarm, or the vendor&#x27;s automatic attack disruption if the authorizing official accepted it. Never by computer: cutting off a server, turning off a privileged or emergency administrator, or changing the whole tenant. A mistake there is an outage, so a named person decides and does it.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch11-response-ladder</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/11-detection-engineering-and-response.md</fmw:used-in>

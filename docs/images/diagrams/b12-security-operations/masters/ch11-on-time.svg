@@ -4,7 +4,8 @@
 <desc id="figure-desc">People are messy and malware is often on time: how a computer asking DNS for the same name can give itself away. When a person is browsing, the gaps between lookups are all different. When malware is calling home, the lookups come at a regular interval, in this example every 60 seconds all day. Good programs can be regular too, so put update checks and monitors on a list with an owner and an end date.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch11-on-time</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/11-detection-engineering-and-response.md</fmw:used-in>

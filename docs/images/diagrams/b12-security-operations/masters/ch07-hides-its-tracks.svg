@@ -4,7 +4,8 @@
 <desc id="figure-desc">The setting that hides its own tracks: automatic correction always says all good. With ApplyAndAutoCorrect, a setting is OK, someone changes it, the tool puts it back and it is OK again; the report says always compliant, and nobody knows it was changed. With Audit or ApplyAndMonitor, the setting is OK, someone changes it, the change is reported and you fix it; the report says that it changed and when. If you need to know that it moved, do not let it fix itself. Use silent correction only for small, safe settings.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch07-hides-its-tracks</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/07-patch-configuration-and-baselines.md</fmw:used-in>

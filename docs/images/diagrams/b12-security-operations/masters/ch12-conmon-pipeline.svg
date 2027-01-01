@@ -4,7 +4,8 @@
 <desc id="figure-desc">From a log to a decision in six steps, and the last one leads back to the first. One, send: every system sends its records. Two, same shape: one form for all of them. Three, join by the asset&#x27;s name, from the naming plane, and the time. Four, tie each record to a control and an indicator: which rule does it prove? Five, report: numbers, and OSCAL files for the assessor. Six, act: the system owner fixes it, or the authorizing official signs for the risk. Then test again. A system that sends nothing is invisible in every step, which is why step 1 matters most.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch12-conmon-pipeline</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/12-evidence-metrics-and-continuous-monitoring.md</fmw:used-in>

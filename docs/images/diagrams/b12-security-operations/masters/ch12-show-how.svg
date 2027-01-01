@@ -4,7 +4,8 @@
 <desc id="figure-desc">A dashboard is a picture, so show how it was made; that is what an assessor can rely on. If you show a nice chart that says we are at 94 percent, they ask how, and nobody can make it again. If you show the saved records and the steps for the last 90 days, they run it and get the same 94 percent, and now they can trust the chart. Try it yourself before they do: pick one number from last month and make it again. The 94 percent is an example.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch12-show-how</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/12-evidence-metrics-and-continuous-monitoring.md</fmw:used-in>

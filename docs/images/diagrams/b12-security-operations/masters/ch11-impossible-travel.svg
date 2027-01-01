@@ -4,7 +4,8 @@
 <desc id="figure-desc">Two cities, one hour: the rule called impossible travel, with an example. At 9:00 there is a sign-in from Baltimore with the right password. At 10:00 there is a sign-in from Warsaw, with the right password too. That is about 4,400 miles in one hour, and no airliner is that fast. It could be the VPN, where the sign-in only looks far away, or the phone company, whose address is in another city. Or someone else has the password, so ask the person today. Keep a list of your own exits so your VPN does not set off the alarm every day.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch11-impossible-travel</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/11-detection-engineering-and-response.md</fmw:used-in>

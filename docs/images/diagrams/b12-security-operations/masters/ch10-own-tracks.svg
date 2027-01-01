@@ -4,7 +4,8 @@
 <desc id="figure-desc">Nobody should be able to hide their own tracks: four rules that keep the record honest. Nobody can quietly delete logs: it needs a second person, for a short time. You cannot silence your own system: if its logs stop, that is an incident. The rule&#x27;s author cannot drop the rule: someone above decides. The SOC does not grade the SOC: independent assessors do. A contractor can prepare a risk decision and never sign one, because that is a job for a government official.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch10-own-tracks</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/10-who-runs-security-operations.md</fmw:used-in>

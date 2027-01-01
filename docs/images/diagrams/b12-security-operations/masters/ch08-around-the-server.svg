@@ -4,7 +4,8 @@
 <desc id="figure-desc">A server scan does not see the cloud around it, because it looks inside the machine and nowhere else. It sees old software, missing patches and known flaws. It does not see a storage folder open to the world, an account with too many rights, or a container running as administrator. A fully patched server can still be wide open, so check the cloud&#x27;s own settings too.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch08-around-the-server</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/08-cloud-native-posture.md</fmw:used-in>

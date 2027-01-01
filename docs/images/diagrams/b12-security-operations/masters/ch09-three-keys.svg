@@ -4,7 +4,8 @@
 <desc id="figure-desc">Our own key can mean three things in Microsoft 365, so say which one you mean in your security plan. Your tenant key, or BYOK for Azure Rights Management, locks every labeled and encrypted file with one key for the whole tenant, and nothing stops working. Customer Key locks the storage underneath, with two vaults in two subscriptions, and nothing stops working. Double Key Encryption locks a few special files: you need both keys to open one, and you lose search, web editing and Copilot for that content. Use Double Key only where the law asks for it.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch09-three-keys</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/09-data-protection-and-classification.md</fmw:used-in>

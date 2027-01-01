@@ -4,7 +4,8 @@
 <desc id="figure-desc">From the law to the label: the CUI Registry decides which kind it is, and you do not. Look it up in the registry, which lists every kind of controlled unclassified information and the law behind it. Not controlled: the Public or Internal label, with no CUI marking and no encryption. CUI Basic: the label CUI, which says CUI at the top and is locked to everyone in your agency&#x27;s tenant; Privacy Act records go here under 5 U.S.C. 552a(b), and not in Specified; a category marking such as CUI//PRVCY is added where agency policy requires it. CUI Specified: a label such as CUI//SP-TAX, where the law adds its own rules, locked to a named group of authorized holders; federal taxpayer information goes here. Internal is not a kind of CUI, and you may not put sharing limits of your own on it.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch09-cui-to-labels</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/09-data-protection-and-classification.md</fmw:used-in>

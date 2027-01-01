@@ -4,7 +4,8 @@
 <desc id="figure-desc">One log and three decisions; keep them with three different people. What to log: the CISO, who says we need every role change. How to send it: the platform owner, who says I turn it on and keep it on. Where it goes: security engineering, which says it lands here in this shape. How long to keep it has two owners too: the CISO sets the minimum, and the records officer decides when it may be destroyed.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch10-three-decisions</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/10-who-runs-security-operations.md</fmw:used-in>

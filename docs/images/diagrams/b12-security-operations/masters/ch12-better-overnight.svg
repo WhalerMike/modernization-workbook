@@ -4,7 +4,8 @@
 <desc id="figure-desc">How a bad number looks better overnight; in this example nobody fixed anything. On Monday there are 10 open flaws and 5 are late, so 50 percent are on time. On Tuesday 40 new flaws came in, so 50 are open and the same 5 are still late, and the number says 90 percent on time. Count these two instead: how many you closed on time, and how many are late right now.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch12-better-overnight</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/12-evidence-metrics-and-continuous-monitoring.md</fmw:used-in>

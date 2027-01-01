@@ -4,7 +4,8 @@
 <desc id="figure-desc">Each platform fixes its own and one record covers all: you do not need one tool, you need one answer. It starts with one remediation queue with a due date on every line. Microsoft uses Azure Update Manager and machine configuration for servers and Intune for laptops; AWS uses Systems Manager; Oracle uses OS Management Hub and Ksplice; VMware uses vSphere Lifecycle Manager for hosts and firmware; Red Hat uses Satellite and Ansible. They all write the same record, with the same asset name for each machine: what was wrong, when it was due, what was done, and proof. Now you can answer if a flaw is fixed everywhere, for CISA&#x27;s CDM dashboard and for your authorization package.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch07-native-actuation-one-record</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/07-patch-configuration-and-baselines.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">It takes two yeses to close a flaw, because the one who fixes it is not the one who checks it. First yes, the patch tool: I put the patch on, with a job number and a time. Second yes, the scanner: I no longer see the flaw, on the same machine on a later day. With both, it is closed, with both records kept. With only one yes it is still open: patches fail, servers do not restart, and scanners miss machines.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch07-two-yeses</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/07-patch-configuration-and-baselines.md</fmw:used-in>
