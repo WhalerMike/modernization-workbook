@@ -4,7 +4,8 @@
 <desc id="figure-desc">A ladder of five rungs, climbing from the bottom. L0, Record: desired state held in the authoritative source. L1, Observe: actual state collected and drift detected, read-only. L2, Advise: a corrective plan generated and surfaced, with no writes. L3, Gated actuation, marked as the default ceiling: a human authorizes, a dry run comes first, and the engine executes. A dashed arrow labeled low blast radius only leads to L4, Autonomous within guardrails, for enumerated classes only: never for tenant-wide roles, Conditional Access or bulk device state.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch11-actuation-ladder</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>2</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/11-analysis-plan-delivery.md</fmw:used-in>

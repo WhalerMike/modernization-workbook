@@ -4,7 +4,8 @@
 <desc id="figure-desc">Eight numbered steps in a loop. 1, the desired delegation model, set by a governed source. 2, observe the current state. 3, compare. 4, classify drift: a role assignment not in the matrix, an administrative unit rule that differs from the registry, paused rule processing, a restriction setting mismatch, or a unit that is missing or has no roles. 5, alert, with severity from critical to low. 6, remediate through governed change. 7, verify. 8, evidence, which updates the desired model.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch05-delegation-drift-loop</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>2</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/05-delegation-without-ous.md</fmw:used-in>

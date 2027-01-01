@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three rows of cards. Decide: the executive sponsor and CIO, for scope, funding, sequence and when AD components retire; the authorizing official, who authorizes the tenant and accepts residual risk; and the CISO with the ISSO, for control requirements, privileged access rules and evidence. Each sends an arrow to identity engineering. Supply and design: HR sends worker attributes to identity engineering, which designs and builds the target and sends risk decisions up; application owners exchange dependencies and cutover with it, and sign off tests for their own applications. Do and support: identity engineering sends sync scope and cleanup to the AD administrators and runbooks to the help desk, and the help desk supports end users, who register sign-in methods, join pilots and report problems.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch06-decide-and-do</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>2</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/06-who-owns-the-migration.md</fmw:used-in>

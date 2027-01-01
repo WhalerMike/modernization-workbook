@@ -4,7 +4,8 @@
 <desc id="figure-desc">Two panels. Left, Active Directory: sign in to the domain, the domain controller issues a ticket, service tickets are requested as needed, and the ticket is presented to a resource, with the session reused until logoff or expiry. Right, Microsoft Entra ID: authenticate, with multifactor authentication by policy, a short-lived token is issued, it is presented with each request, and the application validates it; policy applies at sign-in, and sessions can be revoked when conditions change. Below, resources still using Kerberos, NTLM or LDAP remain outside cloud policy. Their options are to modernize the application, use application proxy with Kerberos constrained delegation, use Entra Private Access, or retire it.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch02-session-vs-continuous</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>2</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/02-the-structural-problem.md</fmw:used-in>

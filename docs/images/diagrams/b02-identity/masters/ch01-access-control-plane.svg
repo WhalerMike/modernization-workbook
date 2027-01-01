@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three columns. Left, traditional perimeter and domain: an on-premises network, a perimeter firewall or VPN, a domain controller that issues tickets, and on-premises applications. An arrow labeled authentication request leads to Microsoft Entra ID, which weighs identity, device signal, authentication strength, risk and session context, and Conditional Access. An arrow labeled token leads to applications and resources, which validate the token and enforce authorization. A dashed gray line, the legacy protocol path, runs outside cloud policy to legacy applications. Authoritative attributes from human resources, contract management and personnel security feed Entra ID.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch01-access-control-plane</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>2</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/01-why-identity-matters.md</fmw:used-in>

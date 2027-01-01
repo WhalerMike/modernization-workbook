@@ -4,7 +4,8 @@
 <desc id="figure-desc">A table with four rows and three columns: the certificates, what renews them, and what the certificate platform does. Servers the platform looks after, meaning platform host TLS and the RADIUS and NPS server certificates, are renewed by CyberArk Certificate Manager, which also installs the platform host&#x27;s own. AD CS templates and certificate authorities are renewed by AD CS autoenrollment, built in to Windows; the platform watches and keeps the inventory current. Smart cards, for PIV sign-in through Entra certificate-based authentication, are renewed by the PIV card system under the Federal PKI; the platform does nothing. The service principal certificate used for Azure Arc onboarding is renewed by the app&#x27;s owner or Key Vault; the platform does nothing. A note says the assessment&#x27;s inventory is a snapshot that the certificate platform keeps current through CA import and network discovery.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch10-certificate-renewal</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>2</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/10-analyzing-the-estate.md</fmw:used-in>

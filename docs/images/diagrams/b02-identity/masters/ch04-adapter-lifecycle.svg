@@ -4,7 +4,8 @@
 <desc id="figure-desc">Six phases from left to right, each ending at a governance gate. 1, Discover: inventory everything AD encodes for the service; the gate is an inventory signed off by the service owner. 2, Normalize: turn years of growth into a clean model; the gate is a review against the canonical model. 3, Map: translate AD constructs to modern equivalents; the gate is no governance gaps and no orphaned objects. 4, Migrate: move in steps with continuous validation; each step is validated before the next. 5, Validate: confirm governance survived the move; the drift scan, telemetry and user check pass. 6, Decommission: retire the legacy service after a stability window; the rollback window is closed and records are archived. Below, the six parts every adapter defines: discovery, risk assessment, target architecture, migration path, validation and rollback.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch04-adapter-lifecycle</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>2</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/04-the-hidden-migration-surface.md</fmw:used-in>

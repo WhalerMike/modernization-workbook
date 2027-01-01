@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three separate rows with four rules beside them. Tier 1, enterprise, tenant scope and read-only: Global Reader, Security Reader and Reports Reader, assigned at tenant scope because these roles can&#x27;t be scoped to an administrative unit. Tier 2, department, full user lifecycle in one unit: AU-Department-IT and AU-Department-HR with User Administrator, and AU-Department-Finance with User Administrator and Groups Administrator. Tier 3, sub-team, password resets and basic support: AU-IT-CyberOps with Helpdesk Administrator and Password Administrator, AU-IT-InfraOps with Authentication Administrator, and AU-Legal-GRC, created on demand. The rules: administrative units can&#x27;t nest; unit membership can follow an attribute rule; groups that hold roles are assigned, never dynamic; members are eligible through PIM, not always active.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch05-three-tier-delegation</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>2</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/05-delegation-without-ous.md</fmw:used-in>

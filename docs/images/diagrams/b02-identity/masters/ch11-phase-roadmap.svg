@@ -4,7 +4,8 @@
 <desc id="figure-desc">Five phase columns, each with its gate below. Phase 1, discover, read-only: read both forests, score service-account risk and tag the SPN inventory as pre-migration. Phase 2, normalize into one organizational registry: every principal is placed or carries a finding the governance team resolves. Phase 3, map each surface to the Entra target. Phase 4, migrate through governed, recorded changes, and halt on any critical finding. Phase 5, validate: capture the SPN inventory again, compare, correct, and deliver the evidence bundle. A gate that passes leads to the next phase; a gate that fails leads to correcting the findings and repeating the gate.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch11-phase-roadmap</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>2</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/11-reference-deployment.md</fmw:used-in>

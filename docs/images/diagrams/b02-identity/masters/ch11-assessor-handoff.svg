@@ -4,7 +4,8 @@
 <desc id="figure-desc">Five columns. Inputs: discovery evidence, the organizational registry, readiness bundles, governance and gate decisions, SPN inventories, sign-in, access and PIM logs, drift findings, the cloud boundary finding with its compensating controls, the provenance chain and data-platform state. Assemble and validate: collect, verify completeness, generate a manifest, package and version, validate. Evidence bundle: a versioned ZIP with a CSV manifest of SHA-256 hashes, evidence files, source references and a readme. Independent assessor: reviews evidence, traces it to source, validates conclusions, assesses compliance and documents findings, with no changes to Entra ID, Active Directory or policy. Outcomes: the assessment report, validated outcomes, action items, the authorization decision made by the agency&#x27;s authorizing official, and the archive.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch11-assessor-handoff</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>2</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/11-reference-deployment.md</fmw:used-in>

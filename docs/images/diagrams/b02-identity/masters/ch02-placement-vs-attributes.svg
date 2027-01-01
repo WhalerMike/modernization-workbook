@@ -4,7 +4,8 @@
 <desc id="figure-desc">Two panels joined by an arrow labeled rewrite each rule explicitly. Left, Active Directory, governed by placement: a tree with a forest, a domain, three OUs (Headquarters, Regional and Service accounts) and a user inside Headquarters, whose delegation and policy are inherited from position. Moving the user to another OU changes its administrators, policies and often its access. Right, Microsoft Entra ID, governed by attributes: a user&#x27;s department, location, employee type and extension attributes are evaluated by membership rules and policy conditions, which place the user in an administrative unit, a dynamic group and a Conditional Access policy. Notes: administrative units can&#x27;t nest; they hold users, groups and devices only; nothing translates one model into the other automatically.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch02-placement-vs-attributes</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>2</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/02-the-structural-problem.md</fmw:used-in>

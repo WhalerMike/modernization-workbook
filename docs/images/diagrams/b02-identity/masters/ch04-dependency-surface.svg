@@ -4,7 +4,8 @@
 <desc id="figure-desc">Active Directory in the center, joined by a line to each of eleven numbered cards in three color groups. Blue, identity and policy, what most plans cover: 1, users; 2, computers; 3, service accounts; 4, security groups; 5, Group Policy Objects. Red, network services, which fail silently when AD goes away: 6, DNS and DHCP; 7, PKI and certificate services; 8, RADIUS and NPS; 9, LDAP. Orange, trust fabric, with no direct counterpart in Entra ID: 10, SPNs and service identities; 11, trust relationships.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch04-dependency-surface</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>2</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/04-the-hidden-migration-surface.md</fmw:used-in>

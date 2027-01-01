@@ -4,7 +4,8 @@
 <desc id="figure-desc">Two rows. Synchronized users: an authoritative HR source writes to Active Directory, directory sync carries the attributes to Microsoft Entra ID, where they are read-only, and identity-based governance uses them. A dashed line points at the sync step with the note that membership changes for synchronized users wait for synchronization. Cloud-managed users: an authoritative cloud source writes directly to Microsoft Entra ID, which feeds the same governance. Four notes cover the single source of truth, one attribute model for both, the synchronization dependency, and governance from attributes rather than OU position.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch02-source-of-authority</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>2</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/02-the-structural-problem.md</fmw:used-in>

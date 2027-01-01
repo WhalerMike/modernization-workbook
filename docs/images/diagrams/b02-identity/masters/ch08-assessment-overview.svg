@@ -4,7 +4,8 @@
 <desc id="figure-desc">Left to right. Eleven read-only collection areas: forest and domain topology, OU structure and delegation, users, computers, service accounts and SPNs, groups, Group Policy Objects, DNS, domain controllers, certificate services, and trusts. They feed raw evidence that is time-stamped, versioned and hashed with SHA-256 per file, then normalized data sets, then dependency analysis. The outputs are a risk register, owners and stakeholders, modernization patterns, dependency maps and an evidence package, which lead to planning and execution.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch08-assessment-overview</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>2</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/08-assessing-the-forest.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Four columns. 1, source and coexistence: Active Directory Forest A and Forest B, each sending scoped sync, and authoritative workforce attributes from the organizational registry. All three lead to synchronization and projection in column 2, governance and control, which also holds program governance, application dependency management, policy and access design, and modernization execution, with a feedback line between execution and governance. 3, the Microsoft Entra ID target: the tenant, groups, administrative units and roles, Conditional Access, workload identity modernization, SQL and data-platform identity, and applications and resources. 4, evidence and assessment: signals and telemetry, a central evidence repository, reporting and validation, and assessor handoff. A band beneath says production changes happen only through governed plans, except a documented emergency.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch11-reference-architecture</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>2</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/11-reference-deployment.md</fmw:used-in>
