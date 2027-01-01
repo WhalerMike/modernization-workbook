@@ -38,7 +38,7 @@ class Masters(unittest.TestCase):
         self.assertEqual(self.found(GOOD), "")
 
     def test_figure_icons(self):
-        name = "microsoft-365/key.svg"
+        name = "fluent/key_32_filled.svg"
         file = build_art.ROOT / "assets" / "figure-icons" / name
         shapes = "".join(f'<path d="{p.get("d")}"/>' for p in build_art.ET.parse(file).getroot().iter()
                          if p.tag.endswith("}path"))
