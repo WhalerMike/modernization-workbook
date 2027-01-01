@@ -4,7 +4,8 @@
 <desc id="figure-desc">Five panels in a clockwise loop around a center panel. Drift detection, daily by default, compares the observed state with the repository. When drift is found, it becomes a finding with a deadline: Critical, fix within 4 hours; High, 24 hours; Medium, 7 days; Low, 30 days. That leads to a reviewed, authorized plan, a pull request with an approver of record. Once authorized, governed delivery uses least-privilege execution with a paired rollback. That produces a signed evidence packet for the repository, the SIEM and continuous monitoring. A dashed arrow back to drift detection is labeled next run: zero actions if clean. In the center, periodic reviews, which are the weekly reassessment, monthly compliance report, quarterly access review and annual architecture review, send findings and decisions to the plan.</desc>
 <metadata id="figure-record">
   <fmw:id>b00-orientation/ch10-steady-state-loop</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b00-orientation/10-retirement-steady-state-and-success.md</fmw:used-in>

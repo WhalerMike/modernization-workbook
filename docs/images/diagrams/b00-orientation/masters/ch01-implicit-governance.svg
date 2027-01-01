@@ -4,7 +4,8 @@
 <desc id="figure-desc">At the top, a gray panel: an object&#x27;s place in the directory, which is its domain, its OU, its groups and its site. Arrows lead to five gray cards, in a frame labeled governance the directory supplied without anyone writing it down: delegation, from permissions on the OU; policy, from GPOs linked to site, domain and OU; access, from group membership; names, from DNS zones stored in the directory; and trust, from certificates enrolled through Group Policy. All five lead to a blue panel: the cloud estate has no placement to inherit from, so each function becomes an explicit decision with an owner, a record and evidence.</desc>
 <metadata id="figure-record">
   <fmw:id>b00-orientation/ch01-implicit-governance</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b00-orientation/01-why-modernize-now.md</fmw:used-in>

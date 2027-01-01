@@ -4,7 +4,8 @@
 <desc id="figure-desc">A flow from left to right. The program attribute map, from Book 03, Chapter 06, holds region, division and organization code for users, and region, department and role for devices. It feeds four stacked waves, each with a progress bar: wave 1, the lowest-risk region, about 25 percent; wave 2, the second region, about 50 percent; wave 3, the third region, about 75 percent; wave 4, all remaining, 100 percent. The percentages are cumulative. Every division in a wave then follows the same sub-pattern: plan, in-division pilot, full availability, drift-clean hold and weekly status. That leads to gate G3, Rollout Complete.</desc>
 <metadata id="figure-record">
   <fmw:id>b00-orientation/ch09-waves-by-attribute</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b00-orientation/09-design-pilot-and-rollout.md</fmw:used-in>

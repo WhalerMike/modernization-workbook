@@ -4,7 +4,8 @@
 <desc id="figure-desc">A flow from left to right. With gate G3 cleared, Phase 4, Legacy retirement, in orange: AD FS out of the sign-in path; AD CS issuance stopped for users and devices; forwarders, GPO links, OU groups and DHCP; non-essential trusts, SPNs and legacy servers. Gate G4, Legacy Quiet, decided by the steward, leads to Phase 5, AD DS retirement, in red: a freeze, a final assessment and an evidence packet; the records officer consulted and logs retained; domain controllers demoted or islanded; hosts sanitized and decommissioned. Gate G5, AD Retired, decided by the sponsor and CIO, leads to Phase 6, Steady state, in green: daily drift and weekly reassessment, monthly compliance and quarterly access review, annual architecture review, and ownership held by operations. Below, a gray panel lists what stays until Active Directory retires: the domain&#x27;s own DNS zones, domain controller and LDAPS certificates on AD CS, default domain account policies, and any Kerberos island with an end date. A dashed arrow from it to Phase 5 is labeled retires with the domain.</desc>
 <metadata id="figure-record">
   <fmw:id>b00-orientation/ch10-retirement-to-steady-state</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b00-orientation/10-retirement-steady-state-and-success.md</fmw:used-in>

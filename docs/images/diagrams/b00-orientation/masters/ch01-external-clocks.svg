@@ -4,7 +4,8 @@
 <desc id="figure-desc">Two timelines side by side. Federal policy dates, in orange: end of fiscal year 2024, M-22-09 actions, still in force; June 20, 2025, BOD 25-01 mandatory Microsoft 365 policies; November 18, 2026, the M-26-14 logging plan, by the program&#x27;s count; January 1, 2027, FedRAMP Consolidated Rules mandatory; February 5, 2027, BOD 26-02 listed edge devices out; June 11, 2027, last day for new FedRAMP Rev5 applications. Vendor end of support, in red: October 14, 2025, Windows 10 and Exchange 2016 and 2019; July 14, 2026, SQL Server 2016 and SharePoint 2016 and 2019; October 13, 2026, Windows Server 2012 and 2012 R2 Extended Security Updates; January 12, 2027, Windows Server 2016; October 12, 2027, SQL Server 2017; January 9, 2029, Windows Server 2019 and MIM 2016. Both lead to one purple panel: one estate, one governed program.</desc>
 <metadata id="figure-record">
   <fmw:id>b00-orientation/ch01-external-clocks</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b00-orientation/01-why-modernize-now.md</fmw:used-in>

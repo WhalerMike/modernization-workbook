@@ -4,7 +4,8 @@
 <desc id="figure-desc">Seven numbered project cards in order, joined by arrows, and an eighth below them. 1, Identity Lifecycle and Provisioning: joiner, mover, leaver from the authoritative source; Books 02, 03 and 04. 2, Endpoint and Device Modernization: governed devices, GPO sunset and an NTLM audit; Book 05. 3, Network and Access Modernization: the naming plane and identity-driven access; Books 04, 08 and 09. 4, Continuous Monitoring and Evidence: one evidence contract, drift as an operation; Books 11 and 13. 5, Privileged Access and Admin Identity: just-in-time elevation and governed break-glass; Book 04; its Tier 0 work starts early, with project 1. 6, Data Platform Identity: tokens and managed identity, with NTLM out after audit; Book 06. 7, Supply Chain and SBOM: inventory, risk-based remediation and a certification gate; Book 14. 8, Content Delivery Modernization, in orange, runs alongside projects 2 and 3; Books 05 and 09.</desc>
 <metadata id="figure-record">
   <fmw:id>b00-orientation/ch06-project-portfolio</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b00-orientation/06-the-project-portfolio.md</fmw:used-in>

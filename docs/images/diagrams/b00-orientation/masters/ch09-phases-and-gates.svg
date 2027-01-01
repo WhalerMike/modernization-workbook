@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three phases from left to right, each closed by a gate below it. From gate G0, with a committed assessment and no open priority-one findings, an arrow leads to Phase 1, Foundation: eight plans generated and approved; designs approved from the plans; groups, administrative units, the Conditional Access baseline and the HR feed. Gate G1, Foundation Complete: drift-clean, baseline enforced and High findings closed, decided by the steward. That leads up to Phase 2, Pilot division: the whole pattern on one division, measured. Gate G2, Pilot Clean: a zero-drift hold, cut dates set and criteria met, signed by the steward and the sponsor. That leads up to Phase 3, General rollout: waves by attribute value, two or three divisions at a time. Gate G3, Rollout Complete, in green: every division through its exit gate, decided by the sponsor with the steering committee.</desc>
 <metadata id="figure-record">
   <fmw:id>b00-orientation/ch09-phases-and-gates</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b00-orientation/09-design-pilot-and-rollout.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Two columns joined by arrows. Assess, a read-only inventory of dependencies, leads to Phase 0, Pre-flight, and gate G0 Ready to Plan. Define the target, covering attributes, units and control-plane boundaries, leads to Phase 1, Foundation, and gate G1 Foundation Complete. Plan waves, with entry, exit and rollback criteria, and Execute under control, from the source with least privilege and evidence, both lead to Phases 2 to 5, pilot, rollout, legacy and AD DS retirement, through gates G2 to G5, once for each wave. Validate and sustain, continuous drift detection, leads to Phase 6, Steady state, a standing cadence with no gate. A dashed green line runs from Validate and sustain back to Assess for the next wave.</desc>
 <metadata id="figure-record">
   <fmw:id>b00-orientation/ch03-approach-and-gates</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b00-orientation/03-the-charter.md</fmw:used-in>

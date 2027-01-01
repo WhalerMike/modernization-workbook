@@ -4,7 +4,8 @@
 <desc id="figure-desc">Four panels, left to right, joined by arrows. The problem, in red: governance hidden in the directory, with structure implicit in the tree, facts copied across stores, drift found late and evidence hard to produce. Six objectives, in blue: one authoritative origin, explicit governance, drift as a finding, controlled waves, no rip-and-replace, and continuous evidence. The approach, in purple, five steps per wave: assess, define the target, plan waves, execute under control, validate and sustain. Success criteria, in green: six, each with a measure, checked at gates G0, G1 and G2, with thresholds set by the agency.</desc>
 <metadata id="figure-record">
   <fmw:id>b00-orientation/ch03-charter-on-a-page</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b00-orientation/03-the-charter.md</fmw:used-in>

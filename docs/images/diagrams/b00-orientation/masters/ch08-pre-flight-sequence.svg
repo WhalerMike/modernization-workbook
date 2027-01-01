@@ -4,7 +4,8 @@
 <desc id="figure-desc">Six panels from top to bottom, joined by arrows. First, the platform host, milestones M-001 to M-007: Windows Server 2025 with a Git repository behind IIS, directory and Entra ID sign-in, hooks, branch protection and Azure Arc. Step 1, the read-only assessment at Tier A, M-008: default read rights, with access requested for the gaps. Step 2, the delegated assessment at Tier B, M-009: DNS server settings, the CA database, deleted objects and hidden GPOs, so that all twelve domains are covered. Step 3, the security assessment, M-010: certificate escalation, privileged access and imported posture, with findings rated Critical, High, Medium or Low. Then a green gate, G0 Ready to Plan, which the steward decides. Last, Phase 1, steps 4 and 5, M-011 and M-012: eight plans generated and approved, schema-valid and with status APPROVED. A dashed line from the assessments and the plans back to the platform host shows that every artifact is committed there.</desc>
 <metadata id="figure-record">
   <fmw:id>b00-orientation/ch08-pre-flight-sequence</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b00-orientation/08-pre-flight-and-assessment.md</fmw:used-in>

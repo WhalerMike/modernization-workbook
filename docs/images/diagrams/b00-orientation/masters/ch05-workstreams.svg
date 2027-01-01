@@ -4,7 +4,8 @@
 <desc id="figure-desc">A flow from top to bottom. Phase 0, Assessment, the committed read-only inventory, leads to Identity and to Services. Identity, with its attribute model, dynamic groups and HR feed, leads to Policy, which is Intune and Conditional Access scoped by attributes, and to Compute, which is devices and Arc-connected servers. Policy leads to Access: certificate-based authentication, PIM and ZTNA. A dashed arrow also runs straight from Identity to Access. Services, which is DNS, DHCP and IPAM, runs in parallel and connects to Compute with a dashed arrow labeled bridges. An orange note, PKI waits for identity, has a dashed arrow into Access.</desc>
 <metadata id="figure-record">
   <fmw:id>b00-orientation/ch05-workstreams</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b00-orientation/05-the-program-plan.md</fmw:used-in>

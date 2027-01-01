@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three rows. Decide: the executive sponsor and CIO, for scope, funding and retirement, with gates G3 and G5 and a co-signature on G2; the authorizing official, the only one who accepts risk; and the CISO, for control requirements and evidence. They send scope, risk decisions and requirements to the steward and program office in the center, which orchestrates the plan, repository and sequencing, clears gates G0, G1 and G4, and co-signs G2. On the left, the steering committee reviews the drift trend, decides gate G3 with the sponsor, and exchanges reports with the steward. On the right, the project manager supports the steward with the schedule, risk register and reports. Do the work: the steward sends authorized plans to the workstream leads, for identity, policy, services, compute and access, and to the leads of the chartered projects, and consults application owners, HR, records and the help desk, who decide for their own domains.</desc>
 <metadata id="figure-record">
   <fmw:id>b00-orientation/ch07-governance-structure</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b00-orientation/07-who-runs-the-program.md</fmw:used-in>

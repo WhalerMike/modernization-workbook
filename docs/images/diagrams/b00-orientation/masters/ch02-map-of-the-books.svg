@@ -4,7 +4,8 @@
 <desc id="figure-desc">Twenty topic books in five rows. Orientation and arc: B00 Orientation and Program, B01 Transformation Arc. Identity and access: B02 Identity and Directory, B03 HR-Driven Identity, B04 Access and Privilege, B17 AI Identity Governance. The estate: B05 Devices and Endpoints, B06 Data Platform, B07 PKI and Certificates, B08 DNS, DHCP and IPAM, B09 Network and Transport. Boundary and assurance: B10 Cloud Boundary, B11 Zero Trust and Assessment, B14 Compliance and Authorization, and B20 Information Protection, a draft, shown in orange. Running it: B12 Security Operations, B13 Governance, Drift and Evidence, B15 Day-2 Operations, B16 Training and Education, B18 Application Modernization.</desc>
 <metadata id="figure-record">
   <fmw:id>b00-orientation/ch02-map-of-the-books</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b00-orientation/02-how-to-use-this-workbook.md</fmw:used-in>

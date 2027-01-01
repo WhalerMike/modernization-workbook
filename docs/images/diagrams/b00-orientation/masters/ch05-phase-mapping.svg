@@ -4,7 +4,8 @@
 <desc id="figure-desc">Seven stacked bars joined by arrows through six gates, each bar tagged with its phase in the master plan. Phase 0, Pre-flight: platform host, assessment and repository; master plan phases 0 and 1. Gate G0, Ready to Plan. Phase 1, Foundation: designs approved, identity and baseline built; master plan phase 2. Gate G1, Foundation Complete. Phase 2, Pilot division: the whole pattern on one representative scope; master plan phase 3. Gate G2, Pilot Clean. Phase 3, General rollout, wave by wave to every division; master plan phase 4. Gate G3, Rollout Complete. Phase 4, Legacy retirement: GPOs, AD FS, AD CS issuance, forwarders and trusts; master plan phase 5. Gate G4, Legacy Quiet. Phase 5, AD DS retirement, or a documented Kerberos island with an end date; not in the master plan. Gate G5, AD Retired. Phase 6, Steady state: assess, plan and check drift on a cadence; master plan phase 6.</desc>
 <metadata id="figure-record">
   <fmw:id>b00-orientation/ch05-phase-mapping</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b00-orientation/05-the-program-plan.md</fmw:used-in>

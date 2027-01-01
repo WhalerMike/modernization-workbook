@@ -4,7 +4,8 @@
 <desc id="figure-desc">Five bands of cards, each principle with its number and the books that carry it. Foundation: 1, single source of truth, Books 03 and 09; 2, change control and provenance, Book 01; 11, drift detection, Books 03, 02 and 01. Directory and structure: 3, attribute-driven structure, Books 02 and 01; 4, the hidden surface, Book 02; 5, eight core concepts, Book 02. Devices and policy: 6, hybrid join without governance, Book 05; 7, device and server modernization, Books 05 and 06; 9, Conditional Access, Book 04; 10, GPO sunset, Book 05. Identity and data: 8, HR-driven lifecycle, Book 03; 12, SQL Server identity, Book 06. Program: 13, education, training and test plans, Book 16; 14, Zero Trust governance, Book 11; 15, the modernization journey, Books 01 and 09.</desc>
 <metadata id="figure-record">
   <fmw:id>b00-orientation/ch04-principles-map</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b00-orientation/04-the-principles.md</fmw:used-in>
