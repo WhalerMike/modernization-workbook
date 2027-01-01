@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="930" viewBox="0 0 1536 930" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Which records support which controls</title>
+<desc id="figure-desc">Three boxes on the left feed three green boxes on the right. A gray box, configuration: policy and settings files for Conditional Access, PIM role settings, packages and review definitions, feeds AC-3, AC-6 and IA-2, policies enforced as approved, and by a dashed line AC-2, AC-5 and AC-6(7). A purple box, operation: request and approval audit, review history and applied results, Lifecycle Workflows runs, feeds AC-2, AC-5 and AC-6(7), accounts approved, reviewed and removed. A purple box, monitoring: monitor results and drifts, pull requests and pipeline runs, feeds CA-7, ongoing monitoring and response, and by a dashed line AC-3, AC-6 and IA-2.</desc>
+<metadata id="figure-record">
+  <fmw:id>b04-access/ch10-control-evidence-map</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b04-access/10-access-as-code-and-evidence.md</fmw:used-in>
+  <fmw:source>docs/books/b04-access/10-access-as-code-and-evidence.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b04-access/svg/ch10-control-evidence-map.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="cl-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#647ba2"/><stop offset="1" stop-color="#4c648c"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="930" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Which Records Support Which Controls</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Solid lines are the main support. Dashed lines add to it.</text>
+</g>
+<g id="records-of-use-36" data-name="records-of-use-36">
+<rect x="35" y="136" width="602" height="239" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="600" height="237.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="600" height="236" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(56 156) scale(1.54)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-purple)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="148" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Operation</text>
+<text x="148" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#5a1fcf">Records of use</text>
+<circle cx="155.62" cy="226.07" r="3.83" fill="#6a35e0"/>
+<text x="171.38" y="233.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Request and approval audit</text>
+<circle cx="155.62" cy="261.62" r="3.83" fill="#6a35e0"/>
+<text x="171.38" y="269.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Review history and applied results</text>
+<circle cx="155.62" cy="297.18" r="3.83" fill="#6a35e0"/>
+<text x="171.38" y="304.6" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Lifecycle Workflows runs</text>
+</g>
+<g id="policy-and-settings-files-36" data-name="policy-and-settings-files-36">
+<rect x="35" y="398" width="602" height="239" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="397.5" width="600" height="237.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="396" width="600" height="236" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-doc-check-1" data-fmw-original="fmw:color:doc-check" transform="translate(56 418) scale(1.54)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-slate)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-slate)"/><path d="M15.5 18.5H27M15.5 25H24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 34L24.6 38.4L33 29" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="148" y="430" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Configuration</text>
+<text x="148" y="460" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">Policy and settings files</text>
+<circle cx="155.62" cy="488.07" r="3.83" fill="#5b6f8c"/>
+<text x="171.38" y="495.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Conditional Access</text>
+<circle cx="155.62" cy="523.62" r="3.83" fill="#5b6f8c"/>
+<text x="171.38" y="531.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">PIM role settings</text>
+<circle cx="155.62" cy="559.17" r="3.83" fill="#5b6f8c"/>
+<text x="171.38" y="566.6" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Packages and review definitions</text>
+</g>
+<g id="drift-and-change-records-36" data-name="drift-and-change-records-36">
+<rect x="35" y="660" width="602" height="239" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="659.5" width="600" height="237.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="658" width="600" height="236" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-radar-20-filled-1" data-fmw-icon="fluent/radar_20_filled.svg" data-fmw-icon-sha256="d4e02bf5a2057e74bacaa2faafafad8e7d4d7ffe6e5ca38add8e88f6e50d34a9" transform="translate(49.22 673.22) scale(4.37784)" fill="url(#ci-purple)"><path d="m14.28 3.24-1.09 1.1a6.5 6.5 0 1 0 1.4 10.26.75.75 0 0 1 1.07 1.06 8 8 0 1 1-1.38-12.42m-3.3 3.3 1.17-1.17a5.1 5.1 0 1 0 1.46 8.24.75.75 0 1 0-1.06-1.06 3.6 3.6 0 1 1-1.56-6.01m4.8-2.32c.3.3.3.77 0 1.06l-4.33 4.33a1.5 1.5 0 1 1-1.06-1.06l4.33-4.33c.3-.3.77-.3 1.06 0m1.47 9.03a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0M16.5 7.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5m1.5 3.75a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0m-.75-1.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5M15 11.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0m-.75-1.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5"/></g>
+<text x="148" y="692" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Monitoring</text>
+<text x="148" y="722" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#5a1fcf">Drift and change records</text>
+<circle cx="155.62" cy="750.08" r="3.83" fill="#6a35e0"/>
+<text x="171.38" y="757.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Monitor results and drifts</text>
+<circle cx="155.62" cy="785.62" r="3.83" fill="#6a35e0"/>
+<text x="171.38" y="793.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Pull requests and pipeline runs</text>
+</g>
+<g id="ac-2-ac-5-ac-6-7" data-name="ac-2-ac-5-ac-6-7">
+<rect x="939" y="164" width="562" height="183" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="940" y="163.5" width="560" height="181.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="940" y="162" width="560" height="180" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(960 206) scale(1.92)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-green)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1072" y="225.51" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#076540">AC-2, AC-5, AC-6(7)</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="1072" y="263.29" font-weight="400" fill="#1f2a44">Accounts approved, reviewed,</tspan><tspan x="1072" y="294.78" font-weight="400" fill="#1f2a44">removed</tspan></text>
+</g>
+<g id="ac-3-ac-6-ia-2" data-name="ac-3-ac-6-ia-2">
+<rect x="939" y="426" width="562" height="183" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="940" y="425.5" width="560" height="181.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="940" y="424" width="560" height="180" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-shield-check-2" data-fmw-original="fmw:color:shield-check" transform="translate(960 468) scale(1.92)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-green)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1072" y="503.25" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#076540">AC-3, AC-6, IA-2</text>
+<text x="1072" y="541.03" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Policies enforced as approved</text>
+</g>
+<g id="ca-7" data-name="ca-7">
+<rect x="939" y="688" width="562" height="183" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="940" y="687.5" width="560" height="181.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="940" y="686" width="560" height="180" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-shield-check-3" data-fmw-original="fmw:color:shield-check" transform="translate(960 730) scale(1.92)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-green)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1072" y="765.25" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#076540">CA-7</text>
+<text x="1072" y="803.03" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Ongoing monitoring and response</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M640 252L919.1 252" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M916.5 239L936 252L916.5 265Z" fill="#0a7a4b"/>
+<path d="M640 514L919.1 514" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M916.5 501L936 514L916.5 527Z" fill="#0a7a4b"/>
+<path d="M640 776L919.1 776" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M916.5 763L936 776L916.5 789Z" fill="#0a7a4b"/>
+<path d="M640 470L800 470L800 300L921.7 300" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round" stroke-dasharray="10 7"/>
+<path d="M919.5 289L936 300L919.5 311Z" fill="#5b6f8c"/>
+<path d="M640 732L800 732L800 562L921.7 562" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round" stroke-dasharray="10 7"/>
+<path d="M919.5 551L936 562L919.5 573Z" fill="#5b6f8c"/>
+</g>
+</svg>

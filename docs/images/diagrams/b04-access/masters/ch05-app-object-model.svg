@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="906" viewBox="0 0 1536 906" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Application object and service principal</title>
+<desc id="figure-desc">A left-to-right diagram. On the left, a purple governance card lists a registry owner and two technical people on the Entra Owners list, an app management policy on credentials, and audit-log consent and credential events; arrows go from it to two blue cards. The first blue card, labeled App registrations, is the application object: one per application in its home tenant, holding credentials, redirect URIs, app roles and requested API permissions. An arrow labeled template for leads to the second blue card, labeled Enterprise applications: the service principal, one per tenant that uses the app, holding consent grants, app role assignments, user and group assignment, and acting as the Conditional Access target. A dashed arrow labeled multitenant only leads from the application object to a gray card for service principals created in other tenants when an admin or user consents. A green card for a managed identity, a service principal with no application object whose credential Azure manages, has a dashed arrow labeled is a kind of pointing to the service principal card.</desc>
+<metadata id="figure-record">
+  <fmw:id>b04-access/ch05-app-object-model</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b04-access/05-applications-and-workload-identities.md</fmw:used-in>
+  <fmw:source>docs/books/b04-access/05-applications-and-workload-identities.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b04-access/svg/ch05-app-object-model.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="cl-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#2c86f5"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="cl-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#647ba2"/><stop offset="1" stop-color="#4c648c"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="906" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Application Object and Service Principal</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">One template, and one identity in each tenant that uses it.</text>
+</g>
+<g id="governance" data-name="governance">
+<rect x="35" y="292" width="392" height="443" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="291.5" width="390" height="441.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="290" width="390" height="440" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M36 356V300a10 10 0 0 1 10-10H416a10 10 0 0 1 10 10V356Z" fill="url(#hP)"/>
+<text x="231" y="332.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#fff" text-anchor="middle">Governance</text>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(189 374) scale(1.75)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-purple)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="231" y="487.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="600" fill="#5a1fcf" text-anchor="middle">Owners, policy and evidence</text>
+<circle cx="63.38" cy="516.92" r="3.66" fill="#6a35e0"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="78.42" y="524.02" font-weight="400" fill="#1f2a44">Registry owner; Entra Owners:</tspan><tspan x="78.42" y="551.97" font-weight="400" fill="#1f2a44">two technical people</tspan></text>
+<circle cx="63.38" cy="582.71" r="3.66" fill="#6a35e0"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="78.42" y="589.81" font-weight="400" fill="#1f2a44">App management policy on</tspan><tspan x="78.42" y="617.76" font-weight="400" fill="#1f2a44">credentials</tspan></text>
+<circle cx="63.38" cy="648.5" r="3.66" fill="#6a35e0"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="78.42" y="655.6" font-weight="400" fill="#1f2a44">Audit log: consent and credential</tspan><tspan x="78.42" y="683.55" font-weight="400" fill="#1f2a44">events</tspan></text>
+</g>
+<g id="managed-identity-560" data-name="managed-identity-560">
+<rect x="559" y="212" width="412" height="229" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="560" y="211.5" width="410" height="227.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="560" y="210" width="410" height="226" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(574.32 226.32) scale(2.29245)" fill="url(#ci-green)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="660" y="244" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Azure resource</text>
+<text x="660" y="274" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#076540">Managed identity</text>
+<circle cx="589.38" cy="316.4" r="3.66" fill="#0a7a4b"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="604.42" y="323.5" font-weight="400" fill="#1f2a44">Service principal with no</tspan><tspan x="604.42" y="351.02" font-weight="400" fill="#1f2a44">application object</tspan></text>
+<circle cx="589.38" cy="377.89" r="3.66" fill="#0a7a4b"/>
+<text x="604.42" y="384.99" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Azure manages the credential</text>
+</g>
+<g id="application-object-560" data-name="application-object-560">
+<rect x="559" y="612" width="412" height="265" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="560" y="611.5" width="410" height="263.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="560" y="610" width="410" height="262" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-window-1" data-fmw-original="fmw:color:window" transform="translate(580 632) scale(1.29)"><rect x="3" y="5" width="42" height="38" rx="5" fill="url(#ci-blue)"/><rect x="7.5" y="15" width="33" height="23.5" rx="1.5" fill="#fff"/><circle cx="9.5" cy="10" r="1.7" fill="#fff"/><circle cx="15" cy="10" r="1.7" fill="#fff"/><circle cx="20.5" cy="10" r="1.7" fill="#fff"/></g>
+<text x="660" y="644" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">App registrations</text>
+<text x="660" y="674" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b3fb8">Application object</text>
+<circle cx="589.38" cy="716.4" r="3.66" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="604.42" y="723.5" font-weight="400" fill="#1f2a44">One per application, in its home</tspan><tspan x="604.42" y="751.02" font-weight="400" fill="#1f2a44">tenant</tspan></text>
+<circle cx="589.38" cy="777.89" r="3.66" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="604.42" y="784.99" font-weight="400" fill="#1f2a44">Credentials, redirect URIs, app</tspan><tspan x="604.42" y="812.51" font-weight="400" fill="#1f2a44">roles</tspan></text>
+<circle cx="589.38" cy="839.38" r="3.66" fill="#1158dc"/>
+<text x="604.42" y="846.48" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Requested API permissions</text>
+</g>
+<g id="service-principal-1110" data-name="service-principal-1110">
+<rect x="1109" y="212" width="392" height="303" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1110" y="211.5" width="390" height="301.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1110" y="210" width="390" height="300" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="3.4"/>
+<g id="icon-apps-1" data-fmw-original="fmw:color:apps" transform="translate(1130 232) scale(1.29)"><rect x="4" y="4" width="18.5" height="18.5" rx="3" fill="url(#ci-blue)"/><rect x="25.5" y="4" width="18.5" height="18.5" rx="3" fill="url(#cl-blue)"/><rect x="4" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#cl-blue)"/><rect x="25.5" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#ci-blue)"/></g>
+<text x="1210" y="244" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Enterprise applications</text>
+<text x="1210" y="274" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b3fb8">Service principal</text>
+<circle cx="1139.38" cy="316.4" r="3.66" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="1154.42" y="323.5" font-weight="400" fill="#1f2a44">One per tenant that uses the</tspan><tspan x="1154.42" y="351.02" font-weight="400" fill="#1f2a44">app</tspan></text>
+<circle cx="1139.38" cy="377.89" r="3.66" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="1154.42" y="384.99" font-weight="400" fill="#1f2a44">Consent grants and app role</tspan><tspan x="1154.42" y="412.51" font-weight="400" fill="#1f2a44">assignments</tspan></text>
+<circle cx="1139.38" cy="439.38" r="3.66" fill="#1158dc"/>
+<text x="1154.42" y="446.48" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">User and group assignment</text>
+<circle cx="1139.38" cy="473.36" r="3.66" fill="#1158dc"/>
+<text x="1154.42" y="480.45" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Conditional Access target</text>
+</g>
+<g id="service-principal-per-consenting-tenant-1110" data-name="service-principal-per-consenting-tenant-1110">
+<rect x="1109" y="642" width="392" height="229" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1110" y="641.5" width="390" height="227.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1110" y="640" width="390" height="226" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-office-1" data-fmw-original="fmw:color:office" transform="translate(1130 662) scale(1.29)"><rect x="4" y="16" width="17" height="28" rx="1.5" fill="url(#cl-slate)"/><rect x="22.5" y="3" width="21" height="41" rx="1.5" fill="url(#ci-slate)"/><path d="M8.5 23H16.5M8.5 29.5H16.5M8.5 36H16.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="27" y="8.5" width="4" height="4" rx="0.5" fill="#fff"/><rect x="35" y="8.5" width="4" height="4" rx="0.5" fill="#fff"/><rect x="27" y="16" width="4" height="4" rx="0.5" fill="#fff"/><rect x="35" y="16" width="4" height="4" rx="0.5" fill="#fff"/><rect x="27" y="23.5" width="4" height="4" rx="0.5" fill="#fff"/><rect x="35" y="23.5" width="4" height="4" rx="0.5" fill="#fff"/><rect x="27" y="31" width="4" height="4" rx="0.5" fill="#fff"/><rect x="35" y="31" width="4" height="4" rx="0.5" fill="#fff"/><rect x="1.5" y="43" width="45" height="2.6" rx="1" fill="url(#ci-slate)"/></g>
+<text x="1210" y="674" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Other tenants</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="1210" y="704" font-weight="700" fill="#33475f">Service principal per</tspan><tspan x="1210" y="731.14" font-weight="700" fill="#33475f">consenting tenant</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="1132" y="765.14" font-weight="400" fill="#1f2a44">Created when an admin or user</tspan><tspan x="1132" y="792.44" font-weight="400" fill="#1f2a44">consents to a multitenant app</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M231 286L231 160L1305 160L1305 190.4" stroke="#6a35e0" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1293 188.0L1305 206L1317 188.0Z" fill="#6a35e0"/>
+<path d="M430 690L540.4 690" stroke="#6a35e0" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M538.0 678L556 690L538.0 702Z" fill="#6a35e0"/>
+<path d="M974 300L1090.4 300" stroke="#0a7a4b" stroke-width="6" fill="none" stroke-linejoin="round" stroke-dasharray="10 7"/>
+<path d="M1088.0 288L1106 300L1088.0 312Z" fill="#0a7a4b"/>
+<text x="1040" y="284" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="700" fill="#076540" text-anchor="middle">is a kind of</text>
+<path d="M974 660L1040 660L1040 440L1090.4 440" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1088.0 428L1106 440L1088.0 452Z" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" text-anchor="end"><tspan x="1028" y="560" font-weight="700" fill="#0b3fb8">template</tspan><tspan x="1028" y="583" font-weight="700" fill="#0b3fb8">for</tspan></text>
+<path d="M974 800L1090.4 800" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round" stroke-dasharray="10 7"/>
+<path d="M1088.0 788L1106 800L1088.0 812Z" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" text-anchor="middle"><tspan x="1040" y="760" font-weight="700" fill="#33475f">multitenant</tspan><tspan x="1040" y="781.85" font-weight="700" fill="#33475f">only</tspan></text>
+</g>
+</svg>

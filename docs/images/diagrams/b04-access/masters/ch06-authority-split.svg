@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1116" viewBox="0 0 1536 1116" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Who decides an access request</title>
+<desc id="figure-desc">A top-to-bottom flow. A gray intake card, one front door, turns a catalog item or redirected email into a ticket. It leads to an orange triage card that classifies by required authority, A0 to A3 or out of scope, with mail from Microsoft forced to A3. Triage branches three ways: a blue card for A0 and A1, the ITSM pipeline, where the requester&#x27;s manager or the service desk supervisor approves; a purple card for A2 and A3, the IGA pipeline, where the application owner approves A2 and A3 follows the task&#x27;s own chain; and a red card for out of scope, escalate, covering Conditional Access, directory roles and service principals. The ITSM and IGA cards each have a green arrow labeled approved into a green execute card: automation first, help desk for gaps, PIM activation before any change, no approval authority. That leads to a purple evidence card: closed ticket plus audit log, with approver, executor, object IDs and the audit reference.</desc>
+<metadata id="figure-record">
+  <fmw:id>b04-access/ch06-authority-split</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b04-access/06-who-decides-access.md</fmw:used-in>
+  <fmw:source>docs/books/b04-access/06-who-decides-access.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b04-access/svg/ch06-authority-split.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="1116" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Who Decides an Access Request</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">One front door, then the authority each request needs.</text>
+</g>
+<g id="one-front-door-418" data-name="one-front-door-418">
+<rect x="417" y="132" width="702" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="418" y="131.5" width="700" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="418" y="130" width="700" height="118" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-mail-48-filled-1" data-fmw-icon="fluent/mail_48_filled.svg" data-fmw-icon-sha256="2f903b425345300e8b2a7f2b2aad8ab093e3f059699892e31e5498d2bece44b8" transform="translate(432.32 146.32) scale(1.52830)" fill="url(#ci-slate)"><path d="M4.02 13.75A6.25 6.25 0 0 1 10.25 8h27.5a6.25 6.25 0 0 1 6.24 5.83L24 24.35zM4 16.57v17.18C4 37.2 6.8 40 10.25 40h27.5C41.2 40 44 37.2 44 33.75v-17.1L24.58 26.87c-.36.2-.8.2-1.17 0z"/></g>
+<text x="518" y="164" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Intake</text>
+<text x="518" y="194" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">One front door</text>
+<text x="518" y="228" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Catalog item or redirected email becomes a ticket</text>
+</g>
+<g id="classify-by-required-authority-368" data-name="classify-by-required-authority-368">
+<rect x="367" y="298" width="802" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="368" y="297.5" width="800" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="368" y="296" width="800" height="128" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-filter-32-filled-1" data-fmw-icon="fluent/filter_32_filled.svg" data-fmw-icon-sha256="a7d1ff6570cad8574a046441709c9e120e3218a26c02e1e58713af321e63ef3e" transform="translate(382.32 312.32) scale(2.29245)" fill="url(#ci-orange)"><path d="M3 9.25C3 8.56 3.56 8 4.25 8h23.5a1.25 1.25 0 1 1 0 2.5H4.25C3.56 10.5 3 9.94 3 9.25m4 7c0-.69.56-1.25 1.25-1.25h15.5a1.25 1.25 0 1 1 0 2.5H8.25c-.69 0-1.25-.56-1.25-1.25M12.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="468" y="330" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Triage</text>
+<text x="468" y="360" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">Classify by required authority</text>
+<text x="468" y="394" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">A0 to A3, or out of scope. Mail from Microsoft is forced to A3</text>
+</g>
+<g id="itsm-pipeline-36" data-name="itsm-pipeline-36">
+<rect x="35" y="508" width="446" height="189" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="507.5" width="444" height="187.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="506" width="444" height="186" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-headset-48-filled-1" data-fmw-icon="fluent/headset_48_filled.svg" data-fmw-icon-sha256="5b9768263ed35b01eece8266e5e5d57bd9476d22f52932c2401018fb2ce1b8f3" transform="translate(49.95 521.95) scale(1.62690)" fill="url(#ci-blue)"><path d="M12.5 18a11.5 11.5 0 1 1 23 0v2h-5.25C29.01 20 28 21 28 22.25v7.5c0 1.24 1 2.25 2.25 2.25h3.5C36.1 32 38 30.1 38 27.75V18a14 14 0 1 0-28 0v14c0 4.56 3.7 8.25 8.25 8.25h.9a5 5 0 1 0 0-2.5h-.9A5.75 5.75 0 0 1 12.5 32v-.38q.8.38 1.75.38h3.5c1.24 0 2.25-1 2.25-2.25v-7.5c0-1.24-1-2.25-2.25-2.25H12.5z"/></g>
+<text x="140" y="540" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">A0 and A1</text>
+<text x="140" y="570" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">ITSM pipeline</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="140" y="604.5" font-weight="400" fill="#1f2a44">Requester&#x27;s manager or service</tspan><tspan x="140" y="632.45" font-weight="400" fill="#1f2a44">desk supervisor approves</tspan></text>
+</g>
+<g id="iga-pipeline-546" data-name="iga-pipeline-546">
+<rect x="545" y="508" width="446" height="189" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="546" y="507.5" width="444" height="187.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="546" y="506" width="444" height="186" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(566 528) scale(1.38)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-purple)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="650" y="540" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">A2 and A3</text>
+<text x="650" y="570" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">IGA pipeline</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="650" y="604.5" font-weight="400" fill="#1f2a44">Application owner approves A2;</tspan><tspan x="650" y="632.45" font-weight="400" fill="#1f2a44">A3 follows the task&#x27;s own chain</tspan></text>
+</g>
+<g id="escalate-1056" data-name="escalate-1056">
+<rect x="1055" y="508" width="446" height="189" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1056" y="507.5" width="444" height="187.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1056" y="506" width="444" height="186" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-shield-error-48-filled-1" data-fmw-icon="fluent/shield_error_48_filled.svg" data-fmw-icon-sha256="972d3ccb2ced99ed91f0c270497ded9a63b122ddbcb94b1fd5d6439242951a67" transform="translate(1069.95 521.95) scale(1.62690)" fill="url(#ci-red)"><path d="M23.35 4.18c.4-.25.9-.24 1.3 0C33.4 9.53 40.82 10.5 40.9 10.5c.63.08 1.1.61 1.1 1.24V24c0 6.03-3.08 11.4-8.9 15.54a33 33 0 0 1-8.74 4.41q-.18.05-.36.05a2 2 0 0 1-.36-.05 33 33 0 0 1-8.74-4.42C9.08 35.4 6 30.03 6 24V11.74c0-.63.47-1.16 1.1-1.24.09 0 7.5-.97 16.25-6.32M24 31.25a1.75 1.75 0 1 0 0 3.5 1.75 1.75 0 0 0 0-3.5M24 13c-.69 0-1.25.56-1.25 1.25v12.5a1.25 1.25 0 0 0 2.5 0v-12.5c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="1160" y="540" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">Out of scope</text>
+<text x="1160" y="570" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Escalate</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="1160" y="604.5" font-weight="400" fill="#1f2a44">Conditional Access, directory</tspan><tspan x="1160" y="632.45" font-weight="400" fill="#1f2a44">roles, service principals</tspan></text>
+</g>
+<g id="automation-first-help-desk-for-gaps-160" data-name="automation-first-help-desk-for-gaps-160">
+<rect x="159" y="782" width="722" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="160" y="781.5" width="720" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="160" y="780" width="720" height="140" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(180 802) scale(1.5)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-green)" fill-rule="evenodd"/></g>
+<text x="270" y="814" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Execute</text>
+<text x="270" y="844" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Automation first, help desk for gaps</text>
+<text x="270" y="878.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">PIM activation before any change. No approval authority</text>
+</g>
+<g id="closed-ticket-plus-audit-log-160" data-name="closed-ticket-plus-audit-log-160">
+<rect x="159" y="970" width="722" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="160" y="969.5" width="720" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="160" y="968" width="720" height="118" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-ribbon-1" data-fmw-original="fmw:color:ribbon" transform="translate(180 990) scale(1.29)"><path d="M14 25L9 45L17.5 41L24 46L30.5 41L39 45L34 25Z" fill="#4a14c6"/><circle cx="24" cy="17.5" r="15" fill="url(#ci-purple)"/><path d="M24 8.5L26.8 14.2L33 15.1L28.5 19.5L29.6 25.7L24 22.8L18.4 25.7L19.5 19.5L15 15.1L21.2 14.2Z" fill="#fff"/></g>
+<text x="260" y="1002" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Evidence</text>
+<text x="260" y="1032" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#5a1fcf">Closed ticket plus audit log</text>
+<text x="260" y="1066" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Approver, executor, object IDs, audit reference</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M768 252L768 276.4" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M756 274.0L768 292L780 274.0Z" fill="#5b6f8c"/>
+<path d="M768 428V464M258 464H1278" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M258 464V488" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M247 485.5L258 502L269 485.5Z" fill="#d96a10"/>
+<path d="M768 464V488" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M757 485.5L768 502L779 485.5Z" fill="#d96a10"/>
+<path d="M1278 464V488" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1267 485.5L1278 502L1289 485.5Z" fill="#d96a10"/>
+<path d="M258 696L258 759.1" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M245 756.5L258 776L271 756.5Z" fill="#0a7a4b"/>
+<rect x="269" y="722.58" width="117.44" height="30.45" rx="5" fill="#fff"/>
+<text x="278" y="744" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="700" fill="#076540">approved</text>
+<path d="M768 696L768 759.1" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M755 756.5L768 776L781 756.5Z" fill="#0a7a4b"/>
+<rect x="779" y="722.58" width="117.44" height="30.45" rx="5" fill="#fff"/>
+<text x="788" y="744" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="700" fill="#076540">approved</text>
+<path d="M520 924L520 948.4" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M508 946.0L520 964L532 946.0Z" fill="#6a35e0"/>
+</g>
+</svg>

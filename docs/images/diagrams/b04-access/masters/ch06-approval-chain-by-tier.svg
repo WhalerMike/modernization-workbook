@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1020" viewBox="0 0 1536 1020" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Who approves an admin consent request</title>
+<desc id="figure-desc">A top-to-bottom flow. A gray request card, application owner submits, lists scopes by exact name, justification per scope, and a least-privilege analysis. It leads to an orange security review card, governance analyst checks, asking whether delegated permissions can be used and whether a narrower scope is available. The review branches to three cards in a row: green R3, application owner approves with the governance officer informed; orange R2, owner confirms and governance officer approves; red R1, governance officer approves with the CISO notified. A separate red escalation card, application permission or critical scope, treated as R1, with critical scopes needing the governance officer and the CISO, has a dashed arrow labeled forces into the R1 card. All three tier cards lead to a blue grant card: a role holder grants in Entra ID, with Microsoft Graph application permissions granted by a Privileged Role Administrator, logged, and the registry updated.</desc>
+<metadata id="figure-record">
+  <fmw:id>b04-access/ch06-approval-chain-by-tier</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b04-access/06-who-decides-access.md</fmw:used-in>
+  <fmw:source>docs/books/b04-access/06-who-decides-access.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b04-access/svg/ch06-approval-chain-by-tier.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="cl-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#647ba2"/><stop offset="1" stop-color="#4c648c"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="1020" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Who Approves an Admin Consent Request</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The security review comes first. Then the tier sets the approver.</text>
+</g>
+<g id="application-owner-submits-268" data-name="application-owner-submits-268">
+<rect x="267" y="132" width="622" height="169" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="268" y="131.5" width="620" height="167.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="268" y="130" width="620" height="166" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-doc-1" data-fmw-original="fmw:color:doc" transform="translate(288 152) scale(1.29)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-slate)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-slate)"/><path d="M15.5 21H32.5M15.5 28.5H32.5M15.5 36H26" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="368" y="164" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Request</text>
+<text x="368" y="194" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">Application owner submits</text>
+<circle cx="375.12" cy="220.74" r="3.49" fill="#5b6f8c"/>
+<text x="389.48" y="227.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Scopes by exact name; justification per scope</text>
+<circle cx="375.12" cy="249.44" r="3.49" fill="#5b6f8c"/>
+<text x="389.48" y="256.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Least-privilege analysis</text>
+</g>
+<g id="governance-analyst-checks-268" data-name="governance-analyst-checks-268">
+<rect x="267" y="346" width="622" height="169" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="268" y="345.5" width="620" height="167.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="268" y="344" width="620" height="166" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(288 366) scale(1.29)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#cf5200" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#cf5200" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="368" y="378" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Security review</text>
+<text x="368" y="408" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">Governance analyst checks</text>
+<circle cx="375.12" cy="434.74" r="3.49" fill="#d96a10"/>
+<text x="389.48" y="441.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Delegated where possible</text>
+<circle cx="375.12" cy="463.44" r="3.49" fill="#d96a10"/>
+<text x="389.48" y="470.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Narrower scope available?</text>
+</g>
+<g id="application-permission-or-critical-scope-1076" data-name="application-permission-or-critical-scope-1076">
+<rect x="1075" y="302" width="426" height="213" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1076" y="301.5" width="424" height="211.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1076" y="300" width="424" height="210" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(1090.32 316.32) scale(1.52830)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="1176" y="334" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">Escalation</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="1176" y="364" font-weight="700" fill="#b01616">Application permission or</tspan><tspan x="1176" y="391.14" font-weight="700" fill="#b01616">critical scope</tspan></text>
+<circle cx="1183" cy="417.54" r="3.4" fill="#c81e1e"/>
+<text x="1197" y="424.14" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">Treated as R1</text>
+<circle cx="1183" cy="449.14" r="3.4" fill="#c81e1e"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"><tspan x="1197" y="455.74" font-weight="400" fill="#1f2a44">Critical scopes: governance</tspan><tspan x="1197" y="481.34" font-weight="400" fill="#1f2a44">officer and CISO</tspan></text>
+</g>
+<g id="application-owner-approves-36" data-name="application-owner-approves-36">
+<rect x="35" y="604" width="426" height="167" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="603.5" width="424" height="165.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="602" width="424" height="164" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(56 624) scale(1.33)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-green)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-green)"/></g>
+<text x="138" y="636" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Tier R3</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2"><tspan x="138" y="666" font-weight="700" fill="#076540">Application owner</tspan><tspan x="138" y="694.32" font-weight="700" fill="#076540">approves</tspan></text>
+<text x="138" y="728.82" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Governance officer informed</text>
+</g>
+<g id="owner-confirms-governance-officer-approves-556" data-name="owner-confirms-governance-officer-approves-556">
+<rect x="555" y="604" width="426" height="167" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="556" y="603.5" width="424" height="165.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="556" y="602" width="424" height="164" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-people2-1" data-fmw-original="fmw:color:people2" transform="translate(576 624) scale(1.33)"><circle cx="35.5" cy="17" r="6" fill="#ea6f0c"/><path d="M25.5 38.8V36.37C25.5 28.59 30.3 26 35.5 26S45.5 28.59 45.5 36.37V38.8Q45.5 41 43.3 41H27.7Q25.5 41 25.5 38.8Z" fill="#ea6f0c"/><circle cx="18" cy="13.5" r="8.4" fill="url(#ci-orange)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M3.5 40.8V37.44C3.5 28.11 10.46 25 18 25S32.5 28.11 32.5 37.44V40.8Q32.5 43 30.3 43H5.7Q3.5 43 3.5 40.8Z" fill="url(#ci-orange)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="658" y="636" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Tier R2</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2"><tspan x="658" y="666" font-weight="700" fill="#a04a00">Owner confirms,</tspan><tspan x="658" y="694.32" font-weight="700" fill="#a04a00">governance officer</tspan><tspan x="658" y="722.64" font-weight="700" fill="#a04a00">approves</tspan></text>
+</g>
+<g id="governance-officer-approves-1076" data-name="governance-officer-approves-1076">
+<rect x="1075" y="604" width="426" height="167" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1076" y="603.5" width="424" height="165.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1076" y="602" width="424" height="164" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(1096 624) scale(1.33)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-red)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1178" y="636" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">Tier R1</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2"><tspan x="1178" y="666" font-weight="700" fill="#b01616">Governance officer</tspan><tspan x="1178" y="694.32" font-weight="700" fill="#b01616">approves</tspan></text>
+<text x="1178" y="728.82" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">CISO notified</text>
+</g>
+<g id="role-holder-grants-in-entra-id-168" data-name="role-holder-grants-in-entra-id-168">
+<rect x="167" y="852" width="1202" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="168" y="851.5" width="1200" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="168" y="850" width="1200" height="140" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-entra-id-1" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(188 872) scale(4.22222)">
+<path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
+  <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
+  <polygon points="4.636 10.199 4.688 10.231 9 12.927 9.001 12.927 9.001 12.927 9.001 5.276 9 5.275 4.636 10.199" fill="#cbf8ff"/>
+  <path d="m17.324,12.078c.751-.469.902-1.457.323-2.111l-4.921-5.551c-.397-.185-.842-.291-1.313-.291-.925,0-1.752.399-2.302,1.026l-.109.123h0s4.364,4.924,4.364,4.924h0s0,0,0,0l-4.365,2.728v4.073c.287,0,.573-.078.823-.234l7.5-4.688Z" fill="#074793"/>
+  <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
+  <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
+</g>
+<text x="282" y="884" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Grant</text>
+<text x="282" y="914" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Role holder grants in Entra ID</text>
+<text x="282" y="948.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Graph application permissions: Privileged Role Administrator. Logged; registry updated</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M578 300L578 324.4" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M566 322.0L578 340L590 322.0Z" fill="#5b6f8c"/>
+<path d="M578 514V554M248 554H1140" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M248 554V584" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M237 581.5L248 598L259 581.5Z" fill="#d96a10"/>
+<path d="M768 554V584" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M757 581.5L768 598L779 581.5Z" fill="#d96a10"/>
+<path d="M1140 554V584" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1129 581.5L1140 598L1151 581.5Z" fill="#d96a10"/>
+<path d="M1380 514L1380 582.4" stroke="#c81e1e" stroke-width="6" fill="none" stroke-linejoin="round" stroke-dasharray="10 7"/>
+<path d="M1368 580.0L1380 598L1392 580.0Z" fill="#c81e1e"/>
+<rect x="1389" y="542.58" width="82.31" height="30.45" rx="5" fill="#fff"/>
+<text x="1398" y="564" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="700" fill="#b01616">forces</text>
+<path d="M360 770L360 830.4" stroke="#1158dc" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M348 828.0L360 846L372 828.0Z" fill="#1158dc"/>
+<path d="M768 770L768 830.4" stroke="#1158dc" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M756 828.0L768 846L780 828.0Z" fill="#1158dc"/>
+<path d="M1176 770L1176 830.4" stroke="#1158dc" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1164 828.0L1176 846L1188 828.0Z" fill="#1158dc"/>
+</g>
+</svg>

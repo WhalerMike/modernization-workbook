@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="836" viewBox="0 0 1536 836" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Two ways to answer the access question</title>
+<desc id="figure-desc">A gray box on the left, the access request: may this person, on this device, reach this resource now? Two arrows leave it. The upper arrow, labelled inherited model, leads to a red box, granted by membership and location, decided once and trusted after: inside the network, so trusted; in the group, so allowed; membership outlives the need; nothing re-checks the session. The lower arrow, labelled Zero Trust model, leads to a green box, decided by policy, evaluated on every request: identity, device, risk and resource together; network location is one signal; conditions change, so the answer changes; every decision is logged.</desc>
+<metadata id="figure-record">
+  <fmw:id>b04-access/ch01-membership-vs-policy</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b04-access/01-access-is-a-policy-decision.md</fmw:used-in>
+  <fmw:source>docs/books/b04-access/01-access-is-a-policy-decision.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b04-access/svg/ch01-membership-vs-policy.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="cl-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ee7f7e"/><stop offset="1" stop-color="#e03b3a"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="836" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Two Ways to Answer the Access Question</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">One decides once. The other decides every time.</text>
+</g>
+<g id="access-request-36" data-name="access-request-36">
+<rect x="35" y="332" width="372" height="253" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="331.5" width="370" height="251.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="330" width="370" height="250" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(56 352) scale(1.5)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-slate)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-slate)"/></g>
+<text x="146" y="364" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">The question</text>
+<text x="146" y="394" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Access request</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="58" y="455" font-weight="400" fill="#1f2a44">May this person, on this</tspan><tspan x="58" y="484.9" font-weight="400" fill="#1f2a44">device, reach this resource</tspan><tspan x="58" y="514.8" font-weight="400" fill="#1f2a44">now?</tspan></text>
+</g>
+<g id="granted-by-membership-and-location" data-name="granted-by-membership-and-location">
+<rect x="639" y="136" width="862" height="319" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="640" y="135.5" width="860" height="317.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="640" y="134" width="860" height="316" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M640 198V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V198Z" fill="url(#hR)"/>
+<text x="660" y="175.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff">Granted by membership and location</text>
+<g id="icon-office-1" data-fmw-original="fmw:color:office" transform="translate(670 264) scale(2.5)"><rect x="4" y="16" width="17" height="28" rx="1.5" fill="url(#cl-red)"/><rect x="22.5" y="3" width="21" height="41" rx="1.5" fill="url(#ci-red)"/><path d="M8.5 23H16.5M8.5 29.5H16.5M8.5 36H16.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="27" y="8.5" width="4" height="4" rx="0.5" fill="#fff"/><rect x="35" y="8.5" width="4" height="4" rx="0.5" fill="#fff"/><rect x="27" y="16" width="4" height="4" rx="0.5" fill="#fff"/><rect x="35" y="16" width="4" height="4" rx="0.5" fill="#fff"/><rect x="27" y="23.5" width="4" height="4" rx="0.5" fill="#fff"/><rect x="35" y="23.5" width="4" height="4" rx="0.5" fill="#fff"/><rect x="27" y="31" width="4" height="4" rx="0.5" fill="#fff"/><rect x="35" y="31" width="4" height="4" rx="0.5" fill="#fff"/><rect x="1.5" y="43" width="45" height="2.6" rx="1" fill="url(#ci-red)"/></g>
+<text x="824" y="240" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#b01616">Decided once, trusted after</text>
+<circle cx="829.62" cy="274.57" r="3.83" fill="#c81e1e"/>
+<text x="845.38" y="282" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Inside the network, so trusted</text>
+<circle cx="829.62" cy="311.93" r="3.83" fill="#c81e1e"/>
+<text x="845.38" y="319.35" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">In the group, so allowed</text>
+<circle cx="829.62" cy="349.28" r="3.83" fill="#c81e1e"/>
+<text x="845.38" y="356.7" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Membership outlives the need</text>
+<circle cx="829.62" cy="386.63" r="3.83" fill="#c81e1e"/>
+<text x="845.38" y="394.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Nothing re-checks the session</text>
+</g>
+<g id="decided-by-policy" data-name="decided-by-policy">
+<rect x="639" y="490" width="862" height="319" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="640" y="489.5" width="860" height="317.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="640" y="488" width="860" height="316" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M640 552V498a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V552Z" fill="url(#hG)"/>
+<text x="660" y="529.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff">Decided by policy</text>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(670 618) scale(2.5)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-green)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="824" y="594" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#076540">Evaluated on every request</text>
+<circle cx="829.62" cy="628.58" r="3.83" fill="#0a7a4b"/>
+<text x="845.38" y="636" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Identity, device, risk and resource together</text>
+<circle cx="829.62" cy="665.93" r="3.83" fill="#0a7a4b"/>
+<text x="845.38" y="673.35" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Network location is one signal</text>
+<circle cx="829.62" cy="703.28" r="3.83" fill="#0a7a4b"/>
+<text x="845.38" y="710.7" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Conditions change, so the answer changes</text>
+<circle cx="829.62" cy="740.63" r="3.83" fill="#0a7a4b"/>
+<text x="845.38" y="748.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Every decision is logged</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M410 420L462 420L462 292L617.1 292" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M614.5 279L634 292L614.5 305Z" fill="#c81e1e"/>
+<text x="548" y="274" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#b01616" text-anchor="middle">inherited model</text>
+<path d="M410 500L462 500L462 646L617.1 646" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M614.5 633L634 646L614.5 659Z" fill="#0a7a4b"/>
+<text x="548" y="628" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="700" fill="#076540" text-anchor="middle">Zero Trust model</text>
+</g>
+</svg>
