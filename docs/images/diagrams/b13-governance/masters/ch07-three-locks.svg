@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three locks with three different jobs; do not claim more than each one proves. A hash is a fingerprint: it shows that something changed, not who changed it. In a hash chain, each one holds the one before: it shows that something was removed or moved, not who did it. A signature is made with a private key: it shows who made it and that it is unchanged, not that the facts were right. Signing from end to end is planned and not in place yet. Until then, guard the evidence store and log who opens it.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch07-three-locks</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/07-evidence-over-attestation.md</fmw:used-in>

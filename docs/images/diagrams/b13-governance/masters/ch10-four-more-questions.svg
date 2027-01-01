@@ -4,7 +4,8 @@
 <desc id="figure-desc">The dashboard is green; is that proof? A console shows how things are, and an assessor asks four more questions. The console says everything is OK now. Who owned it: a name. What was the clock, and did you make it? Who said yes, and not the one who asked? How do you know: a second look. Keep the tool and add the record: let the tool make the change, and let the ticket hold the four answers.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch10-four-more-questions</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/10-ticket-to-machine.md</fmw:used-in>

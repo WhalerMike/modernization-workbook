@@ -4,7 +4,8 @@
 <desc id="figure-desc">Who looks at it, and how often? Small looks often and big looks less often. Always: the platform runs the checks on every change and on a schedule. Every day: the program office asks if each finding is with the right person. Every week: team leads look at what is still open and for how long. Every two weeks: the governance board looks at rule changes and the drift trend. Every month: the CISO reviews the numbers and the system owner reports to the authorizing official. Every three months: the board, with the records officer, looks at every exception one by one. Every year: the risk executive approves the plan for how we watch. A P1 does not wait for a meeting; it stops the run and calls someone now. These times are this workbook&#x27;s suggestion.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch09-how-often</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/09-who-governs.md</fmw:used-in>

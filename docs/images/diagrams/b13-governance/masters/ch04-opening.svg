@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Every change walks one path and leaves its own proof. Part 1, every change is one of five kinds: move, add, change, delete or reset. Part 2, one path, and a skipped step is a finding: start from the record because something does not match, get it approved by the owner the record names, borrow the rights just for this job, check that it worked and keep the result, and send the proof by machine, not by hand. Part 3, the proof it leaves, attached when the work closes: who asked and who approved, who did it and with which rights, when it took effect, the check that shows it worked, and a seal so nobody can edit it unseen. Who keeps whom honest: the author is not the approver, the one who decides never acts, and nobody keeps the rights after the job. Two cases people ask about: in an emergency, fix it now and write it back within one business day; something new in Active Directory needs an exception with an end date. Done is not proof, and a check result is.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch04-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/04-change-control-and-provenance.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Stop adding to what you are taking away: one question for every new thing, from gate G0. Before you approve it, ask: does this add a new tie to Active Directory, such as a joined server, a service account, a new Group Policy or an application that uses LDAP? No: go ahead on the normal path with the normal approval. Yes: this is an exception, with an owner, a reason and an end date, the Entra option you looked at, and the authorizing official&#x27;s signature. Each week, compare Active Directory with the first list. Something new that nobody approved is a finding.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch04-no-new-ties</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/04-change-control-and-provenance.md</fmw:used-in>

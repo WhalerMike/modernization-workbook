@@ -4,7 +4,8 @@
 <desc id="figure-desc">How urgent is not the same as who may fix it: two separate settings. How bad is it sets the clock: now, 1 hour, 24 hours or 72 hours, and if everything has to stop. What kind of job is it sets who may do it, on the actuation ladder: a person says yes first, or the machine may do it if it is on the list. An example of a small drift and a big job: a tenant-wide role change always waits for a person. An example of a small drift and a small job: put back a group rule, which the machine may do if you listed it. Low urgency does not mean the machine may fix it. Ask both questions every time.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch06-two-settings</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/06-the-drift-engine.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Which engine renews which certificate? One engine for each kind. Web and server certificates, the routine internal server and public TLS renewals: CyberArk Certificate Manager renews and installs them. Unknown or out-of-policy certificates, the anomaly lane: CyberArk Certificate Manager finds them and brings them in. Laptops and phones: Intune renews them by itself. Domain controllers: AD CS autoenrollment renews them, and the platform only watches. The one that signs evidence: managed by the platform that made it, or not an X.509 certificate at all.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/certs-clm</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/appendix-b-ticket-to-machine-reference.md</fmw:used-in>

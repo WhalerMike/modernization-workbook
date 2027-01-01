@@ -4,7 +4,8 @@
 <desc id="figure-desc">Attackers use the door drift left open: three attacks and what let each one in. A stolen password worked because an old account was never turned off. A bad component spread because nobody saw the version was wrong. An insider went too far because their access did not change with their job. Find the drift and you close the door early: the attack is one event, and the drift was there before it.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch02-open-door</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/02-drift-is-the-primary-threat.md</fmw:used-in>

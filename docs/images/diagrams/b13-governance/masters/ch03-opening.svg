@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Written once, and everything else points back to it. Part 1, facts have owners, and the record says who owns each one: HR owns the facts about people, the asset registry those about devices, the infrastructure code those about servers and networks, and the issuing system those about certificates and keys. Part 2, the record is one place with its full history: what should be true, in policies, plans and decisions; what valid data looks like; the rules; and who owns what. Part 3, everything else points to it and never edits it: running systems only read it, reports say which version they used, the drift check compares the real systems with it, and an auditor can ask what was true on a given day. Six planes are each in charge of one kind of truth: identity, addressing, network, telemetry and location, security and compliance, and management. A second truth starts with a private copy saved for speed, a fix made to the copy, or a direct edit with no decision behind it. When two systems disagree, everyone knows which one is right.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch03-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/03-one-authoritative-record.md</fmw:used-in>

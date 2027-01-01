@@ -4,7 +4,8 @@
 <desc id="figure-desc">How should an app prove who it is? Start at the top and go down only if you must. One, managed identity: Azure keeps the secret and you never see one; use this first. Two, federated credential: another system you trust vouches for it; next best. Three, certificate: at most 180 days, renewed 30 days before it ends; if the first two cannot work. Four, client secret: a password the app keeps; only with an exception. Any secret or key goes in a vault, never in code, a shared folder or a pipeline.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch14-how-apps-sign-in</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/14-application-secret-and-configuration-governance.md</fmw:used-in>

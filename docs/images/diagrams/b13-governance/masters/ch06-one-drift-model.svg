@@ -4,7 +4,8 @@
 <desc id="figure-desc">Many checks and one way to sort them: every drift check in Books 00 to 03 and 05 is one of five kinds. Schema: a value in the wrong format, a value that is not on the list, a record that fails its check. Semantic: a value that no longer matches HR, a group rule that is paused, HR says gone and the directory says active. Provenance: a change with no record of it, a server moved and nobody wrote it down. Authorization: a role that is not on the approved list, a write by the wrong account, a device enrolled the wrong way. Identity: an account with no worker, a worker with no account, a group nobody knows. The names differ from book to book and the five kinds do not, so every finding can be counted together. The full mapping is in this chapter&#x27;s table.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch06-one-drift-model</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/06-the-drift-engine.md</fmw:used-in>

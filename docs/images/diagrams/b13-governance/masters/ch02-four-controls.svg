@@ -4,7 +4,8 @@
 <desc id="figure-desc">NIST never says drift, and it still asks you to find it. Read these four controls together. CM-2: write down how it should be. CM-3: change it only with approval. CM-6: make the real settings match, or have an approved deviation. CA-7: keep checking, and act on what you find. Put the four together and you have drift detection. A difference nobody approved is what we call drift.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch02-four-controls</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/02-drift-is-the-primary-threat.md</fmw:used-in>

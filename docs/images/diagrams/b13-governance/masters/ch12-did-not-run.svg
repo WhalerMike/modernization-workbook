@@ -4,7 +4,8 @@
 <desc id="figure-desc">The check did not run, and that is not a pass. Ask why and write down the answer. We do not have the license: buy it, cover it another way or accept it, decided by the license owner. The tool was not connected: fix it and run it again this cycle, by the person who ran it. We do not use that feature: write down why, by the ISSO. The tool cannot check it yet: wait or check it by hand. It failed with an error: fix it or check it by hand. If there is no answer after one cycle, count it out loud as undispositioned, because an empty result is how a broken connection hides.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch12-did-not-run</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/12-governance-at-scale.md</fmw:used-in>

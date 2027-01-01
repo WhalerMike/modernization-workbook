@@ -4,7 +4,8 @@
 <desc id="figure-desc">Every change is one of five kinds: name the kind and you know who approves and how to check. Move: the same thing in a new place, such as a worker who changes division. Add: something new, such as a new hire&#x27;s account. Change: the same thing with a new setting, such as a DNS record update. Delete: gone, such as an old laptop&#x27;s records being removed. Reset: back to a known start, such as a laptop that is wiped and set up again. Five kinds, one path: the steps never change, only who asks and what you check.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch04-five-kinds</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/04-change-control-and-provenance.md</fmw:used-in>

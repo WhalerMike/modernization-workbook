@@ -4,7 +4,8 @@
 <desc id="figure-desc">An approved change is not drift: it depends on what you compare with. Compare with last week&#x27;s picture, a snapshot of the systems, and you get an alarm for every change, and good ones and bad ones look the same. Compare with the record, where approved changes go in first, and you get an alarm only for the surprises, because the approved change already matches. Sometimes the system is right and the record is old. Then change the record with a review, and do not fix the system.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch06-approved-is-not-drift</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/06-the-drift-engine.md</fmw:used-in>

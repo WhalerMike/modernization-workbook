@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Keep the systems you have and translate them into one language. Part 1, the systems you have all stay: a directory, a device manager, an address manager, a ticket system and a cloud console. Part 2, a translator for each, called an adapter: most only read and can never change anything; a few may write, only on an approved plan; they hold no rules and make no decisions; and they sign their work with their own account. Part 3, one record in one language: the rules and the drift engine read it, the evidence comes from it, and no vendor owns it, so if you change a vendor only the translator changes. Each adapter has one mission: identity, telemetry, policy, enforcement or integration. Where things stand today: the workbook&#x27;s kits do this job, each in its own format; they pass the first test, saved examples; and none is active yet, with two more tests to go. Look first, and touch later and only with a plan.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch08-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/08-the-adapter-model.md</fmw:used-in>

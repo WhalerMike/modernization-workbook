@@ -4,7 +4,8 @@
 <desc id="figure-desc">Do not trust the report: run it again. Two things are kept: the rules at a known version, and what was read from the systems that day. The program runs the same steps in the same order. Your team&#x27;s run and the assessor&#x27;s own run each give a result, shown here as the same example hash, 7f3a. If the two match, it is verified with no need to trust anyone. If they do not match, that is a finding: something changed or was lost.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch05-rerun-is-verification</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/05-deterministic-governance.md</fmw:used-in>

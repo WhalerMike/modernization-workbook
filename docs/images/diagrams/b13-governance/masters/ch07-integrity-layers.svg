@@ -4,7 +4,8 @@
 <desc id="figure-desc">Change one page and the seal breaks, because every fingerprint is built from the ones below it. At the bottom are three readings: what the system said. Each has a fact above it with its own fingerprint, a hash. All the fingerprints make the seal: one fingerprint for the whole bundle. On top is a signature that says who made it. In the picture one number was changed in the third reading. Touch one reading and every fingerprint above it changes. The fingerprint shows that something changed; the signature shows who made it.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch07-integrity-layers</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/07-evidence-over-attestation.md</fmw:used-in>

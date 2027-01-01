@@ -4,7 +4,8 @@
 <desc id="figure-desc">An authorization with no end date: two things first, then two ways to look again. First, a full review from zero, and a program that keeps watching. Then the authorizing official signs a new decision for ongoing authorization, with no end date any more. By the calendar: look again on a set date, and how often depends on the risk. By an event: look again right now, when something you listed ahead of time happens. If the risk is still acceptable, keep going and say so. If the risk is too high, authorize it again. Either kind of look can have either result.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch11-ongoing-authorization</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/11-reciprocity-and-one-authorization.md</fmw:used-in>

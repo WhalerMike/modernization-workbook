@@ -4,7 +4,8 @@
 <desc id="figure-desc">Who has to meet the 46 indicators that FedRAMP calls Key Security Indicators? The cloud provider: these rules are for them. They show how they do each one, by machine and more than one way for the 20x Class C and D paths, and they send you the results. Your agency: these rules are not for you. You read the provider&#x27;s report, your own systems follow NIST controls, and you may borrow the idea. Do not call your own checks KSIs, because people will think they are FedRAMP&#x27;s.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch11-who-has-to</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/11-reciprocity-and-one-authorization.md</fmw:used-in>

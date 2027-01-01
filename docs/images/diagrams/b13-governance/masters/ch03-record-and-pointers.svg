@@ -4,7 +4,8 @@
 <desc id="figure-desc">One record, and everything else points to it: who writes it, who reads it and what comes out. The owners of the facts are HR, identity, assets and infrastructure code; the record says which one owns each fact. The only way to change the record is a reviewed pull request, with checks passed and a second person&#x27;s approval. The authoritative record is kept in one place with its full history: policies, plans and proof, the shape of valid data, and the rules. Running systems read it, never edit it, and keep no private copy. Reports and proof say where they came from: source, version, time and what made them.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch03-record-and-pointers</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/03-one-authoritative-record.md</fmw:used-in>

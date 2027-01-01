@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. The package is signed once and the estate changes every day. Part 1, why it fails, even with good people and good tools: many copies of who you are, with no rule for which one wins; logs that do not line up and are joined by hand at every audit; proof from one day, without the later changes; and rules stuck inside a tool, lost when the tool changes. Part 2, the usual answer gets heavier, not better: more controls, more reviewers who approve by habit, more documents that nothing checks, and findings that pile up. Part 3, what this book builds, proof anyone can run again: one record of what should be true, a steady comparison, proof you can rebuild, and the same decision maker, because only the authorizing official accepts risk. Federal rules already point this way: FISMA asks for testing at least once a year, NIST SP 800-137 for knowing where you stand all the time, NIST SP 800-37 for ongoing authorization, and OMB Circular A-130 for moving to it when eligible. Do not ask if the document is right; ask if the system keeps proving it.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch01-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/01-why-governance-decays.md</fmw:used-in>

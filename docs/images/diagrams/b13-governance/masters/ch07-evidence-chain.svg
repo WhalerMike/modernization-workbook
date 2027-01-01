@@ -4,7 +4,8 @@
 <desc id="figure-desc">From a setting to a signed package: four steps, and anyone can walk them again. One, read it: look at the system, change nothing and note the time. Two, label it: where it came from and how, in the provenance envelope. Three, seal it: put one period together and lock it with a hash. Four, use it: the sealed bundle fills the system security plan, the assessment results, the component definition and the plan of action and milestones. An assessor walks the same steps and compares. People still sign, for what a machine cannot decide: the rules, the decisions and the risk.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch07-evidence-chain</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/07-evidence-over-attestation.md</fmw:used-in>

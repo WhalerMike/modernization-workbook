@@ -4,7 +4,8 @@
 <desc id="figure-desc">One package, many signatures: reuse the proof, do not reuse the decision. The evidence is made by the systems all the time. It feeds one authorization package, for a certified cloud service or for a shared federal one. Your own system uses it: issue an authorization to operate for your system, with the package inside your review. Another agency runs it: issue an authorization to use, for your information. You need more than it has: show a real need, write down why, and tell FedRAMP. Each agency accepts its own risk, and nobody else can sign for you.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch11-one-package-many-decisions</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/11-reciprocity-and-one-authorization.md</fmw:used-in>

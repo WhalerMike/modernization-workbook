@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Let the systems show what is true, and let people sign for decisions. Part 1, a signature, or attestation, says I promise: it names who is responsible, it was true that day, and to check it you ask them. Part 2, the chain of evidence goes from a setting to a package: read it and change nothing; label it with where it came from, when and how; seal it, one period, one seal; use it in the plan and the results. Part 3, what an assessor can do without asking you: run it again and compare the seals, read the source and compare the value, follow the links back to the first reading, and follow a finding to the facts it touches. Three locks do three jobs: a hash shows something changed, a hash chain shows something was removed or moved, and a digital signature shows who made it. Be honest about these: there are gaps between checks, signing is planned and not in place yet, some things need a person, such as training, contracts or a locked door, and evidence holds names, so ask the privacy office. You need both evidence and a signature.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch07-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/07-evidence-over-attestation.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Where drift comes from: five ways the estate moves away from the record. A change nobody approved, by an attacker or by mistake. A change nobody wrote down, approved by phone and then forgotten. The provider changed it, with a new default in the cloud. The facts got old, because a person moved or left. A tool updated itself: new version, new behavior. The estate no longer matches the record, and no alarm goes off, because nothing is comparing them. The way out is to compare on a schedule, as CM-2, CM-3, CM-6 and CA-7 together require: each difference becomes a finding with a class, a severity and an owner.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch02-drift-sources</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/02-drift-is-the-primary-threat.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">In an emergency, fix it now and write it back within one business day. Something breaks in the middle of the night. Borrow the rights for a short time, with a ticket number. Fix it straight on the system. Write it back to the record with a pull request within one business day. Until it is written back the drift check keeps reporting it. That is on purpose: nobody can forget.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch04-emergency</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/04-change-control-and-provenance.md</fmw:used-in>

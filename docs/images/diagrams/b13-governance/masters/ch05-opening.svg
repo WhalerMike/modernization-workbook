@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Same record, same inputs, same evidence, every time. Part 1, what goes in, and all of it is kept: the record at a known version, what was read that day from the real systems, and the tools at a known version too. Part 2, three layers of rules, each changed in its own way: what the rule means, changed by a review; where it applies, changed in a checked list; how it is checked, changed in code with tests. Part 3, what comes out is the same bundle every time: each fact says where it came from, one seal covers all of them, and it fills the whole package with the plan, the results and the open items. Four habits keep it repeatable: lose nothing, never edit, keep the order, count it once. What breaks it: lost inputs, a new tool version, a date written another way, or a wrong rule, which gives the same wrong answer every time. The assessor does not have to trust your run; they can repeat it.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch05-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/05-deterministic-governance.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">What works today and what is still on paper, as of October 2026. Tell your assessor the same thing. Schema drift: built, both when the record changes and on the running systems. Provenance drift: built in both. Semantic drift: not needed when the record changes, and partly built on the running systems. Authorization and identity drift: not needed when the record changes, and design only on the running systems. Until then, people and the checks in each book find the rest. Write those findings in the same form so they look the same.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch06-what-works-today</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/06-the-drift-engine.md</fmw:used-in>

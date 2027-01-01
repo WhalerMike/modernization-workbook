@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. The drift engine compares, sorts, acts within limits and writes it down. Part 1, compare two pictures: how it should be, from the record, and how it is, from the real systems, on every change and on a schedule. Part 2, sort into five kinds: wrong shape, or schema; no longer true, or semantic; no record of it, or provenance; not allowed, or authorization; and nobody knows it, or identity. Part 3, set the clock at four levels: P1 now, by calling a person; P2 in 1 hour; P3 in 24 hours; P4 in 72 hours. Part 4, act and record it: for most fixes a person says yes first, for a few listed fixes the machine may do it, and every time there is a record of what was done. It never fixes a P1 by itself, fixes the copy, edits the record, judges the rule or accepts the risk. What works today, October 2026: schema and provenance are built, semantic is partly built, and authorization and identity are design only, so people find these now. How bad it is sets the clock, and what kind of job it is sets who may fix it. Times are this workbook&#x27;s suggestion.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch06-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/06-the-drift-engine.md</fmw:used-in>

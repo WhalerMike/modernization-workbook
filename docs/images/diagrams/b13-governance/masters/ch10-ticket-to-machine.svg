@@ -4,7 +4,8 @@
 <desc id="figure-desc">Who gets the ticket, a person or a machine? The same finding, two ways to close it. Ticket to a person, which is how most agencies do it: someone logs in because the ticket said so, fixes it by hand as an administrator, and types done; nobody checks. Ticket to a machine, which this book recommends: a person says yes, and that is their whole job; a program runs the saved plan after a practice run, looks again to be sure, and closes the ticket with the proof. The person decides and the machine does the typing, so people have more time for the findings that need thought.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch10-ticket-to-machine</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/10-ticket-to-machine.md</fmw:used-in>

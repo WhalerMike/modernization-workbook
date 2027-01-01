@@ -4,7 +4,8 @@
 <desc id="figure-desc">Who checks the alarm? The most dangerous change is to the thing that finds problems. The alarm is noisy, with too many findings. Someone turns it down: just ignore this kind. The findings stop and the problems do not. Rule 1: someone from outside the program office reviews a change to the drift engine, its classes or its thresholds. Rule 2: nobody approves their own change, the steward included, and there is no way around it. Rule 3: the alarm cannot excuse itself; it reports and never accepts.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch09-who-checks-the-alarm</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/09-who-governs.md</fmw:used-in>

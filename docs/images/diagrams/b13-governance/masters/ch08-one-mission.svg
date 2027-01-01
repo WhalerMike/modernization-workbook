@@ -4,7 +4,8 @@
 <desc id="figure-desc">One adapter, one mission: if it does two jobs, make it two adapters. Identity: who is there? For example, a directory reader. Telemetry: what happened? For example, a log collector. Policy: does it match the list? For example, a settings checker. Enforcement: are the guards on duty? For example, a firewall reader. Integration: is the work moving? For example, a ticket connector. No adapter is miscellaneous, so the evidence is easy to sort and easy to match to a control.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch08-one-mission</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/08-the-adapter-model.md</fmw:used-in>

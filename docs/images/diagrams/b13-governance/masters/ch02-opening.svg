@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Drift is any difference between the record and the real systems. Part 1, how it gets in, and most of it is not an attack: a change nobody approved, a change nobody wrote down, a change the provider made, a person who moved or left, and a tool that updated itself. Part 2, why it comes first, ahead of phishing and insiders: it never stops, it is silent because every system still says OK, and it leaves doors open that other attacks walk through. Part 3, what to do about it: find it by comparing on a schedule, sort it into five kinds and four levels of urgency, fix it within the limits you set, and keep the proof. The five kinds are schema, wrong shape; semantic, no longer true; provenance, no record of it; authorization, not allowed; and identity, nobody knows it. Four NIST controls together ask you to find it: CM-2, write down how it should be; CM-3, approve each change; CM-6, match the settings; CA-7, keep checking. Each system reports what it was told, and only a comparison shows what is true.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch02-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/02-drift-is-the-primary-threat.md</fmw:used-in>

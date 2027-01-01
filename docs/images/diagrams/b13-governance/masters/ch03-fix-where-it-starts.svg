@@ -4,7 +4,8 @@
 <desc id="figure-desc">Fix it where it starts. HR owns the fact, the rule says how the fact is copied, the directory holds the copy and everything else reads the copy. Fix the copy and it comes back wrong, because the next update from HR writes over your fix. Fix the source or the rule and it stays right everywhere, because the correction flows down by itself. For each fact, write down one owner and one writer, and then you always know where to go.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch03-fix-where-it-starts</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/03-one-authoritative-record.md</fmw:used-in>

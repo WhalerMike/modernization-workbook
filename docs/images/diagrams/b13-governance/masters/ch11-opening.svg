@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Do the work once, and let every agency use it and sign for itself. Part 1, today: the same work over and over. Twenty agencies means twenty teams checking the same thing, and twenty packages from twenty different days, all of them old soon after they are signed. Part 2, one package kept current by the systems: evidence all the time, one package for one cloud or shared service, and a report every three months from the cloud provider. Part 3, many decisions, and each agency signs its own: an authorization to operate for your own system, an authorization to use another agency&#x27;s system, or, if you need more, show why and tell FedRAMP. Then drop the end date with ongoing authorization: one full review to begin with, keep watching, look on a date set by risk, and look right away after an event. Know the limits: one package is one weak point, and if it lapses everyone feels it; Key Security Indicators are for providers, not agencies; and sharing proof is not sharing risk. Reuse the proof and never reuse the decision.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch11-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/11-reciprocity-and-one-authorization.md</fmw:used-in>

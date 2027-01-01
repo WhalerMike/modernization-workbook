@@ -4,7 +4,8 @@
 <desc id="figure-desc">How long do we keep it? Common answers from the General Records Schedules. Full network recordings: 72 hours after they are made. Security event logs: 30 months after they are made. Incident records: 3 years after the follow-up is done. Findings and compliance reports: 5 years after the work is done. Change records: 5 years after the system is gone. Access records for systems that need special accountability: 6 years after the password is changed or the account closes. Longer is often allowed for business use. The records officer picks the right one, and this is only a guide. Read on November 2, 2026; the rules for the first two are being rewritten.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch13-how-long</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/13-records-evidence-and-retention.md</fmw:used-in>

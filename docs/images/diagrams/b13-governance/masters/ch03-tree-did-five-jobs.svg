@@ -4,7 +4,8 @@
 <desc id="figure-desc">The OU tree did five jobs at once, and nobody wrote that down. Then the tree went away. In Active Directory, putting a computer in one organizational unit decided who manages it, which policies it gets, which groups it joins, what gets audited and what other services rely on. Move to a flat directory and do nothing else, and all five are lost, and no two systems agree on who belongs where. Write the five down first and each one has a home in the record, where every system can read it.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch03-tree-did-five-jobs</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/03-one-authoritative-record.md</fmw:used-in>

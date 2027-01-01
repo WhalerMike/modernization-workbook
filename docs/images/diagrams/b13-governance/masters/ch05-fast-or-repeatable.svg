@@ -4,7 +4,8 @@
 <desc id="figure-desc">Fast is not the same as repeatable: a script can be quick and still give a new answer each time. Is it quick? Automated, yes; automated and repeatable, yes. Same answer every time? Maybe not; yes. Does it say where each fact came from? Maybe; always. Can someone else check it? Not for sure; yes, run it again. Repeatable is the harder one and the one that counts, because it lets an assessor check your work without you.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch05-fast-or-repeatable</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/05-deterministic-governance.md</fmw:used-in>

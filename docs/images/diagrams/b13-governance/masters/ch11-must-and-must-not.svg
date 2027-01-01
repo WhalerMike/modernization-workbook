@@ -4,7 +4,8 @@
 <desc id="figure-desc">When you reuse a FedRAMP package: what an agency must do and must not do. You must authorize your own system, send FedRAMP a copy of the letter, read each Ongoing Certification Report the provider sends, and have tools that read OSCAL. You must not, unless the agency head or a delegate finds a demonstrable need and notifies FedRAMP, ask for more than FedRAMP asks for or insist on one kind of certification. The package counts only while it is kept current: providers send a new report every three months, and old proof is not good proof.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch11-must-and-must-not</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/11-reciprocity-and-one-authorization.md</fmw:used-in>

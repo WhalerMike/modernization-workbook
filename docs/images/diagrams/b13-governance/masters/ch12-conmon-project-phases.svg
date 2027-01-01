@@ -4,7 +4,8 @@
 <desc id="figure-desc">Build the continuous-monitoring program in five steps, numbered 0 to 4: start small and prove each step. Zero, agree: name the people and pick the first systems. One, write the format: one record shape for all. Two, turn on two: two systems send records. Three, join them: one picture, matched by name. Four, find drift, for one kind of thing first, build package artifacts from the stream, and report coverage as proven or asserted. You will find more than you can fix: urgent first, routine ones go to the machine, and the rest go on the gap list. Count what does not match and do not drop it.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch12-conmon-project-phases</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/12-governance-at-scale.md</fmw:used-in>

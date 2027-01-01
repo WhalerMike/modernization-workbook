@@ -4,7 +4,8 @@
 <desc id="figure-desc">Five things the drift engine never does, because these stay with people. Fix a P1: it stops and calls someone. Fix the copy: when the source is wrong, fix the source. Edit the record: that is a change and it needs a review. Judge the rule: it checks what you wrote, right or wrong. Accept the risk: only the authorizing official does. What it does do is find it, sort it and write it down, and fix what you have allowed it to fix.</desc>
 <metadata id="figure-record">
   <fmw:id>b13-governance/ch06-five-nevers</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b13-governance/06-the-drift-engine.md</fmw:used-in>
