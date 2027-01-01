@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="656" viewBox="0 0 1536 656" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Every change is one of five kinds</title>
+<desc id="figure-desc">Every change is one of five kinds: name the kind and you know who approves and how to check. Move: the same thing in a new place, such as a worker who changes division. Add: something new, such as a new hire&#x27;s account. Change: the same thing with a new setting, such as a DNS record update. Delete: gone, such as an old laptop&#x27;s records being removed. Reset: back to a known start, such as a laptop that is wiped and set up again. Five kinds, one path: the steps never change, only who asks and what you check.</desc>
+<metadata id="figure-record">
+  <fmw:id>b13-governance/ch04-five-kinds</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b13-governance/04-change-control-and-provenance.md</fmw:used-in>
+  <fmw:source>docs/books/b13-governance/04-change-control-and-provenance.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="656" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Every Change Is One of Five Kinds</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Name the kind, and you know who approves and how to check.</text>
+</g>
+<g id="move" data-name="move">
+<rect x="35" y="136" width="278" height="333" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="276" height="331.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="276" height="330" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-folder-arrow-right-48-filled-1" data-fmw-icon="fluent/folder_arrow_right_48_filled.svg" data-fmw-icon-sha256="ffe7639b2ef62ab45b674a9a7544eec3d478be71c85b38ae25db280742ddee09" transform="translate(117.21 145.21) scale(2.36640)" fill="url(#ci-blue)"><path d="M4 12.25C4 8.8 6.8 6 10.25 6h6.46c1 0 1.95.4 2.66 1.1l3.38 3.38-5.15 5.15q-.37.37-.89.37H4zm0 6.25v16.25C4 38.2 6.8 41 10.25 41h13.8A13 13 0 0 1 44 24.62v-7.37C43.99 13.8 41.2 11 37.74 11H25.77l-6.4 6.4c-.7.7-1.66 1.1-2.66 1.1zM35 23a11 11 0 1 1 0 22 11 11 0 0 1 0-22m-8 11a1 1 0 0 0 1 1h11.59l-3.3 3.3a1 1 0 0 0 1.42 1.4l5-5a1 1 0 0 0 0-1.4l-5-5a1 1 0 0 0-1.42 1.4l3.3 3.3H28a1 1 0 0 0-1 1"/></g>
+<text x="174" y="296" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="33.6" font-weight="700" fill="#0b3fb8" text-anchor="middle">Move</text>
+<text x="174" y="332" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="600" fill="#1f2a44" text-anchor="middle">Same thing, new place</text>
+<g id="connector-1">
+<path d="M60 380L288 380" stroke="#c9dff5" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="174" y="412" font-weight="400" fill="#1f2a44">A worker changes</tspan><tspan x="174" y="440.8" font-weight="400" fill="#1f2a44">division</tspan></text>
+</g>
+<g id="add" data-name="add">
+<rect x="332" y="136" width="278" height="333" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="333" y="135.5" width="276" height="331.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="333" y="134" width="276" height="330" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(423 154) scale(2)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-green)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-green)"/></g>
+<text x="471" y="296" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="33.6" font-weight="700" fill="#076540" text-anchor="middle">Add</text>
+<text x="471" y="332" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="600" fill="#1f2a44" text-anchor="middle">Something new</text>
+<g id="connector-2">
+<path d="M357 380L585 380" stroke="#c9dff5" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="471" y="412" font-weight="400" fill="#1f2a44">A new hire gets an</tspan><tspan x="471" y="440.8" font-weight="400" fill="#1f2a44">account</tspan></text>
+</g>
+<g id="change" data-name="change">
+<rect x="629" y="136" width="278" height="333" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="630" y="135.5" width="276" height="331.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="630" y="134" width="276" height="330" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(720 154) scale(2)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-purple)" fill-rule="evenodd"/></g>
+<text x="768" y="296" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="33.6" font-weight="700" fill="#5a1fcf" text-anchor="middle">Change</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" text-anchor="middle"><tspan x="768" y="332" font-weight="600" fill="#1f2a44">Same thing, new</tspan><tspan x="768" y="361.61" font-weight="600" fill="#1f2a44">setting</tspan></text>
+<g id="connector-3">
+<path d="M654 380L882 380" stroke="#c9dff5" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="768" y="412" font-weight="400" fill="#1f2a44">A DNS record is</tspan><tspan x="768" y="440.8" font-weight="400" fill="#1f2a44">updated</tspan></text>
+</g>
+<g id="delete" data-name="delete">
+<rect x="926" y="136" width="278" height="333" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="927" y="135.5" width="276" height="331.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="927" y="134" width="276" height="330" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-archive-48-filled-1" data-fmw-icon="fluent/archive_48_filled.svg" data-fmw-icon-sha256="fc7bf5cb388bd6c247e787641ed08f9ac109e23b4023ac67b8e17b03b8dc6469" transform="translate(1008.21 145.21) scale(2.36640)" fill="url(#ci-red)"><path d="M8 17.4q.48.1 1 .1h30q.52 0 1-.1v18.35C40 39.2 37.2 42 33.75 42h-19.5A6.25 6.25 0 0 1 8 35.75zM20.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5zM39 6a3 3 0 0 1 3 3v3.5a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/></g>
+<text x="1065" y="296" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="33.6" font-weight="700" fill="#b01616" text-anchor="middle">Delete</text>
+<text x="1065" y="332" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="600" fill="#1f2a44" text-anchor="middle">Gone</text>
+<g id="connector-4">
+<path d="M951 380L1179 380" stroke="#c9dff5" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="1065" y="412" font-weight="400" fill="#1f2a44">An old laptop is</tspan><tspan x="1065" y="440.8" font-weight="400" fill="#1f2a44">removed</tspan></text>
+</g>
+<g id="reset" data-name="reset">
+<rect x="1223" y="136" width="278" height="333" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1224" y="135.5" width="276" height="331.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1224" y="134" width="276" height="330" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-undo-48-filled-1" data-fmw-icon="fluent/arrow_undo_48_filled.svg" data-fmw-icon-sha256="a668e1b5d9413b2af7a3f4dc8d26c1aeec8d9b6db7a86c9f04f648d144868767" transform="translate(1305.21 145.21) scale(2.36640)" fill="url(#ci-orange)"><path d="M7 5.5a1.5 1.5 0 1 1 3 0v11.48l7.9-8.06c5.57-6.3 14.95-6.16 19.93-.67 5 5.52 3.38 13.31.03 17.23h-.01l-2.26 2.55-2.54 2.54-4.24 4.16-8.25 8.33-.5.5a1.5 1.5 0 1 1-2.12-2.12l.5-.5 8.25-8.34 4.25-4.17 2.47-2.46 2.18-2.46c2.63-3.09 3.74-9.14.02-13.24-3.74-4.12-11.05-4.37-15.49.67l-.02.03L12.22 19H23.5a1.5 1.5 0 1 1 0 3h-15A1.5 1.5 0 0 1 7 20.5z"/></g>
+<text x="1362" y="296" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="33.6" font-weight="700" fill="#a04a00" text-anchor="middle">Reset</text>
+<text x="1362" y="332" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="600" fill="#1f2a44" text-anchor="middle">Back to a known start</text>
+<g id="connector-5">
+<path d="M1248 380L1476 380" stroke="#c9dff5" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="1362" y="412" font-weight="400" fill="#1f2a44">A laptop is wiped and</tspan><tspan x="1362" y="440.8" font-weight="400" fill="#1f2a44">set up again</tspan></text>
+</g>
+<g id="five-kinds-one-path-36-500" data-name="five-kinds-one-path-36-500">
+<rect x="35" y="502" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="501.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="500" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-map-24-filled-1" data-fmw-icon="fluent/map_24_filled.svg" data-fmw-icon-sha256="43424810d4514c8017251cb40b8856878fdf9cc8463ad8f958afded2ab12165c" transform="translate(48.86 514.86) scale(3.84540)" fill="url(#ci-purple)"><path d="M8.5 4.36v12.46l-4.32 3.04a.75.75 0 0 1-1.17-.5L3 19.24V8.62q0-.33.24-.55L3.32 8zm12.5.29v10.73q0 .33-.24.55l-.08.07-5.18 3.64V7.17l4.32-3.03a.75.75 0 0 1 1.17.5m-11-.3 4 2.82v12.47l-4-2.82z"/></g>
+<text x="152" y="570.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Five kinds, one path</text>
+<text x="152" y="607.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">The steps never change. Only who asks and what you check.</text>
+</g>
+</svg>

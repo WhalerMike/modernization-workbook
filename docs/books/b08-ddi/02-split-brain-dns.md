@@ -30,6 +30,8 @@ Split-brain DNS is the condition in which a query for the same name returns diff
 
 Different answers are not always a fault. Intentional split-horizon DNS, in which the same name resolves to a private address for internal callers and a public address for external ones, is common and legitimate when it is designed, documented and governed. The problem is the unintentional kind: an internal view that has gone stale, an external answer that is wrong for some callers but not others, or a security rule (an RPZ block, a DNS firewall rule) that applies in one view and not the other.
 
+The words are used two ways. Microsoft's Windows Server documentation calls the intentional design split-brain DNS as well: two versions of one zone, one for internal users and one for external users.[^c02-winsb] This book keeps split-horizon for the design and split-brain for the unplanned kind. In both, DNS doesn't know where a person is. The answer depends on which resolver was asked and the network the query came from, so a laptop at home on a VPN that uses the agency's resolvers gets the internal answer, and a browser in the office that sends DNS over HTTPS to a public resolver gets the external one.
+
 When several independent DNS systems hold copies of the same names with no shared state, unintentional split-brain is close to guaranteed. Each copy drifts on its own schedule, no mechanism pulls them back together, and no single team can see the whole (Chapter 01).
 
 ## Private-IP split-brain: the cross-cloud case
@@ -88,6 +90,7 @@ The evidence cost is just as real. Without a unified DDI plane, agencies struggl
 [← Previous: Chapter 01 — DNS Is Now the Control Plane](01-dns-is-the-control-plane.md) · [Book index](index.md) · [Next: Chapter 03 — Federal Requirements: NIST SP 800-81, FedRAMP and Zero Trust →](03-federal-requirements.md)
 :::
 
+[^c02-winsb]: Microsoft Learn, "Use DNS Policy for Split-Brain DNS Deployment," <https://learn.microsoft.com/en-us/windows-server/networking/dns/deploy/split-brain-dns-deployment> (accessed Jan 1, 2027). Two versions of a single zone, one for internal and one for external users.
 [^c02-azstoragepe]: Microsoft Learn, "Use private endpoints for Azure Storage," DNS changes for private endpoints, <https://learn.microsoft.com/en-us/azure/storage/common/storage-private-endpoints> (accessed Oct 20, 2026). The CNAME is updated to an alias in the `privatelink` subdomain, a private DNS zone holds the A records, and resolution differs inside and outside the virtual network.
 [^c02-azpedns]: Microsoft Learn, "Azure Private Endpoint private DNS zone values," <https://learn.microsoft.com/en-us/azure/private-link/private-endpoint-dns> (accessed Oct 20, 2026). The public `privatelink` CNAME chain "is deliberately resolvable from anywhere on the internet so that hybrid and gradual-migration scenarios continue to work"; DNS resolution and access control are independent.
 [^c02-r53]: AWS, *Amazon Route 53 Developer Guide*, "What is Route 53 VPC Resolver?," <https://docs.aws.amazon.com/Route53/latest/DeveloperGuide/resolver.html> (accessed Oct 20, 2026). Outbound endpoints and forwarding rules; formerly named Route 53 Resolver.

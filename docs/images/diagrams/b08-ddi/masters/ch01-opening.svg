@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1164" viewBox="0 0 1536 1164" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">DNS is now the control plane</title>
+<desc id="figure-desc">Chapter overview. Every connection starts with a name, and the answer decides much more than an address. Part 1, someone asks: people on laptops and phones, servers in the data center, cloud systems and field offices ask where a name is, for example payments.int.agency.example. Part 2, one set of rules answers, written once and used everywhere: DNS for names, DHCP to hand out addresses and IPAM for the list of addresses. The same rules reach all six systems: on-premises DNS, Amazon Route 53, Azure DNS, Google Cloud DNS, Oracle Cloud DNS and VMware NSX. Part 3, the answer decides six things: if traffic stays on a private path, which Microsoft 365 front door is used, if a known-bad site is blocked, if a certificate is still good, which service a policy is looking at, and which applications a name covers. When six systems do not share, the same name gets two answers, certificate checks fail, access is denied for no clear reason, and traffic takes the wrong road. Settle five decisions first, within 90 days: where the office edge sends lookups, the order of the forwarders, who owns forwarding in each cloud, what DNS Active Directory still runs, and if everyone can reach the certificate check. Whoever governs the name layer governs the enterprise, and DNS problems rarely look like DNS problems.</desc>
+<metadata id="figure-record">
+  <fmw:id>b08-ddi/ch01-opening</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b08-ddi/01-dns-is-the-control-plane.md</fmw:used-in>
+  <fmw:source>docs/books/b08-ddi/01-dns-is-the-control-plane.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="cl-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fae78"/><stop offset="1" stop-color="#15945c"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="1164" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">DNS Is Now the Control Plane</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Every connection starts with a name. The answer decides much more than an address.</text>
+</g>
+<g id="someone-asks" data-name="someone-asks">
+<rect x="29" y="130" width="402" height="563" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="30" y="129.5" width="400" height="561.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="30" y="128" width="400" height="560" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M30 220V138a10 10 0 0 1 10-10H420a10 10 0 0 1 10 10V220Z" fill="url(#hSl)"/>
+<text x="50" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="74" cy="174" r="25" fill="#fff"/>
+<text x="74" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#5b6f8c" text-anchor="middle">1</text>
+<text x="114" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">Someone asks</text>
+<text x="114" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">&quot;Where is this name?&quot;</text>
+</g>
+<g id="people-50-240" data-name="people-50-240">
+<rect x="50" y="240" width="360" height="74" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.7"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(64 252) scale(1.04)"><circle cx="10.5" cy="16" r="5.6" fill="#4c648c"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#4c648c"/><circle cx="37.5" cy="16" r="5.6" fill="#4c648c"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4c648c"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-slate)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-slate)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="130" y="273.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#33475f">People</text>
+<text x="130" y="300.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">On laptops and phones</text>
+</g>
+<g id="servers-50-324" data-name="servers-50-324">
+<rect x="50" y="324" width="360" height="74" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.7"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(59.42 331.42) scale(2.46500)" fill="url(#ci-slate)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="130" y="357.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#33475f">Servers</text>
+<text x="130" y="384.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">In your data center</text>
+</g>
+<g id="cloud-systems-50-408" data-name="cloud-systems-50-408">
+<rect x="50" y="408" width="360" height="74" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.7"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(64 420) scale(1.04)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-slate)"/></g>
+<text x="130" y="441.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#33475f">Cloud systems</text>
+<text x="130" y="468.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">In five different clouds</text>
+</g>
+<g id="field-offices-50-492" data-name="field-offices-50-492">
+<rect x="50" y="492" width="360" height="74" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.7"/>
+<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(64 504) scale(1.04)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-slate)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
+<text x="130" y="525.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#33475f">Field offices</text>
+<text x="130" y="552.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">Over the wide-area network</text>
+<rect x="50" y="582" width="360" height="88" rx="9" fill="#5b6f8c" stroke="#5b6f8c" stroke-width="1"/>
+<text x="230" y="616" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="500" fill="#fff" text-anchor="middle">For example:</text>
+<text x="230" y="648" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#fff" text-anchor="middle">payments.int.agency.example</text>
+</g>
+<g id="one-set-of-rules-answers" data-name="one-set-of-rules-answers">
+<rect x="481" y="130" width="532" height="563" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="482" y="129.5" width="530" height="561.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="482" y="128" width="530" height="560" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M482 220V138a10 10 0 0 1 10-10H1002a10 10 0 0 1 10 10V220Z" fill="url(#hP)"/>
+<text x="502" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="526" cy="174" r="25" fill="#fff"/>
+<text x="526" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#6a35e0" text-anchor="middle">2</text>
+<text x="566" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">One set of rules answers</text>
+<text x="566" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">Written once, used everywhere</text>
+</g>
+<g id="dns" data-name="dns">
+<rect x="502" y="240" width="158" height="148" rx="9" fill="#fff" stroke="#8250f0" stroke-width="1.7"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(554 253) scale(1.12)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#4a14c6" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#4a14c6" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#4a14c6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="581" y="334" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#5a1fcf" text-anchor="middle">DNS</text>
+<text x="581" y="358" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.43" font-weight="400" fill="#1f2a44" text-anchor="middle">Names</text>
+</g>
+<g id="dhcp" data-name="dhcp">
+<rect x="668" y="240" width="158" height="148" rx="9" fill="#fff" stroke="#8250f0" stroke-width="1.7"/>
+<g id="icon-fluent-server-24-filled-2" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(715.05 248.05) scale(2.66220)" fill="url(#ci-purple)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="747" y="334" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#5a1fcf" text-anchor="middle">DHCP</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.43" text-anchor="middle"><tspan x="747" y="358" font-weight="400" fill="#1f2a44">Hands out</tspan><tspan x="747" y="379.27" font-weight="400" fill="#1f2a44">addresses</tspan></text>
+</g>
+<g id="ipam" data-name="ipam">
+<rect x="834" y="240" width="158" height="148" rx="9" fill="#fff" stroke="#8250f0" stroke-width="1.7"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(886 253) scale(1.12)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-purple)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="913" y="334" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#5a1fcf" text-anchor="middle">IPAM</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.43" text-anchor="middle"><tspan x="913" y="358" font-weight="400" fill="#1f2a44">The list of</tspan><tspan x="913" y="379.27" font-weight="400" fill="#1f2a44">addresses</tspan></text>
+</g>
+<g id="six" data-name="six">
+<text x="747" y="420" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#5a1fcf" text-anchor="middle">The same rules reach all six systems</text>
+</g>
+<g id="azure-dns-502-516" data-name="azure-dns-502-516">
+<rect x="502" y="516" width="241" height="70" rx="9" fill="#fff" stroke="#8250f0" stroke-width="1.7"/>
+<g id="icon-cloud-2" data-fmw-original="fmw:color:cloud" transform="translate(516 529) scale(0.92)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-purple)"/></g>
+<text x="576" y="559" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#5a1fcf">Azure DNS</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="vmware-nsx-751-596" data-name="vmware-nsx-751-596">
+<rect x="751" y="596" width="241" height="70" rx="9" fill="#fff" stroke="#8250f0" stroke-width="1.7"/>
+<g id="icon-fluent-server-24-filled-3" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(760.97 604.97) scale(2.16920)" fill="url(#ci-purple)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="825" y="639" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#5a1fcf">VMware NSX</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="on-premises-dns" data-name="on-premises-dns">
+<rect x="502" y="436" width="241" height="70" rx="9" fill="#fff" stroke="#8250f0" stroke-width="1.7"/>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="532.86" cy="490.57" rx="16.26" ry="1.26" fill="#0b1a33" opacity=".16"/>
+<path d="M517.76 450.85L531.12 447.93V491.24L517.76 487.87Z" fill="url(#tw-side)"/><path d="M517.76 450.85L530.54 446.36L546.8 447.93V448.72H531.12Z" fill="#5a667a"/>
+<path d="M531.12 447.93H546.8V489.89L531.12 491.24Z" fill="url(#tw-front)"/><path d="M531.12 447.93V491.24" stroke="#7b889d" stroke-width="0.35"/>
+<rect x="532.69" y="450.85" width="12.55" height="3.05" rx="0.23" fill="#0a0e15" stroke="#3d4859" stroke-width="0.15"/>
+<rect x="533.19" y="453.09" width="11.54" height="0.49" rx="0.18" fill="url(#tw-led)"/>
+<rect x="532.69" y="454.53" width="12.55" height="3.05" rx="0.23" fill="#0a0e15" stroke="#3d4859" stroke-width="0.15"/>
+<rect x="533.19" y="456.77" width="11.54" height="0.49" rx="0.18" fill="url(#tw-led)"/>
+<rect x="532.69" y="458.21" width="12.55" height="3.05" rx="0.23" fill="#0a0e15" stroke="#3d4859" stroke-width="0.15"/>
+<rect x="533.19" y="460.45" width="11.54" height="0.49" rx="0.18" fill="url(#tw-led)"/>
+<rect x="532.69" y="461.89" width="12.55" height="3.05" rx="0.23" fill="#0a0e15" stroke="#3d4859" stroke-width="0.15"/>
+<rect x="533.19" y="464.13" width="11.54" height="0.49" rx="0.18" fill="url(#tw-led)"/>
+<rect x="532.69" y="465.57" width="12.55" height="3.05" rx="0.23" fill="#0a0e15" stroke="#3d4859" stroke-width="0.15"/>
+<rect x="533.19" y="467.81" width="11.54" height="0.49" rx="0.18" fill="url(#tw-led)"/>
+<rect x="532.69" y="470.15" width="12.55" height="14.81" rx="0.23" fill="#0a0e15" stroke="#323c4b" stroke-width="0.15"/>
+<rect x="533.31" y="470.95" width="11.29" height="0.4" rx="0.09" fill="#2b3442"/>
+<rect x="533.31" y="472.19" width="11.29" height="0.4" rx="0.09" fill="#2b3442"/>
+<rect x="533.31" y="473.42" width="11.29" height="0.4" rx="0.09" fill="#2b3442"/>
+<rect x="533.31" y="474.66" width="11.29" height="0.4" rx="0.09" fill="#2b3442"/>
+<rect x="533.31" y="475.89" width="11.29" height="0.4" rx="0.09" fill="#2b3442"/>
+<rect x="533.31" y="477.13" width="11.29" height="0.4" rx="0.09" fill="#2b3442"/>
+<rect x="533.31" y="478.36" width="11.29" height="0.4" rx="0.09" fill="#2b3442"/>
+<rect x="533.31" y="479.59" width="11.29" height="0.4" rx="0.09" fill="#2b3442"/>
+<rect x="533.31" y="480.83" width="11.29" height="0.4" rx="0.09" fill="#2b3442"/>
+<rect x="533.31" y="482.06" width="11.29" height="0.4" rx="0.09" fill="#2b3442"/>
+<rect x="533.31" y="483.3" width="11.29" height="0.4" rx="0.09" fill="#2b3442"/>
+<circle cx="538.96" cy="487.65" r="0.76" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.32"/></g>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(530.96 463.96) scale(0.66)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="572" y="466" font-weight="700" fill="#5a1fcf">On-premises</tspan><tspan x="572" y="490.2" font-weight="700" fill="#5a1fcf">DNS</tspan></text>
+</g>
+<g id="amazon-route-53" data-name="amazon-route-53">
+<rect x="751" y="436" width="241" height="70" rx="9" fill="#fff" stroke="#8250f0" stroke-width="1.7"/>
+<g id="icon-cloud-3" data-fmw-original="fmw:color:cloud" transform="translate(765 449) scale(0.92)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-purple)"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="821" y="466" font-weight="700" fill="#5a1fcf">Amazon Route</tspan><tspan x="821" y="490.2" font-weight="700" fill="#5a1fcf">53</tspan></text>
+</g>
+<g id="google-cloud-dns" data-name="google-cloud-dns">
+<rect x="751" y="516" width="241" height="70" rx="9" fill="#fff" stroke="#8250f0" stroke-width="1.7"/>
+<g id="icon-cloud-4" data-fmw-original="fmw:color:cloud" transform="translate(765 529) scale(0.92)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-purple)"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="821" y="546" font-weight="700" fill="#5a1fcf">Google Cloud</tspan><tspan x="821" y="570.2" font-weight="700" fill="#5a1fcf">DNS</tspan></text>
+</g>
+<g id="oracle-cloud-dns" data-name="oracle-cloud-dns">
+<rect x="502" y="596" width="241" height="70" rx="9" fill="#fff" stroke="#8250f0" stroke-width="1.7"/>
+<g id="icon-cloud-5" data-fmw-original="fmw:color:cloud" transform="translate(516 609) scale(0.92)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-purple)"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="572" y="626" font-weight="700" fill="#5a1fcf">Oracle Cloud</tspan><tspan x="572" y="650.2" font-weight="700" fill="#5a1fcf">DNS</tspan></text>
+</g>
+<g id="the-answer-decides" data-name="the-answer-decides">
+<rect x="1063" y="130" width="444" height="563" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1064" y="129.5" width="442" height="561.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1064" y="128" width="442" height="560" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1064 220V138a10 10 0 0 1 10-10H1496a10 10 0 0 1 10 10V220Z" fill="url(#hG)"/>
+<text x="1084" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="1108" cy="174" r="25" fill="#fff"/>
+<text x="1108" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#0a7a4b" text-anchor="middle">3</text>
+<text x="1148" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">The answer decides</text>
+<text x="1148" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">Six jobs, not one</text>
+</g>
+<g id="private-path-1084-232" data-name="private-path-1084-232">
+<rect x="1084" y="232" width="402" height="68" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.7"/>
+<g id="icon-fluent-lock-closed-48-filled-1" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(1093.79 238.79) scale(1.13390)" fill="url(#ci-green)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text x="1160" y="262.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#076540">Private path</text>
+<text x="1160" y="289.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">Stay off the internet</text>
+</g>
+<g id="front-door-1084-307" data-name="front-door-1084-307">
+<rect x="1084" y="307" width="402" height="68" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.7"/>
+<g id="icon-cloud-6" data-fmw-original="fmw:color:cloud" transform="translate(1098 318) scale(0.96)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-green)"/></g>
+<text x="1160" y="337.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#076540">Front door</text>
+<text x="1160" y="364.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">Which Microsoft 365 entrance</text>
+</g>
+<g id="blocked-or-not-1084-382" data-name="blocked-or-not-1084-382">
+<rect x="1084" y="382" width="402" height="68" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.7"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(1098 393) scale(0.96)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-green)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1160" y="412.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#076540">Blocked or not</text>
+<text x="1160" y="439.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">Stop a known-bad site</text>
+</g>
+<g id="certificate-check-1084-457" data-name="certificate-check-1084-457">
+<rect x="1084" y="457" width="402" height="68" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.7"/>
+<g id="icon-ribbon-1" data-fmw-original="fmw:color:ribbon" transform="translate(1098 468) scale(0.96)"><path d="M14 25L9 45L17.5 41L24 46L30.5 41L39 45L34 25Z" fill="#08734b"/><circle cx="24" cy="17.5" r="15" fill="url(#ci-green)"/><path d="M24 8.5L26.8 14.2L33 15.1L28.5 19.5L29.6 25.7L24 22.8L18.4 25.7L19.5 19.5L15 15.1L21.2 14.2Z" fill="#fff"/></g>
+<text x="1160" y="487.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#076540">Certificate check</text>
+<text x="1160" y="514.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">Is it still good?</text>
+</g>
+<g id="which-service-1084-532" data-name="which-service-1084-532">
+<rect x="1084" y="532" width="402" height="68" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.7"/>
+<g id="icon-fluent-fingerprint-48-filled-1" data-fmw-icon="fluent/fingerprint_48_filled.svg" data-fmw-icon-sha256="cf60f9a0649b876222f2607b9ad9873f78dc914026dd40d502dfef41157a0b54" transform="translate(1093.79 538.79) scale(1.13390)" fill="url(#ci-green)"><path d="M15.25 9.9c2.32-1.34 5.6-2.02 9.02-1.88 3.43.14 6.83 1.08 9.4 2.8a1.5 1.5 0 1 0 1.66-2.5c-3.12-2.09-7.1-3.14-10.94-3.3s-7.7.59-10.64 2.28a1.5 1.5 0 0 0 1.5 2.6m10.46.9a1.5 1.5 0 0 0-.42 2.97c5.7.8 9.07 4.03 11.1 7.34a22 22 0 0 1 2.84 7.62 1.5 1.5 0 0 0 2.97-.46c-.17-1.05-.9-4.9-3.25-8.73a18 18 0 0 0-13.24-8.75m-6.88 10.5c-3.66 2.95-5.82 9.32-1.85 17.55a1.5 1.5 0 0 1-2.7 1.3c-4.45-9.21-2.3-17.2 2.67-21.19a11.3 11.3 0 0 1 8.7-2.47c3.17.45 6.23 2.3 8.64 5.63a1.5 1.5 0 0 1-2.43 1.76c-2-2.77-4.38-4.1-6.63-4.42a8.3 8.3 0 0 0-6.4 1.84m4.65 19.54c-2.48-5.08-3.2-9.33-2.72-12.1a4.7 4.7 0 0 1 1.32-2.8c.57-.51 1.38-.8 2.53-.7 1.55.15 2.24.65 2.66 1.2.5.67.78 1.63 1.1 3.08l.12.54c.59 2.71 1.38 6.37 5.1 9.2a1.5 1.5 0 0 0 1.82-2.4c-2.82-2.14-3.4-4.79-4-7.54l-.11-.46c-.3-1.38-.7-2.96-1.64-4.22-1.03-1.37-2.57-2.17-4.77-2.38a6.2 6.2 0 0 0-4.8 1.43 7.6 7.6 0 0 0-2.3 4.55c-.6 3.63.37 8.54 2.99 13.91a1.5 1.5 0 0 0 2.7-1.31M11.6 10.96a1.5 1.5 0 0 1-.1 2.12 18 18 0 0 0-3.32 4.16 1.5 1.5 0 0 1-2.6-1.48c.42-.76 1.74-2.92 3.9-4.9a1.5 1.5 0 0 1 2.12.1m24.86 17.51a1.5 1.5 0 1 0-2.94.56c.56 2.97 1.93 5.45 4.43 7a1.5 1.5 0 0 0 1.58-2.56c-1.6-.99-2.62-2.62-3.07-5m-12.33.03a1.5 1.5 0 0 1 1.62 1.37c.46 5.4 3.15 8.8 3.88 9.64a1.5 1.5 0 1 1-2.25 1.98 20 20 0 0 1-4.62-11.37 1.5 1.5 0 0 1 1.37-1.62M20.1 14.23a1.5 1.5 0 0 0-1.19-2.75c-6.86 2.98-10 8.05-11.37 12.62a24 24 0 0 0-.8 9.6 1.5 1.5 0 0 0 2.97-.4c-.12-.87-.46-4.41.7-8.35 1.16-3.88 3.79-8.16 9.7-10.72"/></g>
+<text x="1160" y="562.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#076540">Which service</text>
+<text x="1160" y="589.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">The name policy looks at</text>
+</g>
+<g id="which-apps-1084-607" data-name="which-apps-1084-607">
+<rect x="1084" y="607" width="402" height="68" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.7"/>
+<g id="icon-apps-1" data-fmw-original="fmw:color:apps" transform="translate(1098 618) scale(0.96)"><rect x="4" y="4" width="18.5" height="18.5" rx="3" fill="url(#ci-green)"/><rect x="25.5" y="4" width="18.5" height="18.5" rx="3" fill="url(#cl-green)"/><rect x="4" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#cl-green)"/><rect x="25.5" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#ci-green)"/></g>
+<text x="1160" y="637.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#076540">Which apps</text>
+<text x="1160" y="664.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">One name can cover many</text>
+</g>
+<g id="what-goes-wrong-when-six-systems-do-not-share-30" data-name="what-goes-wrong-when-six-systems-do-not-share-30">
+<rect x="30" y="710" width="1476" height="150" rx="13" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="54" y="750" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">What goes wrong when six systems do not share</text>
+</g>
+<g id="two-answers-54-764" data-name="two-answers-54-764">
+<rect x="54" y="764" width="344" height="80" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.7"/>
+<g id="icon-fluent-question-circle-48-filled-1" data-fmw-icon="fluent/question_circle_48_filled.svg" data-fmw-icon-sha256="9c618d0b6fa59c45781639146d1cb1ac03cc94fe1765c6768c63b7ffd3d646ca" transform="translate(63.42 774.42) scale(1.23250)" fill="url(#ci-red)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m.25 28a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3m0-19A6.37 6.37 0 0 0 18 19.25a1.25 1.25 0 0 0 2.47.25l.02-.12.02-.32a3.9 3.9 0 0 1 3.74-3.56A3.87 3.87 0 0 1 28 19.25c0 1.19-.42 2.04-1.62 3.4l-.2.23-1.03 1.1c-1.64 1.77-2.32 2.99-2.31 4.78a1.25 1.25 0 0 0 2.44.35l.03-.12.02-.12v-.13l.01-.16c.04-.8.4-1.49 1.28-2.5l.19-.22 1.01-1.08c1.91-2.06 2.68-3.41 2.68-5.53A6.36 6.36 0 0 0 24.25 13"/></g>
+<text x="134" y="800.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#b01616">Two answers</text>
+<text x="134" y="827.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">For the same name</text>
+</g>
+<g id="certificate-errors-416-764" data-name="certificate-errors-416-764">
+<rect x="416" y="764" width="344" height="80" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.7"/>
+<g id="icon-ribbon-2" data-fmw-original="fmw:color:ribbon" transform="translate(430 779) scale(1.04)"><path d="M14 25L9 45L17.5 41L24 46L30.5 41L39 45L34 25Z" fill="#b01616"/><circle cx="24" cy="17.5" r="15" fill="url(#ci-red)"/><path d="M24 8.5L26.8 14.2L33 15.1L28.5 19.5L29.6 25.7L24 22.8L18.4 25.7L19.5 19.5L15 15.1L21.2 14.2Z" fill="#fff"/></g>
+<text x="496" y="800.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#b01616">Certificate errors</text>
+<text x="496" y="827.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">The check cannot finish</text>
+</g>
+<g id="access-denied-778-764" data-name="access-denied-778-764">
+<rect x="778" y="764" width="344" height="80" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.7"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(787.42 774.42) scale(1.23250)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="858" y="800.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#b01616">Access denied</text>
+<text x="858" y="827.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">For no clear reason</text>
+</g>
+<g id="wrong-road-1140-764" data-name="wrong-road-1140-764">
+<rect x="1140" y="764" width="344" height="80" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.7"/>
+<g id="icon-fluent-road-cone-48-filled-1" data-fmw-icon="fluent/road_cone_48_filled.svg" data-fmw-icon-sha256="d0085da5c91cf507d64ec2dfb546fe0aedd355369cd2bcd7ca6cf8a8f04f1574" transform="translate(1149.42 774.42) scale(1.23250)" fill="url(#ci-red)"><path d="M22.39 4a2.5 2.5 0 0 0-2.43 1.91A651 651 0 0 1 15.19 24H25.5a1.5 1.5 0 1 1 0 3H14.36l-1.1 4H27.5a1.5 1.5 0 0 1 0 3H12.44q-.97 3.6-1.86 7H5.5a1.5 1.5 0 0 0 0 3h37a1.5 1.5 0 1 0 0-3h-5.08L28.05 5.86A2.5 2.5 0 0 0 25.63 4z"/></g>
+<text x="1220" y="800.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#b01616">Wrong road</text>
+<text x="1220" y="827.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">Traffic goes the long way</text>
+</g>
+<g id="settle-these-five-first-within-90-days-30" data-name="settle-these-five-first-within-90-days-30">
+<rect x="30" y="880" width="1476" height="160" rx="13" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<text x="54" y="920" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">Settle these five first, within 90 days</text>
+</g>
+<g id="where-the-office-edge-sends-lookups" data-name="where-the-office-edge-sends-lookups">
+<rect x="54" y="934" width="274" height="90" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.7"/>
+<circle cx="80" cy="979" r="17" fill="#d96a10"/>
+<text x="80" y="985.12" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.74" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="108" y="973" font-weight="600" fill="#a04a00">Where the office</tspan><tspan x="108" y="998.62" font-weight="600" fill="#a04a00">edge sends lookups</tspan></text>
+</g>
+<g id="the-order-of-the-forwarders" data-name="the-order-of-the-forwarders">
+<rect x="343" y="934" width="274" height="90" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.7"/>
+<circle cx="369" cy="979" r="17" fill="#d96a10"/>
+<text x="369" y="985.12" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.74" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="397" y="973" font-weight="600" fill="#a04a00">The order of the</tspan><tspan x="397" y="998.62" font-weight="600" fill="#a04a00">forwarders</tspan></text>
+</g>
+<g id="who-owns-forwarding-in-each-cloud" data-name="who-owns-forwarding-in-each-cloud">
+<rect x="632" y="934" width="274" height="90" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.7"/>
+<circle cx="658" cy="979" r="17" fill="#d96a10"/>
+<text x="658" y="985.12" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.74" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="686" y="960" font-weight="600" fill="#a04a00">Who owns</tspan><tspan x="686" y="985.62" font-weight="600" fill="#a04a00">forwarding in each</tspan><tspan x="686" y="1011.24" font-weight="600" fill="#a04a00">cloud</tspan></text>
+</g>
+<g id="what-dns-active-directory-still-runs" data-name="what-dns-active-directory-still-runs">
+<rect x="921" y="934" width="274" height="90" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.7"/>
+<circle cx="947" cy="979" r="17" fill="#d96a10"/>
+<text x="947" y="985.12" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.74" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="975" y="973" font-weight="600" fill="#a04a00">What DNS Active</tspan><tspan x="975" y="998.62" font-weight="600" fill="#a04a00">Directory still runs</tspan></text>
+</g>
+<g id="can-everyone-reach-the-certificate-check" data-name="can-everyone-reach-the-certificate-check">
+<rect x="1210" y="934" width="274" height="90" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.7"/>
+<circle cx="1236" cy="979" r="17" fill="#d96a10"/>
+<text x="1236" y="985.12" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.74" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="1264" y="960" font-weight="600" fill="#a04a00">Can everyone reach</tspan><tspan x="1264" y="985.62" font-weight="600" fill="#a04a00">the certificate</tspan><tspan x="1264" y="1011.24" font-weight="600" fill="#a04a00">check?</tspan></text>
+</g>
+<g id="bar" data-name="bar">
+<rect x="30" y="1060" width="1476" height="84" rx="12" fill="#0b2a5b"/>
+<text x="768" y="1096" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff" text-anchor="middle">Whoever governs the name layer governs the enterprise</text>
+<text x="768" y="1127" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#dbe7ff" text-anchor="middle">DNS problems rarely look like DNS problems</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M432 408L452 408" stroke="#5b6f8c" stroke-width="13" fill="none" stroke-linejoin="round"/>
+<path d="M448.0 388L478 408L448.0 428Z" fill="#5b6f8c"/>
+<path d="M1014 408L1034 408" stroke="#6a35e0" stroke-width="13" fill="none" stroke-linejoin="round"/>
+<path d="M1030.0 388L1060 408L1030.0 428Z" fill="#6a35e0"/>
+</g>
+</svg>

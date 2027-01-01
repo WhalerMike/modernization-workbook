@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="802" viewBox="0 0 1536 802" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Fast is not the same as repeatable</title>
+<desc id="figure-desc">Fast is not the same as repeatable: a script can be quick and still give a new answer each time. Is it quick? Automated, yes; automated and repeatable, yes. Same answer every time? Maybe not; yes. Does it say where each fact came from? Maybe; always. Can someone else check it? Not for sure; yes, run it again. Repeatable is the harder one and the one that counts, because it lets an assessor check your work without you.</desc>
+<metadata id="figure-record">
+  <fmw:id>b13-governance/ch05-fast-or-repeatable</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b13-governance/05-deterministic-governance.md</fmw:used-in>
+  <fmw:source>docs/books/b13-governance/05-deterministic-governance.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="802" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Fast Is Not the Same as Repeatable</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">A script can be quick and still give a new answer each time.</text>
+</g>
+<g id="table" data-name="table">
+<text x="660" y="160" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#d96a10" text-anchor="middle">Automated</text>
+<text x="1180" y="160" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0a7a4b" text-anchor="middle">Automated and repeatable</text>
+</g>
+<g id="is-it-quick" data-name="is-it-quick">
+<rect x="35" y="186" width="1466" height="101" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="185.5" width="1464" height="99.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="184" width="1464" height="98" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="64" y="242" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#33475f">Is it quick?</text>
+<rect x="470" y="202" width="380" height="62" rx="8" fill="#d96a10"/>
+<text x="660" y="242" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#fff" text-anchor="middle">Yes</text>
+<rect x="900" y="202" width="560" height="62" rx="8" fill="#0a7a4b"/>
+<text x="1180" y="242" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#fff" text-anchor="middle">Yes</text>
+</g>
+<g id="same-answer-every-time" data-name="same-answer-every-time">
+<rect x="35" y="298" width="1466" height="101" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="297.5" width="1464" height="99.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="296" width="1464" height="98" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="64" y="354" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#33475f">Same answer every time?</text>
+<rect x="470" y="314" width="380" height="62" rx="8" fill="#d96a10"/>
+<text x="660" y="354" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#fff" text-anchor="middle">Maybe not</text>
+<rect x="900" y="314" width="560" height="62" rx="8" fill="#0a7a4b"/>
+<text x="1180" y="354" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#fff" text-anchor="middle">Yes</text>
+</g>
+<g id="does-it-say-where-each-fact-came-from" data-name="does-it-say-where-each-fact-came-from">
+<rect x="35" y="410" width="1466" height="101" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="409.5" width="1464" height="99.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="408" width="1464" height="98" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="64" y="451" font-weight="700" fill="#33475f">Does it say where each fact</tspan><tspan x="64" y="480.5" font-weight="700" fill="#33475f">came from?</tspan></text>
+<rect x="470" y="426" width="380" height="62" rx="8" fill="#d96a10"/>
+<text x="660" y="466" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#fff" text-anchor="middle">Maybe</text>
+<rect x="900" y="426" width="560" height="62" rx="8" fill="#0a7a4b"/>
+<text x="1180" y="466" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#fff" text-anchor="middle">Always</text>
+</g>
+<g id="can-someone-else-check-it" data-name="can-someone-else-check-it">
+<rect x="35" y="522" width="1466" height="101" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="521.5" width="1464" height="99.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="520" width="1464" height="98" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="64" y="578" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#33475f">Can someone else check it?</text>
+<rect x="470" y="538" width="380" height="62" rx="8" fill="#d96a10"/>
+<text x="660" y="578" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#fff" text-anchor="middle">Not for sure</text>
+<rect x="900" y="538" width="560" height="62" rx="8" fill="#0a7a4b"/>
+<text x="1180" y="578" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#fff" text-anchor="middle">Yes. Run it again.</text>
+</g>
+<g id="repeatable-is-the-harder-one-and-the-one-that-counts-36-646" data-name="repeatable-is-the-harder-one-and-the-one-that-counts-36-646">
+<rect x="35" y="648" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="647.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="646" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(56 668) scale(1.62)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#4a14c6" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#4a14c6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="716.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Repeatable is the harder one, and the one that counts</text>
+<text x="152" y="753.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">It lets an assessor check your work without you</text>
+</g>
+</svg>
