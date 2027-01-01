@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="736" viewBox="0 0 1536 736" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Three Lists That Should Agree</title>
+<desc id="figure-desc">Three Lists That Should Agree: When they do not, find out which one is wrong. Microsoft&#x27;s list: Where traffic should go. Your PAC file: Where you told the PCs to go. What the PCs did: Where it really went. The PCs follow the file, but it is the wrong place: Fix the file. The PCs do not follow the file: Something else is steering. Microsoft&#x27;s list is the boss: Do not build your own from what you captured.</desc>
+<metadata id="figure-record">
+  <fmw:id>guides/netdiag-three-lists</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/guides/network-diagnostics.md</fmw:used-in>
+  <fmw:source>docs/books/guides/network-diagnostics.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="cl-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f08a35"/><stop offset="1" stop-color="#ea6f0c"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="736" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Three Lists That Should Agree</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">When they do not, find out which one is wrong.</text>
+</g>
+<g id="microsofts-list-134" data-name="microsofts-list-134">
+<rect x="35" y="136" width="474" height="253" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="472" height="251.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="472" height="250" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(228 158) scale(1.83)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#2c86f5" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#2c86f5" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#2c86f5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="272" y="286" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8" text-anchor="middle">Microsoft&#x27;s list</text>
+<text x="272" y="326.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="middle">Where traffic should go</text>
+</g>
+<g id="your-pac-file-134" data-name="your-pac-file-134">
+<rect x="531" y="136" width="474" height="253" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="532" y="135.5" width="472" height="251.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="532" y="134" width="472" height="250" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-doc-1" data-fmw-original="fmw:color:doc" transform="translate(724 158) scale(1.83)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-orange)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-orange)"/><path d="M15.5 21H32.5M15.5 28.5H32.5M15.5 36H26" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="768" y="286" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#a04a00" text-anchor="middle">Your PAC file</text>
+<text x="768" y="326.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="middle">Where you told the PCs to go</text>
+</g>
+<g id="what-the-pcs-did-134" data-name="what-the-pcs-did-134">
+<rect x="1027" y="136" width="474" height="253" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1028" y="135.5" width="472" height="251.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1028" y="134" width="472" height="250" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(1220 158) scale(1.83)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-slate)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#33486e"/></g>
+<text x="1264" y="286" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f" text-anchor="middle">What the PCs did</text>
+<text x="1264" y="326.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="middle">Where it really went</text>
+</g>
+<g id="f" data-name="f">
+
+</g>
+<g id="fix-the-file-36-420" data-name="fix-the-file-36-420">
+<rect x="35" y="422" width="718" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="421.5" width="716" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="420" width="716" height="130" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-doc-2" data-fmw-original="fmw:color:doc" transform="translate(56 442) scale(1.67)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-orange)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-orange)"/><path d="M15.5 21H32.5M15.5 28.5H32.5M15.5 36H26" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="154" y="454" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">The PCs follow the file, but it is the wrong place</text>
+<text x="154" y="484" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Fix the file</text>
+</g>
+<g id="something-else-is-steering-784-420" data-name="something-else-is-steering-784-420">
+<rect x="783" y="422" width="718" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="784" y="421.5" width="716" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="784" y="420" width="716" height="130" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(804 442) scale(1.67)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#b01616" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#b01616" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="902" y="454" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">The PCs do not follow the file</text>
+<text x="902" y="484" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Something else is steering</text>
+</g>
+<g id="microsofts-list-is-the-boss-36-588" data-name="microsofts-list-is-the-boss-36-588">
+<rect x="35" y="590" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="589.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="588" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(56 610) scale(1.62)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-purple)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="658.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Microsoft&#x27;s list is the boss</text>
+<text x="152" y="695.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Do not build your own from what you captured</text>
+</g>
+</svg>
