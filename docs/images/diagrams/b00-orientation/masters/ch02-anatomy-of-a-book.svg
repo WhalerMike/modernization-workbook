@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1024" viewBox="0 0 1536 1024" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">How one book is built</title>
+<desc id="figure-desc">At the top, a gray card for the earlier pages: whitepapers, guides, briefs and case studies. A dashed arrow leads right to a gray card: archived and redirected, so old addresses forward to the new chapters. An arrow labeled consolidated into leads down to a central blue panel, the book: one opening question, Why, What, Who and How chapters, and appendices. Two purple cards feed the book from either side: the verification file, with a claims log and carry-forward ledger for each chapter, and the figures, checked against the chapter. Three green arrows lead down from the book: site chapters, with footnoted, dated sources; the Word edition, rebuilt on every deploy; and the 15-minute deck, with narrated, script and captions forms.</desc>
+<metadata id="figure-record">
+  <fmw:id>b00-orientation/ch02-anatomy-of-a-book</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b00-orientation/02-how-to-use-this-workbook.md</fmw:used-in>
+  <fmw:source>docs/books/b00-orientation/02-how-to-use-this-workbook.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b00-orientation/svg/ch02-anatomy-of-a-book.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="cl-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#7436ee"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="cl-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fae78"/><stop offset="1" stop-color="#15945c"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="1024" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">How One Book Is Built</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Four parts, one opening question, checked and published three ways.</text>
+</g>
+<g id="earlier-pages" data-name="earlier-pages">
+<rect x="507" y="132" width="522" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="508" y="131.5" width="520" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="508" y="130" width="520" height="140" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-document-multiple-24-filled-1" data-fmw-icon="fluent/document_multiple_24_filled.svg" data-fmw-icon-sha256="cb4dafca156529ff446499760079c3774a93e2cdd1e4b8bc4f6b4971c960caf7" transform="translate(520.86 153.86) scale(3.84540)" fill="url(#ci-slate)"><path d="M4 4.25C4 3.01 5 2 6.25 2h4.25v4.75C10.5 7.99 11.51 9 12.75 9h4.75v8.25c0 1.24-1 2.25-2.25 2.25h-9c-1.24 0-2.25-1-2.25-2.25z"/><path d="M12 6.75V2.47l.22.19 4.62 4.62.2.22h-4.29a.75.75 0 0 1-.75-.75"/><path d="M8.75 22c-.98 0-1.81-.63-2.12-1.5h8.62c1.8 0 3.25-1.46 3.25-3.25V8.94l.84.84c.42.42.66 1 .66 1.59v5.88A4.75 4.75 0 0 1 15.25 22z"/></g>
+<text x="626" y="175.69" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">Earlier pages</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="626" y="210.92" font-weight="400" fill="#1f2a44">Whitepapers, guides, briefs and case</tspan><tspan x="626" y="239.73" font-weight="400" fill="#1f2a44">studies</tspan></text>
+</g>
+<g id="archived-and-redirected" data-name="archived-and-redirected">
+<rect x="1109" y="132" width="392" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1110" y="131.5" width="390" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1110" y="130" width="390" height="140" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-archive-48-filled-1" data-fmw-icon="fluent/archive_48_filled.svg" data-fmw-icon-sha256="fc7bf5cb388bd6c247e787641ed08f9ac109e23b4023ac67b8e17b03b8dc6469" transform="translate(1124.14 162.14) scale(1.57760)" fill="url(#ci-slate)"><path d="M8 17.4q.48.1 1 .1h30q.52 0 1-.1v18.35C40 39.2 37.2 42 33.75 42h-19.5A6.25 6.25 0 0 1 8 35.75zM20.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5zM39 6a3 3 0 0 1 3 3v3.5a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="1214" y="162.24" font-weight="700" fill="#33475f">Archived and</tspan><tspan x="1214" y="190.91" font-weight="700" fill="#33475f">redirected</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"><tspan x="1214" y="220.58" font-weight="400" fill="#1f2a44">Old addresses forward to</tspan><tspan x="1214" y="247.38" font-weight="400" fill="#1f2a44">the new chapters</tspan></text>
+</g>
+<g id="the-book" data-name="the-book">
+<rect x="507" y="368" width="522" height="265" rx="14" fill="#0b2a5b" opacity=".05"/>
+<rect x="508" y="367.5" width="520" height="263.5" rx="13" fill="#0b2a5b" opacity=".08"/>
+<rect x="508" y="366" width="520" height="262" rx="13" fill="#e3eefe" stroke="#1158dc" stroke-width="4"/>
+<g id="icon-fluent-book-open-48-filled-1" data-fmw-icon="fluent/book_open_48_filled.svg" data-fmw-icon-sha256="c980c776efbfdfc32b61c3a5cb656990d9aa1710aad0af5dc0295a0fc357d3cf" transform="translate(718.31 368.31) scale(2.07060)" fill="url(#ci-blue)"><path d="M20 8c1.58 0 3 .66 4 1.73A5.5 5.5 0 0 1 28 8h13a3 3 0 0 1 3 3v26a3 3 0 0 1-3 3H28c-1.58 0-3-.66-4-1.73A5.5 5.5 0 0 1 20 40H7a3 3 0 0 1-3-3V11a3 3 0 0 1 3-3zm2.5 26.5v-21A2.5 2.5 0 0 0 20 11H7v26h13a2.5 2.5 0 0 0 2.5-2.5m3-21v21A2.5 2.5 0 0 0 28 37h13V11H28a2.5 2.5 0 0 0-2.5 2.5"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" text-anchor="middle"><tspan x="768" y="496" font-weight="700" fill="#0b3fb8">The book:</tspan><tspan x="768" y="532" font-weight="700" fill="#0b3fb8">one opening question</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="768" y="574" font-weight="500" fill="#1f2a44">Why, What, Who and How chapters</tspan><tspan x="768" y="605.95" font-weight="500" fill="#1f2a44">Appendices</tspan></text>
+</g>
+<g id="verification-file" data-name="verification-file">
+<rect x="35" y="406" width="390" height="189" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="405.5" width="388" height="187.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="404" width="388" height="186" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-doc-check-1" data-fmw-original="fmw:color:doc-check" transform="translate(56 458) scale(1.62)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-purple)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-purple)"/><path d="M15.5 18.5H27M15.5 25H24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 34L24.6 38.4L33 29" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="154" y="459.04" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Verification file</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="154" y="493.03" font-weight="400" fill="#1f2a44">Claims log and</tspan><tspan x="154" y="521.17" font-weight="400" fill="#1f2a44">carry-forward ledger for</tspan><tspan x="154" y="549.31" font-weight="400" fill="#1f2a44">each chapter</tspan></text>
+</g>
+<g id="figures" data-name="figures">
+<rect x="1111" y="406" width="390" height="189" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1112" y="405.5" width="388" height="187.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1112" y="404" width="388" height="186" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-image-48-filled-1" data-fmw-icon="fluent/image_48_filled.svg" data-fmw-icon-sha256="ecdcfb555d4167fc7902a4c5e0d33cb68183bf9ac127638d713051fdc5f7b800" transform="translate(1124.86 450.86) scale(1.92270)" fill="url(#ci-purple)"><path d="M12.25 6A6.25 6.25 0 0 0 6 12.25v23.5c0 1.36.43 2.61 1.17 3.64l14.36-14.36a3.5 3.5 0 0 1 4.95 0l14.35 14.35A6.2 6.2 0 0 0 42 35.75v-23.5C42 8.8 39.2 6 35.75 6zM34.5 17.5a4 4 0 1 1-8 0 4 4 0 0 1 8 0M39 41.09l-14.3-14.3a1 1 0 0 0-1.4 0L9 41.1c.95.58 2.06.91 3.25.91h23.5q1.81-.02 3.25-.91"/></g>
+<text x="1230" y="473.11" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Figures</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="1230" y="507.1" font-weight="400" fill="#1f2a44">Checked against the</tspan><tspan x="1230" y="535.24" font-weight="400" fill="#1f2a44">chapter</tspan></text>
+</g>
+<g id="site-chapters" data-name="site-chapters">
+<rect x="35" y="762" width="466" height="209" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="761.5" width="464" height="207.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="760" width="464" height="206" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-window-1" data-fmw-original="fmw:color:window" transform="translate(56 815) scale(2)"><rect x="3" y="5" width="42" height="38" rx="5" fill="url(#ci-green)"/><rect x="7.5" y="15" width="33" height="23.5" rx="1.5" fill="#fff"/><circle cx="9.5" cy="10" r="1.7" fill="#fff"/><circle cx="15" cy="10" r="1.7" fill="#fff"/><circle cx="20.5" cy="10" r="1.7" fill="#fff"/></g>
+<text x="172" y="852.59" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#076540">Site chapters</text>
+<text x="172" y="890.34" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Footnoted, dated sources</text>
+</g>
+<g id="word-edition" data-name="word-edition">
+<rect x="535" y="762" width="466" height="209" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="536" y="761.5" width="464" height="207.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="536" y="760" width="464" height="206" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-doc-1" data-fmw-original="fmw:color:doc" transform="translate(556 815) scale(2)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-green)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-green)"/><path d="M15.5 21H32.5M15.5 28.5H32.5M15.5 36H26" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="672" y="852.59" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#076540">Word edition</text>
+<text x="672" y="890.34" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Rebuilt on every deploy</text>
+</g>
+<g id="15-minute-deck" data-name="15-minute-deck">
+<rect x="1035" y="762" width="466" height="209" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036" y="761.5" width="464" height="207.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036" y="760" width="464" height="206" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-presenter-48-filled-1" data-fmw-icon="fluent/presenter_48_filled.svg" data-fmw-icon-sha256="e23fe4084339a8ac7bf8a615e2b01beee03ef8a877c87edab1304a59b05efe23" transform="translate(1047.21 806.21) scale(2.36640)" fill="url(#ci-green)"><path d="M40.75 23a1.25 1.25 0 0 1 .88 2.13L31 35.77v3.98C31 42.1 29.1 44 26.75 44h-5.5A4.25 4.25 0 0 1 17 39.75v-3.98L6.37 25.13A1.25 1.25 0 0 1 7.25 23zm-13.5-7c2.35 0 4.25 1.9 4.25 4.25V21h-15v-.75c0-2.35 1.9-4.25 4.25-4.25zM24 4a5 5 0 1 1 0 10 5 5 0 0 1 0-10"/></g>
+<text x="1172" y="837.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#076540">15-minute deck</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="1172" y="874.93" font-weight="400" fill="#1f2a44">Deck, narrated, script and</tspan><tspan x="1172" y="905.75" font-weight="400" fill="#1f2a44">captions</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M768 274L768 347.7" stroke="#1158dc" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M757 345.5L768 362L779 345.5Z" fill="#1158dc"/>
+<rect x="777" y="302.58" width="200.43" height="30.45" rx="5" fill="#fff"/>
+<text x="786" y="324" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="700" fill="#0b3fb8">consolidated into</text>
+<path d="M1032 200L1091.7 200" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round" stroke-dasharray="10 7"/>
+<path d="M1089.5 189L1106 200L1089.5 211Z" fill="#5b6f8c"/>
+<path d="M428 497L487.7 497" stroke="#6a35e0" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M485.5 486L502 497L485.5 508Z" fill="#6a35e0"/>
+<path d="M1108 497L1048.3 497" stroke="#6a35e0" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M1050.5 486L1034 497L1050.5 508Z" fill="#6a35e0"/>
+<path d="M768 632V694M268 694H1268" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M268 694V744" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M257 741.5L268 758L279 741.5Z" fill="#0a7a4b"/>
+<path d="M768 694V744" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M757 741.5L768 758L779 741.5Z" fill="#0a7a4b"/>
+<path d="M1268 694V744" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M1257 741.5L1268 758L1279 741.5Z" fill="#0a7a4b"/>
+</g>
+</svg>

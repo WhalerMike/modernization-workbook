@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1024" viewBox="0 0 1536 1024" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">The external clocks</title>
+<desc id="figure-desc">Two timelines side by side. Federal policy dates, in orange: end of fiscal year 2024, M-22-09 actions, still in force; June 20, 2025, BOD 25-01 mandatory Microsoft 365 policies; November 18, 2026, the M-26-14 logging plan, by the program&#x27;s count; January 1, 2027, FedRAMP Consolidated Rules mandatory; February 5, 2027, BOD 26-02 listed edge devices out; June 11, 2027, last day for new FedRAMP Rev5 applications. Vendor end of support, in red: October 14, 2025, Windows 10 and Exchange 2016 and 2019; July 14, 2026, SQL Server 2016 and SharePoint 2016 and 2019; October 13, 2026, Windows Server 2012 and 2012 R2 Extended Security Updates; January 12, 2027, Windows Server 2016; October 12, 2027, SQL Server 2017; January 9, 2029, Windows Server 2019 and MIM 2016. Both lead to one purple panel: one estate, one governed program.</desc>
+<metadata id="figure-record">
+  <fmw:id>b00-orientation/ch01-external-clocks</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b00-orientation/01-why-modernize-now.md</fmw:used-in>
+  <fmw:source>docs/books/b00-orientation/01-why-modernize-now.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b00-orientation/svg/ch01-external-clocks.svg (the diagram it replaces)</fmw:source>
+  <fmw:source>November 18, 2026 is the program&#x27;s arithmetic, 90 days after August 20, 2026; OMB did not publish it</fmw:source>
+</metadata>
+<defs><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-white" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e3edfc"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient></defs>
+<rect id="background" width="1536" height="1024" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">The External Clocks</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Policy and vendor dates all land on the same estate.</text>
+</g>
+<g id="federal-policy-dates" data-name="federal-policy-dates">
+<rect x="35" y="132" width="716" height="667" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="131.5" width="714" height="665.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="130" width="714" height="664" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M36 204V140a10 10 0 0 1 10-10H740a10 10 0 0 1 10 10V204Z" fill="url(#hO)"/>
+<g id="icon-fluent-calendar-ltr-48-filled-1" data-fmw-icon="fluent/calendar_ltr_48_filled.svg" data-fmw-icon-sha256="bd50b4aacec7025e03addee40cfbae64062cc109a9719b76b61f80c25eaf55e0" transform="translate(50.15 142.15) scale(1.03530)" fill="url(#ci-white)"><path d="M6 12.25C6 8.8 8.8 6 12.25 6h23.5C39.2 6 42 8.8 42 12.25V14H6zm0 4.25v19.25C6 39.2 8.8 42 12.25 42h23.5C39.2 42 42 39.2 42 35.75V16.5zm12 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m6 2.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M15.5 34a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0"/></g>
+<text x="106" y="177.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#fff">Federal policy dates</text>
+<path d="M72 250V742" stroke="#e08a35" stroke-width="4"/>
+<circle cx="72" cy="250" r="11" fill="#fff" stroke="#d96a10" stroke-width="5"/>
+<text x="102" y="258" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#a04a00">End of FY 2024</text>
+<text x="332" y="258" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">M-22-09 actions (still in force)</text>
+<g id="connector-1">
+<path d="M102 299.0L728 299.0" stroke="#e6d3c0" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<circle cx="72" cy="348.4" r="11" fill="#fff" stroke="#d96a10" stroke-width="5"/>
+<text x="102" y="356.4" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#a04a00">June 20, 2025</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="332" y="342.4" font-weight="400" fill="#1f2a44">BOD 25-01 mandatory Microsoft 365</tspan><tspan x="332" y="370.78" font-weight="400" fill="#1f2a44">policies</tspan></text>
+<g id="connector-2">
+<path d="M102 397.4L728 397.4" stroke="#e6d3c0" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<circle cx="72" cy="446.8" r="11" fill="#fff" stroke="#d96a10" stroke-width="5"/>
+<text x="102" y="454.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#a04a00">November 18, 2026</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="332" y="440.8" font-weight="400" fill="#1f2a44">M-26-14 logging plan (the program&#x27;s</tspan><tspan x="332" y="469.18" font-weight="400" fill="#1f2a44">count)</tspan></text>
+<g id="connector-3">
+<path d="M102 495.8L728 495.8" stroke="#e6d3c0" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<circle cx="72" cy="545.2" r="11" fill="#fff" stroke="#d96a10" stroke-width="5"/>
+<text x="102" y="553.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#a04a00">January 1, 2027</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="332" y="539.2" font-weight="400" fill="#1f2a44">FedRAMP Consolidated Rules</tspan><tspan x="332" y="567.58" font-weight="400" fill="#1f2a44">mandatory</tspan></text>
+<g id="connector-4">
+<path d="M102 594.2L728 594.2" stroke="#e6d3c0" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<circle cx="72" cy="643.6" r="11" fill="#fff" stroke="#d96a10" stroke-width="5"/>
+<text x="102" y="651.6" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#a04a00">February 5, 2027</text>
+<text x="332" y="651.6" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">BOD 26-02 listed edge devices out</text>
+<g id="connector-5">
+<path d="M102 692.6L728 692.6" stroke="#e6d3c0" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<circle cx="72" cy="742" r="11" fill="#fff" stroke="#d96a10" stroke-width="5"/>
+<text x="102" y="750" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#a04a00">June 11, 2027</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="332" y="736" font-weight="400" fill="#1f2a44">Last day for new FedRAMP Rev5</tspan><tspan x="332" y="764.38" font-weight="400" fill="#1f2a44">applications</tspan></text>
+</g>
+<g id="vendor-end-of-support" data-name="vendor-end-of-support">
+<rect x="785" y="132" width="716" height="667" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="786" y="131.5" width="714" height="665.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="786" y="130" width="714" height="664" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M786 204V140a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V204Z" fill="url(#hR)"/>
+<g id="icon-fluent-calendar-ltr-48-filled-2" data-fmw-icon="fluent/calendar_ltr_48_filled.svg" data-fmw-icon-sha256="bd50b4aacec7025e03addee40cfbae64062cc109a9719b76b61f80c25eaf55e0" transform="translate(800.15 142.15) scale(1.03530)" fill="url(#ci-white)"><path d="M6 12.25C6 8.8 8.8 6 12.25 6h23.5C39.2 6 42 8.8 42 12.25V14H6zm0 4.25v19.25C6 39.2 8.8 42 12.25 42h23.5C39.2 42 42 39.2 42 35.75V16.5zm12 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m6 2.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M15.5 34a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0"/></g>
+<text x="856" y="177.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#fff">Vendor end of support</text>
+<path d="M822 250V742" stroke="#e46a6a" stroke-width="4"/>
+<circle cx="822" cy="250" r="11" fill="#fff" stroke="#c81e1e" stroke-width="5"/>
+<text x="852" y="258" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#b01616">October 14, 2025</text>
+<text x="1082" y="258" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Windows 10, Exchange 2016 and 2019</text>
+<g id="connector-6">
+<path d="M852 299.0L1478 299.0" stroke="#f0cccc" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<circle cx="822" cy="348.4" r="11" fill="#fff" stroke="#c81e1e" stroke-width="5"/>
+<text x="852" y="356.4" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#b01616">July 14, 2026</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="1082" y="342.4" font-weight="400" fill="#1f2a44">SQL Server 2016, SharePoint 2016 and</tspan><tspan x="1082" y="370.78" font-weight="400" fill="#1f2a44">2019</tspan></text>
+<g id="connector-7">
+<path d="M852 397.4L1478 397.4" stroke="#f0cccc" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<circle cx="822" cy="446.8" r="11" fill="#fff" stroke="#c81e1e" stroke-width="5"/>
+<text x="852" y="454.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#b01616">October 13, 2026</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="1082" y="440.8" font-weight="400" fill="#1f2a44">Windows Server 2012 and 2012 R2</tspan><tspan x="1082" y="469.18" font-weight="400" fill="#1f2a44">(ESU)</tspan></text>
+<g id="connector-8">
+<path d="M852 495.8L1478 495.8" stroke="#f0cccc" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<circle cx="822" cy="545.2" r="11" fill="#fff" stroke="#c81e1e" stroke-width="5"/>
+<text x="852" y="553.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#b01616">January 12, 2027</text>
+<text x="1082" y="553.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Windows Server 2016</text>
+<g id="connector-9">
+<path d="M852 594.2L1478 594.2" stroke="#f0cccc" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<circle cx="822" cy="643.6" r="11" fill="#fff" stroke="#c81e1e" stroke-width="5"/>
+<text x="852" y="651.6" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#b01616">October 12, 2027</text>
+<text x="1082" y="651.6" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">SQL Server 2017</text>
+<g id="connector-10">
+<path d="M852 692.6L1478 692.6" stroke="#f0cccc" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<circle cx="822" cy="742" r="11" fill="#fff" stroke="#c81e1e" stroke-width="5"/>
+<text x="852" y="750" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#b01616">January 9, 2029</text>
+<text x="1082" y="750" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Windows Server 2019, MIM 2016</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M393 798L393 833.7" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M382 831.5L393 848L404 831.5Z" fill="#d96a10"/>
+<path d="M1143 798L1143 833.7" stroke="#c81e1e" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1132 831.5L1143 848L1154 831.5Z" fill="#c81e1e"/>
+</g>
+<g id="one-estate-one-governed-program" data-name="one-estate-one-governed-program">
+<rect x="35" y="852" width="1466" height="141" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="851.5" width="1464" height="139.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="850" width="1464" height="138" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(56 875) scale(1.83)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-purple)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="164" y="907.75" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="33.6" font-weight="700" fill="#5a1fcf">One estate, one governed program</text>
+<text x="164" y="948.04" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Every date assumes the agency knows what it runs, who owns it and what governs it</text>
+</g>
+</svg>

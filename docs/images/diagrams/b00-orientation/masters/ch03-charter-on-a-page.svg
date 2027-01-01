@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="912" viewBox="0 0 1536 912" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">The charter on one page</title>
+<desc id="figure-desc">Four panels, left to right, joined by arrows. The problem, in red: governance hidden in the directory, with structure implicit in the tree, facts copied across stores, drift found late and evidence hard to produce. Six objectives, in blue: one authoritative origin, explicit governance, drift as a finding, controlled waves, no rip-and-replace, and continuous evidence. The approach, in purple, five steps per wave: assess, define the target, plan waves, execute under control, validate and sustain. Success criteria, in green: six, each with a measure, checked at gates G0, G1 and G2, with thresholds set by the agency.</desc>
+<metadata id="figure-record">
+  <fmw:id>b00-orientation/ch03-charter-on-a-page</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b00-orientation/03-the-charter.md</fmw:used-in>
+  <fmw:source>docs/books/b00-orientation/03-the-charter.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b00-orientation/svg/ch03-charter-on-a-page.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient></defs>
+<rect id="background" width="1536" height="912" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">The Charter on One Page</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">From a hidden problem to measured success.</text>
+</g>
+<g id="the-problem" data-name="the-problem">
+<rect x="29" y="142" width="336" height="747" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="30" y="141.5" width="334" height="745.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="30" y="140" width="334" height="744" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M30 216V150a10 10 0 0 1 10-10H354a10 10 0 0 1 10 10V216Z" fill="url(#hR)"/>
+<text x="197" y="188.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#fff" text-anchor="middle">The problem</text>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="181.58" cy="364.7" rx="48.79" ry="3.77" fill="#0b1a33" opacity=".16"/>
+<path d="M136.28 245.54L176.36 236.79V366.72L136.28 356.62Z" fill="url(#tw-side)"/><path d="M136.28 245.54L174.61 232.08L223.4 236.79V239.15H176.36Z" fill="#5a667a"/>
+<path d="M176.36 236.79H223.4V362.68L176.36 366.72Z" fill="url(#tw-front)"/><path d="M176.36 236.79V366.72" stroke="#7b889d" stroke-width="1.05"/>
+<rect x="181.06" y="245.54" width="37.64" height="9.16" rx="0.7" fill="#0a0e15" stroke="#3d4859" stroke-width="0.44"/>
+<rect x="182.57" y="252.28" width="34.62" height="1.48" rx="0.54" fill="url(#tw-led)"/>
+<rect x="181.06" y="256.58" width="37.64" height="9.16" rx="0.7" fill="#0a0e15" stroke="#3d4859" stroke-width="0.44"/>
+<rect x="182.57" y="263.32" width="34.62" height="1.48" rx="0.54" fill="url(#tw-led)"/>
+<rect x="181.06" y="267.62" width="37.64" height="9.16" rx="0.7" fill="#0a0e15" stroke="#3d4859" stroke-width="0.44"/>
+<rect x="182.57" y="274.36" width="34.62" height="1.48" rx="0.54" fill="url(#tw-led)"/>
+<rect x="181.06" y="278.67" width="37.64" height="9.16" rx="0.7" fill="#0a0e15" stroke="#3d4859" stroke-width="0.44"/>
+<rect x="182.57" y="285.4" width="34.62" height="1.48" rx="0.54" fill="url(#tw-led)"/>
+<rect x="181.06" y="289.71" width="37.64" height="9.16" rx="0.7" fill="#0a0e15" stroke="#3d4859" stroke-width="0.44"/>
+<rect x="182.57" y="296.44" width="34.62" height="1.48" rx="0.54" fill="url(#tw-led)"/>
+<rect x="181.06" y="303.44" width="37.64" height="44.43" rx="0.7" fill="#0a0e15" stroke="#323c4b" stroke-width="0.44"/>
+<rect x="182.94" y="305.86" width="33.87" height="1.21" rx="0.27" fill="#2b3442"/>
+<rect x="182.94" y="309.57" width="33.87" height="1.21" rx="0.27" fill="#2b3442"/>
+<rect x="182.94" y="313.27" width="33.87" height="1.21" rx="0.27" fill="#2b3442"/>
+<rect x="182.94" y="316.97" width="33.87" height="1.21" rx="0.27" fill="#2b3442"/>
+<rect x="182.94" y="320.67" width="33.87" height="1.21" rx="0.27" fill="#2b3442"/>
+<rect x="182.94" y="324.38" width="33.87" height="1.21" rx="0.27" fill="#2b3442"/>
+<rect x="182.94" y="328.08" width="33.87" height="1.21" rx="0.27" fill="#2b3442"/>
+<rect x="182.94" y="331.78" width="33.87" height="1.21" rx="0.27" fill="#2b3442"/>
+<rect x="182.94" y="335.48" width="33.87" height="1.21" rx="0.27" fill="#2b3442"/>
+<rect x="182.94" y="339.19" width="33.87" height="1.21" rx="0.27" fill="#2b3442"/>
+<rect x="182.94" y="342.89" width="33.87" height="1.21" rx="0.27" fill="#2b3442"/>
+<circle cx="199.88" cy="355.95" r="2.27" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.96"/></g>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(175.88 284.88) scale(1.98)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" text-anchor="middle"><tspan x="197" y="420" font-weight="600" fill="#b01616">Governance hidden in the</tspan><tspan x="197" y="450.55" font-weight="600" fill="#b01616">directory</tspan></text>
+<g id="connector-1">
+<path d="M54 472L340 472" stroke="#e46a6a" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<circle cx="62.25" cy="513.75" r="4.25" fill="#c81e1e"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="79.75" y="522" font-weight="400" fill="#1f2a44">Structure implicit in</tspan><tspan x="79.75" y="555.5" font-weight="400" fill="#1f2a44">the tree</tspan></text>
+<circle cx="62.25" cy="597.25" r="4.25" fill="#c81e1e"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="79.75" y="605.5" font-weight="400" fill="#1f2a44">Facts copied across</tspan><tspan x="79.75" y="639" font-weight="400" fill="#1f2a44">stores</tspan></text>
+<circle cx="62.25" cy="680.75" r="4.25" fill="#c81e1e"/>
+<text x="79.75" y="689" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Drift found late</text>
+<circle cx="62.25" cy="730.75" r="4.25" fill="#c81e1e"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="79.75" y="739" font-weight="400" fill="#1f2a44">Evidence hard to</tspan><tspan x="79.75" y="772.5" font-weight="400" fill="#1f2a44">produce</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M368 540L389.8 540" stroke="#5b6f8c" stroke-width="9" fill="none" stroke-linejoin="round"/>
+<path d="M387.0 526L408 540L387.0 554Z" fill="#5b6f8c"/>
+<path d="M749 540L770.8 540" stroke="#5b6f8c" stroke-width="9" fill="none" stroke-linejoin="round"/>
+<path d="M768.0 526L789 540L768.0 554Z" fill="#5b6f8c"/>
+<path d="M1130 540L1151.8 540" stroke="#5b6f8c" stroke-width="9" fill="none" stroke-linejoin="round"/>
+<path d="M1149.0 526L1170 540L1149.0 554Z" fill="#5b6f8c"/>
+</g>
+<g id="six-objectives" data-name="six-objectives">
+<rect x="410" y="142" width="336" height="747" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="411" y="141.5" width="334" height="745.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="411" y="140" width="334" height="744" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M411 216V150a10 10 0 0 1 10-10H735a10 10 0 0 1 10 10V216Z" fill="url(#hB)"/>
+<text x="578" y="188.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#fff" text-anchor="middle">Six objectives</text>
+<g id="icon-fluent-target-arrow-24-filled-1" data-fmw-icon="fluent/target_arrow_24_filled.svg" data-fmw-icon-sha256="8204d85b00133beb736fd53a9fafcb4ea8ba0a87bc5e4949d774d8046079c13a" transform="translate(499.91 227.91) scale(6.50760)" fill="url(#ci-blue)"><path d="M21.78 6.78a.75.75 0 0 0-.53-1.28H18.5V2.75a.75.75 0 0 0-1.28-.53l-2.5 2.5a.8.8 0 0 0-.22.53v2.84l-1.98 1.98a2 2 0 1 0 1.41 1.41l1.98-1.98h2.84q.31 0 .53-.22zM12 2q1.81 0 3.42.6l-1.4 1.41-.18.2A8.02 8.02 0 0 0 4 12a8 8 0 1 0 15.79-1.84l.2-.17 1.4-1.41q.6 1.6.61 3.42A10 10 0 1 1 12 2m0 4q.78 0 1.5.19v1.48l-.41.42-.05.05a4 4 0 1 0 2.82 2.82l.05-.05.42-.41h1.48A6.01 6.01 0 1 1 12 6"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" text-anchor="middle"><tspan x="578" y="420" font-weight="600" fill="#0b3fb8">What the program</tspan><tspan x="578" y="450.55" font-weight="600" fill="#0b3fb8">delivers</tspan></text>
+<g id="connector-2">
+<path d="M435 472L721 472" stroke="#2f7fe8" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<circle cx="443.25" cy="513.75" r="4.25" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="460.75" y="522" font-weight="400" fill="#1f2a44">One authoritative</tspan><tspan x="460.75" y="555.5" font-weight="400" fill="#1f2a44">origin</tspan></text>
+<circle cx="443.25" cy="597.25" r="4.25" fill="#1158dc"/>
+<text x="460.75" y="605.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Explicit governance</text>
+<circle cx="443.25" cy="647.25" r="4.25" fill="#1158dc"/>
+<text x="460.75" y="655.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Drift as a finding</text>
+<circle cx="443.25" cy="697.25" r="4.25" fill="#1158dc"/>
+<text x="460.75" y="705.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Controlled waves</text>
+<circle cx="443.25" cy="747.25" r="4.25" fill="#1158dc"/>
+<text x="460.75" y="755.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">No rip-and-replace</text>
+<circle cx="443.25" cy="797.25" r="4.25" fill="#1158dc"/>
+<text x="460.75" y="805.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Continuous evidence</text>
+</g>
+<g id="the-approach" data-name="the-approach">
+<rect x="791" y="142" width="336" height="747" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="792" y="141.5" width="334" height="745.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="792" y="140" width="334" height="744" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M792 216V150a10 10 0 0 1 10-10H1116a10 10 0 0 1 10 10V216Z" fill="url(#hP)"/>
+<text x="959" y="188.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#fff" text-anchor="middle">The approach</text>
+<g id="icon-fluent-map-24-filled-1" data-fmw-icon="fluent/map_24_filled.svg" data-fmw-icon-sha256="43424810d4514c8017251cb40b8856878fdf9cc8463ad8f958afded2ab12165c" transform="translate(880.91 227.91) scale(6.50760)" fill="url(#ci-purple)"><path d="M8.5 4.36v12.46l-4.32 3.04a.75.75 0 0 1-1.17-.5L3 19.24V8.62q0-.33.24-.55L3.32 8zm12.5.29v10.73q0 .33-.24.55l-.08.07-5.18 3.64V7.17l4.32-3.03a.75.75 0 0 1 1.17.5m-11-.3 4 2.82v12.47l-4-2.82z"/></g>
+<text x="959" y="420" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="600" fill="#5a1fcf" text-anchor="middle">Five steps, per wave</text>
+<g id="connector-3">
+<path d="M816 472L1102 472" stroke="#8250f0" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<circle cx="824.25" cy="513.75" r="4.25" fill="#6a35e0"/>
+<text x="841.75" y="522" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Assess</text>
+<circle cx="824.25" cy="563.75" r="4.25" fill="#6a35e0"/>
+<text x="841.75" y="572" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Define the target</text>
+<circle cx="824.25" cy="613.75" r="4.25" fill="#6a35e0"/>
+<text x="841.75" y="622" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Plan waves</text>
+<circle cx="824.25" cy="663.75" r="4.25" fill="#6a35e0"/>
+<text x="841.75" y="672" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Execute under control</text>
+<circle cx="824.25" cy="713.75" r="4.25" fill="#6a35e0"/>
+<text x="841.75" y="722" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Validate and sustain</text>
+</g>
+<g id="success-criteria" data-name="success-criteria">
+<rect x="1172" y="142" width="336" height="747" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1173" y="141.5" width="334" height="745.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1173" y="140" width="334" height="744" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1173 216V150a10 10 0 0 1 10-10H1497a10 10 0 0 1 10 10V216Z" fill="url(#hG)"/>
+<text x="1340" y="188.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#fff" text-anchor="middle">Success criteria</text>
+<g id="icon-ribbon-1" data-fmw-original="fmw:color:ribbon" transform="translate(1274 240) scale(2.75)"><path d="M14 25L9 45L17.5 41L24 46L30.5 41L39 45L34 25Z" fill="#08734b"/><circle cx="24" cy="17.5" r="15" fill="url(#ci-green)"/><path d="M24 8.5L26.8 14.2L33 15.1L28.5 19.5L29.6 25.7L24 22.8L18.4 25.7L19.5 19.5L15 15.1L21.2 14.2Z" fill="#fff"/></g>
+<text x="1340" y="420" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="600" fill="#076540" text-anchor="middle">Six, each with a measure</text>
+<g id="connector-4">
+<path d="M1197 472L1483 472" stroke="#22a86d" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<circle cx="1205.25" cy="513.75" r="4.25" fill="#0a7a4b"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="1222.75" y="522" font-weight="400" fill="#1f2a44">Checked at gates G0,</tspan><tspan x="1222.75" y="555.5" font-weight="400" fill="#1f2a44">G1 and G2</tspan></text>
+<circle cx="1205.25" cy="597.25" r="4.25" fill="#0a7a4b"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="1222.75" y="605.5" font-weight="400" fill="#1f2a44">Thresholds set by the</tspan><tspan x="1222.75" y="639" font-weight="400" fill="#1f2a44">agency</tspan></text>
+</g>
+</svg>
