@@ -26,7 +26,7 @@ The final step in the application-chain migration is the SQL Server connection-s
 
 ## The connection-string change
 
-![The connection-string change and the three gates in front of it.](../../images/sql-server/diagrams/svg/book-08-ch02-connection-string-migration.svg){fig-alt="Integrated Security and SQL-login connection strings become Authentication=Active Directory Managed Identity, or Active Directory Service Principal where no managed identity is available; the login, the role grant and a production-like test must all be in place first."}
+![The connection-string change and the three gates in front of it.](../../images/diagrams/b06-data-platform/art/book-08-ch02-connection-string-migration.png){fig-alt="Integrated Security and SQL-login connection strings become Authentication=Active Directory Managed Identity, or Active Directory Service Principal where no managed identity is available; the login, the role grant and a production-like test must all be in place first."}
 
 ::: {.callout-warning}
 The connection strings below are illustrative and haven't been tested against a production instance. Review them against the driver version you deploy, and test them in a non-production environment first.
@@ -68,7 +68,7 @@ Only when all three gates hold is the production cutover safe to perform. [Runbo
 
 ## The Azure.Identity library and DefaultAzureCredential
 
-![The order in which DefaultAzureCredential tries credentials, and what to use in production.](../../images/sql-server/diagrams/svg/book-08-ch02-credential-chain.svg){fig-alt="DefaultAzureCredential tries environment variables, workload identity, managed identity, then developer tools such as Visual Studio and the Azure CLI; production code should name the managed identity explicitly."}
+![The order in which DefaultAzureCredential tries credentials, and what to use in production.](../../images/diagrams/b06-data-platform/art/book-08-ch02-credential-chain.png){fig-alt="DefaultAzureCredential tries environment variables, workload identity, managed identity, then developer tools such as Visual Studio and the Azure CLI; production code should name the managed identity explicitly."}
 
 For .NET applications, a large share of most agency application estates, the `Azure.Identity` library provides `DefaultAzureCredential`, a preconfigured, ordered credential chain. It tries environment-variable service-principal credentials first, then workload identity, then managed identity, and then developer-tool credentials: Visual Studio, Visual Studio Code (with the `Azure.Identity.Broker` package), Azure CLI, Azure PowerShell, Azure Developer CLI and the broker. Interactive browser sign-in is in the chain but off by default.[^c19-chain] On an Arc-enabled server the managed identity step reaches the Arc agent's local endpoint; on an Azure VM it reaches the Azure Instance Metadata Service.[^c19-arc-mi]
 

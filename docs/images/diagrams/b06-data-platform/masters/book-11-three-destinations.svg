@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three candidate destinations — stay on SQL Server, re-platform to PostgreSQL, re-platform to Oracle — each evaluated on the same ten dimensions with evidence per data domain.</desc>
 <metadata id="figure-record">
   <fmw:id>b06-data-platform/book-11-three-destinations</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b06-data-platform/23-epilogue-the-platform-question.md</fmw:used-in>

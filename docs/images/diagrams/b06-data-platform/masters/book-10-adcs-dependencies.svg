@@ -4,7 +4,8 @@
 <desc id="figure-desc">AD CS, which Book 07 keeps for internal server certificates and for domain controller certificates until the last domain controller retires, while Cloud PKI covers Intune-managed devices only, has three SQL Server dependencies: the TLS server certificate that encrypts client connections; the certificates behind type C logins, used for code signing and endpoints and not to connect; and certificate-based sign-in, the interim posture for connections that can use Kerberos but not Entra tokens before 2027-04-01, which needs domain controller certificates. A note says the audit script reads the directory, and that TLS and type C certificates come from reads inside each instance.</desc>
 <metadata id="figure-record">
   <fmw:id>b06-data-platform/book-10-adcs-dependencies</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b06-data-platform/22-where-sql-server-touches-adcs.md</fmw:used-in>
