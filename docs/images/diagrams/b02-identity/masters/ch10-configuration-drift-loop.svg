@@ -4,7 +4,8 @@
 <desc id="figure-desc">Eleven numbered steps in two rows. 1, desired identity configuration in a governed repository. 2, validate the proposed change. 3, report-only or pilot. 4, human authorization. 5, controlled execution. 6, observe tenant state and logs. 7, compare to desired state. 8, classify drift as schema, semantic, provenance, authorization or identity; provenance drift halts the run. 9, remediate at the source, the record or the rule, never in the copy. 10, verify. 11, evidence, which returns to step 1. A red panel below shows the one controlled exception: a direct portal change in a documented emergency creates detectable drift and must be back-ported to the governed source.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch10-configuration-drift-loop</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>2</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/10-migrating-and-governing.md</fmw:used-in>

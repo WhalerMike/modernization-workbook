@@ -4,7 +4,8 @@
 <desc id="figure-desc">Two rows of steps. The red row, lift-and-shift: unexamined Active Directory state, synchronization, cloud directory projection, group and policy matching, incorrect access enforced consistently, and weak evidence with difficult remediation. The green row, the governed path: discover, normalize authoritative attributes, validate mapping, controlled synchronization, and verified access. Four takeaways: do not synchronize problems, governance happens before synchronization, validate mappings in a controlled way, and a cleaner source produces a more secure target.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch01-lift-and-shift</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>2</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/01-why-identity-matters.md</fmw:used-in>

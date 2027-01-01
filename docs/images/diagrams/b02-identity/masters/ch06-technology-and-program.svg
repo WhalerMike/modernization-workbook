@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three columns. Left, Microsoft-provided technology: Entra ID, Entra Connect and Cloud Sync, Microsoft Graph, Conditional Access, Privileged Identity Management, Intune, and native logs and assessment tools. Center, the integration seam of exported reports and data: tools supply capabilities and data to the program, and the program supplies governance and direction. Right, the modernization program: attribute model, dependency inventory, data normalization, migration sequencing, approval gates, drift detection, integration contracts and evidence packaging.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch06-technology-and-program</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>2</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/06-who-owns-the-migration.md</fmw:used-in>

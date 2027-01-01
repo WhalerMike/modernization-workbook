@@ -4,7 +4,8 @@
 <desc id="figure-desc">Five columns from left to right. 1, current state: password, SMS, voice, Authenticator push, Basic authentication and AD FS federated sign-in. 2, preparation: identify populations with privileged users first, publish guidance, ready the devices, enable Intune enrollment, tell users. 3, registration: Windows Hello for Business, FIDO2 security keys or passkeys, PIV or certificate-based authentication for PIV holders, and passkeys in Authenticator. 4, policy enforcement with Conditional Access authentication strengths. 5, target state: phishing-resistant by default, with emergency access accounts excluded from blocking policies, monitored and tested. A sixth step below retires legacy methods after coverage, testing and evidence.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch10-authentication-progression</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>2</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/10-migrating-and-governing.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Seven columns. 1, run the collection. 2, validate it. 3, normalize and enrich. 4, analyze and interpret. 5, assign an owner and a severity from critical to low. 6, recommend a path. 7, publish the evidence. A lineage row beneath links the command, timestamp and collector identity to the hashed raw output, the normalized artifact, the finding, its owner, the recommended path and the evidence repository. Integrity rests on a SHA-256 hash for each artifact, run metadata, Git history with one commit per run, and full lineage.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch08-evidence-pipeline</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>2</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/08-assessing-the-forest.md</fmw:used-in>
