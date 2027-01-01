@@ -4,7 +4,8 @@
 <desc id="figure-desc">Writing It Down Is Not Stopping It: The rules ask the provider to say where data goes. FedRAMP&#x27;s rules: Write it down. Say where the data goes; Say who else touches it; They do not block it. What does set limits: Other rules. Your own authorization; Privacy law, and CUI rules; Your agreement with OPM. Once HR data reaches your system: It is yours to protect.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/exp-hr2-writing-is-not-stopping</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/explainers/hr2-shared-governance-fedramp-boundary.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. What Happens to All Those Certificates? Active Directory did a lot of this quietly. Part 1, Databases: Path 1. A token, not a ticket; It still needs a certificate. Part 2, Clouds: Path 2. Each has its own vault; One renewer for each. Part 3, ID cards: Path 3. The card stays the same; What checks it changes. Part 4, The network: Path 4. Who lets a PC on?; The old way ends with AD. Path 5 puts it in one table: For each one: who makes it, and who renews it. Tokens replace tickets. They do not replace certificates.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/exp-hybrid-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/explainers/hybrid-credentials.md</fmw:used-in>

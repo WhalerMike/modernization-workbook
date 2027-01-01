@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Can Five Networks Break the HR Feed? Not if every name has one owner. Part 1, HR: Oracle. Someone is hired; A public name. Part 2, Our code: In the middle. It picks up the change; It looks up both names. Part 3, Microsoft: Entra ID. A public name; The account is made. Our own names are different: Inside names stay inside; One hub sends each question to the right place. Never make your own copy of a name that belongs to Oracle or Microsoft.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/exp-hrdns-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/explainers/hr-identity-dns.md</fmw:used-in>

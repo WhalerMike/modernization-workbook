@@ -20,6 +20,8 @@ Federal HR 2.0 puts every civilian agency's core HR on one Oracle Fusion Cloud H
 
 [Book 10, Chapter 03](../b10-cloud-boundary/03-what-changed-at-fedramp.md) sets out what the Consolidated Rules for 2026 changed. This page applies it to the HR 2.0 platform.
 
+![The page in one picture.](../../images/diagrams/guides/art/exp-hr2-opening.png){#fig-exp-hr2-opening fig-alt="Chapter overview. One HR System for Every Agency: Two questions to ask before you connect. Part 1, Question 1: Can we share our work?. Agencies have a seat; Every forum is OPM's; OPM's committee approves each link. Part 2, Question 2: Do we know what is inside?. New rules ask for a public list; Older packages get more time; Oracle's list was empty in October 2026. What to do now: Offer your link as a pattern (Others can use it too); Keep your own parts (The person number and your code); Ask (For what is not published). If it is not written down in public, ask for it in writing."}
+
 ::: {.callout-note}
 ## Sources and labels
 Every fact was checked against primary sources on October 30, 2026, and is footnoted. FedRAMP's rules file (version 2026.10.13.01) and Marketplace data (updated October 30, 2026) were downloaded and parsed directly. Statements marked *(inference)* are conclusions the sources support but don't state; *(design guidance)* marks the program's recommendations. Some OPM slides cited here are publicly posted but marked "draft – pre-decisional"; they're cited as what OPM showed agencies, not as settled policy. Agencies are named only as cited sources; nothing here is endorsed by any agency.
@@ -86,6 +88,8 @@ OPM's Core HCM page and award release describe no onboarding playbook, agency li
 
 ### Three tiers of information
 
+![The three tiers of information.](../../images/diagrams/guides/art/exp-hr2-who-sees-what.png){#fig-exp-hr2-who-sees-what fig-alt="Who Gets to See What Is Inside? Three circles, from open to closed. Anyone: The public list. Which services are in; How to set it up safely. Customers: The trust center. The full package; Where the data goes. Ask for it: Not a customer yet. They should say yes; A 'no' must be reported. These are FedRAMP's 2026 rules: Packages approved the older way follow them step by step, from 2027."}
+
 The Consolidated Rules for 2026 sort a provider's information into three tiers:
 
 | Tier | What it holds | Who sees it | Rule |
@@ -139,6 +143,8 @@ So, as of October 30, 2026 *(inference)*: the information that would show which 
 
 ### What still restricts HR data crossing to the agency
 
+![The rules document data leaving the scope. Other rules limit it.](../../images/diagrams/guides/art/exp-hr2-writing-is-not-stopping.png){#fig-exp-hr2-writing-is-not-stopping fig-alt="Writing It Down Is Not Stopping It: The rules ask the provider to say where data goes. FedRAMP's rules: Write it down. Say where the data goes; Say who else touches it; They do not block it. What does set limits: Other rules. Your own authorization; Privacy law, and CUI rules; Your agreement with OPM. Once HR data reaches your system: It is yours to protect."}
+
 The rules make the provider *document* data leaving its scope: information flows, security categories and third-party resources must be identified and explained.[^hb-mas] They don't forbid it. A third-party resource is "Any information resource that is not entirely included in the Minimum Assessment Scope,"[^hb-defs] and supplementary material outside the offering "will not be FedRAMP Certified."[^hb-mas] What actually limits an identity feed from Core HCM to an agency's directory:
 
 | Limit | Source | Effect on the HR-to-identity feed |
@@ -166,6 +172,8 @@ M-24-15 asks agencies to "presume the security assessment documented in the auth
 | FIPS 140-2 transition | 140-2 validations move to the historical list after September 21, 2026, usable "for existing systems only"[^hb-cmvp-transition] | Date |
 
 : FIPS validated cryptography at Moderate {.striped .hover}
+
+![Validated cryptography: the provider's rule and the agency's.](../../images/diagrams/guides/art/exp-hr2-should-and-must.png){#fig-exp-hr2-should-and-must fig-alt="'Should' and 'Must': Who has to use tested cryptography? The provider: Should. At the Moderate level; It must say what it uses. Your agency: Must. If you need cryptography; It has to be tested. So you have to check: Ask which modules they use, and if each certificate is active. Tested means validated under the NIST Cryptographic Module Validation Program."}
 
 *(Inference.)* For a civilian agency at Moderate, FedRAMP's SHOULD is weaker than the agency's own obligation. The agency's authorizing official still needs validated modules wherever cryptography protects the HR feed, and from 2027 the provider's module documentation is how the agency checks. NIST's transition page puts the FIPS 140-2 date at September 21 in its text and September 22 in its schedule table;[^hb-cmvp-transition] either way, modules validated only under 140-2 are now historical, usable for existing systems. This page covers civilian agencies.
 

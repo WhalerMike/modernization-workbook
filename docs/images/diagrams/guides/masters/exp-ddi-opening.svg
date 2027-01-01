@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. What Must This Platform Do? DNS, DHCP and the list of addresses. Ask before you buy. Part 1, Why: The rules ask for it. No rule names a product; The rules name what it must do. Part 2, What: Four jobs. Answer names, and sign them; Block bad names; Know every address; Write it all down. Part 3, Proof: Check it yourself. Look it up at the source. Part 4, Who: Share the work. Each team gets its own part. Three short names: DNS (Turns a name into an address); DHCP (Gives each PC an address); IPAM (The list of all addresses). This page does not pick a product. It tells you what to ask.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/exp-ddi-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/explainers/ddi-platform-requirements.md</fmw:used-in>

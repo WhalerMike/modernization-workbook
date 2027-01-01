@@ -4,7 +4,8 @@
 <desc id="figure-desc">Who Lets a PC on the Network? When AD goes, something else must answer. Keep the old server (NPS): It asks AD. When AD goes, it stops. (For now). A network access platform: It checks the certificate, then asks Intune (Our default). A cloud service for this: None was FedRAMP authorized in October 2026 (Not yet). Global Secure Access: Good for people at home. Not for the office wall jack. (Remote only). Entra ID has no service for this: Your switch still needs something that speaks its language, RADIUS. NPS is Network Policy Server. Examples of network access control platforms are Cisco ISE and Aruba ClearPass. The FedRAMP status is from October 23, 2026.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/exp-hybrid-radius-options</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/explainers/hybrid-credentials.md</fmw:used-in>

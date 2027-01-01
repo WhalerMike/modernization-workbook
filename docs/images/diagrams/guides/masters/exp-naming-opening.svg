@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Who Names the PC Now? Active Directory did two jobs. Both need a new owner. Part 1, Before: Active Directory did it. It gave the PC its name; It let the PC list itself in DNS. Part 2, Job 1: the name: It comes from setup. PCs: Autopilot or Intune; Servers: the build script; Cloud servers: when you make them. Part 3, Job 2: the DNS record: Something we trust writes it. PCs: the DHCP server; Servers: the same build script. Names still matter: The help desk looks up names; Certificates hold names; Names join our records. Say who does each job before you turn Active Directory off.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/exp-naming-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/explainers/device-naming-after-ad.md</fmw:used-in>

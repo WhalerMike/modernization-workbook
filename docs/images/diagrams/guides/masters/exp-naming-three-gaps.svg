@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three Gaps That Catch People: Plan for them now. IPv6: It picks its own address. DHCP never hears about it; So no record is made. At home: Another service finds it. Like Global Secure Access; Do not count on a DNS record. Old records: &quot;That one is not mine&quot;. The new server will not change them; Clean them up when you move. None of these is a mistake you made: They are how the parts work. Write down what you will do about each. The old-records gap is Infoblox&#x27;s default ownership-record mode, which does not recognize records that Microsoft DHCP made.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/exp-naming-three-gaps</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/explainers/device-naming-after-ad.md</fmw:used-in>

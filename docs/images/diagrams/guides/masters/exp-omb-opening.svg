@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Two Memos About AI: One is about using it. One is about buying it. Part 1, Using AI: M-25-21. Name a Chief AI Officer; List each use, every year; Be extra careful with some. Part 2, Buying AI: M-25-22. Is this really an AI buy?; Put the rules in the contract; Keep testing after you buy. What did not change: It still needs an authorization to operate (There is no special one for AI). Both were in force on October 30, 2026.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/exp-omb-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/explainers/omb-ai-memos-m-25-21-m-25-22.md</fmw:used-in>

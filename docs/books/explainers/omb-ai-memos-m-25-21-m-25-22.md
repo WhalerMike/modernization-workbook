@@ -22,6 +22,8 @@ On April 3, 2025, OMB issued two memoranda that replaced the previous administra
 - how high-impact determinations are made and recorded;
 - M-25-22's acquisition lifecycle, from defining requirements to contract closeout.
 
+![The page in one picture.](../../images/diagrams/guides/art/exp-omb-opening.png){#fig-exp-omb-opening fig-alt="Chapter overview. Two Memos About AI: One is about using it. One is about buying it. Part 1, Using AI: M-25-21. Name a Chief AI Officer; List each use, every year; Be extra careful with some. Part 2, Buying AI: M-25-22. Is this really an AI buy?; Put the rules in the contract; Keep testing after you buy. What did not change: It still needs an authorization to operate (There is no special one for AI). Both were in force on October 30, 2026."}
+
 ## The answer in brief
 
 - **Both memos are in force, unamended.** OMB's memoranda list on October 30, 2026 runs to M-27-01 (October 23, 2026). The only later AI memorandum is M-26-04 on unbiased AI principles, which adds contract terms for large language models and doesn't amend either memo.[^omb-memos] Executive Order 14434 renamed "AI" as "Super Intelligence" in agency documents but left the definitions and obligations unchanged; see [Book 17, Chapter 02](../b17-ai-identity/02-what-federal-ai-rules-require.md#the-2026-executive-orders).
@@ -50,6 +52,8 @@ Neither memo applies to AI used as a component of a national security system. M-
 ## Every date, counted
 
 Both memos count their deadlines from April 3, 2025. The dates below are counted from that day; the memos themselves give only the day counts.
+
+![The obligations still ahead.](../../images/diagrams/guides/art/exp-omb-what-is-due.png){#fig-exp-omb-what-is-due fig-alt="What Is Due, and When? The first dates have passed. These have not. Step 1, Every year: Update the list of AI uses. Step 2, About Sept. 30, 2027: The second compliance plan. Step 3, Every two years after: A new plan, until 2036. If OMB changes the first memo: A new plan is due 180 days later. September 30, 2027 is counted as two years after the first plan was due. The memos give day counts, not dates."}
 
 | Due (counted) | Days | Memo | What | Who |
 |---|---|---|---|---|
@@ -144,6 +148,8 @@ Data used to develop and test AI may be a "data asset" that belongs in the agenc
 
 ### Determining high-impact AI
 
+![Human oversight doesn't take a use case out of scope.](../../images/diagrams/guides/art/exp-omb-a-person-checks.png){#fig-exp-omb-a-person-checks fig-alt="'But a Person Checks It': That does not take it off the careful list. Step 1, What does the AI say? 'Turn this one down' Step 2, Is that the main reason? For the decision. Step 3, Then it can be high-impact: Even if a person clicks OK. Think it is not? If it is on the memo's list, write down why, and tell the Chief AI Officer. A use is high-impact when the AI output is a principal basis for a decision or action with a serious effect, with or without human oversight."}
+
 The definition and the categories presumed to be high-impact are in [Book 17, Chapter 02](../b17-ai-identity/02-what-federal-ai-rules-require.md#the-seven-minimum-practices). The process around them is:[^omb-m2521]
 
 - The Chief AI Officer establishes the process for determining and documenting high-impact use cases, and tracks determinations centrally.
@@ -155,6 +161,8 @@ The definition and the categories presumed to be high-impact are in [Book 17, Ch
 ## M-25-22: buying AI, phase by phase
 
 ### What it covers
+
+![Two buys, one likely covered and one likely not.](../../images/diagrams/guides/art/exp-omb-is-this-an-ai-buy.png){#fig-exp-omb-is-this-an-ai-buy fig-alt="Is This an AI Buy? Does the buying memo cover it? Likely not: A word processor. Anyone can buy it; It also checks spelling with AI. Likely yes: The same one, bought for its AI. The AI is why we want it; Or it was built for us. Ask two questions: Is it sold to everyone? Is it mostly used for something else?"}
 
 M-25-22 covers AI systems or services acquired by or for an agency, using the Advancing American AI Act's definition of an AI system. That definition excludes "any common commercial product within which artificial intelligence is embedded, such as a word processor or map navigation system." The memo gives a two-part test for the exclusion:[^omb-m2522]
 
@@ -174,6 +182,8 @@ M-25-22's Section 3 sets standing requirements. The memo's own lettering in this
 | Protect privacy | 3(d) | Policies and contract terms ensuring privacy compliance whenever acquired AI, or a contractor's AI, handles federal PII; the Senior Agency Official for Privacy involved "early and ongoing," including in pre-solicitation planning and requirements definition |
 | Protect IP rights and government data | 3(e) | Revisit the process for data ownership and IP rights in AI procurements and standardize it across contracts where possible; the Chief AI Officer Council will review agency processes periodically |
 | Decide on disclosure of contractor AI use | 3(h) | Decide when a solicitation should require vendors to disclose AI use in contract performance |
+
+![The five points the IP and data process must address.](../../images/diagrams/guides/art/exp-omb-put-it-in-the-contract.png){#fig-exp-omb-put-it-in-the-contract fig-alt="Put It in the Contract: It is hard to add after you sign. Our use: We have the rights we need. Keep it working: We can run it as long as we need. Our data: They keep only what they need. No training: Not on our private data, unless we agree. Papers: How it works, and how well. Want to leave one day? The first two keep you from getting stuck with one company. These are the five points of M-25-22 section 3(e)."}
 
 The IP and data process under 3(e) must address five points:[^omb-m2522]
 

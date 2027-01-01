@@ -4,7 +4,8 @@
 <desc id="figure-desc">Same Card, New Checker: What changes for the PIV card when AD goes. Goes away with AD: The old checker. Domain controllers and their certificates; AD&#x27;s list of trusted issuers; AD&#x27;s match of card to person. Stays: The new checker. Entra ID checks the card; Entra&#x27;s own list of trusted issuers; The match is written in the cloud. What does not change: The card, who makes it, and the system that manages it. Set the address of the &quot;canceled cards&quot; list: Without it, a canceled card can still get in. The old side is the domain controllers with Kerberos PKINIT, the NTAuth store and strong mapping; while both run, Entra Connect Sync carries the mapping to certificateUserIds. The new side is Entra certificate-based authentication with its PKI trust store and HTTP CRL, high-affinity certificateUserIds values, and Conditional Access with phishing-resistant strength. Writing the match from the card issuance event through Microsoft Graph is program design, not yet tested.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/exp-hybrid-piv</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/explainers/hybrid-credentials.md</fmw:used-in>

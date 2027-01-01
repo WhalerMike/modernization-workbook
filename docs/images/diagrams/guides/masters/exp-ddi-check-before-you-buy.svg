@@ -4,7 +4,8 @@
 <desc id="figure-desc">Do Not Take Their Word for It: Look each one up before you buy. FedRAMP: Is this product on the list? All of it? Locking it down: Is there a guide to set it up safely? Cryptography: Is its certificate still active? CDM list: Is it an approved product? Bad news: How fast do they fix holes? License: What costs extra? Write the date next to each answer: It was true that day. It may change.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/exp-ddi-check-before-you-buy</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/explainers/ddi-platform-requirements.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">One Certificate, One Renewer: Two renewers will trip over each other. Azure: Key Vault. Our tool pushes it in; Or Key Vault renews it; Never both. AWS: Certificate Manager. We put it there? We renew it; AWS made it? AWS renews it. Google Cloud: Load balancers. Our tool pushes it in; Google made it? Google renews it. Keys and passwords are a different job: Each cloud keeps its own. The certificate tool does not touch them. The tool is CyberArk Certificate Manager, the system of record for certificates. For certificates that AWS issues, AWS renews and the tool watches.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/exp-hybrid-vaults</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/explainers/hybrid-credentials.md</fmw:used-in>

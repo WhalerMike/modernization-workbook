@@ -4,7 +4,8 @@
 <desc id="figure-desc">The PC Cannot Sign for Itself Now: So it should not write its own DNS record. Step 1, A PC joins the network: &quot;I need an address&quot; Step 2, The DHCP server gives one: And asks its name. Step 3, The DHCP server writes the record: DNS trusts this server. Step 4, The PC leaves: The record is removed. Do not let PCs write their own: With no proof of who is asking, anyone could take a name. The record is removed when the lease ends.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/exp-naming-dhcp-writes</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/explainers/device-naming-after-ad.md</fmw:used-in>
