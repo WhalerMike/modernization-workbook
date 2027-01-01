@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="964" viewBox="0 0 1536 964" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Who the engine says it is</title>
+<desc id="figure-desc">The engine runs as a domain user account, a group managed service account or the per-service virtual account (which uses the computer account on the network), all anchored in Active Directory; the sa login is anchored in the master database.</desc>
+<metadata id="figure-record">
+  <fmw:id>b06-data-platform/book-01-ch01-engine-identity-anchors</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b06-data-platform/01-what-windows-authentication-actually-is.md</fmw:used-in>
+  <fmw:source>docs/books/b06-data-platform/01-what-windows-authentication-actually-is.md</fmw:source>
+  <fmw:source>docs/images/sql-server/diagrams/svg/book-01-ch01-engine-identity-anchors.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="964" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Who the Engine Says It Is</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Every form of engine identity depends on an authority the program is retiring.</text>
+</g>
+<g id="domain-user-account-36-134" data-name="domain-user-account-36-134">
+<rect x="35" y="136" width="762" height="175" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="760" height="173.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="760" height="172" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(56 156) scale(1.75)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-slate)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-slate)"/></g>
+<text x="158" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Engine service account</text>
+<text x="158" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">Domain user account</text>
+<circle cx="165.75" cy="226.41" r="3.91" fill="#5b6f8c"/>
+<text x="181.85" y="234" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">A named account, such as svc-sqlengine-prod</text>
+<circle cx="165.75" cy="262.75" r="3.91" fill="#5b6f8c"/>
+<text x="181.85" y="270.34" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Password set at install, rarely rotated</text>
+</g>
+<g id="group-managed-service-account-36-330" data-name="group-managed-service-account-36-330">
+<rect x="35" y="332" width="762" height="175" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="331.5" width="760" height="173.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="330" width="760" height="172" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(56 352) scale(1.75)"><circle cx="10.5" cy="16" r="5.6" fill="#4c648c"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#4c648c"/><circle cx="37.5" cy="16" r="5.6" fill="#4c648c"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4c648c"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-slate)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-slate)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="158" y="364" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Engine service account</text>
+<text x="158" y="394" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">Group managed service account</text>
+<circle cx="165.75" cy="422.41" r="3.91" fill="#5b6f8c"/>
+<text x="181.85" y="430" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Password managed and rotated by AD</text>
+<circle cx="165.75" cy="458.75" r="3.91" fill="#5b6f8c"/>
+<text x="181.85" y="466.34" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Still an Active Directory object</text>
+</g>
+<g id="nt-service-mssqlserver-36-526" data-name="nt-service-mssqlserver-36-526">
+<rect x="35" y="528" width="762" height="175" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="527.5" width="760" height="173.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="526" width="760" height="172" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(56 548) scale(1.75)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-slate)" fill-rule="evenodd"/></g>
+<text x="158" y="560" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Engine service account</text>
+<text x="158" y="590" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">NT SERVICE\MSSQLSERVER</text>
+<circle cx="165.75" cy="618.41" r="3.91" fill="#5b6f8c"/>
+<text x="181.85" y="626" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Local virtual account</text>
+<circle cx="165.75" cy="654.75" r="3.91" fill="#5b6f8c"/>
+<text x="181.85" y="662.34" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Uses the computer&#x27;s domain account on the network</text>
+</g>
+<g id="the-sa-login-36-762" data-name="the-sa-login-36-762">
+<rect x="35" y="764" width="762" height="175" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="763.5" width="760" height="173.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="762" width="760" height="172" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-lock-open-48-filled-1" data-fmw-icon="fluent/lock_open_48_filled.svg" data-fmw-icon-sha256="b95bb54234c7f7a49e1a06ee425e46ab01a011fa8980471c2fedcb6169fbbddb" transform="translate(48.31 776.31) scale(2.07060)" fill="url(#ci-red)"><path d="M37 4a9 9 0 0 1 9 9v1.75a1.25 1.25 0 1 1-2.5 0V13a6.5 6.5 0 1 0-13 0v5h2.25C36.2 18 39 20.8 39 24.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5C9 20.8 11.8 18 15.25 18H28v-5a9 9 0 0 1 9-9M24 28.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
+<text x="158" y="796" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">SQL Authentication</text>
+<text x="158" y="826" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#b01616">The sa login</text>
+<circle cx="165.75" cy="854.41" r="3.91" fill="#c81e1e"/>
+<text x="181.85" y="862" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Stored in master, present on every instance</text>
+<circle cx="165.75" cy="890.75" r="3.91" fill="#c81e1e"/>
+<text x="181.85" y="898.34" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Often kept as the emergency way in</text>
+</g>
+<g id="active-directory" data-name="active-directory">
+<rect x="1009" y="182" width="492" height="475" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1010" y="181.5" width="490" height="473.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1010" y="180" width="490" height="472" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M1010 246V190a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V246Z" fill="url(#hSl)"/>
+<text x="1255" y="223.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">Active Directory</text>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="1235.14" cy="424.6" rx="62.83" ry="4.86" fill="#0b1a33" opacity=".16"/>
+<path d="M1176.8 271.14L1228.41 259.87V427.2L1176.8 414.2Z" fill="url(#tw-side)"/><path d="M1176.8 271.14L1226.17 253.8L1289 259.87V262.9H1228.41Z" fill="#5a667a"/>
+<path d="M1228.41 259.87H1289V422L1228.41 427.2Z" fill="url(#tw-front)"/><path d="M1228.41 259.87V427.2" stroke="#7b889d" stroke-width="1.35"/>
+<rect x="1234.47" y="271.14" width="48.47" height="11.79" rx="0.9" fill="#0a0e15" stroke="#3d4859" stroke-width="0.56"/>
+<rect x="1236.41" y="279.81" width="44.59" height="1.91" rx="0.69" fill="url(#tw-led)"/>
+<rect x="1234.47" y="285.36" width="48.47" height="11.79" rx="0.9" fill="#0a0e15" stroke="#3d4859" stroke-width="0.56"/>
+<rect x="1236.41" y="294.03" width="44.59" height="1.91" rx="0.69" fill="url(#tw-led)"/>
+<rect x="1234.47" y="299.58" width="48.47" height="11.79" rx="0.9" fill="#0a0e15" stroke="#3d4859" stroke-width="0.56"/>
+<rect x="1236.41" y="308.25" width="44.59" height="1.91" rx="0.69" fill="url(#tw-led)"/>
+<rect x="1234.47" y="313.8" width="48.47" height="11.79" rx="0.9" fill="#0a0e15" stroke="#3d4859" stroke-width="0.56"/>
+<rect x="1236.41" y="322.47" width="44.59" height="1.91" rx="0.69" fill="url(#tw-led)"/>
+<rect x="1234.47" y="328.02" width="48.47" height="11.79" rx="0.9" fill="#0a0e15" stroke="#3d4859" stroke-width="0.56"/>
+<rect x="1236.41" y="336.69" width="44.59" height="1.91" rx="0.69" fill="url(#tw-led)"/>
+<rect x="1234.47" y="345.7" width="48.47" height="57.22" rx="0.9" fill="#0a0e15" stroke="#323c4b" stroke-width="0.56"/>
+<rect x="1236.89" y="348.82" width="43.62" height="1.56" rx="0.35" fill="#2b3442"/>
+<rect x="1236.89" y="353.59" width="43.62" height="1.56" rx="0.35" fill="#2b3442"/>
+<rect x="1236.89" y="358.36" width="43.62" height="1.56" rx="0.35" fill="#2b3442"/>
+<rect x="1236.89" y="363.13" width="43.62" height="1.56" rx="0.35" fill="#2b3442"/>
+<rect x="1236.89" y="367.9" width="43.62" height="1.56" rx="0.35" fill="#2b3442"/>
+<rect x="1236.89" y="372.67" width="43.62" height="1.56" rx="0.35" fill="#2b3442"/>
+<rect x="1236.89" y="377.43" width="43.62" height="1.56" rx="0.35" fill="#2b3442"/>
+<rect x="1236.89" y="382.2" width="43.62" height="1.56" rx="0.35" fill="#2b3442"/>
+<rect x="1236.89" y="386.97" width="43.62" height="1.56" rx="0.35" fill="#2b3442"/>
+<rect x="1236.89" y="391.74" width="43.62" height="1.56" rx="0.35" fill="#2b3442"/>
+<rect x="1236.89" y="396.51" width="43.62" height="1.56" rx="0.35" fill="#2b3442"/>
+<circle cx="1258.71" cy="413.33" r="2.92" fill="#0a0e15" stroke="#45b0ff" stroke-width="1.23"/></g>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(1227.8 321.8) scale(2.55)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" text-anchor="middle"><tspan x="1255" y="466.5" font-weight="600" fill="#33475f">Anchor for every Windows-based</tspan><tspan x="1255" y="497.86" font-weight="600" fill="#33475f">identity</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" text-anchor="middle"><tspan x="1255" y="537.22" font-weight="400" fill="#1f2a44">When AD stops being the identity</tspan><tspan x="1255" y="570.54" font-weight="400" fill="#1f2a44">source, all three lose their foundation</tspan></text>
+</g>
+<g id="master-database-1010-762" data-name="master-database-1010-762">
+<rect x="1009" y="764" width="492" height="175" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1010" y="763.5" width="490" height="173.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1010" y="762" width="490" height="172" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(1030 784) scale(1.67)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-red)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-red)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="1128" y="834.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#b01616">master database</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="1128" y="869.58" font-weight="400" fill="#1f2a44">No Entra sign-in event, no</tspan><tspan x="1128" y="898.83" font-weight="400" fill="#1f2a44">Conditional Access, no sign-in risk</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M800 220H904V612H800" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M800 416L987.8 416" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M985.0 402L1006 416L985.0 430Z" fill="#5b6f8c"/>
+<path d="M800 848L987.8 848" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M985.0 834L1006 848L985.0 862Z" fill="#c81e1e"/>
+</g>
+</svg>

@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="896" viewBox="0 0 1536 896" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Where Conditional Access can act</title>
+<desc id="figure-desc">Two paths from a DBA workstation: Kerberos or NTLM through a domain controller to SQL Server involves no token request and so no policy decision; an Entra token request passes Conditional Access, and the token is issued only if every check passes.</desc>
+<metadata id="figure-record">
+  <fmw:id>b06-data-platform/book-01-ch02-conditional-access-leverage</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b06-data-platform/02-why-the-inheritance-must-end.md</fmw:used-in>
+  <fmw:source>docs/books/b06-data-platform/02-why-the-inheritance-must-end.md</fmw:source>
+  <fmw:source>docs/images/sql-server/diagrams/svg/book-01-ch02-conditional-access-leverage.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="896" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Where Conditional Access Can Act</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">It evaluates a token request. Kerberos and NTLM never make one.</text>
+</g>
+<g id="kerberos-or-ntlm-no-token-request-so-no-policy-decision" data-name="kerberos-or-ntlm-no-token-request-so-no-policy-decision">
+<rect x="30" y="130" width="1476" height="262" rx="13" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="54" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#33475f">Kerberos or NTLM: no token request, so no policy decision</text>
+</g>
+<g id="dba-workstation-54-192" data-name="dba-workstation-54-192">
+<rect x="53" y="194" width="442" height="179" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="193.5" width="440" height="177.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="192" width="440" height="176" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(74 214) scale(1.67)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-slate)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#33486e"/></g>
+<text x="172" y="263.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">DBA workstation</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="172" y="299.22" font-weight="400" fill="#1f2a44">Unmanaged, off-network or</tspan><tspan x="172" y="328.47" font-weight="400" fill="#1f2a44">risky: it doesn&#x27;t matter</tspan></text>
+</g>
+<g id="domain-controller-548-192" data-name="domain-controller-548-192">
+<rect x="547" y="194" width="442" height="179" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="548" y="193.5" width="440" height="177.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="548" y="192" width="440" height="176" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="598.66" cy="289.58" rx="29.57" ry="2.28" fill="#0b1a33" opacity=".16"/>
+<path d="M571.2 217.36L595.49 212.06V290.8L571.2 284.68Z" fill="url(#tw-side)"/><path d="M571.2 217.36L594.43 209.2L624 212.06V213.48H595.49Z" fill="#5a667a"/>
+<path d="M595.49 212.06H624V288.35L595.49 290.8Z" fill="url(#tw-front)"/><path d="M595.49 212.06V290.8" stroke="#7b889d" stroke-width="0.63"/>
+<rect x="598.34" y="217.36" width="22.81" height="5.55" rx="0.42" fill="#0a0e15" stroke="#3d4859" stroke-width="0.26"/>
+<rect x="599.25" y="221.44" width="20.98" height="0.9" rx="0.33" fill="url(#tw-led)"/>
+<rect x="598.34" y="224.05" width="22.81" height="5.55" rx="0.42" fill="#0a0e15" stroke="#3d4859" stroke-width="0.26"/>
+<rect x="599.25" y="228.13" width="20.98" height="0.9" rx="0.33" fill="url(#tw-led)"/>
+<rect x="598.34" y="230.74" width="22.81" height="5.55" rx="0.42" fill="#0a0e15" stroke="#3d4859" stroke-width="0.26"/>
+<rect x="599.25" y="234.82" width="20.98" height="0.9" rx="0.33" fill="url(#tw-led)"/>
+<rect x="598.34" y="237.43" width="22.81" height="5.55" rx="0.42" fill="#0a0e15" stroke="#3d4859" stroke-width="0.26"/>
+<rect x="599.25" y="241.51" width="20.98" height="0.9" rx="0.33" fill="url(#tw-led)"/>
+<rect x="598.34" y="244.12" width="22.81" height="5.55" rx="0.42" fill="#0a0e15" stroke="#3d4859" stroke-width="0.26"/>
+<rect x="599.25" y="248.2" width="20.98" height="0.9" rx="0.33" fill="url(#tw-led)"/>
+<rect x="598.34" y="252.45" width="22.81" height="26.93" rx="0.42" fill="#0a0e15" stroke="#323c4b" stroke-width="0.26"/>
+<rect x="599.48" y="253.92" width="20.53" height="0.73" rx="0.16" fill="#2b3442"/>
+<rect x="599.48" y="256.16" width="20.53" height="0.73" rx="0.16" fill="#2b3442"/>
+<rect x="599.48" y="258.4" width="20.53" height="0.73" rx="0.16" fill="#2b3442"/>
+<rect x="599.48" y="260.65" width="20.53" height="0.73" rx="0.16" fill="#2b3442"/>
+<rect x="599.48" y="262.89" width="20.53" height="0.73" rx="0.16" fill="#2b3442"/>
+<rect x="599.48" y="265.14" width="20.53" height="0.73" rx="0.16" fill="#2b3442"/>
+<rect x="599.48" y="267.38" width="20.53" height="0.73" rx="0.16" fill="#2b3442"/>
+<rect x="599.48" y="269.62" width="20.53" height="0.73" rx="0.16" fill="#2b3442"/>
+<rect x="599.48" y="271.87" width="20.53" height="0.73" rx="0.16" fill="#2b3442"/>
+<rect x="599.48" y="274.11" width="20.53" height="0.73" rx="0.16" fill="#2b3442"/>
+<rect x="599.48" y="276.36" width="20.53" height="0.73" rx="0.16" fill="#2b3442"/>
+<circle cx="609.74" cy="284.27" r="1.37" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.58"/></g>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(595.2 241.2) scale(1.2)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="666" y="263.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Domain controller</text>
+<text x="666" y="299.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Ticket or NTLM</text>
+</g>
+<g id="sql-server-1042-192" data-name="sql-server-1042-192">
+<rect x="1041" y="194" width="442" height="179" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1042" y="193.5" width="440" height="177.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1042" y="192" width="440" height="176" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(1062 214) scale(1.67)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-slate)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-slate)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="1160" y="263.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">SQL Server</text>
+<text x="1160" y="299.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Session opens</text>
+</g>
+<g id="entra-token-the-policy-decides-before-the-credential-exists" data-name="entra-token-the-policy-decides-before-the-credential-exists">
+<rect x="30" y="430" width="1476" height="440" rx="13" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="54" y="468" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b3fb8">Entra token: the policy decides before the credential exists</text>
+</g>
+<g id="dba-workstation-54-566" data-name="dba-workstation-54-566">
+<rect x="53" y="568" width="382" height="193" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="567.5" width="380" height="191.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="566" width="380" height="190" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-laptop-2" data-fmw-original="fmw:color:laptop" transform="translate(74 588) scale(1.67)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-slate)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#33486e"/></g>
+<text x="172" y="637.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">DBA workstation</text>
+<text x="76" y="698.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Requests a token for SQL Server</text>
+</g>
+<g id="conditional-access-546-500" data-name="conditional-access-546-500">
+<rect x="545" y="502" width="422" height="333" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="546" y="501.5" width="420" height="331.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="546" y="500" width="420" height="330" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-conditional-access-1" data-icon-id="microsoft:azure:conditional-access" data-icon-sha256="a2b134ba1ea7e774a0e493b3e4e4a8d4b72e5dfc6e1b350960360e1f0c26243a" transform="translate(566 522) scale(5)">
+<defs><linearGradient id="icon-conditional-access-1-e2b13d81-97e0-465a-b9ed-b7f57e1b3f8c" x1="9" y1="16.79" x2="9" y2="1.21" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0078d4" /><stop offset="0.06" stop-color="#0a7cd7" /><stop offset="0.34" stop-color="#2e8ce1" /><stop offset="0.59" stop-color="#4897e9" /><stop offset="0.82" stop-color="#589eed" /><stop offset="1" stop-color="#5ea0ef" /></linearGradient></defs><path d="M16.08,8.44c0,4.57-5.62,8.25-6.85,9a.43.43,0,0,1-.46,0c-1.23-.74-6.85-4.42-6.85-9V2.94a.44.44,0,0,1,.43-.44C6.73,2.39,5.72.5,9,.5s2.27,1.89,6.65,2a.44.44,0,0,1,.43.44Z" fill="#0078d4" /><path d="M15.5,8.48c0,4.2-5.16,7.57-6.29,8.25a.4.4,0,0,1-.42,0C7.66,16.05,2.5,12.68,2.5,8.48v-5A.41.41,0,0,1,2.9,3C6.92,2.93,6,1.21,9,1.21S11.08,2.93,15.1,3a.41.41,0,0,1,.4.4Z" fill="url(#icon-conditional-access-1-e2b13d81-97e0-465a-b9ed-b7f57e1b3f8c)" /><path d="M11.85,7.66h-.4V6.24a2.62,2.62,0,0,0-.7-1.81,2.37,2.37,0,0,0-3.48,0,2.61,2.61,0,0,0-.7,1.81V7.66h-.4A.32.32,0,0,0,5.82,8v3.68a.32.32,0,0,0,.33.32h5.7a.32.32,0,0,0,.33-.32V8A.32.32,0,0,0,11.85,7.66Zm-1.55,0H7.7V6.22a1.43,1.43,0,0,1,.41-1,1.19,1.19,0,0,1,1.78,0,1.56,1.56,0,0,1,.16.2h0a1.4,1.4,0,0,1,.25.79Z" fill="#ffbd02" /><path d="M6.15,7.66h5.7a.32.32,0,0,1,.21.08L5.94,11.9a.33.33,0,0,1-.12-.24V8A.32.32,0,0,1,6.15,7.66Z" fill="#ffe452" /><path d="M11.85,7.66H6.15a.32.32,0,0,0-.21.08l6.12,4.16a.3.3,0,0,0,.12-.24V8A.32.32,0,0,0,11.85,7.66Z" fill="#ffd400" opacity="0.5" />
+</g>
+<text x="674" y="534" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Policy decision</text>
+<text x="674" y="564" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#0b3fb8">Conditional Access</text>
+<circle cx="682.25" cy="593.75" r="4.25" fill="#1158dc"/>
+<text x="699.75" y="602" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">MFA completed?</text>
+<circle cx="682.25" cy="633.25" r="4.25" fill="#1158dc"/>
+<text x="699.75" y="641.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Device compliant?</text>
+<circle cx="682.25" cy="672.75" r="4.25" fill="#1158dc"/>
+<text x="699.75" y="681" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Named location?</text>
+<circle cx="682.25" cy="712.25" r="4.25" fill="#1158dc"/>
+<text x="699.75" y="720.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Sign-in risk?</text>
+</g>
+<g id="token-denied-1100-500" data-name="token-denied-1100-500">
+<rect x="1099" y="502" width="384" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1100" y="501.5" width="382" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1100" y="500" width="382" height="150" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(1113.04 515.04) scale(1.87340)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="1214" y="569.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Token denied</text>
+<text x="1122" y="628.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Connection never opens</text>
+</g>
+<g id="token-issued-1100-680" data-name="token-issued-1100-680">
+<rect x="1099" y="682" width="384" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1100" y="681.5" width="382" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1100" y="680" width="382" height="150" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(1113.04 695.04) scale(1.87340)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="1214" y="749.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">Token issued</text>
+<text x="1122" y="808.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">SQL Server accepts it</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M498 280L527.1 280" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M524.5 267L544 280L524.5 293Z" fill="#5b6f8c"/>
+<path d="M992 280L1021.1 280" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1018.5 267L1038 280L1018.5 293Z" fill="#5b6f8c"/>
+<path d="M438 662L523.8 662" stroke="#1158dc" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M521.0 648L542 662L521.0 676Z" fill="#1158dc"/>
+<path d="M970 576L1077.8 576" stroke="#c81e1e" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1075.0 562L1096 576L1075.0 590Z" fill="#c81e1e"/>
+<text x="1032" y="558" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#b01616" text-anchor="middle">any fail</text>
+<path d="M970 756L1077.8 756" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1075.0 742L1096 756L1075.0 770Z" fill="#0a7a4b"/>
+<text x="1032" y="738" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#076540" text-anchor="middle">all pass</text>
+</g>
+</svg>

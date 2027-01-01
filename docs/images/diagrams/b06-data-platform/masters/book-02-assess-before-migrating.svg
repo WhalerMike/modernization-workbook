@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="696" viewBox="0 0 1536 696" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Assess the estate before migrating it</title>
+<desc id="figure-desc">Discover the real estate, rationalize it and classify each instance; retained instances and consolidation targets go on to migration, while retired instances and consolidated sources do not.</desc>
+<metadata id="figure-record">
+  <fmw:id>b06-data-platform/book-02-assess-before-migrating</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b06-data-platform/03-the-shape-of-twenty-years.md</fmw:used-in>
+  <fmw:source>docs/books/b06-data-platform/03-the-shape-of-twenty-years.md</fmw:source>
+  <fmw:source>docs/images/sql-server/diagrams/svg/book-02-assess-before-migrating.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="696" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Assess the Estate Before Migrating It</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Logins move only on the instances that survive.</text>
+</g>
+<g id="chapters-03-to-04" data-name="chapters-03-to-04">
+<rect x="35" y="202" width="292" height="403" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="201.5" width="290" height="401.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="200" width="290" height="400" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M36 266V210a10 10 0 0 1 10-10H316a10 10 0 0 1 10 10V266Z" fill="url(#hSl)"/>
+<text x="181" y="242" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#fff" text-anchor="middle">Chapters 03 to 04</text>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(131 284) scale(2.08)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#33486e" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#33486e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" text-anchor="middle"><tspan x="181" y="415" font-weight="600" fill="#33475f">Discover the real</tspan><tspan x="181" y="444.44" font-weight="600" fill="#33475f">estate</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" text-anchor="middle"><tspan x="181" y="481.88" font-weight="400" fill="#1f2a44">Every instance and</tspan><tspan x="181" y="513.16" font-weight="400" fill="#1f2a44">database, including the</tspan><tspan x="181" y="544.44" font-weight="400" fill="#1f2a44">ones nobody manages</tspan></text>
+</g>
+<g id="chapter-05" data-name="chapter-05">
+<rect x="379" y="202" width="292" height="403" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="380" y="201.5" width="290" height="401.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="380" y="200" width="290" height="400" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M380 266V210a10 10 0 0 1 10-10H660a10 10 0 0 1 10 10V266Z" fill="url(#hO)"/>
+<text x="525" y="242" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#fff" text-anchor="middle">Chapter 05</text>
+<g id="icon-fluent-filter-32-filled-1" data-fmw-icon="fluent/filter_32_filled.svg" data-fmw-icon-sha256="a7d1ff6570cad8574a046441709c9e120e3218a26c02e1e58713af321e63ef3e" transform="translate(465.84 274.84) scale(3.69750)" fill="url(#ci-orange)"><path d="M3 9.25C3 8.56 3.56 8 4.25 8h23.5a1.25 1.25 0 1 1 0 2.5H4.25C3.56 10.5 3 9.94 3 9.25m4 7c0-.69.56-1.25 1.25-1.25h15.5a1.25 1.25 0 1 1 0 2.5H8.25c-.69 0-1.25-.56-1.25-1.25M12.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="525" y="415" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#a04a00" text-anchor="middle">Rationalize</text>
+<circle cx="407.75" cy="445.85" r="3.91" fill="#d96a10"/>
+<text x="423.85" y="453.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Utilization</text>
+<circle cx="407.75" cy="486.33" r="3.91" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="423.85" y="493.92" font-weight="400" fill="#1f2a44">Version and end of</tspan><tspan x="423.85" y="523.82" font-weight="400" fill="#1f2a44">life</tspan></text>
+<circle cx="407.75" cy="556.71" r="3.91" fill="#d96a10"/>
+<text x="423.85" y="564.3" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Dependencies</text>
+</g>
+<g id="chapter-06" data-name="chapter-06">
+<rect x="723" y="202" width="292" height="403" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="724" y="201.5" width="290" height="401.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="724" y="200" width="290" height="400" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M724 266V210a10 10 0 0 1 10-10H1004a10 10 0 0 1 10 10V266Z" fill="url(#hO)"/>
+<text x="869" y="242" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#fff" text-anchor="middle">Chapter 06</text>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(819 284) scale(2.08)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-orange)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="869" y="415" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#a04a00" text-anchor="middle">Classify each instance</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" text-anchor="middle"><tspan x="869" y="452.44" font-weight="400" fill="#1f2a44">Retain, consolidate</tspan><tspan x="869" y="483.72" font-weight="400" fill="#1f2a44">into a target, or retire</tspan></text>
+</g>
+<g id="retain-and-consolidation-targets-1120-134" data-name="retain-and-consolidation-targets-1120-134">
+<rect x="1119" y="136" width="382" height="243" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1120" y="135.5" width="380" height="241.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1120" y="134" width="380" height="240" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(1133.04 149.04) scale(1.87340)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="1234" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">They go on</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="1234" y="198" font-weight="700" fill="#076540">Retain, and</tspan><tspan x="1234" y="227.5" font-weight="700" fill="#076540">consolidation</tspan><tspan x="1234" y="257" font-weight="700" fill="#076540">targets</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="1142" y="292.5" font-weight="400" fill="#1f2a44">The only instances that enter</tspan><tspan x="1142" y="321.75" font-weight="400" fill="#1f2a44">Chapters 07 to 22</tspan></text>
+</g>
+<g id="retired-and-consolidated-sources-1120-426" data-name="retired-and-consolidated-sources-1120-426">
+<rect x="1119" y="428" width="382" height="243" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1120" y="427.5" width="380" height="241.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1120" y="426" width="380" height="240" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-archive-48-filled-1" data-fmw-icon="fluent/archive_48_filled.svg" data-fmw-icon-sha256="fc7bf5cb388bd6c247e787641ed08f9ac109e23b4023ac67b8e17b03b8dc6469" transform="translate(1133.04 441.04) scale(1.87340)" fill="url(#ci-red)"><path d="M8 17.4q.48.1 1 .1h30q.52 0 1-.1v18.35C40 39.2 37.2 42 33.75 42h-19.5A6.25 6.25 0 0 1 8 35.75zM20.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5zM39 6a3 3 0 0 1 3 3v3.5a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/></g>
+<text x="1234" y="460" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">They stop here</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="1234" y="490" font-weight="700" fill="#b01616">Retired, and</tspan><tspan x="1234" y="519.5" font-weight="700" fill="#b01616">consolidated</tspan><tspan x="1234" y="549" font-weight="700" fill="#b01616">sources</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="1142" y="584.5" font-weight="400" fill="#1f2a44">Decommissioned; their logins</tspan><tspan x="1142" y="613.75" font-weight="400" fill="#1f2a44">are never migrated</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M330 400L359.1 400" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M356.5 387L376 400L356.5 413Z" fill="#5b6f8c"/>
+<path d="M674 400L703.1 400" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M700.5 387L720 400L700.5 413Z" fill="#5b6f8c"/>
+<path d="M1018 340L1070 340L1070 254L1099.1 254" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1096.5 241L1116 254L1096.5 267Z" fill="#0a7a4b"/>
+<path d="M1018 460L1070 460L1070 546L1099.1 546" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1096.5 533L1116 546L1096.5 559Z" fill="#c81e1e"/>
+</g>
+</svg>

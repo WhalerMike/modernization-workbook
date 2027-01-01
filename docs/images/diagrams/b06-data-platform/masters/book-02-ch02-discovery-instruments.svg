@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="772" viewBox="0 0 1536 772" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Three ways to find every instance</title>
+<desc id="figure-desc">Three discovery instruments on the left: Find-DbaInstance from dbatools, which sweeps the network and directory; a forest-wide setspn query for MSSQLSvc names; and Microsoft assessment tools, Azure Migrate and the SSMS migration component. All three feed one estate inventory that is re-run rather than kept as a snapshot and that holds version, edition, build and host OS, domain state, the engine service account, and facts about each database. The inventory then feeds rationalization in Chapter 05.</desc>
+<metadata id="figure-record">
+  <fmw:id>b06-data-platform/book-02-ch02-discovery-instruments</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b06-data-platform/04-the-estate-inventory.md</fmw:used-in>
+  <fmw:source>docs/books/b06-data-platform/04-the-estate-inventory.md</fmw:source>
+  <fmw:source>docs/images/sql-server/diagrams/svg/book-02-ch02-discovery-instruments.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="772" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Three Ways to Find Every Instance</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Each one misses what the others find.</text>
+</g>
+<g id="find-dbainstance-dbatools-36-134" data-name="find-dbainstance-dbatools-36-134">
+<rect x="35" y="136" width="602" height="189" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="600" height="187.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="600" height="186" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-radar-20-filled-1" data-fmw-icon="fluent/radar_20_filled.svg" data-fmw-icon-sha256="d4e02bf5a2057e74bacaa2faafafad8e7d4d7ffe6e5ca38add8e88f6e50d34a9" transform="translate(49.04 149.04) scale(4.49616)" fill="url(#ci-slate)"><path d="m14.28 3.24-1.09 1.1a6.5 6.5 0 1 0 1.4 10.26.75.75 0 0 1 1.07 1.06 8 8 0 1 1-1.38-12.42m-3.3 3.3 1.17-1.17a5.1 5.1 0 1 0 1.46 8.24.75.75 0 1 0-1.06-1.06 3.6 3.6 0 1 1-1.56-6.01m4.8-2.32c.3.3.3.77 0 1.06l-4.33 4.33a1.5 1.5 0 1 1-1.06-1.06l4.33-4.33c.3-.3.77-.3 1.06 0m1.47 9.03a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0M16.5 7.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5m1.5 3.75a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0m-.75-1.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5M15 11.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0m-.75-1.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5"/></g>
+<text x="150" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Network and directory sweep</text>
+<text x="150" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#33475f">Find-DbaInstance (dbatools)</text>
+<circle cx="157.25" cy="225.07" r="3.57" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="171.95" y="232" font-weight="400" fill="#1f2a44">SQL Browser on UDP 1434; TCP 1433 and</tspan><tspan x="171.95" y="258.88" font-weight="400" fill="#1f2a44">dynamic ports</tspan></text>
+<circle cx="157.25" cy="285.13" r="3.57" fill="#5b6f8c"/>
+<text x="171.95" y="292.06" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Windows service enumeration, SPN lookups</text>
+</g>
+<g id="setspn-f-q-mssqlsvc-36-344" data-name="setspn-f-q-mssqlsvc-36-344">
+<rect x="35" y="346" width="602" height="189" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="345.5" width="600" height="187.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="344" width="600" height="186" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(56 366) scale(1.58)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#33486e" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#33486e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="150" y="378" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">SPN trail</text>
+<text x="150" y="408" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#33475f">setspn -F -Q MSSQLSvc/*</text>
+<circle cx="157.25" cy="435.07" r="3.57" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="171.95" y="442" font-weight="400" fill="#1f2a44">Every instance with a registered SPN,</tspan><tspan x="171.95" y="468.88" font-weight="400" fill="#1f2a44">forest-wide</tspan></text>
+<circle cx="157.25" cy="495.13" r="3.57" fill="#5b6f8c"/>
+<text x="171.95" y="502.06" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Stale SPNs point to retired hosts</text>
+</g>
+<g id="azure-migrate-and-ssms-migration-36-554" data-name="azure-migrate-and-ssms-migration-36-554">
+<rect x="35" y="556" width="602" height="189" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="555.5" width="600" height="187.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="554" width="600" height="186" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(56 576) scale(1.58)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-slate)"/></g>
+<text x="150" y="588" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Microsoft assessment tools</text>
+<text x="150" y="618" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#33475f">Azure Migrate and SSMS migration</text>
+<circle cx="157.25" cy="645.07" r="3.57" fill="#5b6f8c"/>
+<text x="171.95" y="652" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Resource use and dependencies at fleet scale</text>
+<circle cx="157.25" cy="678.25" r="3.57" fill="#5b6f8c"/>
+<text x="171.95" y="685.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Compatibility blockers per database</text>
+</g>
+<g id="estate-inventory" data-name="estate-inventory">
+<rect x="759" y="136" width="412" height="609" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="760" y="135.5" width="410" height="607.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="760" y="134" width="410" height="606" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M760 200V144a10 10 0 0 1 10-10H1160a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="965" y="177.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">Estate inventory</text>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(900 218) scale(2.71)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-blue)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-blue)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="965" y="379" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#0b3fb8" text-anchor="middle">Re-run it; not a snapshot</text>
+<circle cx="787.75" cy="409.85" r="3.91" fill="#1158dc"/>
+<text x="803.85" y="417.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Version, edition, build; host OS</text>
+<circle cx="787.75" cy="450.33" r="3.91" fill="#1158dc"/>
+<text x="803.85" y="457.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Domain and domain-join state</text>
+<circle cx="787.75" cy="490.81" r="3.91" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="803.85" y="498.4" font-weight="400" fill="#1f2a44">Engine service account and its</tspan><tspan x="803.85" y="528.3" font-weight="400" fill="#1f2a44">domain</tspan></text>
+<circle cx="787.75" cy="561.19" r="3.91" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="803.85" y="568.78" font-weight="400" fill="#1f2a44">Per database: size, last access,</tspan><tspan x="803.85" y="598.68" font-weight="400" fill="#1f2a44">recovery model, owning</tspan><tspan x="803.85" y="628.58" font-weight="400" fill="#1f2a44">application</tspan></text>
+</g>
+<g id="chapter-05" data-name="chapter-05">
+<rect x="1269" y="286" width="232" height="309" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1270" y="285.5" width="230" height="307.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1270" y="284" width="230" height="306" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M1270 350V294a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V350Z" fill="url(#hO)"/>
+<text x="1385" y="325.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff" text-anchor="middle">Chapter 05</text>
+<g id="icon-fluent-filter-32-filled-1" data-fmw-icon="fluent/filter_32_filled.svg" data-fmw-icon-sha256="a7d1ff6570cad8574a046441709c9e120e3218a26c02e1e58713af321e63ef3e" transform="translate(1319.92 357.92) scale(4.06725)" fill="url(#ci-orange)"><path d="M3 9.25C3 8.56 3.56 8 4.25 8h23.5a1.25 1.25 0 1 1 0 2.5H4.25C3.56 10.5 3 9.94 3 9.25m4 7c0-.69.56-1.25 1.25-1.25h15.5a1.25 1.25 0 1 1 0 2.5H8.25c-.69 0-1.25-.56-1.25-1.25M12.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="1385" y="507" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="600" fill="#a04a00" text-anchor="middle">Rationalization</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M640 227H696V647H640" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M640 437L737.8 437" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M735.0 423L756 437L735.0 451Z" fill="#5b6f8c"/>
+<path d="M1174 437L1247.8 437" stroke="#d96a10" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1245.0 423L1266 437L1245.0 451Z" fill="#d96a10"/>
+</g>
+</svg>
