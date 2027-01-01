@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="897" viewBox="0 0 1536 897" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">What TIC 3.0 and Federal Policy Require</title>
+<desc id="figure-desc">Chapter overview. What TIC 3.0 and Federal Policy Require: No paper names a product. But some do give orders. Part 1, Goals: TIC 3.0. Four kinds of use; CISA must still be able to see; Local exits are allowed (If you keep the view). Part 2, Orders: You must. Use Protective DNS; No admin pages on the internet (BOD 23-02); Remove old edge boxes (BOD 26-02); Keep the logs (M-26-14). Part 3, What you must show: To an assessor. The same guard on each path; Where your edge is. Dates for old edge devices: February 5, 2027 (Remove the listed ones); August 5, 2027 (Remove all the others). Read the paper itself. People often repeat it wrong.</desc>
+<metadata id="figure-record">
+  <fmw:id>b09-network/ch03-opening</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b09-network/03-what-tic-3-requires.md</fmw:used-in>
+  <fmw:source>docs/books/b09-network/03-what-tic-3-requires.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="cl-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fae78"/><stop offset="1" stop-color="#15945c"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="897" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">What TIC 3.0 and Federal Policy Require</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">No paper names a product. But some do give orders.</text>
+</g>
+<g id="goals" data-name="goals">
+<rect x="29" y="130" width="462" height="482" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="30" y="129.5" width="460" height="480.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="30" y="128" width="460" height="479" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M30 220V138a10 10 0 0 1 10-10H480a10 10 0 0 1 10 10V220Z" fill="url(#hSl)"/>
+<text x="50" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="72" cy="174" r="24" fill="#fff"/>
+<text x="72" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#5b6f8c" text-anchor="middle">1</text>
+<text x="110" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">Goals</text>
+<text x="110" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">TIC 3.0</text>
+</g>
+<g id="four-kinds-of-use-0-238" data-name="four-kinds-of-use-0-238">
+<rect x="50" y="238" width="420" height="110.33" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.7"/>
+<g id="icon-fluent-map-24-filled-1" data-fmw-icon="fluent/map_24_filled.svg" data-fmw-icon-sha256="43424810d4514c8017251cb40b8856878fdf9cc8463ad8f958afded2ab12165c" transform="translate(59.60 264.77) scale(2.36640)" fill="url(#ci-slate)"><path d="M8.5 4.36v12.46l-4.32 3.04a.75.75 0 0 1-1.17-.5L3 19.24V8.62q0-.33.24-.55L3.32 8zm12.5.29v10.73q0 .33-.24.55l-.08.07-5.18 3.64V7.17l4.32-3.03a.75.75 0 0 1 1.17.5m-11-.3 4 2.82v12.47l-4-2.82z"/></g>
+<text x="124" y="300.67" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#33475f">Four kinds of use</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="cisa-must-still-be-able-to-see-0-358" data-name="cisa-must-still-be-able-to-see-0-358">
+<rect x="50" y="358.33" width="420" height="110.33" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.7"/>
+<g id="icon-fluent-eye-48-filled-1" data-fmw-icon="fluent/eye_48_filled.svg" data-fmw-icon-sha256="d619fac91ab219c880d649d5ee251267cceb6662c4bf1f01f6b40814be35e174" transform="translate(59.60 385.10) scale(1.18320)" fill="url(#ci-slate)"><path d="M41.56 26.13a1.25 1.25 0 0 0 2.38-.76C43.85 25.1 38.84 10 24 10S4.15 25.1 4.06 25.37c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></g>
+<text x="124" y="421" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#33475f">CISA must still be able to see</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="local-exits-are-allowed-0-479" data-name="local-exits-are-allowed-0-479">
+<rect x="50" y="478.67" width="420" height="110.33" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.7"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(59.60 505.44) scale(1.18320)" fill="url(#ci-slate)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="124" y="528.83" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#33475f">Local exits are allowed</text>
+<text x="124" y="552.83" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">If you keep the view</text>
+</g>
+<g id="flow-0" data-name="flow-0">
+<path d="M492 367.5L508 367.5" stroke="#5b6f8c" stroke-width="13" fill="none" stroke-linejoin="round"/>
+<path d="M504.0 347.5L534.0 367.5L504.0 387.5Z" fill="#5b6f8c"/>
+</g>
+<g id="orders" data-name="orders">
+<rect x="537" y="130" width="462" height="482" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="538" y="129.5" width="460" height="480.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="538" y="128" width="460" height="479" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M538 220V138a10 10 0 0 1 10-10H988a10 10 0 0 1 10 10V220Z" fill="url(#hR)"/>
+<text x="558" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="580" cy="174" r="24" fill="#fff"/>
+<text x="580" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#c81e1e" text-anchor="middle">2</text>
+<text x="618" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">Orders</text>
+<text x="618" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">You must</text>
+</g>
+<g id="use-protective-dns-1-238" data-name="use-protective-dns-1-238">
+<rect x="558" y="238" width="420" height="74" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.7"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(572 251) scale(1)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#b01616" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#b01616" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#b01616" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="632" y="282.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#b01616">Use Protective DNS</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="no-admin-pages-on-the-internet-1-322" data-name="no-admin-pages-on-the-internet-1-322">
+<rect x="558" y="322" width="420" height="99" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.7"/>
+<g id="icon-lock-1" data-fmw-original="fmw:color:lock" transform="translate(572 347.5) scale(1)"><path d="M14.5 22V14.5A9.5 9.5 0 0 1 33.5 14.5V22" fill="none" stroke="url(#ci-red)" stroke-width="5" stroke-linejoin="round"/><rect x="7" y="20" width="34" height="25" rx="4" fill="url(#ci-red)"/><circle cx="24" cy="30.5" r="3.6" fill="#fff"/><rect x="22.3" y="31" width="3.4" height="8" rx="1.7" fill="#fff"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="632" y="353" font-weight="700" fill="#b01616">No admin pages on the</tspan><tspan x="632" y="380" font-weight="700" fill="#b01616">internet</tspan></text>
+<text x="632" y="404" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">BOD 23-02</text>
+</g>
+<g id="remove-old-edge-boxes-1-431" data-name="remove-old-edge-boxes-1-431">
+<rect x="558" y="431" width="420" height="74" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.7"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(567.60 439.60) scale(1.18320)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="632" y="463" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#b01616">Remove old edge boxes</text>
+<text x="632" y="487" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">BOD 26-02</text>
+</g>
+<g id="keep-the-logs-1-515" data-name="keep-the-logs-1-515">
+<rect x="558" y="515" width="420" height="74" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.7"/>
+<g id="icon-fluent-archive-48-filled-1" data-fmw-icon="fluent/archive_48_filled.svg" data-fmw-icon-sha256="fc7bf5cb388bd6c247e787641ed08f9ac109e23b4023ac67b8e17b03b8dc6469" transform="translate(567.60 523.60) scale(1.18320)" fill="url(#ci-red)"><path d="M8 17.4q.48.1 1 .1h30q.52 0 1-.1v18.35C40 39.2 37.2 42 33.75 42h-19.5A6.25 6.25 0 0 1 8 35.75zM20.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5zM39 6a3 3 0 0 1 3 3v3.5a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/></g>
+<text x="632" y="547" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#b01616">Keep the logs</text>
+<text x="632" y="571" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">M-26-14</text>
+</g>
+<g id="flow-1" data-name="flow-1">
+<path d="M1000 367.5L1016 367.5" stroke="#c81e1e" stroke-width="13" fill="none" stroke-linejoin="round"/>
+<path d="M1012.0 347.5L1042.0 367.5L1012.0 387.5Z" fill="#c81e1e"/>
+</g>
+<g id="what-you-must-show" data-name="what-you-must-show">
+<rect x="1045" y="130" width="462" height="482" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1046" y="129.5" width="460" height="480.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1046" y="128" width="460" height="479" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1046 220V138a10 10 0 0 1 10-10H1496a10 10 0 0 1 10 10V220Z" fill="url(#hG)"/>
+<text x="1066" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="1088" cy="174" r="24" fill="#fff"/>
+<text x="1088" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#0a7a4b" text-anchor="middle">3</text>
+<text x="1126" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">What you must show</text>
+<text x="1126" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">To an assessor</text>
+</g>
+<g id="the-same-guard-on-each-path-2-263" data-name="the-same-guard-on-each-path-2-263">
+<rect x="1066" y="263.25" width="420" height="120" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.7"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(1080 299.25) scale(1)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-green)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="1140" y="317.25" font-weight="700" fill="#076540">The same guard on each</tspan><tspan x="1140" y="344.25" font-weight="700" fill="#076540">path</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="where-your-edge-is-2-444" data-name="where-your-edge-is-2-444">
+<rect x="1066" y="443.75" width="420" height="120" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.7"/>
+<g id="icon-doc-1" data-fmw-original="fmw:color:doc" transform="translate(1080 479.75) scale(1)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-green)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-green)"/><path d="M15.5 21H32.5M15.5 28.5H32.5M15.5 36H26" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1140" y="511.25" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#076540">Where your edge is</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="dates-for-old-edge-devices-627" data-name="dates-for-old-edge-devices-627">
+<rect x="30" y="627" width="1476" height="146" rx="13" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<text x="54" y="665" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">Dates for old edge devices</text>
+</g>
+<g id="february-5-2027-b0-627" data-name="february-5-2027-b0-627">
+<rect x="54" y="681" width="707" height="72" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.7"/>
+<g id="icon-fluent-calendar-ltr-48-filled-1" data-fmw-icon="fluent/calendar_ltr_48_filled.svg" data-fmw-icon-sha256="bd50b4aacec7025e03addee40cfbae64062cc109a9719b76b61f80c25eaf55e0" transform="translate(63.97 690.97) scale(1.08460)" fill="url(#ci-orange)"><path d="M6 12.25C6 8.8 8.8 6 12.25 6h23.5C39.2 6 42 8.8 42 12.25V14H6zm0 4.25v19.25C6 39.2 8.8 42 12.25 42h23.5C39.2 42 42 39.2 42 35.75V16.5zm12 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m6 2.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M15.5 34a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0"/></g>
+<text x="122" y="712" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#a04a00">February 5, 2027</text>
+<text x="122" y="735" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="400" fill="#1f2a44">Remove the listed ones</text>
+</g>
+<g id="august-5-2027-b1-627" data-name="august-5-2027-b1-627">
+<rect x="775" y="681" width="707" height="72" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.7"/>
+<g id="icon-fluent-calendar-ltr-48-filled-2" data-fmw-icon="fluent/calendar_ltr_48_filled.svg" data-fmw-icon-sha256="bd50b4aacec7025e03addee40cfbae64062cc109a9719b76b61f80c25eaf55e0" transform="translate(784.97 690.97) scale(1.08460)" fill="url(#ci-orange)"><path d="M6 12.25C6 8.8 8.8 6 12.25 6h23.5C39.2 6 42 8.8 42 12.25V14H6zm0 4.25v19.25C6 39.2 8.8 42 12.25 42h23.5C39.2 42 42 39.2 42 35.75V16.5zm12 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m6 2.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M15.5 34a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0"/></g>
+<text x="843" y="712" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#a04a00">August 5, 2027</text>
+<text x="843" y="735" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="400" fill="#1f2a44">Remove all the others</text>
+</g>
+<g id="closing-line" data-name="closing-line">
+<rect x="30" y="793" width="1476" height="84" rx="12" fill="#0b2a5b"/>
+<text x="768" y="845" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff" text-anchor="middle">Read the paper itself. People often repeat it wrong.</text>
+</g>
+</svg>

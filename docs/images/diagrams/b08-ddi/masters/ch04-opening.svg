@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="872" viewBox="0 0 1536 872" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">The Active Directory DNS Departure</title>
+<desc id="figure-desc">Chapter overview. The Active Directory DNS Departure: AD has been running your DNS for years. Entra ID will not take over. Part 1, What AD does now: Without telling you. Helps PCs find a server; Lets PCs add their own name; Sends some questions on. Part 2, What Entra ID brings: None of it. No DNS server; Intune writes no record; Azure Arc writes no record. Part 3, So rebuild it: Before the last server goes. List everything; Make the zones again; Find a new way to add names; Keep AD&#x27;s own records to the end. If a record is missing: No sign-in, no domain join; Windows may use older, weaker sign-in (NTLM). Nobody moves these records for you. Chapter 10 has the steps.</desc>
+<metadata id="figure-record">
+  <fmw:id>b08-ddi/ch04-opening</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b08-ddi/04-active-directory-dns-departure.md</fmw:used-in>
+  <fmw:source>docs/books/b08-ddi/04-active-directory-dns-departure.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="cl-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fae78"/><stop offset="1" stop-color="#15945c"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="872" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">The Active Directory DNS Departure</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">AD has been running your DNS for years. Entra ID will not take over.</text>
+</g>
+<g id="what-ad-does-now" data-name="what-ad-does-now">
+<rect x="29" y="130" width="462" height="457" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="30" y="129.5" width="460" height="455.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="30" y="128" width="460" height="454" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M30 220V138a10 10 0 0 1 10-10H480a10 10 0 0 1 10 10V220Z" fill="url(#hSl)"/>
+<text x="50" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="72" cy="174" r="24" fill="#fff"/>
+<text x="72" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#5b6f8c" text-anchor="middle">1</text>
+<text x="110" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">What AD does now</text>
+<text x="110" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">Without telling you</text>
+</g>
+<g id="helps-pcs-find-a-server-0-238" data-name="helps-pcs-find-a-server-0-238">
+<rect x="50" y="238" width="420" height="102" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.7"/>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="82.39" cy="310.35" rx="17.74" ry="1.37" fill="#0b1a33" opacity=".16"/>
+<path d="M65.92 267.02L80.49 263.83V311.08L65.92 307.41Z" fill="url(#tw-side)"/><path d="M65.92 267.02L79.86 262.12L97.6 263.83V264.69H80.49Z" fill="#5a667a"/>
+<path d="M80.49 263.83H97.6V309.61L80.49 311.08Z" fill="url(#tw-front)"/><path d="M80.49 263.83V311.08" stroke="#7b889d" stroke-width="0.38"/>
+<rect x="82.2" y="267.02" width="13.69" height="3.33" rx="0.25" fill="#0a0e15" stroke="#3d4859" stroke-width="0.16"/>
+<rect x="82.75" y="269.46" width="12.59" height="0.54" rx="0.2" fill="url(#tw-led)"/>
+<rect x="82.2" y="271.03" width="13.69" height="3.33" rx="0.25" fill="#0a0e15" stroke="#3d4859" stroke-width="0.16"/>
+<rect x="82.75" y="273.48" width="12.59" height="0.54" rx="0.2" fill="url(#tw-led)"/>
+<rect x="82.2" y="275.05" width="13.69" height="3.33" rx="0.25" fill="#0a0e15" stroke="#3d4859" stroke-width="0.16"/>
+<rect x="82.75" y="277.49" width="12.59" height="0.54" rx="0.2" fill="url(#tw-led)"/>
+<rect x="82.2" y="279.06" width="13.69" height="3.33" rx="0.25" fill="#0a0e15" stroke="#3d4859" stroke-width="0.16"/>
+<rect x="82.75" y="281.51" width="12.59" height="0.54" rx="0.2" fill="url(#tw-led)"/>
+<rect x="82.2" y="283.07" width="13.69" height="3.33" rx="0.25" fill="#0a0e15" stroke="#3d4859" stroke-width="0.16"/>
+<rect x="82.75" y="285.52" width="12.59" height="0.54" rx="0.2" fill="url(#tw-led)"/>
+<rect x="82.2" y="288.07" width="13.69" height="16.16" rx="0.25" fill="#0a0e15" stroke="#323c4b" stroke-width="0.16"/>
+<rect x="82.89" y="288.95" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="82.89" y="290.3" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="82.89" y="291.64" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="82.89" y="292.99" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="82.89" y="294.34" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="82.89" y="295.68" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="82.89" y="297.03" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="82.89" y="298.37" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="82.89" y="299.72" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="82.89" y="301.07" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="82.89" y="302.41" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<circle cx="89.05" cy="307.16" r="0.82" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.35"/></g>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(80.32 281.32) scale(0.72)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="124" y="296.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#33475f">Helps PCs find a server</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="lets-pcs-add-their-own-name-0-350" data-name="lets-pcs-add-their-own-name-0-350">
+<rect x="50" y="350" width="420" height="102" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.7"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(64 377) scale(1)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-slate)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#33486e"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="124" y="395" font-weight="700" fill="#33475f">Lets PCs add their own</tspan><tspan x="124" y="422" font-weight="700" fill="#33475f">name</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="sends-some-questions-on-0-462" data-name="sends-some-questions-on-0-462">
+<rect x="50" y="462" width="420" height="102" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.7"/>
+<g id="icon-fluent-link-48-filled-1" data-fmw-icon="fluent/link_48_filled.svg" data-fmw-icon-sha256="266ddd3ad17580700148cd962a4eb6abf05f56ec6b0a5e52f88c616435ed2cc8" transform="translate(59.60 484.60) scale(1.18320)" fill="url(#ci-slate)"><path d="M33.25 13c5.84 0 10.6 4.66 10.75 10.46v.79c0 5.84-4.66 10.6-10.46 10.75h-4.79a1.75 1.75 0 0 1-.14-3.5h4.64a7.25 7.25 0 0 0 7.25-7.01v-.74a7.25 7.25 0 0 0-7.01-7.25h-4.74a1.75 1.75 0 0 1-.14-3.5h4.64m-14 0a1.75 1.75 0 0 1 .14 3.5h-4.64a7.25 7.25 0 0 0-7.25 7.01v.74a7.25 7.25 0 0 0 7.01 7.25h4.74a1.75 1.75 0 0 1 .14 3.5h-4.64C8.91 35 4.15 30.34 4 24.54v-.79C4 17.91 8.66 13.15 14.46 13h4.79M14 22.25h20a1.75 1.75 0 0 1 .14 3.5H14a1.75 1.75 0 0 1-.14-3.5zh20z"/></g>
+<text x="124" y="520.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#33475f">Sends some questions on</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="flow-0" data-name="flow-0">
+<path d="M492 355L508 355" stroke="#5b6f8c" stroke-width="13" fill="none" stroke-linejoin="round"/>
+<path d="M504.0 335.0L534.0 355.0L504.0 375.0Z" fill="#5b6f8c"/>
+</g>
+<g id="what-entra-id-brings" data-name="what-entra-id-brings">
+<rect x="537" y="130" width="462" height="457" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="538" y="129.5" width="460" height="455.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="538" y="128" width="460" height="454" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M538 220V138a10 10 0 0 1 10-10H988a10 10 0 0 1 10 10V220Z" fill="url(#hR)"/>
+<text x="558" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="580" cy="174" r="24" fill="#fff"/>
+<text x="580" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#c81e1e" text-anchor="middle">2</text>
+<text x="618" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">What Entra ID brings</text>
+<text x="618" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">None of it</text>
+</g>
+<g id="no-dns-server-1-238" data-name="no-dns-server-1-238">
+<rect x="558" y="238" width="420" height="102" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.7"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(572 265) scale(1)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-red)"/></g>
+<text x="632" y="296.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#b01616">No DNS server</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="intune-writes-no-record-1-350" data-name="intune-writes-no-record-1-350">
+<rect x="558" y="350" width="420" height="102" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.7"/>
+<g id="icon-laptop-2" data-fmw-original="fmw:color:laptop" transform="translate(572 377) scale(1)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-red)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#b01616"/></g>
+<text x="632" y="408.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#b01616">Intune writes no record</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="azure-arc-writes-no-record-1-462" data-name="azure-arc-writes-no-record-1-462">
+<rect x="558" y="462" width="420" height="102" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.7"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(567.60 484.60) scale(2.36640)" fill="url(#ci-red)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="632" y="520.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#b01616">Azure Arc writes no record</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="flow-1" data-name="flow-1">
+<path d="M1000 355L1016 355" stroke="#c81e1e" stroke-width="13" fill="none" stroke-linejoin="round"/>
+<path d="M1012.0 335.0L1042.0 355.0L1012.0 375.0Z" fill="#c81e1e"/>
+</g>
+<g id="so-rebuild-it" data-name="so-rebuild-it">
+<rect x="1045" y="130" width="462" height="457" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1046" y="129.5" width="460" height="455.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1046" y="128" width="460" height="454" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1046 220V138a10 10 0 0 1 10-10H1496a10 10 0 0 1 10 10V220Z" fill="url(#hG)"/>
+<text x="1066" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="1088" cy="174" r="24" fill="#fff"/>
+<text x="1088" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#0a7a4b" text-anchor="middle">3</text>
+<text x="1126" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">So rebuild it</text>
+<text x="1126" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">Before the last server goes</text>
+</g>
+<g id="list-everything-2-238" data-name="list-everything-2-238">
+<rect x="1066" y="238" width="420" height="74" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.7"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(1080 251) scale(1)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#08734b" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#08734b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1140" y="282.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#076540">List everything</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="make-the-zones-again-2-322" data-name="make-the-zones-again-2-322">
+<rect x="1066" y="322" width="420" height="74" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.7"/>
+<g id="icon-doc-1" data-fmw-original="fmw:color:doc" transform="translate(1080 335) scale(1)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-green)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-green)"/><path d="M15.5 21H32.5M15.5 28.5H32.5M15.5 36H26" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1140" y="366.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#076540">Make the zones again</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="find-a-new-way-to-add-names-2-406" data-name="find-a-new-way-to-add-names-2-406">
+<rect x="1066" y="406" width="420" height="74" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.7"/>
+<g id="icon-fluent-tag-48-filled-1" data-fmw-icon="fluent/tag_48_filled.svg" data-fmw-icon-sha256="43fbfd7a3cca70318fb56c875cd62edc6012914d68bf9216661f27b8d12473f5" transform="translate(1075.60 414.60) scale(1.18320)" fill="url(#ci-green)"><path d="M23.49 7.24c.8-.8 1.88-1.24 3-1.24h11.26C40.1 6 42 7.9 42 10.25v11.26c0 1.12-.45 2.2-1.24 3L24.52 40.75a4.25 4.25 0 0 1-6.01 0L7.25 29.5a4.25 4.25 0 0 1 0-6.02zM33.5 17a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="1140" y="437" font-weight="700" fill="#076540">Find a new way to add</tspan><tspan x="1140" y="464" font-weight="700" fill="#076540">names</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="keep-ads-own-records-to-the-end-2-490" data-name="keep-ads-own-records-to-the-end-2-490">
+<rect x="1066" y="490" width="420" height="74" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.7"/>
+<g id="server-tower-2" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="1098.39" cy="548.35" rx="17.74" ry="1.37" fill="#0b1a33" opacity=".16"/>
+<path d="M1081.92 505.02L1096.49 501.83V549.08L1081.92 545.41Z" fill="url(#tw-side)"/><path d="M1081.92 505.02L1095.86 500.12L1113.6 501.83V502.69H1096.49Z" fill="#5a667a"/>
+<path d="M1096.49 501.83H1113.6V547.61L1096.49 549.08Z" fill="url(#tw-front)"/><path d="M1096.49 501.83V549.08" stroke="#7b889d" stroke-width="0.38"/>
+<rect x="1098.2" y="505.02" width="13.69" height="3.33" rx="0.25" fill="#0a0e15" stroke="#3d4859" stroke-width="0.16"/>
+<rect x="1098.75" y="507.46" width="12.59" height="0.54" rx="0.2" fill="url(#tw-led)"/>
+<rect x="1098.2" y="509.03" width="13.69" height="3.33" rx="0.25" fill="#0a0e15" stroke="#3d4859" stroke-width="0.16"/>
+<rect x="1098.75" y="511.48" width="12.59" height="0.54" rx="0.2" fill="url(#tw-led)"/>
+<rect x="1098.2" y="513.05" width="13.69" height="3.33" rx="0.25" fill="#0a0e15" stroke="#3d4859" stroke-width="0.16"/>
+<rect x="1098.75" y="515.49" width="12.59" height="0.54" rx="0.2" fill="url(#tw-led)"/>
+<rect x="1098.2" y="517.06" width="13.69" height="3.33" rx="0.25" fill="#0a0e15" stroke="#3d4859" stroke-width="0.16"/>
+<rect x="1098.75" y="519.51" width="12.59" height="0.54" rx="0.2" fill="url(#tw-led)"/>
+<rect x="1098.2" y="521.07" width="13.69" height="3.33" rx="0.25" fill="#0a0e15" stroke="#3d4859" stroke-width="0.16"/>
+<rect x="1098.75" y="523.52" width="12.59" height="0.54" rx="0.2" fill="url(#tw-led)"/>
+<rect x="1098.2" y="526.07" width="13.69" height="16.16" rx="0.25" fill="#0a0e15" stroke="#323c4b" stroke-width="0.16"/>
+<rect x="1098.89" y="526.95" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="1098.89" y="528.3" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="1098.89" y="529.64" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="1098.89" y="530.99" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="1098.89" y="532.34" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="1098.89" y="533.68" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="1098.89" y="535.03" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="1098.89" y="536.37" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="1098.89" y="537.72" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="1098.89" y="539.07" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="1098.89" y="540.41" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<circle cx="1105.05" cy="545.16" r="0.82" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.35"/></g>
+<g id="icon-ad-2" data-fmw-original="fmw:color:ad" transform="translate(1096.32 519.32) scale(0.72)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="1140" y="521" font-weight="700" fill="#076540">Keep AD&#x27;s own records to</tspan><tspan x="1140" y="548" font-weight="700" fill="#076540">the end</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="if-a-record-is-missing-602" data-name="if-a-record-is-missing-602">
+<rect x="30" y="602" width="1476" height="146" rx="13" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<text x="54" y="640" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">If a record is missing</text>
+</g>
+<g id="no-sign-in-no-domain-join-b0-602" data-name="no-sign-in-no-domain-join-b0-602">
+<rect x="54" y="656" width="707" height="72" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.7"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(63.97 665.97) scale(1.08460)" fill="url(#ci-orange)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="122" y="699" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#a04a00">No sign-in, no domain join</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48"></text>
+</g>
+<g id="windows-may-use-older-weaker-sign-in-b1-602" data-name="windows-may-use-older-weaker-sign-in-b1-602">
+<rect x="775" y="656" width="707" height="72" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.7"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(784.97 665.97) scale(1.08460)" fill="url(#ci-orange)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="843" y="687" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#a04a00">Windows may use older, weaker sign-in</text>
+<text x="843" y="710" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="400" fill="#1f2a44">NTLM</text>
+</g>
+<g id="closing-line" data-name="closing-line">
+<rect x="30" y="768" width="1476" height="84" rx="12" fill="#0b2a5b"/>
+<text x="768" y="806" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff" text-anchor="middle">Nobody moves these records for you.</text>
+<text x="768" y="836" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#dbe7ff" text-anchor="middle">Chapter 10 has the steps</text>
+</g>
+</svg>
