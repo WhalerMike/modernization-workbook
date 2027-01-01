@@ -4,7 +4,8 @@
 <desc id="figure-desc">Four Ways to Use AI in an App: From safe to powerful. Changes nothing: It helps you write: You read it. You decide. Changes nothing: It finds answers: Only in files you may open. Changes code: It helps programmers: A person reviews every line. Can act: It does a job: It may ask. A person says yes. All four talk to AI through one plug: So you can change the AI without changing the app.</desc>
 <metadata id="figure-record">
   <fmw:id>b18-application-modernization/ch05-where-ai-fits</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b18-application-modernization/05-generative-and-agentic-ai.md</fmw:used-in>

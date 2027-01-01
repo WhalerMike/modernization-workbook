@@ -4,7 +4,8 @@
 <desc id="figure-desc">This Book, in TOGAF Order: For teams who already use TOGAF. Start: Set up the team (Chapter 07). A. Vision: Why do this? (Chapter 01). B. Business: What matters most? (Chapter 02). C. Information: Apps, data and AI (Chapter 03, 04, 05). D. Technology: What it runs on (Chapter 03, 08). E. Options: What to do with each app (Chapter 02, 10). F. Plan: Which group goes first (Chapter 10). G. Watch the work: Gates and checks (Chapter 04, 07, 08). H. Keep it current: Look again (Chapter 10). In the middle of it all: what we must do: Controls, privacy and records, in Chapter 06. The mapping is this workbook&#x27;s reading. The Open Group has not reviewed it.</desc>
 <metadata id="figure-record">
   <fmw:id>b18-application-modernization/ch09-adm-map</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b18-application-modernization/09-togaf-and-zachman.md</fmw:used-in>

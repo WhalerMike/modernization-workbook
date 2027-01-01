@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. The Target Reference Architecture: Pick the tools once. Then every team uses the same ones. Part 1, The layers: Top to bottom. Screens (React); Services (Java, Spring Boot); Data (PostgreSQL or SQL Server); Where it runs (Containers). Part 2, The promise: Write it down first. What can you ask it? (OpenAPI); A test checks the promise. Part 3, The move: Keep the old one running. One front door; Move one piece; You can go back. Do not: Let every team pick its own; Start on a version that is ending; Put the rules in the screens. These are our picks, not a federal rule. Your architect owns the list.</desc>
 <metadata id="figure-record">
   <fmw:id>b18-application-modernization/ch03-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b18-application-modernization/03-the-target-reference-architecture.md</fmw:used-in>

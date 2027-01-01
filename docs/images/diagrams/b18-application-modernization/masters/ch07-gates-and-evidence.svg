@@ -4,7 +4,8 @@
 <desc id="figure-desc">Four Gates Before It Goes Live: No gate, no go. Step 1, What should we do? The owner signs. Step 2, Is the design good? Security and privacy look. Step 3, Is this change safe? Every change, every time. Step 4, Can we ship it? Signed, and written down. Each gate saves its proof: In one place. The board checks the design. It does not accept the risk. Only the authorizing official can do that.</desc>
 <metadata id="figure-record">
   <fmw:id>b18-application-modernization/ch07-gates-and-evidence</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b18-application-modernization/07-who-governs-the-architecture.md</fmw:used-in>

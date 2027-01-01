@@ -26,6 +26,8 @@ The decommissioning checklist [Chapter 02](02-triaging-the-portfolio.md#the-six-
 
 The order keeps the retirement reversible as long as it can be: nothing is deleted until the application has been quiet, its records are dealt with, and it has stayed switched off for a window in which someone can still object.
 
+![The six gates for turning off an application.](../../images/diagrams/b18-application-modernization/art/apB-turning-off-an-app.png){#fig-apB-turning-off-an-app fig-alt="Turning Off an App for Good: Six gates. You can go back until the fifth. Step 1, Decide: The owner agrees. Step 2, Is it quiet? Nobody uses it. Step 3, Save the records: The records officer signs. Step 4, Switch it off: Wait 30 days. Step 5, Remove it: Every piece of it. Step 6, Close it: End its approval. What apps leave behind: DNS names, certificates, accounts, firewall rules, licenses. The 30 days is this workbook's recommendation."}
+
 | Gate | Passes when | Signs | Evidence |
 |---|---|---|---|
 | **R1 Decide** | The disposition is recorded (Chapter 02's rubric), with the owner's agreement and the decision record; for a replace, the replacement is live | Application owner; architecture board ([Chapter 07](07-who-governs-the-architecture.md#four-gates)) | The decision record |

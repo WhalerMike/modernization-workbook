@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. A Portfolio, Not a Rewrite: Do not ask &quot;How do we fix it all?&quot; Ask &quot;What about this one?&quot; Part 1, The problem: It is big, and it is old. 79 cents of each dollar (Keeps existing systems going); Old languages (Few people know them); Holes you cannot fix. Part 2, What does not work: One giant project. Nothing for years; One scary day; Old when it ships. Part 3, What does: One app at a time. Look at each one; Pick one answer; Move in small groups. Every plan needs: When; How; What happens to the old one. Most old apps should not be rewritten at all. 79 percent is GAO&#x27;s figure for 2025.</desc>
 <metadata id="figure-record">
   <fmw:id>b18-application-modernization/ch01-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b18-application-modernization/01-a-portfolio-not-a-rewrite.md</fmw:used-in>

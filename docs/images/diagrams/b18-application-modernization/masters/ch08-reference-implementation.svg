@@ -4,7 +4,8 @@
 <desc id="figure-desc">What Is in the Sample App? Small, but it all works together. All of its data is made up. Front: The screens: React. Middle: The service: Spring Boot. Helper: The AI agent: It can only ask. Old side: A pretend old database: Db2 or Oracle style. New side: The new database: PostgreSQL. Decides: A person: Yes, or no. Between old and new: the mover: It copies the rows, then checks them three ways. It is for learning. Do not run it for real. It has no sign-in, and it was never tested with a real Db2.</desc>
 <metadata id="figure-record">
   <fmw:id>b18-application-modernization/ch08-reference-implementation</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b18-application-modernization/08-the-reference-implementation.md</fmw:used-in>

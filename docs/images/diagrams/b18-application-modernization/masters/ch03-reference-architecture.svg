@@ -4,7 +4,8 @@
 <desc id="figure-desc">The New Design, Layer by Layer: Every changed app uses the same one. What people see: React: It shows things. It has no business rules. The front door: API gateway: It checks who you are, and sends you on. What does the work: Java and Spring Boot: Each service does one job. Where facts live: PostgreSQL or SQL Server: Each service owns its own data. What it runs on: Containers on Kubernetes: The same everywhere. The old app stays behind the same front door: Until its last piece has moved. Versions are in the chapter, checked in October 2026.</desc>
 <metadata id="figure-record">
   <fmw:id>b18-application-modernization/ch03-reference-architecture</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b18-application-modernization/03-the-target-reference-architecture.md</fmw:used-in>

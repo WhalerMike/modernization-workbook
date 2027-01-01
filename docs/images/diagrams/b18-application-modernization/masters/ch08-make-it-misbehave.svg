@@ -4,7 +4,8 @@
 <desc id="figure-desc">Test the AI by Making It Misbehave: Two bad copies of the AI, on purpose. It asks for a tool it may not use. The app says no: And writes it down. It never stops. The app stops it: After five steps. If you only test a good AI, you have not tested the fences: Test them with a bad one.</desc>
 <metadata id="figure-record">
   <fmw:id>b18-application-modernization/ch08-make-it-misbehave</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b18-application-modernization/08-the-reference-implementation.md</fmw:used-in>

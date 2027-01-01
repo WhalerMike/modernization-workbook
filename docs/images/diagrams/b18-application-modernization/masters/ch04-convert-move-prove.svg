@@ -4,7 +4,8 @@
 <desc id="figure-desc">Move the Data, Then Prove It: A missing row can hide for months. Step 1, The old database: Db2 or Oracle. Step 2, Change the shape: A tool does it. A person checks it. Step 3, Copy the rows: Then keep up with new ones. Step 4, Prove it: Three ways. Step 5, Switch: The new one is now the real one. Count the rows. Compare the values. Add up the totals. Each one catches what the others miss.</desc>
 <metadata id="figure-record">
   <fmw:id>b18-application-modernization/ch04-convert-move-prove</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b18-application-modernization/04-moving-the-data.md</fmw:used-in>

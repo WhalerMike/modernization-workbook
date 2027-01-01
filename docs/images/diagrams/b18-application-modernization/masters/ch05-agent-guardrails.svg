@@ -4,7 +4,8 @@
 <desc id="figure-desc">The AI May Ask. It May Not Do. How to keep an agent safe. Step 1, It has a name: And a person who answers for it. Step 2, Too many steps? Stop. Step 3, Is this tool allowed? If not, say no. Step 4, Does it change a record? Then it only asks. Step 5, A person says yes: Now the app does it. Just looking something up? Go ahead. With as little access as it needs. Write down everything: Each call, each &quot;no,&quot; each &quot;please,&quot; each &quot;yes&quot;</desc>
 <metadata id="figure-record">
   <fmw:id>b18-application-modernization/ch05-agent-guardrails</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b18-application-modernization/05-generative-and-agentic-ai.md</fmw:used-in>

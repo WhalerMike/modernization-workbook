@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Compliance by Design: Good work makes its own proof. Part 1, Design: Think first. Do we need these facts?; How long do we keep them?; Can everyone use it? (Section 508). Part 2, Build: Check as you go. Someone reviews the code; A parts list for each build (SBOM). Part 3, Ship: On the record. Who said yes?; What changed? Part 4, Run: Keep looking. Logs in one style; Patch it. Old and not supported? You need a plan (OMB A-130); Fix it, or stop it. Do not write the papers at the end. Let the work make them as you go.</desc>
 <metadata id="figure-record">
   <fmw:id>b18-application-modernization/ch06-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b18-application-modernization/06-compliance-by-design.md</fmw:used-in>

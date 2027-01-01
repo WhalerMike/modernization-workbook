@@ -4,7 +4,8 @@
 <desc id="figure-desc">One Decision, One Person: A board gives advice. It does not vote. What tools may we use? Chief architect. What happens to this app? Its owner. What must it do to be safe? CISO. May we buy it? CIO. Can we live with the risk? Authorizing official. If everyone decides, no one answers for it: And it takes longer.</desc>
 <metadata id="figure-record">
   <fmw:id>b18-application-modernization/ch07-one-decision-one-person</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b18-application-modernization/07-who-governs-the-architecture.md</fmw:used-in>

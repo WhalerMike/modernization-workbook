@@ -4,7 +4,8 @@
 <desc id="figure-desc">Turning Off an App for Good: Six gates. You can go back until the fifth. Step 1, Decide: The owner agrees. Step 2, Is it quiet? Nobody uses it. Step 3, Save the records: The records officer signs. Step 4, Switch it off: Wait 30 days. Step 5, Remove it: Every piece of it. Step 6, Close it: End its approval. What apps leave behind: DNS names, certificates, accounts, firewall rules, licenses. The 30 days is this workbook&#x27;s recommendation.</desc>
 <metadata id="figure-record">
   <fmw:id>b18-application-modernization/apB-turning-off-an-app</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b18-application-modernization/appendix-b-shutting-down-a-retired-application.md</fmw:used-in>

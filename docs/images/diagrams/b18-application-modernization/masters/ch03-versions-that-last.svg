@@ -4,7 +4,8 @@
 <desc id="figure-desc">Pick Versions That Will Last: A new app on an old version is already old. Look for: Long support. &quot;LTS&quot; means long-term support; An end date that is years away; Someone owns the upgrade. Watch out: It can end soon. Spring Boot 4.0: ended Dec 31, 2026; Spring Boot 3.5: ended June 30, 2026; After that, you pay for fixes. Keep one list of approved versions: And put the end dates on it. The dates are for free, open-source support. Paid support runs longer.</desc>
 <metadata id="figure-record">
   <fmw:id>b18-application-modernization/ch03-versions-that-last</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b18-application-modernization/03-the-target-reference-architecture.md</fmw:used-in>

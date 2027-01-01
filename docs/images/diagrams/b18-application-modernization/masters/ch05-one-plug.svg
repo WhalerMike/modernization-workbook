@@ -4,7 +4,8 @@
 <desc id="figure-desc">Do Not Tie Your App to One AI: Put a plug in the middle. Tied to one: Every app calls it directly. New AI? Change every app; No single list of calls; Hard to test. One plug: Every app calls the plug. New AI? Change one setting; Every call is written down; Test with a pretend AI. Put the limits in the plug, too: How fast, how many, how long.</desc>
 <metadata id="figure-record">
   <fmw:id>b18-application-modernization/ch05-one-plug</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b18-application-modernization/05-generative-and-agentic-ai.md</fmw:used-in>

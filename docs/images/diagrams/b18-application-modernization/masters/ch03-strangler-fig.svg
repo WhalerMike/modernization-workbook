@@ -4,7 +4,8 @@
 <desc id="figure-desc">Grow the New Around the Old: Like a vine on a tree. It is called the strangler fig. Step 1, Put up a front door: Everyone uses it now. Step 2, Move one piece: The door sends it to the new app. Step 3, Move the rest: Then turn off the old app. Step 4, Take down the door: Or keep it. You can go back at any time: Until you delete the old one.</desc>
 <metadata id="figure-record">
   <fmw:id>b18-application-modernization/ch03-strangler-fig</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b18-application-modernization/03-the-target-reference-architecture.md</fmw:used-in>

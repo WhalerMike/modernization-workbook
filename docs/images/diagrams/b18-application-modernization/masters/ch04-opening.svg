@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Moving the Data: A lost row is someone&#x27;s record. Prove that none are lost. Part 1, Pick where it goes: Two choices. PostgreSQL; SQL Server. Part 2, Change and copy: A tool, then a person. Change the shape; Copy the rows; Keep up with new ones. Part 3, Prove it: Three ways. Count; Compare; Add up. Part 4, Switch: Three ways. All at once; Piece by piece; Side by side. Quiet mistakes: Lost times; Blank or empty?; Rounded money; Used numbers. &quot;No errors&quot; does not mean &quot;no mistakes.&quot;</desc>
 <metadata id="figure-record">
   <fmw:id>b18-application-modernization/ch04-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b18-application-modernization/04-moving-the-data.md</fmw:used-in>
