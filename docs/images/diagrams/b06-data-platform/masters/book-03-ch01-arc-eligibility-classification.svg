@@ -25,14 +25,14 @@
 <text x="88" y="224.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="33.08" font-weight="700" fill="#fff" text-anchor="middle">1</text>
 <text x="144" y="224" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">Is it a failover cluster instance?</text>
 </g>
-<g id="not-supported-for-entra-authentication-860-130" data-name="not-supported-for-entra-authentication-860-130">
+<g id="no-entra-authentication-860-130" data-name="no-entra-authentication-860-130">
 <rect x="859" y="132" width="642" height="171" rx="12" fill="#0b2a5b" opacity=".05"/>
 <rect x="860" y="131.5" width="640" height="169.5" rx="11" fill="#0b2a5b" opacity=".08"/>
 <rect x="860" y="130" width="640" height="168" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
 <g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(872.67 144.67) scale(1.97200)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
 <text x="978" y="164" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">Handle with Category 3</text>
-<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35"><tspan x="978" y="194" font-weight="700" fill="#b01616">Not supported for Entra</tspan><tspan x="978" y="225.86" font-weight="700" fill="#b01616">authentication</tspan></text>
-<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="978" y="260.36" font-weight="400" fill="#1f2a44">Re-platform as standalone or an availability</tspan><tspan x="978" y="288.31" font-weight="400" fill="#1f2a44">group, or file an exception.</tspan></text>
+<text x="978" y="194" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">No Entra authentication</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="978" y="228.5" font-weight="400" fill="#1f2a44">Re-platform as standalone or an availability</tspan><tspan x="978" y="256.45" font-weight="400" fill="#1f2a44">group, or file an exception.</tspan></text>
 </g>
 <g id="is-it-sql-server-2022-or-later" data-name="is-it-sql-server-2022-or-later">
 <rect x="35" y="350" width="622" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
