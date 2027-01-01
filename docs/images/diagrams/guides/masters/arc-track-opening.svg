@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Give Every Server an Address in Azure: Then you can see it, and check it, like a cloud server. Part 1, Ready: Steps 1 and 2. Which cloud?; What tags does each one need? Part 2, Connect: Step 3. In waves; Use the key, then throw it away. Part 3, Check: Steps 4 and 5. Is it set up right?; Is it patched? Part 4, Run: Steps 6 to 8. Who may touch it?; Did a tag change? Some servers cannot connect: Mainframes, network gear, sealed boxes (Use their own tool. Send the results here.). The server stays where it is. Only its record moves.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/arc-track-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/arc-track-implementation.md</fmw:used-in>

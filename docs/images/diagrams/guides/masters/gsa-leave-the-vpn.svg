@@ -4,7 +4,8 @@
 <desc id="figure-desc">Leave the VPN One App at a Time: Not in one weekend. Step 1, Move one app: To a small group. Step 2, Wait: Does it still work? Step 3, Then close the VPN road: For that app only. Step 4, Next app: Until none are left. How big are the groups? Us, then under 20 people, then 1 in 10, then everyone.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/gsa-leave-the-vpn</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/global-secure-access-implementation.md</fmw:used-in>

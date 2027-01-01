@@ -4,7 +4,8 @@
 <desc id="figure-desc">Block First. Clean Up After. When someone leaves, the order matters. Step 1, Block: Turn off the account. End every session. Step 2, Take back: The card, the PC, the access. Step 3, Check: Is it really off? Read it back. Step 4, Delete: Last of all. HR told us late? More than three days late, and the timer skips them. Look for these each day.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/hri-impl-block-first</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/hr-driven-identity-implementation.md</fmw:used-in>

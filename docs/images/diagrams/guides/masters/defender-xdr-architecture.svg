@@ -4,7 +4,8 @@
 <desc id="figure-desc">Where Everything Sits: Some of it is yours. Some of it is Microsoft&#x27;s. Yours: PCs and servers (Each one has a sensor); Your security team (With Sentinel and tickets). Microsoft&#x27;s: Intune, Entra ID (They set the rules, and who may change them); Defender XDR (It puts alerts together into one case). What goes back and forth? Rules go to your PCs. What the PCs see goes to Defender. In GCC, use the GCC addresses: The wrong one returns nothing, and it looks like good news. Defender keeps 30 days of detail for hunting.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/defender-xdr-architecture</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/defender-xdr-implementation.md</fmw:used-in>

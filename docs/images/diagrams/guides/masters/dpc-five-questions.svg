@@ -4,7 +4,8 @@
 <desc id="figure-desc">Five Questions Before Any Money: No answer? Then not yet. 1. What are we buying? For each office, line by line. 2. How many will we need later? When PCs have moved to Intune. 3. What does Microsoft say? One server can take up to 4,000 PCs. 4. Will we use them long enough? A server is paid off over about five years. 5. Are the lines fast enough? Check each office. Write the answers down: They go with the request for money.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/dpc-five-questions</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/dp-consolidation.md</fmw:used-in>

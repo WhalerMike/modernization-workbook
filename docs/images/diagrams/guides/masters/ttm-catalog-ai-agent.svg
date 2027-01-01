@@ -4,7 +4,8 @@
 <desc id="figure-desc">May an AI Agent Do This Task? Only if all three are true. A person answers for it: By name. A person says yes first: For the big ones. Something else checks: Not the agent itself. &quot;I did it&quot; is not proof: Not from a person, and not from an agent.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/ttm-catalog-ai-agent</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/ttm-task-catalog.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Two Doors Into the Same Room: Both can change an account. Door 1: Entra, from HR. Name, job, manager. Door 2: SailPoint. Groups and access. Never let both write the same field: They will undo each other. Give each field one writer. The split shown is an example. The agency decides which door writes each field.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/ttm-snow-two-doors</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/ttm-servicenow-sailpoint.md</fmw:used-in>

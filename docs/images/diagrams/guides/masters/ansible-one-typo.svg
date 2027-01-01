@@ -4,7 +4,8 @@
 <desc id="figure-desc">One Typo, Every Server: Start small, so a mistake stays small. Step 1, Look first: Show me what would change. Step 2, One machine: Did it work? Step 3, A few more: Still fine? Step 4, The rest: In groups. Never aim it at &quot;all&quot;: Name the group. Stop on the first failure.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/ansible-one-typo</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/ansible-configuration-automation.md</fmw:used-in>

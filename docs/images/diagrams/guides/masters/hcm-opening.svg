@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Build the Pipe From HR to Entra ID: HR says it once. Every system hears it. Part 1, HR: Oracle HCM. A person is hired, moves or leaves. Part 2, The middle: Your own code. Is this record good?; Put it in the right shape; Write down what you did. Part 3, The door: Microsoft Graph. Up to 50 changes at a time. Part 4, Accounts: AD or Entra ID. Made, changed or turned off. Decide two things first: When do we hear about a future hire?; Which road do we take to HR? This guide uses two products as an example. It is not an endorsement.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/hcm-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/hcm-entra-implementation.md</fmw:used-in>

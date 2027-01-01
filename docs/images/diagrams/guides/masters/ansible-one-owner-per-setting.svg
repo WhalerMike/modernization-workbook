@@ -4,7 +4,8 @@
 <desc id="figure-desc">One Owner for Each Setting: The asset list names it. PCs: Intune. Servers: Azure Arc. Unix and others: Ansible, if the list says so. Network gear: Its own controller. Patching has one owner too: The list names that as well. It can be a different tool. Need to break the rule? Write down why, and when it ends. The asset list is the CMDB. Its config_owner field names the one tool that writes each asset&#x27;s settings, and patch_owner the one tool that patches it.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/ansible-one-owner-per-setting</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/ansible-configuration-automation.md</fmw:used-in>

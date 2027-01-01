@@ -4,7 +4,8 @@
 <desc id="figure-desc">The Way In, and the Way Out: Every request crosses a line you can guard. Step 1, The internet: Anyone. Step 2, The edge: Floods and bad requests stop here. Step 3, Your app: It trusts only the edge. Step 4, Its data: No public door. And what goes out? It all passes one firewall, which checks where it is going. All of it is logged: In one place. The edge is Azure Front Door or Application Gateway, with a web application firewall and DDoS protection. The firewall for outbound traffic is Azure Firewall. Data services are reached through Private Link.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/azure-security-reference-architecture</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/azure-security-implementation.md</fmw:used-in>

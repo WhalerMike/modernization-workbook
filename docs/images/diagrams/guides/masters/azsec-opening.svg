@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Lock Each Azure Service: A good house plan does not lock the doors. You have to. Part 1, Know: Steps 1 and 2. Basic rules for all; What can the internet see? Part 2, The front: Steps 3 to 5. Stop floods; Stop bad requests; One way in. Part 3, Inside: Steps 6 to 8. What may leave?; Private roads; Keys in a vault. Part 4, Keep it: Steps 9 and 10. Make it a rule; Prove it each month. Prove each one: Try to get around it (Did it stop you?). If you cannot list it, you cannot protect it.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/azsec-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/azure-security-implementation.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">What Can the Internet See? Make the list first. Public addresses: Each IP. Front doors: Each website. Storage and databases: Left open by mistake? Old names: They point to nothing. Each one needs an owner: No owner? That is the first thing to fix. Make the list again each week: New things show up.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/azsec-what-can-it-see</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/azure-security-implementation.md</fmw:used-in>

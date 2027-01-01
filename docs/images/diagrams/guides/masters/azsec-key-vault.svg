@@ -4,7 +4,8 @@
 <desc id="figure-desc">Who Can Open the Key Vault? Programs, not passwords. A program with its own identity: It reads only the key it needs (Yes). An administrator: For a short time, with a yes (Yes). Anyone on the internet: It has no public door (No). Delete it for good: There is a waiting time (No). Every look is written down: Who, what key, and when. The waiting time is purge protection.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/azsec-key-vault</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/azure-security-implementation.md</fmw:used-in>

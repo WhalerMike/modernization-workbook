@@ -12,8 +12,8 @@ research-status: draft
 research-type: decision guide
 research-book: "Book 09"
 review-status: approved
-reviewed-sha256: 87e4b8dfb1a37251120e52e8223ce0b46d9bdaf673cdc355bd674af0484c555e
-last-reviewed: 2026-12-02
+reviewed-sha256: 4b2468f344d489574ed7be22a4b87b44dfa04f1c7b9608ccd6875f4f784dfccb
+last-reviewed: 2027-01-01
 ---
 # Distribution Point Consolidation: A Decision Guide Before You Fund a Refresh
 
@@ -23,6 +23,8 @@ last-reviewed: 2026-12-02
 ## In this guide
 What a Configuration Manager distribution point is and what has changed since one went into every office. The five questions to answer before any money moves. Three options compared in one decision table. The target architecture in summary, the five gates that decide when the last distribution point retires, and the packaging work that follows. The federal requirements each step supports, with the KSIs and the evidence an ISSO keeps. A fill-in [assessment worksheet](#worksheet) with Microsoft 365 Copilot prompts for filling it at work, and a [position statement](#position-statement) for a briefing. The worked case, with its cost model and roadmap, is [Book 09, Chapter 11](../b09-network/11-field-office-wan-transformation.md); this guide links to it rather than repeating it.
 :::
+
+![The guide on one page.](../../images/diagrams/guides/art/dpc-opening.png){#fig-dpc-opening fig-alt="Chapter overview. Does Every Office Still Need a Server? Ask before you buy new ones. Part 1, Then: Why we put them there. The lines were slow; So each office got a server. Part 2, Now: What changed. Much of it comes from the cloud; PCs can share with each other. Part 3, Next: A few big ones. Servers at the hubs; Offices move in waves; Later, none at all. Three choices: Replace them all; Move to hubs; Go to the cloud. You still need the job done. You may not need it done in every office."}
 
 | Download | Use |
 |---|---|
@@ -64,6 +66,8 @@ The distribution point role isn't obsolete. The distribution-point-per-office to
 
 Five questions. Each has a row block in the [worksheet](#worksheet), and each answer goes in the decision record.
 
+![The five questions.](../../images/diagrams/guides/art/dpc-five-questions.png){#fig-dpc-five-questions fig-alt="Five Questions Before Any Money: No answer? Then not yet. 1. What are we buying? For each office, line by line. 2. How many will we need later? When PCs have moved to Intune. 3. What does Microsoft say? One server can take up to 4,000 PCs. 4. Will we use them long enough? A server is paid off over about five years. 5. Are the lines fast enough? Check each office. Write the answers down: They go with the request for money."}
+
 ### 1. What exactly is the ask? {#q-decompose}
 
 Divide the ask by the number of offices and compare the result with what a distribution point costs. In the worked case, about \$50 million across about 1,500 offices is \$33,333 per office, about twice the program's fully loaded estimate for a server-class distribution point with installation ([Book 09, Chapter 11](../b09-network/11-field-office-wan-transformation.md#the-proposal-under-review)). A gap like that means one of two things: the figure is a five-year total cost of ownership presented as a refresh, or it bundles scope beyond the distribution point, such as circuits, switching or power. Either can be legitimate. Neither can be compared with an alternative until it is said.
@@ -98,6 +102,8 @@ Consolidation depends on each office being able to pull content from a hub, or o
 
 ## The options compared {#options}
 
+![The worked example's two figures, which do not cover the same things.](../../images/diagrams/guides/art/dpc-do-the-math.png){#fig-dpc-do-the-math fig-alt="Do the Math: The guide's worked example. One in each office: About 1,500 servers. About $50 million, the full request; Every one to patch and scan. At the hubs: 24 servers. About $316,000 for the servers; Lines are paid for separately. Your numbers will be different: Count your own PCs and check your own lines first. A worked example, not a quote. The $50 million figure is the full request in the example and covers more than the servers; the hub figure covers 24 servers and their licenses only, and leaves out the hub network equipment."}
+
 | | Refresh in place | Consolidate to a hub tier | Cloud-first with Connected Cache |
 |---|---|---|---|
 | **What it is** | Replace the distribution point in every office | Two pull distribution points at each of a small set of hubs, sized by client count; peers in the offices; branch distribution points retired in waves | Move content workloads to Intune; Delivery Optimization and Connected Cache serve cloud content; a hub tier stays only until the five gates close |
@@ -126,7 +132,7 @@ The full design is in [Book 09, Chapter 11](../b09-network/11-field-office-wan-t
 - **Connected Cache at the hubs, later.** Microsoft Connected Cache for Enterprise and Education is a stand-alone cache managed from the Azure portal. It needs Windows Server 2022 or later, Windows 11 or Ubuntu 24.04, an Azure subscription, and a host with nothing else on port 80, so it can't share a server with a distribution point.[^dpc-mcc-ent][^dpc-mcc-prereq] The Configuration Manager–integrated cache runs on a distribution point with no other roles and serves only content for workloads that have moved to Intune, including Win32 apps.[^dpc-mcc-cm] Nothing earlier in the plan depends on either.
 - **Office retirement in waves.** An office's distribution point goes read-only first, with clients on the hub and peers, then retires after 30 days of serving nothing *(design guidance)*. Waves follow circuit readiness and renewal dates, not geography ([Book 09, Chapter 11](../b09-network/11-field-office-wan-transformation.md#why-this-order)).
 
-![The target from Book 09, Chapter 11: two data centers and ten regional hubs hold the 24-distribution-point content tier, and field offices reach the hubs over the SD-WAN overlay with no local distribution point.](../../images/diagrams/b09-network/svg/ch11-hub-content-tier.svg){#fig-dpc-hub-content-tier fig-alt="Top: a cluster of two data centers, the headquarters data center and the disaster recovery facility, each with two standard source distribution points holding the full content library, an SD-WAN control plane instance and internet breakout. Both feed a box for ten regional hubs, the primary data center as the pull source and the secondary as a dashed secondary source. The regional hubs hold two pull distribution points each, twenty in all, carrying targeted content, plus SD-WAN aggregation, regional breakout, security service edge enforcement and, later, Connected Cache on its own host. Beside the hubs a capacity note reads: 24 distribution points times 4,000 clients equals 96,000; about 70,000 endpoints, an assumption, is 73 percent utilization. The hubs connect over the SD-WAN overlay to a field office box for about 1,500 sites with a direct internet access circuit sized to seats, a 5G secondary path for continuity only, and no local distribution point. The field office leads to two green boxes: content stays local through peer cache, BranchCache and Delivery Optimization peers, one WAN copy per site rather than per client; and cloud-sourced content such as Windows and Microsoft 365 Apps updates, Defender definitions and Intune Win32 apps is delivered over the branch circuit. The figure is reused from Book 09, Chapter 11."}
+![The target from Book 09, Chapter 11: two data centers and ten regional hubs hold the 24-distribution-point content tier, and field offices reach the hubs over the SD-WAN overlay with no local distribution point.](../../images/diagrams/b09-network/art/ch11-hub-content-tier.png){#fig-dpc-hub-content-tier fig-alt="From 1,500 servers to 24. Two data centers hold the full library, with two distribution points each, the SD-WAN control plane and an internet exit. Ten regional hubs have two pull distribution points each and hold what their region uses; security checks and an internet exit are there too, and Connected Cache can come later on its own host. 24 servers can serve up to 96,000 devices; about 70,000, an assumption, is 73 percent. About 1,500 offices have no server: an internet circuit sized to the office and 5G as the backup. Inside the office, devices share with each other, so one copy comes in and the rest stay local. Windows, Office and Defender updates and Intune applications come straight from the cloud down the office circuit."}
 
 Out of scope, as in the worked case: air-gapped and separately accredited enclaves, which keep Configuration Manager and local distribution points.
 

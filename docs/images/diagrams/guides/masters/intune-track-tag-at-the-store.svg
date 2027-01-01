@@ -4,7 +4,8 @@
 <desc id="figure-desc">The Tag Goes On at the Store: Not at the desk. Step 1, We order it: The order says which office. Step 2, The seller adds the tag: Before it ships. Step 3, A person opens the box: And signs in. Step 4, It sets itself up: With the right rules. No tag? It waits in &quot;unplaced&quot;. It gets no special rules until we know what it is.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/intune-track-tag-at-the-store</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/intune-track-implementation.md</fmw:used-in>

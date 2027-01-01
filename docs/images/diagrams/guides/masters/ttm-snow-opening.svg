@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Two Products, One Loop: The ticket starts it. A second look ends it. Part 1, Ready: Gates 1 and 2. May we use these?; One writer. One approver. Part 2, See: Gate 3. Where do things not match? Part 3, Ask: Gate 4. Every request comes in one door. Part 4, Do: Gate 5. A machine makes the change. Part 5, Prove: Gates 6 and 7. Look again, then close; How long did it take? Why two are not enough: Neither one checks that the work is really done (You have to add that step). This guide uses two products as an example. It is not a recommendation.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/ttm-snow-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/ttm-servicenow-sailpoint.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">How the Pieces Fit: Plan, guide, code and slides for one move. Step 1, The plan: Says when. Step 2, This guide: Says what to do, in ten gates. Step 3, The workbook: Shows how to build it. Step 4, The code: Does it, and checks it. Want to see it first? Watch the videos. They follow the same gates. One download has all the code: With its tests. The workbook is Book 19, a developer workbook. The guide checks each gate with a validation kit check from the code.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/admi-how-pieces-fit</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/attribute-driven-migration-implementation.md</fmw:used-in>

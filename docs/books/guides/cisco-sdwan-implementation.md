@@ -37,6 +37,8 @@ This guide names one product to make Book 09's vendor-neutral design concrete. I
 
 ## What it covers
 
+![The guide on one page.](../../images/diagrams/guides/art/sdwan-impl-opening.png){#fig-sdwan-impl-opening fig-alt="Chapter overview. Build the Network That Picks the Best Road: Cisco Catalyst SD-WAN, step by step. Part 1, Gate 0: Patch first. Is the controller safe?; Was it broken into? Part 2, Build: Hubs, then offices. Who runs the controller?; 12 hubs; Offices, in waves. Part 3, Harden: Lock it. Who can sign in?; Good certificates. Part 4, Connect: To the cloud. Microsoft 365; Logs to one place. Four parts: Manager (Sets it up); Validator (Checks who joins); Controller (Knows the roads); Edge (One in each office). This guide uses one product as an example. It is not an endorsement."}
+
 | Part | Content |
 |---|---|
 | Orientation | Book 09's terms mapped to Catalyst components; the one decision to make first, a hosted or on-premises control plane |
@@ -102,6 +104,8 @@ Chapter 11's estate maps onto it like this *(design guidance)*:
 
 Cisco offers on-premises control components, Cisco-hosted fabrics, and **Cisco SD-WAN for Government**, its FedRAMP environment.[^cs-sa-rpa] The FedRAMP Marketplace lists it as follows:[^cs-fr]
 
+![Hosted or on-premises.](../../images/diagrams/guides/art/sdwan-impl-who-runs-it.png){#fig-sdwan-impl-who-runs-it fig-alt="Who Runs the Controller? Decide this first. Cisco runs it: In its government cloud. Cisco patches it; You do not build the servers; Start here. You run it: In your data centers. When your system is High impact; Or must be cut off from the internet; Or you must hold the evidence. Either way, do Gate 0: The hosted one was on the list too."}
+
 - **Listing:** "Cisco Catalyst SD-WAN for Government (SDWAN-G)," package FR2012534927.
 - **Status:** FedRAMP Certified, Class C (Moderate), agency path, certified March 14, 2024, with five agency authorizations.
 - **Next ongoing certification report:** February 22, 2027.
@@ -142,6 +146,8 @@ Cisco's disaster-recovery design runs an active Manager cluster in one data cent
 ## Gate 0: Emergency Directive 26-03 and the KEV floor
 
 Book 09 puts a step zero in front of every other step: bring the governor under vulnerability management, privileged-access control and off-box logging before it carries production traffic ([Chapter 13](../b09-network/13-sequencing-cost-and-evidence.md)). On Catalyst SD-WAN, step zero has a concrete definition, because CISA wrote one.
+
+![The order of the Gate 0 work.](../../images/diagrams/guides/art/sdwan-impl-broken-lock.png){#fig-sdwan-impl-broken-lock fig-alt="Do Not Build on a Broken Lock: Do these in order. Step 1, List it: Every part you have. Step 2, Save the logs: Before you change anything. Step 3, Patch it: To the fixed version. Step 4, Hunt: Did someone get in? Step 5, Harden and report: Then build. Why save the logs first? A patch can wipe out the signs of a break-in. The order follows CISA Emergency Directive 26-03."}
 
 ### What the directive requires
 
@@ -264,7 +270,7 @@ Book 09's lean and bulk classes ([Chapter 05](../b09-network/05-sd-wan-sase-and-
 | Bulk: backups, patch and content waves, re-sync | The Bulk SLA class on the DIA color only, with a data policy that excludes the 5G color; QoS so bulk can't queue ahead of the lean class |
 | Path parity (TIC 3.0) | Every color that can reach the internet lands on the same SSE policy, so no path has less rigor ([Chapter 05](../b09-network/05-sd-wan-sase-and-governed-transport.md)) |
 
-![Book 09, Chapter 05's path classes, which the table above maps onto Catalyst SLA classes: lean traffic on the low-latency path and bulk on its own, down to the floor but never below it.](../../images/diagrams/b09-network/svg/ch05-path-classes.svg){#fig-cs-path-classes fig-alt="Latency-critical traffic (consensus heartbeats, leader election, synchronous-commit acknowledgements, clock synchronization, voice and sign-in) goes to a blue lean low-latency path; bulk traffic (snapshots, backups, re-sync, analytics replication, asynchronous log shipping, patch and content distribution) goes to a slate fat bulk path. Both lead to a green card of what SD-WAN buys: a better underlay that pulls route inflation toward the floor, a tighter tail through forward error correction, packet duplication and fast failover, and bulk transfers that can't starve latency-critical traffic. A red hard-ceiling card notes New York to London stays at least 56 ms per synchronous round trip. The figure is reused from Book 09, Chapter 05."}
+![Book 09, Chapter 05's path classes, which the table above maps onto Catalyst SLA classes: lean traffic on the low-latency path and bulk on its own, down to the floor but never below it.](../../images/diagrams/b09-network/art/ch05-path-classes.png){#fig-cs-path-classes fig-alt="Two kinds of traffic on two kinds of road. Traffic that cannot wait, such as voice, sign-in, databases agreeing with each other and clocks, takes the quick road: short, quiet, with small packets. Traffic that can wait, such as backups, snapshots, updates, patches, reports and copies, takes the wide road: big, and it may be slower. SD-WAN gives a better road and fewer bad moments: it avoids poor routes, repairs lost packets and switches fast. It cannot beat the distance: New York to London and back is still at least 56 ms."}
 
 **Lane discipline** holds on Catalyst too. The program observes, reconciles and emits evidence; Manager and the Controllers route and enforce. The example script is read-only for that reason.
 

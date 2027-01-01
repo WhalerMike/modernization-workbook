@@ -4,7 +4,8 @@
 <desc id="figure-desc">Do Not Delete the Old Server First: Or its address list goes too. Wrong order: Remove the old server. Its ranges are deleted; Its leases are deleted; PCs may get no address. Right order: Move the ranges first. Give each range a new server; Check that PCs get addresses; Then remove the old server. This is about DHCP: The service that hands each PC its address.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/infoblox-do-not-delete-first</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/infoblox-nios-implementation.md</fmw:used-in>

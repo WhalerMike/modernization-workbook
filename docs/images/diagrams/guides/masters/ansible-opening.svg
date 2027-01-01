@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Ansible Can Reach Almost Anything: So decide where it may write. Part 1, It may read: Anywhere we allow. What is it?; Send it to the asset list. Part 2, It may write: Only what it owns. The asset list says who owns it; The script checks that first. Part 3, It goes slowly: In five phases. Only look; A few machines first; Every change is reviewed. What it is good for: Connecting servers to Azure Arc; Unix, network gear, VMware. It does what you say, everywhere you say. Say it with care.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/ansible-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/ansible-configuration-automation.md</fmw:used-in>

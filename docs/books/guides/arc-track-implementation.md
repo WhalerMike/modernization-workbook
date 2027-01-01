@@ -9,8 +9,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: 0c6e972634178dc2afbe8201a564937ae23c47bc6a8ea24217b74526d9646b22
-last-reviewed: 2026-12-16
+reviewed-sha256: 45c1d9e063f3319cbabd43eca4f6af5fda75e2a8c0664c0e676a2eee63d4ef05
+last-reviewed: 2027-01-01
 ---
 # Azure Arc Track: Implementation Guide
 
@@ -20,6 +20,8 @@ last-reviewed: 2026-12-16
 ## In this guide
 The [Azure Arc track](attribute-driven-migration.md#arc-track) of the Attribute-Driven Migration guide, done step by step. Eight steps, each ending in a gate: the prerequisites (the Azure cloud, the management group and subscription layout, the agent's network, the coverage matrix, and commercial Azure availability as Microsoft states it), the tag taxonomy and resource groups, onboarding at scale in waves, Azure Policy and machine configuration, Update Manager and patch evidence, access, the dangers and how to avoid them, and operating the estate with its evidence for CM-2, CM-6, CM-8, SI-2 and AU. Every gate has a **Validate** step that names the read-only validation kit check (`VK-ARC-*`) that proves it. The depth is in [Book 05, Chapter 09](../b05-devices/09-servers-under-azure-arc.md) and [Book 06, Runbook R04](../b06-data-platform/r04-arc-deployment-and-managed-identity.md); this guide links to them rather than repeating them.
 :::
+
+![The guide on one page.](../../images/diagrams/guides/art/arc-track-opening.png){#fig-arc-track-opening fig-alt="Chapter overview. Give Every Server an Address in Azure: Then you can see it, and check it, like a cloud server. Part 1, Ready: Steps 1 and 2. Which cloud?; What tags does each one need? Part 2, Connect: Step 3. In waves; Use the key, then throw it away. Part 3, Check: Steps 4 and 5. Is it set up right?; Is it patched? Part 4, Run: Steps 6 to 8. Who may touch it?; Did a tag change? Some servers cannot connect: Mainframes, network gear, sealed boxes (Use their own tool. Send the results here.). The server stays where it is. Only its record moves."}
 
 ## How to use this guide
 
@@ -49,7 +51,7 @@ The audience is a civilian agency at FedRAMP Moderate. The agency chooses its ba
 
 : The Arc track's gates and the checks that prove them {.striped .hover}
 
-![What the track builds, from Book 05, Chapter 09: the Connected Machine agent gives each server an Azure resource and a managed identity, and Gates 4 to 6 attach policy, patching, Defender and sign-in to that resource.](../../images/diagrams/b05-devices/svg/ch09-arc-management-plane.svg){#fig-arc-management-plane fig-alt="Left to right. A slate card for the on-premises or other-cloud server running the Connected Machine agent, still domain joined until a separate decision. An arrow labeled outbound TCP 443 leads to a blue card for the Azure Arc machine resource, Microsoft.HybridCompute/machines, holding resource ID, tags, Azure RBAC and extensions. Below it, a blue card for the system-assigned managed identity in Microsoft Entra ID, connected by a dashed line. From the resource, three arrows lead to three cards on the right: a violet card, Govern, Azure Policy and machine configuration audit the security baseline; a green card, Patch, Azure Update Manager and Extended Security Updates; and a violet card, Protect and sign in, Defender for Servers onboards Defender for Endpoint, and the Entra ID sign-in extension on Windows Server 2025. The figure is reused from Book 05, Chapter 09."}
+![What the track builds, from Book 05, Chapter 09: the Connected Machine agent gives each server an Azure resource and a managed identity, and Gates 4 to 6 attach policy, patching, Defender and sign-in to that resource.](../../images/diagrams/b05-devices/art/ch09-arc-management-plane.png){#fig-arc-management-plane fig-alt="Left to right. A gray card for the on-premises or other-cloud server running the Connected Machine agent, still domain joined until a separate decision. An arrow labeled outbound TCP 443 leads to a blue card for the Azure Arc machine resource, Microsoft.HybridCompute/machines, holding resource ID, tags, Azure RBAC and extensions. Below it, a blue card for the system-assigned managed identity in Microsoft Entra ID, connected by a dashed line. From the resource, three arrows lead to three cards on the right: a purple card, Govern, Azure Policy and machine configuration audit the security baseline; a green card, Patch, Azure Update Manager and Extended Security Updates; and a purple card, Protect and sign in, Defender for Servers onboards Defender for Endpoint, and the Entra ID sign-in extension on Windows Server 2025."}
 
 ## Step 1: Prerequisites {#step-1-prerequisites}
 
@@ -94,6 +96,8 @@ The Connected Machine agent talks outbound over TCP 443 and needs no inbound rul
 From the same page: allow the whole `AzureArcInfrastructure` tag, not one region's ranges, which lack the global components; allow the regional Entra endpoints even though the agent can fall back to the global one; and with a private link scope, the endpoints marked public must still be reachable.[^arc-network] The private link scope is what keeps the agent's own traffic off public networks; a proxy adds no security because the traffic is already encrypted ([Book 05](../b05-devices/09-servers-under-azure-arc.md#network)). Set a proxy with `azcmagent config set proxy.url`, because `azcmagent connect` has no proxy flag, and on SQL Server hosts mind the engine's separate path to Entra ID ([Book 06, R04](../b06-data-platform/r04-arc-deployment-and-managed-identity.md#network)). A private link scope is limited to 800 instances per resource group.[^arc-overview]
 
 ### 1.4 Read the coverage matrix and place every server
+
+![The four places a server can go.](../../images/diagrams/guides/art/arc-track-four-homes.png){#fig-arc-track-four-homes fig-alt="Four Homes for a Server: Every server gets one. 1. Azure Arc runs it: Windows Server, most Linux. 2. Its own tool runs it: Mainframe, VMware host. Send us the results. 3. We only watch it: We cannot change it. 4. Put it behind a wall: And set an end date. No server is left off the list: If it has no home, that is a finding."}
 
 The full matrix, with what Microsoft documents and what is the program's reading, is in the companion guide ([Which servers Arc covers](attribute-driven-migration.md#arc-coverage)) and at working level in [Book 05](../b05-devices/09-servers-under-azure-arc.md#which-servers-arc-reaches). The decisions it drives:
 
@@ -174,6 +178,8 @@ Values are coded, from controlled lists the CMDB owns, as on the HR track ([comp
 
 ### 2.2 One writer per tag
 
+![Who writes a tag, and when.](../../images/diagrams/guides/art/arc-track-who-writes-the-tag.png){#fig-arc-track-who-writes-the-tag fig-alt="Who Writes the Tag? Three writers, in order. Step 1, The asset list: It decides what is true. Step 2, The first time: The connect step copies it. Step 3, After that: One job keeps it the same. Someone changes it by hand? The job puts it back, and tells you. The asset list is the CMDB."}
+
 *(Design guidance.)* The CMDB is the source; the onboarding run is the first writer; a scheduled reconciliation is the only writer after that. The CMDB already owns the business facts for servers and imports the technical states from Arc and Defender rather than deciding them ([Book 05, Chapter 03](../b05-devices/03-where-device-and-server-data-lives.md#the-procurement-record-and-the-cmdb)). So:
 
 - **Onboarding writes the tags** from the CMDB record on the same change that connects the server, which is why Ansible's CMDB-generated inventory suits it ([Ansible guide](ansible-configuration-automation.md#arc-onboarding-at-scale)).
@@ -181,6 +187,8 @@ Values are coded, from controlled lists the CMDB owns, as on the HR track ([comp
 - **Policy fills only what's derivable.** *Inherit a tag from the resource group if missing* (modify effect) copies a resource group's tag onto new or updated resources and, with a remediation task, existing ones; if the tag exists with a different value, it isn't changed.[^arc-tag-policies] Use it for values that truly belong to the group, such as `Environment` where groups are per environment. Don't use the "add or replace" variants for anything the CMDB owns, or Policy becomes a second writer.
 
 ### 2.3 Tags are non-security metadata
+
+![Tags sort resources. They do not protect them.](../../images/diagrams/guides/art/arc-track-sticky-note.png){#fig-arc-track-sticky-note fig-alt="A Tag Is a Sticky Note, Not a Lock: Anyone who can edit the server can change it. Use tags to: Sort things. Who owns it; When to patch it; What it is for. Do not use tags to: Keep people out. Use roles for that; Never write a secret in one. But a wrong tag still hurts: Change 'patch group', and the server may never be patched."}
 
 Treat every tag as descriptive, never as an access control:
 
@@ -217,6 +225,8 @@ az policy assignment create `
 ## Step 3: Onboarding at scale {#step-3-onboarding-at-scale}
 
 ### 3.1 The onboarding identity
+
+![The onboarding credential is short-lived.](../../images/diagrams/guides/art/arc-track-use-the-key-once.png){#fig-arc-track-use-the-key-once fig-alt="Use the Key Once: It only opens the front door. Step 1, Make a key: For one wave of servers. Step 2, Connect them: It can do nothing else. Step 3, Take the key away: The servers stay connected. Never leave it in a startup script: Anyone who reads the script has the key."}
 
 The onboarding identity exists only to connect machines, and the credential is needed only while `azcmagent connect` runs; if it expires afterward, the server stays connected ([Book 05](../b05-devices/09-servers-under-azure-arc.md#create-the-onboarding-service-principal)). Choose by where the automation runs, as the [Ansible guide](ansible-configuration-automation.md#arc-onboarding-at-scale) does: the managed identity where it runs on an Azure VM or an Arc-enabled server, and the certificate service principal everywhere else:
 

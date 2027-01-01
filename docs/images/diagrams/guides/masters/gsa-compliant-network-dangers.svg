@@ -4,7 +4,8 @@
 <desc id="figure-desc">&quot;Are You on Our Network?&quot; Has New Dangers: What if the network part fails? Someone turns off the client: They cannot sign in again. The service is down: Nobody can, until you switch the rule off. You turn off signaling first: People can be blocked. Turn off the rules first. A new PC is setting itself up: It cannot, unless you left Intune out of the rule. Practice with the emergency script: Before you need it.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/gsa-compliant-network-dangers</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/global-secure-access-implementation.md</fmw:used-in>

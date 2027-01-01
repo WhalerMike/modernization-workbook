@@ -4,7 +4,8 @@
 <desc id="figure-desc">Where Should This Fact Go? Try them in order. 1. A field it already has: Department, job title, manager. 2. One of 15 spare slots: For codes that rules will read. 3. A field you add: When the slots are full. 4. A locked field: For private facts. Group rules cannot read it. Ask first: who has to read it? If a rule cannot read it, it is in the wrong place. The four are native properties, extensionAttribute1 to 15, directory extensions, and custom security attributes.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/adm-where-facts-go</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/attribute-driven-migration.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Four Homes for a Server: Every server gets one. 1. Azure Arc runs it: Windows Server, most Linux. 2. Its own tool runs it: Mainframe, VMware host. Send us the results. 3. We only watch it: We cannot change it. 4. Put it behind a wall: And set an end date. No server is left off the list: If it has no home, that is a finding.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/arc-track-four-homes</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/arc-track-implementation.md</fmw:used-in>

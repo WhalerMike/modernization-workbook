@@ -4,7 +4,8 @@
 <desc id="figure-desc">What Goes in an Admin Group? Only people. Here is why. People, each with an end date: (Yes). Another group: It hides the people inside (No). A program: It cannot ask for a role (No). An owner of a Tier 0 group: Owners can add anyone (No). You choose this once: A group that can hold a role must be made that way. You cannot change it later.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/pa-impl-admin-groups</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/privileged-access-implementation.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">&quot;Quarantine&quot; Means Two Things: Ask which one. Ours: One bad record. It waits for a person; Everyone else goes through. Microsoft&#x27;s: The whole job. It slows down or stops; Nobody goes through as planned. An easy way to cause the second one: Leave the alert email address empty.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/hcm-two-quarantines</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/hcm-entra-implementation.md</fmw:used-in>

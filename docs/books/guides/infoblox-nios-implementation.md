@@ -9,8 +9,8 @@ date-modified: 2026-10-29
 aliases:
   - /docs/research/infoblox-nios-implementation.html
 review-status: approved
-reviewed-sha256: 65e457a2587ec1c481cc8194066d9c36f6ea61f8819b6da198334e450f9a2f5c
-last-reviewed: 2026-12-16
+reviewed-sha256: 2d5f9912ba099c591699da397536e2256d4e7ec65f826347eb69b77b2bada7de
+last-reviewed: 2027-01-01
 ---
 # Implementing Book 08 on Infoblox NIOS {.unnumbered}
 
@@ -28,6 +28,8 @@ last-reviewed: 2026-12-16
 
 ## What it covers
 
+![The migration on one page.](../../images/diagrams/guides/art/infoblox-guide-opening.png){#fig-infoblox-guide-opening fig-alt="Chapter overview. Move DNS and DHCP to Infoblox: One zone and one scope at a time. Part 1, Decide: First. Some choices are hard to undo. Part 2, Build: Part 1. Two main boxes, so one can fail; Add the others. Part 3, Move: Part 2. Zones; Address ranges. Part 4, Lock: Part 3. Sign the answers; Harden it. Part 5, Run: Part 4. Patch it; Back it up. Leave this for last: The names Active Directory uses to find itself (They stay put until the last domain controller is gone). Move one. Check it. Then move the next."}
+
 | Part | Content |
 |---|---|
 | Orientation | Book 08's design mapped onto a Grid; Phase 0, the decisions that can't be undone cheaply: FIPS mode, the long-term-support train, the DNSSEC defaults, and the HSM |
@@ -36,13 +38,15 @@ last-reviewed: 2026-12-16
 | 3. Sign and harden | DNSSEC parameters and signing; the HSM and DS publication; the agency's NIOS settings baseline, with the NIOS 9.x STIG as an optional cross-check; the FIPS mode procedure; administrator access and the 9.1.0 upgrade gates |
 | 4. Operate and evidence | Upgrades, revert and long-term support; hotfixes and known exploited vulnerabilities; backup, restore and Grid Master recovery; logging to the SIEM; Terraform and Ansible; the build mapped to Book 08's six phases; decisions, vendor asks and next steps |
 
-![Book 08, Chapter 10's six migration phases, which Part 4 maps the build to. The guide's vendor Phase 0, the decisions that can't be undone cheaply, comes before Phase 1.](../../images/diagrams/b08-ddi/svg/ch10-migration-phases.svg){#fig-nimp-migration-phases fig-alt="Six phases top to bottom: inventory and baseline; deploy coexistence; migrate authority; cloud federation; decommission AD DNS and DHCP, which is gated on reconciliation and failover tests and must preserve SRV and _msdcs records for remaining domain controllers; policy and compliance hardening. The figure is reused from Book 08, Chapter 10."}
+![Book 08, Chapter 10's six migration phases, which Part 4 maps the build to. The guide's vendor Phase 0, the decisions that can't be undone cheaply, comes before Phase 1.](../../images/diagrams/b08-ddi/art/ch10-migration-phases.png){#fig-nimp-migration-phases fig-alt="Six phases from AD DNS to one policy plane. One, inventory every zone, record, forwarder and DHCP scope. Two, coexist: new resolvers run beside the old and forward both ways. Three, move authority zone by zone and scope by scope, then devices in waves. Four, connect the clouds, so private names work from every place. Five, retire AD DNS and DHCP only after the gates pass; SRV and _msdcs records stay until the last domain controller. Six, harden with encryption, DNSSEC, monitoring and evidence. A phase ends when its checks pass, not on a date. The old servers keep answering until the new ones are proven."}
 
 A STIG is one of the common secure configurations a Moderate agency can choose for its CM-6 settings, like a CIS Benchmark, a vendor guide or another documented baseline. It isn't required, and its settings need tailoring and testing first ([Book 12, Chapter 07](../b12-security-operations/07-patch-configuration-and-baselines.md#the-baseline-lifecycle)).
 
 The backup section holds an assessor's evidence checklist, a risks register, what couldn't be verified or sits behind a login, and the full source list.
 
 ## What the research found
+
+![FIPS mode is chosen before the build.](../../images/diagrams/guides/art/infoblox-decide-first.png){#fig-infoblox-decide-first fig-alt="Decide This Before You Plug It In: FIPS mode is not a switch you flip later. Step 1, Choose FIPS mode: Yes or no? Step 2, Set it on a clean box: It needs a factory reset. Step 3, Change your mind? Wipe it, and start again. What FIPS mode turns off: Every cloud connection to the box. Plan for that now."}
 
 Eight findings change how the build is planned:
 
@@ -56,6 +60,10 @@ Eight findings change how the build is planned:
 - **NIOS 9.1.0 is WAPI v2.14**, which settles an open question from the earlier research. It's stated in the Terraform NIOS provider's compatibility matrix.
 
 The guide keeps Book 08's default that the Active Directory locator zones stay on AD DNS, reached by forwarding, until the last domain controller goes; NIOS hosting the AD zone is shown as the alternative, pending confirmation of support for Windows Server 2025 domain controllers.
+
+![The order for moving DHCP scopes.](../../images/diagrams/guides/art/infoblox-do-not-delete-first.png){#fig-infoblox-do-not-delete-first fig-alt="Do Not Delete the Old Server First: Or its address list goes too. Wrong order: Remove the old server. Its ranges are deleted; Its leases are deleted; PCs may get no address. Right order: Move the ranges first. Give each range a new server; Check that PCs get addresses; Then remove the old server. This is about DHCP: The service that hands each PC its address."}
+
+![Three defaults to change.](../../images/diagrams/guides/art/infoblox-weak-defaults.png){#fig-infoblox-weak-defaults fig-alt="Change the Weak Defaults: Out of the box is not good enough here. The signing method is old: Pick SHA-256, not SHA-1 (Change it). The signing key is short: Use 2048 bits, not 1024 (Change it). The example uses RC4: Use AES (Change it). Write down your own settings: Then check the box against them."}
 
 ## Status and review
 

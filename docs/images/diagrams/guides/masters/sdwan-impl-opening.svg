@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Build the Network That Picks the Best Road: Cisco Catalyst SD-WAN, step by step. Part 1, Gate 0: Patch first. Is the controller safe?; Was it broken into? Part 2, Build: Hubs, then offices. Who runs the controller?; 12 hubs; Offices, in waves. Part 3, Harden: Lock it. Who can sign in?; Good certificates. Part 4, Connect: To the cloud. Microsoft 365; Logs to one place. Four parts: Manager (Sets it up); Validator (Checks who joins); Controller (Knows the roads); Edge (One in each office). This guide uses one product as an example. It is not an endorsement.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/sdwan-impl-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/cisco-sdwan-implementation.md</fmw:used-in>

@@ -9,8 +9,8 @@ date-modified: 2026-10-23
 aliases:
   - /docs/research/cyberark-certificate-lifecycle.html
 review-status: approved
-reviewed-sha256: 5949a8d8cb7e6657bacdc7d68234dcd69057141d1416a4139f8da2e9bba5526f
-last-reviewed: 2026-12-02
+reviewed-sha256: c0c300fa6e70bc36c4baa753bc879e56a940ea632bfa9fdc053cf1ae1a4f7c08
+last-reviewed: 2027-01-01
 ---
 # Certificate Lifecycle on CyberArk Certificate Manager {.unnumbered}
 
@@ -28,6 +28,8 @@ last-reviewed: 2026-12-02
 
 ## What it covers
 
+![The guide on one page.](../../images/diagrams/guides/art/clm-opening.png){#fig-clm-opening fig-alt="Chapter overview. Know Every Certificate Before It Expires: One tool to find them, own them and renew them. Part 1, Build: Part 1. Set up the servers; Who may sign in? Part 2, Connect: Part 2. To those who issue certificates. Part 3, Find: Part 3. What do we have?; Who owns it?; Renew it by itself. Part 4, Move: Part 4. In six waves; Turn off the old one. PCs are not in this one: Intune gives PCs their certificates (That does not change). A certificate with no owner is the next outage."}
+
 | Part | Content |
 |---|---|
 | Orientation | Book 07's issuer map and the CLM's role, and what "the platform" means; prerequisites and decisions: the self-hosted edition (no FedRAMP package exists for the SaaS edition), version 26.1, Windows Server and SQL Server requirements |
@@ -43,15 +45,17 @@ The backup section holds an assessor's evidence checklist, a risks register, wha
 
 "The platform" in this guide is CyberArk Certificate Manager, Self-Hosted: a cluster of Windows servers running the same software against one SQL Server database, with a role for each server set by the components switched on. [Book 07, Appendix C — Anatomy of the CLM Platform](../b07-pki/appendix-c-anatomy-of-the-clm-platform.md) describes each component, with notes to CyberArk's 26.1 documentation; the deck's "Inside the platform" section walks through the same four diagrams.
 
-![The platform's server roles: web services and separate non-FIPS ACME servers behind a load balancer, back-end and log servers, the Message Bus, one SQL Server Always On database and an HSM pair.](../../images/diagrams/b07-pki/svg/appC-server-roles.svg){fig-alt="Server roles of CyberArk Certificate Manager: a load balancer in front of web services servers and separate ACME servers not in FIPS mode; back-end processing servers and log and event servers; all linked by the Message Bus, MQTT over TLS on 8883 between every server, to one SQL Server Always On database and an HSM pair. Book 07 Appendix C describes the figure in full."}
+![The platform's server roles: web services and separate non-FIPS ACME servers behind a load balancer, back-end and log servers, the Message Bus, one SQL Server Always On database and an HSM pair.](../../images/diagrams/b07-pki/art/appC-server-roles.png){fig-alt="The server roles of CyberArk Certificate Manager, Self-Hosted: the same software, switched on for different jobs. A load balancer gives one name for the web console, the API, agents and SCEP. Two or more web services servers run the console, API, sign-in, agents and EST, and SCEP if used. Separate ACME servers, not in FIPS mode, have their own load balancer name, because ACME cannot run on a server in FIPS mode. Two or more back-end servers issue, renew, install, revoke, discover and validate. Log and event servers, two at larger sizes, are the only ones that send to the SIEM, email and SNMP. The Message Bus links every server to every other, across sites, over TLS on port 8883. All servers use one active SQL Server Always On database. An HSM pair or a software key protects the database's secrets; if the HSM cannot be reached, the platform stops."}
 
-![What the platform connects to: issuers, installation targets, Entra ID, the CyberArk vault, enrollment clients, the SIEM and ServiceNow.](../../images/diagrams/b07-pki/svg/appC-integrations.svg){fig-alt="Integrations of CyberArk Certificate Manager: AD CS, public CAs and AWS as issuers; Windows IIS and CAPI, appliances, keystores, cloud stores and Kubernetes as installation targets; Entra ID for sign-in, the CyberArk vault for driver credentials, ACME, EST, SCEP and REST clients, the SIEM over syslog-TLS and ServiceNow through a third-party app. Book 07 Appendix C describes the figure in full."}
+![What the platform connects to: issuers, installation targets, Entra ID, the CyberArk vault, enrollment clients, the SIEM and ServiceNow.](../../images/diagrams/b07-pki/art/appC-integrations.png){fig-alt="What CyberArk Certificate Manager connects to. In the center, the platform holds inventory, owners and policy, and requests, renews, installs and revokes. Issuers: AD CS, enterprise or standalone; public CAs such as DigiCert and Sectigo; and AWS Private CA and ACM. Where certificates are installed: Windows and IIS without an agent; appliances such as F5, NetScaler and Palo Alto; key stores in PEM, Java and PKCS 12; and cloud and Kubernetes, through Key Vault, AWS and cert-manager. Also connected: Microsoft Entra ID for console sign-in with SAML or OIDC and SCIM; the CyberArk vault for target passwords; self-service requests through ACME, EST, SCEP and REST; the SIEM, by syslog over TLS on port 6514; optionally ServiceNow, through a third-party app and a MID Server; and Kubernetes discovery, which needs the SaaS and so leaves the agency boundary."}
 
-![A two-site reference topology (program design guidance).](../../images/diagrams/b07-pki/svg/appC-reference-topology.svg){fig-alt="A two-site layout: each site has a web services server, a non-FIPS ACME server, a back-end server and a log server behind shared load-balancer names, a Message Bus mesh between all eight servers, one SQL Server Always On availability group across the sites and an HSM pair. Book 07 Appendix C describes the figure in full."}
+![A two-site reference topology (program design guidance).](../../images/diagrams/b07-pki/art/appC-reference-topology.png){fig-alt="A two-site reference layout for the lifecycle platform. Two load balancer names, one for the web console and API and one for ACME, lead to both sites. Site A, where the database is active, and site B each have four servers: web services, ACME only with FIPS mode off, a back end for that site, and a log server that sends events to the SIEM. The Message Bus needs port 8883 open between all eight servers. SQL Server Always On has one listener for every server, active in site A and standby in site B. HSM-A and HSM-B are in the vendor's high-availability group, with the same partition label on every server. Keep the sites close: a renewal takes about 15 seconds when the database is 30 ms away and about 2 seconds with no delay."}
 
-![One certificate's journey through the platform.](../../images/diagrams/b07-pki/svg/appC-certificate-journey.svg){fig-alt="Discover, place and own, enroll, provision, validate and monitor, renew back to enrollment before expiry, and revoke or retire when no longer needed; every step is logged. Book 07 Appendix C describes the figure in full."}
+![One certificate's journey through the platform.](../../images/diagrams/b07-pki/art/appC-certificate-journey.png){fig-alt="One certificate's journey in seven steps. One, find it through network scans, CA import and agents. Two, own it: rules give it a folder and a named owner. Three, issue it: the platform asks the CA. Four, install it: a driver or agent puts it in place. Five, check it with scans, revocation and expiry notices. Six, renew it before expiry, going back to step 3. Seven, end it: revoked or retired when no longer needed. Every step is logged: events go to the SIEM, and the inventory is the evidence an assessor reads."}
 
 ## What the research changed in Book 07
+
+![Renewing by hand, and renewing with a tool.](../../images/diagrams/guides/art/clm-two-in-the-morning.png){#fig-clm-two-in-the-morning fig-alt="The Website Goes Down at 2 A.M. Nobody knew the certificate was there. By hand: Someone has to remember. A note on a calendar; That person left; It expired. By the tool: Nobody has to. It found the certificate; It has an owner; It renews before the date. It gets harder by hand each year: Public certificates will last fewer and fewer days."}
 
 The research behind this guide corrected three points in Book 07, now updated:
 

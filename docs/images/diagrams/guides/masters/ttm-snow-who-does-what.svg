@@ -4,7 +4,8 @@
 <desc id="figure-desc">Who Does What? One loop, from HR and back. Step 1, HR: Has the true facts. Step 2, SailPoint: Compares, and makes the change. Step 3, Entra ID and AD: The account changes. Step 4, Look again: Is it right now? Step 5, ServiceNow: Closes the record. Requests start in ServiceNow too: It asks for a yes, then hands the work to SailPoint. No connection to an app? A person does it by hand, writes it down, and it has an end date. ServiceNow also has its own connection to Entra for simple, low-risk tasks.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/ttm-snow-who-does-what</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/ttm-servicenow-sailpoint.md</fmw:used-in>

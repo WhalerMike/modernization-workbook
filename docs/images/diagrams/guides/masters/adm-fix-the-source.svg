@@ -4,7 +4,8 @@
 <desc id="figure-desc">Fix It at the Source: Not in the copy. Step 1, The copy is wrong: In Entra ID. Step 2, You fix the copy: It looks fine. Step 3, The next sync runs: It brings back the old value. Step 4, Wrong again: And you are tired. Fix it in HR instead: Then every copy gets it right.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/adm-fix-the-source</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/attribute-driven-migration.md</fmw:used-in>

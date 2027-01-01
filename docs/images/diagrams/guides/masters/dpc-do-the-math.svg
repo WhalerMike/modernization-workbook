@@ -4,7 +4,8 @@
 <desc id="figure-desc">Do the Math: The guide&#x27;s worked example. One in each office: About 1,500 servers. About $50 million, the full request; Every one to patch and scan. At the hubs: 24 servers. About $316,000 for the servers; Lines are paid for separately. Your numbers will be different: Count your own PCs and check your own lines first. A worked example, not a quote. The $50 million figure is the full request in the example and covers more than the servers; the hub figure covers 24 servers and their licenses only, and leaves out the hub network equipment.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/dpc-do-the-math</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/dp-consolidation.md</fmw:used-in>

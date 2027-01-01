@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Move DNS and DHCP to Infoblox: One zone and one scope at a time. Part 1, Decide: First. Some choices are hard to undo. Part 2, Build: Part 1. Two main boxes, so one can fail; Add the others. Part 3, Move: Part 2. Zones; Address ranges. Part 4, Lock: Part 3. Sign the answers; Harden it. Part 5, Run: Part 4. Patch it; Back it up. Leave this for last: The names Active Directory uses to find itself (They stay put until the last domain controller is gone). Move one. Check it. Then move the next.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/infoblox-guide-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/infoblox-nios-implementation.md</fmw:used-in>

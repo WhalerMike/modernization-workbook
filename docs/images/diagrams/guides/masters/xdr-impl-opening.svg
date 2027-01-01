@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. A License Is Not a Shield: Buying Defender is step one. These ten gates do the rest. Part 1, Set up: Gates 1 and 2. Who may see what?; Is it on every PC? Part 2, Block: Gates 3 and 4. Stop bad files and sites; Close the usual tricks. Part 3, Find: Gates 5 to 8. Weak spots; Alerts someone answers; Our own rules. Part 4, Act: Gates 9 and 10. What may act by itself?; Prove it each month. Each change goes slowly: Watch; Warn; Block. &quot;Turned on&quot; and &quot;working&quot; are two different things.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/xdr-impl-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/defender-xdr-implementation.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Turn the Check On Before You Use It: A switch in the wrong order does nothing. Step 1, Make the check: &quot;Sign in again, with a strong key&quot; Step 2, Watch it for a week: It blocks nobody yet. Step 3, Turn it on: For real. Step 4, Now tell the roles to use it: Not before. Did you use it while it was still &quot;watch only&quot;? Then nothing is checked, and nobody tells you. The check is a Conditional Access policy for an authentication context. PIM does not fall back to MFA when that policy is report-only.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/pa-impl-check-before-roles</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/privileged-access-implementation.md</fmw:used-in>

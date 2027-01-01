@@ -9,8 +9,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: 9f8b59c4128e13d90d8ef03eebd6386a8035e2f67ec6ff7163678afaebc60275
-last-reviewed: 2026-12-16
+reviewed-sha256: b8bef531e0ddc99b714e290b02a69453bd2964c1f8074f0917a659f6ac6ae9e5
+last-reviewed: 2027-01-01
 ---
 # Ansible for Configuration Automation
 
@@ -20,6 +20,8 @@ last-reviewed: 2026-12-16
 ## In this guide
 What Ansible is and isn't next to Intune, Azure Arc, Azure Policy and machine configuration, and Configuration Manager, and the rule that keeps them from fighting: one owning tool per setting, recorded in the CMDB. Where Ansible fits: onboarding servers to Azure Arc at scale, and managing the populations Intune and Arc don't reach (AIX and Solaris, Linux outside Arc's support list, network devices, VMware, Infoblox NIOS, Windows where Configuration Manager isn't used, and cloud VMs), which the program's coverage tiers call tier 2. Ansible Automation Platform in a federal setting: authorization status, FIPS mode, baseline content (CIS Benchmarks, Red Hat's CIS profiles and the agency's own CM-6 settings), hosting, and credentials, with the controller governed as a non-person identity. The evidence Ansible produces for CM-2, CM-3, CM-6, CM-7, CM-8 and the AU family. The dangers and how to avoid them. A phased adoption path with gates. And a folder of example playbooks, tested and downloadable.
 :::
+
+![The guide on one page.](../../images/diagrams/guides/art/ansible-opening.png){#fig-ansible-opening fig-alt="Chapter overview. Ansible Can Reach Almost Anything: So decide where it may write. Part 1, It may read: Anywhere we allow. What is it?; Send it to the asset list. Part 2, It may write: Only what it owns. The asset list says who owns it; The script checks that first. Part 3, It goes slowly: In five phases. Only look; A few machines first; Every change is reviewed. What it is good for: Connecting servers to Azure Arc; Unix, network gear, VMware. It does what you say, everywhere you say. Say it with care."}
 
 ::: {.callout-tip}
 ## Download the examples
@@ -71,7 +73,7 @@ The workbook's recommended rule *(design guidance)*:
 4. **An exception is a record.** Where Ansible must touch a setting another tool owns (an emergency fix, a setting the owner can't express), it's a dated exception with a reason, and the owning tool's baseline is updated to match within the exception's life.
 5. **Patching has one owner too.** The CMDB names the tool that patches each server (`patch_owner`), mirrored to the Arc `PatchOwner` tag. Where Ansible already patches a fleet, such as Red Hat Enterprise Linux on AWS, Update Manager only assesses those servers and schedules nothing on them ([Book 05, Chapter 09](../b05-devices/09-servers-under-azure-arc.md#azure-update-manager)).
 
-![One owning tool per setting: the CMDB record names who writes each asset's settings and who patches it, and Ansible writes only where the record names Ansible (design guidance).](../../images/diagrams/guides/svg/ansible-one-owner-per-setting.svg){#fig-ansible-one-owner-per-setting fig-alt="A top-to-bottom diagram. At the top, a violet card: the CMDB record, one per asset, the attribute source. It holds config_owner, the one tool that writes the asset's settings (Intune, Arc machine configuration, Configuration Manager, Ansible or the platform's controller), and patch_owner, the one tool that patches it. Violet arrows lead to four tool cards: Intune for end-user devices and Arc machine configuration for servers outside Azure, both tier 1; Ansible, tier 2, which writes only where the record names it, enforced by the inventory group and an assertion in the playbook; and the platform's own tool, tier 2, a vendor controller such as an SD-WAN manager. A dashed blue arrow labeled patch_owner leads from the record to a blue patching card: the onboarding run writes patch_owner to the Arc PatchOwner tag, and where Ansible patches a fleet, Azure Update Manager only assesses it. A violet arrow labeled job results leads from Ansible to the evidence store, which keeps every Ansible job's result keyed by the CMDB record. A note says Ansible reads anywhere the program allows and writes only what it owns, and a write to a setting another tool owns is a dated exception. A table at the bottom gives Ansible's role in each coverage tier: tier 1, Intune or Arc, it onboards servers to Arc at scale, reads facts and owns no settings; tier 2, the platform's own tool with an evidence feed, it owns configuration where the CMDB names it and posts every job's result; tier 3, discovered only, it reads facts where allowed to move an asset into tier 1 or 2 and never changes it; tier 4, segmented or retired, nothing, and no playbook targets the group."}
+![One owning tool per setting: the CMDB record names who writes each asset's settings and who patches it, and Ansible writes only where the record names Ansible (design guidance).](../../images/diagrams/guides/art/ansible-one-owner-per-setting.png){#fig-ansible-one-owner-per-setting fig-alt="One Owner for Each Setting: The asset list names it. PCs: Intune. Servers: Azure Arc. Unix and others: Ansible, if the list says so. Network gear: Its own controller. Patching has one owner too: The list names that as well. It can be a different tool. Need to break the rule? Write down why, and when it ends. The asset list is the CMDB. Its config_owner field names the one tool that writes each asset's settings, and patch_owner the one tool that patches it."}
 
 ## Where Ansible fits {#where-it-fits}
 
@@ -259,6 +261,8 @@ Ansible produces evidence as a side effect of being used properly: the playbook 
 
 ## Dangers and how to avoid them {#dangers-and-how-to-avoid-them}
 
+![Two tools writing one setting.](../../images/diagrams/guides/art/ansible-two-tools-fight.png){#fig-ansible-two-tools-fight fig-alt="When Two Tools Fight: Both say 'done'. Nobody wins. Step 1, Ansible sets it to A: 'Done' Step 2, Azure sets it to B: 'Done' Step 3, Ansible sets it to A: 'Done' Step 4, It never stays: And no alarm goes off. Pick one owner: The other one can look, but not touch. A and B stand for any two values."}
+
 | Danger | How it fails | How to avoid it |
 |---|---|---|
 | **Blast radius** | A playbook runs against `all`, or an inventory group is wider than anyone thought, and one bad task changes every host at once | Run in check mode first: Ansible "runs without making any changes on remote systems," though modules without check-mode support "report nothing and do nothing."[^ans-checkmode] Target narrowly with `--limit`.[^ans-patterns] Change in batches with `serial`, which takes a number, a percentage or a list such as `[1, 5, "25%"]`, so the first batch is a canary; set `max_fail_percentage` (it applies per batch, and must be exceeded, not equaled) or `any_errors_fatal` to stop on the first failure.[^ans-strategies] [^ans-errors] Use `--diff` to see what would change, but it "can reveal sensitive information," so turn it off on tasks that handle secrets.[^ans-checkmode] |
@@ -276,6 +280,8 @@ Ansible produces evidence as a side effect of being used properly: the playbook 
 ## A phased adoption path {#a-phased-adoption-path}
 
 *(Design guidance.)* Each phase ends at a gate, and the gate's evidence is what the next phase builds on.
+
+![Start with one machine, then widen.](../../images/diagrams/guides/art/ansible-one-typo.png){#fig-ansible-one-typo fig-alt="One Typo, Every Server: Start small, so a mistake stays small. Step 1, Look first: Show me what would change. Step 2, One machine: Did it work? Step 3, A few more: Still fine? Step 4, The rest: In groups. Never aim it at 'all': Name the group. Stop on the first failure."}
 
 | Phase | What happens | Decision, and who decides | Gate: done when |
 |---|---|---|---|

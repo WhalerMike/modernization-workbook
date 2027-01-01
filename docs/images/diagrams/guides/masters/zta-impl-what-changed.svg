@@ -4,7 +4,8 @@
 <desc id="figure-desc">What Changed Since Last Time? One test is a photo. Two make a story. It was bad. Now it is good. Fixed. Say who did it. It was good. Now it is bad. It slipped back. Find out why, today. It was not there before: New. The tool may have changed, not you. Use the same version both times: Or you compare two different tests.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/zta-impl-what-changed</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/zero-trust-assessment-implementation.md</fmw:used-in>

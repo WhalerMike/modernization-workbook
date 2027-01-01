@@ -12,8 +12,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 04"
 review-status: approved
-reviewed-sha256: 11829dead643bf8c25d1d0c5f4aa58af7945fd928fa2496b3aae77c18ed4ed15
-last-reviewed: 2026-12-02
+reviewed-sha256: e041da13e58258fbddc11f21bc4596a0f27ea9a3d6a695d45077bded28405d96
+last-reviewed: 2027-01-01
 ---
 # Privileged Access: An Implementation Guide
 
@@ -23,6 +23,8 @@ last-reviewed: 2026-12-02
 ## In this guide
 How an agency makes every human privileged assignment in Microsoft Entra ID and Azure eligible, approved and time-bound, as gated steps an operator can run. First, how to read the guide and its checks, the track at a glance, prerequisites and the path on one page. Then eight gates: inventory every privileged assignment by tier; build and test the emergency access accounts before anything else; put administrators behind Conditional Access and the PIM activation gate; hold PIM role settings for Microsoft Entra roles as code and convert standing assignments; govern the PRV groups with PIM for Groups; bring Azure resource roles under PIM; review every privileged role and group; and keep evidence and drift on a schedule. Each gate carries its federal requirements with their KSIs, availability in GCC, an interim path, a **Validate** step that names the kit's read-only check, a *Try it* box and rollback. Then the dangers, the evidence, rollback, a checklist and what couldn't be verified.
 :::
+
+![The guide on one page.](../../images/diagrams/guides/art/pa-impl-opening.png){#fig-pa-impl-opening fig-alt="Chapter overview. Nobody Is an Admin All Day: Take away standing power, one gate at a time. Build the way back in first. Part 1, Look: Gate 1. Who has power now? (Entra ID and Azure); Give each role a tier. Part 2, Way back in: Gate 2. Two emergency accounts; Someone hears if they are used; Practice every 90 days. Part 3, Lock the door: Gates 3 to 6. Strong sign-in for admins; Ask for the role, get a yes; It ends by itself. Part 4, Keep it so: Gates 7 and 8. Check who can ask; Did anything change? Do it in this order: Emergency accounts; The sign-in check; The role rules. The wrong order can lock everyone out. That includes you."}
 
 ## How to read this guide
 
@@ -63,7 +65,7 @@ Every gate's hands-on work is a lab in the developer workbook [*Building Privile
 
 **The goal.** No human holds a privileged role all the time. A role reaches a person only through a `PRV-<tier>-<role>` role-assignable group, as an eligible assignment ([Book 04, Chapter 04](../b04-access/04-privileged-roles-and-tiers.md#how-a-role-reaches-a-person)). Activation asks again for phishing-resistant proof from a compliant device, a justification, a ticket and, for Tier 0 and Tier 1, a second person's approval ([Book 04, Chapter 08](../b04-access/08-pim-self-request-with-approval.md#settings-by-tier)). Learn's rule is zero permanently active assignments, except the emergency access accounts.[^pag-pim-plan]
 
-![How a role reaches a person, from Book 04, Chapter 04: a role-assignable PRV group holds the eligible assignment, and a member activates the role through PIM for a bounded window. Target design. Layer 1, access packages, is deferred (plan task A3.3).](../../images/diagrams/b04-access/svg/ch04-role-group-pim.svg){#fig-pag-role-group-pim fig-alt="A left-to-right flow of three cards with a fourth below. A violet card, layer 1, entitlement management, access package: request with approval, assignment expiry, recurring access review. An arrow labeled grants membership leads to a blue card, role-assignable group, the group that holds the role: isAssignableToRole set at creation, assigned membership only with no nesting, owners and members governed. An arrow labeled eligible assignee leads to a blue card, Microsoft Entra role, eligible role assignment: assigned to the group and never to a person, scope tenant or administrative unit, role settings define the gate. Below, a green card, layer 2, PIM activation, member activates the role: authentication context or MFA, justification and ticket, approval and then a bounded window; an arrow labeled time-bound active points to the role assignment card. The figure is reused from Book 04, Chapter 04."}
+![How a role reaches a person, from Book 04, Chapter 04: a role-assignable PRV group holds the eligible assignment, and a member activates the role through PIM for a bounded window. Target design. Layer 1, access packages, is deferred (plan task A3.3).](../../images/diagrams/b04-access/art/ch04-role-group-pim.png){#fig-pag-role-group-pim fig-alt="A left-to-right flow of three cards with a fourth below. A purple card, layer 1, entitlement management, access package: request with approval, assignment expiry, recurring access review. An arrow labeled grants membership leads to a blue card, role-assignable group, the group that holds the role: isAssignableToRole set at creation, assigned membership only with no nesting, owners and members governed. An arrow labeled eligible assignee leads to a blue card, Microsoft Entra role, eligible role assignment: assigned to the group and never to a person, scope tenant or administrative unit, role settings define the gate. Below, a green card, layer 2, PIM activation, member activates the role: authentication context or MFA, justification and ticket, approval and then a bounded window; an arrow labeled time-bound active points to the role assignment card."}
 
 **The tiers** are the program's *(design guidance)*, from [Book 04, Chapter 04](../b04-access/04-privileged-roles-and-tiers.md#the-programs-privilege-tiers):
 
@@ -128,6 +130,8 @@ The deployment runbook for these gates, test then production, is the workbook's 
 
 You can't make privilege just-in-time until you can list it. A role reaches a person four ways (permanent or time-bound, eligible or active), and a role on a group reaches every member ([Chapter 01](../../project-plans/developer-workbooks/privileged-access/01-privileged-inventory-as-code.md#what-the-inventory-has-to-hold)).
 
+![Count eligible assignments as well as active ones.](../../images/diagrams/guides/art/pa-impl-count-both.png){#fig-pa-impl-count-both fig-alt="Count the People Who Could, Not Just Who Can: An easy list to get wrong. If you look only at 'active': It gets shorter each week. It looks like good news; But people only moved to 'may ask' Look at both: Now it is true. Who has the role now; Who may ask for it; Who is inside each group. Do not forget Azure: Owner and Contributor are power, too."}
+
 **Prerequisites.** None in the tenant: the read changes nothing. The tier model (D-A1) drafted, as `config/tiers.json`.
 
 **Steps.**
@@ -180,6 +184,8 @@ The KSI column names the FedRAMP 20x Key Security Indicators whose related SP 80
 
 This is the one step that can't move. Learn documents the lockout: every Global Administrator and Privileged Role Administrator eligible, approval required, and no approvers, so nobody can approve and administration is locked.[^pag-pim-settings] No role is made eligible and no approval is switched on until this gate passes ([Book 04, Chapter 08, Step 0](../b04-access/08-pim-self-request-with-approval.md#step-0-establish-emergency-access-accounts-first)).
 
+![How an agency locks itself out of its own tenant.](../../images/diagrams/guides/art/pa-impl-lockout.png){#fig-pa-impl-lockout fig-alt="How to Lock Yourself Out: Microsoft describes this one. It is easy to do. Step 1, Nobody has the role: Everyone must ask for it. Step 2, A yes is needed: Before you can use it. Step 3, Nobody can say yes: No one is on the list. Step 4, Locked out: All of you. So do this first: Two emergency accounts that always work. Try them."}
+
 **Prerequisites.** D-A2: the credential type and dual custody. Logs reaching the workspace.
 
 **Steps.**
@@ -230,6 +236,8 @@ This is the one step that can't move. Learn documents the lockout: every Global 
 ## Step 3: Put administrators behind Conditional Access {#step-3-put-administrators-behind-conditional-access}
 
 Book 04's Wave 2 is the administrator set of six policies: CA003 (phishing-resistant MFA by group and by role), CA004 (compliant device), CA005 (trusted networks), CA025 (PAW only), CA026 (server and Arc administration) and CA027 (Azure management for operators only). The kit holds five of them; CA026 isn't a file yet. Its activation gate is context `c1` and the policy `PIM-Activation-c1`, which asks again for the strength and a compliant device at the moment of elevation ([Book 04, Chapter 07](../b04-access/07-the-conditional-access-policy-library.md#wave-2-administrators); [Chapter 08, Step 2](../b04-access/08-pim-self-request-with-approval.md#step-2-build-the-authentication-context-and-its-policy)).
+
+![Turn the policy on before a role depends on it.](../../images/diagrams/guides/art/pa-impl-check-before-roles.png){#fig-pa-impl-check-before-roles fig-alt="Turn the Check On Before You Use It: A switch in the wrong order does nothing. Step 1, Make the check: 'Sign in again, with a strong key' Step 2, Watch it for a week: It blocks nobody yet. Step 3, Turn it on: For real. Step 4, Now tell the roles to use it: Not before. Did you use it while it was still 'watch only'? Then nothing is checked, and nobody tells you. The check is a Conditional Access policy for an authentication context. PIM does not fall back to MFA when that policy is report-only."}
 
 **Prerequisites.** Gate G2 passed, and one emergency account signed in. Every administrator has at least one phishing-resistant method registered (plan task A1.2): Learn warns that enforcing first risks locking you out.[^pag-admin-phish] [Book 04, Appendix D](../b04-access/appendix-d-phishing-resistant-authentication-runbooks.md) holds the runbooks for that registration: the [bootstrap](../b04-access/appendix-d-phishing-resistant-authentication-runbooks.md#b04-appd-bootstrap) with a Temporary Access Pass, [recovery of a lost authenticator](../b04-access/appendix-d-phishing-resistant-authentication-runbooks.md#b04-appd-recovery-and-a-lost-authenticator), and the [registration coverage](../b04-access/appendix-d-phishing-resistant-authentication-runbooks.md#b04-appd-metrics) to read before CA003 is enforced. Emergency access accounts are outside those runbooks ([where the runbooks stop](../b04-access/appendix-d-phishing-resistant-authentication-runbooks.md#b04-appd-where-the-runbooks-stop)).
 
@@ -283,6 +291,8 @@ Book 04's Wave 2 is the administrator set of six policies: CA003 (phishing-resis
 ## Step 4: PIM for Microsoft Entra roles {#step-4-pim-for-microsoft-entra-roles}
 
 Each role has its own settings, and in Graph each role's policy has 17 rules with fixed IDs. The program manages the seven activation and assignment rules and leaves notifications alone ([Chapter 04](../../project-plans/developer-workbooks/privileged-access/04-pim-for-entra-roles-as-code.md#the-context-the-code-depends-on)).
+
+![How long an activated role lasts, by tier.](../../images/diagrams/guides/art/pa-impl-tiers-and-time.png){#fig-pa-impl-tiers-and-time fig-alt="The More Power, the Less Time: What you get when you ask. Tier 0: runs everything: 4 hours. Someone must say yes. (Like Global Admin). Tier 1: runs one service: 8 hours. Someone must say yes. (Like Exchange Admin). Tier 2: everyday help: 8 hours. Only for your own group. (Like Help Desk Admin). Look only: 8 hours. No yes needed. (Like Global Reader). Every one of them asks for a strong sign-in again: Even if you signed in five minutes ago. These are the workbook's recommended tiers. Approval for Tier 2 can be skipped only if the risk is accepted."}
 
 **Prerequisites.** G2 passed. G3's `PIM-Activation-c1` On. Approver groups built with at least two approvers per tier (D-A3, plan task A1.4). D-A4, the write path.
 
@@ -363,6 +373,8 @@ From Lab 1 of [Chapter 04 — PIM for Microsoft Entra Roles as Code](../../proje
 
 Two Microsoft features meet in a PRV group. Only a group created role-assignable can hold an Entra role; the property can't be changed later, and a tenant has at most 500 such groups.[^pag-rag] PIM for Groups governs just-in-time membership and ownership of a group, but not of a dynamic or synchronized group.[^pag-pim-groups] For an Entra role the group holds an eligible assignment; for privilege that isn't an Entra role, members are eligible for the group itself ([Chapter 05](../../project-plans/developer-workbooks/privileged-access/05-pim-for-groups.md#what-the-prv-groups-have-to-hold)).
 
+![What belongs in a privileged group.](../../images/diagrams/guides/art/pa-impl-admin-groups.png){#fig-pa-impl-admin-groups fig-alt="What Goes in an Admin Group? Only people. Here is why. People, each with an end date: (Yes). Another group: It hides the people inside (No). A program: It cannot ask for a role (No). An owner of a Tier 0 group: Owners can add anyone (No). You choose this once: A group that can hold a role must be made that way. You cannot change it later."}
+
 **Prerequisites.** G4's wave for the roles the groups hold. The approver groups.
 
 **Steps.**
@@ -414,6 +426,8 @@ Two Microsoft features meet in a PRV group. Only a group created role-assignable
 
 PIM for Azure resources runs through Azure Resource Manager, not Graph. The caller needs at least Owner or User Access Administrator on the resource.[^pag-pim-apis] Role settings aren't inherited: a subscription's settings don't reach its resource groups.[^pag-az-settings]
 
+![Add the eligible assignment first, then remove the standing one.](../../images/diagrams/guides/art/pa-impl-add-then-take.png){#fig-pa-impl-add-then-take fig-alt="First Add the New Way. Then Take the Old One. How to move one admin. Step 1, Always on: How it is today. Step 2, May ask for it: Add this first. Step 3, Try it: Ask once, with a ticket. Step 4, Take away 'always on': Now it is safe. Who goes first? Tier 1. Then Tier 0, Tier 2 and the readers. Starting with Tier 1 is the workbook's recommendation."}
+
 **Prerequisites.** G1's Azure rows. The governed scopes chosen: every management group, subscription and resource group you'll set.
 
 **Steps.**
@@ -463,6 +477,8 @@ PIM for Azure resources runs through Azure Resource Manager, not Graph. The call
 ## Step 7: Review every privileged role and group {#step-7-review-every-privileged-role-and-group}
 
 The approval gate controls the use of privilege; reviews control who keeps it. Book 04 sets one series per role, Tier 0 monthly and the rest quarterly (D-A6), plus a series for each `PRV-*` group, because a role review of a group shows the group, not its members ([Book 04, Chapter 09, cadence](../b04-access/09-access-governance.md#cadence)).
+
+![What happens when a reviewer does not respond.](../../images/diagrams/guides/art/pa-impl-nobody-answers.png){#fig-pa-impl-nobody-answers fig-alt="What If Nobody Answers the Review? Silence has to mean something. Most roles: No answer? Take it away. They can ask again; Nothing is lost. Global Administrator: No answer? Leave it. Raise a flag. The emergency accounts are in here; You must not lose them. Nobody reviews their own access: Someone else has to look."}
 
 **Prerequisites.** G4 and G5 for the roles and groups reviewed. Entra ID Governance licenses.
 

@@ -215,7 +215,7 @@
       "ready": "Stale objects (both LastLogonDate and PasswordLastSet old) are disabled first, with keys exported. After the disable period with no report of a working device, they are deleted in AD, and the next reconciliation run shows the batch closed.",
       "confidence": "low",
       "evidence": [
-        "docs/books/guides/intune-track-implementation.md:464 — **Clean hybrid-joined devices in Active Directory** and let sync carry it",
+        "docs/books/guides/intune-track-implementation.md:474 — **Clean hybrid-joined devices in Active Directory** and let sync carry it",
         "docs/books/b05-devices/10-operating-and-evidencing-the-fleet.md:500 — the first cleanup run disables, and doesn't delete, a small batch of the oldest stale objects",
         "docs/books/b05-devices/10-operating-and-evidencing-the-fleet.md:515 — the next reconciliation run shows the batch's findings closed"
       ],

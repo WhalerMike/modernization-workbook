@@ -4,7 +4,8 @@
 <desc id="figure-desc">The More Power, the Less Time: What you get when you ask. Tier 0: runs everything: 4 hours. Someone must say yes. (Like Global Admin). Tier 1: runs one service: 8 hours. Someone must say yes. (Like Exchange Admin). Tier 2: everyday help: 8 hours. Only for your own group. (Like Help Desk Admin). Look only: 8 hours. No yes needed. (Like Global Reader). Every one of them asks for a strong sign-in again: Even if you signed in five minutes ago. These are the workbook&#x27;s recommended tiers. Approval for Tier 2 can be skipped only if the risk is accepted.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/pa-impl-tiers-and-time</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/privileged-access-implementation.md</fmw:used-in>

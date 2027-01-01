@@ -4,7 +4,8 @@
 <desc id="figure-desc">Where the Page Gets Its Facts: Read it from left to right. Step 1, Many sources: Sign-ins, PCs, alerts, servers. Step 2, One store: The Sentinel workspace. Step 3, One page: A tab for each check. Read this tab first: &quot;Is the data still coming?&quot;: If a source went quiet, its tab is old. It is not clear. Two checks live somewhere else: Entra Health, and your ticket queue. The page links to them. The sources reach one Log Analytics workspace, and one Azure Monitor workbook reads it in twelve tabs.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/daily-checks-sources-and-tabs</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/daily-checks-dashboard-implementation.md</fmw:used-in>

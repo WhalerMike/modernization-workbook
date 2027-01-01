@@ -4,7 +4,8 @@
 <desc id="figure-desc">In What Order? Not by number. The logs come early. First: Decide, draw it, and turn on the logs (Steps 1, 2, 12). Then: Put the client on PCs. Send Microsoft traffic. (Steps 3, 4). Then: Only our network, and only our tenants (Steps 7, 8). Then: Your own apps, then admin servers (Steps 6, 10). Last: The web, then look inside it, then leave the VPN (Steps 5, 9, 11).</desc>
 <metadata id="figure-record">
   <fmw:id>guides/gsa-what-order</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/global-secure-access-implementation.md</fmw:used-in>

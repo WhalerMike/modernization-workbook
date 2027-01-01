@@ -4,7 +4,8 @@
 <desc id="figure-desc">What May It Do by Itself? Let it fix a PC. Do not let it stop a server. A PC: Yes, after a trial. It can clean up; It can cut it off. A server: Ask a person. People may need it now. Emergency accounts: Never. You need them on the worst day. First two weeks: it asks, you say yes: Then you know if you can trust it.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/xdr-what-may-it-do</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/defender-xdr-implementation.md</fmw:used-in>

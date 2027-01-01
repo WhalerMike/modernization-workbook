@@ -4,7 +4,8 @@
 <desc id="figure-desc">How to Lock Yourself Out: Microsoft describes this one. It is easy to do. Step 1, Nobody has the role: Everyone must ask for it. Step 2, A yes is needed: Before you can use it. Step 3, Nobody can say yes: No one is on the list. Step 4, Locked out: All of you. So do this first: Two emergency accounts that always work. Try them.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/pa-impl-lockout</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/privileged-access-implementation.md</fmw:used-in>

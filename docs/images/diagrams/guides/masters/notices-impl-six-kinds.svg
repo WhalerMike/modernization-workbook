@@ -4,7 +4,8 @@
 <desc id="figure-desc">What Kind of Notice Is It? Each kind needs something different. Retirement: It is going away. Move off it. Maintenance: It will be down for a while. Change: It will work in a new way. Security: Read this one first. Incident: Something is broken today. Advice: Good to know. Not every provider says all six: Google&#x27;s feed has no planned maintenance. Write down that gap.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/notices-impl-six-kinds</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/provider-notices-implementation.md</fmw:used-in>

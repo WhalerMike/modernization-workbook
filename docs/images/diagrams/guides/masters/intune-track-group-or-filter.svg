@@ -4,7 +4,8 @@
 <desc id="figure-desc">Group or Filter? How do I pick which PCs get a policy? A group: It can wait. It reads our own facts; Like tier, or office; A new PC takes time to show up. A filter: It cannot wait. It works as the PC joins; Like disk lock, or firewall; It cannot read our own facts. Safety settings should use a filter: A new PC should never be open, even for an hour.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/intune-track-group-or-filter</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/intune-track-implementation.md</fmw:used-in>

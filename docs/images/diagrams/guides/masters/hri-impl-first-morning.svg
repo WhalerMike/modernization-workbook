@@ -4,7 +4,8 @@
 <desc id="figure-desc">The First Morning: How a new person gets in before they have a card. Step 1, Before day one: The account is ready, but off. Step 2, Day one: It turns on. Step 3, A short pass: It goes to their manager. It ends soon. Step 4, The PIV card: Now the pass is not needed. Did it work? Count how many people were ready at the start of day one. The short pass is a Temporary Access Pass.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/hri-impl-first-morning</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/hr-driven-identity-implementation.md</fmw:used-in>

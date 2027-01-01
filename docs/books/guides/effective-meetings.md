@@ -9,8 +9,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: a77681bc74c989bad8c69bcf7136ac1a2600ed35ebfe3eec1d6781581b25e4a7
-last-reviewed: 2026-11-07
+reviewed-sha256: 18c721fcfb3458190a4b0f38a8dd05e80f3400444bc8fae417c51faa8f12597b
+last-reviewed: 2027-01-01
 ---
 # Effective Meetings — Purpose, Agenda, Roles, and Follow-Through
 
@@ -43,7 +43,7 @@ on the same ideas: a clear purpose, a complete agenda, assigned roles, and writt
 steps.[^m-18f] University faculty-development and engineering programs teach the same
 structure.[^m-chp][^m-psu] The pattern is consistent because it works.
 
-![Before, during, and after: what each phase of a meeting produces.](../../images/diagrams/guides/svg/effective-meetings-lifecycle.svg){#fig-effective-meetings-lifecycle fig-alt="Three boxes left to right. Before: purpose, agenda sent in advance, roles assigned, right attendees. During: start on time, confirm purpose and roles, follow the agenda, parking lot, timekeeping. After: notes sent the same day, action items with owner and due date, parking lot routed, follow-up at the next meeting. An arrow from After loops back to Before, labeled next agenda."}
+![Before, during, and after: what each phase of a meeting produces.](../../images/diagrams/guides/art/effective-meetings-opening.png){#fig-effective-meetings-lifecycle fig-alt="Chapter overview. A Meeting Should Decide Something: If it did not, it could have been an email. Part 1, Before: Get ready. Do we need to meet?; Send the agenda a day ahead; Ask only who we need. Part 2, During: Stay on track. Start on time; Follow the agenda; Park what does not fit. Part 3, After: Finish it. Send notes the same day; Each task has a name and a date; Check them next time. Every meeting needs: A leader; A timekeeper; A note-taker; Someone who can decide. No decision and no owner? Then the meeting is not over."}
 
 ## Is a meeting needed at all?
 
@@ -52,6 +52,8 @@ not meeting.[^m-18f] A faculty-development session at UPMC Children's Hospital o
 lists the usual reasons for a meeting, from giving information and working a problem to simply
 "satisfying requirements" and "tradition," and asks whether some of those goals can be met
 another way.[^m-chp]
+
+![What the meeting is for decides whether to hold it.](../../images/diagrams/guides/art/meetings-do-we-need-to.png){#fig-meetings-do-we-need-to fig-alt="Do We Need to Meet? Ask this first. What is it for?: Pick one. To tell people: Send it in writing. No meeting. To work on a problem: Meet. Set a time limit. To decide: Meet. Is the decider there? A meeting every week? Each quarter, ask if it still decides anything."}
 
 As a working rule for the Federal Modernization Program:
 
@@ -82,6 +84,8 @@ Two warnings from the same source apply directly to technical programs:
   same task.[^m-psu]
 
 ## The agenda: more than a list of topics
+
+![An agenda item written as a topic, and as a question.](../../images/diagrams/guides/art/meetings-write-a-question.png){#fig-meetings-write-a-question fig-alt="Write It as a Question: Then you know when you are done. A topic: 'Pilot sites'. What about them?; We could talk for an hour. A question: 'Which three sites go first?'. We know what to bring; We know when we are done. Give each one an owner and some minutes: Like 'Ana, 15 minutes' The names are made up."}
 
 The agenda defines the meeting's content and tells everyone when it is over: when the agenda is
 done, the meeting is done.[^m-18f] A list of topic names ("Identity," "Network," "AOB") does not

@@ -4,7 +4,8 @@
 <desc id="figure-desc">The Website Goes Down at 2 A.M. Nobody knew the certificate was there. By hand: Someone has to remember. A note on a calendar; That person left; It expired. By the tool: Nobody has to. It found the certificate; It has an owner; It renews before the date. It gets harder by hand each year: Public certificates will last fewer and fewer days.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/clm-two-in-the-morning</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/cyberark-certificate-lifecycle.md</fmw:used-in>

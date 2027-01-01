@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Say What It Is, Not Where It Sits: Active Directory used folders. Entra ID uses facts. Part 1, Old way: Folders. Put it in the right folder; The folder gives it rules; Who moved it? Why? Part 2, New way: Facts. Write what it is; Rules read the facts; A fact changes? So do the rules. Part 3, The hard part: Keep facts true. One writer for each; Fix it at the source; Check for changes. Four groups, four sources of truth: People: HR; PCs: how we bought them; Servers: the asset list; Service accounts: the system record. Wrong fact, wrong access. So get the facts right first.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/adm-guide-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/attribute-driven-migration.md</fmw:used-in>

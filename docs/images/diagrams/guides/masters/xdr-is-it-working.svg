@@ -4,7 +4,8 @@
 <desc id="figure-desc">Is It Really Working? Four answers for each PC. Active: It talks to us. Inactive: Quiet for 7 days. No sensor data: It is there, but it says nothing. Not on the list: Nobody put it on. Count against your own list of PCs: Not against Defender&#x27;s list. It knows only the ones it met.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/xdr-is-it-working</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/defender-xdr-implementation.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Know Every Certificate Before It Expires: One tool to find them, own them and renew them. Part 1, Build: Part 1. Set up the servers; Who may sign in? Part 2, Connect: Part 2. To those who issue certificates. Part 3, Find: Part 3. What do we have?; Who owns it?; Renew it by itself. Part 4, Move: Part 4. In six waves; Turn off the old one. PCs are not in this one: Intune gives PCs their certificates (That does not change). A certificate with no owner is the next outage.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/clm-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/cyberark-certificate-lifecycle.md</fmw:used-in>

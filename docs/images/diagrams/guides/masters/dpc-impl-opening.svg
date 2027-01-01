@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Close the Office Servers, One at a Time: Every change can be undone. Part 1, Look: Steps 0 to 2. What do we have?; How many do we need?; Get a yes. Part 2, Build: Steps 3 to 5. Servers at the hubs; Point offices at them; Let PCs share. Part 3, Move: Step 6. A few offices at a time. Part 4, Finish: Steps 7 to 10. Apps and updates move to Intune; The last server goes. Each script works this way: First it shows you; Then you say &quot;apply&quot;; It saves how to go back. Nothing is removed until it has served nobody for 30 days.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/dpc-impl-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/dp-consolidation-implementation.md</fmw:used-in>

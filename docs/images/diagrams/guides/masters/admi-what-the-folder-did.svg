@@ -4,7 +4,8 @@
 <desc id="figure-desc">What Did That Folder Do? It did up to four jobs. Move each one. It gave people settings: Intune and Conditional Access. It said who could help them: Administrative units. It showed where they work: A fact on the account. It kept things safe from others: Roles and groups. Do not copy the folders: Copy what they were for.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/admi-what-the-folder-did</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/attribute-driven-migration-implementation.md</fmw:used-in>

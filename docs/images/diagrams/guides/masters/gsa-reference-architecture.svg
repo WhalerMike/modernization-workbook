@@ -4,7 +4,8 @@
 <desc id="figure-desc">Who Does What on the Way: Four parts, each with its own job. Your PC or office: It sends the traffic: Through the client, or a tunnel from the office. Microsoft&#x27;s edge: It enforces: It lets you through, or it stops you. Where you are going: The app or website: Microsoft 365, the web, or your own apps. Entra ID: It decides: Who, on which PC, for what. Your own apps do not open a door to the internet: A small connector inside calls out to the edge. It all goes in the log: Who went where, and when. The client carries Microsoft, internet and private traffic. An office tunnel does not carry private traffic.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/gsa-reference-architecture</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/global-secure-access-implementation.md</fmw:used-in>

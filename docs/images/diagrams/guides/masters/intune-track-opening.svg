@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Move PCs Off Group Policy: A PC should get its rules from what it is. Part 1, Ready: Gate 0. What PCs do we have?; Who may change things? Part 2, Name it: Gate 1. Tag it when you buy it; One service writes the facts. Part 3, Aim: Gate 2. Rules pick the PCs; One policy per setting. Part 4, Move: Gates 3 to 5. Watch first; One office at a time; Know how to go back. Part 5, Run: Gate 6. Clean out old PCs; Check each week. Not every PC can come: Too old, or not supported? (Give it another plan, and an end date). Turn off the old rule only after the new one works.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/intune-track-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/intune-track-implementation.md</fmw:used-in>

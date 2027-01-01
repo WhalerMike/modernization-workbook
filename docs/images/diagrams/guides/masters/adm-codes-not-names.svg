@@ -4,7 +4,8 @@
 <desc id="figure-desc">Use a Code, Not a Name: Names change, and people spell them in many ways. By name: Three spellings. Finance; Dept. of Finance; FIN - Finance Div. By code: One spelling. FIN-LED; The name can change; The code stays. Rules read the code. People read the name. Keep both. The names and the code are examples.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/adm-codes-not-names</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/attribute-driven-migration.md</fmw:used-in>
