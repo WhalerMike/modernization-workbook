@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Reference Deployment: A made-up agency does all of it. Part 1, Where they start: Two forests. Two Active Directories; About 90 SQL Servers; Going to GCC. Part 2, Five steps: One gate each. Discover; Normalize; Map; Migrate; Validate. Part 3, What they have: At the end. A bundle of proof; Their own files and rules; People who know how. What an assessor gets: The before and after lists; Who approved what; What drifted, and the fix. This is a pattern. It is not a real agency.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch11-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/11-reference-deployment.md</fmw:used-in>

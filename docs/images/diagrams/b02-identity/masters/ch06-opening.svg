@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Who Owns the Migration: First the people. Then the tools. Part 1, They decide: And answer for it. Sponsor and CIO; Authorizing official (The risk); CISO. Part 2, They do the work: Every day. Identity team; App owners; Help desk. Part 3, Tools you can use: From Microsoft. Sync and Graph; Defender and logs. Part 4, What you must build: No tool does it. Who owns what; Who said yes; How it all fits. Common mistakes: Letting the tool decide; One person who does it all. A tool can move an account. It cannot say if it should move.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch06-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/06-who-owns-the-migration.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Migrating and Governing: Move it, and keep it clean. Part 1, Who has access? Ask, give, check. Ask for a bundle (Access package); Check it again (Access review); It runs out. Part 2, How do they sign in? Stronger each time. PIV card or passkey; No more text codes; Move apps off AD FS. Part 3, Move in waves: Eleven phases. Look; Groups; Service accounts; Then people. Part 4, Keep it true: After the move. Settings in Git; Catch drift. Working with other agencies: Invite guests; No more forest trusts. Moving is a project. Keeping it clean is a job.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch10-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/10-migrating-and-governing.md</fmw:used-in>

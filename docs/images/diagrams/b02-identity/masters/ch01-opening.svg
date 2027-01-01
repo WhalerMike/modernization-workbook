@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Why Identity Matters: The network used to guard the door. Now it is who you are. Part 1, What changed: Federal policy. Inside is not safe; Check who, each time. Part 2, What AD collected: More than 25 years. Groups no one owns; Accounts no one uses; Trusts no one remembers. Part 3, Why now: AD is not being canceled. Microsoft is moving the tools; Old sign-in is going away (NTLM). Part 4, So clean it first: Then move it. Find out what you have; Give it an owner. If you copy it as it is: Old mistakes work from anywhere; Your folder rules are lost; A break-in at AD can reach the cloud. Do not ship the mess.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch01-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/01-why-identity-matters.md</fmw:used-in>

@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 Why federal Zero Trust policy makes identity, not the network, the place where every access decision is made. What more than twenty-five years of Active Directory accumulated, and why nobody owns it. Why the move to Microsoft Entra ID is forced, and what exactly is doing the forcing. What is at stake if the forest is synchronized into the cloud as it stands.
 :::
 
+![The chapter on one page.](../../images/diagrams/b02-identity/art/ch01-opening.png){#fig-ch01-opening fig-alt="Chapter overview. Why Identity Matters: The network used to guard the door. Now it is who you are. Part 1, What changed: Federal policy. Inside is not safe; Check who, each time. Part 2, What AD collected: More than 25 years. Groups no one owns; Accounts no one uses; Trusts no one remembers. Part 3, Why now: AD is not being canceled. Microsoft is moving the tools; Old sign-in is going away (NTLM). Part 4, So clean it first: Then move it. Find out what you have; Give it an owner. If you copy it as it is: Old mistakes work from anywhere; Your folder rules are lost; A break-in at AD can reach the cloud. Do not ship the mess."}
+
 ## The access decision moved to identity
 
 For most of the directory era, the network made the first access decision. A user inside the perimeter reached what the perimeter allowed, and the directory's job was to answer "who is this?" for systems that were already on the same network. Federal direction has moved that decision off the network and onto identity.

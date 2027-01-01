@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. The Hidden Migration Surface: Eleven kinds of things need AD. Most break without a sound. Part 1, What most plans count: Five kinds. Users and groups; Computers; Group Policy; Service accounts. Part 2, What they miss: Six kinds. DNS and DHCP; Certificates; Wi-Fi sign-in (RADIUS); Apps that ask AD (LDAP); Service names and trusts. Part 3, Move each one: The same way. Find it; Plan it; Run both; Then turn it off. Do these first: Certificates; Wi-Fi sign-in; LDAP apps. Check all eleven before the last server goes.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch04-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/04-the-hidden-migration-surface.md</fmw:used-in>

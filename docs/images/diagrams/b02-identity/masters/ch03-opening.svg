@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Active Directory and Entra ID, Side by Side: Two worlds. Most words change. Part 1, In AD: The old words. Domain controller; Kerberos and LDAP; Folders and Group Policy; Security IDs. Part 2, In Entra ID: The new words. A cloud service; Tokens: OIDC and OAuth; Facts and groups; Conditional Access. Part 3, What to learn: And unlearn. New tools (Microsoft Graph); Old modules stop working; Keep settings as code. Old sign-in is ending: NTLMv1 is gone (From Windows 11 24H2 and Server 2025); NTLMv2 is next; Kerberos RC4 is on the way out. If you only swap tools, you keep the old problems. Protocol facts as of November 2026.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch03-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/03-ad-and-entra-side-by-side.md</fmw:used-in>
