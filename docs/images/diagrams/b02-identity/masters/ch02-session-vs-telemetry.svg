@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="800" viewBox="0 0 1536 800" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">The bridge between two trust models</title>
+<desc id="figure-desc">Three boxes left to right. A gray box, the client/server era, sessions: authenticate once, a ticket carries trust for hours, policy refreshed from a reachable domain controller, Windows-authenticated SQL Server and thick clients. An arrow labelled bridged by leads to a purple box, the governance substrate: a single source of truth for identity state, identity as the root namespace, deterministic addressing. An arrow labelled enables leads to a blue box, Zero Trust, continuous verification: every request evaluated, short-lived tokens with event-driven revocation, device, location and risk as inputs. A dashed red arrow labelled forced through leads from the session box to a red box, the boundary inspection point, titled sessions break here: latency, interruption and re-evaluation the session never expected.</desc>
+<metadata id="figure-record">
+  <fmw:id>b02-identity/ch02-session-vs-telemetry</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b02-identity/02-the-structural-problem.md</fmw:used-in>
+  <fmw:source>docs/books/b02-identity/02-the-structural-problem.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b02-identity/svg/ch02-session-vs-telemetry.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="800" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">The Bridge Between Two Trust Models</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">A single source of truth joins them, so neither has to imitate the other.</text>
+</g>
+<g id="sessions" data-name="sessions">
+<rect x="35" y="136" width="412" height="629" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="410" height="627.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="410" height="626" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H436a10 10 0 0 1 10 10V200Z" fill="url(#hSl)"/>
+<text x="241" y="176.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#fff" text-anchor="middle">Sessions</text>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="227.45" cy="327.59" rx="42.87" ry="3.31" fill="#0b1a33" opacity=".16"/>
+<path d="M187.64 222.87L222.86 215.18V329.36L187.64 320.49Z" fill="url(#tw-side)"/><path d="M187.64 222.87L221.33 211.04L264.2 215.18V217.25H222.86Z" fill="#5a667a"/>
+<path d="M222.86 215.18H264.2V325.81L222.86 329.36Z" fill="url(#tw-front)"/><path d="M222.86 215.18V329.36" stroke="#7b889d" stroke-width="0.92"/>
+<rect x="226.99" y="222.87" width="33.07" height="8.05" rx="0.61" fill="#0a0e15" stroke="#3d4859" stroke-width="0.38"/>
+<rect x="228.31" y="228.79" width="30.43" height="1.3" rx="0.47" fill="url(#tw-led)"/>
+<rect x="226.99" y="232.57" width="33.07" height="8.05" rx="0.61" fill="#0a0e15" stroke="#3d4859" stroke-width="0.38"/>
+<rect x="228.31" y="238.49" width="30.43" height="1.3" rx="0.47" fill="url(#tw-led)"/>
+<rect x="226.99" y="242.28" width="33.07" height="8.05" rx="0.61" fill="#0a0e15" stroke="#3d4859" stroke-width="0.38"/>
+<rect x="228.31" y="248.19" width="30.43" height="1.3" rx="0.47" fill="url(#tw-led)"/>
+<rect x="226.99" y="251.98" width="33.07" height="8.05" rx="0.61" fill="#0a0e15" stroke="#3d4859" stroke-width="0.38"/>
+<rect x="228.31" y="257.89" width="30.43" height="1.3" rx="0.47" fill="url(#tw-led)"/>
+<rect x="226.99" y="261.68" width="33.07" height="8.05" rx="0.61" fill="#0a0e15" stroke="#3d4859" stroke-width="0.38"/>
+<rect x="228.31" y="267.6" width="30.43" height="1.3" rx="0.47" fill="url(#tw-led)"/>
+<rect x="226.99" y="273.75" width="33.07" height="39.05" rx="0.61" fill="#0a0e15" stroke="#323c4b" stroke-width="0.38"/>
+<rect x="228.65" y="275.88" width="29.77" height="1.06" rx="0.24" fill="#2b3442"/>
+<rect x="228.65" y="279.13" width="29.77" height="1.06" rx="0.24" fill="#2b3442"/>
+<rect x="228.65" y="282.39" width="29.77" height="1.06" rx="0.24" fill="#2b3442"/>
+<rect x="228.65" y="285.64" width="29.77" height="1.06" rx="0.24" fill="#2b3442"/>
+<rect x="228.65" y="288.89" width="29.77" height="1.06" rx="0.24" fill="#2b3442"/>
+<rect x="228.65" y="292.15" width="29.77" height="1.06" rx="0.24" fill="#2b3442"/>
+<rect x="228.65" y="295.4" width="29.77" height="1.06" rx="0.24" fill="#2b3442"/>
+<rect x="228.65" y="298.66" width="29.77" height="1.06" rx="0.24" fill="#2b3442"/>
+<rect x="228.65" y="301.91" width="29.77" height="1.06" rx="0.24" fill="#2b3442"/>
+<rect x="228.65" y="305.16" width="29.77" height="1.06" rx="0.24" fill="#2b3442"/>
+<rect x="228.65" y="308.42" width="29.77" height="1.06" rx="0.24" fill="#2b3442"/>
+<circle cx="243.53" cy="319.89" r="1.99" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.84"/></g>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(222.44 257.44) scale(1.74)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="241" y="365" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#33475f" text-anchor="middle">Client/server era</text>
+<circle cx="63.75" cy="395.85" r="3.91" fill="#5b6f8c"/>
+<text x="79.85" y="403.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Authenticate once</text>
+<circle cx="63.75" cy="436.33" r="3.91" fill="#5b6f8c"/>
+<text x="79.85" y="443.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">A ticket carries trust for hours</text>
+<circle cx="63.75" cy="476.81" r="3.91" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="79.85" y="484.4" font-weight="400" fill="#1f2a44">Policy refreshed from a</tspan><tspan x="79.85" y="514.3" font-weight="400" fill="#1f2a44">reachable domain controller</tspan></text>
+<circle cx="63.75" cy="547.19" r="3.91" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="79.85" y="554.78" font-weight="400" fill="#1f2a44">Windows-authenticated SQL</tspan><tspan x="79.85" y="584.68" font-weight="400" fill="#1f2a44">Server, thick clients</tspan></text>
+</g>
+<g id="governance-substrate" data-name="governance-substrate">
+<rect x="589" y="136" width="412" height="423" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="590" y="135.5" width="410" height="421.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="590" y="134" width="410" height="420" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M590 200V144a10 10 0 0 1 10-10H990a10 10 0 0 1 10 10V200Z" fill="url(#hP)"/>
+<text x="795" y="176.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#fff" text-anchor="middle">Governance substrate</text>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(753 218) scale(1.75)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-purple)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-purple)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="795" y="332" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#5a1fcf" text-anchor="middle">The bridge</text>
+<circle cx="617.5" cy="361.9" r="3.74" fill="#6a35e0"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="632.9" y="369.16" font-weight="400" fill="#1f2a44">Single source of truth for identity</tspan><tspan x="632.9" y="397.76" font-weight="400" fill="#1f2a44">state</tspan></text>
+<circle cx="617.5" cy="429.22" r="3.74" fill="#6a35e0"/>
+<text x="632.9" y="436.48" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Identity as the root namespace</text>
+<circle cx="617.5" cy="467.94" r="3.74" fill="#6a35e0"/>
+<text x="632.9" y="475.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Deterministic addressing</text>
+</g>
+<g id="continuous-verification" data-name="continuous-verification">
+<rect x="1129" y="136" width="372" height="423" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1130" y="135.5" width="370" height="421.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1130" y="134" width="370" height="420" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M1130 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="1315" y="176.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#fff" text-anchor="middle">Continuous verification</text>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(1273 218) scale(1.75)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-blue)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1315" y="332" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#0b3fb8" text-anchor="middle">Zero Trust era</text>
+<circle cx="1157.5" cy="361.9" r="3.74" fill="#1158dc"/>
+<text x="1172.9" y="369.16" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Every request evaluated</text>
+<circle cx="1157.5" cy="400.62" r="3.74" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="1172.9" y="407.88" font-weight="400" fill="#1f2a44">Short-lived tokens, revoked</tspan><tspan x="1172.9" y="436.48" font-weight="400" fill="#1f2a44">on events</tspan></text>
+<circle cx="1157.5" cy="467.94" r="3.74" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="1172.9" y="475.2" font-weight="400" fill="#1f2a44">Device, location and risk as</tspan><tspan x="1172.9" y="503.8" font-weight="400" fill="#1f2a44">inputs</tspan></text>
+</g>
+<g id="sessions-break-here" data-name="sessions-break-here">
+<rect x="589" y="602" width="912" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="590" y="601.5" width="910" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="590" y="600" width="910" height="160" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-firewall-1" data-fmw-original="fmw:color:firewall" transform="translate(610 634) scale(1.92)"><rect x="3" y="7" width="42" height="34" rx="3" fill="url(#ci-red)"/><path d="M3 18.3H45M3 29.7H45M17 7V18.3M31 7V18.3M10 18.3V29.7M24 18.3V29.7M38 18.3V29.7M17 29.7V41M31 29.7V41" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="722" y="653.93" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#b01616">Sessions break here</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="722" y="690.46" font-weight="400" fill="#1f2a44">At the boundary inspection point: latency, interruption and</tspan><tspan x="722" y="721.28" font-weight="400" fill="#1f2a44">re-evaluation the session never expected</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M450 340L569.1 340" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M566.5 327L586 340L566.5 353Z" fill="#6a35e0"/>
+<text x="517" y="324" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#5a1fcf" text-anchor="middle">bridged by</text>
+<path d="M1004 340L1109.1 340" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1106.5 327L1126 340L1106.5 353Z" fill="#1158dc"/>
+<text x="1064" y="324" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#0b3fb8" text-anchor="middle">enables</text>
+<path d="M450 680L569.1 680" stroke="#c81e1e" stroke-width="6" fill="none" stroke-linejoin="round" stroke-dasharray="11 8"/>
+<path d="M566.5 667L586 680L566.5 693Z" fill="#c81e1e"/>
+<text x="517" y="664" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.85" font-weight="700" fill="#b01616" text-anchor="middle">forced through</text>
+</g>
+</svg>

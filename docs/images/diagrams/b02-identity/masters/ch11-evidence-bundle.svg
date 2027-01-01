@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="990" viewBox="0 0 1536 990" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">What goes into the evidence bundle</title>
+<desc id="figure-desc">Three groups of inputs on the left. Identity artifacts are the phase readiness bundles, the pre- and post-migration SPN inventories and the provenance chain. Drift and boundary artifacts are the drift findings with remediation evidence and the GCC compensating-controls catalog. The Azure SSOT bridge contributes Purview Data Map collections, Fabric domain assignments and adaptive scopes, all keyed to the organizational registry. All three flow into the evidence bundle in the center. The bundle flows to the authorizing official, for ongoing authorization; to the security control assessor, for assessment; and to the next engagement, which starts from it instead of rediscovering the estate.</desc>
+<metadata id="figure-record">
+  <fmw:id>b02-identity/ch11-evidence-bundle</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b02-identity/11-reference-deployment.md</fmw:used-in>
+  <fmw:source>docs/books/b02-identity/11-reference-deployment.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b02-identity/svg/ch11-evidence-bundle.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="cl-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#647ba2"/><stop offset="1" stop-color="#4c648c"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="990" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">What Goes into the Evidence Bundle</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">And who uses it.</text>
+</g>
+<g id="phase-artifacts" data-name="phase-artifacts">
+<rect x="35" y="136" width="502" height="263" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="500" height="261.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="500" height="260" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-doc-check-1" data-fmw-original="fmw:color:doc-check" transform="translate(54 154) scale(1.58)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-slate)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-slate)"/><path d="M15.5 18.5H27M15.5 25H24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 34L24.6 38.4L33 29" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="146" y="184" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Phase artifacts</text>
+<text x="146" y="216" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="600" fill="#5b6f8c">Identity</text>
+<circle cx="67.5" cy="260.74" r="3.74" fill="#5b6f8c"/>
+<text x="82.9" y="268" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Signed readiness bundles</text>
+<circle cx="67.5" cy="295.5" r="3.74" fill="#5b6f8c"/>
+<text x="82.9" y="302.76" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Pre- and post-migration SPN inventories</text>
+<circle cx="67.5" cy="330.26" r="3.74" fill="#5b6f8c"/>
+<text x="82.9" y="337.52" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Provenance chain</text>
+</g>
+<g id="findings-and-controls" data-name="findings-and-controls">
+<rect x="35" y="420" width="502" height="263" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="419.5" width="500" height="261.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="418" width="500" height="260" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(54 438) scale(1.58)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#cf5200" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#cf5200" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="146" y="468" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Findings and controls</text>
+<text x="146" y="500" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="600" fill="#d96a10">Drift and boundary</text>
+<circle cx="67.5" cy="544.74" r="3.74" fill="#d96a10"/>
+<text x="82.9" y="552" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Drift findings with remediation evidence</text>
+<circle cx="67.5" cy="579.5" r="3.74" fill="#d96a10"/>
+<text x="82.9" y="586.76" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">GCC compensating-controls catalog</text>
+</g>
+<g id="data-platform-state" data-name="data-platform-state">
+<rect x="35" y="704" width="502" height="263" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="703.5" width="500" height="261.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="702" width="500" height="260" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(54 722) scale(1.58)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-blue)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-blue)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="146" y="752" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Data-platform state</text>
+<text x="146" y="784" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="600" fill="#1158dc">Azure SSOT bridge</text>
+<circle cx="67.5" cy="828.74" r="3.74" fill="#1158dc"/>
+<text x="82.9" y="836" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Purview Data Map collections</text>
+<circle cx="67.5" cy="863.5" r="3.74" fill="#1158dc"/>
+<text x="82.9" y="870.76" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Fabric domain assignments</text>
+<circle cx="67.5" cy="898.26" r="3.74" fill="#1158dc"/>
+<text x="82.9" y="905.52" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Purview adaptive scopes</text>
+</g>
+<g id="evidence-bundle" data-name="evidence-bundle">
+<rect x="639" y="372" width="332" height="359" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="640" y="371.5" width="330" height="357.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="640" y="370" width="330" height="356" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="3.4"/>
+<g id="icon-ribbon-1" data-fmw-original="fmw:color:ribbon" transform="translate(747 392) scale(2.42)"><path d="M14 25L9 45L17.5 41L24 46L30.5 41L39 45L34 25Z" fill="#4a14c6"/><circle cx="24" cy="17.5" r="15" fill="url(#ci-purple)"/><path d="M24 8.5L26.8 14.2L33 15.1L28.5 19.5L29.6 25.7L24 22.8L18.4 25.7L19.5 19.5L15 15.1L21.2 14.2Z" fill="#fff"/></g>
+<text x="805" y="562" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#5a1fcf" text-anchor="middle">Evidence bundle</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="805" y="602" font-weight="400" fill="#1f2a44">Produced from operations,</tspan><tspan x="805" y="632.6" font-weight="400" fill="#1f2a44">keyed to the organizational</tspan><tspan x="805" y="663.2" font-weight="400" fill="#1f2a44">registry</tspan></text>
+</g>
+<g id="authorizing-official" data-name="authorizing-official">
+<rect x="1075" y="166" width="426" height="203" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1076" y="165.5" width="424" height="201.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1076" y="164" width="424" height="200" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-signature-32-filled-1" data-fmw-icon="fluent/signature_32_filled.svg" data-fmw-icon-sha256="90315fe1985179d59b299339e3adbf09ef143ba56dbe47f0598f5e70ea27602a" transform="translate(1089.04 219.04) scale(2.81010)" fill="url(#ci-green)"><path d="M24.54 3.46a5 5 0 0 0-7.07 0L4.39 16.54a3 3 0 0 0-.8 1.45l-1.56 6.79a1 1 0 0 0 1.2 1.2L10 24.41a3 3 0 0 0 1.45-.8l10.87-10.88.2.2a1.5 1.5 0 0 1 0 2.12l-3.24 3.23a1 1 0 0 0 1.42 1.42l3.23-3.23a3.5 3.5 0 0 0 0-4.95l-.2-.2.8-.8a5 5 0 0 0 0-7.07M8.56 29.9a8.8 8.8 0 0 1-4.71-2.53l2.42-.55c.7.5 1.61.93 2.62 1.1 1.54.27 3.43-.07 5.4-2.03a33 33 0 0 1 2.85-2.57c.78-.6 1.5-1.05 2.19-1.23.76-.2 1.5-.08 2.09.44.5.45.8 1.12 1.03 1.78l.03.1c.41 1.22.62 1.84.83 2.22q.14.24.2.28t.3.14s.12.04.45-.13q.47-.26 1.18-.83l.27-.22c.38-.3.8-.65 1.23-.94a6 6 0 0 1 1.82-.9 1 1 0 0 1 .48 1.94q-.48.12-1.16.6-.53.38-1.08.83l-.31.25c-.47.37-1 .78-1.52 1.05a2.55 2.55 0 0 1-2.92-.25q-.44-.36-.69-.85c-.3-.55-.56-1.34-.92-2.38l-.09-.27c-.2-.59-.36-.83-.46-.92-.02-.02-.05-.06-.24 0-.3.07-.76.31-1.48.87q-1.04.81-2.67 2.41c-2.42 2.4-4.94 2.96-7.14 2.59"/></g>
+<text x="1192" y="238.52" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Authorizing official</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="1192" y="271.34" font-weight="400" fill="#1f2a44">Ongoing authorization</tspan><tspan x="1192" y="300.82" font-weight="400" fill="#1f2a44">under the RMF</tspan></text>
+</g>
+<g id="security-control-assessor" data-name="security-control-assessor">
+<rect x="1075" y="450" width="426" height="203" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1076" y="449.5" width="424" height="201.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1076" y="448" width="424" height="200" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(1096 510) scale(1.58)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-green)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3"><tspan x="1192" y="506.66" font-weight="700" fill="#076540">Security control</tspan><tspan x="1192" y="538.38" font-weight="700" fill="#076540">assessor</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="1192" y="571.2" font-weight="400" fill="#1f2a44">Assessment against current</tspan><tspan x="1192" y="600.68" font-weight="400" fill="#1f2a44">state</tspan></text>
+</g>
+<g id="next-engagement" data-name="next-engagement">
+<rect x="1075" y="734" width="426" height="203" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1076" y="733.5" width="424" height="201.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1076" y="732" width="424" height="200" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-rocket-48-filled-1" data-fmw-icon="fluent/rocket_48_filled.svg" data-fmw-icon-sha256="0d2b53b75c16ca861dcbeedb3bacd8d2deb1846f1a8216d7abc76b5b14a13d31" transform="translate(1089.04 787.04) scale(1.87340)" fill="url(#ci-green)"><path d="M14.37 38.87a1.25 1.25 0 0 1 1.76 1.76l-2.5 2.5a1.25 1.25 0 1 1-1.76-1.76zm-3.5-3.5a1.25 1.25 0 0 1 1.76 1.76l-4.5 4.5a1.25 1.25 0 1 1-1.76-1.76zM36.75 5C40.2 5 43 7.8 43 11.25v1.54c0 4.3-1.71 8.44-4.76 11.49l-1.35 1.34a7.25 7.25 0 0 1-1 9l-3 3.01c-.5.5-1.29.5-1.77 0l-3.14-3.13c-1.27.98-3.11.89-4.28-.28l-.42-.43-2.21 3.61a1.25 1.25 0 0 1-1.95.23l-8.75-8.75a1.25 1.25 0 0 1 .23-1.95l3.6-2.2-.42-.43a3.25 3.25 0 0 1-.28-4.28l-3.13-3.14a1.25 1.25 0 0 1 0-1.76l3-3.01a7.25 7.25 0 0 1 9-1l1.35-1.35A16.3 16.3 0 0 1 35.22 5zM7.37 31.87a1.25 1.25 0 1 1 1.76 1.76l-2.5 2.5a1.25 1.25 0 1 1-1.76-1.76zM35.2 7.5c-3.64 0-7.14 1.45-9.72 4.03l-9.94 9.94c-.3.3-.3.77 0 1.06l9.92 9.92c.3.3.77.3 1.06 0l9.94-9.94a13.8 13.8 0 0 0 4.03-9.72v-1.54a3.75 3.75 0 0 0-3.75-3.75zm-5.71 6a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
+<text x="1192" y="806.52" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Next engagement</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="1192" y="839.34" font-weight="400" fill="#1f2a44">Starts from the record, not</tspan><tspan x="1192" y="868.82" font-weight="400" fill="#1f2a44">from zero</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M540 264H588V548" stroke="#6a35e0" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M540 832H588V548" stroke="#6a35e0" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M540 548H588" stroke="#6a35e0" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M588 548L620.4 548" stroke="#6a35e0" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M618.0 536L636 548L618.0 560Z" fill="#6a35e0"/>
+<path d="M974 548H1024V264" stroke="#0a7a4b" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1024 264L1056.4 264" stroke="#0a7a4b" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1054.0 252L1072 264L1054.0 276Z" fill="#0a7a4b"/>
+<path d="M1024 548L1056.4 548" stroke="#0a7a4b" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1054.0 536L1072 548L1054.0 560Z" fill="#0a7a4b"/>
+<path d="M1024 548V832" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round" stroke-dasharray="10 7"/>
+<path d="M1024 832L1056.4 832" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M1054.0 820L1072 832L1054.0 844Z" fill="#0a7a4b"/>
+</g>
+</svg>

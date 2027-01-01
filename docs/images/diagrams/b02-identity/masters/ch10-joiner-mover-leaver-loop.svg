@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="700" viewBox="0 0 1536 700" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">The joiner, mover, leaver loop</title>
+<desc id="figure-desc">Five boxes left to right. An orange box, HR record (hire date, leave date, job, organization), feeds a blue box, inbound provisioning, which creates and updates the account. That feeds a purple box, Lifecycle Workflows, listing joiner: TAP, enable; mover: re-scope access; leaver: disable, revoke, delete. That feeds a blue box, access packages: request, approve, expire. That feeds a purple box, access reviews: attest or remove. A dashed purple arrow labeled deny removes runs from access reviews back to access packages.</desc>
+<metadata id="figure-record">
+  <fmw:id>b02-identity/ch10-joiner-mover-leaver-loop</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b02-identity/10-migrating-and-governing.md</fmw:used-in>
+  <fmw:source>docs/books/b02-identity/10-migrating-and-governing.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b02-identity/svg/ch10-joiner-mover-leaver-loop.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient></defs>
+<rect id="background" width="1536" height="700" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">The Joiner, Mover, Leaver Loop</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The HR record drives access, and reviews remove what reviewers deny.</text>
+</g>
+<g id="hr-record" data-name="hr-record">
+<rect x="35" y="136" width="266" height="423" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="264" height="421.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="264" height="420" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H290a10 10 0 0 1 10 10V200Z" fill="url(#hO)"/>
+<text x="168" y="175.46" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#fff" text-anchor="middle">HR record</text>
+<g id="icon-fluent-person-accounts-24-filled-1" data-fmw-icon="fluent/person_accounts_24_filled.svg" data-fmw-icon-sha256="58cdb8818aecff21c759a78a2fc35691564d11c575ba036b999aac72bd59e173" transform="translate(113.57 209.57) scale(4.53560)" fill="url(#ci-orange)"><path d="M13 14.05V14H4.25C3.01 14 2 15 2 16.25v.92q0 .88.51 1.6Q4.85 22 10 22q.53 0 1.04-.03-.04-.23-.04-.47v-5c0-1.2.86-2.22 2-2.45M10 2a5 5 0 1 1 0 10 5 5 0 0 1 0-10m4 13h-.5c-.83 0-1.5.67-1.5 1.5v5c0 .83.67 1.5 1.5 1.5h8c.83 0 1.5-.67 1.5-1.5v-5c0-.83-.67-1.5-1.5-1.5H21v-1.25c0-.97-.78-1.75-1.75-1.75h-3.5c-.97 0-1.75.78-1.75 1.75zm1.5-1.25q.02-.23.25-.25h3.5q.23.02.25.25V15h-4z"/></g>
+<circle cx="63.5" cy="335.74" r="3.74" fill="#d96a10"/>
+<text x="78.9" y="343" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Hire date</text>
+<circle cx="63.5" cy="374.46" r="3.74" fill="#d96a10"/>
+<text x="78.9" y="381.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Leave date</text>
+<circle cx="63.5" cy="413.18" r="3.74" fill="#d96a10"/>
+<text x="78.9" y="420.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Job</text>
+<circle cx="63.5" cy="451.9" r="3.74" fill="#d96a10"/>
+<text x="78.9" y="459.16" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Organization</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M303 344L318.7 344" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M316.5 333L333 344L316.5 355Z" fill="#5b6f8c"/>
+<path d="M603 344L618.7 344" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M616.5 333L633 344L616.5 355Z" fill="#5b6f8c"/>
+<path d="M903 344L918.7 344" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M916.5 333L933 344L916.5 355Z" fill="#5b6f8c"/>
+<path d="M1203 344L1218.7 344" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1216.5 333L1233 344L1216.5 355Z" fill="#5b6f8c"/>
+<path d="M1368 558L1368 630L1068 630L1068 576.9" stroke="#6a35e0" stroke-width="6" fill="none" stroke-linejoin="round" stroke-dasharray="11 8"/>
+<path d="M1055 579.5L1068 560L1081 579.5Z" fill="#6a35e0"/>
+<text x="1218" y="664" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#5a1fcf" text-anchor="middle">deny removes</text>
+</g>
+<g id="inbound-provisioning" data-name="inbound-provisioning">
+<rect x="335" y="136" width="266" height="423" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="336" y="135.5" width="264" height="421.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="336" y="134" width="264" height="420" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M336 200V144a10 10 0 0 1 10-10H590a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="468" y="174.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#fff" text-anchor="middle">Inbound provisioning</text>
+<g id="icon-fluent-person-add-48-filled-1" data-fmw-icon="fluent/person_add_48_filled.svg" data-fmw-icon-sha256="2427998c857fa7c390fc29ee550139b84f4eee5772ff5842e1683558a5c36909" transform="translate(413.57 209.57) scale(2.26780)" fill="url(#ci-blue)"><path d="M22 4a10 10 0 1 0 0 20 10 10 0 0 0 0-20M10.25 28A4.25 4.25 0 0 0 6 32.25V33c0 3.76 1.94 6.57 4.92 8.38C13.85 43.16 17.79 44 22 44q1.76 0 3.43-.2A12.95 12.95 0 0 1 24.04 28zM46 35a11 11 0 1 1-22 0 11 11 0 0 1 22 0m-10-7a1 1 0 1 0-2 0v6h-6a1 1 0 1 0 0 2h6v6a1 1 0 1 0 2 0v-6h6a1 1 0 1 0 0-2h-6z"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" text-anchor="middle"><tspan x="468" y="342" font-weight="400" fill="#1f2a44">Creates and updates</tspan><tspan x="468" y="371.92" font-weight="400" fill="#1f2a44">the account</tspan></text>
+</g>
+<g id="lifecycle-workflows" data-name="lifecycle-workflows">
+<rect x="635" y="136" width="266" height="423" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="636" y="135.5" width="264" height="421.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="636" y="134" width="264" height="420" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M636 200V144a10 10 0 0 1 10-10H890a10 10 0 0 1 10 10V200Z" fill="url(#hP)"/>
+<text x="768" y="174.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#fff" text-anchor="middle">Lifecycle Workflows</text>
+<g id="icon-fluent-arrow-sync-24-filled-1" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(713.57 209.57) scale(4.53560)" fill="url(#ci-purple)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<circle cx="663.5" cy="335.74" r="3.74" fill="#6a35e0"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="678.9" y="343" font-weight="400" fill="#1f2a44">Joiner: Temporary</tspan><tspan x="678.9" y="371.6" font-weight="400" fill="#1f2a44">Access Pass, enable</tspan></text>
+<circle cx="663.5" cy="403.06" r="3.74" fill="#6a35e0"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="678.9" y="410.32" font-weight="400" fill="#1f2a44">Mover: re-scope</tspan><tspan x="678.9" y="438.92" font-weight="400" fill="#1f2a44">access</tspan></text>
+<circle cx="663.5" cy="470.38" r="3.74" fill="#6a35e0"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="678.9" y="477.64" font-weight="400" fill="#1f2a44">Leaver: disable,</tspan><tspan x="678.9" y="506.24" font-weight="400" fill="#1f2a44">revoke, delete</tspan></text>
+</g>
+<g id="access-packages" data-name="access-packages">
+<rect x="935" y="136" width="266" height="423" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="936" y="135.5" width="264" height="421.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="936" y="134" width="264" height="420" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M936 200V144a10 10 0 0 1 10-10H1190a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="1068" y="175.46" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#fff" text-anchor="middle">Access packages</text>
+<g id="icon-fluent-box-48-filled-1" data-fmw-icon="fluent/box_48_filled.svg" data-fmw-icon-sha256="45ccd66377ea6d4fcfd4fb1c157fa835a8319cf381e31ef488904b6198acbac1" transform="translate(1013.57 209.57) scale(2.26780)" fill="url(#ci-blue)"><path d="M26.32 4.83a6.3 6.3 0 0 0-4.64 0l-5.3 2.12 18.75 7.5 7.34-2.93a4 4 0 0 0-1.14-.69zm5.44 10.97L13.02 8.3l-6.35 2.53q-.63.26-1.14.69L24 18.9zM4 14.78q0-.58.15-1.12l18.6 7.44v22.39a6 6 0 0 1-1.07-.32l-15-6A4.25 4.25 0 0 1 4 33.21zm22.32 28.39q-.52.2-1.07.32v-22.4l18.6-7.43q.15.54.15 1.12v18.44c0 1.74-1.06 3.3-2.67 3.94z"/></g>
+<circle cx="963.5" cy="335.74" r="3.74" fill="#1158dc"/>
+<text x="978.9" y="343" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Request</text>
+<circle cx="963.5" cy="374.46" r="3.74" fill="#1158dc"/>
+<text x="978.9" y="381.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Approve</text>
+<circle cx="963.5" cy="413.18" r="3.74" fill="#1158dc"/>
+<text x="978.9" y="420.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Expire</text>
+</g>
+<g id="access-reviews" data-name="access-reviews">
+<rect x="1235" y="136" width="266" height="423" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1236" y="135.5" width="264" height="421.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1236" y="134" width="264" height="420" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M1236 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hP)"/>
+<text x="1368" y="175.46" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#fff" text-anchor="middle">Access reviews</text>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(1322 218) scale(1.92)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-purple)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="1263.5" cy="335.74" r="3.74" fill="#6a35e0"/>
+<text x="1278.9" y="343" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Attest</text>
+<circle cx="1263.5" cy="374.46" r="3.74" fill="#6a35e0"/>
+<text x="1278.9" y="381.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Remove</text>
+</g>
+</svg>

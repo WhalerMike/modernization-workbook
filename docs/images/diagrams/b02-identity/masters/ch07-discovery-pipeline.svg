@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1010" viewBox="0 0 1536 1010" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Read-only discovery, step by step</title>
+<desc id="figure-desc">Eight numbered steps in two rows. Pre-flight records what the account can read. Read-only exports write the inventory. An assessment manifest records coverage, gaps and file hashes. A versioned commit stores the snapshot. Validation checks schema and hashes, with a dashed branch to a drift report against the prior snapshot. A gap analysis ranks what read-only access couldn&#x27;t see. A delegation request asks for read-only, time-bound access for one named account. When approved, a targeted elevated assessment fills only those gaps in Chapter 08.</desc>
+<metadata id="figure-record">
+  <fmw:id>b02-identity/ch07-discovery-pipeline</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b02-identity/07-read-only-discovery.md</fmw:used-in>
+  <fmw:source>docs/books/b02-identity/07-read-only-discovery.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b02-identity/svg/ch07-discovery-pipeline.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="cl-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#7436ee"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="1010" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Read-Only Discovery, Step by Step</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">From pre-flight to the targeted delegation request.</text>
+</g>
+<g id="pre-flight" data-name="pre-flight">
+<rect x="35" y="136" width="344" height="299" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="342" height="297.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="342" height="296" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(167 168) scale(1.67)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-slate)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="207" y="281.07" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="700" fill="#33475f" text-anchor="middle">Pre-flight</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" text-anchor="middle"><tspan x="207" y="314.9" font-weight="400" fill="#1f2a44">Records what this account can</tspan><tspan x="207" y="342.78" font-weight="400" fill="#1f2a44">actually read in this forest</tspan></text>
+<circle cx="68" cy="166" r="21" fill="#5b6f8c"/>
+<text x="68" y="173.56" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.15" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+</g>
+<g id="read-only-exports" data-name="read-only-exports">
+<rect x="409" y="136" width="344" height="299" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="410" y="135.5" width="342" height="297.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="410" y="134" width="342" height="296" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(541 168) scale(1.67)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#33486e" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#33486e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="581" y="281.07" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="700" fill="#33475f" text-anchor="middle">Read-only exports</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" text-anchor="middle"><tspan x="581" y="314.9" font-weight="400" fill="#1f2a44">Topology, OUs, GPOs, identities,</tspan><tspan x="581" y="342.78" font-weight="400" fill="#1f2a44">DNS and PKI inventory</tspan></text>
+<circle cx="442" cy="166" r="21" fill="#5b6f8c"/>
+<text x="442" y="173.56" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.15" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+</g>
+<g id="assessment-manifest" data-name="assessment-manifest">
+<rect x="783" y="136" width="344" height="299" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="784" y="135.5" width="342" height="297.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="784" y="134" width="342" height="296" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-doc-check-1" data-fmw-original="fmw:color:doc-check" transform="translate(915 168) scale(1.67)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-purple)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-purple)"/><path d="M15.5 18.5H27M15.5 25H24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 34L24.6 38.4L33 29" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="955" y="281.07" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="700" fill="#5a1fcf" text-anchor="middle">Assessment manifest</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" text-anchor="middle"><tspan x="955" y="314.9" font-weight="400" fill="#1f2a44">Coverage score, gap list,</tspan><tspan x="955" y="342.78" font-weight="400" fill="#1f2a44">SHA-256 hash of every file</tspan></text>
+<circle cx="816" cy="166" r="21" fill="#6a35e0"/>
+<text x="816" y="173.56" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.15" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+</g>
+<g id="versioned-commit" data-name="versioned-commit">
+<rect x="1157" y="136" width="344" height="299" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1158" y="135.5" width="342" height="297.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1158" y="134" width="342" height="296" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(1289 168) scale(1.67)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-purple)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-purple)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="1329" y="281.07" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="700" fill="#5a1fcf" text-anchor="middle">Versioned commit</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" text-anchor="middle"><tspan x="1329" y="314.9" font-weight="400" fill="#1f2a44">assessments/readonly/</tspan><tspan x="1329" y="342.78" font-weight="400" fill="#1f2a44">domain/timestamp in the</tspan><tspan x="1329" y="370.66" font-weight="400" fill="#1f2a44">program repository</tspan></text>
+<circle cx="1190" cy="166" r="21" fill="#6a35e0"/>
+<text x="1190" y="173.56" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.15" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+</g>
+<g id="validation" data-name="validation">
+<rect x="35" y="502" width="344" height="299" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="501.5" width="342" height="297.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="500" width="342" height="296" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(167 534) scale(1.67)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-purple)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="207" y="647.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="700" fill="#5a1fcf" text-anchor="middle">Validation</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" text-anchor="middle"><tspan x="207" y="680.9" font-weight="400" fill="#1f2a44">Schema check and hash check</tspan><tspan x="207" y="708.78" font-weight="400" fill="#1f2a44">against the manifest</tspan></text>
+<circle cx="68" cy="532" r="21" fill="#6a35e0"/>
+<text x="68" y="539.56" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.15" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+</g>
+<g id="gap-analysis" data-name="gap-analysis">
+<rect x="409" y="502" width="344" height="299" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="410" y="501.5" width="342" height="297.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="410" y="500" width="342" height="296" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-bars-1" data-fmw-original="fmw:color:bars" transform="translate(541 534) scale(1.67)"><rect x="3" y="29" width="11.5" height="15" rx="2" fill="url(#ci-orange)"/><rect x="18.2" y="18" width="11.5" height="26" rx="2" fill="url(#ci-orange)"/><rect x="33.4" y="5" width="11.5" height="39" rx="2" fill="url(#ci-orange)"/></g>
+<text x="581" y="647.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="700" fill="#a04a00" text-anchor="middle">Gap analysis</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" text-anchor="middle"><tspan x="581" y="680.9" font-weight="400" fill="#1f2a44">Ranked list of what read-only</tspan><tspan x="581" y="708.78" font-weight="400" fill="#1f2a44">access couldn&#x27;t see</tspan></text>
+<circle cx="442" cy="532" r="21" fill="#d96a10"/>
+<text x="442" y="539.56" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.15" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+</g>
+<g id="delegation-request" data-name="delegation-request">
+<rect x="783" y="502" width="344" height="299" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="784" y="501.5" width="342" height="297.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="784" y="500" width="342" height="296" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-admin2-1" data-fmw-original="fmw:color:admin2" transform="translate(915 534) scale(1.67)"><circle cx="20" cy="13" r="8.8" fill="url(#ci-orange)"/><path d="M5 40.8V37.44C5 28.11 12.2 25 20 25S35 28.11 35 37.44V40.8Q35 43 32.8 43H7.2Q5 43 5 40.8Z" fill="url(#ci-orange)"/><path d="M36 23C39 25.4 42 26.2 45 26.4V33.4C45 39 41.6 43 36 45.4C30.4 43 27 39 27 33.4V26.4C30 26.2 33 25.4 36 23Z" fill="#cf5200" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="955" y="647.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="700" fill="#a04a00" text-anchor="middle">Delegation request</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" text-anchor="middle"><tspan x="955" y="680.9" font-weight="400" fill="#1f2a44">Read-only, time-bound, one</tspan><tspan x="955" y="708.78" font-weight="400" fill="#1f2a44">named account</tspan></text>
+<circle cx="816" cy="532" r="21" fill="#d96a10"/>
+<text x="816" y="539.56" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.15" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+</g>
+<g id="targeted-elevated-assessment" data-name="targeted-elevated-assessment">
+<rect x="1157" y="502" width="344" height="299" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1158" y="501.5" width="342" height="297.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1158" y="500" width="342" height="296" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-ribbon-1" data-fmw-original="fmw:color:ribbon" transform="translate(1289 534) scale(1.67)"><path d="M14 25L9 45L17.5 41L24 46L30.5 41L39 45L34 25Z" fill="#08734b"/><circle cx="24" cy="17.5" r="15" fill="url(#ci-green)"/><path d="M24 8.5L26.8 14.2L33 15.1L28.5 19.5L29.6 25.7L24 22.8L18.4 25.7L19.5 19.5L15 15.1L21.2 14.2Z" fill="#fff"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" text-anchor="middle"><tspan x="1329" y="647.08" font-weight="700" fill="#076540">Targeted elevated</tspan><tspan x="1329" y="676.97" font-weight="700" fill="#076540">assessment</tspan></text>
+<text x="1329" y="710.79" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44" text-anchor="middle">Fills only the gaps (Chapter 08)</text>
+<circle cx="1190" cy="532" r="21" fill="#0a7a4b"/>
+<text x="1190" y="539.56" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.15" font-weight="700" fill="#fff" text-anchor="middle">8</text>
+</g>
+<g id="drift-report" data-name="drift-report">
+<rect x="35" y="866" width="344" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="865.5" width="342" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="864" width="342" height="118" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-swap-28-filled-1" data-fmw-icon="fluent/arrow_swap_28_filled.svg" data-fmw-icon-sha256="5b0a9eb882d79c2606a832dcd956b465aa69566a95001472a4f77282664d3820" transform="translate(46.69 888.69) scale(2.45091)" fill="url(#ci-purple)"><path d="M16.3 3.7a1 1 0 0 1 1.4-1.4l5 5a1 1 0 0 1 0 1.4l-5 5a1 1 0 0 1-1.4-1.4L19.58 9H6a1 1 0 0 1 0-2h13.59zm-4.6 12a1 1 0 0 0-1.4-1.4l-5 5a1 1 0 0 0 0 1.4l5 5a1 1 0 0 0 1.4-1.4L8.42 21H22a1 1 0 1 0 0-2H8.41z"/></g>
+<text x="126" y="900.25" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#5a1fcf">Drift report</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48"><tspan x="126" y="929.89" font-weight="400" fill="#1f2a44">Compared with the prior</tspan><tspan x="126" y="956.02" font-weight="400" fill="#1f2a44">snapshot</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M381 282L394 282" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M392.0 272L407 282L392.0 292Z" fill="#5b6f8c"/>
+<path d="M755 282L768 282" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M766.0 272L781 282L766.0 292Z" fill="#5b6f8c"/>
+<path d="M1129 282L1142 282" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1140.0 272L1155 282L1140.0 292Z" fill="#5b6f8c"/>
+<path d="M381 648L394 648" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M392.0 638L407 648L392.0 658Z" fill="#5b6f8c"/>
+<path d="M755 648L768 648" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M766.0 638L781 648L766.0 658Z" fill="#5b6f8c"/>
+<path d="M1129 648L1142 648" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1140.0 638L1155 648L1140.0 658Z" fill="#5b6f8c"/>
+<path d="M1329 434L1329 466L207 466L207 481.7" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M196 479.5L207 496L218 479.5Z" fill="#5b6f8c"/>
+<path d="M207 800L207 845.7" stroke="#6a35e0" stroke-width="5" fill="none" stroke-linejoin="round" stroke-dasharray="10 7"/>
+<path d="M196 843.5L207 860L218 843.5Z" fill="#6a35e0"/>
+</g>
+<g id="approved" data-name="approved">
+<rect x="1000" y="812" width="342" height="46" rx="22" fill="#fff" stroke="#22a86d" stroke-width="1.8"/>
+<text x="1171" y="842" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="700" fill="#076540" text-anchor="middle">Step 8 starts once approved</text>
+</g>
+</svg>

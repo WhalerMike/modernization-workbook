@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1024" height="1420" viewBox="0 0 1024 1420" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Choosing sync and sign-in</title>
+<desc id="figure-desc">A top-to-bottom decision flow. A gray box, forest assessment (object counts per domain, group sizes, sync rules, trusts), leads to an orange decision: any Connect-only requirement, listing over 150,000 objects in a domain, groups over 50,000 members, advanced sync rules or cross-forest references, and Microsoft Entra Domain Services. A green no branch leads to Microsoft Entra Cloud Sync, labeled default, with multiple active agents and group provisioning to AD. A yes branch leads to Microsoft Entra Connect Sync with a staging server. Both lead to a green box, password hash sync on, required for leaked-credential detection and outage survival. That leads to an orange decision: must on-premises account state be enforced at sign-in. A green no branch leads to password hash sync as the sign-in method, labeled recommended. An orange yes branch leads to pass-through auth with three or more agents, labeled transitional. A separate red box, AD FS federation, labeled legacy, has a dashed red arrow pointing to password hash sync as the sign-in method, with the note move users with staged rollout, then convert domains.</desc>
+<metadata id="figure-record">
+  <fmw:id>b02-identity/ch09-sync-auth-decision</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b02-identity/09-building-the-entra-target.md</fmw:used-in>
+  <fmw:source>docs/books/b02-identity/09-building-the-entra-target.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b02-identity/svg/ch09-sync-auth-decision.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1024" height="1420" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="512" y="58" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="48.3" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Choosing Sync and Sign-In</text>
+<text x="512" y="98" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Cloud Sync unless a Connect-only requirement applies.</text>
+</g>
+<g id="forest-assessment" data-name="forest-assessment">
+<rect x="211" y="130" width="602" height="119" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="212" y="129.5" width="600" height="117.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="212" y="128" width="600" height="116" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(232 150) scale(1.5)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#33486e" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#33486e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="324" y="162.53" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">Forest assessment</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53"><tspan x="324" y="195.28" font-weight="400" fill="#1f2a44">Object counts per domain, group sizes, sync</tspan><tspan x="324" y="222.75" font-weight="400" fill="#1f2a44">rules, trusts</tspan></text>
+</g>
+<g id="any-connect-only-requirement" data-name="any-connect-only-requirement">
+<rect x="131" y="296" width="762" height="229" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="132" y="295.5" width="760" height="227.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="132" y="294" width="760" height="226" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="3"/>
+<g id="icon-fluent-question-circle-48-filled-1" data-fmw-icon="fluent/question_circle_48_filled.svg" data-fmw-icon-sha256="9c618d0b6fa59c45781639146d1cb1ac03cc94fe1765c6768c63b7ffd3d646ca" transform="translate(152.67 302.67) scale(1.97200)" fill="url(#ci-orange)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m.25 28a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3m0-19A6.37 6.37 0 0 0 18 19.25a1.25 1.25 0 0 0 2.47.25l.02-.12.02-.32a3.9 3.9 0 0 1 3.74-3.56A3.87 3.87 0 0 1 28 19.25c0 1.19-.42 2.04-1.62 3.4l-.2.23-1.03 1.1c-1.64 1.77-2.32 2.99-2.31 4.78a1.25 1.25 0 0 0 2.44.35l.03-.12.02-.12v-.13l.01-.16c.04-.8.4-1.49 1.28-2.5l.19-.22 1.01-1.08c1.91-2.06 2.68-3.41 2.68-5.53A6.36 6.36 0 0 0 24.25 13"/></g>
+<text x="256" y="344" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#a04a00">Any Connect-only requirement?</text>
+<circle cx="263.5" cy="380.74" r="3.74" fill="#d96a10"/>
+<text x="278.9" y="388" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Over 150,000 objects in a domain</text>
+<circle cx="263.5" cy="412.42" r="3.74" fill="#d96a10"/>
+<text x="278.9" y="419.68" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Groups over 50,000 members</text>
+<circle cx="263.5" cy="444.1" r="3.74" fill="#d96a10"/>
+<text x="278.9" y="451.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Advanced sync rules or cross-forest references</text>
+<circle cx="263.5" cy="475.78" r="3.74" fill="#d96a10"/>
+<text x="278.9" y="483.04" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Microsoft Entra Domain Services</text>
+</g>
+<g id="microsoft-entra-cloud-sync" data-name="microsoft-entra-cloud-sync">
+<rect x="39" y="596" width="454" height="171" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="40" y="595.5" width="452" height="169.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="40" y="594" width="452" height="168" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-entra-connect-1" data-icon-id="microsoft:azure:entra-connect" data-icon-sha256="a0c2b96d2e960942e8d6a4e1fac4f535fc9ee0ac9ade024e23a2467dff16de62" transform="translate(60 620) scale(4)">
+<defs><linearGradient id="icon-entra-connect-1-uuid-715a95c6-dbaa-4220-8878-769f414e4d1c" x1="7.669" y1="779.631" x2="14.031" y2="787.067" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#225086" /><stop offset="1" stop-color="#0055c5" /></linearGradient><linearGradient id="icon-entra-connect-1-uuid-8bed8a34-40e3-45ff-96f5-3f4e39a2709b" x1="6.341" y1="778.631" x2="6.341" y2="794.82" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6df" /><stop offset="1" stop-color="#0294e4" /></linearGradient><linearGradient id="icon-entra-connect-1-uuid-7670c307-67cb-4bb8-aa08-22886e397611" x1="8.968" y1="776.431" x2="8.968" y2="795.251" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#44dbf9" /><stop offset="1" stop-color="#cbf8ff" /></linearGradient><linearGradient id="icon-entra-connect-1-uuid-5ebc116c-2b44-4077-8e82-3744bdc1ef1c" x1="13.451" y1="775.2" x2="13.451" y2="791.203" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#041642" /><stop offset="1" stop-color="#041642" stop-opacity=".25" /></linearGradient><linearGradient id="icon-entra-connect-1-uuid-ea0a50d3-a0ed-4236-88d2-db9ecc2f6a18" x1="-550.516" y1="1008.032" x2="-550.516" y2="1017.064" gradientTransform="translate(564 1025.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset=".001" stop-color="#773adc" /><stop offset=".342" stop-color="#8b55e6" /><stop offset=".756" stop-color="#9f70f0" /><stop offset="1" stop-color="#a67af4" /></linearGradient></defs><g><path d="m17.583,9.451L10.11,1.022c-.597-.674-1.688-.674-2.286,0L.352,9.451c-.577.652-.426,1.635.322,2.103l7.472,4.671c.498.312,1.144.312,1.642,0l7.472-4.671c.748-.467.899-1.452.322-2.103h0Z" fill="url(#icon-entra-connect-1-uuid-715a95c6-dbaa-4220-8878-769f414e4d1c)" stroke-width="0" /><path d="m10.111,1.022c-.597-.674-1.688-.674-2.286,0L.353,9.451c-.577.652-.426,1.635.322,2.103,0,0,2.766,1.729,3.115,1.947.387.241,1.029.509,1.709.509.619,0,1.193-.179,1.67-.485,0,0,0,0,.002,0l1.798-1.124-4.348-2.718,4.458-5.029c.548-.625,1.372-1.022,2.294-1.022.47,0,.914.107,1.309.291l-2.57-2.899v-.002Z" fill="url(#icon-entra-connect-1-uuid-8bed8a34-40e3-45ff-96f5-3f4e39a2709b)" stroke-width="0" /><polygon points="4.619 9.683 4.671 9.714 8.968 12.401 8.968 12.401 13.316 9.683 13.317 9.683 13.316 9.683 8.968 4.776 4.619 9.683" fill="url(#icon-entra-connect-1-uuid-7670c307-67cb-4bb8-aa08-22886e397611)" stroke-width="0" /><path d="m8.968,16.459c.286,0,.572-.078.821-.233l7.472-4.671c.748-.467.899-1.452.322-2.103L10.111,1.022c-.299-.337-.72-.505-1.143-.505v15.943Z" fill="url(#icon-entra-connect-1-uuid-5ebc116c-2b44-4077-8e82-3744bdc1ef1c)" fill-opacity=".5" isolation="isolate" opacity=".5" stroke-width="0" /></g><circle cx="13.484" cy="12.968" r="4.516" fill="url(#icon-entra-connect-1-uuid-ea0a50d3-a0ed-4236-88d2-db9ecc2f6a18)" stroke-width="0" /><path d="m15.257,12.36h-.689c-.224.004-.404.188-.4.413.003.219.181.397.4.4h1.49c.224,0,.406-.182.406-.407v-1.761c.004-.224-.176-.409-.4-.413s-.409.176-.413.4c0,.004,0,.009,0,.013v.406c-.511-.683-1.315-1.084-2.168-1.084-.8-.008-1.562.345-2.074.96-.141.175-.114.431.06.572.171.139.422.115.565-.052.358-.429.89-.674,1.449-.666.787,0,1.492.485,1.773,1.219Z" fill="#fff" stroke-width="0" /><path d="m11.317,15.07v-.406c.901,1.199,2.604,1.44,3.803.539.16-.12.306-.258.436-.41.145-.171.125-.428-.046-.573-.171-.145-.428-.125-.573.046h0c-.681.8-1.882.896-2.682.215-.204-.174-.369-.388-.484-.63h.63c.224.004.409-.176.413-.4s-.176-.409-.4-.413c-.004,0-.009,0-.013,0h-1.491c-.224,0-.406.182-.406.406h0v1.626c-.004.224.176.409.4.413s.409-.176.413-.4c0-.004,0-.009,0-.013h0Z" fill="#fff" stroke-width="0" />
+</g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="146" y="640" font-weight="700" fill="#076540">Microsoft Entra</tspan><tspan x="146" y="670" font-weight="700" fill="#076540">Cloud Sync</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53"><tspan x="62" y="712" font-weight="400" fill="#1f2a44">Multiple active agents; group provisioning</tspan><tspan x="62" y="738.24" font-weight="400" fill="#1f2a44">to AD</tspan></text>
+<rect x="392.64" y="606" width="87.36" height="31.35" rx="15.67" fill="#fff" stroke="#22a86d" stroke-width="1.6"/>
+<text x="436.32" y="627.45" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.32" font-weight="700" fill="#076540" text-anchor="middle">Default</text>
+</g>
+<g id="microsoft-entra-connect-sync" data-name="microsoft-entra-connect-sync">
+<rect x="531" y="596" width="454" height="171" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="532" y="595.5" width="452" height="169.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="532" y="594" width="452" height="168" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-entra-connect-2" data-icon-id="microsoft:azure:entra-connect" data-icon-sha256="a0c2b96d2e960942e8d6a4e1fac4f535fc9ee0ac9ade024e23a2467dff16de62" transform="translate(552 620) scale(4)">
+<defs><linearGradient id="icon-entra-connect-2-uuid-715a95c6-dbaa-4220-8878-769f414e4d1c" x1="7.669" y1="779.631" x2="14.031" y2="787.067" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#225086" /><stop offset="1" stop-color="#0055c5" /></linearGradient><linearGradient id="icon-entra-connect-2-uuid-8bed8a34-40e3-45ff-96f5-3f4e39a2709b" x1="6.341" y1="778.631" x2="6.341" y2="794.82" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6df" /><stop offset="1" stop-color="#0294e4" /></linearGradient><linearGradient id="icon-entra-connect-2-uuid-7670c307-67cb-4bb8-aa08-22886e397611" x1="8.968" y1="776.431" x2="8.968" y2="795.251" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#44dbf9" /><stop offset="1" stop-color="#cbf8ff" /></linearGradient><linearGradient id="icon-entra-connect-2-uuid-5ebc116c-2b44-4077-8e82-3744bdc1ef1c" x1="13.451" y1="775.2" x2="13.451" y2="791.203" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#041642" /><stop offset="1" stop-color="#041642" stop-opacity=".25" /></linearGradient><linearGradient id="icon-entra-connect-2-uuid-ea0a50d3-a0ed-4236-88d2-db9ecc2f6a18" x1="-550.516" y1="1008.032" x2="-550.516" y2="1017.064" gradientTransform="translate(564 1025.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset=".001" stop-color="#773adc" /><stop offset=".342" stop-color="#8b55e6" /><stop offset=".756" stop-color="#9f70f0" /><stop offset="1" stop-color="#a67af4" /></linearGradient></defs><g><path d="m17.583,9.451L10.11,1.022c-.597-.674-1.688-.674-2.286,0L.352,9.451c-.577.652-.426,1.635.322,2.103l7.472,4.671c.498.312,1.144.312,1.642,0l7.472-4.671c.748-.467.899-1.452.322-2.103h0Z" fill="url(#icon-entra-connect-2-uuid-715a95c6-dbaa-4220-8878-769f414e4d1c)" stroke-width="0" /><path d="m10.111,1.022c-.597-.674-1.688-.674-2.286,0L.353,9.451c-.577.652-.426,1.635.322,2.103,0,0,2.766,1.729,3.115,1.947.387.241,1.029.509,1.709.509.619,0,1.193-.179,1.67-.485,0,0,0,0,.002,0l1.798-1.124-4.348-2.718,4.458-5.029c.548-.625,1.372-1.022,2.294-1.022.47,0,.914.107,1.309.291l-2.57-2.899v-.002Z" fill="url(#icon-entra-connect-2-uuid-8bed8a34-40e3-45ff-96f5-3f4e39a2709b)" stroke-width="0" /><polygon points="4.619 9.683 4.671 9.714 8.968 12.401 8.968 12.401 13.316 9.683 13.317 9.683 13.316 9.683 8.968 4.776 4.619 9.683" fill="url(#icon-entra-connect-2-uuid-7670c307-67cb-4bb8-aa08-22886e397611)" stroke-width="0" /><path d="m8.968,16.459c.286,0,.572-.078.821-.233l7.472-4.671c.748-.467.899-1.452.322-2.103L10.111,1.022c-.299-.337-.72-.505-1.143-.505v15.943Z" fill="url(#icon-entra-connect-2-uuid-5ebc116c-2b44-4077-8e82-3744bdc1ef1c)" fill-opacity=".5" isolation="isolate" opacity=".5" stroke-width="0" /></g><circle cx="13.484" cy="12.968" r="4.516" fill="url(#icon-entra-connect-2-uuid-ea0a50d3-a0ed-4236-88d2-db9ecc2f6a18)" stroke-width="0" /><path d="m15.257,12.36h-.689c-.224.004-.404.188-.4.413.003.219.181.397.4.4h1.49c.224,0,.406-.182.406-.407v-1.761c.004-.224-.176-.409-.4-.413s-.409.176-.413.4c0,.004,0,.009,0,.013v.406c-.511-.683-1.315-1.084-2.168-1.084-.8-.008-1.562.345-2.074.96-.141.175-.114.431.06.572.171.139.422.115.565-.052.358-.429.89-.674,1.449-.666.787,0,1.492.485,1.773,1.219Z" fill="#fff" stroke-width="0" /><path d="m11.317,15.07v-.406c.901,1.199,2.604,1.44,3.803.539.16-.12.306-.258.436-.41.145-.171.125-.428-.046-.573-.171-.145-.428-.125-.573.046h0c-.681.8-1.882.896-2.682.215-.204-.174-.369-.388-.484-.63h.63c.224.004.409-.176.413-.4s-.176-.409-.4-.413c-.004,0-.009,0-.013,0h-1.491c-.224,0-.406.182-.406.406h0v1.626c-.004.224.176.409.4.413s.409-.176.413-.4c0-.004,0-.009,0-.013h0Z" fill="#fff" stroke-width="0" />
+</g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="638" y="640" font-weight="700" fill="#0b3fb8">Microsoft Entra</tspan><tspan x="638" y="670" font-weight="700" fill="#0b3fb8">Connect Sync</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53"><tspan x="554" y="712" font-weight="400" fill="#1f2a44">Staging server for standby and upgrade</tspan><tspan x="554" y="738.24" font-weight="400" fill="#1f2a44">tests</tspan></text>
+</g>
+<g id="password-hash-sync-on" data-name="password-hash-sync-on">
+<rect x="211" y="828" width="602" height="125" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="212" y="827.5" width="600" height="123.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="212" y="826" width="600" height="122" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(225.40 844.40) scale(2.66220)" fill="url(#ci-green)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="324" y="863.65" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.83" font-weight="700" fill="#076540">Password hash sync on</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53"><tspan x="324" y="897.01" font-weight="400" fill="#1f2a44">Required for leaked-credential detection and</tspan><tspan x="324" y="924.48" font-weight="400" fill="#1f2a44">outage survival</tspan></text>
+</g>
+<g id="must-on-premises-account-state-be-enforced-at-sign-in" data-name="must-on-premises-account-state-be-enforced-at-sign-in">
+<rect x="131" y="1002" width="762" height="125" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="132" y="1001.5" width="760" height="123.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="132" y="1000" width="760" height="122" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="3"/>
+<g id="icon-fluent-question-circle-48-filled-2" data-fmw-icon="fluent/question_circle_48_filled.svg" data-fmw-icon-sha256="9c618d0b6fa59c45781639146d1cb1ac03cc94fe1765c6768c63b7ffd3d646ca" transform="translate(152.67 1013.67) scale(1.97200)" fill="url(#ci-orange)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m.25 28a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3m0-19A6.37 6.37 0 0 0 18 19.25a1.25 1.25 0 0 0 2.47.25l.02-.12.02-.32a3.9 3.9 0 0 1 3.74-3.56A3.87 3.87 0 0 1 28 19.25c0 1.19-.42 2.04-1.62 3.4l-.2.23-1.03 1.1c-1.64 1.77-2.32 2.99-2.31 4.78a1.25 1.25 0 0 0 2.44.35l.03-.12.02-.12v-.13l.01-.16c.04-.8.4-1.49 1.28-2.5l.19-.22 1.01-1.08c1.91-2.06 2.68-3.41 2.68-5.53A6.36 6.36 0 0 0 24.25 13"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4"><tspan x="256" y="1052" font-weight="700" fill="#a04a00">Must on-premises account state</tspan><tspan x="256" y="1087" font-weight="700" fill="#a04a00">be enforced at sign-in?</tspan></text>
+</g>
+<g id="pass-through-authentication" data-name="pass-through-authentication">
+<rect x="39" y="1202" width="302" height="193" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="40" y="1201.5" width="300" height="191.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="40" y="1200" width="300" height="190" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<rect x="60" y="1216" width="128.36" height="32.3" rx="16.15" fill="#fff" stroke="#e08a35" stroke-width="1.6"/>
+<text x="124.18" y="1238.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.85" font-weight="700" fill="#a04a00" text-anchor="middle">Transitional</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="62" y="1290" font-weight="700" fill="#a04a00">Pass-through</tspan><tspan x="62" y="1320.5" font-weight="700" fill="#a04a00">authentication</tspan></text>
+<text x="62" y="1362" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Three or more agents</text>
+</g>
+<g id="password-hash-sync-sign-in" data-name="password-hash-sync-sign-in">
+<rect x="361" y="1202" width="302" height="193" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="362" y="1201.5" width="300" height="191.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="362" y="1200" width="300" height="190" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="3.4"/>
+<rect x="382" y="1216" width="152.69" height="32.3" rx="16.15" fill="#fff" stroke="#22a86d" stroke-width="1.6"/>
+<text x="458.35" y="1238.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.85" font-weight="700" fill="#076540" text-anchor="middle">Recommended</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="384" y="1290" font-weight="700" fill="#076540">Password hash sync</tspan><tspan x="384" y="1320.5" font-weight="700" fill="#076540">as the sign-in method</tspan></text>
+</g>
+<g id="ad-fs-federation" data-name="ad-fs-federation">
+<rect x="723" y="1202" width="262" height="193" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="724" y="1201.5" width="260" height="191.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="724" y="1200" width="260" height="190" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<rect x="744" y="1216" width="83.94" height="32.3" rx="16.15" fill="#fff" stroke="#e46a6a" stroke-width="1.6"/>
+<text x="785.97" y="1238.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.85" font-weight="700" fill="#b01616" text-anchor="middle">Legacy</text>
+<text x="746" y="1284" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#b01616">AD FS federation</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48"><tspan x="746" y="1318" font-weight="400" fill="#1f2a44">Move users with staged</tspan><tspan x="746" y="1342.96" font-weight="400" fill="#1f2a44">rollout, then convert</tspan><tspan x="746" y="1367.92" font-weight="400" fill="#1f2a44">domains</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M512 248L512 274.4" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M500 272.0L512 290L524 272.0Z" fill="#5b6f8c"/>
+<path d="M300 524L300 574.4" stroke="#0a7a4b" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M288 572.0L300 590L312 572.0Z" fill="#0a7a4b"/>
+<rect x="309" y="542.54" width="47.36" height="33.35" rx="5" fill="#fff"/>
+<text x="318" y="566" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#076540">no</text>
+<path d="M724 524L724 574.4" stroke="#1158dc" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M712 572.0L724 590L736 572.0Z" fill="#1158dc"/>
+<rect x="733" y="542.54" width="56.1" height="33.35" rx="5" fill="#fff"/>
+<text x="742" y="566" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#0b3fb8">yes</text>
+<path d="M300 766L300 796L420 796L420 807.7" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M409 805.5L420 822L431 805.5Z" fill="#5b6f8c"/>
+<path d="M724 766L724 796L604 796L604 807.7" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M593 805.5L604 822L615 805.5Z" fill="#5b6f8c"/>
+<path d="M512 952L512 980.4" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M500 978.0L512 996L524 978.0Z" fill="#5b6f8c"/>
+<path d="M190 1126L190 1180.4" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M178 1178.0L190 1196L202 1178.0Z" fill="#d96a10"/>
+<rect x="199" y="1146.54" width="56.1" height="33.35" rx="5" fill="#fff"/>
+<text x="208" y="1170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#a04a00">yes</text>
+<path d="M512 1126L512 1180.4" stroke="#0a7a4b" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M500 1178.0L512 1196L524 1178.0Z" fill="#0a7a4b"/>
+<rect x="521" y="1146.54" width="47.36" height="33.35" rx="5" fill="#fff"/>
+<text x="530" y="1170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#076540">no</text>
+<path d="M720 1316L682.3 1316" stroke="#c81e1e" stroke-width="6" fill="none" stroke-linejoin="round" stroke-dasharray="10 7"/>
+<path d="M684.5 1305L668 1316L684.5 1327Z" fill="#c81e1e"/>
+</g>
+</svg>
