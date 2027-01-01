@@ -41,13 +41,13 @@
 <circle cx="375.12" cy="463.44" r="3.49" fill="#d96a10"/>
 <text x="389.48" y="470.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Narrower scope available?</text>
 </g>
-<g id="application-permission-or-all-scope-1076" data-name="application-permission-or-all-scope-1076">
+<g id="application-permission-or-critical-scope-1076" data-name="application-permission-or-critical-scope-1076">
 <rect x="1075" y="302" width="426" height="213" rx="12" fill="#0b2a5b" opacity=".05"/>
 <rect x="1076" y="301.5" width="424" height="211.5" rx="11" fill="#0b2a5b" opacity=".08"/>
 <rect x="1076" y="300" width="424" height="210" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
 <g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(1090.32 316.32) scale(1.52830)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
 <text x="1176" y="334" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">Escalation</text>
-<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="1176" y="364" font-weight="700" fill="#b01616">Application permission or</tspan><tspan x="1176" y="391.14" font-weight="700" fill="#b01616">*.All scope</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="1176" y="364" font-weight="700" fill="#b01616">Application permission or</tspan><tspan x="1176" y="391.14" font-weight="700" fill="#b01616">critical scope</tspan></text>
 <circle cx="1183" cy="417.54" r="3.4" fill="#c81e1e"/>
 <text x="1197" y="424.14" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">Treated as R1</text>
 <circle cx="1183" cy="449.14" r="3.4" fill="#c81e1e"/>
