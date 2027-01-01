@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. DNS Identity, Certificates and DNSSEC: A good certificate can still fail. The first step is a name. Part 1, Trust starts here: Four links. The name; The certificate; The rule; The token. Part 2, How it breaks: It looks like something else. No one can find the CRL; You deleted it, not its name (Someone else can take it). Part 3, DNSSEC: A signature on the answer. It proves the answer is real; It does not hide the question. What we recommend: Always sign public names; Always check, on your resolver; Inside names: only if you must. Certificate error? Check DNS first.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch06-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/06-dns-identity-and-dnssec.md</fmw:used-in>

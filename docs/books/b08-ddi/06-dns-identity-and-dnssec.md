@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 How DNS identity, the authoritative mapping of names to endpoints, owners and lifecycle, underpins certificate issuance and validation, FQDN-based policy and token-based access. How the move from Kerberos to Microsoft Entra ID tokens changes the DNS surface, how certificate split-brain presents as a PKI failure, and how wildcards, SANs and name constraints scope trust geographically. Then DNSSEC: what it protects, what federal policy and NIST SP 800-81r3 require of it, why validation belongs on a resolver the agency controls, and how Windows Server, Azure DNS and Amazon Route 53 support signing and validation, including the sequence for moving signed zones.
 :::
 
+![The chapter on one page.](../../images/diagrams/b08-ddi/art/ch06-opening.png){#fig-ch06-opening fig-alt="Chapter overview. DNS Identity, Certificates and DNSSEC: A good certificate can still fail. The first step is a name. Part 1, Trust starts here: Four links. The name; The certificate; The rule; The token. Part 2, How it breaks: It looks like something else. No one can find the CRL; You deleted it, not its name (Someone else can take it). Part 3, DNSSEC: A signature on the answer. It proves the answer is real; It does not hide the question. What we recommend: Always sign public names; Always check, on your resolver; Inside names: only if you must. Certificate error? Check DNS first."}
+
 ## DNS identity as the foundation for certificates, policy and tokens
 
 DNS identity, meaning the authoritative mapping of names to addresses, owners and lifecycle, is a prerequisite for certificate-based security, application-aware networking and token-based controls. Each of them names its subject by FQDN and trusts DNS to take the caller to that subject.

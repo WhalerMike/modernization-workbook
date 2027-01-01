@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. The Migration Sequence: Many small moves. You can go back after each one. Part 1, Look: Phase 1. Every zone and record. Part 2, Run both: Phase 2. New beside the old; Each one asks the other. Part 3, Move: Phases 3 and 4. One zone at a time; Devices in waves; Connect the clouds. Part 4, Finish: Phases 5 and 6. Turn off the old (After five gates); Keep running it. Each move has the same steps: Shorten the timer (TTL); Copy; Check from everywhere; Switch; Watch. If a check fails, go back. The old server was never changed.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch10-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/10-migration-sequence.md</fmw:used-in>

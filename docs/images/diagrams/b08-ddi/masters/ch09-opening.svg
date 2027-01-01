@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Who Owns DNS, DHCP and IPAM: It used to be whoever ran the domain controllers. Now pick someone. Part 1, They set the limits: And say yes. CIO (Which platform); CISO and ISSO (Encryption and logs); Authorizing official (Exceptions). Part 2, They decide and do: Every day. The DNS team (Zones, rules, addresses). Part 3, They help: They follow the rules. Network team (The routers); Cloud teams; AD team (Until AD is gone); Security operations (They watch). Three kinds of change: Everyday (Approved ahead of time); Automatic (The rule is approved); Big (The change board decides). One decider for each decision, or each cloud will decide for you.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch09-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/09-who-owns-dns.md</fmw:used-in>

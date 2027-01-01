@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. The Active Directory DNS Departure: AD has been running your DNS for years. Entra ID will not take over. Part 1, What AD does now: Without telling you. Helps PCs find a server; Lets PCs add their own name; Sends some questions on. Part 2, What Entra ID brings: None of it. No DNS server; Intune writes no record; Azure Arc writes no record. Part 3, So rebuild it: Before the last server goes. List everything; Make the zones again; Find a new way to add names; Keep AD&#x27;s own records to the end. If a record is missing: No sign-in, no domain join; Windows may use older, weaker sign-in (NTLM). Nobody moves these records for you. Chapter 10 has the steps.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch04-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/04-active-directory-dns-departure.md</fmw:used-in>

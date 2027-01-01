@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Federal Requirements: No rule names a product. Together, they describe one job. Part 1, What the papers say: Four of the six sources. Encrypt it (M-22-09); Use Protective DNS (CISA); Keep the logs (M-26-14); Sign .gov names (M-08-23). Part 2, So your resolver must: Five duties. Log; Encrypt; Filter; Sign and check; Block the ways around it. Part 3, Who says yes? Two steps. FedRAMP (Checks the service once); Your authorizing official (Decides about your use). The how-to guide: NIST SP 800-81, Revision 3 (It is a guide, not an order); CISA&#x27;s six phases (Do them in order). You do not need a new rule to start. You need one resolver you control.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch03-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/03-federal-requirements.md</fmw:used-in>
