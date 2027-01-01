@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="534" viewBox="0 0 1536 534" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Revoking a grant has two gaps</title>
+<desc id="figure-desc">When a delegated grant is deleted, new tokens are refused right away. Two gaps remain. Gap one: old tokens still work until each reaches the end of its lifetime. Gap two: users can consent again, unless the app stops asking for the permission or user consent is blocked.</desc>
+<metadata id="figure-record">
+  <fmw:id>b04-access/ch05-revoke-gaps</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b04-access/05-applications-and-workload-identities.md</fmw:used-in>
+  <fmw:source>docs/books/b04-access/05-applications-and-workload-identities.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient></defs>
+<rect id="background" width="1536" height="534" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Revoking a Grant Has Two Gaps</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Deleting the grant is the first step, not the last.</text>
+</g>
+<g id="right-away" data-name="right-away">
+<rect x="35" y="136" width="452.67" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="450.67" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="450.67" height="370" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H476.67a10 10 0 0 1 10 10V200Z" fill="url(#hG)"/>
+<text x="261.33" y="177.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">Right away</text>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(195.07 207.74) scale(2.76080)" fill="url(#ci-green)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="261.33" y="362" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#076540" text-anchor="middle">New tokens refused</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" text-anchor="middle"><tspan x="261.33" y="400.72" font-weight="400" fill="#1f2a44">The app cannot get another token</tspan><tspan x="261.33" y="433.36" font-weight="400" fill="#1f2a44">with that grant</tspan></text>
+</g>
+<g id="gap-1" data-name="gap-1">
+<rect x="541.67" y="136" width="452.67" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="542.67" y="135.5" width="450.67" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="542.67" y="134" width="450.67" height="370" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M542.67 200V144a10 10 0 0 1 10-10H983.33a10 10 0 0 1 10 10V200Z" fill="url(#hO)"/>
+<text x="768" y="177.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">Gap 1</text>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(701.74 207.74) scale(2.76080)" fill="url(#ci-orange)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="768" y="362" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#a04a00" text-anchor="middle">Old tokens still work</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" text-anchor="middle"><tspan x="768" y="400.72" font-weight="400" fill="#1f2a44">Until each one reaches the end of its</tspan><tspan x="768" y="433.36" font-weight="400" fill="#1f2a44">lifetime</tspan></text>
+</g>
+<g id="gap-2" data-name="gap-2">
+<rect x="1048.33" y="136" width="452.67" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1049.33" y="135.5" width="450.67" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1049.33" y="134" width="450.67" height="370" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M1049.33 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hO)"/>
+<text x="1274.67" y="177.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">Gap 2</text>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(1218.67 218) scale(2.33)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-orange)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-orange)"/></g>
+<text x="1274.67" y="362" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#a04a00" text-anchor="middle">Users can consent again</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" text-anchor="middle"><tspan x="1274.67" y="400.72" font-weight="400" fill="#1f2a44">Unless the app stops asking, or user</tspan><tspan x="1274.67" y="433.36" font-weight="400" fill="#1f2a44">consent is blocked</tspan></text>
+</g>
+</svg>
