@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="838" viewBox="0 0 1536 838" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">This book&#x27;s certificates</title>
+<desc id="figure-desc">SQL Server TLS engine certificate go to CyberArk Certificate Manager (renews and installs); Domain controller certificates for smart card sign-in go to AD CS autoenrollment (renews; the platform only watches); PIV certificates for the interim posture go to PIV card system (renews piv credentials); Certificates behind type-C logins and endpoints go to Platform-managed, or not X.509 (no clm lifecycle); SQL Server 2022 app-registration certificate in Key Vault go to the app&#x27;s owner or Key Vault (outside book 07&#x27;s classes).</desc>
+<metadata id="figure-record">
+  <fmw:id>b06-data-platform/certs-clm</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b06-data-platform/22-where-sql-server-touches-adcs.md</fmw:used-in>
+  <fmw:source>docs/books/b06-data-platform/22-where-sql-server-touches-adcs.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b06-data-platform/svg/certs-clm.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="838" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">This Book&#x27;s Certificates</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The engine that renews each one.</text>
+</g>
+<g id="renewed-by-the-platform" data-name="renewed-by-the-platform">
+<rect x="35" y="136" width="882" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="880" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="880" height="118" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(55.04 148.04) scale(3.74680)" fill="url(#ci-orange)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="164" y="188" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Renewed by the platform</text>
+<circle cx="171.5" cy="216.74" r="3.74" fill="#d96a10"/>
+<text x="186.9" y="224" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">SQL Server TLS engine certificate</text>
+</g>
+<g id="renewed-by" data-name="renewed-by">
+<rect x="1019" y="136" width="482" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1020" y="135.5" width="480" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1020" y="134" width="480" height="118" rx="11" fill="#fff" stroke="#e08a35" stroke-width="2.2"/>
+<text x="1044" y="182" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="600" fill="#d96a10">Renews and installs</text>
+<text x="1044" y="218" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">CyberArk Certificate Manager</text>
+<path d="M922 193L997.1 193" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M994.5 180.0L1014 193.0L994.5 206.0Z" fill="#d96a10"/>
+<rect x="1019" y="274" width="482" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1020" y="273.5" width="480" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1020" y="272" width="480" height="118" rx="11" fill="#fff" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="1044" y="320" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="600" fill="#5b6f8c">Renews; the platform only watches</text>
+<text x="1044" y="356" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">AD CS autoenrollment</text>
+<path d="M922 331L997.1 331" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M994.5 318.0L1014 331.0L994.5 344.0Z" fill="#5b6f8c"/>
+<rect x="1019" y="412" width="482" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1020" y="411.5" width="480" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1020" y="410" width="480" height="118" rx="11" fill="#fff" stroke="#8250f0" stroke-width="2.2"/>
+<text x="1044" y="458" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="600" fill="#6a35e0">Renews PIV credentials</text>
+<text x="1044" y="494" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#5a1fcf">PIV card system</text>
+<path d="M922 469L997.1 469" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M994.5 456.0L1014 469.0L994.5 482.0Z" fill="#6a35e0"/>
+<rect x="1019" y="550" width="482" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1020" y="549.5" width="480" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1020" y="548" width="480" height="118" rx="11" fill="#fff" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="1044" y="596" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="600" fill="#5b6f8c">No lifecycle to manage here</text>
+<text x="1044" y="632" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">Platform-managed, or not X.509</text>
+<path d="M922 607L997.1 607" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M994.5 594.0L1014 607.0L994.5 620.0Z" fill="#5b6f8c"/>
+<rect x="1019" y="688" width="482" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1020" y="687.5" width="480" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1020" y="686" width="480" height="118" rx="11" fill="#fff" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="1044" y="734" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="600" fill="#c81e1e">Renews it; the platform only watches</text>
+<text x="1044" y="770" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Key Vault, or the app&#x27;s owner</text>
+<path d="M922 745L997.1 745" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M994.5 732.0L1014 745.0L994.5 758.0Z" fill="#c81e1e"/>
+</g>
+<g id="watched-by-the-platform" data-name="watched-by-the-platform">
+<rect x="35" y="274" width="882" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="273.5" width="880" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="272" width="880" height="118" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="91.12" cy="364.8" rx="28.09" ry="2.17" fill="#0b1a33" opacity=".16"/>
+<path d="M65.04 296.19L88.11 291.15V365.96L65.04 360.15Z" fill="url(#tw-side)"/><path d="M65.04 296.19L87.11 288.44L115.2 291.15V292.51H88.11Z" fill="#5a667a"/>
+<path d="M88.11 291.15H115.2V363.63L88.11 365.96Z" fill="url(#tw-front)"/><path d="M88.11 291.15V365.96" stroke="#7b889d" stroke-width="0.6"/>
+<rect x="90.82" y="296.19" width="21.67" height="5.27" rx="0.4" fill="#0a0e15" stroke="#3d4859" stroke-width="0.25"/>
+<rect x="91.69" y="300.07" width="19.94" height="0.85" rx="0.31" fill="url(#tw-led)"/>
+<rect x="90.82" y="302.55" width="21.67" height="5.27" rx="0.4" fill="#0a0e15" stroke="#3d4859" stroke-width="0.25"/>
+<rect x="91.69" y="306.42" width="19.94" height="0.85" rx="0.31" fill="url(#tw-led)"/>
+<rect x="90.82" y="308.91" width="21.67" height="5.27" rx="0.4" fill="#0a0e15" stroke="#3d4859" stroke-width="0.25"/>
+<rect x="91.69" y="312.78" width="19.94" height="0.85" rx="0.31" fill="url(#tw-led)"/>
+<rect x="90.82" y="315.26" width="21.67" height="5.27" rx="0.4" fill="#0a0e15" stroke="#3d4859" stroke-width="0.25"/>
+<rect x="91.69" y="319.14" width="19.94" height="0.85" rx="0.31" fill="url(#tw-led)"/>
+<rect x="90.82" y="321.62" width="21.67" height="5.27" rx="0.4" fill="#0a0e15" stroke="#3d4859" stroke-width="0.25"/>
+<rect x="91.69" y="325.49" width="19.94" height="0.85" rx="0.31" fill="url(#tw-led)"/>
+<rect x="90.82" y="329.53" width="21.67" height="25.58" rx="0.4" fill="#0a0e15" stroke="#323c4b" stroke-width="0.25"/>
+<rect x="91.91" y="330.92" width="19.5" height="0.7" rx="0.16" fill="#2b3442"/>
+<rect x="91.91" y="333.05" width="19.5" height="0.7" rx="0.16" fill="#2b3442"/>
+<rect x="91.91" y="335.18" width="19.5" height="0.7" rx="0.16" fill="#2b3442"/>
+<rect x="91.91" y="337.32" width="19.5" height="0.7" rx="0.16" fill="#2b3442"/>
+<rect x="91.91" y="339.45" width="19.5" height="0.7" rx="0.16" fill="#2b3442"/>
+<rect x="91.91" y="341.58" width="19.5" height="0.7" rx="0.16" fill="#2b3442"/>
+<rect x="91.91" y="343.71" width="19.5" height="0.7" rx="0.16" fill="#2b3442"/>
+<rect x="91.91" y="345.84" width="19.5" height="0.7" rx="0.16" fill="#2b3442"/>
+<rect x="91.91" y="347.98" width="19.5" height="0.7" rx="0.16" fill="#2b3442"/>
+<rect x="91.91" y="350.11" width="19.5" height="0.7" rx="0.16" fill="#2b3442"/>
+<rect x="91.91" y="352.24" width="19.5" height="0.7" rx="0.16" fill="#2b3442"/>
+<circle cx="101.66" cy="359.76" r="1.3" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.55"/></g>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(87.84 318.84) scale(1.14)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="164" y="326" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Watched by the platform</text>
+<circle cx="171.5" cy="354.74" r="3.74" fill="#5b6f8c"/>
+<text x="186.9" y="362" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Domain controller certificates for smart card sign-in</text>
+</g>
+<g id="renewed-by-the-card-system" data-name="renewed-by-the-card-system">
+<rect x="35" y="412" width="882" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="411.5" width="880" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="410" width="880" height="118" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-card-1" data-fmw-original="fmw:color:card" transform="translate(62 431) scale(1.58)"><rect x="2" y="8" width="44" height="32" rx="4.5" fill="url(#ci-purple)"/><rect x="7" y="15" width="11" height="9" rx="1.8" fill="#ffd35c"/><path d="M7 19.5H18M12.5 15V24" fill="none" stroke="#b98a12" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><rect x="7" y="30" width="18" height="3" rx="1.5" fill="#fff"/><circle cx="36" cy="18" r="4.4" fill="#fff"/><path d="M28.5 31.5C28.5 26.5 31.5 24.6 36 24.6S43.5 26.5 43.5 31.5Z" fill="#fff"/></g>
+<text x="164" y="464" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Renewed by the card system</text>
+<circle cx="171.5" cy="492.74" r="3.74" fill="#6a35e0"/>
+<text x="186.9" y="500" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">PIV certificates for the interim posture</text>
+</g>
+<g id="discovery-only" data-name="discovery-only">
+<rect x="35" y="550" width="882" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="549.5" width="880" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="548" width="880" height="118" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(62 569) scale(1.58)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-slate)" fill-rule="evenodd"/></g>
+<text x="164" y="602" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Discovery only</text>
+<circle cx="171.5" cy="630.74" r="3.74" fill="#5b6f8c"/>
+<text x="186.9" y="638" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Certificates behind type C logins and endpoints</text>
+</g>
+<g id="outside-book-07s-classes" data-name="outside-book-07s-classes">
+<rect x="35" y="688" width="882" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="687.5" width="880" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="686" width="880" height="118" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(55.04 700.04) scale(2.81010)" fill="url(#ci-red)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="164" y="740" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Outside Book 07&#x27;s classes</text>
+<circle cx="171.5" cy="768.74" r="3.74" fill="#c81e1e"/>
+<text x="186.9" y="776" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">SQL Server 2022 app-registration certificate in Key Vault</text>
+</g>
+</svg>

@@ -33,7 +33,7 @@ The authentication transformation produces a rationalized estate. The platform q
 
 ## Three destinations
 
-![The three candidate destinations for a retained data domain.](../../images/sql-server/diagrams/svg/book-11-three-destinations.svg){fig-alt="Three candidate destinations — stay on SQL Server, re-platform to PostgreSQL, re-platform to Oracle — each evaluated on the same ten dimensions with evidence per data domain."}
+![The three candidate destinations for a retained data domain.](../../images/diagrams/b06-data-platform/art/book-11-three-destinations.png){fig-alt="Three candidate destinations — stay on SQL Server, re-platform to PostgreSQL, re-platform to Oracle — each evaluated on the same ten dimensions with evidence per data domain."}
 
 Every retained data domain ends at one of three candidate destinations: stay on SQL Server, re-platform to PostgreSQL, or re-platform to Oracle. Each can support the forced requirement, authentication that is observable and conditionable in the identity plane. SQL Server 2022 and later accept Microsoft Entra logins, as Chapters 09–12 describe.[^c23-sql-entra] Azure Database for PostgreSQL flexible server supports Microsoft Entra authentication with tokens, including group logins and managed identities.[^c23-pg-entra] Oracle documents configuring Oracle Database so that Microsoft Entra ID users connect with single sign-on.[^c23-oracle-entra] Each platform's own documentation, not this book, is the authority on how it does so, and the identity integration dimension below asks for that evidence per platform.
 
@@ -60,7 +60,7 @@ Two data domains can reach different answers, and that is normal. The goal is fe
 
 ## Decision sequence
 
-![The platform decision comes after the forced authentication move.](../../images/sql-server/diagrams/svg/book-11-decision-sequence.svg){fig-alt="Step 1 audit and rationalize, step 2 the forced authentication move on the retained set, step 3 choose a platform per data domain with the same parallel-run discipline."}
+![The platform decision comes after the forced authentication move.](../../images/diagrams/b06-data-platform/art/book-11-decision-sequence.png){fig-alt="Step 1 audit and rationalize, step 2 the forced authentication move on the retained set, step 3 choose a platform per data domain with the same parallel-run discipline."}
 
 1. Audit and rationalize first (Chapters 03–08). Inventory every instance, surface silent NTLM fallback, and classify each instance retire, consolidate or retain.
 2. Do the forced authentication move on the retained set (Chapters 09–12 and 14–15): Arc-enable, stand up Entra logins alongside Windows logins, cut over, retire the old logins.

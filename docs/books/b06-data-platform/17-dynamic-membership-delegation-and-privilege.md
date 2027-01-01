@@ -30,7 +30,7 @@ Why the attribute a rule reads is itself an access control. Which user attribute
 The person or process that can write the attribute a dynamic rule reads controls access to everything that rule grants. Write access to an access-driving attribute is therefore a privileged permission, governed and reviewed like any other.
 :::
 
-![HR-sourced attributes drive dynamic membership, and no group grants access until its rule is proven.](../../images/sql-server/diagrams/svg/book-07-ch02-attribute-pipeline.svg){fig-alt="The HR system of record writes coded user attributes into Entra ID through provisioning; a dynamic group rule uses them, and the group gets a SQL Server login only after the rule passes a rollout gate."}
+![HR-sourced attributes drive dynamic membership, and no group grants access until its rule is proven.](../../images/diagrams/b06-data-platform/art/book-07-ch02-attribute-pipeline.png){fig-alt="The HR system of record writes coded user attributes into Entra ID through provisioning; a dynamic group rule uses them, and the group gets a SQL Server login only after the rule passes a rollout gate."}
 
 Under assigned membership, whoever can add a member controls access; under dynamic membership, whoever can write the attribute does. Microsoft's dynamic-group guidance says to review who can write an attribute in Entra ID *and* in any source directory that syncs it, especially on-premises attributes that users can edit on their own objects (SELF write), and to restrict self-service write access to attributes used in security-sensitive groups.[^c17-dyn]
 
@@ -90,7 +90,7 @@ Use regular administrative units for groups that need governance tooling; reserv
 
 ## Privileged access belongs in PIM, not in a rule
 
-![Which groups may be dynamic, which belong in PIM, how delegation is scoped, and the break-glass path that bypasses all of it.](../../images/sql-server/diagrams/svg/book-07-ch02-privileged-access.svg){fig-alt="Standard reader, writer and app roles may use dynamic or assigned groups with access reviews; privileged roles use cloud-only, role-assignable groups activated just in time through PIM for Groups; administrative units scope delegation; two cloud-only break-glass accounts stand outside all of it."}
+![Which groups may be dynamic, which belong in PIM, how delegation is scoped, and the break-glass path that bypasses all of it.](../../images/diagrams/b06-data-platform/art/book-07-ch02-privileged-access.png){fig-alt="Standard reader, writer and app roles may use dynamic or assigned groups with access reviews; privileged roles use cloud-only, role-assignable groups activated just in time through PIM for Groups; administrative units scope delegation; two cloud-only break-glass accounts stand outside all of it."}
 
 Groups mapped to `sysadmin`, the instance's Entra administrator and `db_owner` on sensitive databases are never dynamic. Microsoft makes the same judgment for directory roles: role-assignable groups must have assigned membership, which Microsoft notes already removes the attribute-write risk.[^c17-dyn][^c17-rag] The SQL Server equivalent is **PIM for Groups**: DBAs are *eligible*, not standing, members, and each logged activation is time-bound and requires MFA and, where policy demands, approval and justification.[^c17-pim] This is the same just-in-time model [Book 04](../b04-access/index.md) applies to directory and Azure roles.
 

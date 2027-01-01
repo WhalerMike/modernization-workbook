@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="950" viewBox="0 0 1536 950" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Where an application lands</title>
+<desc id="figure-desc">Matrix with user sign-in class as rows (OIDC, SAML, App Proxy, Entra Domain Services) and database-connection capability as columns (configuration only, code change, vendor-dependent, no Entra path). OIDC and SAML with configuration-only move now; code change is scheduled; vendor-dependent gets a dated exception; no Entra path means exception or retire. Entra Domain Services blocks the instance in every column.</desc>
+<metadata id="figure-record">
+  <fmw:id>b06-data-platform/book-08-ch01-two-axis-matrix</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b06-data-platform/18-the-four-class-pattern-for-applications.md</fmw:used-in>
+  <fmw:source>docs/books/b06-data-platform/18-the-four-class-pattern-for-applications.md</fmw:source>
+  <fmw:source>docs/images/sql-server/diagrams/svg/book-08-ch01-two-axis-matrix.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="ci-lite" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#27a5ff"/><stop offset="1" stop-color="#1580f0"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="950" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Where an Application Lands</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The user sign-in picks the row. The database connection picks the column.</text>
+</g>
+<g id="columns" data-name="columns">
+<rect x="336" y="134" width="279" height="62" rx="9" fill="#5b6f8c" stroke="#5b6f8c" stroke-width="1"/>
+<text x="475.5" y="173" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#fff" text-anchor="middle">A: configuration only</text>
+<rect x="631" y="134" width="279" height="62" rx="9" fill="#5b6f8c" stroke="#5b6f8c" stroke-width="1"/>
+<text x="770.5" y="173" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#fff" text-anchor="middle">B: code change</text>
+<rect x="926" y="134" width="279" height="62" rx="9" fill="#5b6f8c" stroke="#5b6f8c" stroke-width="1"/>
+<text x="1065.5" y="173" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#fff" text-anchor="middle">C: vendor-dependent</text>
+<rect x="1221" y="134" width="279" height="62" rx="9" fill="#5b6f8c" stroke="#5b6f8c" stroke-width="1"/>
+<text x="1360.5" y="173" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#fff" text-anchor="middle">D: no Entra path</text>
+</g>
+<g id="oidc-36-212" data-name="oidc-36-212">
+<rect x="35" y="214" width="286" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="213.5" width="284" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="212" width="284" height="118" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(50.69 228.69) scale(1.42970)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="132" y="246" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Class 3</text>
+<text x="132" y="276" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#076540">OIDC</text>
+</g>
+<g id="oidc-0" data-name="oidc-0">
+<rect x="335" y="214" width="281" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="336" y="213.5" width="279" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="336" y="212" width="279" height="118" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="475.5" y="279" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#076540" text-anchor="middle">Move now</text>
+</g>
+<g id="oidc-1" data-name="oidc-1">
+<rect x="630" y="214" width="281" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="631" y="213.5" width="279" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="631" y="212" width="279" height="118" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" text-anchor="middle"><tspan x="770.5" y="264.5" font-weight="600" fill="#0b3fb8">Schedule the code</tspan><tspan x="770.5" y="293.48" font-weight="600" fill="#0b3fb8">change</tspan></text>
+</g>
+<g id="oidc-2" data-name="oidc-2">
+<rect x="925" y="214" width="281" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="926" y="213.5" width="279" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="926" y="212" width="279" height="118" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" text-anchor="middle"><tspan x="1065.5" y="264.5" font-weight="600" fill="#a04a00">Vendor roadmap,</tspan><tspan x="1065.5" y="293.48" font-weight="600" fill="#a04a00">dated exception</tspan></text>
+</g>
+<g id="oidc-3" data-name="oidc-3">
+<rect x="1220" y="214" width="281" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1221" y="213.5" width="279" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1221" y="212" width="279" height="118" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="1360.5" y="279" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#b01616" text-anchor="middle">Exception or retire</text>
+</g>
+<g id="saml-36-346" data-name="saml-36-346">
+<rect x="35" y="348" width="286" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="347.5" width="284" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="346" width="284" height="118" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-signature-32-filled-1" data-fmw-icon="fluent/signature_32_filled.svg" data-fmw-icon-sha256="90315fe1985179d59b299339e3adbf09ef143ba56dbe47f0598f5e70ea27602a" transform="translate(50.69 362.69) scale(2.14455)" fill="url(#ci-blue)"><path d="M24.54 3.46a5 5 0 0 0-7.07 0L4.39 16.54a3 3 0 0 0-.8 1.45l-1.56 6.79a1 1 0 0 0 1.2 1.2L10 24.41a3 3 0 0 0 1.45-.8l10.87-10.88.2.2a1.5 1.5 0 0 1 0 2.12l-3.24 3.23a1 1 0 0 0 1.42 1.42l3.23-3.23a3.5 3.5 0 0 0 0-4.95l-.2-.2.8-.8a5 5 0 0 0 0-7.07M8.56 29.9a8.8 8.8 0 0 1-4.71-2.53l2.42-.55c.7.5 1.61.93 2.62 1.1 1.54.27 3.43-.07 5.4-2.03a33 33 0 0 1 2.85-2.57c.78-.6 1.5-1.05 2.19-1.23.76-.2 1.5-.08 2.09.44.5.45.8 1.12 1.03 1.78l.03.1c.41 1.22.62 1.84.83 2.22q.14.24.2.28t.3.14s.12.04.45-.13q.47-.26 1.18-.83l.27-.22c.38-.3.8-.65 1.23-.94a6 6 0 0 1 1.82-.9 1 1 0 0 1 .48 1.94q-.48.12-1.16.6-.53.38-1.08.83l-.31.25c-.47.37-1 .78-1.52 1.05a2.55 2.55 0 0 1-2.92-.25q-.44-.36-.69-.85c-.3-.55-.56-1.34-.92-2.38l-.09-.27c-.2-.59-.36-.83-.46-.92-.02-.02-.05-.06-.24 0-.3.07-.76.31-1.48.87q-1.04.81-2.67 2.41c-2.42 2.4-4.94 2.96-7.14 2.59"/></g>
+<text x="132" y="380" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Class 2</text>
+<text x="132" y="410" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#0b3fb8">SAML</text>
+</g>
+<g id="saml-0" data-name="saml-0">
+<rect x="335" y="348" width="281" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="336" y="347.5" width="279" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="336" y="346" width="279" height="118" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="475.5" y="413" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#076540" text-anchor="middle">Move now</text>
+</g>
+<g id="saml-1" data-name="saml-1">
+<rect x="630" y="348" width="281" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="631" y="347.5" width="279" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="631" y="346" width="279" height="118" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" text-anchor="middle"><tspan x="770.5" y="398.5" font-weight="600" fill="#0b3fb8">Schedule the code</tspan><tspan x="770.5" y="427.48" font-weight="600" fill="#0b3fb8">change</tspan></text>
+</g>
+<g id="saml-2" data-name="saml-2">
+<rect x="925" y="348" width="281" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="926" y="347.5" width="279" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="926" y="346" width="279" height="118" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" text-anchor="middle"><tspan x="1065.5" y="398.5" font-weight="600" fill="#a04a00">Vendor roadmap,</tspan><tspan x="1065.5" y="427.48" font-weight="600" fill="#a04a00">dated exception</tspan></text>
+</g>
+<g id="saml-3" data-name="saml-3">
+<rect x="1220" y="348" width="281" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1221" y="347.5" width="279" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1221" y="346" width="279" height="118" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="1360.5" y="413" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#b01616" text-anchor="middle">Exception or retire</text>
+</g>
+<g id="app-proxy-36-480" data-name="app-proxy-36-480">
+<rect x="35" y="482" width="286" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="481.5" width="284" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="480" width="284" height="118" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-shield-1" data-fmw-original="fmw:color:shield" transform="translate(56 502) scale(1.21)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-lite)"/><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4Z" fill="url(#ci-orange)"/></g>
+<text x="132" y="514" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Class 1</text>
+<text x="132" y="544" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#a04a00">App Proxy</text>
+</g>
+<g id="app-proxy-0" data-name="app-proxy-0">
+<rect x="335" y="482" width="281" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="336" y="481.5" width="279" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="336" y="480" width="279" height="118" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" text-anchor="middle"><tspan x="475.5" y="532.5" font-weight="600" fill="#0b3fb8">Move the connection;</tspan><tspan x="475.5" y="561.48" font-weight="600" fill="#0b3fb8">user track via proxy</tspan></text>
+</g>
+<g id="app-proxy-1" data-name="app-proxy-1">
+<rect x="630" y="482" width="281" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="631" y="481.5" width="279" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="631" y="480" width="279" height="118" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" text-anchor="middle"><tspan x="770.5" y="532.5" font-weight="600" fill="#a04a00">Code change, if the</tspan><tspan x="770.5" y="561.48" font-weight="600" fill="#a04a00">code can change</tspan></text>
+</g>
+<g id="app-proxy-2" data-name="app-proxy-2">
+<rect x="925" y="482" width="281" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="926" y="481.5" width="279" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="926" y="480" width="279" height="118" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<text x="1065.5" y="547" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#a04a00" text-anchor="middle">Dated exception</text>
+</g>
+<g id="app-proxy-3" data-name="app-proxy-3">
+<rect x="1220" y="482" width="281" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1221" y="481.5" width="279" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1221" y="480" width="279" height="118" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="1360.5" y="547" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#b01616" text-anchor="middle">Exception or retire</text>
+</g>
+<g id="entra-domain-services-36-614" data-name="entra-domain-services-36-614">
+<rect x="35" y="616" width="286" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="615.5" width="284" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="614" width="284" height="118" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(50.69 630.69) scale(1.42970)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="132" y="648" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">Class 4</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="132" y="678" font-weight="700" fill="#b01616">Entra Domain</tspan><tspan x="132" y="705.14" font-weight="700" fill="#b01616">Services</tspan></text>
+</g>
+<g id="entra-domain-services-0" data-name="entra-domain-services-0">
+<rect x="335" y="616" width="281" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="336" y="615.5" width="279" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="336" y="614" width="279" height="118" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" text-anchor="middle"><tspan x="475.5" y="652" font-weight="600" fill="#a04a00">Connection moves;</tspan><tspan x="475.5" y="680.98" font-weight="600" fill="#a04a00">user track still blocks</tspan><tspan x="475.5" y="709.96" font-weight="600" fill="#a04a00">the instance</tspan></text>
+</g>
+<g id="entra-domain-services-1" data-name="entra-domain-services-1">
+<rect x="630" y="616" width="281" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="631" y="615.5" width="279" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="631" y="614" width="279" height="118" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="770.5" y="681" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#b01616" text-anchor="middle">Instance blocked</text>
+</g>
+<g id="entra-domain-services-2" data-name="entra-domain-services-2">
+<rect x="925" y="616" width="281" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="926" y="615.5" width="279" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="926" y="614" width="279" height="118" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="1065.5" y="681" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#b01616" text-anchor="middle">Instance blocked</text>
+</g>
+<g id="entra-domain-services-3" data-name="entra-domain-services-3">
+<rect x="1220" y="616" width="281" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1221" y="615.5" width="279" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1221" y="614" width="279" height="118" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="1360.5" y="681" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#b01616" text-anchor="middle">Instance blocked</text>
+</g>
+<g id="evidence-not-the-class-36-764" data-name="evidence-not-the-class-36-764">
+<rect x="35" y="766" width="1466" height="159" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="765.5" width="1464" height="157.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="764" width="1464" height="156" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(56 786) scale(1.67)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#33486e" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#33486e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="154" y="798" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">What sets the database column</text>
+<text x="154" y="828" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Evidence, not the class</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="154" y="863" font-weight="400" fill="#1f2a44">Driver version and Entra modes, token acquisition and refresh code, connection pooling per identity, vendor support statement,</tspan><tspan x="154" y="891.6" font-weight="400" fill="#1f2a44">client platform.</tspan></text>
+</g>
+</svg>

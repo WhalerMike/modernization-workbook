@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="786" viewBox="0 0 1536 786" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Two layers feed one workflow</title>
+<desc id="figure-desc">Configuration drift from compliance monitoring and connection anomalies from Defender for SQL, Entra ID and host authentication logs both open the remediation workflow; an NTLM event means a regression, a scope gap or a new connection pattern.</desc>
+<metadata id="figure-record">
+  <fmw:id>b06-data-platform/book-09-ch01-drift-and-telemetry</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b06-data-platform/20-the-closure-condition.md</fmw:used-in>
+  <fmw:source>docs/books/b06-data-platform/20-the-closure-condition.md</fmw:source>
+  <fmw:source>docs/images/sql-server/diagrams/svg/book-09-ch01-drift-and-telemetry.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="cl-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#7436ee"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="786" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Two Layers Feed One Workflow</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">One watches the configuration. The other watches the connections.</text>
+</g>
+<g id="configuration-drift-36-134" data-name="configuration-drift-36-134">
+<rect x="35" y="136" width="782" height="273" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="780" height="271.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="780" height="270" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-doc-check-1" data-fmw-original="fmw:color:doc-check" transform="translate(56 156) scale(1.83)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-purple)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-purple)"/><path d="M15.5 18.5H27M15.5 25H24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 34L24.6 38.4L33 29" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="162" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Structural: compliance monitoring</text>
+<text x="162" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#5a1fcf">Configuration drift</text>
+<circle cx="169.88" cy="226.75" r="4" fill="#6a35e0"/>
+<text x="186.32" y="234.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">LoginMode changes from 1 to 2</text>
+<circle cx="169.88" cy="263.88" r="4" fill="#6a35e0"/>
+<text x="186.32" y="271.63" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">A new type S, U or G login appears</text>
+<circle cx="169.88" cy="301" r="4" fill="#6a35e0"/>
+<text x="186.32" y="308.76" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Arc agent offline, or SQL extension unhealthy</text>
+</g>
+<g id="connection-anomalies-36-450" data-name="connection-anomalies-36-450">
+<rect x="35" y="452" width="782" height="293" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="451.5" width="780" height="291.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="450" width="780" height="290" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-radar-20-filled-1" data-fmw-icon="fluent/radar_20_filled.svg" data-fmw-icon-sha256="d4e02bf5a2057e74bacaa2faafafad8e7d4d7ffe6e5ca38add8e88f6e50d34a9" transform="translate(47.94 463.94) scale(5.20608)" fill="url(#ci-purple)"><path d="m14.28 3.24-1.09 1.1a6.5 6.5 0 1 0 1.4 10.26.75.75 0 0 1 1.07 1.06 8 8 0 1 1-1.38-12.42m-3.3 3.3 1.17-1.17a5.1 5.1 0 1 0 1.46 8.24.75.75 0 1 0-1.06-1.06 3.6 3.6 0 1 1-1.56-6.01m4.8-2.32c.3.3.3.77 0 1.06l-4.33 4.33a1.5 1.5 0 1 1-1.06-1.06l4.33-4.33c.3-.3.77-.3 1.06 0m1.47 9.03a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0M16.5 7.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5m1.5 3.75a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0m-.75-1.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5M15 11.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0m-.75-1.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5"/></g>
+<text x="162" y="484" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Behavioral: Defender, Entra ID, host logs</text>
+<text x="162" y="514" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#5a1fcf">Connection anomalies</text>
+<circle cx="169.88" cy="542.75" r="4" fill="#6a35e0"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="186.32" y="550.5" font-weight="400" fill="#1f2a44">Unusual source, time or sign-in risk (Defender for SQL,</tspan><tspan x="186.32" y="580.58" font-weight="400" fill="#1f2a44">Entra ID Protection)</tspan></text>
+<circle cx="169.88" cy="609.96" r="4" fill="#6a35e0"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="186.32" y="617.71" font-weight="400" fill="#1f2a44">Any remote NTLM or Kerberos connection at all (host</tspan><tspan x="186.32" y="647.79" font-weight="400" fill="#1f2a44">logon events, auth_scheme, SQL Server Audit)</tspan></text>
+</g>
+<g id="remediation-workflow" data-name="remediation-workflow">
+<rect x="1039" y="136" width="462" height="293" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1040" y="135.5" width="460" height="291.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1040" y="134" width="460" height="290" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M1040 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hR)"/>
+<text x="1270" y="176.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#fff" text-anchor="middle">Remediation workflow</text>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(1204.92 207.92) scale(2.71150)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" text-anchor="middle"><tspan x="1270" y="362" font-weight="400" fill="#1f2a44">Regression is a compliance violation,</tspan><tspan x="1270" y="394.64" font-weight="400" fill="#1f2a44">not a note</tspan></text>
+</g>
+<g id="an-ntlm-event-means-one-of-three-things-1040-500" data-name="an-ntlm-event-means-one-of-three-things-1040-500">
+<rect x="1039" y="502" width="462" height="259" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1040" y="501.5" width="460" height="257.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1040" y="500" width="460" height="256" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(1060 522) scale(1.5)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#cf5200" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#cf5200" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2"><tspan x="1150" y="552.48" font-weight="700" fill="#a04a00">An NTLM event means one</tspan><tspan x="1150" y="580.8" font-weight="700" fill="#a04a00">of three things</tspan></text>
+<circle cx="1157.38" cy="608.21" r="3.66" fill="#d96a10"/>
+<text x="1172.42" y="615.3" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">The instance regressed</text>
+<circle cx="1157.38" cy="642.18" r="3.66" fill="#d96a10"/>
+<text x="1172.42" y="649.27" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">It was never in the audit scope</text>
+<circle cx="1157.38" cy="676.15" r="3.66" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="1172.42" y="683.24" font-weight="400" fill="#1f2a44">A new connection pattern</tspan><tspan x="1172.42" y="710.76" font-weight="400" fill="#1f2a44">appeared</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M820 260L1016.5 260" stroke="#c81e1e" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1013.5 245L1036 260L1013.5 275Z" fill="#c81e1e"/>
+<path d="M820 520L920 520L920 350L1016.5 350" stroke="#c81e1e" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1013.5 335L1036 350L1013.5 365Z" fill="#c81e1e"/>
+<path d="M820 650H1036" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round" stroke-dasharray="10 7"/>
+</g>
+</svg>

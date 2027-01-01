@@ -26,7 +26,7 @@ The evidence artifacts required to close the SQL Server authentication transform
 
 ## The evidence artifacts as live outputs
 
-![The six evidence sets are live outputs of continuous monitoring.](../../images/sql-server/diagrams/svg/book-09-ch02-evidence-artifacts.svg){fig-alt="Continuous monitoring produces six evidence sets: compliance records, Entra sign-in logs, NTLM telemetry, the sa status report, the Conditional Access report and the exception registry."}
+![The six evidence sets are live outputs of continuous monitoring.](../../images/diagrams/b06-data-platform/art/book-09-ch02-evidence-artifacts.png){fig-alt="Continuous monitoring, which is never switched off, produces six evidence sets: compliance records that show every production instance satisfied; Entra sign-in logs that show every expected principal getting its tokens, with the Conditional Access result; NTLM telemetry with zero remote NTLM or Kerberos connections over the validation period; the sa status report, disabled and renamed on every instance; the Conditional Access report, with MFA satisfied for every human sign-in; and the exception registry."}
 
 The closure claim for the SQL Server authentication transformation must be supported by six artifact sets, and each is a continuously regenerated output rather than a static deliverable.
 
@@ -52,7 +52,7 @@ This book has called 2027-04-01 "the 2027 milestone." Before reading it, separat
 
 ## 2027-04-01: a consequence, not a completion date
 
-![2027-04-01 is when the block lands, so migration ends well before it and the last stretch is validation.](../../images/sql-server/diagrams/svg/book-09-ch02-reading-2027-04-01.svg){fig-alt="Timeline: migration work ends first, a validation period proves the posture holds, and on 2027-04-01 the program's domain-wide NTLM block arrives as a consequence."}
+![2027-04-01 is when the block lands, so migration ends well before it and the last stretch is validation.](../../images/diagrams/b06-data-platform/art/book-09-ch02-reading-2027-04-01.png){fig-alt="Timeline: migration work ends first, a validation period proves the posture holds, and on 2027-04-01 the program's domain-wide NTLM block arrives as a consequence."}
 
 The 2027-04-01 NTLM backstop is the single most misread date in the program. It is widely treated as the date by which the migration must complete. It is not. It is the date on which the program's domain-wide NTLM block is applied. The block is enforced by Windows itself, through the Restrict NTLM policies on clients, servers and domain controllers.[^c21-restrict-ntlm] Those policies honor only their own exception lists: remote-server exceptions on the client and server exceptions on the domain controller.[^c21-restrict-ntlm] They don't distinguish a compliant SQL Server instance from one the program has excepted, and they don't read the engine-layer exception registry at all. Keeping NTLM alive for a server is a separate, deliberate entry in those Windows lists, not a consequence of an engine exception. The difference between "migration complete by 2027-04-01" and "migration must be complete before 2027-04-01, and 2027-04-01 is when the block is applied" is not a semantic distinction. It is the difference between a deadline and a consequence.
 

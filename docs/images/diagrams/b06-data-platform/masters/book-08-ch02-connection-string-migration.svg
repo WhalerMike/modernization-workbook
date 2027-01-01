@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="918" viewBox="0 0 1536 918" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">The connection-string change</title>
+<desc id="figure-desc">Integrated Security and SQL-login connection strings become Authentication=Active Directory Managed Identity, or Active Directory Service Principal where no managed identity is available; the login, the role grant and a production-like test must all be in place first.</desc>
+<metadata id="figure-record">
+  <fmw:id>b06-data-platform/book-08-ch02-connection-string-migration</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b06-data-platform/19-connection-string-migration.md</fmw:used-in>
+  <fmw:source>docs/books/b06-data-platform/19-connection-string-migration.md</fmw:source>
+  <fmw:source>docs/images/sql-server/diagrams/svg/book-08-ch02-connection-string-migration.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="918" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">The Connection-String Change</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">A small edit, behind three gates.</text>
+</g>
+<g id="integrated-security-true-36-134" data-name="integrated-security-true-36-134">
+<rect x="35" y="136" width="532" height="145" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="530" height="143.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="530" height="142" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(49.95 149.95) scale(2.44035)" fill="url(#ci-slate)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="140" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Today</text>
+<text x="140" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#33475f">Integrated Security=True</text>
+</g>
+<g id="authentication-active-directory-managed-identity-690-134" data-name="authentication-active-directory-managed-identity-690-134">
+<rect x="689" y="136" width="812" height="145" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="690" y="135.5" width="810" height="143.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="690" y="134" width="810" height="142" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(703.40 149.40) scale(1.77480)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="800" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Becomes</text>
+<text x="800" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Authentication=Active Directory Managed Identity</text>
+<text x="800" y="232" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">No stored credential: the platform or the Arc agent issues the token</text>
+</g>
+<g id="user-id-app-svc-password-36-300" data-name="user-id-app-svc-password-36-300">
+<rect x="35" y="302" width="532" height="145" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="301.5" width="530" height="143.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="300" width="530" height="142" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-lock-open-48-filled-1" data-fmw-icon="fluent/lock_open_48_filled.svg" data-fmw-icon-sha256="b95bb54234c7f7a49e1a06ee425e46ab01a011fa8980471c2fedcb6169fbbddb" transform="translate(49.95 315.95) scale(1.62690)" fill="url(#ci-slate)"><path d="M37 4a9 9 0 0 1 9 9v1.75a1.25 1.25 0 1 1-2.5 0V13a6.5 6.5 0 1 0-13 0v5h2.25C36.2 18 39 20.8 39 24.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5C9 20.8 11.8 18 15.25 18H28v-5a9 9 0 0 1 9-9M24 28.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
+<text x="140" y="334" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Today</text>
+<text x="140" y="364" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#33475f">User ID=app_svc; Password=...</text>
+</g>
+<g id="authentication-active-directory-managed-identity-690-300" data-name="authentication-active-directory-managed-identity-690-300">
+<rect x="689" y="302" width="812" height="145" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="690" y="301.5" width="810" height="143.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="690" y="300" width="810" height="142" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-2" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(703.40 315.40) scale(1.77480)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="800" y="334" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Becomes</text>
+<text x="800" y="364" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Authentication=Active Directory Managed Identity</text>
+<text x="800" y="398" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">The password is deleted</text>
+</g>
+<g id="either-where-no-managed-identity-is-available-36-466" data-name="either-where-no-managed-identity-is-available-36-466">
+<rect x="35" y="468" width="532" height="145" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="467.5" width="530" height="143.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="466" width="530" height="142" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-2" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(49.95 481.95) scale(2.44035)" fill="url(#ci-slate)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="140" y="500" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Today</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2"><tspan x="140" y="530" font-weight="700" fill="#33475f">Either, where no managed</tspan><tspan x="140" y="558.32" font-weight="700" fill="#33475f">identity is available</tspan></text>
+</g>
+<g id="authentication-active-directory-service-principal-690-466" data-name="authentication-active-directory-service-principal-690-466">
+<rect x="689" y="468" width="812" height="145" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="690" y="467.5" width="810" height="143.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="690" y="466" width="810" height="142" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-3" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(703.40 481.40) scale(1.77480)" fill="url(#ci-blue)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="800" y="500" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Becomes</text>
+<text x="800" y="530" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">Authentication=Active Directory Service Principal</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="800" y="564" font-weight="400" fill="#1f2a44">Client secret from Azure Key Vault, never inline; a certificate needs a</tspan><tspan x="800" y="591.3" font-weight="400" fill="#1f2a44">token callback in code</tspan></text>
+</g>
+<g id="three-gates-all-hold-before-the-change-ships-30" data-name="three-gates-all-hold-before-the-change-ships-30">
+<rect x="30" y="650" width="1476" height="236" rx="13" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<text x="54" y="688" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#a04a00">Three gates: all hold before the change ships</text>
+</g>
+<g id="the-entra-login-exists-54-704" data-name="the-entra-login-exists-54-704">
+<rect x="53" y="706" width="462" height="167" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="705.5" width="460" height="165.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="704" width="460" height="164" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-person-add-48-filled-1" data-fmw-icon="fluent/person_add_48_filled.svg" data-fmw-icon-sha256="2427998c857fa7c390fc29ee550139b84f4eee5772ff5842e1683558a5c36909" transform="translate(67.40 719.40) scale(1.77480)" fill="url(#ci-orange)"><path d="M22 4a10 10 0 1 0 0 20 10 10 0 0 0 0-20M10.25 28A4.25 4.25 0 0 0 6 32.25V33c0 3.76 1.94 6.57 4.92 8.38C13.85 43.16 17.79 44 22 44q1.76 0 3.43-.2A12.95 12.95 0 0 1 24.04 28zM46 35a11 11 0 1 1-22 0 11 11 0 0 1 22 0m-10-7a1 1 0 1 0-2 0v6h-6a1 1 0 1 0 0 2h6v6a1 1 0 1 0 2 0v-6h6a1 1 0 1 0 0-2h-6z"/></g>
+<text x="164" y="738" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Gate 1</text>
+<text x="164" y="768" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">The Entra login exists</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="164" y="802.5" font-weight="400" fill="#1f2a44">On the target instance, for this</tspan><tspan x="164" y="830.45" font-weight="400" fill="#1f2a44">identity</tspan></text>
+</g>
+<g id="the-role-is-granted-538-704" data-name="the-role-is-granted-538-704">
+<rect x="537" y="706" width="462" height="167" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="538" y="705.5" width="460" height="165.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="538" y="704" width="460" height="164" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(558 726) scale(1.5)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-orange)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-orange)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="648" y="738" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Gate 2</text>
+<text x="648" y="768" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">The role is granted</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="648" y="802.5" font-weight="400" fill="#1f2a44">The identity holds its database</tspan><tspan x="648" y="830.45" font-weight="400" fill="#1f2a44">role</tspan></text>
+</g>
+<g id="the-change-is-tested-1022-704" data-name="the-change-is-tested-1022-704">
+<rect x="1021" y="706" width="462" height="167" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1022" y="705.5" width="460" height="165.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1022" y="704" width="460" height="164" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(1042 726) scale(1.5)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-orange)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1132" y="738" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Gate 3</text>
+<text x="1132" y="768" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">The change is tested</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="1132" y="802.5" font-weight="400" fill="#1f2a44">With the same Arc, extension</tspan><tspan x="1132" y="830.45" font-weight="400" fill="#1f2a44">and certificate setup</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M570 205L666.5 205" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M663.5 190L686 205L663.5 220Z" fill="#0a7a4b"/>
+<path d="M570 371L666.5 371" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M663.5 356L686 371L663.5 386Z" fill="#0a7a4b"/>
+<path d="M570 537L666.5 537" stroke="#1158dc" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M663.5 522L686 537L663.5 552Z" fill="#1158dc"/>
+</g>
+</svg>

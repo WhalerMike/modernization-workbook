@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="816" viewBox="0 0 1536 816" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Three destinations for a data domain</title>
+<desc id="figure-desc">Three candidate destinations — stay on SQL Server, re-platform to PostgreSQL, re-platform to Oracle — each evaluated on the same ten dimensions with evidence per data domain.</desc>
+<metadata id="figure-record">
+  <fmw:id>b06-data-platform/book-11-three-destinations</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b06-data-platform/23-epilogue-the-platform-question.md</fmw:used-in>
+  <fmw:source>docs/books/b06-data-platform/23-epilogue-the-platform-question.md</fmw:source>
+  <fmw:source>docs/images/sql-server/diagrams/svg/book-11-three-destinations.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="816" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Three Destinations for a Data Domain</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The choice is made per data domain, not per agency.</text>
+</g>
+<g id="destination-a" data-name="destination-a">
+<rect x="35" y="136" width="472" height="383" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="470" height="381.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="470" height="380" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H496a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="271" y="176.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">Destination A</text>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(216 218) scale(2.29)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-blue)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-blue)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="271" y="359" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#0b3fb8" text-anchor="middle">Stay on SQL Server</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" text-anchor="middle"><tspan x="271" y="396.44" font-weight="400" fill="#1f2a44">SQL Server 2022 or later, Arc-enabled,</tspan><tspan x="271" y="427.72" font-weight="400" fill="#1f2a44">with Entra logins on the engine</tspan><tspan x="271" y="459" font-weight="400" fill="#1f2a44">(Chapters 09 to 12)</tspan></text>
+</g>
+<g id="destination-b" data-name="destination-b">
+<rect x="532" y="136" width="472" height="383" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="533" y="135.5" width="470" height="381.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="533" y="134" width="470" height="380" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M533 200V144a10 10 0 0 1 10-10H993a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="768" y="176.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">Destination B</text>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(713 218) scale(2.29)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-blue)"/></g>
+<text x="768" y="359" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#0b3fb8" text-anchor="middle">Re-platform to PostgreSQL</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" text-anchor="middle"><tspan x="768" y="396.44" font-weight="400" fill="#1f2a44">A managed or self-run platform, for</tspan><tspan x="768" y="427.72" font-weight="400" fill="#1f2a44">example Azure Database for</tspan><tspan x="768" y="459" font-weight="400" fill="#1f2a44">PostgreSQL. Verify identity support per</tspan><tspan x="768" y="490.28" font-weight="400" fill="#1f2a44">platform.</tspan></text>
+</g>
+<g id="destination-c" data-name="destination-c">
+<rect x="1029" y="136" width="472" height="383" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1030" y="135.5" width="470" height="381.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1030" y="134" width="470" height="380" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M1030 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="1265" y="176.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">Destination C</text>
+<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(1210 218) scale(2.29)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-blue)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
+<text x="1265" y="359" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#0b3fb8" text-anchor="middle">Re-platform to Oracle</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" text-anchor="middle"><tspan x="1265" y="396.44" font-weight="400" fill="#1f2a44">Typically where an Oracle authority</tspan><tspan x="1265" y="427.72" font-weight="400" fill="#1f2a44">already exists. Verify identity support</tspan><tspan x="1265" y="459" font-weight="400" fill="#1f2a44">per platform.</tspan></text>
+</g>
+<g id="bus" data-name="bus">
+<path d="M271 518V560H1265V518M768 518V560" stroke="#1158dc" stroke-width="6" fill="none" stroke-linejoin="round"/>
+</g>
+<g id="the-same-ten-dimensions-36-606" data-name="the-same-ten-dimensions-36-606">
+<rect x="35" y="608" width="722" height="183" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="607.5" width="720" height="181.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="606" width="720" height="180" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(56 628) scale(1.75)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-slate)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="158" y="680.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">The same ten dimensions</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="158" y="716.08" font-weight="400" fill="#1f2a44">Scored with evidence for each data domain (see the</tspan><tspan x="158" y="745.98" font-weight="400" fill="#1f2a44">decision framework)</tspan></text>
+</g>
+<g id="all-three-can-meet-the-requirement-780-606" data-name="all-three-can-meet-the-requirement-780-606">
+<rect x="779" y="608" width="722" height="183" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="607.5" width="720" height="181.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="606" width="720" height="180" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(800 628) scale(1.75)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-green)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="902" y="680.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#076540">All three can meet the requirement</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="902" y="716.08" font-weight="400" fill="#1f2a44">Authentication that is observable and conditionable in</tspan><tspan x="902" y="745.98" font-weight="400" fill="#1f2a44">the identity plane</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M768 560L768 585.1" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M755 582.5L768 602L781 582.5Z" fill="#1158dc"/>
+</g>
+</svg>

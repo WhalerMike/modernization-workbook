@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="614" viewBox="0 0 1536 614" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">The order the AD CS migration must respect</title>
+<desc id="figure-desc">Four stages, left to right. First, already decided in Book 07: the issuers, with retained AD CS for internal server certificates and Cloud PKI for Intune-managed devices. Then, in parallel, each dependency moves: TLS certificates are reissued through the CLM platform, and type C certificates are replaced and modules re-signed. By 2027-04-01, connections that can&#x27;t reach Entra tokens in time use certificate sign-in and then Kerberos. Last, the forest&#x27;s AD CS retires, only after the last domain controller does, and server certificates move to a standalone CA under the same root.</desc>
+<metadata id="figure-record">
+  <fmw:id>b06-data-platform/book-10-ch01-sequencing</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b06-data-platform/22-where-sql-server-touches-adcs.md</fmw:used-in>
+  <fmw:source>docs/books/b06-data-platform/22-where-sql-server-touches-adcs.md</fmw:source>
+  <fmw:source>docs/images/sql-server/diagrams/svg/book-10-ch01-sequencing.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="614" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">The Order the AD CS Migration Must Respect</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The forest&#x27;s certificate authority goes last.</text>
+</g>
+<g id="decided" data-name="decided">
+<rect x="35" y="136" width="326" height="453" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="324" height="451.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="324" height="450" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H350a10 10 0 0 1 10 10V200Z" fill="url(#hG)"/>
+<text x="198" y="176" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#fff" text-anchor="middle">Decided</text>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(136.47 208.47) scale(2.56360)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="198" y="352" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#076540" text-anchor="middle">Issuers chosen</text>
+<circle cx="63.5" cy="381.9" r="3.74" fill="#0a7a4b"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="78.9" y="389.16" font-weight="400" fill="#1f2a44">Book 07: retained AD CS</tspan><tspan x="78.9" y="417.76" font-weight="400" fill="#1f2a44">for internal server</tspan><tspan x="78.9" y="446.36" font-weight="400" fill="#1f2a44">certificates</tspan></text>
+<circle cx="63.5" cy="477.82" r="3.74" fill="#0a7a4b"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="78.9" y="485.08" font-weight="400" fill="#1f2a44">Cloud PKI for</tspan><tspan x="78.9" y="513.68" font-weight="400" fill="#1f2a44">Intune-managed devices</tspan></text>
+</g>
+<g id="then-in-parallel" data-name="then-in-parallel">
+<rect x="415" y="136" width="326" height="453" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="416" y="135.5" width="324" height="451.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="416" y="134" width="324" height="450" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M416 200V144a10 10 0 0 1 10-10H730a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="578" y="176" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#fff" text-anchor="middle">Then, in parallel</text>
+<g id="icon-fluent-arrow-sync-24-filled-1" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(516.47 208.47) scale(5.12720)" fill="url(#ci-blue)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<text x="578" y="352" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#0b3fb8" text-anchor="middle">Move each dependency</text>
+<circle cx="443.5" cy="381.9" r="3.74" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="458.9" y="389.16" font-weight="400" fill="#1f2a44">Reissue TLS certificates</tspan><tspan x="458.9" y="417.76" font-weight="400" fill="#1f2a44">through the CLM</tspan><tspan x="458.9" y="446.36" font-weight="400" fill="#1f2a44">platform</tspan></text>
+<circle cx="443.5" cy="477.82" r="3.74" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="458.9" y="485.08" font-weight="400" fill="#1f2a44">Replace type C</tspan><tspan x="458.9" y="513.68" font-weight="400" fill="#1f2a44">certificates and re-sign</tspan><tspan x="458.9" y="542.28" font-weight="400" fill="#1f2a44">modules</tspan></text>
+</g>
+<g id="by-2027-04-01" data-name="by-2027-04-01">
+<rect x="795" y="136" width="326" height="453" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="796" y="135.5" width="324" height="451.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="796" y="134" width="324" height="450" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M796 200V144a10 10 0 0 1 10-10H1110a10 10 0 0 1 10 10V200Z" fill="url(#hO)"/>
+<text x="958" y="176" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#fff" text-anchor="middle">By 2027-04-01</text>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(896.47 208.47) scale(2.56360)" fill="url(#ci-orange)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="958" y="352" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#a04a00" text-anchor="middle">Interim connections</text>
+<circle cx="823.5" cy="381.9" r="3.74" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="838.9" y="389.16" font-weight="400" fill="#1f2a44">Certificate sign-in, then</tspan><tspan x="838.9" y="417.76" font-weight="400" fill="#1f2a44">Kerberos</tspan></text>
+<circle cx="823.5" cy="449.22" r="3.74" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="838.9" y="456.48" font-weight="400" fill="#1f2a44">For connections that</tspan><tspan x="838.9" y="485.08" font-weight="400" fill="#1f2a44">can&#x27;t reach Entra tokens</tspan><tspan x="838.9" y="513.68" font-weight="400" fill="#1f2a44">in time</tspan></text>
+</g>
+<g id="last" data-name="last">
+<rect x="1175" y="136" width="326" height="453" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1176" y="135.5" width="324" height="451.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1176" y="134" width="324" height="450" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M1176 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hR)"/>
+<text x="1338" y="176" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#fff" text-anchor="middle">Last</text>
+<g id="icon-fluent-archive-48-filled-1" data-fmw-icon="fluent/archive_48_filled.svg" data-fmw-icon-sha256="fc7bf5cb388bd6c247e787641ed08f9ac109e23b4023ac67b8e17b03b8dc6469" transform="translate(1276.47 208.47) scale(2.56360)" fill="url(#ci-red)"><path d="M8 17.4q.48.1 1 .1h30q.52 0 1-.1v18.35C40 39.2 37.2 42 33.75 42h-19.5A6.25 6.25 0 0 1 8 35.75zM20.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5zM39 6a3 3 0 0 1 3 3v3.5a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/></g>
+<text x="1338" y="352" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#b01616" text-anchor="middle">Retire the forest&#x27;s AD CS</text>
+<circle cx="1203.5" cy="381.9" r="3.74" fill="#c81e1e"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="1218.9" y="389.16" font-weight="400" fill="#1f2a44">Only after the last</tspan><tspan x="1218.9" y="417.76" font-weight="400" fill="#1f2a44">domain controller retires</tspan></text>
+<circle cx="1203.5" cy="449.22" r="3.74" fill="#c81e1e"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="1218.9" y="456.48" font-weight="400" fill="#1f2a44">Server certificates move</tspan><tspan x="1218.9" y="485.08" font-weight="400" fill="#1f2a44">to a standalone CA under</tspan><tspan x="1218.9" y="513.68" font-weight="400" fill="#1f2a44">the same root</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M364 359L395.1 359" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M392.5 346L412 359L392.5 372Z" fill="#5b6f8c"/>
+<path d="M744 359L775.1 359" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M772.5 346L792 359L772.5 372Z" fill="#5b6f8c"/>
+<path d="M1124 359L1155.1 359" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1152.5 346L1172 359L1152.5 372Z" fill="#5b6f8c"/>
+</g>
+</svg>
