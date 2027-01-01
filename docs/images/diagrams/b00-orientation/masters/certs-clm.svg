@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="610" viewBox="0 0 1536 610" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">This book&#x27;s certificates</title>
+<desc id="figure-desc">Platform host (Gitea and IIS) TLS on 443, RADIUS and NPS server certificates in the G0 inventory go to CyberArk Certificate Manager (renews and installs); Domain controller and LDAPS certificates, CRL and OCSP endpoints checked at cutover go to AD CS autoenrollment (renews; the platform only watches); Wi-Fi, VPN and CBA certificates from the pilot go to Intune (renews device certificates).</desc>
+<metadata id="figure-record">
+  <fmw:id>b00-orientation/certs-clm</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b00-orientation/10-retirement-steady-state-and-success.md</fmw:used-in>
+  <fmw:source>docs/books/b00-orientation/10-retirement-steady-state-and-success.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b00-orientation/svg/certs-clm.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="610" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">This Book&#x27;s Certificates</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The engine that renews each one.</text>
+</g>
+<g id="renewed-by-the-platform" data-name="renewed-by-the-platform">
+<rect x="35" y="136" width="882" height="137" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="880" height="135.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="880" height="134" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-unit-1" data-fmw-original="fmw:color:unit" transform="translate(62 163) scale(1.58)"><rect x="10" y="3" width="28" height="42" rx="3.5" fill="url(#ci-orange)"/><path d="M17 15H31M17 24H31" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="35.5" r="2.6" fill="#fff"/></g>
+<text x="164" y="180" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Renewed by the platform</text>
+<circle cx="171.5" cy="208.74" r="3.74" fill="#d96a10"/>
+<text x="186.9" y="216" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Platform host (Gitea and IIS) TLS on 443</text>
+<circle cx="171.5" cy="241.3" r="3.74" fill="#d96a10"/>
+<text x="186.9" y="248.56" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">RADIUS and NPS server certificates in the G0 inventory</text>
+</g>
+<g id="renewed-by" data-name="renewed-by">
+<rect x="1019" y="136" width="482" height="137" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1020" y="135.5" width="480" height="135.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1020" y="134" width="480" height="134" rx="11" fill="#fff" stroke="#e08a35" stroke-width="2.2"/>
+<text x="1044" y="190" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="600" fill="#d96a10">Renews and installs</text>
+<text x="1044" y="226" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">CyberArk Certificate Manager</text>
+<path d="M922 201L997.1 201" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M994.5 188.0L1014 201.0L994.5 214.0Z" fill="#d96a10"/>
+<rect x="1019" y="290" width="482" height="137" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1020" y="289.5" width="480" height="135.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1020" y="288" width="480" height="134" rx="11" fill="#fff" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="1044" y="344" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="600" fill="#5b6f8c">Renews; the platform only watches</text>
+<text x="1044" y="380" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">AD CS autoenrollment</text>
+<path d="M922 355L997.1 355" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M994.5 342.0L1014 355.0L994.5 368.0Z" fill="#5b6f8c"/>
+<rect x="1019" y="444" width="482" height="137" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1020" y="443.5" width="480" height="135.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1020" y="442" width="480" height="134" rx="11" fill="#fff" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="1044" y="498" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="600" fill="#1158dc">Renews device certificates</text>
+<text x="1044" y="534" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">Intune</text>
+<path d="M922 509L997.1 509" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M994.5 496.0L1014 509.0L994.5 522.0Z" fill="#1158dc"/>
+</g>
+<g id="watched-by-the-platform" data-name="watched-by-the-platform">
+<rect x="35" y="290" width="882" height="137" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="289.5" width="880" height="135.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="288" width="880" height="134" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="91.12" cy="388.8" rx="28.09" ry="2.17" fill="#0b1a33" opacity=".16"/>
+<path d="M65.04 320.19L88.11 315.15V389.96L65.04 384.15Z" fill="url(#tw-side)"/><path d="M65.04 320.19L87.11 312.44L115.2 315.15V316.51H88.11Z" fill="#5a667a"/>
+<path d="M88.11 315.15H115.2V387.63L88.11 389.96Z" fill="url(#tw-front)"/><path d="M88.11 315.15V389.96" stroke="#7b889d" stroke-width="0.6"/>
+<rect x="90.82" y="320.19" width="21.67" height="5.27" rx="0.4" fill="#0a0e15" stroke="#3d4859" stroke-width="0.25"/>
+<rect x="91.69" y="324.07" width="19.94" height="0.85" rx="0.31" fill="url(#tw-led)"/>
+<rect x="90.82" y="326.55" width="21.67" height="5.27" rx="0.4" fill="#0a0e15" stroke="#3d4859" stroke-width="0.25"/>
+<rect x="91.69" y="330.42" width="19.94" height="0.85" rx="0.31" fill="url(#tw-led)"/>
+<rect x="90.82" y="332.91" width="21.67" height="5.27" rx="0.4" fill="#0a0e15" stroke="#3d4859" stroke-width="0.25"/>
+<rect x="91.69" y="336.78" width="19.94" height="0.85" rx="0.31" fill="url(#tw-led)"/>
+<rect x="90.82" y="339.26" width="21.67" height="5.27" rx="0.4" fill="#0a0e15" stroke="#3d4859" stroke-width="0.25"/>
+<rect x="91.69" y="343.14" width="19.94" height="0.85" rx="0.31" fill="url(#tw-led)"/>
+<rect x="90.82" y="345.62" width="21.67" height="5.27" rx="0.4" fill="#0a0e15" stroke="#3d4859" stroke-width="0.25"/>
+<rect x="91.69" y="349.49" width="19.94" height="0.85" rx="0.31" fill="url(#tw-led)"/>
+<rect x="90.82" y="353.53" width="21.67" height="25.58" rx="0.4" fill="#0a0e15" stroke="#323c4b" stroke-width="0.25"/>
+<rect x="91.91" y="354.92" width="19.5" height="0.7" rx="0.16" fill="#2b3442"/>
+<rect x="91.91" y="357.05" width="19.5" height="0.7" rx="0.16" fill="#2b3442"/>
+<rect x="91.91" y="359.18" width="19.5" height="0.7" rx="0.16" fill="#2b3442"/>
+<rect x="91.91" y="361.32" width="19.5" height="0.7" rx="0.16" fill="#2b3442"/>
+<rect x="91.91" y="363.45" width="19.5" height="0.7" rx="0.16" fill="#2b3442"/>
+<rect x="91.91" y="365.58" width="19.5" height="0.7" rx="0.16" fill="#2b3442"/>
+<rect x="91.91" y="367.71" width="19.5" height="0.7" rx="0.16" fill="#2b3442"/>
+<rect x="91.91" y="369.84" width="19.5" height="0.7" rx="0.16" fill="#2b3442"/>
+<rect x="91.91" y="371.98" width="19.5" height="0.7" rx="0.16" fill="#2b3442"/>
+<rect x="91.91" y="374.11" width="19.5" height="0.7" rx="0.16" fill="#2b3442"/>
+<rect x="91.91" y="376.24" width="19.5" height="0.7" rx="0.16" fill="#2b3442"/>
+<circle cx="101.66" cy="383.76" r="1.3" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.55"/></g>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(87.84 342.84) scale(1.14)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="164" y="334" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Watched by the platform</text>
+<circle cx="171.5" cy="362.74" r="3.74" fill="#5b6f8c"/>
+<text x="186.9" y="370" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Domain controller and LDAPS certificates</text>
+<circle cx="171.5" cy="395.3" r="3.74" fill="#5b6f8c"/>
+<text x="186.9" y="402.56" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">CRL and OCSP endpoints checked at cutover</text>
+</g>
+<g id="renewed-by-intune" data-name="renewed-by-intune">
+<rect x="35" y="444" width="882" height="137" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="443.5" width="880" height="135.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="442" width="880" height="134" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(62 471) scale(1.58)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-blue)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#0d55d8"/></g>
+<text x="164" y="488" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Renewed by Intune</text>
+<circle cx="171.5" cy="516.74" r="3.74" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="186.9" y="524" font-weight="400" fill="#1f2a44">Wi-Fi, VPN and certificate-based authentication certificates from the</tspan><tspan x="186.9" y="552.6" font-weight="400" fill="#1f2a44">pilot</tspan></text>
+</g>
+</svg>

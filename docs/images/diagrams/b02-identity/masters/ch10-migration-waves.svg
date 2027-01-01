@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="634" viewBox="0 0 1536 634" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Eleven phases in five stages</title>
+<desc id="figure-desc">Five boxes in a left-to-right chain. Phases 0 to 2, foundation, in gray: assess, sync, PHS, Conditional Access in report-only. Phases 3 and 4, objects, in blue: groups, then service accounts. Phases 5 and 6, privilege and policy, in orange: PIM, then Conditional Access enforced in waves. Phases 7 to 9, authentication, in blue: phishing-resistant methods, legacy cutoff, AD FS out. Phase 10, sustain, in purple: lifecycle, reviews, drift detection.</desc>
+<metadata id="figure-record">
+  <fmw:id>b02-identity/ch10-migration-waves</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b02-identity/10-migrating-and-governing.md</fmw:used-in>
+  <fmw:source>docs/books/b02-identity/10-migrating-and-governing.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b02-identity/svg/ch10-migration-waves.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="cl-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#647ba2"/><stop offset="1" stop-color="#4c648c"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="634" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Eleven Phases in Five Stages</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Each stage builds on the one before it.</text>
+</g>
+<g id="foundation" data-name="foundation">
+<rect x="35" y="136" width="266" height="473" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="264" height="471.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="264" height="470" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H290a10 10 0 0 1 10 10V200Z" fill="url(#hSl)"/>
+<text x="168" y="175.46" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#fff" text-anchor="middle">Foundation</text>
+<g id="icon-office-1" data-fmw-original="fmw:color:office" transform="translate(122 218) scale(1.92)"><rect x="4" y="16" width="17" height="28" rx="1.5" fill="url(#cl-slate)"/><rect x="22.5" y="3" width="21" height="41" rx="1.5" fill="url(#ci-slate)"/><path d="M8.5 23H16.5M8.5 29.5H16.5M8.5 36H16.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="27" y="8.5" width="4" height="4" rx="0.5" fill="#fff"/><rect x="35" y="8.5" width="4" height="4" rx="0.5" fill="#fff"/><rect x="27" y="16" width="4" height="4" rx="0.5" fill="#fff"/><rect x="35" y="16" width="4" height="4" rx="0.5" fill="#fff"/><rect x="27" y="23.5" width="4" height="4" rx="0.5" fill="#fff"/><rect x="35" y="23.5" width="4" height="4" rx="0.5" fill="#fff"/><rect x="27" y="31" width="4" height="4" rx="0.5" fill="#fff"/><rect x="35" y="31" width="4" height="4" rx="0.5" fill="#fff"/><rect x="1.5" y="43" width="45" height="2.6" rx="1" fill="url(#ci-slate)"/></g>
+<text x="168" y="340" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#33475f" text-anchor="middle">Phases 0 to 2</text>
+<circle cx="63.5" cy="369.9" r="3.74" fill="#5b6f8c"/>
+<text x="78.9" y="377.16" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Assess</text>
+<circle cx="63.5" cy="408.62" r="3.74" fill="#5b6f8c"/>
+<text x="78.9" y="415.88" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Sync</text>
+<circle cx="63.5" cy="447.34" r="3.74" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="78.9" y="454.6" font-weight="400" fill="#1f2a44">Password hash</tspan><tspan x="78.9" y="483.2" font-weight="400" fill="#1f2a44">sync</tspan></text>
+<circle cx="63.5" cy="514.66" r="3.74" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="78.9" y="521.92" font-weight="400" fill="#1f2a44">Conditional Access</tspan><tspan x="78.9" y="550.52" font-weight="400" fill="#1f2a44">in report-only</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M303 344L318.7 344" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M316.5 333L333 344L316.5 355Z" fill="#5b6f8c"/>
+<path d="M603 344L618.7 344" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M616.5 333L633 344L616.5 355Z" fill="#5b6f8c"/>
+<path d="M903 344L918.7 344" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M916.5 333L933 344L916.5 355Z" fill="#5b6f8c"/>
+<path d="M1203 344L1218.7 344" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1216.5 333L1233 344L1216.5 355Z" fill="#5b6f8c"/>
+</g>
+<g id="objects" data-name="objects">
+<rect x="335" y="136" width="266" height="473" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="336" y="135.5" width="264" height="471.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="336" y="134" width="264" height="470" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M336 200V144a10 10 0 0 1 10-10H590a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="468" y="175.46" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#fff" text-anchor="middle">Objects</text>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(422 218) scale(1.92)"><circle cx="10.5" cy="16" r="5.6" fill="#2c86f5"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#2c86f5"/><circle cx="37.5" cy="16" r="5.6" fill="#4a14c6"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4a14c6"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="468" y="340" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#0b3fb8" text-anchor="middle">Phases 3 and 4</text>
+<circle cx="363.5" cy="369.9" r="3.74" fill="#1158dc"/>
+<text x="378.9" y="377.16" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Groups</text>
+<circle cx="363.5" cy="408.62" r="3.74" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="378.9" y="415.88" font-weight="400" fill="#1f2a44">Then service</tspan><tspan x="378.9" y="444.48" font-weight="400" fill="#1f2a44">accounts</tspan></text>
+</g>
+<g id="privilege-and-policy" data-name="privilege-and-policy">
+<rect x="635" y="136" width="266" height="473" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="636" y="135.5" width="264" height="471.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="636" y="134" width="264" height="470" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M636 200V144a10 10 0 0 1 10-10H890a10 10 0 0 1 10 10V200Z" fill="url(#hO)"/>
+<text x="768" y="175.46" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#fff" text-anchor="middle">Privilege and policy</text>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(722 218) scale(1.92)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-orange)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="768" y="340" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#a04a00" text-anchor="middle">Phases 5 and 6</text>
+<circle cx="663.5" cy="369.9" r="3.74" fill="#d96a10"/>
+<text x="678.9" y="377.16" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">PIM</text>
+<circle cx="663.5" cy="408.62" r="3.74" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="678.9" y="415.88" font-weight="400" fill="#1f2a44">Then Conditional</tspan><tspan x="678.9" y="444.48" font-weight="400" fill="#1f2a44">Access enforced in</tspan><tspan x="678.9" y="473.08" font-weight="400" fill="#1f2a44">waves</tspan></text>
+</g>
+<g id="authentication" data-name="authentication">
+<rect x="935" y="136" width="266" height="473" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="936" y="135.5" width="264" height="471.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="936" y="134" width="264" height="470" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M936 200V144a10 10 0 0 1 10-10H1190a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="1068" y="175.46" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#fff" text-anchor="middle">Authentication</text>
+<g id="icon-fluent-fingerprint-48-filled-1" data-fmw-icon="fluent/fingerprint_48_filled.svg" data-fmw-icon-sha256="cf60f9a0649b876222f2607b9ad9873f78dc914026dd40d502dfef41157a0b54" transform="translate(1013.57 209.57) scale(2.26780)" fill="url(#ci-blue)"><path d="M15.25 9.9c2.32-1.34 5.6-2.02 9.02-1.88 3.43.14 6.83 1.08 9.4 2.8a1.5 1.5 0 1 0 1.66-2.5c-3.12-2.09-7.1-3.14-10.94-3.3s-7.7.59-10.64 2.28a1.5 1.5 0 0 0 1.5 2.6m10.46.9a1.5 1.5 0 0 0-.42 2.97c5.7.8 9.07 4.03 11.1 7.34a22 22 0 0 1 2.84 7.62 1.5 1.5 0 0 0 2.97-.46c-.17-1.05-.9-4.9-3.25-8.73a18 18 0 0 0-13.24-8.75m-6.88 10.5c-3.66 2.95-5.82 9.32-1.85 17.55a1.5 1.5 0 0 1-2.7 1.3c-4.45-9.21-2.3-17.2 2.67-21.19a11.3 11.3 0 0 1 8.7-2.47c3.17.45 6.23 2.3 8.64 5.63a1.5 1.5 0 0 1-2.43 1.76c-2-2.77-4.38-4.1-6.63-4.42a8.3 8.3 0 0 0-6.4 1.84m4.65 19.54c-2.48-5.08-3.2-9.33-2.72-12.1a4.7 4.7 0 0 1 1.32-2.8c.57-.51 1.38-.8 2.53-.7 1.55.15 2.24.65 2.66 1.2.5.67.78 1.63 1.1 3.08l.12.54c.59 2.71 1.38 6.37 5.1 9.2a1.5 1.5 0 0 0 1.82-2.4c-2.82-2.14-3.4-4.79-4-7.54l-.11-.46c-.3-1.38-.7-2.96-1.64-4.22-1.03-1.37-2.57-2.17-4.77-2.38a6.2 6.2 0 0 0-4.8 1.43 7.6 7.6 0 0 0-2.3 4.55c-.6 3.63.37 8.54 2.99 13.91a1.5 1.5 0 0 0 2.7-1.31M11.6 10.96a1.5 1.5 0 0 1-.1 2.12 18 18 0 0 0-3.32 4.16 1.5 1.5 0 0 1-2.6-1.48c.42-.76 1.74-2.92 3.9-4.9a1.5 1.5 0 0 1 2.12.1m24.86 17.51a1.5 1.5 0 1 0-2.94.56c.56 2.97 1.93 5.45 4.43 7a1.5 1.5 0 0 0 1.58-2.56c-1.6-.99-2.62-2.62-3.07-5m-12.33.03a1.5 1.5 0 0 1 1.62 1.37c.46 5.4 3.15 8.8 3.88 9.64a1.5 1.5 0 1 1-2.25 1.98 20 20 0 0 1-4.62-11.37 1.5 1.5 0 0 1 1.37-1.62M20.1 14.23a1.5 1.5 0 0 0-1.19-2.75c-6.86 2.98-10 8.05-11.37 12.62a24 24 0 0 0-.8 9.6 1.5 1.5 0 0 0 2.97-.4c-.12-.87-.46-4.41.7-8.35 1.16-3.88 3.79-8.16 9.7-10.72"/></g>
+<text x="1068" y="340" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#0b3fb8" text-anchor="middle">Phases 7 to 9</text>
+<circle cx="963.5" cy="369.9" r="3.74" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="978.9" y="377.16" font-weight="400" fill="#1f2a44">Phishing-resistant</tspan><tspan x="978.9" y="405.76" font-weight="400" fill="#1f2a44">methods</tspan></text>
+<circle cx="963.5" cy="437.22" r="3.74" fill="#1158dc"/>
+<text x="978.9" y="444.48" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Legacy cutoff</text>
+<circle cx="963.5" cy="475.94" r="3.74" fill="#1158dc"/>
+<text x="978.9" y="483.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">AD FS out</text>
+</g>
+<g id="sustain" data-name="sustain">
+<rect x="1235" y="136" width="266" height="473" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1236" y="135.5" width="264" height="471.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1236" y="134" width="264" height="470" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M1236 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hP)"/>
+<text x="1368" y="175.46" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#fff" text-anchor="middle">Sustain</text>
+<g id="icon-fluent-arrow-sync-24-filled-1" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(1313.57 209.57) scale(4.53560)" fill="url(#ci-purple)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<text x="1368" y="340" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#5a1fcf" text-anchor="middle">Phase 10</text>
+<circle cx="1263.5" cy="369.9" r="3.74" fill="#6a35e0"/>
+<text x="1278.9" y="377.16" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Lifecycle</text>
+<circle cx="1263.5" cy="408.62" r="3.74" fill="#6a35e0"/>
+<text x="1278.9" y="415.88" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Reviews</text>
+<circle cx="1263.5" cy="447.34" r="3.74" fill="#6a35e0"/>
+<text x="1278.9" y="454.6" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Drift detection</text>
+</g>
+</svg>

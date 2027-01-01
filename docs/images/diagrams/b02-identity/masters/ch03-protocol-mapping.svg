@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="966" viewBox="0 0 1536 966" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">One job, two protocols</title>
+<desc id="figure-desc">A three-column table with columns Job, Active Directory, and Microsoft Entra ID. Authenticate a user: Kerberos v5 with NTLM fallback through Negotiate, versus OpenID Connect sign-in with FIDO2 passkeys or certificate-based authentication. Authorize an app call: Kerberos service ticket for an SPN, versus an OAuth 2.0 access token. Read or change the directory: LDAP or LDAPS and ADWS for the PowerShell module, versus the Microsoft Graph REST API over HTTPS. Provision accounts to apps: LDAP binds and custom connectors, versus SCIM 2.0 from the provisioning service. Federate with SaaS: SAML or WS-Federation through AD FS, versus SAML 2.0 or OIDC directly to the tenant. Enforce access policy: Group Policy on domain-joined devices, versus Conditional Access on each sign-in. Bind a session to a device: Kerberos session keys with no device binding of the ticket, versus Token Protection binding the sign-in session token to the device and proof-of-possession tokens for apps.</desc>
+<metadata id="figure-record">
+  <fmw:id>b02-identity/ch03-protocol-mapping</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b02-identity/03-ad-and-entra-side-by-side.md</fmw:used-in>
+  <fmw:source>docs/books/b02-identity/03-ad-and-entra-side-by-side.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b02-identity/svg/ch03-protocol-mapping.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f3f8c"/><stop offset="1" stop-color="#082a63"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient></defs>
+<rect id="background" width="1536" height="966" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">One Job, Two Protocols</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">What each directory uses for the same work.</text>
+</g>
+<g id="table" data-name="table">
+<path d="M36 190V142a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V190Z" fill="url(#hN)"/>
+<text x="120" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff">Job</text>
+<text x="456" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff">Active Directory</text>
+<text x="956" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff">Microsoft Entra ID</text>
+</g>
+<g id="authenticate-a-user" data-name="authenticate-a-user">
+<rect x="36" y="190" width="1464" height="116" rx="0" fill="#fff"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(54 224) scale(1)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-blue)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-blue)"/></g>
+<text x="120" y="256.46" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#0b2a5b">Authenticate a user</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="456" y="241.48" font-weight="500" fill="#1f2a44">Kerberos v5; NTLM fallback through</tspan><tspan x="456" y="270.73" font-weight="500" fill="#1f2a44">Negotiate</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="956" y="241.48" font-weight="400" fill="#1f2a44">OpenID Connect sign-in; FIDO2 passkeys,</tspan><tspan x="956" y="270.73" font-weight="400" fill="#1f2a44">certificate-based authentication</tspan></text>
+<g id="connector-1">
+<path d="M36 306L1500 306" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="authorize-an-app-call" data-name="authorize-an-app-call">
+<rect x="36" y="306" width="1464" height="100" rx="0" fill="#f6f9fe"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(49.60 327.60) scale(1.77480)" fill="url(#ci-blue)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="120" y="364.46" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#0b2a5b">Authorize an app call</text>
+<text x="456" y="364.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="500" fill="#1f2a44">Kerberos service ticket for an SPN</text>
+<text x="956" y="364.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">OAuth 2.0 access token (JWT)</text>
+<g id="connector-2">
+<path d="M36 406L1500 406" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="read-or-change-the-directory" data-name="read-or-change-the-directory">
+<rect x="36" y="406" width="1464" height="116" rx="0" fill="#fff"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(54 440) scale(1)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#0d55d8" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#0d55d8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="120" y="457.19" font-weight="700" fill="#0b2a5b">Read or change the</tspan><tspan x="120" y="487.74" font-weight="700" fill="#0b2a5b">directory</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="456" y="457.48" font-weight="500" fill="#1f2a44">LDAP or LDAPS; ADWS for the PowerShell</tspan><tspan x="456" y="486.73" font-weight="500" fill="#1f2a44">module</tspan></text>
+<text x="956" y="472.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Microsoft Graph REST API over HTTPS</text>
+<g id="connector-3">
+<path d="M36 522L1500 522" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="provision-accounts-to-apps" data-name="provision-accounts-to-apps">
+<rect x="36" y="522" width="1464" height="100" rx="0" fill="#f6f9fe"/>
+<g id="icon-fluent-person-accounts-24-filled-1" data-fmw-icon="fluent/person_accounts_24_filled.svg" data-fmw-icon-sha256="58cdb8818aecff21c759a78a2fc35691564d11c575ba036b999aac72bd59e173" transform="translate(49.60 543.60) scale(2.36640)" fill="url(#ci-blue)"><path d="M13 14.05V14H4.25C3.01 14 2 15 2 16.25v.92q0 .88.51 1.6Q4.85 22 10 22q.53 0 1.04-.03-.04-.23-.04-.47v-5c0-1.2.86-2.22 2-2.45M10 2a5 5 0 1 1 0 10 5 5 0 0 1 0-10m4 13h-.5c-.83 0-1.5.67-1.5 1.5v5c0 .83.67 1.5 1.5 1.5h8c.83 0 1.5-.67 1.5-1.5v-5c0-.83-.67-1.5-1.5-1.5H21v-1.25c0-.97-.78-1.75-1.75-1.75h-3.5c-.97 0-1.75.78-1.75 1.75zm1.5-1.25q.02-.23.25-.25h3.5q.23.02.25.25V15h-4z"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="120" y="565.19" font-weight="700" fill="#0b2a5b">Provision accounts to</tspan><tspan x="120" y="595.74" font-weight="700" fill="#0b2a5b">apps</tspan></text>
+<text x="456" y="580.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="500" fill="#1f2a44">LDAP binds and custom connectors</text>
+<text x="956" y="580.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">SCIM 2.0 from the provisioning service</text>
+<g id="connector-4">
+<path d="M36 622L1500 622" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="federate-with-saas" data-name="federate-with-saas">
+<rect x="36" y="622" width="1464" height="100" rx="0" fill="#fff"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(54 648) scale(1)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-blue)"/></g>
+<text x="120" y="680.46" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#0b2a5b">Federate with SaaS</text>
+<text x="456" y="680.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="500" fill="#1f2a44">SAML or WS-Federation through AD FS</text>
+<text x="956" y="680.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">SAML 2.0 or OIDC directly to the tenant</text>
+<g id="connector-5">
+<path d="M36 722L1500 722" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="enforce-access-policy" data-name="enforce-access-policy">
+<rect x="36" y="722" width="1464" height="100" rx="0" fill="#f6f9fe"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(54 748) scale(1)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-blue)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="120" y="780.46" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#0b2a5b">Enforce access policy</text>
+<text x="456" y="780.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="500" fill="#1f2a44">Group Policy on domain-joined devices</text>
+<text x="956" y="780.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Conditional Access on each sign-in</text>
+<g id="connector-6">
+<path d="M36 822L1500 822" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="bind-a-session-to-a-device" data-name="bind-a-session-to-a-device">
+<rect x="36" y="822" width="1464" height="126" rx="0" fill="#fff"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(54 861) scale(1)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-blue)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#0d55d8"/></g>
+<text x="120" y="893.46" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#0b2a5b">Bind a session to a device</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="456" y="878.48" font-weight="500" fill="#1f2a44">Kerberos session keys; no device binding of</tspan><tspan x="456" y="907.73" font-weight="500" fill="#1f2a44">the ticket</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="956" y="878.48" font-weight="400" fill="#1f2a44">Token Protection binds the sign-in session token</tspan><tspan x="956" y="907.73" font-weight="400" fill="#1f2a44">to the device; proof-of-possession tokens for apps</tspan></text>
+<g id="connector-7">
+<path d="M36 948L1500 948" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="grid" data-name="grid">
+<g id="connector-8">
+<path d="M436 190L436 948" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-9">
+<path d="M936 190L936 948" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<rect x="36" y="132" width="1464" height="816" rx="10" fill="none" stroke="#8fb2e6" stroke-width="1.8"/>
+</g>
+</svg>

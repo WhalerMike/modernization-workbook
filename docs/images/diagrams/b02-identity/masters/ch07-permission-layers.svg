@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1150" viewBox="0 0 1536 1150" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">What a standard account can read</title>
+<desc id="figure-desc">A gray box for the assessment account&#x27;s Authenticated Users token reads three green boxes: the domain partition, the configuration and schema partitions, and AD-integrated DNS. Dashed orange arrows lead to objects that may be hardened or filtered and to replication status, which needs a right. Dashed red arrows lead to three red boxes that are denied without delegation: confidential attributes such as LAPS and BitLocker recovery data, secret attributes such as password hashes, and restricted containers such as Deleted Objects.</desc>
+<metadata id="figure-record">
+  <fmw:id>b02-identity/ch07-permission-layers</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b02-identity/07-read-only-discovery.md</fmw:used-in>
+  <fmw:source>docs/books/b02-identity/07-read-only-discovery.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b02-identity/svg/ch07-permission-layers.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="cl-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ee7f7e"/><stop offset="1" stop-color="#e03b3a"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="1150" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">What a Standard Account Can Read</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Readable by default, readable if nobody hardened it, and denied without delegation.</text>
+</g>
+<g id="authenticated-users-token" data-name="authenticated-users-token">
+<rect x="467" y="132" width="602" height="115" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="468" y="131.5" width="600" height="113.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="468" y="130" width="600" height="112" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(488 150) scale(1.5)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-slate)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-slate)"/></g>
+<text x="580" y="163.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">Authenticated Users token</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"><tspan x="580" y="195.92" font-weight="400" fill="#1f2a44">The assessment account: a standard domain</tspan><tspan x="580" y="222.72" font-weight="400" fill="#1f2a44">account with no added rights</tspan></text>
+</g>
+<g id="domain-partition" data-name="domain-partition">
+<rect x="35" y="320" width="474" height="219" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="319.5" width="472" height="217.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="318" width="472" height="216" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(54 336) scale(1.33)"><circle cx="10.5" cy="16" r="5.6" fill="#15945c"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#15945c"/><circle cx="37.5" cy="16" r="5.6" fill="#15945c"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#15945c"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-green)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-green)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="132" y="362" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#076540">Domain partition</text>
+<text x="132" y="390" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.43" font-weight="600" fill="#0a7a4b">Readable by default</text>
+<circle cx="65.12" cy="421.24" r="3.49" fill="#0a7a4b"/>
+<text x="79.47" y="428" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Users, computers, groups</text>
+<circle cx="65.12" cy="451.17" r="3.49" fill="#0a7a4b"/>
+<text x="79.47" y="457.93" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">OUs and gPLink</text>
+<circle cx="65.12" cy="481.1" r="3.49" fill="#0a7a4b"/>
+<text x="79.47" y="487.86" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">GPO containers</text>
+<circle cx="65.12" cy="511.02" r="3.49" fill="#0a7a4b"/>
+<text x="79.47" y="517.79" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">AdminSDHolder ACL</text>
+</g>
+<g id="configuration-and-schema" data-name="configuration-and-schema">
+<rect x="531" y="320" width="474" height="219" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="532" y="319.5" width="472" height="217.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="532" y="318" width="472" height="216" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-tree-1" data-fmw-original="fmw:color:tree" transform="translate(550 336) scale(1.33)"><path d="M24 14V23M10.5 33V27A4 4 0 0 1 14.5 23H33.5A4 4 0 0 1 37.5 27V33" fill="none" stroke="#08734b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="16.5" y="2.5" width="15" height="14" rx="2.5" fill="url(#ci-green)"/><rect x="3" y="31" width="15" height="14" rx="2.5" fill="url(#ci-green)"/><rect x="30" y="31" width="15" height="14" rx="2.5" fill="url(#ci-green)"/></g>
+<text x="628" y="362" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#076540">Configuration and schema</text>
+<text x="628" y="390" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.43" font-weight="600" fill="#0a7a4b">Readable by default</text>
+<circle cx="561.12" cy="421.24" r="3.49" fill="#0a7a4b"/>
+<text x="575.48" y="428" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Sites, subnets, site links</text>
+<circle cx="561.12" cy="451.17" r="3.49" fill="#0a7a4b"/>
+<text x="575.48" y="457.93" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Certificate templates and CAs</text>
+<circle cx="561.12" cy="481.1" r="3.49" fill="#0a7a4b"/>
+<text x="575.48" y="487.86" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Schema and searchFlags</text>
+</g>
+<g id="ad-integrated-dns" data-name="ad-integrated-dns">
+<rect x="1027" y="320" width="474" height="219" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1028" y="319.5" width="472" height="217.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1028" y="318" width="472" height="216" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(1046 336) scale(1.33)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#08734b" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#08734b" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#08734b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1124" y="362" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#076540">AD-integrated DNS</text>
+<text x="1124" y="390" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.43" font-weight="600" fill="#0a7a4b">Readable by default</text>
+<circle cx="1057.12" cy="421.24" r="3.49" fill="#0a7a4b"/>
+<text x="1071.47" y="428" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Zone objects</text>
+<circle cx="1057.12" cy="451.17" r="3.49" fill="#0a7a4b"/>
+<text x="1071.47" y="457.93" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Record objects (dnsNode)</text>
+</g>
+<g id="hardened-or-filtered-objects" data-name="hardened-or-filtered-objects">
+<rect x="35" y="620" width="474" height="199" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="619.5" width="472" height="197.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="618" width="472" height="196" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-shield-error-48-filled-1" data-fmw-icon="fluent/shield_error_48_filled.svg" data-fmw-icon-sha256="972d3ccb2ced99ed91f0c270497ded9a63b122ddbcb94b1fd5d6439242951a67" transform="translate(48.14 630.14) scale(1.57760)" fill="url(#ci-orange)"><path d="M23.35 4.18c.4-.25.9-.24 1.3 0C33.4 9.53 40.82 10.5 40.9 10.5c.63.08 1.1.61 1.1 1.24V24c0 6.03-3.08 11.4-8.9 15.54a33 33 0 0 1-8.74 4.41q-.18.05-.36.05a2 2 0 0 1-.36-.05 33 33 0 0 1-8.74-4.42C9.08 35.4 6 30.03 6 24V11.74c0-.63.47-1.16 1.1-1.24.09 0 7.5-.97 16.25-6.32M24 31.25a1.75 1.75 0 1 0 0 3.5 1.75 1.75 0 0 0 0-3.5M24 13c-.69 0-1.25.56-1.25 1.25v12.5a1.25 1.25 0 0 0 2.5 0v-12.5c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="132" y="662" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#a04a00">Hardened or filtered objects</text>
+<text x="132" y="690" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.43" font-weight="600" fill="#d96a10">Test, don&#x27;t assume</text>
+<circle cx="65.12" cy="721.24" r="3.49" fill="#d96a10"/>
+<text x="79.47" y="728" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Objects with a modified ACL</text>
+<circle cx="65.12" cy="751.16" r="3.49" fill="#d96a10"/>
+<text x="79.47" y="757.93" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">GPOs with restricted security filtering</text>
+<circle cx="65.12" cy="781.09" r="3.49" fill="#d96a10"/>
+<text x="79.47" y="787.86" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Individual SYSVOL folders</text>
+</g>
+<g id="replication-status" data-name="replication-status">
+<rect x="531" y="620" width="474" height="199" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="532" y="619.5" width="472" height="197.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="532" y="618" width="472" height="196" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-sync-24-filled-1" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(544.14 630.14) scale(3.15520)" fill="url(#ci-orange)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<text x="628" y="662" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#a04a00">Replication status</text>
+<text x="628" y="690" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.43" font-weight="600" fill="#d96a10">Needs a right</text>
+<circle cx="561.12" cy="721.24" r="3.49" fill="#d96a10"/>
+<text x="575.48" y="728" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Monitor Active Directory Replication</text>
+</g>
+<g id="needs-control-access" data-name="needs-control-access">
+<rect x="35" y="906" width="474" height="219" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="905.5" width="472" height="217.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="904" width="472" height="216" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-lock-1" data-fmw-original="fmw:color:lock" transform="translate(54 922) scale(1.33)"><path d="M14.5 22V14.5A9.5 9.5 0 0 1 33.5 14.5V22" fill="none" stroke="url(#ci-red)" stroke-width="5" stroke-linejoin="round"/><rect x="7" y="20" width="34" height="25" rx="4" fill="url(#ci-red)"/><circle cx="24" cy="30.5" r="3.6" fill="#fff"/><rect x="22.3" y="31" width="3.4" height="8" rx="1.7" fill="#fff"/></g>
+<text x="132" y="948" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#b01616">Needs CONTROL_ACCESS</text>
+<text x="132" y="976" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.43" font-weight="600" fill="#c81e1e">Confidential (searchFlags 0x80)</text>
+<circle cx="65.12" cy="1007.24" r="3.49" fill="#c81e1e"/>
+<text x="79.47" y="1014" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">LAPS passwords</text>
+<circle cx="65.12" cy="1037.16" r="3.49" fill="#c81e1e"/>
+<text x="79.47" y="1043.93" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">BitLocker recovery passwords</text>
+<circle cx="65.12" cy="1067.1" r="3.49" fill="#c81e1e"/>
+<text x="79.47" y="1073.86" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">TPM owner information</text>
+</g>
+<g id="never-returned-by-ldap" data-name="never-returned-by-ldap">
+<rect x="531" y="906" width="474" height="219" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="532" y="905.5" width="472" height="217.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="532" y="904" width="472" height="216" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(544.14 916.14) scale(2.36640)" fill="url(#ci-red)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="628" y="948" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#b01616">Never returned by LDAP</text>
+<text x="628" y="976" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.43" font-weight="600" fill="#c81e1e">Secret attributes</text>
+<circle cx="561.12" cy="1007.24" r="3.49" fill="#c81e1e"/>
+<text x="575.48" y="1014" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">unicodePwd, supplementalCredentials</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53"><tspan x="556" y="1074" font-weight="500" fill="#1f2a44">Only through replication with Replicating</tspan><tspan x="556" y="1100.24" font-weight="500" fill="#1f2a44">Directory Changes All</tspan></text>
+</g>
+<g id="administrators-by-default" data-name="administrators-by-default">
+<rect x="1027" y="906" width="474" height="219" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1028" y="905.5" width="472" height="217.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1028" y="904" width="472" height="216" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-folder-1" data-fmw-original="fmw:color:folder" transform="translate(1046 922) scale(1.33)"><path d="M3 11A3.5 3.5 0 0 1 6.5 7.5H17.5L22 12H41.5A3.5 3.5 0 0 1 45 15.5V20H3Z" fill="url(#ci-red)"/><path d="M3 17.5H45V37.5A3.5 3.5 0 0 1 41.5 41H6.5A3.5 3.5 0 0 1 3 37.5Z" fill="url(#cl-red)"/></g>
+<text x="1124" y="948" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#b01616">Administrators by default</text>
+<text x="1124" y="976" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.43" font-weight="600" fill="#c81e1e">Restricted containers</text>
+<circle cx="1057.12" cy="1007.24" r="3.49" fill="#c81e1e"/>
+<text x="1071.47" y="1014" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Deleted Objects</text>
+<circle cx="1057.12" cy="1037.16" r="3.49" fill="#c81e1e"/>
+<text x="1071.47" y="1043.93" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Fine-grained password policies</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M768 246V280M272 280H1264" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M272 280V300" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M261 297.5L272 314L283 297.5Z" fill="#0a7a4b"/>
+<path d="M768 280V300" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M757 297.5L768 314L779 297.5Z" fill="#0a7a4b"/>
+<path d="M1264 280V300" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M1253 297.5L1264 314L1275 297.5Z" fill="#0a7a4b"/>
+<rect x="777" y="251.6" width="73.58" height="29" rx="5" fill="#fff"/>
+<text x="786" y="272" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#076540">reads</text>
+<path d="M272 538L272 599.7" stroke="#d96a10" stroke-width="5" fill="none" stroke-linejoin="round" stroke-dasharray="10 7"/>
+<path d="M261 597.5L272 614L283 597.5Z" fill="#d96a10"/>
+<rect x="281" y="565.6" width="183.68" height="29" rx="5" fill="#fff"/>
+<text x="290" y="586" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#a04a00">unless hardened</text>
+<path d="M768 538L768 599.7" stroke="#d96a10" stroke-width="5" fill="none" stroke-linejoin="round" stroke-dasharray="10 7"/>
+<path d="M757 597.5L768 614L779 597.5Z" fill="#d96a10"/>
+<rect x="777" y="565.6" width="215.82" height="29" rx="5" fill="#fff"/>
+<text x="786" y="586" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#a04a00">status needs a right</text>
+<path d="M272 818L272 885.7" stroke="#c81e1e" stroke-width="5" fill="none" stroke-linejoin="round" stroke-dasharray="10 7"/>
+<path d="M261 883.5L272 900L283 883.5Z" fill="#c81e1e"/>
+<path d="M272 850L660 850L660 885.7" stroke="#c81e1e" stroke-width="5" fill="none" stroke-linejoin="round" stroke-dasharray="10 7"/>
+<path d="M649 883.5L660 900L671 883.5Z" fill="#c81e1e"/>
+<text x="430" y="876" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#b01616" text-anchor="middle">denied</text>
+<path d="M900 818L900 850L1264 850L1264 885.7" stroke="#c81e1e" stroke-width="5" fill="none" stroke-linejoin="round" stroke-dasharray="10 7"/>
+<path d="M1253 883.5L1264 900L1275 883.5Z" fill="#c81e1e"/>
+<text x="1100" y="876" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#b01616" text-anchor="middle">denied</text>
+</g>
+</svg>

@@ -298,7 +298,7 @@ A program can meet every delivery measure and still fail if the outcome measures
 | CRL and OCSP endpoints checked at cutover | CA certificates and CRLs | The hierarchy | AD CS autoenrollment | Revocation monitoring checks them at least daily |
 | Wi-Fi, VPN and CBA certificates from the pilot | Device and user auth (Intune) | Cloud PKI | Intune | Nothing: Intune renews them |
 
-![This book's certificates and the engine that renews each.](../../images/diagrams/b00-orientation/svg/certs-clm.svg){fig-alt="Platform host (Gitea and IIS) TLS on 443, RADIUS and NPS server certificates in the G0 inventory go to CyberArk Certificate Manager (renews and installs); Domain controller and LDAPS certificates, CRL and OCSP endpoints checked at cutover go to AD CS autoenrollment (renews; the platform only watches); Wi-Fi, VPN and CBA certificates from the pilot go to Intune (renews device certificates)."}
+![This book's certificates and the engine that renews each.](../../images/diagrams/b00-orientation/art/certs-clm.png){fig-alt="Platform host (Gitea and IIS) TLS on 443, RADIUS and NPS server certificates in the G0 inventory go to CyberArk Certificate Manager (renews and installs); Domain controller and LDAPS certificates, CRL and OCSP endpoints checked at cutover go to AD CS autoenrollment (renews; the platform only watches); Wi-Fi, VPN and CBA certificates from the pilot go to Intune (renews device certificates)."}
 
 The operating cadence's certificate row therefore watches three engines, not one: Intune for device certificates, AD CS autoenrollment for domain controllers, and the CLM platform for everything else, which also holds the inventory.[^clm-capi][^clm-revmon]
 
