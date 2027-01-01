@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="766" viewBox="0 0 1536 766" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Who gets the ticket, a person or a machine?</title>
+<desc id="figure-desc">Who gets the ticket, a person or a machine? The same finding, two ways to close it. Ticket to a person, which is how most agencies do it: someone logs in because the ticket said so, fixes it by hand as an administrator, and types done; nobody checks. Ticket to a machine, which this book recommends: a person says yes, and that is their whole job; a program runs the saved plan after a practice run, looks again to be sure, and closes the ticket with the proof. The person decides and the machine does the typing, so people have more time for the findings that need thought.</desc>
+<metadata id="figure-record">
+  <fmw:id>b13-governance/ch10-ticket-to-machine</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b13-governance/10-ticket-to-machine.md</fmw:used-in>
+  <fmw:source>docs/books/b13-governance/10-ticket-to-machine.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b13-governance/svg/ch10-ticket-to-machine.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="766" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Who Gets the Ticket: a Person or a Machine?</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The same finding, two ways to close it.</text>
+</g>
+<g id="ticket-to-a-person" data-name="ticket-to-a-person">
+<rect x="35" y="136" width="718" height="443" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="716" height="441.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="716" height="440" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M36 198V144a10 10 0 0 1 10-10H742a10 10 0 0 1 10 10V198Z" fill="url(#hR)"/>
+<text x="56" y="175.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff">Ticket to a person</text>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(66 326) scale(2.5)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-red)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-red)"/></g>
+<text x="220" y="240" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#b01616">How most agencies do it</text>
+<circle cx="226.12" cy="273.92" r="4.17" fill="#c81e1e"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73"><tspan x="243.28" y="282" font-weight="400" fill="#1f2a44">Someone logs in, because the ticket said</tspan><tspan x="243.28" y="313.85" font-weight="400" fill="#1f2a44">so</tspan></text>
+<circle cx="226.12" cy="346.44" r="4.17" fill="#c81e1e"/>
+<text x="243.28" y="354.52" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">They fix it by hand, as an admin</text>
+<circle cx="226.12" cy="387.11" r="4.17" fill="#c81e1e"/>
+<text x="243.28" y="395.19" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">They type &quot;done&quot;</text>
+<circle cx="226.12" cy="427.78" r="4.17" fill="#c81e1e"/>
+<text x="243.28" y="435.86" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">Nobody checks</text>
+</g>
+<g id="ticket-to-a-machine" data-name="ticket-to-a-machine">
+<rect x="783" y="136" width="718" height="443" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="784" y="135.5" width="716" height="441.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="784" y="134" width="716" height="440" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M784 198V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V198Z" fill="url(#hG)"/>
+<text x="804" y="175.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff">Ticket to a machine</text>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(814 326) scale(2.5)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-green)" fill-rule="evenodd"/></g>
+<text x="968" y="240" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#076540">What this book recommends</text>
+<circle cx="974.12" cy="273.92" r="4.17" fill="#0a7a4b"/>
+<text x="991.27" y="282" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">A person says yes. That is their whole job.</text>
+<circle cx="974.12" cy="314.59" r="4.17" fill="#0a7a4b"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73"><tspan x="991.27" y="322.67" font-weight="400" fill="#1f2a44">A program runs the saved plan, after a</tspan><tspan x="991.27" y="354.52" font-weight="400" fill="#1f2a44">practice run</tspan></text>
+<circle cx="974.12" cy="387.11" r="4.17" fill="#0a7a4b"/>
+<text x="991.27" y="395.19" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">It looks again, to be sure</text>
+<circle cx="974.12" cy="427.78" r="4.17" fill="#0a7a4b"/>
+<text x="991.27" y="435.86" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">It closes the ticket, with the proof</text>
+</g>
+<g id="the-person-decides-the-machine-does-the-typing-36-610" data-name="the-person-decides-the-machine-does-the-typing-36-610">
+<rect x="35" y="612" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="611.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="610" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(56 632) scale(1.62)"><circle cx="10.5" cy="16" r="5.6" fill="#7436ee"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#7436ee"/><circle cx="37.5" cy="16" r="5.6" fill="#7436ee"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#7436ee"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-purple)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-purple)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="152" y="680.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">The person decides. The machine does the typing.</text>
+<text x="152" y="717.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">People have more time for the findings that need thought</text>
+</g>
+</svg>

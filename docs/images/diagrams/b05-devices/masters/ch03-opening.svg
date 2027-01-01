@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="704" viewBox="0 0 1536 704" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Where Device and Server Data Lives</title>
+<desc id="figure-desc">Chapter overview. Where Device and Server Data Lives: Many systems know about your laptop. Which one is right? Part 1, Who owns it? The purchase record. Owner, place, purpose (CMDB). Part 2, Is it set up right? The manager. Intune (PCs and phones); Azure Arc (Servers). Part 3, Is it known? The directory. Entra ID (Used for who gets in). Part 4, Is it safe? The guard. Defender (Flaws and attacks). How to match them up: Each has its own ID; Use the serial number (When you can trust it); No match? Find out why. Each fact has one owner. The rest are copies.</desc>
+<metadata id="figure-record">
+  <fmw:id>b05-devices/ch03-opening</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b05-devices/03-where-device-and-server-data-lives.md</fmw:used-in>
+  <fmw:source>docs/books/b05-devices/03-where-device-and-server-data-lives.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="cl-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#7436ee"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="704" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Where Device and Server Data Lives</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Many systems know about your laptop. Which one is right?</text>
+</g>
+<g id="who-owns-it" data-name="who-owns-it">
+<rect x="29" y="130" width="335" height="289" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="30" y="129.5" width="333" height="287.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="30" y="128" width="333" height="286" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M30 220V138a10 10 0 0 1 10-10H353a10 10 0 0 1 10 10V220Z" fill="url(#hP)"/>
+<text x="50" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="72" cy="174" r="24" fill="#fff"/>
+<text x="72" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#6a35e0" text-anchor="middle">1</text>
+<text x="110" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">Who owns it?</text>
+<text x="110" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">The purchase record</text>
+</g>
+<g id="owner-place-purpose-0-244" data-name="owner-place-purpose-0-244">
+<rect x="50" y="244.5" width="293" height="145" rx="9" fill="#fff" stroke="#8250f0" stroke-width="1.7"/>
+<g id="icon-doc-1" data-fmw-original="fmw:color:doc" transform="translate(64 293) scale(1)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-purple)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-purple)"/><path d="M15.5 21H32.5M15.5 28.5H32.5M15.5 36H26" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="124" y="298.5" font-weight="700" fill="#5a1fcf">Owner, place,</tspan><tspan x="124" y="325.5" font-weight="700" fill="#5a1fcf">purpose</tspan></text>
+<text x="124" y="349.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">CMDB</text>
+</g>
+<g id="is-it-set-up-right" data-name="is-it-set-up-right">
+<rect x="410" y="130" width="335" height="289" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="411" y="129.5" width="333" height="287.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="411" y="128" width="333" height="286" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M411 220V138a10 10 0 0 1 10-10H734a10 10 0 0 1 10 10V220Z" fill="url(#hB)"/>
+<text x="431" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="453" cy="174" r="24" fill="#fff"/>
+<text x="453" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#1158dc" text-anchor="middle">2</text>
+<text x="491" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff">Is it set up right?</text>
+<text x="491" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">The manager</text>
+</g>
+<g id="intune-1-238" data-name="intune-1-238">
+<rect x="431" y="238" width="293" height="74" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="1.7"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(445 251) scale(1)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-blue)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#0d55d8"/></g>
+<text x="505" y="270" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#0b3fb8">Intune</text>
+<text x="505" y="294" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">PCs and phones</text>
+</g>
+<g id="azure-arc-1-322" data-name="azure-arc-1-322">
+<rect x="431" y="322" width="293" height="74" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="1.7"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(440.60 330.60) scale(2.36640)" fill="url(#ci-blue)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="505" y="354" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#0b3fb8">Azure Arc</text>
+<text x="505" y="378" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">Servers</text>
+</g>
+<g id="is-it-known" data-name="is-it-known">
+<rect x="791" y="130" width="335" height="289" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="792" y="129.5" width="333" height="287.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="792" y="128" width="333" height="286" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M792 220V138a10 10 0 0 1 10-10H1115a10 10 0 0 1 10 10V220Z" fill="url(#hSl)"/>
+<text x="812" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="834" cy="174" r="24" fill="#fff"/>
+<text x="834" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#5b6f8c" text-anchor="middle">3</text>
+<text x="872" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">Is it known?</text>
+<text x="872" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">The directory</text>
+</g>
+<g id="entra-id-2-257" data-name="entra-id-2-257">
+<rect x="812" y="257" width="293" height="120" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.7"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(826 293) scale(1)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-slate)"/></g>
+<text x="886" y="312" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#33475f">Entra ID</text>
+<text x="886" y="336" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">Used for who gets in</text>
+</g>
+<g id="is-it-safe" data-name="is-it-safe">
+<rect x="1172" y="130" width="335" height="289" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1173" y="129.5" width="333" height="287.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1173" y="128" width="333" height="286" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M1173 220V138a10 10 0 0 1 10-10H1496a10 10 0 0 1 10 10V220Z" fill="url(#hR)"/>
+<text x="1193" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="1215" cy="174" r="24" fill="#fff"/>
+<text x="1215" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#c81e1e" text-anchor="middle">4</text>
+<text x="1253" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">Is it safe?</text>
+<text x="1253" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">The guard</text>
+</g>
+<g id="defender-3-257" data-name="defender-3-257">
+<rect x="1193" y="257" width="293" height="120" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.7"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(1207 293) scale(1)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-red)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1267" y="312" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#b01616">Defender</text>
+<text x="1267" y="336" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">Flaws and attacks</text>
+</g>
+<g id="how-to-match-them-up-434" data-name="how-to-match-them-up-434">
+<rect x="30" y="434" width="1476" height="146" rx="13" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<text x="54" y="472" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">How to match them up</text>
+</g>
+<g id="each-has-its-own-id-b0-434" data-name="each-has-its-own-id-b0-434">
+<rect x="54" y="488" width="466.67" height="72" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.7"/>
+<g id="icon-fluent-tag-48-filled-1" data-fmw-icon="fluent/tag_48_filled.svg" data-fmw-icon-sha256="43fbfd7a3cca70318fb56c875cd62edc6012914d68bf9216661f27b8d12473f5" transform="translate(63.97 497.97) scale(1.08460)" fill="url(#ci-orange)"><path d="M23.49 7.24c.8-.8 1.88-1.24 3-1.24h11.26C40.1 6 42 7.9 42 10.25v11.26c0 1.12-.45 2.2-1.24 3L24.52 40.75a4.25 4.25 0 0 1-6.01 0L7.25 29.5a4.25 4.25 0 0 1 0-6.02zM33.5 17a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"/></g>
+<text x="122" y="531" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#a04a00">Each has its own ID</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48"></text>
+</g>
+<g id="use-the-serial-number-b1-434" data-name="use-the-serial-number-b1-434">
+<rect x="534.67" y="488" width="466.67" height="72" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.7"/>
+<g id="icon-ribbon-1" data-fmw-original="fmw:color:ribbon" transform="translate(548.67 502) scale(0.92)"><path d="M14 25L9 45L17.5 41L24 46L30.5 41L39 45L34 25Z" fill="#cf5200"/><circle cx="24" cy="17.5" r="15" fill="url(#ci-orange)"/><path d="M24 8.5L26.8 14.2L33 15.1L28.5 19.5L29.6 25.7L24 22.8L18.4 25.7L19.5 19.5L15 15.1L21.2 14.2Z" fill="#fff"/></g>
+<text x="602.67" y="519" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#a04a00">Use the serial number</text>
+<text x="602.67" y="542" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="400" fill="#1f2a44">When you can trust it</text>
+</g>
+<g id="no-match-find-out-why-b2-434" data-name="no-match-find-out-why-b2-434">
+<rect x="1015.33" y="488" width="466.67" height="72" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.7"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(1029.33 502) scale(0.92)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#cf5200" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#cf5200" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1083.33" y="531" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#a04a00">No match? Find out why</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48"></text>
+</g>
+<g id="closing-line" data-name="closing-line">
+<rect x="30" y="600" width="1476" height="84" rx="12" fill="#0b2a5b"/>
+<text x="768" y="652" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff" text-anchor="middle">Each fact has one owner. The rest are copies.</text>
+</g>
+</svg>

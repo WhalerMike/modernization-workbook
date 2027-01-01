@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="538" viewBox="0 0 1536 538" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Which Lab Uses Which Certificate Engine? Three labs, three engines.</title>
+<desc id="figure-desc">Which Lab Uses Which Certificate Engine? Three labs, three engines. Make, renew and retire one: Intune. For laptops and phones. Plug in to the network: CyberArk Certificate Manager. For the server that checks you. Sign in with a PIV card: The PIV card system. For the card itself. The network lab is 802.1X with EAP-TLS, and the server is the RADIUS server.</desc>
+<metadata id="figure-record">
+  <fmw:id>b16-people/certs-clm</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b16-people/04-the-implementation-track.md</fmw:used-in>
+  <fmw:source>docs/books/b16-people/04-the-implementation-track.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b16-people/svg/certs-clm.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="538" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Which Lab Uses Which Certificate Engine?</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Three labs, three engines.</text>
+</g>
+<g id="make-renew-and-retire-one" data-name="make-renew-and-retire-one">
+<rect x="35" y="136" width="1466" height="115" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="1464" height="113.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="1464" height="112" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(64 156) scale(1.42)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-green)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#08734b"/></g>
+<text x="160" y="199" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#076540">Make, renew and retire one</text>
+<text x="660" y="199" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#1f2a44">Intune</text>
+<text x="1476" y="199" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="end">For laptops and phones</text>
+</g>
+<g id="fmake-renew-and-retire-one" data-name="fmake-renew-and-retire-one">
+<path d="M580 190L628.4 190" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M626.0 178L644 190L626.0 202Z" fill="#0a7a4b"/>
+</g>
+<g id="plug-in-to-the-network" data-name="plug-in-to-the-network">
+<rect x="35" y="264" width="1466" height="115" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="263.5" width="1464" height="113.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="262" width="1464" height="112" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-mesh-1" data-fmw-original="fmw:color:mesh" transform="translate(64 284) scale(1.42)"><path d="M24 7L41 24L24 41L7 24ZM7 24H41M24 7L16 24L24 41L32 24Z" fill="none" stroke="#0d55d8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="7" r="5" fill="url(#ci-blue)"/><circle cx="41" cy="24" r="5" fill="url(#ci-blue)"/><circle cx="24" cy="41" r="5" fill="url(#ci-blue)"/><circle cx="7" cy="24" r="5" fill="url(#ci-blue)"/></g>
+<text x="160" y="327" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8">Plug in to the network</text>
+<text x="660" y="327" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#1f2a44">CyberArk Certificate Manager</text>
+<text x="1476" y="327" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="end">For the server that checks you</text>
+</g>
+<g id="fplug-in-to-the-network" data-name="fplug-in-to-the-network">
+<path d="M580 318L628.4 318" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M626.0 306L644 318L626.0 330Z" fill="#1158dc"/>
+</g>
+<g id="sign-in-with-a-piv-card" data-name="sign-in-with-a-piv-card">
+<rect x="35" y="392" width="1466" height="115" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="391.5" width="1464" height="113.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="390" width="1464" height="112" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(64 412) scale(1.42)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-slate)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-slate)"/></g>
+<text x="160" y="455" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">Sign in with a PIV card</text>
+<text x="660" y="455" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#1f2a44">The PIV card system</text>
+<text x="1476" y="455" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="end">For the card itself</text>
+</g>
+<g id="fsign-in-with-a-piv-card" data-name="fsign-in-with-a-piv-card">
+<path d="M580 446L628.4 446" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M626.0 434L644 446L626.0 458Z" fill="#5b6f8c"/>
+</g>
+</svg>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="726" viewBox="0 0 1536 726" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Keep the package fresh</title>
+<desc id="figure-desc">Keep the package fresh with small jobs on a steady beat. Every month: run the checks again, update the to-do list, and tell the authorizing official. Every three months: read your cloud providers&#x27; reports, look for old evidence, and check who is behind on training. Every year: an independent assessor tests it, practice the recovery plan, and update the plans. Once a year is the least the law allows for testing, as FISMA says; the rest of the beat is this workbook&#x27;s recommendation.</desc>
+<metadata id="figure-record">
+  <fmw:id>b14-compliance/ch11-keep-it-fresh</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b14-compliance/11-the-authorization-package.md</fmw:used-in>
+  <fmw:source>docs/books/b14-compliance/11-the-authorization-package.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient></defs>
+<rect id="background" width="1536" height="726" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Keep the Package Fresh</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Small jobs, on a steady beat.</text>
+</g>
+<g id="every-month" data-name="every-month">
+<rect x="35" y="136" width="466" height="403" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="464" height="401.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="464" height="400" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H490a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="268" y="178.16" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#fff" text-anchor="middle">Every month</text>
+<g id="icon-fluent-arrow-sync-24-filled-1" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(200.56 207.56) scale(5.62020)" fill="url(#ci-blue)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<circle cx="64.12" cy="359.42" r="4.17" fill="#1158dc"/>
+<text x="81.28" y="367.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">Run the checks again</text>
+<circle cx="64.12" cy="402.54" r="4.17" fill="#1158dc"/>
+<text x="81.28" y="410.62" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">Update the to-do list</text>
+<circle cx="64.12" cy="445.66" r="4.17" fill="#1158dc"/>
+<text x="81.28" y="453.74" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">Tell the authorizing official</text>
+</g>
+<g id="every-three-months" data-name="every-three-months">
+<rect x="535" y="136" width="466" height="403" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="536" y="135.5" width="464" height="401.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="536" y="134" width="464" height="400" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M536 200V144a10 10 0 0 1 10-10H990a10 10 0 0 1 10 10V200Z" fill="url(#hP)"/>
+<text x="768" y="178.16" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#fff" text-anchor="middle">Every three months</text>
+<g id="icon-fluent-book-open-48-filled-1" data-fmw-icon="fluent/book_open_48_filled.svg" data-fmw-icon-sha256="c980c776efbfdfc32b61c3a5cb656990d9aa1710aad0af5dc0295a0fc357d3cf" transform="translate(700.56 207.56) scale(2.81010)" fill="url(#ci-purple)"><path d="M20 8c1.58 0 3 .66 4 1.73A5.5 5.5 0 0 1 28 8h13a3 3 0 0 1 3 3v26a3 3 0 0 1-3 3H28c-1.58 0-3-.66-4-1.73A5.5 5.5 0 0 1 20 40H7a3 3 0 0 1-3-3V11a3 3 0 0 1 3-3zm2.5 26.5v-21A2.5 2.5 0 0 0 20 11H7v26h13a2.5 2.5 0 0 0 2.5-2.5m3-21v21A2.5 2.5 0 0 0 28 37h13V11H28a2.5 2.5 0 0 0-2.5 2.5"/></g>
+<circle cx="564.12" cy="359.42" r="4.17" fill="#6a35e0"/>
+<text x="581.27" y="367.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">Read your cloud providers&#x27; reports</text>
+<circle cx="564.12" cy="402.54" r="4.17" fill="#6a35e0"/>
+<text x="581.27" y="410.62" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">Look for old evidence</text>
+<circle cx="564.12" cy="445.66" r="4.17" fill="#6a35e0"/>
+<text x="581.27" y="453.74" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">Check who is behind on training</text>
+</g>
+<g id="every-year" data-name="every-year">
+<rect x="1035" y="136" width="466" height="403" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036" y="135.5" width="464" height="401.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036" y="134" width="464" height="400" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1036 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hG)"/>
+<text x="1268" y="178.16" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#fff" text-anchor="middle">Every year</text>
+<g id="icon-fluent-calendar-ltr-48-filled-1" data-fmw-icon="fluent/calendar_ltr_48_filled.svg" data-fmw-icon-sha256="bd50b4aacec7025e03addee40cfbae64062cc109a9719b76b61f80c25eaf55e0" transform="translate(1200.56 207.56) scale(2.81010)" fill="url(#ci-green)"><path d="M6 12.25C6 8.8 8.8 6 12.25 6h23.5C39.2 6 42 8.8 42 12.25V14H6zm0 4.25v19.25C6 39.2 8.8 42 12.25 42h23.5C39.2 42 42 39.2 42 35.75V16.5zm12 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m6 2.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M15.5 34a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0"/></g>
+<circle cx="1064.12" cy="359.42" r="4.17" fill="#0a7a4b"/>
+<text x="1081.28" y="367.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">An independent assessor tests it</text>
+<circle cx="1064.12" cy="402.54" r="4.17" fill="#0a7a4b"/>
+<text x="1081.28" y="410.62" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">Practice the recovery plan</text>
+<circle cx="1064.12" cy="445.66" r="4.17" fill="#0a7a4b"/>
+<text x="1081.28" y="453.74" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">Update the plans</text>
+</g>
+<g id="once-a-year-is-the-least-the-law-allows-36-570" data-name="once-a-year-is-the-least-the-law-allows-36-570">
+<rect x="35" y="572" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="571.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="570" width="1464" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(48.86 584.86) scale(1.92270)" fill="url(#ci-orange)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="152" y="640.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Once a year is the least the law allows</text>
+<text x="152" y="677.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">FISMA says so. The rest of the beat is our recommendation.</text>
+</g>
+</svg>

@@ -10,9 +10,9 @@ hide-description: true
 ## Week 1: HR as the source
 
 - [For the CHCO: HR 2.0 and the Contractor Source](../../books/guides/brief-chco.md) (Companion guide, about 3 min). A one-page brief for the meeting that approves the pre-flight.
-- [Book 03 — HR-Driven Identity](../../books/b03-hr-identity/index.md) (Book, 19 chapters, about 7 hr 27 min). HR-Driven Identity Modernization — an enterprise data architecture case study: using Federal HR 2.0 and the Entra ID migration to start HR-driven Entra ID, Active Directory and ICAM on OPM standard attributes.
+- [Book 03 — HR-Driven Identity](../../books/b03-hr-identity/index.md) (Book, 19 chapters, about 7 hr 35 min). HR-Driven Identity Modernization — an enterprise data architecture case study: using Federal HR 2.0 and the Entra ID migration to start HR-driven Entra ID, Active Directory and ICAM on OPM standard attributes.
 
-*Milestone 1: about 7 hr 30 min.*
+*Milestone 1: about 7 hr 38 min.*
 
 ## Week 2: the HR-driven path
 
@@ -22,9 +22,9 @@ hide-description: true
 
 ## Week 3: AI identity governance
 
-- [Book 17 — AI Identity Governance](../../books/b17-ai-identity/index.md) (Book, 11 chapters, about 5 hr 32 min). Why AI agents need identities and owners: what federal AI rules require and don't, the use-case inventory as an identity source, the kinds of AI identity, owners and lifecycle, credentials and least privilege, monitoring and shadow AI….
+- [Book 17 — AI Identity Governance](../../books/b17-ai-identity/index.md) (Book, 11 chapters, about 5 hr 36 min). Why AI agents need identities and owners: what federal AI rules require and don't, the use-case inventory as an identity source, the kinds of AI identity, owners and lifecycle, credentials and least privilege, monitoring and shadow AI….
 
-*Milestone 3: about 5 hr 32 min.*
+*Milestone 3: about 5 hr 36 min.*
 
 ## Week 4: the HCM pipeline
 
@@ -32,5 +32,5 @@ hide-description: true
 
 *Milestone 4: about 47 min.*
 
-**Whole plan:** about 21 hr 20 min of reading and video, plus the labs.
+**Whole plan:** about 21 hr 32 min of reading and video, plus the labs.
 

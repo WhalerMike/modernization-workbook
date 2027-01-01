@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="944" viewBox="0 0 1536 944" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">What to Learn First</title>
+<desc id="figure-desc">What to Learn First: Each step needs the one before it. Basics: Lesson 0. Names and addresses: Lesson 1: DNS. People: Lesson 2: sign-in. Lesson 3: Certificates: Then network, then data (6 and 7). Lesson 4: Admin access: Then the cloud (8). At the same time: Devices, and security: Lessons 5 and 9. Last: Running it every day: Lesson 10. Certificates come before the network: Or you will lock the doors before anyone has a key. Network access control uses device certificates, so certificates must be issued first. Lesson numbers are the modules of the implementation track.</desc>
+<metadata id="figure-record">
+  <fmw:id>b16-people/ch04-build-sequence</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b16-people/04-the-implementation-track.md</fmw:used-in>
+  <fmw:source>docs/books/b16-people/04-the-implementation-track.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b16-people/svg/ch04-build-sequence.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="944" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">What to Learn First</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Each step needs the one before it.</text>
+</g>
+<g id="basics-134" data-name="basics-134">
+<rect x="35" y="136" width="466" height="265" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="464" height="263.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="464" height="262" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-book-open-48-filled-1" data-fmw-icon="fluent/book_open_48_filled.svg" data-fmw-icon-sha256="c980c776efbfdfc32b61c3a5cb656990d9aa1710aad0af5dc0295a0fc357d3cf" transform="translate(213.57 177.57) scale(2.26780)" fill="url(#ci-slate)"><path d="M20 8c1.58 0 3 .66 4 1.73A5.5 5.5 0 0 1 28 8h13a3 3 0 0 1 3 3v26a3 3 0 0 1-3 3H28c-1.58 0-3-.66-4-1.73A5.5 5.5 0 0 1 20 40H7a3 3 0 0 1-3-3V11a3 3 0 0 1 3-3zm2.5 26.5v-21A2.5 2.5 0 0 0 20 11H7v26h13a2.5 2.5 0 0 0 2.5-2.5m3-21v21A2.5 2.5 0 0 0 28 37h13V11H28a2.5 2.5 0 0 0-2.5 2.5"/></g>
+<text x="268" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#33475f" text-anchor="middle">Basics</text>
+<text x="268" y="372.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="middle">Lesson 0</text>
+</g>
+<g id="names-and-addresses-134" data-name="names-and-addresses-134">
+<rect x="535" y="136" width="466" height="265" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="536" y="135.5" width="464" height="263.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="536" y="134" width="464" height="262" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(722 186) scale(1.92)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#2c86f5" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#2c86f5" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#2c86f5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="768" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#0b3fb8" text-anchor="middle">Names and addresses</text>
+<text x="768" y="372.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="middle">Lesson 1: DNS</text>
+</g>
+<g id="people-134" data-name="people-134">
+<rect x="1035" y="136" width="466" height="265" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036" y="135.5" width="464" height="263.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036" y="134" width="464" height="262" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(1222 186) scale(1.92)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-blue)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-blue)"/></g>
+<text x="1268" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#0b3fb8" text-anchor="middle">People</text>
+<text x="1268" y="372.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="middle">Lesson 2: sign-in</text>
+</g>
+<g id="f" data-name="f">
+<path d="M1268 400V416M396 416H1140" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M396 416V426" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M385 423.5L396 440L407 423.5Z" fill="#1158dc"/>
+<path d="M1140 416V426" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1129 423.5L1140 440L1151 423.5Z" fill="#1158dc"/>
+<path d="M1140 416H1271" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+</g>
+<g id="certificates-36-444" data-name="certificates-36-444">
+<rect x="35" y="446" width="722" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="445.5" width="720" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="444" width="720" height="150" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-ribbon-1" data-fmw-original="fmw:color:ribbon" transform="translate(56 466) scale(1.92)"><path d="M14 25L9 45L17.5 41L24 46L30.5 41L39 45L34 25Z" fill="#4a14c6"/><circle cx="24" cy="17.5" r="15" fill="url(#ci-purple)"/><path d="M24 8.5L26.8 14.2L33 15.1L28.5 19.5L29.6 25.7L24 22.8L18.4 25.7L19.5 19.5L15 15.1L21.2 14.2Z" fill="#fff"/></g>
+<text x="166" y="478" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Lesson 3</text>
+<text x="166" y="508" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#5a1fcf">Certificates</text>
+<text x="166" y="545" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Then network, then data (6 and 7)</text>
+</g>
+<g id="admin-access-780-444" data-name="admin-access-780-444">
+<rect x="779" y="446" width="722" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="445.5" width="720" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="444" width="720" height="150" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(791.57 457.57) scale(3.40170)" fill="url(#ci-purple)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="910" y="478" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Lesson 4</text>
+<text x="910" y="508" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#5a1fcf">Admin access</text>
+<text x="910" y="545" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Then the cloud (8)</text>
+</g>
+<g id="devices-and-security-36-630" data-name="devices-and-security-36-630">
+<rect x="35" y="632" width="722" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="631.5" width="720" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="630" width="720" height="130" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(56 652) scale(1.79)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-blue)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#0d55d8"/></g>
+<text x="160" y="664" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">At the same time</text>
+<text x="160" y="694" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#0b3fb8">Devices, and security</text>
+<text x="160" y="731" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Lessons 5 and 9</text>
+</g>
+<g id="running-it-every-day-780-630" data-name="running-it-every-day-780-630">
+<rect x="779" y="632" width="722" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="631.5" width="720" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="630" width="720" height="130" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-calendar-ltr-48-filled-1" data-fmw-icon="fluent/calendar_ltr_48_filled.svg" data-fmw-icon-sha256="bd50b4aacec7025e03addee40cfbae64062cc109a9719b76b61f80c25eaf55e0" transform="translate(792.12 644.12) scale(2.11990)" fill="url(#ci-green)"><path d="M6 12.25C6 8.8 8.8 6 12.25 6h23.5C39.2 6 42 8.8 42 12.25V14H6zm0 4.25v19.25C6 39.2 8.8 42 12.25 42h23.5C39.2 42 42 39.2 42 35.75V16.5zm12 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m6 2.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M15.5 34a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0"/></g>
+<text x="904" y="664" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Last</text>
+<text x="904" y="694" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#076540">Running it every day</text>
+<text x="904" y="731" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Lesson 10</text>
+</g>
+<g id="certificates-come-before-the-network-36-796" data-name="certificates-come-before-the-network-36-796">
+<rect x="35" y="798" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="797.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="796" width="1464" height="126" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-lock-closed-48-filled-1" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(48.86 810.86) scale(1.92270)" fill="url(#ci-red)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text x="152" y="866.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Certificates come before the network</text>
+<text x="152" y="903.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Or you will lock the doors before anyone has a key</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M503 265L518.7 265" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M516.5 254.0L533.0 265.0L516.5 276.0Z" fill="#5b6f8c"/>
+<path d="M1003 265L1018.7 265" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1016.5 254.0L1033.0 265.0L1016.5 276.0Z" fill="#5b6f8c"/>
+</g>
+</svg>

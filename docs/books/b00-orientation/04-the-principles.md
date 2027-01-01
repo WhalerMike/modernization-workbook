@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 The fifteen principles the program runs on, written for leaders, architects and operators who need the rules without the full narrative. Each principle is stated as a short set of rules, the product and policy facts behind it are checked and footnoted, and each one ends with the book and chapter that carries it in depth. Two source rules turned out to be wrong and are corrected here: Intune configuration conflicts and token lifetimes.
 :::
 
+![The chapter on one page.](../../images/diagrams/b00-orientation/art/ch04-opening.png){#fig-ch04-opening fig-alt="Chapter overview. The Modernization Principles: Fifteen rules. Each one points to the book with the details. Part 1, Start with the truth: The base. One true source; Every change leaves a record; Keep looking for drift. Part 2, Change the directory: From places to facts. Use facts, not folders; HR starts each account; Look for what is hidden. Part 3, Change the rest: Devices, data, access. Devices and servers; Who gets in; SQL Server. Part 4, Keep it going: People and proof. Teach people; Zero Trust; Go step by step. The main idea: One place says what should be; Other tools make it so; Then you check. When you are stuck, come back to these."}
+
 ## How to read the principles
 
 The principles fall into five groups. **Foundation** principles (1, 2 and 11) apply to every change in every domain. **Directory and structure** (3, 4, 5) say what replaces the organizational-unit tree. **Devices and policy** (6, 7, 9, 10) govern endpoints, servers and access policy. **Identity and data** (8, 12) cover the HR feed and the database tier. **Program** principles (13, 14, 15) cover people, Zero Trust governance and the overall direction.

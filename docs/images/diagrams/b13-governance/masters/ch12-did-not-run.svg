@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="868" viewBox="0 0 1536 868" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">The check did not run, and that is not a pass</title>
+<desc id="figure-desc">The check did not run, and that is not a pass. Ask why and write down the answer. We do not have the license: buy it, cover it another way or accept it, decided by the license owner. The tool was not connected: fix it and run it again this cycle, by the person who ran it. We do not use that feature: write down why, by the ISSO. The tool cannot check it yet: wait or check it by hand. It failed with an error: fix it or check it by hand. If there is no answer after one cycle, count it out loud as undispositioned, because an empty result is how a broken connection hides.</desc>
+<metadata id="figure-record">
+  <fmw:id>b13-governance/ch12-did-not-run</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b13-governance/12-governance-at-scale.md</fmw:used-in>
+  <fmw:source>docs/books/b13-governance/12-governance-at-scale.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="868" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">The Check Did Not Run. That Is Not a Pass.</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Ask why, and write down the answer.</text>
+</g>
+<g id="we-do-not-have-the-license" data-name="we-do-not-have-the-license">
+<rect x="35" y="136" width="1466" height="101" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="1464" height="99.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="1464" height="98" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-tag-48-filled-1" data-fmw-icon="fluent/tag_48_filled.svg" data-fmw-icon-sha256="43fbfd7a3cca70318fb56c875cd62edc6012914d68bf9216661f27b8d12473f5" transform="translate(59.32 146.32) scale(1.52830)" fill="url(#ci-orange)"><path d="M23.49 7.24c.8-.8 1.88-1.24 3-1.24h11.26C40.1 6 42 7.9 42 10.25v11.26c0 1.12-.45 2.2-1.24 3L24.52 40.75a4.25 4.25 0 0 1-6.01 0L7.25 29.5a4.25 4.25 0 0 1 0-6.02zM33.5 17a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"/></g>
+<text x="154" y="192" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">We do not have the license</text>
+<text x="620" y="191" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Buy it, cover it another way, or accept it</text>
+<text x="1476" y="191" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#d96a10" text-anchor="end">License owner</text>
+</g>
+<g id="the-tool-was-not-connected" data-name="the-tool-was-not-connected">
+<rect x="35" y="248" width="1466" height="101" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="247.5" width="1464" height="99.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="246" width="1464" height="98" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-link-48-filled-1" data-fmw-icon="fluent/link_48_filled.svg" data-fmw-icon-sha256="266ddd3ad17580700148cd962a4eb6abf05f56ec6b0a5e52f88c616435ed2cc8" transform="translate(59.32 258.32) scale(1.52830)" fill="url(#ci-orange)"><path d="M33.25 13c5.84 0 10.6 4.66 10.75 10.46v.79c0 5.84-4.66 10.6-10.46 10.75h-4.79a1.75 1.75 0 0 1-.14-3.5h4.64a7.25 7.25 0 0 0 7.25-7.01v-.74a7.25 7.25 0 0 0-7.01-7.25h-4.74a1.75 1.75 0 0 1-.14-3.5h4.64m-14 0a1.75 1.75 0 0 1 .14 3.5h-4.64a7.25 7.25 0 0 0-7.25 7.01v.74a7.25 7.25 0 0 0 7.01 7.25h4.74a1.75 1.75 0 0 1 .14 3.5h-4.64C8.91 35 4.15 30.34 4 24.54v-.79C4 17.91 8.66 13.15 14.46 13h4.79M14 22.25h20a1.75 1.75 0 0 1 .14 3.5H14a1.75 1.75 0 0 1-.14-3.5zh20z"/></g>
+<text x="154" y="304" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">The tool was not connected</text>
+<text x="620" y="303" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Fix it, and run it again this cycle</text>
+<text x="1476" y="303" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#d96a10" text-anchor="end">The person who ran it</text>
+</g>
+<g id="we-do-not-use-that-feature" data-name="we-do-not-use-that-feature">
+<rect x="35" y="360" width="1466" height="101" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="359.5" width="1464" height="99.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="358" width="1464" height="98" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(59.32 370.32) scale(1.52830)" fill="url(#ci-orange)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="154" y="416" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">We do not use that feature</text>
+<text x="620" y="415" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Write down why</text>
+<text x="1476" y="415" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#d96a10" text-anchor="end">ISSO</text>
+</g>
+<g id="the-tool-cannot-check-it-yet" data-name="the-tool-cannot-check-it-yet">
+<rect x="35" y="472" width="1466" height="101" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="471.5" width="1464" height="99.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="470" width="1464" height="98" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(59.32 482.32) scale(1.52830)" fill="url(#ci-orange)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="154" y="528" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">The tool cannot check it yet</text>
+<text x="620" y="527" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Wait, or check it by hand</text>
+<text x="1476" y="527" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#d96a10" text-anchor="end">The person who ran it</text>
+</g>
+<g id="it-failed-with-an-error" data-name="it-failed-with-an-error">
+<rect x="35" y="584" width="1466" height="101" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="583.5" width="1464" height="99.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="582" width="1464" height="98" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(59.32 594.32) scale(1.52830)" fill="url(#ci-orange)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="154" y="640" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">It failed with an error</text>
+<text x="620" y="639" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Fix it, or check it by hand</text>
+<text x="1476" y="639" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#d96a10" text-anchor="end">The person who ran it</text>
+</g>
+<g id="no-answer-after-one-cycle-count-it-out-loud-36-712" data-name="no-answer-after-one-cycle-count-it-out-loud-36-712">
+<rect x="35" y="714" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="713.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="712" width="1464" height="126" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-eye-48-filled-1" data-fmw-icon="fluent/eye_48_filled.svg" data-fmw-icon-sha256="d619fac91ab219c880d649d5ee251267cceb6662c4bf1f01f6b40814be35e174" transform="translate(48.86 726.86) scale(1.92270)" fill="url(#ci-red)"><path d="M41.56 26.13a1.25 1.25 0 0 0 2.38-.76C43.85 25.1 38.84 10 24 10S4.15 25.1 4.06 25.37c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></g>
+<text x="152" y="782.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">No answer after one cycle? Count it, out loud.</text>
+<text x="152" y="819.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">An empty result is how a broken connection hides</text>
+</g>
+</svg>

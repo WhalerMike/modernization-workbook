@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="756" viewBox="0 0 1536 756" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">One record, and everything else points to it</title>
+<desc id="figure-desc">One record, and everything else points to it: who writes it, who reads it and what comes out. The owners of the facts are HR, identity, assets and infrastructure code; the record says which one owns each fact. The only way to change the record is a reviewed pull request, with checks passed and a second person&#x27;s approval. The authoritative record is kept in one place with its full history: policies, plans and proof, the shape of valid data, and the rules. Running systems read it, never edit it, and keep no private copy. Reports and proof say where they came from: source, version, time and what made them.</desc>
+<metadata id="figure-record">
+  <fmw:id>b13-governance/ch03-record-and-pointers</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b13-governance/03-one-authoritative-record.md</fmw:used-in>
+  <fmw:source>docs/books/b13-governance/03-one-authoritative-record.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b13-governance/svg/ch03-record-and-pointers.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="cl-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fae78"/><stop offset="1" stop-color="#15945c"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient></defs>
+<rect id="background" width="1536" height="756" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">One Record. Everything Else Points to It.</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Who writes it, who reads it, and what comes out.</text>
+</g>
+<g id="hr-identity-assets-code-36-134" data-name="hr-identity-assets-code-36-134">
+<rect x="35" y="136" width="702" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="700" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="700" height="150" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(56 156) scale(1.83)"><circle cx="10.5" cy="16" r="5.6" fill="#ea6f0c"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#ea6f0c"/><circle cx="37.5" cy="16" r="5.6" fill="#ea6f0c"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#ea6f0c"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-orange)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-orange)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="162" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">The owners of the facts</text>
+<text x="162" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#a04a00">HR, identity, assets, code</text>
+<text x="162" y="234" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">The record says which one owns each fact</text>
+</g>
+<g id="a-reviewed-pull-request-800-134" data-name="a-reviewed-pull-request-800-134">
+<rect x="799" y="136" width="702" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="800" y="135.5" width="700" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="800" y="134" width="700" height="150" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-merge-24-filled-1" data-fmw-icon="fluent/merge_24_filled.svg" data-fmw-icon-sha256="ef89b20494ac9597718dbab6c4229ea95dc1f5be646c2bbda08e65a9731b27c4" transform="translate(811.94 147.94) scale(4.33840)" fill="url(#ci-orange)"><path d="M3 7a1 1 0 0 1 1-1h2.76a4 4 0 0 1 2.83 1.17l2.95 2.95a3 3 0 0 0 2.12.88h3.92L15.3 7.71a1 1 0 0 1 1.42-1.41l5 5a1 1 0 0 1 0 1.4l-5 5a1 1 0 0 1-1.42-1.4l3.3-3.3h-3.97a3 3 0 0 0-2.08.88l-2.95 2.95A4 4 0 0 1 6.76 18H4a1 1 0 1 1 0-2h2.76a2 2 0 0 0 1.41-.59l2.95-2.95a5 5 0 0 1 .54-.46 5 5 0 0 1-.54-.46L8.17 8.59A2 2 0 0 0 6.76 8H4a1 1 0 0 1-1-1"/></g>
+<text x="926" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">The only way to change it</text>
+<text x="926" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#a04a00">A reviewed pull request</text>
+<text x="926" y="234" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Checks passed, and a second person approved</text>
+</g>
+<g id="the-authoritative-record-236-350" data-name="the-authoritative-record-236-350">
+<rect x="235" y="352" width="1066" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="236" y="351.5" width="1064" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="236" y="350" width="1064" height="150" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(256 372) scale(2.08)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-purple)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-purple)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="374" y="384" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Kept in one place, with its full history</text>
+<text x="374" y="414" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="34.65" font-weight="700" fill="#5a1fcf">The authoritative record</text>
+<text x="374" y="450.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Policies, plans and proof. The shape of valid data. The rules.</text>
+</g>
+<g id="flow2" data-name="flow2">
+<path d="M768 504V530M386 530H1150" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M386 530V548" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M375 545.5L386 562L397 545.5Z" fill="#6a35e0"/>
+<path d="M1150 530V548" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1139 545.5L1150 562L1161 545.5Z" fill="#6a35e0"/>
+</g>
+<g id="they-read-it-they-never-edit-it-36-566" data-name="they-read-it-they-never-edit-it-36-566">
+<rect x="35" y="568" width="702" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="567.5" width="700" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="566" width="700" height="160" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(47.57 579.57) scale(4.53560)" fill="url(#ci-blue)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="166" y="600" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Running systems</text>
+<text x="166" y="630" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8">They read it. They never edit it.</text>
+<text x="166" y="666.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">And they keep no private copy</text>
+</g>
+<g id="they-say-where-they-came-from-800-566" data-name="they-say-where-they-came-from-800-566">
+<rect x="799" y="568" width="702" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="800" y="567.5" width="700" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="800" y="566" width="700" height="160" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-doc-check-1" data-fmw-original="fmw:color:doc-check" transform="translate(820 588) scale(1.92)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-green)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-green)"/><path d="M15.5 18.5H27M15.5 25H24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 34L24.6 38.4L33 29" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="930" y="600" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Reports and proof</text>
+<text x="930" y="630" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#076540">They say where they came from</text>
+<text x="930" y="666.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Source, version, time, and what made them</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M386 288V314M1150 288V314M386 314H1150M768 314V332" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M757 329.5L768 346L779 329.5Z" fill="#d96a10"/>
+</g>
+</svg>

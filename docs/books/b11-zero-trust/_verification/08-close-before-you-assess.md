@@ -17,7 +17,7 @@ Writer W3. All sources opened October 21, 2026. See the Chapter 04 verification 
 | 9 | 10 of 29 rules attestable by SCuBA; 19 need built architecture | Two kinds | restated-as-design | Federal Compliance series Book 00 (internal decomposition, as the source itself says); linked |
 | 10 | FedRAMP 2026 KSIs: 46 indicators, ten themes; KSI-SVC-ACM automated config management reviewed for drift; KSI-SCR-MON; Recovery Planning | Two kinds | verified (new) | fedramp.gov 2026 Key Security Indicators page |
 | 11 | KSIs apply to cloud service providers | Two kinds; sequence | verified | FedRAMP rule FRR-KSI-01 ("Cloud service providers MUST apply ALL Key Security Indicators...") as returned by a fedramp.gov search result; the 2026 page lists indicators |
-| 12 | ILLUSTRATIVE MS.AAD.1.1v1 [N]/[X]/[Y] example | Callout | kept, labelled illustrative | Source callout |
+| 12 | MS.AAD.1.1v1 example | Callout | restated as a hypothetical example with no figures (January 1, 2027); the source callout had blanks for its figures | Source callout |
 | 13 | Six-phase sequence (Understand … Authorize) with assessment at phase 5 | Sequence | restated-as-design | Program sequence. Phase 1 note softened: a read-only first run may inform the gap list |
 | 14 | RMF order Implement → Assess → Authorize → Monitor | Sequence | verified (new) | NIST SP 800-37 Rev. 2 page |
 | 15 | New tenants: mandatory baselines + continuous monitoring before ATO | Sequence | verified | BOD 25-01 Required Action 5 |

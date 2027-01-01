@@ -205,3 +205,18 @@ Zero Trust closure update, November 11, 2026, Phase 4: the conventions in Book 0
 |---|---|---|---|---|---|
 | P4-1 | 'The program requires 90 days of parallel operation' relabeled as the program's gate (Risk-based recommended) | Phase 5, gate 3 | corrected (authority label) | Program design | Nov 11, 2026 |
 | P4-2 | How template mapping, change safety, control states and evidence for the six phases | The migration against the workbook's conventions | restated-as-design | Program design | Nov 11, 2026 |
+
+## Replacing domain-join DNS registration (January 1, 2027)
+
+New section, "Replace what domain join did for DNS". The commands were checked for names and parameters; the sequence hasn't been run in a lab.
+
+| # | Claim (short) | Where | Verdict | Source | Checked |
+|---|---|---|---|---|---|
+| DJ-1 | Secure dynamic update only in AD-integrated zones, Kerberos only; dedicated DHCP account; credentials not backed up; remote access clients don't register by default | Whole section | verified | Learn, Dynamic update | Jan 1, 2027 |
+| DJ-2 | The Windows method ends with the last domain controller | Two stages | inferred from DJ-1; Microsoft doesn't state it; needs a DNS engineer's review | Program reasoning | Jan 1, 2027 |
+| DJ-3 | Microsoft's AD DS to Entra ID transition page doesn't mention DNS, DHCP or device names | Introduction | verified (stored copy of Nov 2, 2026) | Learn, Road to the cloud | Jan 1, 2027 |
+| DJ-4 | `Set-DhcpServerv4DnsSetting` and `Add-DhcpServerv4Policy` parameters; policy by FQDN with a DNS suffix for non-member devices | Stage 1, steps 3 and 4 | verified | Learn cmdlet references | Jan 1, 2027 |
+| DJ-5 | `DNS_PrimaryDnsSuffix` needs a restart; `DNS_RegistrationEnabled` disabled stops registration | Stage 1, step 5 | verified; behavior on Entra joined devices isn't described by Learn | Learn, ADMX_DnsClient CSP | Jan 1, 2027 |
+| DJ-6 | NIOS refuses updates by default; Interim is the default update method; TSIG authenticates updates | Stage 2 | partly verified (search excerpts; full pages couldn't be opened) | Infoblox documentation | Jan 1, 2027 |
+| DJ-7 | Names written by Microsoft DHCP can fail to update after a move to NIOS | Stage 2, item 3 | carried from the device-naming research (October 22, 2026) | Infoblox documentation | Oct 22, 2026 |
+| DJ-8 | `Add-DnsServerPrimaryZone`, `Set-DhcpServerDnsCredential`, `Add-DnsServerResourceRecordA` and `Search-AzGraph` parameters | Commands | not rechecked today except `Set-DhcpServerDnsCredential`; confirm in the lab run | Learn | Jan 1, 2027 |

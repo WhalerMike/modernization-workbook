@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="718" viewBox="0 0 1536 718" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">One Reset, Done Two Ways</title>
+<desc id="figure-desc">One Reset, Done Two Ways: &quot;My sign-in app stopped working. Please reset it.&quot; The old way: Fast, and dangerous. The technician looks up the name; Nobody checks who is asking; One click removes the old method; The next person to sign up owns the account. The new way: Safe, and still quick. Prove who you are first; Powerful account? A second person agrees; The pass goes by a different channel; A record is saved, and an alert goes out. The check makes all the difference: Without it, a caller can walk away with the account. The pass is a Temporary Access Pass, and the technician works under a just-in-time role limited to the task.</desc>
+<metadata id="figure-record">
+  <fmw:id>b15-day2-operations/ch01-one-reset-two-ways</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b15-day2-operations/01-the-help-desk-decides.md</fmw:used-in>
+  <fmw:source>docs/books/b15-day2-operations/01-the-help-desk-decides.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b15-day2-operations/svg/ch01-one-reset-two-ways.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="718" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">One Reset, Done Two Ways</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">&quot;My sign-in app stopped working. Please reset it.&quot;</text>
+</g>
+<g id="the-old-way" data-name="the-old-way">
+<rect x="35" y="136" width="718" height="403" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="716" height="401.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="716" height="400" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M36 198V144a10 10 0 0 1 10-10H742a10 10 0 0 1 10 10V198Z" fill="url(#hR)"/>
+<text x="56" y="175.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff">The old way</text>
+<g id="icon-fluent-person-warning-48-filled-1" data-fmw-icon="fluent/person_warning_48_filled.svg" data-fmw-icon-sha256="98d7bb7b2d83c50b47ad0e3e7f9a38f0803c5549a46588569864cce9153b62c9" transform="translate(55.01 295.01) scale(2.95800)" fill="url(#ci-red)"><path d="M24 4a10 10 0 1 0 0 20 10 10 0 0 0 0-20M12.25 28A4.25 4.25 0 0 0 8 32.25V33c0 3.76 1.94 6.57 4.92 8.38 2.47 1.5 5.64 2.33 9.1 2.56-.08-.8.06-1.66.46-2.46L29.22 28zm31.24 18h-17a2.5 2.5 0 0 1-2.23-3.62l8.5-17a2.5 2.5 0 0 1 4.47 0l8.5 17A2.5 2.5 0 0 1 43.49 46M36 31a1 1 0 1 0-2 0v6a1 1 0 1 0 2 0zm-1 11.25a1.25 1.25 0 1 0 0-2.5 1.25 1.25 0 0 0 0 2.5"/></g>
+<text x="220" y="240" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#b01616">Fast, and dangerous</text>
+<circle cx="226.12" cy="273.92" r="4.17" fill="#c81e1e"/>
+<text x="243.28" y="282" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">The technician looks up the name</text>
+<circle cx="226.12" cy="314.59" r="4.17" fill="#c81e1e"/>
+<text x="243.28" y="322.67" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">Nobody checks who is asking</text>
+<circle cx="226.12" cy="355.26" r="4.17" fill="#c81e1e"/>
+<text x="243.28" y="363.34" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">One click removes the old method</text>
+<circle cx="226.12" cy="395.93" r="4.17" fill="#c81e1e"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73"><tspan x="243.28" y="404.01" font-weight="400" fill="#1f2a44">The next person to sign up owns the</tspan><tspan x="243.28" y="435.86" font-weight="400" fill="#1f2a44">account</tspan></text>
+</g>
+<g id="the-new-way" data-name="the-new-way">
+<rect x="783" y="136" width="718" height="403" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="784" y="135.5" width="716" height="401.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="784" y="134" width="716" height="400" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M784 198V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V198Z" fill="url(#hG)"/>
+<text x="804" y="175.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff">The new way</text>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(814 306) scale(2.5)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-green)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="968" y="240" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#076540">Safe, and still quick</text>
+<circle cx="974.12" cy="273.92" r="4.17" fill="#0a7a4b"/>
+<text x="991.27" y="282" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">Prove who you are first</text>
+<circle cx="974.12" cy="314.59" r="4.17" fill="#0a7a4b"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73"><tspan x="991.27" y="322.67" font-weight="400" fill="#1f2a44">Powerful account? A second person</tspan><tspan x="991.27" y="354.52" font-weight="400" fill="#1f2a44">agrees</tspan></text>
+<circle cx="974.12" cy="387.11" r="4.17" fill="#0a7a4b"/>
+<text x="991.27" y="395.19" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">The pass goes by a different channel</text>
+<circle cx="974.12" cy="427.78" r="4.17" fill="#0a7a4b"/>
+<text x="991.27" y="435.86" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">A record is saved, and an alert goes out</text>
+</g>
+<g id="the-check-makes-all-the-difference-36-570" data-name="the-check-makes-all-the-difference-36-570">
+<rect x="35" y="572" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="571.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="570" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(48.86 584.86) scale(2.88405)" fill="url(#ci-purple)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="152" y="640.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">The check makes all the difference</text>
+<text x="152" y="677.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Without it, a caller can walk away with the account</text>
+</g>
+</svg>

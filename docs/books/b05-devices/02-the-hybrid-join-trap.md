@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 Why a control scored as a multi-quarter program, "all sign-in activity comes from managed devices," can be satisfied on paper by a near-effortless tenant switch. How the switch works, step by step. What Microsoft now recommends for new and existing devices, and why hybrid join is a waypoint rather than an end state. The loss ledger an ungoverned flip runs up, what hybrid join never covers, and the governed path that reaches the same end state with every change owned and evidenced.
 :::
 
+![The chapter on one page.](../../images/diagrams/b05-devices/art/ch02-opening.png){#fig-ch02-opening fig-alt="Chapter overview. The Hybrid Join Trap: One switch makes the chart look good. It does not fix much. Part 1, It is easy: Two changes. Sync the computers; Tell them where the cloud is; PCs join by themselves. Part 2, What you lose: If no one plans it. Who owns each PC; Two records for one PC; Why it changed. Part 3, Do it right: Same end, with proof. Name an owner first; Go in waves; Set an end date. What it does not cover: Macs, phones, Linux; Personal devices and guests; Servers need their own plan. Hybrid is a stop on the way. Microsoft says so, too."}
+
 ## A program that turns out to be a switch
 
 A common Zero Trust baseline control reads, in full, "All sign-in activity comes from managed devices." In practice it is satisfied by Conditional Access policy that grants access only from a device that is marked compliant by Intune or is Microsoft Entra hybrid joined. Microsoft publishes exactly that policy as a template, with the grant controls "Require device to be marked as compliant" and "Require Microsoft Entra hybrid joined device" and the instruction to create it in report-only mode first.[^c02-ca-policy]

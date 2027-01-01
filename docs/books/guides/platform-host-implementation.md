@@ -677,7 +677,7 @@ Each KSI appears only beside a control it cites in [Book 13, Appendix A](../b13-
 
 The records support these controls; the agency's assessor decides whether a control is satisfied. KSIs are FedRAMP 20x indicators for cloud service providers: the agency lines its own evidence up with what its providers report against them and doesn't report KSIs itself.
 
-**Where agencies are.** *Design guidance, from the program's experience:* a repository server is usually built once by hand and then left, its configuration known only to whoever built it, and its interfaces found by an assessor rather than listed by the owner. The guide's order (manifest first, then milestones, then a daily check against the list) is meant to replace that with a build anyone can repeat and a record of every day since.
+**Where agencies are.** *Design guidance, the starting state this guide assumes:* a repository server is usually built once by hand and then left, its configuration known only to whoever built it, and its interfaces found by an assessor rather than listed by the owner. The guide's order (manifest first, then milestones, then a daily check against the list) is meant to replace that with a build anyone can repeat and a record of every day since.
 
 ## RACI {#raci}
 

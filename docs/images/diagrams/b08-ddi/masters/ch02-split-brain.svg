@@ -1,72 +1,163 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="780" viewBox="0 0 1536 780" role="img" aria-labelledby="figure-title figure-desc">
-<title id="figure-title">Same name, two answers</title>
-<desc id="figure-desc">Someone looks up app.agency.example. The on-premises resolver answers with a private address, so traffic stays inside. A cloud resolver answers with a public address, so traffic goes out. This is split-horizon when it is on purpose: designed, written down and governed. It is split-brain when it is by accident: two systems drifted apart.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1318" viewBox="0 0 1536 1318" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Same name, different answer, depending on where you ask</title>
+<desc id="figure-desc">Same name, different answer: it depends on where you ask. The same lookup of app.agency.example is made from four places at the same moment. In the office, the office DNS server answers 10.1.0.4, a private address, and traffic stays on the agency network, as planned. In Azure, Azure DNS gives the same private address, as planned. On the internet, public DNS answers 203.0.113.10, a public address, and traffic goes to the public front door, as planned. In AWS, where a forwarding rule is missing, AWS DNS gives the public address when it should have been private, so traffic is blocked or goes around your controls; nobody planned this. DNS does not see where you are: it sees which server you asked and from which network. At home on a VPN that uses office DNS, you get the office answer. In the office with a browser that uses its own DNS, you get the outside answer. On purpose, this is split-horizon DNS: someone wrote down who gets which answer, each place gets the answer it should, and it is checked when anything changes. By accident, it is split-brain DNS, as this book uses the word: one copy changed and another did not, the name still works so no alarm goes off, and it shows up as access denied or a slow app. Two answers are not the fault; an answer nobody planned is. Microsoft uses split-brain for the planned kind too. Addresses are examples.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch02-split-brain</fmw:id>
   <fmw:status>approved</fmw:status>
   <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
-  <fmw:version>1</fmw:version>
+  <fmw:version>2</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/02-split-brain-dns.md</fmw:used-in>
   <fmw:source>docs/books/b08-ddi/02-split-brain-dns.md</fmw:source>
   <fmw:source>docs/images/diagrams/b08-ddi/svg/ch02-split-brain.svg (the diagram it replaces)</fmw:source>
 </metadata>
-<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
-<rect id="background" width="1536" height="780" fill="#ffffff"/>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="1318" fill="#ffffff"/>
 <g id="heading" data-name="heading">
-<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Same Name, Two Answers</text>
-<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">That can be a design, or a fault.</text>
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Same Name, Different Answer. It Depends Where You Ask.</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The same lookup, made from four places at the same moment.</text>
 </g>
-<g id="app-agency-example-36-290" data-name="app-agency-example-36-290">
-<rect x="35" y="292" width="362" height="193" rx="12" fill="#0b2a5b" opacity=".05"/>
-<rect x="36" y="291.5" width="360" height="191.5" rx="11" fill="#0b2a5b" opacity=".08"/>
-<rect x="36" y="290" width="360" height="190" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
-<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(56 312) scale(1.38)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#33486e" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#33486e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
-<text x="140" y="324" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Someone looks up</text>
-<text x="140" y="354" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#33475f">app.agency.example</text>
+<g id="name" data-name="name">
+<rect x="30" y="126" width="1476" height="62" rx="11" fill="#0b2a5b"/>
+<text x="768" y="167" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="33.6" font-weight="700" fill="#fff" text-anchor="middle">app.agency.example</text>
 </g>
-<g id="private-address-560-134" data-name="private-address-560-134">
-<rect x="559" y="136" width="942" height="169" rx="12" fill="#0b2a5b" opacity=".05"/>
-<rect x="560" y="135.5" width="940" height="167.5" rx="11" fill="#0b2a5b" opacity=".08"/>
-<rect x="560" y="134" width="940" height="166" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
-<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(580 156) scale(1.88)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-blue)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
-<text x="688" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">On-premises resolver</text>
-<text x="688" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#0b3fb8">Private address</text>
-<text x="688" y="234.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Traffic stays inside</text>
+<g id="side-labels" data-name="side-labels">
+
 </g>
-<g id="public-address-560-400" data-name="public-address-560-400">
-<rect x="559" y="402" width="942" height="169" rx="12" fill="#0b2a5b" opacity=".05"/>
-<rect x="560" y="401.5" width="940" height="167.5" rx="11" fill="#0b2a5b" opacity=".08"/>
-<rect x="560" y="400" width="940" height="166" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
-<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(580 422) scale(1.88)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-orange)"/></g>
-<text x="688" y="434" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Cloud resolver</text>
-<text x="688" y="464" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#a04a00">Public address</text>
-<text x="688" y="500.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Traffic goes out</text>
+<g id="arrowin-the-office" data-name="arrowin-the-office">
+<path d="M210 190L210 201.7" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M199 199.5L210 216L221 199.5Z" fill="#5b6f8c"/>
 </g>
-<g id="on-purpose-36-600" data-name="on-purpose-36-600">
-<rect x="35" y="602" width="722" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
-<rect x="36" y="601.5" width="720" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
-<rect x="36" y="600" width="720" height="150" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
-<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(48.31 614.31) scale(2.07060)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
-<text x="158" y="634" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Split-horizon</text>
-<text x="158" y="664" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#076540">On purpose</text>
-<text x="158" y="700.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Designed, written down and governed</text>
+<g id="in-the-office" data-name="in-the-office">
+<rect x="29" y="222" width="362" height="501" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="30" y="221.5" width="360" height="499.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="30" y="220" width="360" height="498" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M30 282V230a10 10 0 0 1 10-10H380a10 10 0 0 1 10 10V282Z" fill="url(#hB)"/>
+<text x="50" y="260.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<text x="210" y="260" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff" text-anchor="middle">In the office</text>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(174 296) scale(1.5)"><circle cx="10.5" cy="16" r="5.6" fill="#2c86f5"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#2c86f5"/><circle cx="37.5" cy="16" r="5.6" fill="#4a14c6"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4a14c6"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="210" y="392" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44" text-anchor="middle">asks</text>
+<text x="210" y="420" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#0b3fb8" text-anchor="middle">Office DNS server</text>
+<rect x="54" y="466" width="312" height="92" rx="10" fill="#6a35e0"/>
+<text x="210" y="507" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="34.65" font-weight="700" fill="#fff" text-anchor="middle">10.1.0.4</text>
+<text x="210" y="541" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="500" fill="#fff" text-anchor="middle">Private address</text>
+<text x="210" y="590" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44" text-anchor="middle">Stays on the agency network</text>
+<rect x="54" y="664" width="312" height="42" rx="8" fill="#0a7a4b"/>
+<text x="210" y="692" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#fff" text-anchor="middle">As planned</text>
 </g>
-<g id="by-accident-780-600" data-name="by-accident-780-600">
-<rect x="779" y="602" width="722" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
-<rect x="780" y="601.5" width="720" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
-<rect x="780" y="600" width="720" height="150" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
-<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(792.31 614.31) scale(2.07060)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
-<text x="902" y="634" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">Split-brain</text>
-<text x="902" y="664" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#b01616">By accident</text>
-<text x="902" y="700.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Two systems drifted apart</text>
+<g id="arrowin-azure" data-name="arrowin-azure">
+<path d="M582 190L582 201.7" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M571 199.5L582 216L593 199.5Z" fill="#5b6f8c"/>
 </g>
-<g id="flow" data-name="flow">
-<path d="M400 385H478M478 217V483" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
-<path d="M478 217L539.1 217" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
-<path d="M536.5 204L556 217L536.5 230Z" fill="#1158dc"/>
-<path d="M478 483L539.1 483" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
-<path d="M536.5 470L556 483L536.5 496Z" fill="#d96a10"/>
+<g id="in-azure" data-name="in-azure">
+<rect x="401" y="222" width="362" height="501" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="402" y="221.5" width="360" height="499.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="402" y="220" width="360" height="498" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M402 282V230a10 10 0 0 1 10-10H752a10 10 0 0 1 10 10V282Z" fill="url(#hB)"/>
+<text x="422" y="260.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<text x="582" y="260" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff" text-anchor="middle">In Azure</text>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(546 296) scale(1.5)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-blue)"/></g>
+<text x="582" y="392" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44" text-anchor="middle">asks</text>
+<text x="582" y="420" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#0b3fb8" text-anchor="middle">Azure DNS</text>
+<rect x="426" y="466" width="312" height="92" rx="10" fill="#6a35e0"/>
+<text x="582" y="507" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="34.65" font-weight="700" fill="#fff" text-anchor="middle">10.1.0.4</text>
+<text x="582" y="541" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="500" fill="#fff" text-anchor="middle">Private address</text>
+<text x="582" y="590" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44" text-anchor="middle">Stays on the agency network</text>
+<rect x="426" y="664" width="312" height="42" rx="8" fill="#0a7a4b"/>
+<text x="582" y="692" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#fff" text-anchor="middle">As planned</text>
+</g>
+<g id="arrowon-the-internet" data-name="arrowon-the-internet">
+<path d="M954 190L954 201.7" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M943 199.5L954 216L965 199.5Z" fill="#5b6f8c"/>
+</g>
+<g id="on-the-internet" data-name="on-the-internet">
+<rect x="773" y="222" width="362" height="501" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="774" y="221.5" width="360" height="499.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="774" y="220" width="360" height="498" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M774 282V230a10 10 0 0 1 10-10H1124a10 10 0 0 1 10 10V282Z" fill="url(#hB)"/>
+<text x="794" y="260.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<text x="954" y="260" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff" text-anchor="middle">On the internet</text>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(918 296) scale(1.5)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#2c86f5" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#2c86f5" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#2c86f5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="954" y="392" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44" text-anchor="middle">asks</text>
+<text x="954" y="420" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#0b3fb8" text-anchor="middle">Public DNS</text>
+<rect x="798" y="466" width="312" height="92" rx="10" fill="#d96a10"/>
+<text x="954" y="507" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="34.65" font-weight="700" fill="#fff" text-anchor="middle">203.0.113.10</text>
+<text x="954" y="541" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="500" fill="#fff" text-anchor="middle">Public address</text>
+<text x="954" y="590" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44" text-anchor="middle">Goes to the public front door</text>
+<rect x="798" y="664" width="312" height="42" rx="8" fill="#0a7a4b"/>
+<text x="954" y="692" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#fff" text-anchor="middle">As planned</text>
+</g>
+<g id="arrowin-aws" data-name="arrowin-aws">
+<path d="M1326 190L1326 201.7" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1315 199.5L1326 216L1337 199.5Z" fill="#5b6f8c"/>
+</g>
+<g id="in-aws" data-name="in-aws">
+<rect x="1145" y="222" width="362" height="501" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1146" y="221.5" width="360" height="499.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1146" y="220" width="360" height="498" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M1146 282V230a10 10 0 0 1 10-10H1496a10 10 0 0 1 10 10V282Z" fill="url(#hR)"/>
+<text x="1166" y="260.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<text x="1326" y="260" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff" text-anchor="middle">In AWS</text>
+<g id="icon-cloud-2" data-fmw-original="fmw:color:cloud" transform="translate(1290 296) scale(1.5)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-red)"/></g>
+<text x="1326" y="392" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44" text-anchor="middle">asks</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" text-anchor="middle"><tspan x="1326" y="420" font-weight="700" fill="#b01616">AWS DNS, with a rule</tspan><tspan x="1326" y="447.6" font-weight="700" fill="#b01616">missing</tspan></text>
+<rect x="1170" y="466" width="312" height="92" rx="10" fill="#d96a10"/>
+<text x="1326" y="507" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="34.65" font-weight="700" fill="#fff" text-anchor="middle">203.0.113.10</text>
+<text x="1326" y="541" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="500" fill="#fff" text-anchor="middle">Public address</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" text-anchor="middle"><tspan x="1326" y="590" font-weight="400" fill="#1f2a44">Should have been private:</tspan><tspan x="1326" y="616.66" font-weight="400" fill="#1f2a44">blocked, or around your</tspan><tspan x="1326" y="643.32" font-weight="400" fill="#1f2a44">controls</tspan></text>
+<rect x="1170" y="664" width="312" height="42" rx="8" fill="#c81e1e"/>
+<text x="1326" y="692" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#fff" text-anchor="middle">Nobody planned this</text>
+</g>
+<g id="dns-does-not-see-where-you-are-it-sees-which-server-you-asked-and-from-which-network-30" data-name="dns-does-not-see-where-you-are-it-sees-which-server-you-asked-and-from-which-network-30">
+<rect x="30" y="736" width="1476" height="178" rx="13" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="54" y="776" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">DNS does not see where you are. It sees which server you asked, and from which network.</text>
+</g>
+<g id="at-home-on-a-vpn-that-uses-office-dns-54-794" data-name="at-home-on-a-vpn-that-uses-office-dns-54-794">
+<rect x="54" y="794" width="702" height="100" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.7"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(68 813) scale(1.29)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-slate)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#33486e"/></g>
+<text x="146" y="840.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#33475f">At home, on a VPN that uses office DNS</text>
+<text x="146" y="867.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">You get the office answer</text>
+</g>
+<g id="in-the-office-but-the-browser-uses-its-own-dns-780-794" data-name="in-the-office-but-the-browser-uses-its-own-dns-780-794">
+<rect x="780" y="794" width="702" height="100" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.7"/>
+<g id="icon-globe-2" data-fmw-original="fmw:color:globe" transform="translate(794 813) scale(1.29)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#33486e" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#33486e" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#33486e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="872" y="840.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#33475f">In the office, but the browser uses its own DNS</text>
+<text x="872" y="867.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">You get the outside answer</text>
+</g>
+<g id="on-purpose" data-name="on-purpose">
+<rect x="29" y="936" width="734" height="265" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="30" y="935.5" width="732" height="263.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="30" y="934" width="732" height="262" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M30 992V944a10 10 0 0 1 10-10H752a10 10 0 0 1 10 10V992Z" fill="url(#hG)"/>
+<text x="50" y="973.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff">On purpose</text>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(50.84 1034.84) scale(2.46500)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="194" y="1034" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#076540">Split-horizon DNS</text>
+<circle cx="199.75" cy="1068.41" r="3.91" fill="#0a7a4b"/>
+<text x="215.85" y="1076" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Someone wrote down who gets which answer</text>
+<circle cx="199.75" cy="1106.59" r="3.91" fill="#0a7a4b"/>
+<text x="215.85" y="1114.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Each place gets the answer it should</text>
+<circle cx="199.75" cy="1144.77" r="3.91" fill="#0a7a4b"/>
+<text x="215.85" y="1152.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">It is checked when anything changes</text>
+</g>
+<g id="by-accident" data-name="by-accident">
+<rect x="773" y="936" width="734" height="265" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="774" y="935.5" width="732" height="263.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="774" y="934" width="732" height="262" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M774 992V944a10 10 0 0 1 10-10H1496a10 10 0 0 1 10 10V992Z" fill="url(#hR)"/>
+<text x="794" y="973.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff">By accident</text>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(794.84 1034.84) scale(2.46500)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="938" y="1034" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#b01616">Split-brain DNS, as this book uses the word</text>
+<circle cx="943.75" cy="1068.41" r="3.91" fill="#c81e1e"/>
+<text x="959.85" y="1076" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">One copy changed, and another did not</text>
+<circle cx="943.75" cy="1106.59" r="3.91" fill="#c81e1e"/>
+<text x="959.85" y="1114.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">The name still works, so no alarm goes off</text>
+<circle cx="943.75" cy="1144.77" r="3.91" fill="#c81e1e"/>
+<text x="959.85" y="1152.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">It shows up as &quot;access denied&quot; or a slow app</text>
+</g>
+<g id="bar" data-name="bar">
+<rect x="30" y="1214" width="1476" height="84" rx="12" fill="#0b2a5b"/>
+<text x="768" y="1249" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">Two answers are not the fault. An answer nobody planned is.</text>
+<text x="768" y="1281" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#dbe7ff" text-anchor="middle">Microsoft uses &quot;split-brain&quot; for the planned kind too, so always ask which one someone means.</text>
 </g>
 </svg>

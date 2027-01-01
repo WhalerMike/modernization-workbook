@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="718" viewBox="0 0 1536 718" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">In the Cloud, or in Your Own Building</title>
+<desc id="figure-desc">In the Cloud, or in Your Own Building: Who makes the proof? AWS: Amazon runs the building. Amazon writes many of the tests; You turn them on; You fix what they find; Some proof comes from Amazon. VMware: You run everything. You choose the rules; You run the tests; You fix what they find; All of the proof is yours. Both end the same way: One finding, one ticket, one record.</desc>
+<metadata id="figure-record">
+  <fmw:id>b15-day2-operations/ch09-two-estates</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b15-day2-operations/09-control-automation-aws-and-vmware.md</fmw:used-in>
+  <fmw:source>docs/books/b15-day2-operations/09-control-automation-aws-and-vmware.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b15-day2-operations/svg/ch09-two-estates.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="718" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">In the Cloud, or in Your Own Building</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Who makes the proof?</text>
+</g>
+<g id="aws" data-name="aws">
+<rect x="35" y="136" width="718" height="403" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="716" height="401.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="716" height="400" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M36 198V144a10 10 0 0 1 10-10H742a10 10 0 0 1 10 10V198Z" fill="url(#hB)"/>
+<text x="56" y="175.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff">AWS</text>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(66 306) scale(2.5)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-blue)"/></g>
+<text x="220" y="240" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#0b3fb8">Amazon runs the building</text>
+<circle cx="226.38" cy="273.58" r="4.33" fill="#1158dc"/>
+<text x="244.22" y="282" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="400" fill="#1f2a44">Amazon writes many of the tests</text>
+<circle cx="226.38" cy="315.91" r="4.33" fill="#1158dc"/>
+<text x="244.22" y="324.33" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="400" fill="#1f2a44">You turn them on</text>
+<circle cx="226.38" cy="358.24" r="4.33" fill="#1158dc"/>
+<text x="244.22" y="366.66" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="400" fill="#1f2a44">You fix what they find</text>
+<circle cx="226.38" cy="400.57" r="4.33" fill="#1158dc"/>
+<text x="244.22" y="408.99" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="400" fill="#1f2a44">Some proof comes from Amazon</text>
+</g>
+<g id="vmware" data-name="vmware">
+<rect x="783" y="136" width="718" height="403" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="784" y="135.5" width="716" height="401.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="784" y="134" width="716" height="400" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M784 198V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V198Z" fill="url(#hSl)"/>
+<text x="804" y="175.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff">VMware</text>
+<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(814 306) scale(2.5)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-slate)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
+<text x="968" y="240" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#33475f">You run everything</text>
+<circle cx="974.38" cy="273.58" r="4.33" fill="#5b6f8c"/>
+<text x="992.23" y="282" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="400" fill="#1f2a44">You choose the rules</text>
+<circle cx="974.38" cy="315.91" r="4.33" fill="#5b6f8c"/>
+<text x="992.23" y="324.33" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="400" fill="#1f2a44">You run the tests</text>
+<circle cx="974.38" cy="358.24" r="4.33" fill="#5b6f8c"/>
+<text x="992.23" y="366.66" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="400" fill="#1f2a44">You fix what they find</text>
+<circle cx="974.38" cy="400.57" r="4.33" fill="#5b6f8c"/>
+<text x="992.23" y="408.99" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="400" fill="#1f2a44">All of the proof is yours</text>
+</g>
+<g id="both-end-the-same-way-36-570" data-name="both-end-the-same-way-36-570">
+<rect x="35" y="572" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="571.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="570" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-tag-48-filled-1" data-fmw-icon="fluent/tag_48_filled.svg" data-fmw-icon-sha256="43fbfd7a3cca70318fb56c875cd62edc6012914d68bf9216661f27b8d12473f5" transform="translate(48.86 584.86) scale(1.92270)" fill="url(#ci-purple)"><path d="M23.49 7.24c.8-.8 1.88-1.24 3-1.24h11.26C40.1 6 42 7.9 42 10.25v11.26c0 1.12-.45 2.2-1.24 3L24.52 40.75a4.25 4.25 0 0 1-6.01 0L7.25 29.5a4.25 4.25 0 0 1 0-6.02zM33.5 17a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"/></g>
+<text x="152" y="640.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Both end the same way</text>
+<text x="152" y="677.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">One finding, one ticket, one record</text>
+</g>
+</svg>

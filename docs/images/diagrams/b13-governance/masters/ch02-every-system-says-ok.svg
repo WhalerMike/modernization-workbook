@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="790" viewBox="0 0 1536 790" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Every system says OK and something is wrong</title>
+<desc id="figure-desc">Every system says OK and something is wrong, because each one reports what it was told, not what is true. The directory says the group rule is set, but the rule is paused and nobody is added or removed. The policy console says the policy is assigned, but it never applied to some of the machines. The compliance tool says the control is in place, but that was last year and someone changed it since. None of them is lying; they are not comparing. You have to ask each system what it really does and check it against the record.</desc>
+<metadata id="figure-record">
+  <fmw:id>b13-governance/ch02-every-system-says-ok</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b13-governance/02-drift-is-the-primary-threat.md</fmw:used-in>
+  <fmw:source>docs/books/b13-governance/02-drift-is-the-primary-threat.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="cl-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#647ba2"/><stop offset="1" stop-color="#4c648c"/></linearGradient><linearGradient id="ci-deep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#115a9e"/><stop offset="1" stop-color="#0a437f"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="ci-screen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7cc8fb"/><stop offset="1" stop-color="#3aa0f0"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="790" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Every System Says &quot;OK.&quot; Something Is Wrong.</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Each one reports what it was told, not what is true.</text>
+</g>
+<g id="the-group-rule-is-set-36-134" data-name="the-group-rule-is-set-36-134">
+<rect x="35" y="136" width="702" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="700" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="700" height="140" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(56 156) scale(1.75)"><circle cx="10.5" cy="16" r="5.6" fill="#4c648c"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#4c648c"/><circle cx="37.5" cy="16" r="5.6" fill="#4c648c"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4c648c"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-slate)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-slate)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="158" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">The directory says</text>
+<text x="158" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#33475f">&quot;The group rule is set.&quot;</text>
+</g>
+<g id="the-rule-is-paused-800-134" data-name="the-rule-is-paused-800-134">
+<rect x="799" y="136" width="702" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="800" y="135.5" width="700" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="800" y="134" width="700" height="140" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(812.31 148.31) scale(2.07060)" fill="url(#ci-red)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="922" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">But</text>
+<text x="922" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#b01616">The rule is paused</text>
+<text x="922" y="234.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Nobody is added or removed</text>
+</g>
+<g id="the-policy-is-assigned-36-294" data-name="the-policy-is-assigned-36-294">
+<rect x="35" y="296" width="702" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="295.5" width="700" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="294" width="700" height="140" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(56 316) scale(1.75)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-slate)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="158" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">The policy console says</text>
+<text x="158" y="358" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#33475f">&quot;The policy is assigned.&quot;</text>
+</g>
+<g id="it-never-applied-800-294" data-name="it-never-applied-800-294">
+<rect x="799" y="296" width="702" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="800" y="295.5" width="700" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="800" y="294" width="700" height="140" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-monitor-1" data-fmw-original="fmw:color:monitor" transform="translate(820 316) scale(1.75)"><rect x="2.5" y="5" width="43" height="30" rx="3.5" fill="url(#ci-deep)"/><rect x="6.5" y="9" width="35" height="22" rx="1" fill="url(#ci-screen)"/><path d="M20 35H28L29.5 41H34A2 2 0 0 1 36 43V44H12V43A2 2 0 0 1 14 41H18.5Z" fill="#0a437f"/></g>
+<text x="922" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">But</text>
+<text x="922" y="358" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#b01616">It never applied</text>
+<text x="922" y="394.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">To some of the machines</text>
+</g>
+<g id="the-control-is-in-place-36-454" data-name="the-control-is-in-place-36-454">
+<rect x="35" y="456" width="702" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="455.5" width="700" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="454" width="700" height="140" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-doc-check-1" data-fmw-original="fmw:color:doc-check" transform="translate(56 476) scale(1.75)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-slate)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-slate)"/><path d="M15.5 18.5H27M15.5 25H24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 34L24.6 38.4L33 29" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="158" y="488" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">The compliance tool says</text>
+<text x="158" y="518" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#33475f">&quot;The control is in place.&quot;</text>
+</g>
+<g id="it-was-last-year-800-454" data-name="it-was-last-year-800-454">
+<rect x="799" y="456" width="702" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="800" y="455.5" width="700" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="800" y="454" width="700" height="140" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-calendar-ltr-48-filled-1" data-fmw-icon="fluent/calendar_ltr_48_filled.svg" data-fmw-icon-sha256="bd50b4aacec7025e03addee40cfbae64062cc109a9719b76b61f80c25eaf55e0" transform="translate(812.31 468.31) scale(2.07060)" fill="url(#ci-red)"><path d="M6 12.25C6 8.8 8.8 6 12.25 6h23.5C39.2 6 42 8.8 42 12.25V14H6zm0 4.25v19.25C6 39.2 8.8 42 12.25 42h23.5C39.2 42 42 39.2 42 35.75V16.5zm12 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m6 2.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M15.5 34a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0"/></g>
+<text x="922" y="488" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">But</text>
+<text x="922" y="518" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#b01616">It was, last year</text>
+<text x="922" y="554.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Someone changed it since</text>
+</g>
+<g id="none-of-them-is-lying-36-620" data-name="none-of-them-is-lying-36-620">
+<rect x="35" y="622" width="1466" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="621.5" width="1464" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="620" width="1464" height="140" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(56 642) scale(1.62)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#4a14c6" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#4a14c6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="690.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">None of them is lying</text>
+<text x="152" y="727.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">They are not comparing. You have to ask each system what it really does, and check it against the record.</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M740 204L777.8 204" stroke="#c81e1e" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M775.0 190.0L796 204.0L775.0 218.0Z" fill="#c81e1e"/>
+<path d="M740 364L777.8 364" stroke="#c81e1e" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M775.0 350.0L796 364.0L775.0 378.0Z" fill="#c81e1e"/>
+<path d="M740 524L777.8 524" stroke="#c81e1e" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M775.0 510.0L796 524.0L775.0 538.0Z" fill="#c81e1e"/>
+</g>
+</svg>

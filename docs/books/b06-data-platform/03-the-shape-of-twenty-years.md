@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 The three forms of sprawl that accumulate in a SQL Server estate over two decades across an Active Directory forest: instance sprawl, database sprawl and forest entanglement. Why an authentication transformation that begins before this sprawl is assessed will migrate the authentication of servers that shouldn't survive the transformation at all.
 :::
 
+![The chapter on one page.](../../images/diagrams/b06-data-platform/art/ch03-opening.png){#fig-ch03-opening fig-alt="Chapter overview. The Shape of Twenty Years: You have more than you think. Find out before you start. Part 1, Too many servers: Instances. One for each project; Some no one remembers. Part 2, Too many databases: Inside them. Copies of copies; No one knows the owner. Part 3, Tied in knots: Across AD. Servers that call each other; Accounts from many domains. Why it matters: You do not know how big the job is; Some of these should not move at all. Do not move the mess. Measure it."}
+
 ::: {.callout-important}
 ## You don't migrate the estate in the shape you discover it
 After twenty years across an Active Directory forest, the SQL Server estate is larger and more tangled than any team's mental model of it, and a significant fraction of it shouldn't survive the transformation at all. Chapters 03 through 06 set out the consolidation assessment that classifies every instance **retain**, **consolidate** or **retire** before any login is touched: this chapter describes the sprawl, [Chapter 04](04-the-estate-inventory.md) finds it, [Chapter 05](05-rationalization.md) judges it, and [Chapter 06](06-retain-consolidate-retire.md) records the decision. That decision gates every chapter that follows.

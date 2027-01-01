@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 The structural move the whole program turns on and the five principles that follow from it. Then the roadmap: seven phases, each with entry work and an exit gate; the five workstreams that run in parallel through them; how gates are evaluated, what triggers a rollback and who decides; the external clocks (FedRAMP's Consolidated Rules and the agency's own authorization); where mainframe access fits in the sequence; the common failure modes; and the first three things to do. Each book in the workbook carries its own phase plan for its surface, linked from the workstream table.
 :::
 
+![The chapter on one page.](../../images/diagrams/b01-transformation-arc/art/ch12-opening.png){#fig-ch12-opening fig-alt="Chapter overview. The Migration Roadmap: Seven phases, with a gate between them. Part 1, One big change: Split AD in two. One part knows the truth; One part guards the door. Part 2, Work side by side: Five teams. Identity; Policy; Services; Compute; Access. Part 3, Stop at each gate: Four answers. Go; Go, with a to-do; Stop; Go back. How it fails: Accounts half done; DNS left for later; Hybrid forever; No proof. Start with three things: a list, an owner, and a date."}
+
 > **Dependency chain:** Inventory → Plan → Identity → Policy → Network services → Devices and servers → Access plane → **Retire AD DS** → **Prove steady state**. This chapter sequences the whole chain as a program.
 
 ## The program claim

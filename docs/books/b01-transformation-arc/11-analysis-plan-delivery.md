@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 The pipeline contract of the Federal Modernization Program's transformation engine: why it has three stages rather than one, what Analyze and Plan produce, how a plan is validated and authorized, and how the execution layer delivers it, with correlation, failure handling and rollback. Then the actuation ladder that caps how far automation may go for each class of change, the evidence packet a run leaves behind, and a worked example. Book-level depth for each surface is in [Book 04, Chapter 10](../b04-access/10-access-as-code-and-evidence.md) (access as code) and [Book 05, Chapter 02](../b05-devices/02-the-hybrid-join-trap.md) (gated device-state change).
 :::
 
+![The chapter on one page.](../../images/diagrams/b01-transformation-arc/art/ch11-opening.png){#fig-ch11-opening fig-alt="Chapter overview. Analysis, Plan, Delivery: Three steps, kept apart on purpose. Part 1, Analyze: Only reads. What is there now?; What does not match? Part 2, Plan: Only writes a plan. What will change; How to undo it; A person says yes. Part 3, Deliver: Only does the plan. Make the change; Someone else checks it; Keep the proof. How much may a machine do by itself? Record; Look; Suggest; Do it, with a yes; Do it alone (Small, safe things). The one who plans it is not the one who does it."}
+
 > **Dependency chain:** Inventory → **Plan** → Identity → Policy → Network services → Devices and servers → Access plane → Retire AD DS → Prove steady state
 
 ## The pipeline contract

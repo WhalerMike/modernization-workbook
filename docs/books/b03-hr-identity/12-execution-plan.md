@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 The HR track's phase model, 0 to 6, with each phase's work and exit gate, and how it maps to Book 00's phases. The program at a glance. Roles. The open verification register.
 :::
 
+![The chapter on one page.](../../images/diagrams/b03-hr-identity/art/ch12-opening.png){#fig-ch12-opening fig-alt="Chapter overview. Execution Plan: Agree on the facts. Test the pipe. Then turn it on. Part 1, Agree: Phases 0 and 1. Tell the HR project; Who owns each fact?; Privacy says yes. Part 2, Build and try: Phases 2 and 3. Build it in a test tenant; Watch it, changes off; Then a small group. Part 3, Turn it on: Phases 4 and 5. Leavers first; One group at a time; Close the ticket path. Part 4, Keep it going: Phase 6. Keep checking; Report the numbers. Do not skip ahead: The first two phases look like nothing (Do them anyway); Bad facts with good tools (Are still bad facts). You pass each gate before you start the next phase. The numbers in the gates are ours. Set your own."}
+
 ## Sequencing principle
 
 These phases are the HR-driven identity track's own. They are not the same phases as the seven-phase program plan in [Book 00, Chapter 05](../b00-orientation/05-the-program-plan.md#the-seven-phases-and-six-gates), where Phase 2 is the pilot division, Phase 3 is general rollout and Phase 5 is AD DS retirement. Read this track's Phases 0 to 2 as the work behind Book 00's Phase 1 (which puts the HR feed in place), Phase 3 here (the pilot) as feeding Book 00's Phase 2 pilot gate, and Phases 4 and 5 here as the lifecycle and cutover work inside Book 00's Phase 3 rollout, and Phase 6 here as Book 00's steady state. The gates of the two models are separate: this track's gates don't stand in for Book 00's G0 to G5.

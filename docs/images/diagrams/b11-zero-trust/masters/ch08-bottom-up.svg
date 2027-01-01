@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="912" viewBox="0 0 1536 912" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Build from the bottom up</title>
+<desc id="figure-desc">Build from the bottom up, because many findings cannot close until the layer below exists. Layer 1, at the bottom: names, addresses and certificates, with DNS you own and certificates that renew. Layer 2: devices and services with an identity, so a policy can tell them apart. Layer 3: old sign-in retired; move the applications first and then block it. Layer 4, at the top: rules for exceptions, each with an owner and a date. Start at 1.</desc>
+<metadata id="figure-record">
+  <fmw:id>b11-zero-trust/ch08-bottom-up</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b11-zero-trust/08-close-before-you-assess.md</fmw:used-in>
+  <fmw:source>docs/books/b11-zero-trust/08-close-before-you-assess.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="912" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Build From the Bottom Up</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Many findings cannot close until the layer below exists.</text>
+</g>
+<g id="rules-for-exceptions-36-134" data-name="rules-for-exceptions-36-134">
+<rect x="35" y="136" width="1466" height="135" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="1464" height="133.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="1464" height="132" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-signature-32-filled-1" data-fmw-icon="fluent/signature_32_filled.svg" data-fmw-icon-sha256="90315fe1985179d59b299339e3adbf09ef143ba56dbe47f0598f5e70ea27602a" transform="translate(48.31 148.31) scale(3.10590)" fill="url(#ci-orange)"><path d="M24.54 3.46a5 5 0 0 0-7.07 0L4.39 16.54a3 3 0 0 0-.8 1.45l-1.56 6.79a1 1 0 0 0 1.2 1.2L10 24.41a3 3 0 0 0 1.45-.8l10.87-10.88.2.2a1.5 1.5 0 0 1 0 2.12l-3.24 3.23a1 1 0 0 0 1.42 1.42l3.23-3.23a3.5 3.5 0 0 0 0-4.95l-.2-.2.8-.8a5 5 0 0 0 0-7.07M8.56 29.9a8.8 8.8 0 0 1-4.71-2.53l2.42-.55c.7.5 1.61.93 2.62 1.1 1.54.27 3.43-.07 5.4-2.03a33 33 0 0 1 2.85-2.57c.78-.6 1.5-1.05 2.19-1.23.76-.2 1.5-.08 2.09.44.5.45.8 1.12 1.03 1.78l.03.1c.41 1.22.62 1.84.83 2.22q.14.24.2.28t.3.14s.12.04.45-.13q.47-.26 1.18-.83l.27-.22c.38-.3.8-.65 1.23-.94a6 6 0 0 1 1.82-.9 1 1 0 0 1 .48 1.94q-.48.12-1.16.6-.53.38-1.08.83l-.31.25c-.47.37-1 .78-1.52 1.05a2.55 2.55 0 0 1-2.92-.25q-.44-.36-.69-.85c-.3-.55-.56-1.34-.92-2.38l-.09-.27c-.2-.59-.36-.83-.46-.92-.02-.02-.05-.06-.24 0-.3.07-.76.31-1.48.87q-1.04.81-2.67 2.41c-2.42 2.4-4.94 2.96-7.14 2.59"/></g>
+<text x="158" y="208.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#a04a00">Rules for exceptions</text>
+<text x="158" y="245.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Each one has an owner and a date</text>
+</g>
+<g id="n4" data-name="n4">
+<circle cx="1450" cy="200" r="30" fill="#d96a10"/>
+<text x="1450" y="210.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="33.08" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+</g>
+<g id="old-sign-in-retired-36-284" data-name="old-sign-in-retired-36-284">
+<rect x="35" y="286" width="1466" height="135" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="285.5" width="1464" height="133.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="284" width="1464" height="132" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(48.31 298.31) scale(2.07060)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="158" y="358.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#b01616">Old sign-in, retired</text>
+<text x="158" y="395.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Move the apps first, and then block it</text>
+</g>
+<g id="n3" data-name="n3">
+<circle cx="1450" cy="350" r="30" fill="#c81e1e"/>
+<text x="1450" y="360.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="33.08" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+</g>
+<g id="devices-and-services-with-an-identity-36-434" data-name="devices-and-services-with-an-identity-36-434">
+<rect x="35" y="436" width="1466" height="135" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="435.5" width="1464" height="133.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="434" width="1464" height="132" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(56 456) scale(1.75)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-blue)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#0d55d8"/></g>
+<text x="158" y="508.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#0b3fb8">Devices and services with an identity</text>
+<text x="158" y="545.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">So a policy can tell them apart</text>
+</g>
+<g id="n2" data-name="n2">
+<circle cx="1450" cy="500" r="30" fill="#1158dc"/>
+<text x="1450" y="510.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="33.08" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+</g>
+<g id="names-addresses-and-certificates-36-584" data-name="names-addresses-and-certificates-36-584">
+<rect x="35" y="586" width="1466" height="135" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="585.5" width="1464" height="133.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="584" width="1464" height="132" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(56 606) scale(1.75)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#08734b" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#08734b" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#08734b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="158" y="658.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#076540">Names, addresses and certificates</text>
+<text x="158" y="695.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">DNS you own, and certificates that renew</text>
+</g>
+<g id="n1" data-name="n1">
+<circle cx="1450" cy="650" r="30" fill="#0a7a4b"/>
+<text x="1450" y="660.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="33.08" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+</g>
+<g id="start-at-1-36-756" data-name="start-at-1-36-756">
+<rect x="35" y="758" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="757.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="756" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(48.86 770.86) scale(1.92270)" fill="url(#ci-purple)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="152" y="826.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Start at 1</text>
+<text x="152" y="863.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Blocking old sign-in too early breaks things and proves nothing</text>
+</g>
+</svg>

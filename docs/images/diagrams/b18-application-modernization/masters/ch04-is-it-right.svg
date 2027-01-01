@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="842" viewBox="0 0 1536 842" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">It Copied. But Is It Right? Some mistakes do not make an error.</title>
+<desc id="figure-desc">It Copied. But Is It Right? Some mistakes do not make an error. The time is gone: &quot;March 3, 2:15 PM&quot; became &quot;March 3&quot; Blank is not empty: Oracle says they are the same. Others do not. The pennies are off: Money was saved as a rough number. The order changed: The new one sorts names another way. Two with one number: The counter started over. A person who knows the data must look: The tool will not tell you.</desc>
+<metadata id="figure-record">
+  <fmw:id>b18-application-modernization/ch04-is-it-right</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b18-application-modernization/04-moving-the-data.md</fmw:used-in>
+  <fmw:source>docs/books/b18-application-modernization/04-moving-the-data.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="842" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">It Copied. But Is It Right?</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Some mistakes do not make an error.</text>
+</g>
+<g id="the-time-is-gone-134" data-name="the-time-is-gone-134">
+<rect x="35" y="136" width="1466" height="99" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="1464" height="97.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="1464" height="96" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(53.38 143.38) scale(1.60915)" fill="url(#ci-red)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="148" y="191" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#b01616">The time is gone</text>
+<text x="560" y="191" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">&quot;March 3, 2:15 PM&quot; became &quot;March 3&quot;</text>
+</g>
+<g id="blank-is-not-empty-244" data-name="blank-is-not-empty-244">
+<rect x="35" y="246" width="1466" height="99" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="245.5" width="1464" height="97.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="244" width="1464" height="96" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-question-circle-48-filled-1" data-fmw-icon="fluent/question_circle_48_filled.svg" data-fmw-icon-sha256="9c618d0b6fa59c45781639146d1cb1ac03cc94fe1765c6768c63b7ffd3d646ca" transform="translate(53.38 253.38) scale(1.60915)" fill="url(#ci-red)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m.25 28a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3m0-19A6.37 6.37 0 0 0 18 19.25a1.25 1.25 0 0 0 2.47.25l.02-.12.02-.32a3.9 3.9 0 0 1 3.74-3.56A3.87 3.87 0 0 1 28 19.25c0 1.19-.42 2.04-1.62 3.4l-.2.23-1.03 1.1c-1.64 1.77-2.32 2.99-2.31 4.78a1.25 1.25 0 0 0 2.44.35l.03-.12.02-.12v-.13l.01-.16c.04-.8.4-1.49 1.28-2.5l.19-.22 1.01-1.08c1.91-2.06 2.68-3.41 2.68-5.53A6.36 6.36 0 0 0 24.25 13"/></g>
+<text x="148" y="301" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#b01616">Blank is not empty</text>
+<text x="560" y="301" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">Oracle says they are the same. Others do not.</text>
+</g>
+<g id="the-pennies-are-off-354" data-name="the-pennies-are-off-354">
+<rect x="35" y="356" width="1466" height="99" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="355.5" width="1464" height="97.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="354" width="1464" height="96" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-bars-1" data-fmw-original="fmw:color:bars" transform="translate(59.36 369.36) scale(1.36)"><rect x="3" y="29" width="11.5" height="15" rx="2" fill="url(#ci-red)"/><rect x="18.2" y="18" width="11.5" height="26" rx="2" fill="url(#ci-red)"/><rect x="33.4" y="5" width="11.5" height="39" rx="2" fill="url(#ci-red)"/></g>
+<text x="148" y="411" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#b01616">The pennies are off</text>
+<text x="560" y="411" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">Money was saved as a rough number</text>
+</g>
+<g id="the-order-changed-464" data-name="the-order-changed-464">
+<rect x="35" y="466" width="1466" height="99" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="465.5" width="1464" height="97.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="464" width="1464" height="96" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(59.36 479.36) scale(1.36)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-red)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="148" y="521" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#b01616">The order changed</text>
+<text x="560" y="521" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">The new one sorts names another way</text>
+</g>
+<g id="two-with-one-number-574" data-name="two-with-one-number-574">
+<rect x="35" y="576" width="1466" height="99" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="575.5" width="1464" height="97.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="574" width="1464" height="96" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-tag-48-filled-1" data-fmw-icon="fluent/tag_48_filled.svg" data-fmw-icon-sha256="43fbfd7a3cca70318fb56c875cd62edc6012914d68bf9216661f27b8d12473f5" transform="translate(53.38 583.38) scale(1.60915)" fill="url(#ci-red)"><path d="M23.49 7.24c.8-.8 1.88-1.24 3-1.24h11.26C40.1 6 42 7.9 42 10.25v11.26c0 1.12-.45 2.2-1.24 3L24.52 40.75a4.25 4.25 0 0 1-6.01 0L7.25 29.5a4.25 4.25 0 0 1 0-6.02zM33.5 17a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"/></g>
+<text x="148" y="631" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#b01616">Two with one number</text>
+<text x="560" y="631" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">The counter started over</text>
+</g>
+<g id="a-person-who-knows-the-data-must-look-36-694" data-name="a-person-who-knows-the-data-must-look-36-694">
+<rect x="35" y="696" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="695.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="694" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(56 716) scale(1.62)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-purple)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-purple)"/></g>
+<text x="152" y="764.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">A person who knows the data must look</text>
+<text x="152" y="801.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">The tool will not tell you</text>
+</g>
+</svg>

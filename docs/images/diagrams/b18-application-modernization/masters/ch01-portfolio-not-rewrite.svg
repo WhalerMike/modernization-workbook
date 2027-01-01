@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="818" viewBox="0 0 1536 818" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">One App at a Time</title>
+<desc id="figure-desc">One App at a Time: You cannot fix thousands of old apps with one big project. Start with: Every old app you have: Mainframe, Db2, Oracle, COBOL. Look at each one: Pick one answer for it: Use the same questions every time. Stop it, or keep it: On purpose. Move it: Change little or nothing. Change it: New code, one design. Do it in small groups, with a check at each step: Learn from each group before the next one.</desc>
+<metadata id="figure-record">
+  <fmw:id>b18-application-modernization/ch01-portfolio-not-rewrite</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b18-application-modernization/01-a-portfolio-not-a-rewrite.md</fmw:used-in>
+  <fmw:source>docs/books/b18-application-modernization/01-a-portfolio-not-a-rewrite.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b18-application-modernization/svg/ch01-portfolio-not-rewrite.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="818" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">One App at a Time</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">You cannot fix thousands of old apps with one big project.</text>
+</g>
+<g id="every-old-app-you-have-36-134" data-name="every-old-app-you-have-36-134">
+<rect x="35" y="136" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="1464" height="126" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(48.31 148.31) scale(4.14120)" fill="url(#ci-slate)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="158" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Start with</text>
+<text x="158" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#33475f">Every old app you have</text>
+<text x="158" y="235" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Mainframe, Db2, Oracle, COBOL</text>
+</g>
+<g id="f0" data-name="f0">
+<path d="M768 264L768 277.1" stroke="#d96a10" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M755 274.5L768 294L781 274.5Z" fill="#d96a10"/>
+</g>
+<g id="pick-one-answer-for-it-36-298" data-name="pick-one-answer-for-it-36-298">
+<rect x="35" y="300" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="299.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="298" width="1464" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-question-circle-48-filled-1" data-fmw-icon="fluent/question_circle_48_filled.svg" data-fmw-icon-sha256="9c618d0b6fa59c45781639146d1cb1ac03cc94fe1765c6768c63b7ffd3d646ca" transform="translate(48.31 312.31) scale(2.07060)" fill="url(#ci-orange)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m.25 28a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3m0-19A6.37 6.37 0 0 0 18 19.25a1.25 1.25 0 0 0 2.47.25l.02-.12.02-.32a3.9 3.9 0 0 1 3.74-3.56A3.87 3.87 0 0 1 28 19.25c0 1.19-.42 2.04-1.62 3.4l-.2.23-1.03 1.1c-1.64 1.77-2.32 2.99-2.31 4.78a1.25 1.25 0 0 0 2.44.35l.03-.12.02-.12v-.13l.01-.16c.04-.8.4-1.49 1.28-2.5l.19-.22 1.01-1.08c1.91-2.06 2.68-3.41 2.68-5.53A6.36 6.36 0 0 0 24.25 13"/></g>
+<text x="158" y="332" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Look at each one</text>
+<text x="158" y="362" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#a04a00">Pick one answer for it</text>
+<text x="158" y="399" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Use the same questions every time</text>
+</g>
+<g id="f" data-name="f">
+<path d="M768 428V448M268 448H1268" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M268 448V466" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M257 463.5L268 480L279 463.5Z" fill="#d96a10"/>
+<path d="M768 448V466" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M757 463.5L768 480L779 463.5Z" fill="#d96a10"/>
+<path d="M1268 448V466" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1257 463.5L1268 480L1279 463.5Z" fill="#d96a10"/>
+</g>
+<g id="stop-it-or-keep-it-36-484" data-name="stop-it-or-keep-it-36-484">
+<rect x="35" y="486" width="466" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="485.5" width="464" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="484" width="464" height="150" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(48.12 498.12) scale(2.11990)" fill="url(#ci-slate)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="160" y="559.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#33475f">Stop it, or keep it</text>
+<text x="160" y="596.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">On purpose</text>
+</g>
+<g id="move-it-536-484" data-name="move-it-536-484">
+<rect x="535" y="486" width="466" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="536" y="485.5" width="464" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="536" y="484" width="464" height="150" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-folder-arrow-right-48-filled-1" data-fmw-icon="fluent/folder_arrow_right_48_filled.svg" data-fmw-icon-sha256="ffe7639b2ef62ab45b674a9a7544eec3d478be71c85b38ae25db280742ddee09" transform="translate(548.12 498.12) scale(2.11990)" fill="url(#ci-orange)"><path d="M4 12.25C4 8.8 6.8 6 10.25 6h6.46c1 0 1.95.4 2.66 1.1l3.38 3.38-5.15 5.15q-.37.37-.89.37H4zm0 6.25v16.25C4 38.2 6.8 41 10.25 41h13.8A13 13 0 0 1 44 24.62v-7.37C43.99 13.8 41.2 11 37.74 11H25.77l-6.4 6.4c-.7.7-1.66 1.1-2.66 1.1zM35 23a11 11 0 1 1 0 22 11 11 0 0 1 0-22m-8 11a1 1 0 0 0 1 1h11.59l-3.3 3.3a1 1 0 0 0 1.42 1.4l5-5a1 1 0 0 0 0-1.4l-5-5a1 1 0 0 0-1.42 1.4l3.3 3.3H28a1 1 0 0 0-1 1"/></g>
+<text x="660" y="559.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#a04a00">Move it</text>
+<text x="660" y="596.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Change little or nothing</text>
+</g>
+<g id="change-it-1036-484" data-name="change-it-1036-484">
+<rect x="1035" y="486" width="466" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036" y="485.5" width="464" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036" y="484" width="464" height="150" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-code-24-filled-1" data-fmw-icon="fluent/code_24_filled.svg" data-fmw-icon-sha256="99df95507dba8f1c4de8e32c96795c7020cdab2e5cdedd763ba6f70d6e1df82b" transform="translate(1048.12 498.12) scale(4.23980)" fill="url(#ci-blue)"><path d="M14.04 1.71a1 1 0 0 1 1.92.58l-6 20a1 1 0 0 1-1.92-.58zM6.3 6.3a1 1 0 0 1 1.42 1.42L3.4 12l4.3 4.3a1 1 0 0 1-1.42 1.4l-5-5a1 1 0 0 1 0-1.4zm10 0a1 1 0 0 1 1.42 0l5 5a1 1 0 0 1 0 1.42l-5 5a1 1 0 0 1-1.42-1.42L20.6 12l-4.3-4.3a1 1 0 0 1 0-1.4"/></g>
+<text x="1160" y="559.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#0b3fb8">Change it</text>
+<text x="1160" y="596.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">New code, one design</text>
+</g>
+<g id="do-it-in-small-groups-with-a-check-at-each-step-36-670" data-name="do-it-in-small-groups-with-a-check-at-each-step-36-670">
+<rect x="35" y="672" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="671.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="670" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-calendar-ltr-48-filled-1" data-fmw-icon="fluent/calendar_ltr_48_filled.svg" data-fmw-icon-sha256="bd50b4aacec7025e03addee40cfbae64062cc109a9719b76b61f80c25eaf55e0" transform="translate(48.86 684.86) scale(1.92270)" fill="url(#ci-purple)"><path d="M6 12.25C6 8.8 8.8 6 12.25 6h23.5C39.2 6 42 8.8 42 12.25V14H6zm0 4.25v19.25C6 39.2 8.8 42 12.25 42h23.5C39.2 42 42 39.2 42 35.75V16.5zm12 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m6 2.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M15.5 34a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0"/></g>
+<text x="152" y="740.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Do it in small groups, with a check at each step</text>
+<text x="152" y="777.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Learn from each group before the next one</text>
+</g>
+</svg>

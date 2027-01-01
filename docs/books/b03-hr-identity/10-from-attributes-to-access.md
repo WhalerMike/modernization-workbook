@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 The derivation chain. Valid rule patterns against the canonical schema, with Microsoft's limits. Administrative units. Access packages and access reviews that route to the supervisor of record, and the licenses they need. Emergency calling: which Teams policies HR attributes can drive, and why the caller's location never comes from HR. Where dynamic membership stops: privileged roles, PIM and break-glass.
 :::
 
+![The chapter on one page.](../../images/diagrams/b03-hr-identity/art/ch10-opening.png){#fig-ch10-opening fig-alt="Chapter overview. From Attributes to Access: Nobody is put in a group by hand. A rule does it. Part 1, A fact from HR: It is true. You work in Finance; You are an employee. Part 2, A rule reads it: Always watching. Office is FIN-LED; You are in the group. Part 3, You get access: And you can say why. Your apps; Your files; Your 911 settings. Part 4, You move: It changes. The old access goes; The new access comes. Where rules stop: Admin rights (HR says who may ask. A person says yes.); Emergency accounts (Keep them out of every rule); Where you are right now (HR only knows your office). Every door has a 'because.': No 'because'? No access."}
+
 ## The derivation chain
 
 The chain runs in one direction: worker record, then stamped attributes, then dynamic groups, then entitlements.

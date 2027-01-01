@@ -70,6 +70,8 @@ The order follows dependencies: nothing is sanitized before its records are deal
 
 Steps 5 to 8 are where a retirement usually stays half done: an account nobody disabled, a certificate that keeps renewing, a POA&M item still open, a scan target that keeps failing. Each leaves evidence a later assessment reads as a live system.
 
+![The ten steps, in order.](../../images/diagrams/b14-compliance/art/apI-ten-steps.png){#fig-apI-ten-steps fig-alt="Turning off a system for good takes ten steps, and the order matters. One: approve the plan. Two: tell everyone who uses it. Three: end the connections. Four: save the records. Five: remove all access. Six: wipe and dispose. Seven: update the device list. Eight: close the to-do items. Nine: record the end; the authorizing official does this. Ten: update the system list. Save the records before you wipe the disks, because you cannot do it the other way around. Look for what was left behind: an account still on, or a certificate that keeps renewing."}
+
 ## The closure record
 
 One record per retired system, filed in the repository with the final plans, so the authorizing official decides from the evidence, not from a memo alone.

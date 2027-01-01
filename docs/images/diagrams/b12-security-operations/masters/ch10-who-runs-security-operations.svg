@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="922" viewBox="0 0 1536 922" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Who runs security operations</title>
+<desc id="figure-desc">Who runs security operations: it is more than the SOC. The sponsor and CIO decide the money and which SOC leads. The CISO and ISSOs decide what to log and what to prove, and the CISO decides if an incident is major. The authorizing official accepts the risk of what you miss. The SOC watches and answers, decides what is an incident and tells CISA. Security engineering builds the tools and owns the rules, the playbooks and the log store, and sends incidents to the SOC. Platform owners for identity, cloud and Microsoft 365, laptops and servers, network and data keep the logs coming and fix what is found: logs go up and findings come back. Records, privacy and legal decide how long, whose data and what is allowed. Assessors check, and they are not part of the SOC.</desc>
+<metadata id="figure-record">
+  <fmw:id>b12-security-operations/ch10-who-runs-security-operations</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b12-security-operations/10-who-runs-security-operations.md</fmw:used-in>
+  <fmw:source>docs/books/b12-security-operations/10-who-runs-security-operations.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b12-security-operations/svg/ch10-who-runs-security-operations.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="cl-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#647ba2"/><stop offset="1" stop-color="#4c648c"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="922" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Who Runs Security Operations</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">It is more than the SOC.</text>
+</g>
+<g id="sponsor-and-cio-36-134" data-name="sponsor-and-cio-36-134">
+<rect x="35" y="136" width="466" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="464" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="464" height="140" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(56 156) scale(1.58)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-orange)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
+<text x="150" y="203.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">Sponsor and CIO</text>
+<text x="150" y="237.86" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Money, and which SOC leads</text>
+</g>
+<g id="ciso-and-issos-536-134" data-name="ciso-and-issos-536-134">
+<rect x="535" y="136" width="466" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="536" y="135.5" width="464" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="536" y="134" width="464" height="140" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(556 156) scale(1.58)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-purple)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="650" y="203.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#5a1fcf">CISO and ISSOs</text>
+<text x="650" y="237.86" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">What to log and what to prove</text>
+</g>
+<g id="authorizing-official-1036-134" data-name="authorizing-official-1036-134">
+<rect x="1035" y="136" width="466" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036" y="135.5" width="464" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036" y="134" width="464" height="140" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-signature-32-filled-1" data-fmw-icon="fluent/signature_32_filled.svg" data-fmw-icon-sha256="90315fe1985179d59b299339e3adbf09ef143ba56dbe47f0598f5e70ea27602a" transform="translate(1049.04 149.04) scale(2.81010)" fill="url(#ci-orange)"><path d="M24.54 3.46a5 5 0 0 0-7.07 0L4.39 16.54a3 3 0 0 0-.8 1.45l-1.56 6.79a1 1 0 0 0 1.2 1.2L10 24.41a3 3 0 0 0 1.45-.8l10.87-10.88.2.2a1.5 1.5 0 0 1 0 2.12l-3.24 3.23a1 1 0 0 0 1.42 1.42l3.23-3.23a3.5 3.5 0 0 0 0-4.95l-.2-.2.8-.8a5 5 0 0 0 0-7.07M8.56 29.9a8.8 8.8 0 0 1-4.71-2.53l2.42-.55c.7.5 1.61.93 2.62 1.1 1.54.27 3.43-.07 5.4-2.03a33 33 0 0 1 2.85-2.57c.78-.6 1.5-1.05 2.19-1.23.76-.2 1.5-.08 2.09.44.5.45.8 1.12 1.03 1.78l.03.1c.41 1.22.62 1.84.83 2.22q.14.24.2.28t.3.14s.12.04.45-.13q.47-.26 1.18-.83l.27-.22c.38-.3.8-.65 1.23-.94a6 6 0 0 1 1.82-.9 1 1 0 0 1 .48 1.94q-.48.12-1.16.6-.53.38-1.08.83l-.31.25c-.47.37-1 .78-1.52 1.05a2.55 2.55 0 0 1-2.92-.25q-.44-.36-.69-.85c-.3-.55-.56-1.34-.92-2.38l-.09-.27c-.2-.59-.36-.83-.46-.92-.02-.02-.05-.06-.24 0-.3.07-.76.31-1.48.87q-1.04.81-2.67 2.41c-2.42 2.4-4.94 2.96-7.14 2.59"/></g>
+<text x="1150" y="203.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">Authorizing official</text>
+<text x="1150" y="237.86" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Accepts the risk of what you miss</text>
+</g>
+<g id="the-soc-36-350" data-name="the-soc-36-350">
+<rect x="35" y="352" width="718" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="351.5" width="716" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="350" width="716" height="160" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-eye-48-filled-1" data-fmw-icon="fluent/eye_48_filled.svg" data-fmw-icon-sha256="d619fac91ab219c880d649d5ee251267cceb6662c4bf1f01f6b40814be35e174" transform="translate(46.84 362.84) scale(2.46500)" fill="url(#ci-purple)"><path d="M41.56 26.13a1.25 1.25 0 0 0 2.38-.76C43.85 25.1 38.84 10 24 10S4.15 25.1 4.06 25.37c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></g>
+<text x="174" y="384" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Watches, and answers</text>
+<text x="174" y="414" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="33.6" font-weight="700" fill="#5a1fcf">The SOC</text>
+<text x="174" y="450.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Decides what is an incident, and tells CISA</text>
+</g>
+<g id="security-engineering-784-350" data-name="security-engineering-784-350">
+<rect x="783" y="352" width="718" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="784" y="351.5" width="716" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="784" y="350" width="716" height="160" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(804 372) scale(2.08)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-purple)" fill-rule="evenodd"/></g>
+<text x="922" y="384" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Builds the tools</text>
+<text x="922" y="414" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#5a1fcf">Security engineering</text>
+<text x="922" y="450.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Owns the rules, the playbooks and the log store</text>
+</g>
+<g id="platform-owners-36-586" data-name="platform-owners-36-586">
+<rect x="35" y="588" width="1466" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="587.5" width="1464" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="586" width="1464" height="140" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(56 608) scale(1.92)"><circle cx="10.5" cy="16" r="5.6" fill="#2c86f5"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#2c86f5"/><circle cx="37.5" cy="16" r="5.6" fill="#4a14c6"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4a14c6"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="166" y="620" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Keep the logs coming, and fix what is found</text>
+<text x="166" y="650" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#0b3fb8">Platform owners</text>
+<text x="166" y="686.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Identity, cloud and Microsoft 365, laptops and servers, network, data</text>
+</g>
+<g id="flow2" data-name="flow2">
+<path d="M1142 582L1142 532.2" stroke="#1158dc" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1128 535.0L1142 514L1156 535.0Z" fill="#1158dc"/>
+<path d="M394 514L394 565.1" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<path d="M381 562.5L394 582L407 562.5Z" fill="#6a35e0"/>
+<rect x="1228.71" y="534.58" width="122.59" height="30.45" rx="5" fill="#fff"/>
+<text x="1290" y="556" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="700" fill="#0b3fb8" text-anchor="middle">logs go up</text>
+<rect x="450.17" y="534.58" width="219.67" height="30.45" rx="5" fill="#fff"/>
+<text x="560" y="556" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="700" fill="#5a1fcf" text-anchor="middle">findings come back</text>
+</g>
+<g id="records-privacy-and-legal-36-762" data-name="records-privacy-and-legal-36-762">
+<rect x="35" y="764" width="718" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="763.5" width="716" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="762" width="716" height="130" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-folder-1" data-fmw-original="fmw:color:folder" transform="translate(56 784) scale(1.67)"><path d="M3 11A3.5 3.5 0 0 1 6.5 7.5H17.5L22 12H41.5A3.5 3.5 0 0 1 45 15.5V20H3Z" fill="url(#ci-slate)"/><path d="M3 17.5H45V37.5A3.5 3.5 0 0 1 41.5 41H6.5A3.5 3.5 0 0 1 3 37.5Z" fill="url(#cl-slate)"/></g>
+<text x="154" y="796" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">They decide too</text>
+<text x="154" y="826" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Records, privacy and legal</text>
+<text x="154" y="861" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">How long, whose data, and what is allowed</text>
+</g>
+<g id="assessors-784-762" data-name="assessors-784-762">
+<rect x="783" y="764" width="718" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="784" y="763.5" width="716" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="784" y="762" width="716" height="130" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(804 784) scale(1.67)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#33486e" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#33486e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="902" y="796" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">They check</text>
+<text x="902" y="826" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Assessors</text>
+<text x="902" y="861" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Not part of the SOC</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M268 278L268 329.1" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M255 326.5L268 346L281 326.5Z" fill="#d96a10"/>
+<path d="M680 278L680 329.1" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M667 326.5L680 346L693 326.5Z" fill="#6a35e0"/>
+<path d="M880 278L880 329.1" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M867 326.5L880 346L893 326.5Z" fill="#6a35e0"/>
+<path d="M1268 278L1268 329.1" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1255 326.5L1268 346L1281 326.5Z" fill="#d96a10"/>
+<path d="M780 430L770.3 430" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M772.5 419L756 430L772.5 441Z" fill="#6a35e0"/>
+</g>
+</svg>

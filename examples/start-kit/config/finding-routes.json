@@ -14,7 +14,7 @@
       "evidence": [
         "examples/start-kit/README.md:303 — # A large forest, unattended, logging every step; if it stops, run the same line with -Resume.",
         "examples/start-kit/README.md:191 — a missing module fails that collector alone and the run continues",
-        "docs/books/b00-orientation/08-pre-flight-and-assessment.md:236 — with provenance on every file (M-009)."
+        "docs/books/b00-orientation/08-pre-flight-and-assessment.md:238 — with provenance on every file (M-009)."
       ],
       "note": "The re-run procedure is in the kit's README, not on a site page. Book 00 Chapter 08 supplies the gate criterion, not the fix."
     },
@@ -30,7 +30,7 @@
       "evidence": [
         "examples/start-kit/README.md:322 — InputManifest.json        written before any read: every input file",
         "examples/start-kit/README.md:329 — InputsChanged: any input file whose hash changed during the run",
-        "docs/books/b01-transformation-arc/10-analyzing-the-estate.md:81 — The engine rejects a run without provenance."
+        "docs/books/b01-transformation-arc/10-analyzing-the-estate.md:83 — The engine rejects a run without provenance."
       ],
       "note": "No page says what to do when an input changes mid-run; the README says how the change is recorded. 'Freeze the inputs and re-run' follows from the provenance principle, but no page states it."
     },
@@ -60,7 +60,7 @@
       "ready": "The SPN owner records a Retire decision for the SPN whose host no longer exists. The SPN is removed with setspn -D (a RemoveSpn change for a managed account), and the next result assessment's delta shows the finding resolved.",
       "confidence": "low",
       "evidence": [
-        "docs/books/b01-transformation-arc/07-compute-transformation.md:87 — **Retire** it, often the cheapest option for end-of-life applications.",
+        "docs/books/b01-transformation-arc/07-compute-transformation.md:89 — **Retire** it, often the cheapest option for end-of-life applications.",
         "docs/books/guides/msa-request-pack.md:350 — `RemoveSpn` | The SPNs removed",
         "docs/books/guides/service-account-migration.md:91 — makes sure it's removed when the account retires"
       ],
@@ -92,7 +92,7 @@
       "confidence": "low",
       "evidence": [
         "docs/books/b06-data-platform/r06-ntlm-detection-and-remediation.md:151 — configure constrained delegation, or resource-based constrained delegation on the destination",
-        "docs/books/b01-transformation-arc/10-analyzing-the-estate.md:103 — Microsoft's guidance is to remove it or move to constrained delegation.",
+        "docs/books/b01-transformation-arc/10-analyzing-the-estate.md:105 — Microsoft's guidance is to remove it or move to constrained delegation.",
         "docs/books/b02-identity/08-assessing-the-forest.md:365 — every other unconstrained entry becomes a critical issue"
       ],
       "note": "No page gives a general procedure for removing unconstrained delegation from a computer that isn't a domain controller. R06 covers the SQL Server double hop only; Book 02 Chapter 08 (the assessment) and Book 01 Chapter 10 (the analysis) say what to do but give no steps."
@@ -121,7 +121,7 @@
       "ready": "Every Tier 0 account has 'Account is sensitive and cannot be delegated' set, with administrators added to Protected Users after testing and never service or computer accounts. The next run's PrivilegedDelegable.csv lists none.",
       "confidence": "high",
       "evidence": [
-        "docs/books/b04-access/04-privileged-roles-and-tiers.md:86 — Mark every Tier 0 account **Account is sensitive and cannot be delegated**",
+        "docs/books/b04-access/04-privileged-roles-and-tiers.md:88 — Mark every Tier 0 account **Account is sensitive and cannot be delegated**",
         "docs/books/b02-identity/08-assessing-the-forest.md:369 — Prefer the flag for administrator accounts; add Protected Users after testing",
         "docs/books/b02-identity/08-assessing-the-forest.md:371 — `PrivilegedDelegable.csv` for privileged users that can still be delegated"
       ],
@@ -199,9 +199,9 @@
       "ready": "The class's fix is made under a change record with a CA backup first. The Defender for Identity assessment shows no exposed entities after its 24-hour refresh, or ESC5 passes a manual re-check, and a legitimate request still succeeds.",
       "confidence": "high",
       "evidence": [
-        "docs/books/b07-pki/03-hardening-what-stays.md:260 — Every row is a migration blocker until it's verified closed.",
-        "docs/books/b07-pki/03-hardening-what-stays.md:33 — remediated and verified before any certificate workload migrates",
-        "docs/books/b07-pki/03-hardening-what-stays.md:281 — ready for closure when every applicable state has evidence"
+        "docs/books/b07-pki/03-hardening-what-stays.md:262 — Every row is a migration blocker until it's verified closed.",
+        "docs/books/b07-pki/03-hardening-what-stays.md:35 — remediated and verified before any certificate workload migrates",
+        "docs/books/b07-pki/03-hardening-what-stays.md:283 — ready for closure when every applicable state has evidence"
       ],
       "note": "Book 02 Chapter 08 hands PKI remediation to the PKI owner; the per-class fixes are under the ESC taxonomy's subsections."
     },
@@ -216,8 +216,8 @@
       "confidence": "low",
       "evidence": [
         "docs/books/guides/intune-track-implementation.md:464 — **Clean hybrid-joined devices in Active Directory** and let sync carry it",
-        "docs/books/b05-devices/10-operating-and-evidencing-the-fleet.md:498 — the first cleanup run disables, and doesn't delete, a small batch of the oldest stale objects",
-        "docs/books/b05-devices/10-operating-and-evidencing-the-fleet.md:513 — the next reconciliation run shows the batch's findings closed"
+        "docs/books/b05-devices/10-operating-and-evidencing-the-fleet.md:500 — the first cleanup run disables, and doesn't delete, a small batch of the oldest stale objects",
+        "docs/books/b05-devices/10-operating-and-evidencing-the-fleet.md:515 — the next reconciliation run shows the batch's findings closed"
       ],
       "note": "The procedure is written for Entra and Intune device objects and reaches AD only for hybrid-joined devices. No page covers stale server or non-synced computer objects in AD."
     },

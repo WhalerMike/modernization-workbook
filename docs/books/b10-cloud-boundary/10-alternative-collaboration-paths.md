@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 The third answer to a capability the boundary doesn't give you: choosing a different certified service for the workload. The chapter separates the identity plane from the collaboration plane, shows how to read a provider's certification before trusting its announcement, walks through a public example of a cabinet-level department moving its suite, and gives the identity patterns, the gaps to close and the decision record that keep the choice governable.
 :::
 
+![The chapter on one page.](../../images/diagrams/b10-cloud-boundary/art/ch10-opening.png){#fig-ch10-opening fig-alt="Chapter overview. Alternative Collaboration Paths: You can change the mail and documents, and keep the sign-in. Part 1, Two separate parts: Do not mix them. Who you are (Entra ID stays); Where you work (This can change). Part 2, Ask first: Three questions. Is the suite the problem?; Is it certified for our data?; Does it fit with our sign-in? Part 3, If you move: Close the gaps. Top admins can skip your sign-in (Limit them); Two lists of people (Let only the sync write). Read the listing, not the news: One name can have two listings; The AI part may be at a lower level. Write down the choice, who made it, and why."}
+
 ## The third answer
 
 [Chapter 09](09-equivalents-and-exceptions.md) covered two answers to a capability that sits outside the boundary: compensate with an in-boundary equivalent, or take a documented exception. The third answer is to change the service that delivers the workload. For collaboration (mail, documents, chat, meetings and the AI features now bundled with them), that means a different suite, or a different certified service for one piece of the suite, such as meetings.

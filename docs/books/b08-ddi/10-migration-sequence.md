@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 The six phases that move an agency from AD-integrated DNS and DHCP, plus independent cloud DNS, to a single authoritative DDI policy plane. For each phase: what it changes, how it is validated, and where its rollback point is. The chapter also maps the detailed operational playbook onto the six phases, gives the per-zone cutover loop and the three cutover patterns, and sets the gates for decommissioning AD DNS and DHCP. Operating the result is [Chapter 11](11-operating-the-control-plane.md).
 :::
 
+![The chapter on one page.](../../images/diagrams/b08-ddi/art/ch10-opening.png){#fig-ch10-opening fig-alt="Chapter overview. The Migration Sequence: Many small moves. You can go back after each one. Part 1, Look: Phase 1. Every zone and record. Part 2, Run both: Phase 2. New beside the old; Each one asks the other. Part 3, Move: Phases 3 and 4. One zone at a time; Devices in waves; Connect the clouds. Part 4, Finish: Phases 5 and 6. Turn off the old (After five gates); Keep running it. Each move has the same steps: Shorten the timer (TTL); Copy; Check from everywhere; Switch; Watch. If a check fails, go back. The old server was never changed."}
+
 This is the book's canonical sequence (Inventory → Coexist → Migrate authority → Federate clouds → Decommission AD DNS and DHCP → Harden and evidence), applied to the move from AD-integrated DNS and DHCP plus independent cloud DNS to a unified DDI plane while keeping services running. The people who approve and run each phase are set out in [Chapter 09](09-who-owns-dns.md); the architecture the sequence builds is [Chapter 08](08-reference-architecture.md).
 
 ![Six-phase migration sequence.](../../images/diagrams/b08-ddi/art/ch10-migration-phases.png){#fig-ch10-migration-phases fig-alt="Six phases from AD DNS to one policy plane. One, inventory every zone, record, forwarder and DHCP scope. Two, coexist: new resolvers run beside the old and forward both ways. Three, move authority zone by zone and scope by scope, then devices in waves. Four, connect the clouds, so private names work from every place. Five, retire AD DNS and DHCP only after the gates pass; SRV and _msdcs records stay until the last domain controller. Six, harden with encryption, DNSSEC, monitoring and evidence. A phase ends when its checks pass, not on a date. The old servers keep answering until the new ones are proven."}
@@ -218,11 +220,177 @@ Three points decide whether a DHCP cutover is quiet:
 
 - **Option 6 moves with the scope.** The DNS-server option is what moves clients onto the governed resolvers, so it is set deliberately, per scope, and checked after import. A scope that keeps the old value keeps its clients on the old resolver. The governance of option 6 against rogue DHCP is in [Chapter 05](05-edge-interception-and-bypass.md).
 - **Keep failover through the move.** Windows Server DHCP failover runs two servers in hot standby (an active server with a standby that holds a reserve, 5% by default) or load balance (both servers answering, 50:50 by default).[^c10-dhcp-failover] Move both partners of a relationship together, or re-create the relationship on the target, so a scope never runs on one server by accident. For sites with an unreliable WAN, enterprise DDI platforms also offer split-scope designs in which each site serves part of the pool locally.
-- **Re-establish dynamic DNS registration.** Lease events must keep creating and removing A and PTR records on the new platform, or DNS becomes a map of where devices used to be.
+- **Re-establish dynamic DNS registration.** Lease events must keep creating and removing A and PTR records on the new platform, or DNS becomes a map of where devices used to be. The procedure is in [Replace what domain join did for DNS](#replace-domain-join-dns).
 
 ![DHCP option 6 decides which resolver the clients use.](../../images/diagrams/b08-ddi/art/ch10-option-six.png){#fig-ch10-option-six fig-alt="DHCP option 6 tells each device which DNS server to use. When it is updated, devices use the new resolver at their next lease, and their queries are filtered and logged as planned. When it is forgotten, the scope moved but the devices stay on the old resolver, and they fail when it is switched off, when the cause is hard to see. Check it on every scope after the import. Keep failover through the move by moving both partners together."}
 
 Three target states are common, and most agencies end with a mix: cloud-native DHCP with autoregistration for cloud VMs; on-premises DHCP for physical and legacy devices with forwarding for cross-environment resolution; and a centralized DDI platform that manages DHCP, DNS records and IPAM across both through one API.
+
+### Replace what domain join did for DNS {#replace-domain-join-dns}
+
+A domain-joined PC writes its own DNS record: it has a computer account, signs the update with Kerberos, and the secure zone accepts it. A PC that is joined only to Microsoft Entra ID has no such account, so a secure-only zone refuses it. Entra ID, Intune and Azure Arc don't write the record either ([Chapter 04](04-active-directory-dns-departure.md#what-entra-id-does-not-carry)). This procedure gives the job a new owner.
+
+Microsoft documents each part but not the whole. Its guide to moving from AD DS to Entra ID doesn't mention DNS, DHCP or device names,[^c10-roadcloud] and its dynamic update page doesn't mention Entra joined devices.[^c10-dynupdate] The sequence below is the workbook's recommended design, assembled from those parts.
+
+**Authority:** Risk-based recommended, for the risk of devices that can't be found by name and of zones opened to unsigned updates to work around it. **Applies:** Environment-dependent: on-premises networks where a DHCP server the agency runs hands out the addresses.
+
+There are two stages, because the Windows method depends on AD DS itself. Microsoft states that secure dynamic update is available only for Active Directory-integrated zones, and that Windows DNS clients and servers can use only Kerberos for it.[^c10-dynupdate] The workbook's conclusion, which Microsoft doesn't state outright, is that when the last domain controller goes, the secure zone and the DHCP server's signing account go with it.
+
+| | Stage 1: domain controllers remain | Stage 2: after the last domain controller |
+|---|---|---|
+| Who writes client records | Windows DHCP, with a dedicated AD account | The DDI platform's DHCP service |
+| How the update is signed | Kerberos (GSS-TSIG) | A shared key (TSIG), held only by the DHCP and DNS services |
+| Where client records live | A new AD-integrated zone, such as `clients.int.agency.example` | The same zone name on the DDI platform ([Chapter 08](08-reference-architecture.md)) |
+| Who writes server records | The build pipeline or IPAM | The build pipeline or IPAM |
+
+: Who registers device records in each stage {.striped .hover}
+
+An agency whose DDI platform already runs DHCP and DNS can go straight to Stage 2.
+
+![Who writes the DNS record before, during and after Active Directory.](../../images/diagrams/b08-ddi/art/ch10-replace-domain-join.png){#fig-ch10-replace-domain-join fig-alt="Chapter overview. Replace what domain join did for DNS: the PC used to write its own record, and now something else has to. Part 1, before, the PC is in the domain: it has a domain account, it signs its own update with Kerberos, and the zone accepts it and the PC owns its name. Part 2, while you still have domain controllers, Windows DHCP can do it: make a new zone for clients and leave the old one alone; DHCP writes every record with its own account; sort by name, so names in the old domain go to the old zone and all others go to the new zone; and stop PCs from trying by turning it off in Intune. Part 3, after the last domain controller is gone, Windows can no longer do it safely: move to a DNS and DHCP platform that does not need Active Directory, sign with a shared key, called TSIG, accept only that key and refuse everyone else, and for servers use the pipeline to add and remove the record. Test before you move anyone: does a new PC's name work both ways, is a renamed PC's old name gone, is the record gone when a lease ends, and is an unsigned update refused? Watch out for these: many VPN clients, which do not register; IPv6 addresses a PC makes itself, which DHCP never sees; and names written by the old DHCP server, which the new one may not own. Never open the zone to unsigned updates to make it work."}
+
+#### Prerequisites
+
+- The Phase 1 inventory, including each DHCP server's registration settings, credentials and name protection ([Chapter 04](04-active-directory-dns-departure.md#secure-dynamic-updates-and-the-dhcp-server)).
+- One owner for device names on each platform, and names that are unique.
+- Reverse lookup zones for every client subnet.
+- For Stage 1, a dedicated standard user account for DHCP registration, used for nothing else and not a member of DnsUpdateProxy. Both servers of a failover pair use it.
+- For Stage 2, a DDI platform that signs updates with TSIG. Ask for HMAC-SHA-256 or stronger from a FIPS-validated module, and don't accept HMAC-MD5.
+
+::: {.callout-warning}
+## Not run against a production network
+These commands were checked against Microsoft Learn for cmdlet and parameter names. The sequence as a whole hasn't been run in a lab. Test it on one scope before you use it.
+:::
+
+#### Stage 1: Windows DHCP registers the record
+
+Replace `<dns-server>`, `<dhcp-server>`, `<scope-id>` and the example domain names with your own. Run these in Windows PowerShell 5.1 on a management host with the DNS and DHCP tools installed.
+
+**Step 1. Create the client zone.** The old AD zone stays as it is, for the PCs still in the domain.
+
+```powershell
+Add-DnsServerPrimaryZone -ComputerName <dns-server> -Name "clients.int.agency.example" -ReplicationScope Domain -DynamicUpdate Secure
+```
+
+**Step 2. Give the DHCP server its own account.** Repeat on each failover partner with the same account.
+
+```powershell
+$cred = Get-Credential -Message "Dedicated DHCP registration account"
+Set-DhcpServerDnsCredential -ComputerName <dhcp-server> -Credential $cred
+```
+
+**Step 3. Have DHCP register every client on the pilot scope, and clean up afterward.** The last setting covers devices that don't ask for an update, such as many printers.
+
+```powershell
+Set-DhcpServerv4DnsSetting -ComputerName <dhcp-server> -ScopeId <scope-id> -DynamicUpdates Always -DeleteDnsRROnLeaseExpiry $true -UpdateDnsRRForOlderClients $true
+```
+
+**Step 4. Send devices outside the old domain to the new zone.** Microsoft's own example uses a policy this way for devices that aren't domain members.[^c10-dhcp-policy][^c10-dhcp-dnsset]
+
+```powershell
+Add-DhcpServerv4Policy -ComputerName <dhcp-server> -ScopeId <scope-id> -Name "NotInOldDomain" -Condition OR -Fqdn NE,*.corp.agency.example
+Set-DhcpServerv4DnsSetting -ComputerName <dhcp-server> -ScopeId <scope-id> -PolicyName "NotInOldDomain" -DnsSuffix "clients.int.agency.example" -DynamicUpdates Always -DeleteDnsRROnLeaseExpiry $true
+```
+
+**Step 5. Set two policies in Intune** for Entra joined Windows PCs, in the settings catalog under **Administrative Templates > Network > DNS Client**:[^c10-dnsclient]
+
+- **Primary DNS suffix:** Enabled, `clients.int.agency.example`. Windows must restart before it applies.
+- **Dynamic update:** Disabled, so the PC stops sending updates the zone will refuse.
+
+Don't assign either policy to hybrid-joined or domain-joined PCs: they still register themselves.
+
+#### Stage 2: the DDI platform registers the record
+
+The field names differ by product. These are Infoblox NIOS's, given as an example and not an endorsement; confirm them for your release.
+
+1. **Turn on registration.** Enable DDNS updates on the DHCP service, set the DDNS domain name to the client zone, turn on Option 81 support and choose the setting in which the DHCP server always updates DNS.[^c10-nios-ddns]
+2. **Close the zone.** NIOS refuses dynamic updates by default.[^c10-nios-allow] Allow them only from the DHCP service's TSIG key, never from a client network.
+3. **Settle who owns the old names first.** NIOS records ownership beside each name, in one of two formats, Interim (the default) or Standard.[^c10-nios-ddns] Names that Microsoft DHCP wrote don't carry the ownership record it expects, so updates to them can fail after the move. Remove the old client records scope by scope as leases renew, or start with an empty client zone.
+4. **Keep the same zone name** as Stage 1, so nothing changes for the PCs.
+
+#### Servers, including Azure Arc
+
+A server has a fixed address, so DHCP isn't involved. The pipeline that builds the server adds its A and PTR records, and the one that retires it removes them. Azure Arc keeps the name the server already has and reports it; it doesn't register it. For a Windows DNS zone:
+
+```powershell
+Add-DnsServerResourceRecordA -ComputerName <dns-server> -ZoneName "<platform-zone>" -Name "<host>" -IPv4Address "<address>" -CreatePtr
+```
+
+On a DDI platform, the pipeline makes the same change through the platform's API, with a key that can write only to that zone. In Azure, autoregistration can do this for virtual machines, within the limits in [Chapter 07](07-cloud-private-endpoints-and-ipam.md).
+
+#### Pilot and audit
+
+Start with one scope in one building, with Entra joined PCs whose owners will report problems. Run Stage 1 for two lease periods. All four tests must pass before the next scope:
+
+| Test | How | Expected |
+|---|---|---|
+| A new PC | Join, restart, renew the lease, then look up its name and its address | Both lookups succeed, and the record's owner is the DHCP account |
+| A renamed PC | Rename in Intune, restart, renew | The new name resolves; the old one doesn't |
+| A lease that ended | Release the lease, or wait for it to expire | Both records are gone |
+| An unsigned update | Send one from a test machine with no key | The server refuses it |
+
+: The four tests for each scope {.striped .hover}
+
+On the PC, for the first test:
+
+```powershell
+ipconfig /renew
+Resolve-DnsName -Name "$env:COMPUTERNAME.clients.int.agency.example" -Server <dns-server> -DnsOnly
+```
+
+From a Linux test machine, for the last:
+
+```bash
+nsupdate <<'EOF'
+server <dns-server>
+zone clients.int.agency.example
+update add unsigned-test.clients.int.agency.example 300 A 192.0.2.10
+send
+EOF
+```
+
+The expected answer is `update failed: REFUSED`. If the update succeeds, stop: anyone on the network can write to the zone.
+
+#### Enforcement
+
+Add scopes in waves, with the client waves below. A scope is done when its four tests pass and no device in it still registers itself. Turn on scavenging for the client zone only after two quiet lease periods, with intervals longer than the lease.
+
+#### Rollback
+
+Remove the DHCP policy and restore the scope's earlier DNS settings from the Phase 1 export, then unassign the two Intune policies and restart the PCs. Records already written stay until their leases end. The DHCP administrator can do this for one scope in minutes; the PCs follow at their next restart. **Opening the zone to unsigned updates is never the rollback.**
+
+#### Exclusions
+
+Domain-joined and hybrid-joined PCs, domain controllers and the locator zones keep their own registration until they leave the domain. Three groups still won't have records, by design or by limitation:
+
+- **VPN and remote clients.** Microsoft states that remote access clients don't attempt dynamic update by default.[^c10-dynupdate] Find them by device name in Intune, not through DNS.
+- **IPv6 addresses a device assigns itself.** The DHCP server never sees them, so it can't register them.
+- **Devices on networks whose DHCP the agency doesn't run.**
+
+#### Telemetry
+
+DNS audit events for the client zone, DHCP server logs for failed registrations, and a weekly comparison of active leases with client records. For Arc servers, compare the name Arc reports with DNS, in PowerShell 7:
+
+```powershell
+$q = "resources | where type =~ 'microsoft.hybridcompute/machines' | project name, fqdn = tostring(properties.dnsFqdn)"
+Search-AzGraph -Query $q -First 1000 | Where-Object fqdn | ForEach-Object {
+    if (-not (Resolve-DnsName -Name $_.fqdn -DnsOnly -ErrorAction SilentlyContinue)) { "No DNS record: $($_.fqdn)" }
+}
+```
+
+#### Evidence
+
+**Evidence checklist**
+
+- [ ] **Configuration:** the DHCP DNS settings, the policy, the zone's update setting and the two Intune policies, exported before and after
+- [ ] **Operational:** the weekly lease-to-record comparison and the DNS audit events
+- [ ] **Test:** the four tests for each scope, with expected and observed results, date and tester
+- [ ] **Exception:** the device groups with no record, with an owner and a review date
+- [ ] **Assessor-ready artifact:** the change record for each scope, pointing to the four above, in support of CM-2, CM-3 and SC-20
+
+#### Day-two ownership
+
+The DNS/DDI team owns the zone, the registration account or key and the weekly comparison; the endpoint team owns device names and the Intune policies. Change the account's password or the TSIG key on the agency's schedule, and set the credential again after any DHCP database restore, because it isn't backed up with the database.[^c10-dynupdate] The drift signals are a record the DHCP service didn't write, a lease with no record, and any change to the zone's update setting.
 
 ### Moving clients in waves
 
@@ -371,4 +539,11 @@ A finding this page addresses is ready for closure when every applicable state h
 [^c10-vnet-manage]: Microsoft Learn, "Create, change, or delete a virtual network" (Change DNS servers), <https://learn.microsoft.com/azure/virtual-network/manage-virtual-network> (accessed Oct 20, 2026).
 [^c10-vnet-faq]: Microsoft Learn, "Azure Virtual Network frequently asked questions (FAQ)" (Name resolution), <https://learn.microsoft.com/azure/virtual-network/virtual-networks-faq> (accessed Oct 20, 2026).
 [^c10-dhcp-indc]: Microsoft Learn, "Remove-DhcpServerInDC," <https://learn.microsoft.com/powershell/module/dhcpserver/remove-dhcpserverindc?view=windowsserver2025-ps> (accessed Oct 20, 2026).
+[^c10-roadcloud]: Microsoft Learn, "Transition to the cloud" (Road to the cloud), <https://learn.microsoft.com/en-us/entra/architecture/road-to-the-cloud-migrate> (accessed Jan 1, 2027; copy retrieved Nov 2, 2026). No mention of DNS, DHCP or device name registration.
+[^c10-dynupdate]: Microsoft Learn, "Dynamic update" (Windows Server DNS), <https://learn.microsoft.com/en-us/windows-server/networking/dns/dynamic-update> (accessed Jan 1, 2027; copy retrieved Dec 4, 2026). Secure update only in AD-integrated zones and only with Kerberos; dedicated account for DHCP; credentials not backed up; remote access clients don't attempt dynamic update by default.
+[^c10-dhcp-policy]: Microsoft Learn, "Add-DhcpServerv4Policy," `-Fqdn` and Example 11, <https://learn.microsoft.com/en-us/powershell/module/dhcpserver/add-dhcpserverv4policy?view=windowsserver2025-ps> (accessed Jan 1, 2027).
+[^c10-dhcp-dnsset]: Microsoft Learn, "Set-DhcpServerv4DnsSetting," parameters and Example 5, <https://learn.microsoft.com/en-us/powershell/module/dhcpserver/set-dhcpserverv4dnssetting?view=windowsserver2025-ps> (accessed Jan 1, 2027).
+[^c10-dnsclient]: Microsoft Learn, "Policy CSP - ADMX_DnsClient," `DNS_PrimaryDnsSuffix` and `DNS_RegistrationEnabled`, <https://learn.microsoft.com/en-us/windows/client-management/mdm/policy-csp-admx-dnsclient> (accessed Jan 1, 2027). The page doesn't describe devices that aren't domain joined.
+[^c10-nios-ddns]: Infoblox, NIOS documentation, "Configuring DHCP for DDNS," <https://docs.infoblox.com/exportword?pageId=3245983> (search excerpt read Jan 1, 2027; the full page couldn't be opened). Enable DDNS Updates, Option 81 support, Interim and Standard update methods.
+[^c10-nios-allow]: Infoblox, NIOS 9.0 documentation, "Configuring DNS Servers for DDNS," <https://docs.infoblox.com/space/nios90/280272279/Configuring+DNS+Servers+for+DDNS> (search excerpt read Jan 1, 2027). Updates are refused by default; TSIG authenticates them.
 [^c10-grs]: National Archives, General Records Schedule 3.2, *Information Systems Security Records* (Transmittal 33, January 2023), item 036, <https://www.archives.gov/files/records-mgmt/grs/grs03-2.pdf>; General Records Schedule 3.1, *General Technology Management Records* (Transmittal 30, November 2019), item 030, <https://www.archives.gov/files/records-mgmt/grs/grs03-1.pdf> (both accessed Oct 23, 2026).

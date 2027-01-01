@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 Why standing administrative rights are the shortest path from a compromised credential to control of the tenant, and why stronger authentication alone doesn't close it. What least privilege requires, from NIST SP 800-53 AC-6 and its enhancements to CISA's maturity model. How just-in-time and just-enough administration replace standing rights, and why break-glass accounts are the one governed exception. The goals and phases of the privileged-access project.
 :::
 
+![The chapter on one page.](../../images/diagrams/b04-access/art/ch02-opening.png){#fig-ch02-opening fig-alt="Chapter overview. Why Standing Privilege Fails: If you are always an admin, so is the thief who gets your account. Part 1, The problem: Always on. Admin all day, every day; A stronger lock is not enough (The same power is behind it). Part 2, Only what you need: Three limits. What (The smallest role); Where (One area); When (For a few hours). Part 3, How to get there: In phases. List every admin; Make it on request; Check it again. One exception: Emergency accounts (For the day all else fails); An alarm each time one is used. No one needs to be an admin at 3 a.m."}
+
 ## Administrative identity is the root of the root
 
 [Chapter 01](01-access-is-a-policy-decision.md) argued that every access request should be decided against policy. Privileged access is where that argument matters most and where it is most often abandoned. A Global Administrator can change the Conditional Access policies that make every other decision. A Privileged Role Administrator can grant any role to any account. If those rights are always on, the policy engine is protecting everything except the accounts that control it.

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="986" viewBox="0 0 1536 986" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Is this a big change?</title>
+<desc id="figure-desc">Is this a big change? Ask before you make it; a yes to any one usually means big. Does it hold new kinds of data? Does it connect to something new? Does it open a new door to the outside? Is it a new system or platform? Does it change facts about people? Does it change encryption? Does it remove a safeguard? Did the place or the mission change? If no, go ahead, then check that it still works. If yes or not sure, stop and call: tell the authorizing official first. In an emergency, fix it first, then write it up within two business days; the time is this workbook&#x27;s recommendation.</desc>
+<metadata id="figure-record">
+  <fmw:id>b14-compliance/apE-is-this-a-big-change</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b14-compliance/appendix-e-security-impact-analysis-template.md</fmw:used-in>
+  <fmw:source>docs/books/b14-compliance/appendix-e-security-impact-analysis-template.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="986" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Is This a Big Change?</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Ask before you make it. A &quot;yes&quot; to any one usually means big.</text>
+</g>
+<g id="does-it-hold-new-kinds-of-data-36-134" data-name="does-it-hold-new-kinds-of-data-36-134">
+<rect x="35" y="136" width="722" height="101" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="720" height="99.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="720" height="98" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(56 156) scale(1.46)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-orange)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-orange)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="144" y="200.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Does it hold new kinds of data?</text>
+</g>
+<g id="does-it-connect-to-something-new-780-134" data-name="does-it-connect-to-something-new-780-134">
+<rect x="779" y="136" width="722" height="101" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="135.5" width="720" height="99.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="134" width="720" height="98" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-link-48-filled-1" data-fmw-icon="fluent/link_48_filled.svg" data-fmw-icon-sha256="266ddd3ad17580700148cd962a4eb6abf05f56ec6b0a5e52f88c616435ed2cc8" transform="translate(793.59 149.59) scale(1.72550)" fill="url(#ci-orange)"><path d="M33.25 13c5.84 0 10.6 4.66 10.75 10.46v.79c0 5.84-4.66 10.6-10.46 10.75h-4.79a1.75 1.75 0 0 1-.14-3.5h4.64a7.25 7.25 0 0 0 7.25-7.01v-.74a7.25 7.25 0 0 0-7.01-7.25h-4.74a1.75 1.75 0 0 1-.14-3.5h4.64m-14 0a1.75 1.75 0 0 1 .14 3.5h-4.64a7.25 7.25 0 0 0-7.25 7.01v.74a7.25 7.25 0 0 0 7.01 7.25h4.74a1.75 1.75 0 0 1 .14 3.5h-4.64C8.91 35 4.15 30.34 4 24.54v-.79C4 17.91 8.66 13.15 14.46 13h4.79M14 22.25h20a1.75 1.75 0 0 1 .14 3.5H14a1.75 1.75 0 0 1-.14-3.5zh20z"/></g>
+<text x="888" y="200.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Does it connect to something new?</text>
+</g>
+<g id="does-it-open-a-new-door-to-the-outside-36-246" data-name="does-it-open-a-new-door-to-the-outside-36-246">
+<rect x="35" y="248" width="722" height="101" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="247.5" width="720" height="99.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="246" width="720" height="98" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(56 268) scale(1.46)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#cf5200" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#cf5200" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#cf5200" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="144" y="312.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Does it open a new door to the outside?</text>
+</g>
+<g id="is-it-a-new-system-or-platform-780-246" data-name="is-it-a-new-system-or-platform-780-246">
+<rect x="779" y="248" width="722" height="101" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="247.5" width="720" height="99.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="246" width="720" height="98" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(793.59 261.59) scale(3.45100)" fill="url(#ci-orange)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="888" y="312.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Is it a new system or platform?</text>
+</g>
+<g id="does-it-change-facts-about-people-36-358" data-name="does-it-change-facts-about-people-36-358">
+<rect x="35" y="360" width="722" height="101" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="359.5" width="720" height="99.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="358" width="720" height="98" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(56 380) scale(1.46)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-orange)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-orange)"/></g>
+<text x="144" y="424.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Does it change facts about people?</text>
+</g>
+<g id="does-it-change-encryption-780-358" data-name="does-it-change-encryption-780-358">
+<rect x="779" y="360" width="722" height="101" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="359.5" width="720" height="99.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="358" width="720" height="98" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(793.59 373.59) scale(2.58825)" fill="url(#ci-orange)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="888" y="424.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Does it change encryption?</text>
+</g>
+<g id="does-it-remove-a-safeguard-36-470" data-name="does-it-remove-a-safeguard-36-470">
+<rect x="35" y="472" width="722" height="101" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="471.5" width="720" height="99.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="470" width="720" height="98" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(56 492) scale(1.46)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-orange)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="144" y="536.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Does it remove a safeguard?</text>
+</g>
+<g id="did-the-place-or-the-mission-change-780-470" data-name="did-the-place-or-the-mission-change-780-470">
+<rect x="779" y="472" width="722" height="101" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="471.5" width="720" height="99.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="470" width="720" height="98" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(800 492) scale(1.46)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-orange)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
+<text x="888" y="536.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Did the place or the mission change?</text>
+</g>
+<g id="then-check-that-it-still-works-36-644" data-name="then-check-that-it-still-works-36-644">
+<rect x="35" y="646" width="722" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="645.5" width="720" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="644" width="720" height="150" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(47.57 657.57) scale(2.26780)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="166" y="678" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Go ahead</text>
+<text x="166" y="708" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#076540">Then check that it still works</text>
+</g>
+<g id="tell-the-authorizing-official-first-780-644" data-name="tell-the-authorizing-official-first-780-644">
+<rect x="779" y="646" width="722" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="645.5" width="720" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="644" width="720" height="150" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-phone-48-filled-1" data-fmw-icon="fluent/phone_48_filled.svg" data-fmw-icon-sha256="540bb9e7d487ad55d9f0acd7ee4703cabb091517c033671c142411c70e231e52" transform="translate(791.57 657.57) scale(2.26780)" fill="url(#ci-red)"><path d="M16.25 4A4.25 4.25 0 0 0 12 8.25v31.5C12 42.1 13.9 44 16.25 44h15.5C34.1 44 36 42.1 36 39.75V8.25C36 5.9 34.1 4 31.75 4zm5 31.5h5.5a1.25 1.25 0 1 1 0 2.5h-5.5a1.25 1.25 0 1 1 0-2.5"/></g>
+<text x="910" y="678" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">Stop and call</text>
+<text x="910" y="708" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#b01616">Tell the authorizing official first</text>
+</g>
+<g id="an-emergency-fix-it-first-36-830" data-name="an-emergency-fix-it-first-36-830">
+<rect x="35" y="832" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="831.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="830" width="1464" height="126" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(48.86 844.86) scale(1.92270)" fill="url(#ci-slate)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="152" y="900.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">An emergency? Fix it first.</text>
+<text x="152" y="937.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Then write it up within two business days. The time is our recommendation.</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M768 572V586M396 586H1140" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M396 586V626" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M385 623.5L396 640L407 623.5Z" fill="#d96a10"/>
+<path d="M1140 586V626" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1129 623.5L1140 640L1151 623.5Z" fill="#d96a10"/>
+<rect x="370.53" y="591.54" width="50.94" height="33.35" rx="5" fill="#fff"/>
+<text x="396" y="615" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#076540" text-anchor="middle">No</text>
+<rect x="1041.77" y="591.54" width="196.47" height="33.35" rx="5" fill="#fff"/>
+<text x="1140" y="615" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#b01616" text-anchor="middle">Yes, or not sure</text>
+</g>
+</svg>

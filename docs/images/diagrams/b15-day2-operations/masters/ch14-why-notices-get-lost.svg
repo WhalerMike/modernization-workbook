@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="842" viewBox="0 0 1536 842" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">The Email Went to Someone Who Left</title>
+<desc id="figure-desc">The Email Went to Someone Who Left: Why vendor notices get lost. Azure: Nobody is told unless someone sets up an alert. Microsoft 365: Each admin sees their own list. AWS: It goes to the address on the account. Oracle Cloud: It goes to one administrator. Google Cloud: It goes to the contacts you typed in. Do not wait for the email. Go and read the page. A reader can do it every week, for all five.</desc>
+<metadata id="figure-record">
+  <fmw:id>b15-day2-operations/ch14-why-notices-get-lost</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b15-day2-operations/14-provider-notices.md</fmw:used-in>
+  <fmw:source>docs/books/b15-day2-operations/14-provider-notices.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient></defs>
+<rect id="background" width="1536" height="842" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">The Email Went to Someone Who Left</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Why vendor notices get lost.</text>
+</g>
+<g id="azure-134" data-name="azure-134">
+<rect x="35" y="136" width="1466" height="99" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="1464" height="97.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="1464" height="96" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(59.36 149.36) scale(1.36)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-blue)"/></g>
+<text x="148" y="191" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#0b3fb8">Azure</text>
+<text x="520" y="191" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Nobody is told unless someone sets up an alert</text>
+</g>
+<g id="microsoft-365-244" data-name="microsoft-365-244">
+<rect x="35" y="246" width="1466" height="99" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="245.5" width="1464" height="97.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="244" width="1464" height="96" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-mail-48-filled-1" data-fmw-icon="fluent/mail_48_filled.svg" data-fmw-icon-sha256="2f903b425345300e8b2a7f2b2aad8ab093e3f059699892e31e5498d2bece44b8" transform="translate(53.38 253.38) scale(1.60915)" fill="url(#ci-blue)"><path d="M4.02 13.75A6.25 6.25 0 0 1 10.25 8h27.5a6.25 6.25 0 0 1 6.24 5.83L24 24.35zM4 16.57v17.18C4 37.2 6.8 40 10.25 40h27.5C41.2 40 44 37.2 44 33.75v-17.1L24.58 26.87c-.36.2-.8.2-1.17 0z"/></g>
+<text x="148" y="301" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#0b3fb8">Microsoft 365</text>
+<text x="520" y="301" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Each admin sees their own list</text>
+</g>
+<g id="aws-354" data-name="aws-354">
+<rect x="35" y="356" width="1466" height="99" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="355.5" width="1464" height="97.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="354" width="1464" height="96" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(59.36 369.36) scale(1.36)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-orange)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-orange)"/></g>
+<text x="148" y="411" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#a04a00">AWS</text>
+<text x="520" y="411" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">It goes to the address on the account</text>
+</g>
+<g id="oracle-cloud-464" data-name="oracle-cloud-464">
+<rect x="35" y="466" width="1466" height="99" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="465.5" width="1464" height="97.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="464" width="1464" height="96" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-person-2" data-fmw-original="fmw:color:person" transform="translate(59.36 479.36) scale(1.36)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-orange)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-orange)"/></g>
+<text x="148" y="521" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#a04a00">Oracle Cloud</text>
+<text x="520" y="521" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">It goes to one administrator</text>
+</g>
+<g id="google-cloud-574" data-name="google-cloud-574">
+<rect x="35" y="576" width="1466" height="99" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="575.5" width="1464" height="97.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="574" width="1464" height="96" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(59.36 589.36) scale(1.36)"><circle cx="10.5" cy="16" r="5.6" fill="#ea6f0c"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#ea6f0c"/><circle cx="37.5" cy="16" r="5.6" fill="#ea6f0c"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#ea6f0c"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-orange)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-orange)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="148" y="631" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#a04a00">Google Cloud</text>
+<text x="520" y="631" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">It goes to the contacts you typed in</text>
+</g>
+<g id="do-not-wait-for-the-email-go-and-read-the-page-36-694" data-name="do-not-wait-for-the-email-go-and-read-the-page-36-694">
+<rect x="35" y="696" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="695.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="694" width="1464" height="126" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(56 716) scale(1.62)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#08734b" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#08734b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="764.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">Do not wait for the email. Go and read the page.</text>
+<text x="152" y="801.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">A reader can do it every week, for all five</text>
+</g>
+</svg>

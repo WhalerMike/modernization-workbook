@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="574" viewBox="0 0 1536 574" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">This book&#x27;s certificates</title>
+<desc id="figure-desc">This book&#x27;s certificates and the engine that renews each. CyberArk Certificate Manager renews and installs the syslog collector certificate, if TLS is used, and private keys found in local stores with no owner. It also sends its own events and expiry warnings to the SIEM. Service principal and Graph app certificates are outside Book 07&#x27;s classes: the application&#x27;s owner or Key Vault renews them.</desc>
+<metadata id="figure-record">
+  <fmw:id>b12-security-operations/certs-clm</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b12-security-operations/05-from-log-warehouse-to-detection.md</fmw:used-in>
+  <fmw:source>docs/books/b12-security-operations/05-from-log-warehouse-to-detection.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b12-security-operations/svg/certs-clm.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="cl-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ee7f7e"/><stop offset="1" stop-color="#e03b3a"/></linearGradient></defs>
+<rect id="background" width="1536" height="574" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">This Book&#x27;s Certificates</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The engine that renews each one.</text>
+</g>
+<g id="renewed-by-the-platform" data-name="renewed-by-the-platform">
+<rect x="35" y="136" width="882" height="137" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="880" height="135.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="880" height="134" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(55.04 156.04) scale(3.74680)" fill="url(#ci-orange)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="164" y="180" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Renewed by the platform</text>
+<circle cx="171.5" cy="208.74" r="3.74" fill="#d96a10"/>
+<text x="186.9" y="216" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Syslog collector certificate, if TLS is used</text>
+<circle cx="171.5" cy="241.3" r="3.74" fill="#d96a10"/>
+<text x="186.9" y="248.56" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Private keys in local stores with no owner, once found</text>
+</g>
+<g id="renewed-by" data-name="renewed-by">
+<rect x="1019" y="136" width="482" height="137" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1020" y="135.5" width="480" height="135.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1020" y="134" width="480" height="134" rx="11" fill="#fff" stroke="#e08a35" stroke-width="2.2"/>
+<text x="1044" y="190" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="600" fill="#d96a10">Renews and installs</text>
+<text x="1044" y="226" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">CyberArk Certificate Manager</text>
+<path d="M922 201L997.1 201" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M994.5 188.0L1014 201.0L994.5 214.0Z" fill="#d96a10"/>
+<rect x="1019" y="290" width="482" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1020" y="289.5" width="480" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1020" y="288" width="480" height="118" rx="11" fill="#fff" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="1044" y="336" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="600" fill="#1158dc">Sends them to the SIEM</text>
+<text x="1044" y="372" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">CyberArk Certificate Manager</text>
+<path d="M922 347L997.1 347" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M994.5 334.0L1014 347.0L994.5 360.0Z" fill="#1158dc"/>
+<rect x="1019" y="428" width="482" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1020" y="427.5" width="480" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1020" y="426" width="480" height="118" rx="11" fill="#fff" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="1044" y="474" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="600" fill="#c81e1e">Renews it</text>
+<text x="1044" y="510" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">The app&#x27;s owner or Key Vault</text>
+<path d="M922 485L997.1 485" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M994.5 472.0L1014 485.0L994.5 498.0Z" fill="#c81e1e"/>
+</g>
+<g id="sent-to-your-siem" data-name="sent-to-your-siem">
+<rect x="35" y="290" width="882" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="289.5" width="880" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="288" width="880" height="118" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(55.04 302.04) scale(1.87340)" fill="url(#ci-blue)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="164" y="342" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Sent to your SIEM</text>
+<circle cx="171.5" cy="370.74" r="3.74" fill="#1158dc"/>
+<text x="186.9" y="378" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">The platform&#x27;s own events and expiry warnings</text>
+</g>
+<g id="outside-book-07s-classes" data-name="outside-book-07s-classes">
+<rect x="35" y="428" width="882" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="427.5" width="880" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="426" width="880" height="118" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-apps-1" data-fmw-original="fmw:color:apps" transform="translate(62 447) scale(1.58)"><rect x="4" y="4" width="18.5" height="18.5" rx="3" fill="url(#ci-red)"/><rect x="25.5" y="4" width="18.5" height="18.5" rx="3" fill="url(#cl-red)"/><rect x="4" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#cl-red)"/><rect x="25.5" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#ci-red)"/></g>
+<text x="164" y="480" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Outside Book 07&#x27;s classes</text>
+<circle cx="171.5" cy="508.74" r="3.74" fill="#c81e1e"/>
+<text x="186.9" y="516" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Service principal and Graph app certificates</text>
+</g>
+</svg>

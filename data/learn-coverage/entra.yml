@@ -2223,6 +2223,7 @@ pages:
   cited_by:
   - docs/books/b03-hr-identity/01-overview-and-applicability.md
   - docs/books/b03-hr-identity/05-the-provisioning-pipeline.md
+  - docs/books/b08-ddi/10-migration-sequence.md
 - path: docs/architecture/road-to-the-cloud-posture.md
   url: https://learn.microsoft.com/entra/architecture/road-to-the-cloud-posture
   title: Road to the cloud - Determine cloud transformation posture when moving identity and access management from Active Directory to Microsoft Entra ID

@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 Where identity truth lives today and why it contradicts itself. Why accurate employee data matters more under Zero Trust and SASE than it ever did. Why orphaned accounts are the guaranteed output of that design rather than an operational lapse. The federal policy and guidance that support authoritative sources and governed lineage. Why cleanup, directory mastery, and reviews can't substitute for one. What HR provides and what identity architecture has to add.
 :::
 
+![The chapter on one page.](../../images/diagrams/b03-hr-identity/art/ch02-opening.png){#fig-ch02-opening fig-alt="Chapter overview. Why HR Is the Source of Authority: A badge can be real, and the person can be long gone. Part 1, Facts are everywhere: And they disagree. Old directory folders; Each app's own list; Spreadsheets and email; Charts on a wall. Part 2, So things get missed: Every time. They left. The account did not; Every audit finds more. Part 3, Pick one source: HR. HR knows first; Everyone else copies HR; Access uses true facts. Why it matters more now: People work from anywhere; Facts decide who gets in; A wrong fact opens a door. You cannot fix the copies. Fix the source."}
+
 ## What the claims in a token assert
 
 An access token carries claims: an identifier, group memberships, role assignments. Those claims are projections of upstream facts. This person is employed; this person holds this position; this person reports to this supervisor; this person's affiliation ended on this date. If the upstream facts are stale, scattered, or unrecorded, the whole cryptographic apparatus notarizes fiction.

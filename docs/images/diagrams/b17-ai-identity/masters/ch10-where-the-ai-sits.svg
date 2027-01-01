@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="730" viewBox="0 0 1536 730" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Where Does the AI Live? That tells you which package it goes in.</title>
+<desc id="figure-desc">Where Does the AI Live? That tells you which package it goes in. Inside a system: You already approved it. Add it to that plan; Ask: is this a big change? On its own: It is a new system. Do all the steps; From the start. In a vendor&#x27;s cloud: They proved their part. You prove yours; Its IDs in your tenant are yours. Every time: One package holds the proof about its ID.</desc>
+<metadata id="figure-record">
+  <fmw:id>b17-ai-identity/ch10-where-the-ai-sits</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b17-ai-identity/10-evidence-and-authorization.md</fmw:used-in>
+  <fmw:source>docs/books/b17-ai-identity/10-evidence-and-authorization.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b17-ai-identity/svg/ch10-where-the-ai-sits.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="cl-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#2c86f5"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="cl-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#7436ee"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient></defs>
+<rect id="background" width="1536" height="730" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Where Does the AI Live?</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">That tells you which package it goes in.</text>
+</g>
+<g id="inside-a-system" data-name="inside-a-system">
+<rect x="35" y="136" width="466" height="383" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="464" height="381.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="464" height="380" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H490a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="268" y="177.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#fff" text-anchor="middle">Inside a system</text>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(201.74 207.74) scale(5.52160)" fill="url(#ci-blue)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="268" y="362.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="600" fill="#0b3fb8" text-anchor="middle">You already approved it</text>
+<circle cx="64.12" cy="394.78" r="4.17" fill="#1158dc"/>
+<text x="81.28" y="402.86" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">Add it to that plan</text>
+<circle cx="64.12" cy="437.9" r="4.17" fill="#1158dc"/>
+<text x="81.28" y="445.98" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">Ask: is this a big change?</text>
+</g>
+<g id="on-its-own" data-name="on-its-own">
+<rect x="535" y="136" width="466" height="383" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="536" y="135.5" width="464" height="381.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="536" y="134" width="464" height="380" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M536 200V144a10 10 0 0 1 10-10H990a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="768" y="177.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#fff" text-anchor="middle">On its own</text>
+<g id="icon-apps-1" data-fmw-original="fmw:color:apps" transform="translate(712 218) scale(2.33)"><rect x="4" y="4" width="18.5" height="18.5" rx="3" fill="url(#ci-blue)"/><rect x="25.5" y="4" width="18.5" height="18.5" rx="3" fill="url(#cl-blue)"/><rect x="4" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#cl-blue)"/><rect x="25.5" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#ci-blue)"/></g>
+<text x="768" y="362.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="600" fill="#0b3fb8" text-anchor="middle">It is a new system</text>
+<circle cx="564.12" cy="394.78" r="4.17" fill="#1158dc"/>
+<text x="581.27" y="402.86" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">Do all the steps</text>
+<circle cx="564.12" cy="437.9" r="4.17" fill="#1158dc"/>
+<text x="581.27" y="445.98" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">From the start</text>
+</g>
+<g id="in-a-vendors-cloud" data-name="in-a-vendors-cloud">
+<rect x="1035" y="136" width="466" height="383" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036" y="135.5" width="464" height="381.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036" y="134" width="464" height="380" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M1036 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hO)"/>
+<text x="1268" y="177.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#fff" text-anchor="middle">In a vendor&#x27;s cloud</text>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(1212 218) scale(2.33)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-orange)"/></g>
+<text x="1268" y="362.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="600" fill="#a04a00" text-anchor="middle">They proved their part</text>
+<circle cx="1064.12" cy="394.78" r="4.17" fill="#d96a10"/>
+<text x="1081.28" y="402.86" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">You prove yours</text>
+<circle cx="1064.12" cy="437.9" r="4.17" fill="#d96a10"/>
+<text x="1081.28" y="445.98" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">Its IDs in your tenant are yours</text>
+</g>
+<g id="f" data-name="f">
+<path d="M268 518V538M768 518V538M1268 518V538M268 538H1268M768 538V556" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M757 553.5L768 570L779 553.5Z" fill="#6a35e0"/>
+</g>
+<g id="one-package-holds-the-proof-about-its-id-236-574" data-name="one-package-holds-the-proof-about-its-id-236-574">
+<rect x="235" y="576" width="1066" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="236" y="575.5" width="1064" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="236" y="574" width="1064" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-folder-1" data-fmw-original="fmw:color:folder" transform="translate(256 596) scale(1.83)"><path d="M3 11A3.5 3.5 0 0 1 6.5 7.5H17.5L22 12H41.5A3.5 3.5 0 0 1 45 15.5V20H3Z" fill="url(#ci-purple)"/><path d="M3 17.5H45V37.5A3.5 3.5 0 0 1 41.5 41H6.5A3.5 3.5 0 0 1 3 37.5Z" fill="url(#cl-purple)"/></g>
+<text x="362" y="608" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Every time</text>
+<text x="362" y="638" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#5a1fcf">One package holds the proof about its ID</text>
+</g>
+</svg>

@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 The four record families only the HR system can originate. The split between system of record and identity provider. Why effective dating makes proactive automation possible. The attribute authority map. The identifier layers and the identifier decision. Worker type as the attribute policy hangs from. Privacy: the disclosure basis for identity's use of personnel records. The operating rules.
 :::
 
+![The chapter on one page.](../../images/diagrams/b03-hr-identity/art/ch04-opening.png){#fig-ch04-opening fig-alt="Chapter overview. Attribute Authority: Every fact has one owner. Write down who it is. Part 1, HR owns: Who you are at work. That you work here; Your job and office; Your boss; The dates. Part 2, Entra ID owns: How you get in. Your sign-in; Your account name; Is this OK right now? Part 3, The badge office owns: The card. Your PIV card; Its certificates. The rules: One owner for each fact; Fix it where it starts; Never fix the copy; One number for each person. If two systems own a fact, no one does."}
+
 ## What a human capital system actually owns
 
 The human capital system of record — Oracle Fusion Cloud HCM for agencies on Federal HR 2.0, delivered as SaaS under the provider's own FedRAMP authorization[^c04-opm-award][^c04-fedramp-fusion] — isn't "the payroll system." It is the system where four categories of fact are *created* rather than copied:

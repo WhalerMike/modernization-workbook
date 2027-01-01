@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 The six evidence artifact sets that close the SQL Server authentication transformation, and why each is a live output of the continuous monitoring infrastructure rather than a point-in-time document. Then the correct reading of 2027-04-01: what is and isn't externally due in 2027, and why the program's own backstop is the date the block is applied, which means the migration must already be complete and the final months reserved for validation.
 :::
 
+![The chapter on one page.](../../images/diagrams/b06-data-platform/art/ch21-opening.png){#fig-ch21-opening fig-alt="Chapter overview. What Done Looks Like: Proof that makes itself, every day. Part 1, Finish the work: Before the date. All logins moved. Part 2, Then watch: For months. Does it hold?; Did anyone slip back? Part 3, Then the block: April 1, 2027. NTLM is off; And nothing happens. Six sets of proof: Made by monitoring (Not by hand); Always up to date; An assessor can look any day. The date is not the finish line. You should be done before it. It is the program's date, not Microsoft's."}
+
 The evidence artifacts required to close the SQL Server authentication transformation in the transformation inventory are not a collection of documents produced at a single point in time. They are the live outputs of the continuous monitoring infrastructure described in [Chapter 20](20-the-closure-condition.md). A closure claim is only as strong as the monitoring that keeps producing the evidence after the claim is made. This chapter names the artifacts, then places the program's 2027-04-01 NTLM backstop in its proper operational context.
 
 ## The evidence artifacts as live outputs

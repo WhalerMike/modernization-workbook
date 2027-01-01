@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 The agency archetype and its starting estate. What each phase of Chapter 12 does and typically finds. The evidence package. What survives the engagement.
 :::
 
+![The chapter on one page.](../../images/diagrams/b03-hr-identity/art/ch13-opening.png){#fig-ch13-opening fig-alt="Chapter overview. Reference Deployment: A made-up agency does it from start to end. Part 1, Where they start: Like many agencies. 50,000 employees (Made up); Tickets make accounts; Contractors in spreadsheets. Part 2, What they do: Phase by phase. Agree on the facts; Watch for 30 days; Leavers first; Then each group. Part 3, What they find: Old mistakes. Accounts of people who left; Bosses who left; Wrong departments. Part 4, What they keep: It is theirs. The list of facts; The rules; The proof. What changed: They can say how fast they block; The proof is made every day (Not before the audit). This is a pattern. It is not a real agency. All the numbers are examples."}
+
 ::: {.callout-important}
 ## Illustrative, not an engagement record
 This chapter is a pattern. The agency, the numbers and the findings are representative, not drawn from a specific engagement, and there are no agency identifiers, contractor names or dates in it. Replace the prose with measured values when real, releasable engagement material exists.

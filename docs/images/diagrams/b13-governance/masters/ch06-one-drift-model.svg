@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="890" viewBox="0 0 1536 890" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Many checks, one way to sort them</title>
+<desc id="figure-desc">Many checks and one way to sort them: every drift check in Books 00 to 03 and 05 is one of five kinds. Schema: a value in the wrong format, a value that is not on the list, a record that fails its check. Semantic: a value that no longer matches HR, a group rule that is paused, HR says gone and the directory says active. Provenance: a change with no record of it, a server moved and nobody wrote it down. Authorization: a role that is not on the approved list, a write by the wrong account, a device enrolled the wrong way. Identity: an account with no worker, a worker with no account, a group nobody knows. The names differ from book to book and the five kinds do not, so every finding can be counted together. The full mapping is in this chapter&#x27;s table.</desc>
+<metadata id="figure-record">
+  <fmw:id>b13-governance/ch06-one-drift-model</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b13-governance/06-the-drift-engine.md</fmw:used-in>
+  <fmw:source>docs/books/b13-governance/06-the-drift-engine.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b13-governance/svg/ch06-one-drift-model.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient></defs>
+<rect id="background" width="1536" height="890" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Many Checks, One Way to Sort Them</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Every drift check in Books 00 to 03 and 05 is one of these five.</text>
+</g>
+<g id="schema" data-name="schema">
+<rect x="35" y="136" width="1466" height="107" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="1464" height="105.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="1464" height="104" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<rect x="36" y="134" width="290" height="104" rx="11" fill="#d96a10"/>
+<text x="181" y="196" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff" text-anchor="middle">Schema</text>
+<text x="352" y="194" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">A value in the wrong format</text>
+<text x="734" y="194" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">A value that is not on the list</text>
+<text x="1116" y="194" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">A record that fails its check</text>
+</g>
+<g id="semantic" data-name="semantic">
+<rect x="35" y="254" width="1466" height="107" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="253.5" width="1464" height="105.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="252" width="1464" height="104" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<rect x="36" y="252" width="290" height="104" rx="11" fill="#d96a10"/>
+<text x="181" y="314" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff" text-anchor="middle">Semantic</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="352" y="298" font-weight="400" fill="#1f2a44">A value that no longer matches</tspan><tspan x="352" y="326.75" font-weight="400" fill="#1f2a44">HR</tspan></text>
+<text x="734" y="312" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">A group rule that is paused</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="1116" y="298" font-weight="400" fill="#1f2a44">HR says gone, directory says</tspan><tspan x="1116" y="326.75" font-weight="400" fill="#1f2a44">active</tspan></text>
+</g>
+<g id="provenance" data-name="provenance">
+<rect x="35" y="372" width="1466" height="107" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="371.5" width="1464" height="105.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="370" width="1464" height="104" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<rect x="36" y="370" width="290" height="104" rx="11" fill="#c81e1e"/>
+<text x="181" y="432" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff" text-anchor="middle">Provenance</text>
+<text x="352" y="430" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">A change with no record of it</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="734" y="416" font-weight="400" fill="#1f2a44">A server moved, and nobody</tspan><tspan x="734" y="444.75" font-weight="400" fill="#1f2a44">wrote it down</tspan></text>
+</g>
+<g id="authorization" data-name="authorization">
+<rect x="35" y="490" width="1466" height="107" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="489.5" width="1464" height="105.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="488" width="1464" height="104" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<rect x="36" y="488" width="290" height="104" rx="11" fill="#c81e1e"/>
+<text x="181" y="550" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff" text-anchor="middle">Authorization</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="352" y="534" font-weight="400" fill="#1f2a44">A role that is not on the</tspan><tspan x="352" y="562.75" font-weight="400" fill="#1f2a44">approved list</tspan></text>
+<text x="734" y="548" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">A write by the wrong account</text>
+<text x="1116" y="548" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">A device enrolled the wrong way</text>
+</g>
+<g id="identity" data-name="identity">
+<rect x="35" y="608" width="1466" height="107" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="607.5" width="1464" height="105.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="606" width="1464" height="104" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<rect x="36" y="606" width="290" height="104" rx="11" fill="#c81e1e"/>
+<text x="181" y="668" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff" text-anchor="middle">Identity</text>
+<text x="352" y="666" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">An account with no worker</text>
+<text x="734" y="666" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">A worker with no account</text>
+<text x="1116" y="666" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">A group nobody knows</text>
+</g>
+<g id="the-names-differ-from-book-to-book-the-five-kinds-do-not-36-734" data-name="the-names-differ-from-book-to-book-the-five-kinds-do-not-36-734">
+<rect x="35" y="736" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="735.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="734" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(56 756) scale(1.62)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-purple)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="804.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">The names differ from book to book. The five kinds do not.</text>
+<text x="152" y="841.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">So every finding can be counted together</text>
+</g>
+</svg>

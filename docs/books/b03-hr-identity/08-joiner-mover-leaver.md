@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 The five events a worker record goes through and what each one causes in the directory. The personnel-action codes that trigger them. The division of labor between inbound provisioning and Lifecycle Workflows. Triggers, schedules and built-in tasks. The guardrails for running workflows at agency scale: execution limits, on-demand runs and reorganizations. Emergency termination, how one leaver event reaches all four tracks, rehire, conversion and deletion. The leaver sequence itself, including credentials, is in Chapter 09.
 :::
 
+![The chapter on one page.](../../images/diagrams/b03-hr-identity/art/ch08-opening.png){#fig-ch08-opening fig-alt="Chapter overview. Joiner, Mover, Leaver: Five things can happen to a worker. HR sees them first. Part 1, HR writes it down: With a code and a date. A personnel action (SF-50); When it starts. Part 2, What happened? Five kinds. Joined; Moved; Left; Came back; Changed kind (Contractor to employee). Part 3, The account follows: By itself. The pipeline makes it; Workflows do the rest. Be careful: On leave is not gone (Keep the account); An emergency cannot wait (Do it by hand, now); One wrong rule hits everyone (Set a limit). Start with leavers. That is where the risk is."}
+
 **This chapter is the HR track** of the companion guide's [four tracks](../guides/attribute-driven-migration.md#four-tracks): the HR record drives the lifecycle. A leaver still has to reach the other three tracks, which is the subject of *One leaver reaches four tracks* below.
 
 ## The lifecycle is an event stream

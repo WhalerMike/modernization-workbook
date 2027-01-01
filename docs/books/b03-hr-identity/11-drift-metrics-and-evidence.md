@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 Six lifecycle metrics. The drift classes between the HR record and the directory, and the signal for each. What evidence each event leaves, and how long Entra ID keeps it. The control-support mapping for AC-2, PS-4, PS-5, PS-7, IA-4 and SI-12, and the monitoring and audit controls that consume it.
 :::
 
+![The chapter on one page.](../../images/diagrams/b03-hr-identity/art/ch11-opening.png){#fig-ch11-opening fig-alt="Chapter overview. Drift, Metrics and Evidence: Does the directory still match HR? Keep checking. Part 1, Compare: HR and the directory. What HR says; What is really there. Part 2, Find the gaps: Look for these. Gone, but still on; Nobody knows who it is; Hired, with no account; Changed by hand. Part 3, Fix it: At the right end. Fix the HR record; Or fix the rule; Never just the copy. Part 4, Count it: Six numbers. How fast did we block?; Were new hires ready?; Keep the proof. Good to know: Entra keeps logs 30 days (So copy them out); The first month looks bad (You are finding old mistakes). If you cannot say how fast, you do not know. 30 days is with a paid edition."}
+
 ## The measured lifecycle
 
 An event-driven lifecycle is also a measured one: every interval from event to action is a number.

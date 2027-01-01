@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 Why retiring Active Directory is a governance transformation that has to be led, not a platform swap that can be delegated. Who leads, decides and does the work across the whole program: the sponsor and CIO, the CISO and authorizing official, the program office, the platform teams, application owners, the help desk, HR and records. A program-level decision matrix, a map of where each book in the workbook assigns ownership for its own domain, and the questions a sponsor should ask before and during the program.
 :::
 
+![The chapter on one page.](../../images/diagrams/b01-transformation-arc/art/ch09-opening.png){#fig-ch09-opening fig-alt="Chapter overview. Who Leads the Transformation: Tools do not lead. Someone has to. Part 1, Leads: Sets the goal. Sponsor and CIO; Program office. Part 2, Guards: Sets the limits. CISO; Authorizing official (Accepts the risk). Part 3, Builds: Does the work. Platform teams; App owners. Part 4, Helps: Must be at the table. HR; Help desk; Records office. Questions a sponsor should ask: Who owns this?; How do you know?; How do we go back?; When is it done? You can hand out the work. You cannot hand out the lead."}
+
 > **Dependency chain:** Inventory → Plan → Identity → Policy → Network services → Devices and servers → Access plane → Retire AD DS → Prove steady state — this chapter is the leadership view of the whole chain.
 
 ## The framing that matters
@@ -180,7 +182,7 @@ None of this requires a vendor decision on day one. It requires an inventory, an
 1. **Name the owners.** Fill in the decision matrix with names, starting with the sponsor, the authorizing official and the steward, and confirm who in the agency already holds the zero trust implementation lead and ICAM governance roles.
 2. **Treat the workbook as project guidance.** Turn it into versioned artifacts: adapter interfaces, policy libraries, validation checks. The workbook is the narrative; the artifacts are the authority.
 3. **Stand up the platform host** ([Chapter 03](03-platform-foundation.md)). The assessment runs from it and commits to its repository, and everything else follows from it.
-4. **Run a read-only assessment** ([Chapter 10](10-analyzing-the-estate.md)). In the program's experience a first pass takes days to a few weeks, depending on forest size and access approvals, and its output feeds every later decision.
+4. **Run a read-only assessment** ([Chapter 10](10-analyzing-the-estate.md)). As a planning estimate, allow days to a few weeks for a first pass, depending on forest size and access approvals; its output feeds every later decision.
 5. **Set the dates.** Put the gate dates from [Chapter 12](12-migration-roadmap.md) on the sponsor's calendar, and the end date of every exception on the authorizing official's.
 
 Microsoft has supplied the instruments for the new era. The program is the orchestra, this workbook is the score, and the people named in this chapter are the ones who have to play it. Retiring Active Directory is a governance transformation, and it should be led as one.

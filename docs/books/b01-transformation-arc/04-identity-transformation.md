@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 Why the attributes have to be true before anything else works, and the four mechanisms (attributes, dynamic groups, administrative units, Conditional Access) that rebuild what the OU tree did. The move from session-based Kerberos to token-based identity, including at the mainframe boundary. The HR-driven joiner-mover-leaver lifecycle, the drift categories, and the phased migration with its pass criteria. Book 02 and Book 03 carry the depth; this chapter is the arc.
 :::
 
+![The chapter on one page.](../../images/diagrams/b01-transformation-arc/art/ch04-opening.png){#fig-ch04-opening fig-alt="Chapter overview. Identity Transformation: Get the facts right first. Everything else reads them. Part 1, True facts: From HR. Your office and job; When you start and stop. Part 2, Four parts: They replace the folders. Facts on each account; Groups that fill themselves; Units for who manages whom; Rules for who gets in. Part 3, A new way in: From ticket to token. Checked on each request; Even at the mainframe. What happens to people: They join; They move; They leave. If the facts are wrong: Every rule is wrong, and very fast. Fix the facts before you write the rules."}
+
 > **Dependency chain:** Inventory → Plan → **Identity** → Policy → Network services → Devices and servers → Access plane → Retire AD DS → Prove steady state
 
 ## The identity claim

@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 Why removing OUs removes the delegation model, and the two bad choices organizations fall into. What administrative units are, what they don't do, and what dynamic and restricted management units cost and constrain. The program's three-tier model and role assignment matrix, corrected against current Microsoft behavior, followed by the delegation principles and the drift checks that keep the matrix true.
 :::
 
+![The chapter on one page.](../../images/diagrams/b02-identity/art/ch05-opening.png){#fig-ch05-opening fig-alt="Chapter overview. Delegation Without OUs: No folders. So how do you say who manages whom? Part 1, Two bad choices: Both are easy. Give everyone too much; Or send it all to one small team. Part 2, Use units: Administrative units. A list of accounts; A helper gets one list; It can fill itself. Part 3, Three levels: Each gets less. Top: look, do not touch; Middle: one division; Local: simple tasks. What units cannot do: Sit inside each other; Carry settings; Hide people from view. Write down who may do what. Then check it is still true."}
+
 In Active Directory, delegation was implicit. Place a user in an OU, grant an administrators' group rights on that OU, and delegation was done.[^c05-ad-delegation] Every branch of the tree defined a scope of management authority, and the tree was usually drawn to match the organization.
 
 Microsoft Entra ID has no OUs. Its directory is flat: every user sits at the same level. Without a replacement for OU-based scope, organizations make one of two bad choices:

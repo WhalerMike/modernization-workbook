@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1000" viewBox="0 0 1536 1000" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">This Book, in TOGAF Order</title>
+<desc id="figure-desc">This Book, in TOGAF Order: For teams who already use TOGAF. Start: Set up the team (Chapter 07). A. Vision: Why do this? (Chapter 01). B. Business: What matters most? (Chapter 02). C. Information: Apps, data and AI (Chapter 03, 04, 05). D. Technology: What it runs on (Chapter 03, 08). E. Options: What to do with each app (Chapter 02, 10). F. Plan: Which group goes first (Chapter 10). G. Watch the work: Gates and checks (Chapter 04, 07, 08). H. Keep it current: Look again (Chapter 10). In the middle of it all: what we must do: Controls, privacy and records, in Chapter 06. The mapping is this workbook&#x27;s reading. The Open Group has not reviewed it.</desc>
+<metadata id="figure-record">
+  <fmw:id>b18-application-modernization/ch09-adm-map</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b18-application-modernization/09-togaf-and-zachman.md</fmw:used-in>
+  <fmw:source>docs/books/b18-application-modernization/09-togaf-and-zachman.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b18-application-modernization/svg/ch09-adm-map.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="cl-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#647ba2"/><stop offset="1" stop-color="#4c648c"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="1000" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">This Book, in TOGAF Order</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">For teams who already use TOGAF.</text>
+</g>
+<g id="start" data-name="start">
+<rect x="35" y="136" width="1466" height="71" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="1464" height="69.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="1464" height="68" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<text x="66" y="178" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#5a1fcf">Start</text>
+<text x="520" y="178" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">Set up the team</text>
+<text x="1476" y="178" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#6a35e0" text-anchor="end">Ch. 07</text>
+</g>
+<g id="a-vision" data-name="a-vision">
+<rect x="35" y="214" width="1466" height="71" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="213.5" width="1464" height="69.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="212" width="1464" height="68" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="66" y="256" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">A. Vision</text>
+<text x="520" y="256" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">Why do this?</text>
+<text x="1476" y="256" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#5b6f8c" text-anchor="end">Ch. 01</text>
+</g>
+<g id="b-business" data-name="b-business">
+<rect x="35" y="292" width="1466" height="71" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="291.5" width="1464" height="69.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="290" width="1464" height="68" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="66" y="334" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">B. Business</text>
+<text x="520" y="334" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">What matters most?</text>
+<text x="1476" y="334" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#5b6f8c" text-anchor="end">Ch. 02</text>
+</g>
+<g id="c-information" data-name="c-information">
+<rect x="35" y="370" width="1466" height="71" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="369.5" width="1464" height="69.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="368" width="1464" height="68" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="66" y="412" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8">C. Information</text>
+<text x="520" y="412" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">Apps, data and AI</text>
+<text x="1476" y="412" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#1158dc" text-anchor="end">Ch. 03, 04, 05</text>
+</g>
+<g id="d-technology" data-name="d-technology">
+<rect x="35" y="448" width="1466" height="71" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="447.5" width="1464" height="69.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="446" width="1464" height="68" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="66" y="490" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8">D. Technology</text>
+<text x="520" y="490" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">What it runs on</text>
+<text x="1476" y="490" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#1158dc" text-anchor="end">Ch. 03, 08</text>
+</g>
+<g id="e-options" data-name="e-options">
+<rect x="35" y="526" width="1466" height="71" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="525.5" width="1464" height="69.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="524" width="1464" height="68" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<text x="66" y="568" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#a04a00">E. Options</text>
+<text x="520" y="568" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">What to do with each app</text>
+<text x="1476" y="568" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#d96a10" text-anchor="end">Ch. 02, 10</text>
+</g>
+<g id="f-plan" data-name="f-plan">
+<rect x="35" y="604" width="1466" height="71" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="603.5" width="1464" height="69.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="602" width="1464" height="68" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<text x="66" y="646" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#a04a00">F. Plan</text>
+<text x="520" y="646" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">Which group goes first</text>
+<text x="1476" y="646" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#d96a10" text-anchor="end">Ch. 10</text>
+</g>
+<g id="g-watch-the-work" data-name="g-watch-the-work">
+<rect x="35" y="682" width="1466" height="71" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="681.5" width="1464" height="69.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="680" width="1464" height="68" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="66" y="724" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#076540">G. Watch the work</text>
+<text x="520" y="724" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">Gates and checks</text>
+<text x="1476" y="724" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#0a7a4b" text-anchor="end">Ch. 04, 07, 08</text>
+</g>
+<g id="h-keep-it-current" data-name="h-keep-it-current">
+<rect x="35" y="760" width="1466" height="71" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="759.5" width="1464" height="69.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="758" width="1464" height="68" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<text x="66" y="802" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#5a1fcf">H. Keep it current</text>
+<text x="520" y="802" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">Look again</text>
+<text x="1476" y="802" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#6a35e0" text-anchor="end">Ch. 10</text>
+</g>
+<g id="in-the-middle-of-it-all-what-we-must-do-36-852" data-name="in-the-middle-of-it-all-what-we-must-do-36-852">
+<rect x="35" y="854" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="853.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="852" width="1464" height="126" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-doc-1" data-fmw-original="fmw:color:doc" transform="translate(56 874) scale(1.62)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-slate)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-slate)"/><path d="M15.5 21H32.5M15.5 28.5H32.5M15.5 36H26" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="922.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">In the middle of it all: what we must do</text>
+<text x="152" y="959.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Controls, privacy and records, in Chapter 06</text>
+</g>
+</svg>

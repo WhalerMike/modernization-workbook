@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="626" viewBox="0 0 1536 626" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Four habits that make proof repeatable</title>
+<desc id="figure-desc">Four habits that make proof repeatable: run it again months later and get the same answer. Lose nothing: take each record in, or write down why you did not. Never edit: a correction is a new record and the old one stays. Keep the order: the same records come out in the same order. Count it once: load the same thing twice and you still have one. Now anyone can check it, not just the person who made it. This is the workbook&#x27;s design, not a federal rule.</desc>
+<metadata id="figure-record">
+  <fmw:id>b13-governance/ch01-four-habits</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b13-governance/01-why-governance-decays.md</fmw:used-in>
+  <fmw:source>docs/books/b13-governance/01-why-governance-decays.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="cl-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fae78"/><stop offset="1" stop-color="#15945c"/></linearGradient></defs>
+<rect id="background" width="1536" height="626" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Four Habits That Make Proof Repeatable</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Run it again months later, and get the same answer.</text>
+</g>
+<g id="lose-nothing" data-name="lose-nothing">
+<rect x="35" y="136" width="347" height="303" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="345" height="301.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="345" height="300" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H371a10 10 0 0 1 10 10V200Z" fill="url(#hG)"/>
+<text x="208.5" y="177.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">Lose nothing</text>
+<g id="icon-folder-1" data-fmw-original="fmw:color:folder" transform="translate(158.5 218) scale(2.08)"><path d="M3 11A3.5 3.5 0 0 1 6.5 7.5H17.5L22 12H41.5A3.5 3.5 0 0 1 45 15.5V20H3Z" fill="url(#ci-green)"/><path d="M3 17.5H45V37.5A3.5 3.5 0 0 1 41.5 41H6.5A3.5 3.5 0 0 1 3 37.5Z" fill="url(#cl-green)"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" text-anchor="middle"><tspan x="208.5" y="352" font-weight="400" fill="#1f2a44">Take each record in, or</tspan><tspan x="208.5" y="384.64" font-weight="400" fill="#1f2a44">write down why you did</tspan><tspan x="208.5" y="417.28" font-weight="400" fill="#1f2a44">not</tspan></text>
+</g>
+<g id="never-edit" data-name="never-edit">
+<rect x="408" y="136" width="347" height="303" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="409" y="135.5" width="345" height="301.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="409" y="134" width="345" height="300" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M409 200V144a10 10 0 0 1 10-10H744a10 10 0 0 1 10 10V200Z" fill="url(#hG)"/>
+<text x="581.5" y="177.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">Never edit</text>
+<g id="icon-lock-1" data-fmw-original="fmw:color:lock" transform="translate(531.5 218) scale(2.08)"><path d="M14.5 22V14.5A9.5 9.5 0 0 1 33.5 14.5V22" fill="none" stroke="url(#ci-green)" stroke-width="5" stroke-linejoin="round"/><rect x="7" y="20" width="34" height="25" rx="4" fill="url(#ci-green)"/><circle cx="24" cy="30.5" r="3.6" fill="#fff"/><rect x="22.3" y="31" width="3.4" height="8" rx="1.7" fill="#fff"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" text-anchor="middle"><tspan x="581.5" y="352" font-weight="400" fill="#1f2a44">A correction is a new</tspan><tspan x="581.5" y="384.64" font-weight="400" fill="#1f2a44">record. The old one stays.</tspan></text>
+</g>
+<g id="keep-the-order" data-name="keep-the-order">
+<rect x="781" y="136" width="347" height="303" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="782" y="135.5" width="345" height="301.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="782" y="134" width="345" height="300" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M782 200V144a10 10 0 0 1 10-10H1117a10 10 0 0 1 10 10V200Z" fill="url(#hG)"/>
+<text x="954.5" y="177.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">Keep the order</text>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(904.5 218) scale(2.08)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-green)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" text-anchor="middle"><tspan x="954.5" y="352" font-weight="400" fill="#1f2a44">The same records come</tspan><tspan x="954.5" y="384.64" font-weight="400" fill="#1f2a44">out in the same order</tspan></text>
+</g>
+<g id="count-it-once" data-name="count-it-once">
+<rect x="1154" y="136" width="347" height="303" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1155" y="135.5" width="345" height="301.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1155" y="134" width="345" height="300" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1155 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hG)"/>
+<text x="1327.5" y="177.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">Count it once</text>
+<g id="icon-fluent-tag-48-filled-1" data-fmw-icon="fluent/tag_48_filled.svg" data-fmw-icon-sha256="43fbfd7a3cca70318fb56c875cd62edc6012914d68bf9216661f27b8d12473f5" transform="translate(1268.34 208.84) scale(2.46500)" fill="url(#ci-green)"><path d="M23.49 7.24c.8-.8 1.88-1.24 3-1.24h11.26C40.1 6 42 7.9 42 10.25v11.26c0 1.12-.45 2.2-1.24 3L24.52 40.75a4.25 4.25 0 0 1-6.01 0L7.25 29.5a4.25 4.25 0 0 1 0-6.02zM33.5 17a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" text-anchor="middle"><tspan x="1327.5" y="352" font-weight="400" fill="#1f2a44">Load the same thing twice,</tspan><tspan x="1327.5" y="384.64" font-weight="400" fill="#1f2a44">and you still have one</tspan></text>
+</g>
+<g id="now-anyone-can-check-it-not-just-the-person-who-made-it-36-470" data-name="now-anyone-can-check-it-not-just-the-person-who-made-it-36-470">
+<rect x="35" y="472" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="471.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="470" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(56 492) scale(1.62)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#4a14c6" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#4a14c6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="540.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Now anyone can check it, not just the person who made it</text>
+<text x="152" y="577.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">This is the workbook&#x27;s design, not a federal rule</text>
+</g>
+</svg>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="844" viewBox="0 0 1536 844" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">How fast do we have to act?</title>
+<desc id="figure-desc">How fast do we have to act? Look it up, do not argue about it. P1: in use, and nobody can say who, why or if it was allowed, which covers provenance, authorization and identity drift; stop and call a person, now. P2: in use, with a wrong shape or an old value; fix it within 1 hour. P3: not in use any more; fix it within 24 hours. P4: only a label or a note is off; fix it within 72 hours. Two people who look at the same finding get the same answer. These times are this workbook&#x27;s suggestion, and your agency sets its own. A book may set its own severity for a check.</desc>
+<metadata id="figure-record">
+  <fmw:id>b13-governance/ch06-how-fast</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b13-governance/06-the-drift-engine.md</fmw:used-in>
+  <fmw:source>docs/books/b13-governance/06-the-drift-engine.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="844" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">How Fast Do We Have to Act?</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Look it up. Do not argue about it.</text>
+</g>
+<g id="p1" data-name="p1">
+<rect x="35" y="136" width="1466" height="123" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="1464" height="121.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="1464" height="120" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<circle cx="96" cy="194" r="36" fill="#c81e1e"/>
+<text x="96" y="206.96" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="39.69" font-weight="700" fill="#fff" text-anchor="middle">P1</text>
+<text x="156" y="186" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">In use, and nobody can say who, why or if it was allowed</text>
+<text x="156" y="224" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Stop, and call a person</text>
+<rect x="1386" y="168" width="90" height="52" rx="8" fill="#c81e1e"/>
+<text x="1431" y="203" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#fff" text-anchor="middle">Now</text>
+</g>
+<g id="p2" data-name="p2">
+<rect x="35" y="272" width="1466" height="123" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="271.5" width="1464" height="121.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="270" width="1464" height="120" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<circle cx="96" cy="330" r="36" fill="#d96a10"/>
+<text x="96" y="342.96" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="39.69" font-weight="700" fill="#fff" text-anchor="middle">P2</text>
+<text x="156" y="322" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">In use, with a wrong shape or an old value</text>
+<text x="156" y="360" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Fix it</text>
+<rect x="1246" y="304" width="230" height="52" rx="8" fill="#d96a10"/>
+<text x="1361" y="339" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#fff" text-anchor="middle">1 hour</text>
+</g>
+<g id="p3" data-name="p3">
+<rect x="35" y="408" width="1466" height="123" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="407.5" width="1464" height="121.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="406" width="1464" height="120" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="96" cy="466" r="36" fill="#1158dc"/>
+<text x="96" y="478.96" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="39.69" font-weight="700" fill="#fff" text-anchor="middle">P3</text>
+<text x="156" y="458" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">Not in use any more</text>
+<text x="156" y="496" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Fix it</text>
+<rect x="1086" y="440" width="390" height="52" rx="8" fill="#1158dc"/>
+<text x="1281" y="475" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#fff" text-anchor="middle">24 hours</text>
+</g>
+<g id="p4" data-name="p4">
+<rect x="35" y="544" width="1466" height="123" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="543.5" width="1464" height="121.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="542" width="1464" height="120" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="96" cy="602" r="36" fill="#5b6f8c"/>
+<text x="96" y="614.96" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="39.69" font-weight="700" fill="#fff" text-anchor="middle">P4</text>
+<text x="156" y="594" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">Only a label or a note is off</text>
+<text x="156" y="632" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Fix it</text>
+<rect x="916" y="576" width="560" height="52" rx="8" fill="#5b6f8c"/>
+<text x="1196" y="611" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#fff" text-anchor="middle">72 hours</text>
+</g>
+<g id="two-people-who-look-at-the-same-finding-get-the-same-answer-36-688" data-name="two-people-who-look-at-the-same-finding-get-the-same-answer-36-688">
+<rect x="35" y="690" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="689.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="688" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(48.86 702.86) scale(1.92270)" fill="url(#ci-purple)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="152" y="758.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Two people who look at the same finding get the same answer</text>
+<text x="152" y="795.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">These times are this workbook&#x27;s suggestion. Your agency sets its own.</text>
+</g>
+</svg>

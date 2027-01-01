@@ -30,7 +30,7 @@ Writer W3. All sources opened October 21, 2026. Microsoft Learn pages read with 
 | 21 | SCuBA-only: EXO mail flow (forwarding, SPF, DKIM, DMARC, SMTP AUTH), Teams, SharePoint sharing, Power Platform/BI | Overlap table | verified | v1.8.0 baselines; 3.1.0 tests grep (no SPF, DKIM, forwarding, sharing or Power Platform tests; one DMARC mention inside an anti-phishing test) |
 | 22 | Defender for Office 365 has "essentially no" ZTA counterpart | Overlap; inverse gap | corrected | 3.1.0 tests Safe Links, Safe Attachments, anti-phishing, anti-spam, Teams protection, ZAP (SecOps pillar) |
 | 23 | ZTA-only: Intune, Azure networking/infrastructure, GSA, Purview, SecOps, AI agents | Overlap table | verified | 3.1.0 tests and release notes |
-| 24 | Illustrative split 295 checks, 140 (~47%) / 155 (~53%) | ILLUSTRATIVE callout | unverifiable; kept labelled illustrative | Computed in the source from Microsoft's demo report; noted as predating 3.1.0 |
+| 24 | Illustrative split 295 checks, 140 (~47%) / 155 (~53%) | "An older snapshot" callout | unverifiable; kept, labelled as an older snapshot for scale only (January 1, 2027) | Computed in the source from Microsoft's demo report; noted as predating 3.1.0 |
 | 25 | Entra baseline "~30 policies at v1.8.0"; 5.5–5.7 and AI-agent policy | Caveats | corrected | v1.8.0 has 30; the additions are on `main` (2.0.0 line), not in v1.8.0 |
 | 26 | 20 of 30 Entra policies mandatory; ZTA 135 identity tests | Caveats | verified | Required Configurations page; 3.1.0 tests |
 | 27 | 22 of 50 mandatory M365 policies in EXO, Teams, SharePoint, Power Platform | Inverse gap | verified (computed: 10+4+4+4) | Required Configurations page |

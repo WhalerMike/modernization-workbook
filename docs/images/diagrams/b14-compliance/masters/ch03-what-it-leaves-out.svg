@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="662" viewBox="0 0 1536 662" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">What the index leaves out</title>
+<desc id="figure-desc">What the index leaves out: it helps with part of the list, and your plan must cover all of it. Of the 287 controls and enhancements in NIST Moderate, 122 are in this index and 165 are not. What is missing: policies, because each family wants a written policy; doors, power and repair, meaning physical protection and maintenance; and smaller add-ons, covered under the main control or not at all. Finding it in the index does not mean it is done: it tells you where to read, and your plan says what you did. Counts are as of October 21, 2026.</desc>
+<metadata id="figure-record">
+  <fmw:id>b14-compliance/ch03-what-it-leaves-out</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b14-compliance/03-the-baseline-and-the-crosswalk.md</fmw:used-in>
+  <fmw:source>docs/books/b14-compliance/03-the-baseline-and-the-crosswalk.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="cl-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f08a35"/><stop offset="1" stop-color="#ea6f0c"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="662" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">What the Index Leaves Out</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">It helps with part of the list. Your plan must cover all of it.</text>
+</g>
+<g id="bar1" data-name="bar1">
+<text x="36" y="160" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#1f2a44">NIST Moderate: 287 controls</text>
+<rect x="36" y="178" width="1464" height="76" rx="8" fill="#8a9bb0"/>
+<rect x="36" y="178" width="622" height="76" rx="8" fill="#0a7a4b"/>
+<text x="56" y="226" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff">122 are in this index</text>
+<text x="1480" y="226" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="end">165 are not</text>
+</g>
+<g id="policies-36-300" data-name="policies-36-300">
+<rect x="35" y="302" width="466" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="301.5" width="464" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="300" width="464" height="170" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-doc-1" data-fmw-original="fmw:color:doc" transform="translate(56 322) scale(1.75)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-orange)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-orange)"/><path d="M15.5 21H32.5M15.5 28.5H32.5M15.5 36H26" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="158" y="373.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Policies</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="158" y="409.72" font-weight="400" fill="#1f2a44">Each family wants a written</tspan><tspan x="158" y="439.62" font-weight="400" fill="#1f2a44">policy</tspan></text>
+</g>
+<g id="doors-power-and-repair-536-300" data-name="doors-power-and-repair-536-300">
+<rect x="535" y="302" width="466" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="536" y="301.5" width="464" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="536" y="300" width="464" height="170" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(556 322) scale(1.75)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-orange)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
+<text x="658" y="373.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Doors, power and repair</text>
+<text x="658" y="409.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Buildings and maintenance</text>
+</g>
+<g id="smaller-add-ons-1036-300" data-name="smaller-add-ons-1036-300">
+<rect x="1035" y="302" width="466" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036" y="301.5" width="464" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036" y="300" width="464" height="170" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-tag-48-filled-1" data-fmw-icon="fluent/tag_48_filled.svg" data-fmw-icon-sha256="43fbfd7a3cca70318fb56c875cd62edc6012914d68bf9216661f27b8d12473f5" transform="translate(1048.31 314.31) scale(2.07060)" fill="url(#ci-orange)"><path d="M23.49 7.24c.8-.8 1.88-1.24 3-1.24h11.26C40.1 6 42 7.9 42 10.25v11.26c0 1.12-.45 2.2-1.24 3L24.52 40.75a4.25 4.25 0 0 1-6.01 0L7.25 29.5a4.25 4.25 0 0 1 0-6.02zM33.5 17a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"/></g>
+<text x="1158" y="373.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Smaller add-ons</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="1158" y="409.72" font-weight="400" fill="#1f2a44">Covered under the main</tspan><tspan x="1158" y="439.62" font-weight="400" fill="#1f2a44">control, or not at all</tspan></text>
+</g>
+<g id="finding-it-in-the-index-does-not-mean-it-is-done-36-506" data-name="finding-it-in-the-index-does-not-mean-it-is-done-36-506">
+<rect x="35" y="508" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="507.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="506" width="1464" height="126" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-book-open-48-filled-1" data-fmw-icon="fluent/book_open_48_filled.svg" data-fmw-icon-sha256="c980c776efbfdfc32b61c3a5cb656990d9aa1710aad0af5dc0295a0fc357d3cf" transform="translate(48.86 520.86) scale(1.92270)" fill="url(#ci-red)"><path d="M20 8c1.58 0 3 .66 4 1.73A5.5 5.5 0 0 1 28 8h13a3 3 0 0 1 3 3v26a3 3 0 0 1-3 3H28c-1.58 0-3-.66-4-1.73A5.5 5.5 0 0 1 20 40H7a3 3 0 0 1-3-3V11a3 3 0 0 1 3-3zm2.5 26.5v-21A2.5 2.5 0 0 0 20 11H7v26h13a2.5 2.5 0 0 0 2.5-2.5m3-21v21A2.5 2.5 0 0 0 28 37h13V11H28a2.5 2.5 0 0 0-2.5 2.5"/></g>
+<text x="152" y="576.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Finding it in the index does not mean it is done</text>
+<text x="152" y="613.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">It tells you where to read. Your plan says what you did.</text>
+</g>
+</svg>

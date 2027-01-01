@@ -30,7 +30,7 @@ links, docs/presentations/videos.json, docs/training/labs.md, the catalog
   "Built to be checked" band. The home's title and subtitle are the classic home's
   headline and pitch (index.qmd), so the two homes say the same thing.
 - docs/new-look/plans/*.md: reading plans by role (data/newlook/reading-plans.yml).
-- docs/new-look/tasks.md: ways in by intent and six common tasks, each a sequence of
+- docs/new-look/tasks.md: ways in by intent and by common task, each a sequence of
   existing pages (data/newlook/tasks.yml). A page in a task's sequence gets a "Next in
   this task" row in its Related block.
 - docs/new-look/findings.md: where each assessment finding gets fixed, from the Start Kit's
@@ -770,10 +770,10 @@ def tasks_page(site: "Site") -> str:
         return href(page, link, ext=".html" if "?" in link else ".md"), label
 
     lines = ["---", 'title: "Common tasks"',
-             'subtitle: "Where to start, by what you need to do: six common jobs, each a short sequence of pages '
+             'subtitle: "Where to start, by what you need to do: common jobs, each a short sequence of pages '
              'the workbook already has"',
              'description: "Ways into the Federal Modernization Workbook by intent (understand, plan, design, assess, '
-             'implement, practice, operate) and six common modernization tasks, each a sequence of existing books, '
+             'implement, practice, operate) and by common modernization task, each a sequence of existing books, '
              'guides and learning paths."',
              "doc-type: section-landing", "css: new-look.css", "body-classes: fmw-new-look", "hide-description: true",
              "---", GENERATED, "",

@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 The logical architecture and its Microsoft realization: where provisioning sits between the governed identity model and the directories, and why API-driven inbound provisioning is the Microsoft implementation. The Oracle HCM source surfaces. What the middleware must do for every event, including reconciliation. The `bulkUpload` contract and its limits. The two landing zones and what each one does with structure. Provisioning to on-premises applications when Microsoft Identity Manager retires. Native connectors and writeback.
 :::
 
+![The chapter on one page.](../../images/diagrams/b03-hr-identity/art/ch05-opening.png){#fig-ch05-opening fig-alt="Chapter overview. The Provisioning Pipeline: How a line in HR becomes an account. Part 1, HR sends: A file, or a feed. Everyone, the first time; Then only what changed. Part 2, The middle step: Your code. Check it; Put it in order; Put it in one shape; Write it down. Part 3, Entra takes it in: One front door. Microsoft's service (/bulkUpload); Did it work? (Read the log). Part 4, It lands: In one of two places. Active Directory (While you still need it); Entra ID (After the move). Be careful: Out of order is wrong (A leaver can come back); Send the whole record (Not half); Never change HR's facts (HR owns them). You can change the HR system. The middle stays the same."}
+
 ## Logical architecture and Microsoft realization
 
 **The logical architecture is stable:**

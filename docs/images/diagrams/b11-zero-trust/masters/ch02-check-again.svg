@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="850" viewBox="0 0 1536 850" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Signing in once is not enough</title>
+<desc id="figure-desc">Signing in once is not enough, because something can change a minute later. You sign in at nine and all is good. Then the account is turned off, the password is changed, an administrator ends the sessions, or the user is marked high risk. Access should end soon, in minutes and not when the token runs out. This is called continuous access evaluation. It works where both the client and the service support it; everywhere else, tokens last about an hour by default.</desc>
+<metadata id="figure-record">
+  <fmw:id>b11-zero-trust/ch02-check-again</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b11-zero-trust/02-governance-principles.md</fmw:used-in>
+  <fmw:source>docs/books/b11-zero-trust/02-governance-principles.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="850" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Signing In Once Is Not Enough</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Something can change a minute later.</text>
+</g>
+<g id="you-sign-in-36-311" data-name="you-sign-in-36-311">
+<rect x="35" y="313" width="332" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="312.5" width="330" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="311" width="330" height="170" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(48.31 325.31) scale(2.07060)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="158" y="345" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">9:00</text>
+<text x="158" y="375" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#076540">You sign in</text>
+<text x="58" y="448" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">All good</text>
+</g>
+<g id="account-turned-off-500-134" data-name="account-turned-off-500-134">
+<rect x="499" y="136" width="562" height="125" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="500" y="135.5" width="560" height="123.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="500" y="134" width="560" height="122" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(520 156) scale(1.46)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-orange)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-orange)"/></g>
+<text x="608" y="200" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#a04a00">Account turned off</text>
+<text x="608" y="234.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">The person left</text>
+</g>
+<g id="password-changed-500-268" data-name="password-changed-500-268">
+<rect x="499" y="270" width="562" height="125" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="500" y="269.5" width="560" height="123.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="500" y="268" width="560" height="122" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(513.59 283.59) scale(2.58825)" fill="url(#ci-orange)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="608" y="334" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#a04a00">Password changed</text>
+<text x="608" y="368.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">It may have been stolen</text>
+</g>
+<g id="sessions-ended-by-an-admin-500-402" data-name="sessions-ended-by-an-admin-500-402">
+<rect x="499" y="404" width="562" height="125" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="500" y="403.5" width="560" height="123.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="500" y="402" width="560" height="122" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(513.59 417.59) scale(1.72550)" fill="url(#ci-orange)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="608" y="468" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#a04a00">Sessions ended by an admin</text>
+<text x="608" y="502.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">On purpose</text>
+</g>
+<g id="high-risk-500-536" data-name="high-risk-500-536">
+<rect x="499" y="538" width="562" height="125" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="500" y="537.5" width="560" height="123.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="500" y="536" width="560" height="122" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(513.59 551.59) scale(1.72550)" fill="url(#ci-orange)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="608" y="602" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#a04a00">High risk</text>
+<text x="608" y="636.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Something looks wrong</text>
+</g>
+<g id="access-ends-soon" data-name="access-ends-soon">
+<rect x="1169" y="136" width="332" height="527" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1170" y="135.5" width="330" height="525.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1170" y="134" width="330" height="524" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M1170 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hR)"/>
+<text x="1335" y="176.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">Access ends soon</text>
+<g id="icon-fluent-lock-closed-48-filled-1" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(1258.09 206.09) scale(3.20450)" fill="url(#ci-red)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" text-anchor="middle"><tspan x="1335" y="382" font-weight="400" fill="#1f2a44">In minutes, and not when</tspan><tspan x="1335" y="414.64" font-weight="400" fill="#1f2a44">the token runs out</tspan></text>
+</g>
+<g id="this-is-called-continuous-access-evaluation-36-694" data-name="this-is-called-continuous-access-evaluation-36-694">
+<rect x="35" y="696" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="695.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="694" width="1464" height="126" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-sync-24-filled-1" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(48.86 708.86) scale(3.84540)" fill="url(#ci-blue)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<text x="152" y="764.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">This is called continuous access evaluation</text>
+<text x="152" y="801.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">It works where both the app and the service support it. Everywhere else, tokens last about an hour.</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M370 396H432M432 195V597" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M432 195L479.1 195" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M476.5 182L496 195L476.5 208Z" fill="#d96a10"/>
+<path d="M1064 195L1149.1 195" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1146.5 182L1166 195L1146.5 208Z" fill="#c81e1e"/>
+<path d="M432 329L479.1 329" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M476.5 316L496 329L476.5 342Z" fill="#d96a10"/>
+<path d="M1064 329L1149.1 329" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1146.5 316L1166 329L1146.5 342Z" fill="#c81e1e"/>
+<path d="M432 463L479.1 463" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M476.5 450L496 463L476.5 476Z" fill="#d96a10"/>
+<path d="M1064 463L1149.1 463" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1146.5 450L1166 463L1146.5 476Z" fill="#c81e1e"/>
+<path d="M432 597L479.1 597" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M476.5 584L496 597L476.5 610Z" fill="#d96a10"/>
+<path d="M1064 597L1149.1 597" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1146.5 584L1166 597L1146.5 610Z" fill="#c81e1e"/>
+</g>
+</svg>

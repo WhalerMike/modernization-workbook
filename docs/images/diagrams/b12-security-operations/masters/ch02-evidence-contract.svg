@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="842" viewBox="0 0 1536 842" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Every tool fills in the same form</title>
+<desc id="figure-desc">Every tool fills in the same form, so the answers can be put side by side. Identity and Microsoft 365 audit, cloud and patch logs, and laptop, network and data alerts all write to the evidence contract. It has eight fields for every record: asset_id, which one; source, who says; surface, where; control, which rule; state, what is it; verdict, good or bad; observed_at, when; and disposition, is it fixed yet. Records are joined on the asset&#x27;s one true name, which comes from the naming plane, and on the time. They go into one queue, with threats, missing patches and bad settings together. From there people respond, fix, report to the CDM dashboard and build the authorization package.</desc>
+<metadata id="figure-record">
+  <fmw:id>b12-security-operations/ch02-evidence-contract</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b12-security-operations/02-the-evidence-contract.md</fmw:used-in>
+  <fmw:source>docs/books/b12-security-operations/02-the-evidence-contract.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b12-security-operations/svg/ch02-evidence-contract.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="cl-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fae78"/><stop offset="1" stop-color="#15945c"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="842" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Every Tool Fills In the Same Form</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Then the answers can be put side by side.</text>
+</g>
+<g id="identity-and-microsoft-365-36-134" data-name="identity-and-microsoft-365-36-134">
+<rect x="35" y="136" width="466" height="137" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="464" height="135.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="464" height="134" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(56 156) scale(1.54)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-slate)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-slate)"/></g>
+<text x="148" y="201.82" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="700" fill="#33475f">Identity and Microsoft 365</text>
+<text x="148" y="236.32" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Audit logs</text>
+</g>
+<g id="f0" data-name="f0">
+<path d="M268 272L268 289.7" stroke="#1158dc" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M257 287.5L268 304L279 287.5Z" fill="#1158dc"/>
+</g>
+<g id="cloud-and-patches-536-134" data-name="cloud-and-patches-536-134">
+<rect x="535" y="136" width="466" height="137" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="536" y="135.5" width="464" height="135.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="536" y="134" width="464" height="134" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(556 156) scale(1.54)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-slate)"/></g>
+<text x="648" y="201.82" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="700" fill="#33475f">Cloud and patches</text>
+<text x="648" y="236.32" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Resource and update logs</text>
+</g>
+<g id="f1" data-name="f1">
+<path d="M768 272L768 289.7" stroke="#1158dc" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M757 287.5L768 304L779 287.5Z" fill="#1158dc"/>
+</g>
+<g id="laptops-network-data-1036-134" data-name="laptops-network-data-1036-134">
+<rect x="1035" y="136" width="466" height="137" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036" y="135.5" width="464" height="135.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036" y="134" width="464" height="134" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(1056 156) scale(1.54)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-slate)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#33486e"/></g>
+<text x="1148" y="201.82" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="700" fill="#33475f">Laptops, network, data</text>
+<text x="1148" y="236.32" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Alerts and firewall logs</text>
+</g>
+<g id="f2" data-name="f2">
+<path d="M1268 272L1268 289.7" stroke="#1158dc" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1257 287.5L1268 304L1279 287.5Z" fill="#1158dc"/>
+</g>
+<g id="the-evidence-contract-eight-boxes-for-every-record-30" data-name="the-evidence-contract-eight-boxes-for-every-record-30">
+<rect x="30" y="308" width="1476" height="180" rx="13" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="54" y="348" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">The evidence contract: eight boxes, for every record</text>
+<rect x="54" y="366" width="169" height="104" rx="8" fill="#fff" stroke="#2f7fe8" stroke-width="1.6"/>
+<text x="138" y="404" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#0b3fb8" text-anchor="middle">asset_id</text>
+<text x="138" y="442" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44" text-anchor="middle">Which one?</text>
+<rect x="235" y="366" width="169" height="104" rx="8" fill="#fff" stroke="#2f7fe8" stroke-width="1.6"/>
+<text x="319" y="404" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#0b3fb8" text-anchor="middle">source</text>
+<text x="319" y="442" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44" text-anchor="middle">Who says?</text>
+<rect x="416" y="366" width="169" height="104" rx="8" fill="#fff" stroke="#2f7fe8" stroke-width="1.6"/>
+<text x="500" y="404" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#0b3fb8" text-anchor="middle">surface</text>
+<text x="500" y="442" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44" text-anchor="middle">Where?</text>
+<rect x="597" y="366" width="169" height="104" rx="8" fill="#fff" stroke="#2f7fe8" stroke-width="1.6"/>
+<text x="681" y="404" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#0b3fb8" text-anchor="middle">control</text>
+<text x="681" y="442" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44" text-anchor="middle">Which rule?</text>
+<rect x="778" y="366" width="169" height="104" rx="8" fill="#fff" stroke="#2f7fe8" stroke-width="1.6"/>
+<text x="862" y="404" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#0b3fb8" text-anchor="middle">state</text>
+<text x="862" y="442" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44" text-anchor="middle">What is it?</text>
+<rect x="959" y="366" width="169" height="104" rx="8" fill="#fff" stroke="#2f7fe8" stroke-width="1.6"/>
+<text x="1043" y="404" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#0b3fb8" text-anchor="middle">verdict</text>
+<text x="1043" y="442" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44" text-anchor="middle">Good or bad?</text>
+<rect x="1140" y="366" width="169" height="104" rx="8" fill="#fff" stroke="#2f7fe8" stroke-width="1.6"/>
+<text x="1224" y="404" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#0b3fb8" text-anchor="middle">observed_at</text>
+<text x="1224" y="442" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44" text-anchor="middle">When?</text>
+<rect x="1321" y="366" width="169" height="104" rx="8" fill="#fff" stroke="#2f7fe8" stroke-width="1.6"/>
+<text x="1405" y="404" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#0b3fb8" text-anchor="middle">disposition</text>
+<text x="1405" y="442" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44" text-anchor="middle">Fixed yet?</text>
+</g>
+<g id="the-assets-one-true-name-and-the-time-36-530" data-name="the-assets-one-true-name-and-the-time-36-530">
+<rect x="35" y="532" width="718" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="531.5" width="716" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="530" width="716" height="140" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-link-48-filled-1" data-fmw-icon="fluent/link_48_filled.svg" data-fmw-icon-sha256="266ddd3ad17580700148cd962a4eb6abf05f56ec6b0a5e52f88c616435ed2cc8" transform="translate(48.31 544.31) scale(2.07060)" fill="url(#ci-purple)"><path d="M33.25 13c5.84 0 10.6 4.66 10.75 10.46v.79c0 5.84-4.66 10.6-10.46 10.75h-4.79a1.75 1.75 0 0 1-.14-3.5h4.64a7.25 7.25 0 0 0 7.25-7.01v-.74a7.25 7.25 0 0 0-7.01-7.25h-4.74a1.75 1.75 0 0 1-.14-3.5h4.64m-14 0a1.75 1.75 0 0 1 .14 3.5h-4.64a7.25 7.25 0 0 0-7.25 7.01v.74a7.25 7.25 0 0 0 7.01 7.25h4.74a1.75 1.75 0 0 1 .14 3.5h-4.64C8.91 35 4.15 30.34 4 24.54v-.79C4 17.91 8.66 13.15 14.46 13h4.79M14 22.25h20a1.75 1.75 0 0 1 .14 3.5H14a1.75 1.75 0 0 1-.14-3.5zh20z"/></g>
+<text x="158" y="564" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Joined on</text>
+<text x="158" y="594" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#5a1fcf">The asset&#x27;s one true name, and the time</text>
+<text x="158" y="629.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">The name comes from your address system</text>
+</g>
+<g id="one-queue-784-530" data-name="one-queue-784-530">
+<rect x="783" y="532" width="718" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="784" y="531.5" width="716" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="784" y="530" width="716" height="140" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(804 552) scale(1.75)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-orange)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="906" y="564" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Goes into</text>
+<text x="906" y="594" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#a04a00">One queue</text>
+<text x="906" y="629.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Threats, missing patches and bad settings together</text>
+</g>
+<g id="respond-36-716" data-name="respond-36-716">
+<rect x="35" y="718" width="350" height="99" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="717.5" width="348" height="97.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="716" width="348" height="96" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(50.87 732.87) scale(1.38040)" fill="url(#ci-green)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="130" y="775" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#076540">Respond</text>
+</g>
+<g id="fix-408-716" data-name="fix-408-716">
+<rect x="407" y="718" width="350" height="99" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="408" y="717.5" width="348" height="97.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="408" y="716" width="348" height="96" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(428 738) scale(1.17)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-green)" fill-rule="evenodd"/></g>
+<text x="502" y="775" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#076540">Fix</text>
+</g>
+<g id="cdm-dashboard-780-716" data-name="cdm-dashboard-780-716">
+<rect x="779" y="718" width="350" height="99" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="717.5" width="348" height="97.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="716" width="348" height="96" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-bars-1" data-fmw-original="fmw:color:bars" transform="translate(800 738) scale(1.17)"><rect x="3" y="29" width="11.5" height="15" rx="2" fill="url(#ci-green)"/><rect x="18.2" y="18" width="11.5" height="26" rx="2" fill="url(#ci-green)"/><rect x="33.4" y="5" width="11.5" height="39" rx="2" fill="url(#ci-green)"/></g>
+<text x="874" y="775" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#076540">CDM dashboard</text>
+</g>
+<g id="your-package-1152-716" data-name="your-package-1152-716">
+<rect x="1151" y="718" width="350" height="99" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1152" y="717.5" width="348" height="97.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1152" y="716" width="348" height="96" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-doc-check-1" data-fmw-original="fmw:color:doc-check" transform="translate(1172 738) scale(1.17)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-green)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-green)"/><path d="M15.5 18.5H27M15.5 25H24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 34L24.6 38.4L33 29" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1246" y="775" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#076540">Your package</text>
+</g>
+<g id="flow2" data-name="flow2">
+<path d="M1142 674V694M210 694H1326" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M210 694V698" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M199 695.5L210 712L221 695.5Z" fill="#0a7a4b"/>
+<path d="M582 694V698" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M571 695.5L582 712L593 695.5Z" fill="#0a7a4b"/>
+<path d="M954 694V698" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M943 695.5L954 712L965 695.5Z" fill="#0a7a4b"/>
+<path d="M1326 694V698" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M1315 695.5L1326 712L1337 695.5Z" fill="#0a7a4b"/>
+</g>
+<g id="flow" data-name="flow">
+<path d="M394 492L394 509.1" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M381 506.5L394 526L407 506.5Z" fill="#6a35e0"/>
+<path d="M756 600L766.7 600" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M764.5 589L781 600L764.5 611Z" fill="#d96a10"/>
+</g>
+</svg>

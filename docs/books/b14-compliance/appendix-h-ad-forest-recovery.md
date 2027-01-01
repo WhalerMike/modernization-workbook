@@ -68,6 +68,8 @@ The guide doesn't recommend virtual machine snapshots as the backup. If one is u
 
 The guide's high-level order is five steps: identify the problem, determine how to recover, perform the initial recovery in isolation (one writable domain controller in each domain), redeploy the remaining domain controllers, and clean up.[^aH-steps] The initial recovery starts with the forest root domain and always recovers a parent domain before its children.[^aH-initial]
 
+![The recovery in six steps, including the pause in cloud synchronization.](../../images/diagrams/b14-compliance/art/apH-bring-it-back.png){#fig-apH-bring-it-back fig-alt="Bringing Active Directory back, for when the whole forest is gone; practice it before you need it. One: cut it off, and turn off every writable domain controller. Two: pause the cloud sync, or it may delete good accounts. Three: restore one domain controller in each domain on a closed network. Four: check it, is the data good? Five: add the others and build them new. Six: turn the sync back on, and look at the changes first. If it was an attack, change every administrator password, and reset the krbtgt account, before you add a second one. Follow the full runbook in this appendix."}
+
 ### Determine how to recover
 
 - **Choose one writable domain controller in each domain** with a trusted backup, preferably taken a few days before the failure, which trades recentness for confidence that the backup predates it. If the time of the failure is unknown, the guide points to `ntdsutil snapshot` and Dsamain.exe to find the last safe state.[^aH-determine]

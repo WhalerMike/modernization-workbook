@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="998" viewBox="0 0 1536 998" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">From a finding to a fix</title>
+<desc id="figure-desc">From a finding to a fix in five steps; do not jump from step one to step five. One, collect results from both tools. Two, read them: is it a real finding, or a test that never ran? Fail, Warning, Failed and Investigate are findings; skipped and planned checks are not. Three, rank: how bad is it and how hard is the fix? Four, decide: map it to a control, then fix it or sign an exception. Five, do: an owner, a date, a change and a new test. Test again after every round of fixes. A list of problems is not a program, because a program has owners and dates.</desc>
+<metadata id="figure-record">
+  <fmw:id>b11-zero-trust/ch10-finding-to-program</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b11-zero-trust/10-evidence-not-verdicts.md</fmw:used-in>
+  <fmw:source>docs/books/b11-zero-trust/10-evidence-not-verdicts.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b11-zero-trust/svg/ch10-finding-to-program.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="cl-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#647ba2"/><stop offset="1" stop-color="#4c648c"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="998" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">From a Finding to a Fix</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Do not jump from step one to step five.</text>
+</g>
+<g id="collect" data-name="collect">
+<rect x="35" y="136" width="1182" height="119" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="1180" height="117.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="1180" height="116" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="80" cy="192" r="26" fill="#5b6f8c"/>
+<text x="80" y="201.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.67" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<g id="icon-folder-1" data-fmw-original="fmw:color:folder" transform="translate(127 157) scale(1.46)"><path d="M3 11A3.5 3.5 0 0 1 6.5 7.5H17.5L22 12H41.5A3.5 3.5 0 0 1 45 15.5V20H3Z" fill="url(#ci-slate)"/><path d="M3 17.5H45V37.5A3.5 3.5 0 0 1 41.5 41H6.5A3.5 3.5 0 0 1 3 37.5Z" fill="url(#cl-slate)"/></g>
+<text x="226" y="201" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#33475f">Collect</text>
+<text x="430" y="200" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">Results from both tools</text>
+</g>
+<g id="read" data-name="read">
+<rect x="35" y="272" width="1182" height="119" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="271.5" width="1180" height="117.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="270" width="1180" height="116" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="80" cy="328" r="26" fill="#1158dc"/>
+<text x="80" y="337.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.67" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<g id="icon-fluent-eye-48-filled-1" data-fmw-icon="fluent/eye_48_filled.svg" data-fmw-icon-sha256="d619fac91ab219c880d649d5ee251267cceb6662c4bf1f01f6b40814be35e174" transform="translate(120.59 286.59) scale(1.72550)" fill="url(#ci-blue)"><path d="M41.56 26.13a1.25 1.25 0 0 0 2.38-.76C43.85 25.1 38.84 10 24 10S4.15 25.1 4.06 25.37c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></g>
+<text x="226" y="337" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#0b3fb8">Read</text>
+<text x="430" y="336" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">Is it a real finding, or a test that never ran?</text>
+</g>
+<g id="rank" data-name="rank">
+<rect x="35" y="408" width="1182" height="119" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="407.5" width="1180" height="117.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="406" width="1180" height="116" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<circle cx="80" cy="464" r="26" fill="#6a35e0"/>
+<text x="80" y="473.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.67" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<g id="icon-bars-1" data-fmw-original="fmw:color:bars" transform="translate(127 429) scale(1.46)"><rect x="3" y="29" width="11.5" height="15" rx="2" fill="url(#ci-purple)"/><rect x="18.2" y="18" width="11.5" height="26" rx="2" fill="url(#ci-purple)"/><rect x="33.4" y="5" width="11.5" height="39" rx="2" fill="url(#ci-purple)"/></g>
+<text x="226" y="473" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#5a1fcf">Rank</text>
+<text x="430" y="472" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">How bad is it, and how hard is the fix?</text>
+</g>
+<g id="decide" data-name="decide">
+<rect x="35" y="544" width="1182" height="119" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="543.5" width="1180" height="117.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="542" width="1180" height="116" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<circle cx="80" cy="600" r="26" fill="#d96a10"/>
+<text x="80" y="609.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.67" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<g id="icon-fluent-signature-32-filled-1" data-fmw-icon="fluent/signature_32_filled.svg" data-fmw-icon-sha256="90315fe1985179d59b299339e3adbf09ef143ba56dbe47f0598f5e70ea27602a" transform="translate(120.59 558.59) scale(2.58825)" fill="url(#ci-orange)"><path d="M24.54 3.46a5 5 0 0 0-7.07 0L4.39 16.54a3 3 0 0 0-.8 1.45l-1.56 6.79a1 1 0 0 0 1.2 1.2L10 24.41a3 3 0 0 0 1.45-.8l10.87-10.88.2.2a1.5 1.5 0 0 1 0 2.12l-3.24 3.23a1 1 0 0 0 1.42 1.42l3.23-3.23a3.5 3.5 0 0 0 0-4.95l-.2-.2.8-.8a5 5 0 0 0 0-7.07M8.56 29.9a8.8 8.8 0 0 1-4.71-2.53l2.42-.55c.7.5 1.61.93 2.62 1.1 1.54.27 3.43-.07 5.4-2.03a33 33 0 0 1 2.85-2.57c.78-.6 1.5-1.05 2.19-1.23.76-.2 1.5-.08 2.09.44.5.45.8 1.12 1.03 1.78l.03.1c.41 1.22.62 1.84.83 2.22q.14.24.2.28t.3.14s.12.04.45-.13q.47-.26 1.18-.83l.27-.22c.38-.3.8-.65 1.23-.94a6 6 0 0 1 1.82-.9 1 1 0 0 1 .48 1.94q-.48.12-1.16.6-.53.38-1.08.83l-.31.25c-.47.37-1 .78-1.52 1.05a2.55 2.55 0 0 1-2.92-.25q-.44-.36-.69-.85c-.3-.55-.56-1.34-.92-2.38l-.09-.27c-.2-.59-.36-.83-.46-.92-.02-.02-.05-.06-.24 0-.3.07-.76.31-1.48.87q-1.04.81-2.67 2.41c-2.42 2.4-4.94 2.96-7.14 2.59"/></g>
+<text x="226" y="609" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#a04a00">Decide</text>
+<text x="430" y="608" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">Fix it, or sign an exception</text>
+</g>
+<g id="do" data-name="do">
+<rect x="35" y="680" width="1182" height="119" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="679.5" width="1180" height="117.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="678" width="1180" height="116" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<circle cx="80" cy="736" r="26" fill="#0a7a4b"/>
+<text x="80" y="745.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.67" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(127 701) scale(1.46)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-green)" fill-rule="evenodd"/></g>
+<text x="226" y="745" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#076540">Do</text>
+<text x="430" y="744" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">An owner, a date, a change and a new test</text>
+</g>
+<g id="loop" data-name="loop">
+<path d="M1220 736H1340V192H1262" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round" stroke-dasharray="10 7"/>
+<path d="M1262 192H1240" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1241.0 178L1220 192L1241.0 206Z" fill="#6a35e0"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2"><tspan x="1362" y="440" font-weight="700" fill="#5a1fcf">Test again</tspan><tspan x="1362" y="471.2" font-weight="700" fill="#5a1fcf">after every</tspan><tspan x="1362" y="502.4" font-weight="700" fill="#5a1fcf">round of fixes</tspan></text>
+</g>
+<g id="a-list-of-problems-is-not-a-program-36-842" data-name="a-list-of-problems-is-not-a-program-36-842">
+<rect x="35" y="844" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="843.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="842" width="1464" height="126" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(48.86 856.86) scale(1.92270)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="152" y="912.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">A list of problems is not a program</text>
+<text x="152" y="949.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">A program has owners and dates</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M162 252L162 257.6" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M154 256.0L162 268L170 256.0Z" fill="#5b6f8c"/>
+<path d="M162 388L162 393.6" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M154 392.0L162 404L170 392.0Z" fill="#5b6f8c"/>
+<path d="M162 524L162 529.6" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M154 528.0L162 540L170 528.0Z" fill="#5b6f8c"/>
+<path d="M162 660L162 665.6" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M154 664.0L162 676L170 664.0Z" fill="#5b6f8c"/>
+</g>
+</svg>

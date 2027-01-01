@@ -316,7 +316,7 @@ KSI-MLA-LET appears only beside a control it cites: [Book 13, Appendix A](../b13
 
 Each control-to-KSI pair reuses one the [Azure Security Engineering guide](azure-security-implementation.md#requirements) verified on fedramp.gov's 2026 KSI pages. The records support these controls; the agency's assessor decides whether a control is satisfied. KSIs are FedRAMP 20x indicators for cloud service providers: the agency lines its own evidence up with what its providers report against them and doesn't report KSIs itself.
 
-**Where agencies are.** *Design guidance, from the program's experience:* the daily checks are usually done one portal at a time, and what was checked is recorded in an e-mail or not at all, which is the ungoverned shape [task 6](../b15-day2-operations/12-the-day-two-runbook.md#the-morning-synchronization-check) describes. Workbooks are common in Sentinel workspaces, but saved by hand, unreviewed and edited in place, with workspace IDs embedded. The risk this guide guards against is the opposite of no dashboard: a green dashboard taken as proof.
+**Where agencies are.** *Design guidance, the starting state this guide assumes:* the daily checks are usually done one portal at a time, and what was checked is recorded in an e-mail or not at all, which is the ungoverned shape [task 6](../b15-day2-operations/12-the-day-two-runbook.md#the-morning-synchronization-check) describes. Workbooks are common in Sentinel workspaces, but saved by hand, unreviewed and edited in place, with workspace IDs embedded. The risk this guide guards against is the opposite of no dashboard: a green dashboard taken as proof.
 
 ## RACI {#raci}
 

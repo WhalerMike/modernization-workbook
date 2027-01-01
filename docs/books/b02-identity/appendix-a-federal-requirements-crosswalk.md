@@ -60,7 +60,7 @@ The source material said the network theme was "gated or non-FIPS in government 
 
 ### Filter 2: licensing
 
-Each check in the checklist names a minimum license: none (included with Entra ID), Entra ID P1, Entra ID P2 or Microsoft Entra ID Governance, Entra Internet Access, Entra Private Access, the Microsoft Entra Suite, or Workload ID.[^aA-configure-security] Most identity, tenant, and engineering checks need P1 or P2, which many federal enterprise agreements already include. In the program's experience the constraint for the majority of checks is operational, not entitlement. The exception is the network theme, where the Internet Access and Private Access licenses are separate purchases and run into Filter 1 as well.
+Each check in the checklist names a minimum license: none (included with Entra ID), Entra ID P1, Entra ID P2 or Microsoft Entra ID Governance, Entra Internet Access, Entra Private Access, the Microsoft Entra Suite, or Workload ID.[^aA-configure-security] Most identity, tenant, and engineering checks need P1 or P2, which many federal enterprise agreements already include. In the workbook's judgment the constraint for the majority of checks is operational, not entitlement. The exception is the network theme, where the Internet Access and Private Access licenses are separate purchases and run into Filter 1 as well.
 
 ### Filter 3: Active Directory friction
 

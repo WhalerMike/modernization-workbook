@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="786" viewBox="0 0 1536 786" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">How sign-in records leave Entra ID</title>
+<desc id="figure-desc">How sign-in records leave Microsoft Entra ID: one setting sends them all, so keep that setting in code. Entra ID holds changes to accounts and roles, four kinds of sign-in, provisioning, calls to Microsoft Graph and risk warnings. The Entra diagnostic setting, for the whole tenant, decides what is sent and where. The main copy goes to a log store in your own Log Analytics workspace, and it can also go to another SIEM through Event Hubs. For one quick question, ask the Microsoft Graph audit log API: it is good for a lookup and is not a way to collect everything. Every day, check that each table has new data, because a table that went quiet is worse than one you never turned on.</desc>
+<metadata id="figure-record">
+  <fmw:id>b12-security-operations/ch03-identity-emission-paths</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b12-security-operations/03-identity-telemetry.md</fmw:used-in>
+  <fmw:source>docs/books/b12-security-operations/03-identity-telemetry.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b12-security-operations/svg/ch03-identity-emission-paths.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="cl-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fae78"/><stop offset="1" stop-color="#15945c"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="786" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">How Sign-In Records Leave Entra ID</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">One setting sends them all. Keep that setting in code.</text>
+</g>
+<g id="microsoft-entra-id-36-134" data-name="microsoft-entra-id-36-134">
+<rect x="35" y="136" width="562" height="233" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="560" height="231.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="560" height="230" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(56 156) scale(1.88)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="164" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">It starts here</text>
+<text x="164" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#0b3fb8">Microsoft Entra ID</text>
+<circle cx="171.62" cy="226.07" r="3.83" fill="#1158dc"/>
+<text x="187.38" y="233.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Changes to accounts and roles</text>
+<circle cx="171.62" cy="261.62" r="3.83" fill="#1158dc"/>
+<text x="187.38" y="269.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Four kinds of sign-in</text>
+<circle cx="171.62" cy="297.18" r="3.83" fill="#1158dc"/>
+<text x="187.38" y="304.6" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Calls to Microsoft Graph</text>
+<circle cx="171.62" cy="332.73" r="3.83" fill="#1158dc"/>
+<text x="187.38" y="340.15" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Risk warnings</text>
+</g>
+<g id="entra-diagnostic-setting-700-134" data-name="entra-diagnostic-setting-700-134">
+<rect x="699" y="136" width="802" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="700" y="135.5" width="800" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="700" y="134" width="800" height="150" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(720 156) scale(1.88)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-purple)" fill-rule="evenodd"/></g>
+<text x="828" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">The one setting</text>
+<text x="828" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#5a1fcf">Entra diagnostic setting</text>
+<text x="828" y="234" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">For the whole tenant. It decides what is sent, and where.</text>
+</g>
+<g id="log-store-700-380" data-name="log-store-700-380">
+<rect x="699" y="382" width="382" height="183" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="700" y="381.5" width="380" height="181.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="700" y="380" width="380" height="180" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-folder-1" data-fmw-original="fmw:color:folder" transform="translate(720 402) scale(1.75)"><path d="M3 11A3.5 3.5 0 0 1 6.5 7.5H17.5L22 12H41.5A3.5 3.5 0 0 1 45 15.5V20H3Z" fill="url(#ci-green)"/><path d="M3 17.5H45V37.5A3.5 3.5 0 0 1 41.5 41H6.5A3.5 3.5 0 0 1 3 37.5Z" fill="url(#cl-green)"/></g>
+<text x="822" y="414" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Main copy</text>
+<text x="822" y="444" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#076540">Log store</text>
+<text x="722" y="516" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">In your own workspace</text>
+</g>
+<g id="another-siem-1120-380" data-name="another-siem-1120-380">
+<rect x="1119" y="382" width="382" height="183" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1120" y="381.5" width="380" height="181.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1120" y="380" width="380" height="180" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-link-48-filled-1" data-fmw-icon="fluent/link_48_filled.svg" data-fmw-icon-sha256="266ddd3ad17580700148cd962a4eb6abf05f56ec6b0a5e52f88c616435ed2cc8" transform="translate(1132.31 394.31) scale(2.07060)" fill="url(#ci-slate)"><path d="M33.25 13c5.84 0 10.6 4.66 10.75 10.46v.79c0 5.84-4.66 10.6-10.46 10.75h-4.79a1.75 1.75 0 0 1-.14-3.5h4.64a7.25 7.25 0 0 0 7.25-7.01v-.74a7.25 7.25 0 0 0-7.01-7.25h-4.74a1.75 1.75 0 0 1-.14-3.5h4.64m-14 0a1.75 1.75 0 0 1 .14 3.5h-4.64a7.25 7.25 0 0 0-7.25 7.01v.74a7.25 7.25 0 0 0 7.01 7.25h4.74a1.75 1.75 0 0 1 .14 3.5h-4.64C8.91 35 4.15 30.34 4 24.54v-.79C4 17.91 8.66 13.15 14.46 13h4.79M14 22.25h20a1.75 1.75 0 0 1 .14 3.5H14a1.75 1.75 0 0 1-.14-3.5zh20z"/></g>
+<text x="1242" y="414" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Or also</text>
+<text x="1242" y="444" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Another SIEM</text>
+<text x="1142" y="516" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Through Event Hubs</text>
+</g>
+<g id="ask-microsoft-graph-36-440" data-name="ask-microsoft-graph-36-440">
+<rect x="35" y="442" width="562" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="441.5" width="560" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="440" width="560" height="150" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(56 462) scale(1.75)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#cf5200" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#cf5200" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="158" y="474" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">For one quick question</text>
+<text x="158" y="504" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Ask Microsoft Graph</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="158" y="539" font-weight="400" fill="#1f2a44">Good for a lookup. Not a way to collect</tspan><tspan x="158" y="567.6" font-weight="400" fill="#1f2a44">everything.</tspan></text>
+</g>
+<g id="flow2" data-name="flow2">
+<path d="M316 368L316 419.1" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<path d="M303 416.5L316 436L329 416.5Z" fill="#d96a10"/>
+</g>
+<g id="every-day-check-that-each-table-has-new-data-36-630" data-name="every-day-check-that-each-table-has-new-data-36-630">
+<rect x="35" y="632" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="631.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="630" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-eye-48-filled-1" data-fmw-icon="fluent/eye_48_filled.svg" data-fmw-icon-sha256="d619fac91ab219c880d649d5ee251267cceb6662c4bf1f01f6b40814be35e174" transform="translate(48.86 644.86) scale(1.92270)" fill="url(#ci-purple)"><path d="M41.56 26.13a1.25 1.25 0 0 0 2.38-.76C43.85 25.1 38.84 10 24 10S4.15 25.1 4.06 25.37c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></g>
+<text x="152" y="700.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Every day, check that each table has new data</text>
+<text x="152" y="737.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">A table that went quiet is worse than one you never turned on</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M600 209L676.5 209" stroke="#1158dc" stroke-width="9" fill="none" stroke-linejoin="round"/>
+<path d="M673.5 194L696 209L673.5 224Z" fill="#1158dc"/>
+<path d="M890 288L890 357.8" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M876 355.0L890 376L904 355.0Z" fill="#0a7a4b"/>
+<path d="M1310 288L1310 359.1" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1297 356.5L1310 376L1323 356.5Z" fill="#5b6f8c"/>
+</g>
+</svg>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="666" viewBox="0 0 1536 666" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Two hundred rules, one question answered</title>
+<desc id="figure-desc">Count what you can catch and not how many rules you have. In this example agency A has 200 rules that all watch sign-ins and covers 1 of 11 activities. Agency B has 15 rules and covers 9 of 11. OMB M-26-14 lists 11 things your logs must help you do; count one only if a tested rule reads fresh data for it.</desc>
+<metadata id="figure-record">
+  <fmw:id>b12-security-operations/ch12-what-you-can-catch</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b12-security-operations/12-evidence-metrics-and-continuous-monitoring.md</fmw:used-in>
+  <fmw:source>docs/books/b12-security-operations/12-evidence-metrics-and-continuous-monitoring.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient></defs>
+<rect id="background" width="1536" height="666" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Two Hundred Rules, One Question Answered</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Count what you can catch, not how many rules you have. An example.</text>
+</g>
+<g id="grid" data-name="grid">
+<text x="36" y="196" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Agency A: 200 rules</text>
+<rect x="420" y="156" width="82" height="64" rx="8" fill="#c81e1e"/>
+<text x="461" y="196" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<rect x="516" y="156" width="82" height="64" rx="8" fill="#e3eaf4"/>
+<text x="557" y="196" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#7d8fa8" text-anchor="middle">2</text>
+<rect x="612" y="156" width="82" height="64" rx="8" fill="#e3eaf4"/>
+<text x="653" y="196" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#7d8fa8" text-anchor="middle">3</text>
+<rect x="708" y="156" width="82" height="64" rx="8" fill="#e3eaf4"/>
+<text x="749" y="196" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#7d8fa8" text-anchor="middle">4</text>
+<rect x="804" y="156" width="82" height="64" rx="8" fill="#e3eaf4"/>
+<text x="845" y="196" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#7d8fa8" text-anchor="middle">5</text>
+<rect x="900" y="156" width="82" height="64" rx="8" fill="#e3eaf4"/>
+<text x="941" y="196" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#7d8fa8" text-anchor="middle">6</text>
+<rect x="996" y="156" width="82" height="64" rx="8" fill="#e3eaf4"/>
+<text x="1037" y="196" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#7d8fa8" text-anchor="middle">7</text>
+<rect x="1092" y="156" width="82" height="64" rx="8" fill="#e3eaf4"/>
+<text x="1133" y="196" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#7d8fa8" text-anchor="middle">8</text>
+<rect x="1188" y="156" width="82" height="64" rx="8" fill="#e3eaf4"/>
+<text x="1229" y="196" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#7d8fa8" text-anchor="middle">9</text>
+<rect x="1284" y="156" width="82" height="64" rx="8" fill="#e3eaf4"/>
+<text x="1325" y="196" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#7d8fa8" text-anchor="middle">10</text>
+<rect x="1380" y="156" width="82" height="64" rx="8" fill="#e3eaf4"/>
+<text x="1421" y="196" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#7d8fa8" text-anchor="middle">11</text>
+<text x="420" y="256" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#b01616">All of them watch sign-ins. 1 of 11 covered.</text>
+<text x="36" y="376" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Agency B: 15 rules</text>
+<rect x="420" y="336" width="82" height="64" rx="8" fill="#0a7a4b"/>
+<text x="461" y="376" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<rect x="516" y="336" width="82" height="64" rx="8" fill="#0a7a4b"/>
+<text x="557" y="376" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<rect x="612" y="336" width="82" height="64" rx="8" fill="#0a7a4b"/>
+<text x="653" y="376" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<rect x="708" y="336" width="82" height="64" rx="8" fill="#0a7a4b"/>
+<text x="749" y="376" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<rect x="804" y="336" width="82" height="64" rx="8" fill="#0a7a4b"/>
+<text x="845" y="376" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<rect x="900" y="336" width="82" height="64" rx="8" fill="#0a7a4b"/>
+<text x="941" y="376" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<rect x="996" y="336" width="82" height="64" rx="8" fill="#0a7a4b"/>
+<text x="1037" y="376" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+<rect x="1092" y="336" width="82" height="64" rx="8" fill="#0a7a4b"/>
+<text x="1133" y="376" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#fff" text-anchor="middle">8</text>
+<rect x="1188" y="336" width="82" height="64" rx="8" fill="#e3eaf4"/>
+<text x="1229" y="376" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#7d8fa8" text-anchor="middle">9</text>
+<rect x="1284" y="336" width="82" height="64" rx="8" fill="#0a7a4b"/>
+<text x="1325" y="376" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#fff" text-anchor="middle">10</text>
+<rect x="1380" y="336" width="82" height="64" rx="8" fill="#e3eaf4"/>
+<text x="1421" y="376" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#7d8fa8" text-anchor="middle">11</text>
+<text x="420" y="436" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#076540">9 of 11 covered.</text>
+</g>
+<g id="omb-m-26-14-lists-11-things-your-logs-must-help-you-do-36-510" data-name="omb-m-26-14-lists-11-things-your-logs-must-help-you-do-36-510">
+<rect x="35" y="512" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="511.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="510" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(56 532) scale(1.62)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-purple)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="580.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">OMB M-26-14 lists 11 things your logs must help you do</text>
+<text x="152" y="617.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Count one only if a tested rule reads fresh data for it</text>
+</g>
+</svg>

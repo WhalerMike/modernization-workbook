@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="886" viewBox="0 0 1536 886" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">The layer below reaches everything above</title>
+<desc id="figure-desc">The layer below reaches everything above, so protect the host as its own thing. Each virtual server has its own guards: a security agent, identity signals and a firewall. The host underneath, ESXi and vCenter, reaches every server on it, so whoever takes it has them all. Attackers got in through a service left open, such as SLP, or a directory group trusted by name, ESX Admins. What to do: check the host on its own and not through its servers; send its logs to your monitoring tool; bind access to verified identifiers and never trust a group name; and assess host sign-in apart from vCenter sign-in.</desc>
+<metadata id="figure-record">
+  <fmw:id>b11-zero-trust/ch06-beneath-the-guest</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b11-zero-trust/06-beyond-microsoft-365.md</fmw:used-in>
+  <fmw:source>docs/books/b11-zero-trust/06-beyond-microsoft-365.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b11-zero-trust/svg/ch06-beneath-the-guest.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-deep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#115a9e"/><stop offset="1" stop-color="#0a437f"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="ci-screen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7cc8fb"/><stop offset="1" stop-color="#3aa0f0"/></linearGradient></defs>
+<rect id="background" width="1536" height="886" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">The Layer Below Reaches Everything Above</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">So protect the host as its own thing.</text>
+</g>
+<g id="your-virtual-servers-each-with-its-own-guards-36" data-name="your-virtual-servers-each-with-its-own-guards-36">
+<rect x="36" y="134" width="930" height="230" rx="13" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="60" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">Your virtual servers, each with its own guards</text>
+</g>
+<g id="server-1-60-196" data-name="server-1-60-196">
+<rect x="59" y="198" width="282" height="147" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="60" y="197.5" width="280" height="145.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="60" y="196" width="280" height="144" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-monitor-1" data-fmw-original="fmw:color:monitor" transform="translate(80 218) scale(1.25)"><rect x="2.5" y="5" width="43" height="30" rx="3.5" fill="url(#ci-deep)"/><rect x="6.5" y="9" width="35" height="22" rx="1" fill="url(#ci-screen)"/><path d="M20 35H28L29.5 41H34A2 2 0 0 1 36 43V44H12V43A2 2 0 0 1 14 41H18.5Z" fill="#0a437f"/></g>
+<text x="158" y="257" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b3fb8">Server 1</text>
+<text x="82" y="306.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Security agent, firewall</text>
+</g>
+<g id="server-2-360-196" data-name="server-2-360-196">
+<rect x="359" y="198" width="282" height="147" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="360" y="197.5" width="280" height="145.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="360" y="196" width="280" height="144" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-monitor-2" data-fmw-original="fmw:color:monitor" transform="translate(380 218) scale(1.25)"><rect x="2.5" y="5" width="43" height="30" rx="3.5" fill="url(#ci-deep)"/><rect x="6.5" y="9" width="35" height="22" rx="1" fill="url(#ci-screen)"/><path d="M20 35H28L29.5 41H34A2 2 0 0 1 36 43V44H12V43A2 2 0 0 1 14 41H18.5Z" fill="#0a437f"/></g>
+<text x="458" y="257" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b3fb8">Server 2</text>
+<text x="382" y="306.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Security agent, firewall</text>
+</g>
+<g id="server-3-660-196" data-name="server-3-660-196">
+<rect x="659" y="198" width="282" height="147" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="660" y="197.5" width="280" height="145.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="660" y="196" width="280" height="144" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-monitor-3" data-fmw-original="fmw:color:monitor" transform="translate(680 218) scale(1.25)"><rect x="2.5" y="5" width="43" height="30" rx="3.5" fill="url(#ci-deep)"/><rect x="6.5" y="9" width="35" height="22" rx="1" fill="url(#ci-screen)"/><path d="M20 35H28L29.5 41H34A2 2 0 0 1 36 43V44H12V43A2 2 0 0 1 14 41H18.5Z" fill="#0a437f"/></g>
+<text x="758" y="257" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b3fb8">Server 3</text>
+<text x="682" y="306.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Security agent, firewall</text>
+</g>
+<g id="esxi-and-vcenter-36-420" data-name="esxi-and-vcenter-36-420">
+<rect x="35" y="422" width="932" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="421.5" width="930" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="420" width="930" height="170" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(46.47 432.47) scale(5.12720)" fill="url(#ci-red)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="178" y="454" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">The host underneath</text>
+<text x="178" y="484" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="33.6" font-weight="700" fill="#b01616">ESXi and vCenter</text>
+<text x="178" y="521" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Take this, and you have every server on it</text>
+</g>
+<g id="a-service-left-open-1060-386" data-name="a-service-left-open-1060-386">
+<rect x="1059" y="388" width="442" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1060" y="387.5" width="440" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1060" y="386" width="440" height="110" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-lock-open-48-filled-1" data-fmw-icon="fluent/lock_open_48_filled.svg" data-fmw-icon-sha256="b95bb54234c7f7a49e1a06ee425e46ab01a011fa8980471c2fedcb6169fbbddb" transform="translate(1074.32 402.32) scale(1.52830)" fill="url(#ci-orange)"><path d="M37 4a9 9 0 0 1 9 9v1.75a1.25 1.25 0 1 1-2.5 0V13a6.5 6.5 0 1 0-13 0v5h2.25C36.2 18 39 20.8 39 24.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5C9 20.8 11.8 18 15.25 18H28v-5a9 9 0 0 1 9-9M24 28.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
+<text x="1160" y="447.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#a04a00">A service left open</text>
+<text x="1160" y="481.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Such as SLP</text>
+</g>
+<g id="a-group-trusted-by-name-1060-510" data-name="a-group-trusted-by-name-1060-510">
+<rect x="1059" y="512" width="442" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1060" y="511.5" width="440" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1060" y="510" width="440" height="110" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(1080 532) scale(1.29)"><circle cx="10.5" cy="16" r="5.6" fill="#ea6f0c"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#ea6f0c"/><circle cx="37.5" cy="16" r="5.6" fill="#ea6f0c"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#ea6f0c"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-orange)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-orange)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="1160" y="571.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#a04a00">A group trusted by name</text>
+<text x="1160" y="605.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">&quot;ESX Admins&quot;</text>
+</g>
+<g id="flow2" data-name="flow2">
+<path d="M1056 441L986.9 441" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M989.5 428L970 441L989.5 454Z" fill="#c81e1e"/>
+<path d="M1056 565L986.9 565" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M989.5 552L970 565L989.5 578Z" fill="#c81e1e"/>
+</g>
+<g id="ways" data-name="ways">
+<text x="1060" y="368" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#a04a00">How attackers got in</text>
+</g>
+<g id="what-to-do-30" data-name="what-to-do-30">
+<rect x="30" y="640" width="1476" height="216" rx="13" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<text x="54" y="680" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#5a1fcf">What to do</text>
+</g>
+<g id="check-it-54-700" data-name="check-it-54-700">
+<rect x="53" y="702" width="341" height="141" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="701.5" width="339" height="139.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="700" width="339" height="138" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(74 722) scale(1.21)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#4a14c6" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#4a14c6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="150" y="760" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#5a1fcf">Check it</text>
+<text x="76" y="809" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">As its own system</text>
+</g>
+<g id="send-its-logs-417-700" data-name="send-its-logs-417-700">
+<rect x="416" y="702" width="341" height="141" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="417" y="701.5" width="339" height="139.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="417" y="700" width="339" height="138" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-bars-1" data-fmw-original="fmw:color:bars" transform="translate(437 722) scale(1.21)"><rect x="3" y="29" width="11.5" height="15" rx="2" fill="url(#ci-purple)"/><rect x="18.2" y="18" width="11.5" height="26" rx="2" fill="url(#ci-purple)"/><rect x="33.4" y="5" width="11.5" height="39" rx="2" fill="url(#ci-purple)"/></g>
+<text x="513" y="760" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#5a1fcf">Send its logs</text>
+<text x="439" y="809" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">To your monitoring tool</text>
+</g>
+<g id="use-real-ids-780-700" data-name="use-real-ids-780-700">
+<rect x="779" y="702" width="341" height="141" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="701.5" width="339" height="139.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="700" width="339" height="138" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(800 722) scale(1.21)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-purple)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-purple)"/></g>
+<text x="876" y="760" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#5a1fcf">Use real IDs</text>
+<text x="802" y="809" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Never trust a group name</text>
+</g>
+<g id="host-sign-in-1143-700" data-name="host-sign-in-1143-700">
+<rect x="1142" y="702" width="341" height="141" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1143" y="701.5" width="339" height="139.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1143" y="700" width="339" height="138" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(1157.69 716.69) scale(2.14455)" fill="url(#ci-purple)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="1239" y="760" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#5a1fcf">Host sign-in</text>
+<text x="1165" y="809" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Test it apart from vCenter</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M200 416L200 384.9" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M187 387.5L200 368L213 387.5Z" fill="#c81e1e"/>
+<path d="M500 416L500 384.9" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M487 387.5L500 368L513 387.5Z" fill="#c81e1e"/>
+<path d="M800 416L800 384.9" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M787 387.5L800 368L813 387.5Z" fill="#c81e1e"/>
+</g>
+</svg>

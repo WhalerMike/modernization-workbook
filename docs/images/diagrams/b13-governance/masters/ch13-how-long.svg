@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="868" viewBox="0 0 1536 868" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">How long do we keep it?</title>
+<desc id="figure-desc">How long do we keep it? Common answers from the General Records Schedules. Full network recordings: 72 hours after they are made. Security event logs: 30 months after they are made. Incident records: 3 years after the follow-up is done. Findings and compliance reports: 5 years after the work is done. Change records: 5 years after the system is gone. Access records for systems that need special accountability: 6 years after the password is changed or the account closes. Longer is often allowed for business use. The records officer picks the right one, and this is only a guide. Read on November 2, 2026; the rules for the first two are being rewritten.</desc>
+<metadata id="figure-record">
+  <fmw:id>b13-governance/ch13-how-long</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b13-governance/13-records-evidence-and-retention.md</fmw:used-in>
+  <fmw:source>docs/books/b13-governance/13-records-evidence-and-retention.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="868" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">How Long Do We Keep It?</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Common answers from the General Records Schedules.</text>
+</g>
+<g id="full-network-recordings" data-name="full-network-recordings">
+<rect x="35" y="136" width="1466" height="85" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="1464" height="83.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="1464" height="82" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="62" y="184" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">Full network recordings</text>
+<text x="486" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">After they are made</text>
+<rect x="1326" y="149" width="150" height="52" rx="8" fill="#1158dc"/>
+<text x="1401" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff" text-anchor="middle">72 hours</text>
+</g>
+<g id="security-event-logs" data-name="security-event-logs">
+<rect x="35" y="230" width="1466" height="85" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="229.5" width="1464" height="83.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="228" width="1464" height="82" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="62" y="278" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">Security event logs</text>
+<text x="486" y="277" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">After they are made</text>
+<rect x="1176" y="243" width="300" height="52" rx="8" fill="#1158dc"/>
+<text x="1326" y="277" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff" text-anchor="middle">30 months</text>
+</g>
+<g id="incident-records" data-name="incident-records">
+<rect x="35" y="324" width="1466" height="85" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="323.5" width="1464" height="83.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="322" width="1464" height="82" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<text x="62" y="372" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#5a1fcf">Incident records</text>
+<text x="486" y="371" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">After the follow-up is done</text>
+<rect x="1116" y="337" width="360" height="52" rx="8" fill="#6a35e0"/>
+<text x="1296" y="371" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff" text-anchor="middle">3 years</text>
+</g>
+<g id="findings-and-compliance-reports" data-name="findings-and-compliance-reports">
+<rect x="35" y="418" width="1466" height="85" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="417.5" width="1464" height="83.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="416" width="1464" height="82" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<text x="62" y="466" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#5a1fcf">Findings and compliance reports</text>
+<text x="486" y="465" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">After the work is done</text>
+<rect x="1006" y="431" width="470" height="52" rx="8" fill="#6a35e0"/>
+<text x="1241" y="465" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff" text-anchor="middle">5 years</text>
+</g>
+<g id="change-records" data-name="change-records">
+<rect x="35" y="512" width="1466" height="85" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="511.5" width="1464" height="83.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="510" width="1464" height="82" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<text x="62" y="560" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">Change records</text>
+<text x="486" y="559" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">After the system is gone</text>
+<rect x="1006" y="525" width="470" height="52" rx="8" fill="#d96a10"/>
+<text x="1241" y="559" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff" text-anchor="middle">5 years</text>
+</g>
+<g id="access-records-special-systems" data-name="access-records-special-systems">
+<rect x="35" y="606" width="1466" height="85" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="605.5" width="1464" height="83.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="604" width="1464" height="82" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<text x="62" y="654" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">Access records, special systems</text>
+<text x="486" y="653" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">After the account closes</text>
+<rect x="936" y="619" width="540" height="52" rx="8" fill="#d96a10"/>
+<text x="1206" y="653" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff" text-anchor="middle">6 years</text>
+</g>
+<g id="the-records-officer-picks-the-right-one-this-is-only-a-guide-36-712" data-name="the-records-officer-picks-the-right-one-this-is-only-a-guide-36-712">
+<rect x="35" y="714" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="713.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="712" width="1464" height="126" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-signature-32-filled-1" data-fmw-icon="fluent/signature_32_filled.svg" data-fmw-icon-sha256="90315fe1985179d59b299339e3adbf09ef143ba56dbe47f0598f5e70ea27602a" transform="translate(48.86 726.86) scale(2.88405)" fill="url(#ci-red)"><path d="M24.54 3.46a5 5 0 0 0-7.07 0L4.39 16.54a3 3 0 0 0-.8 1.45l-1.56 6.79a1 1 0 0 0 1.2 1.2L10 24.41a3 3 0 0 0 1.45-.8l10.87-10.88.2.2a1.5 1.5 0 0 1 0 2.12l-3.24 3.23a1 1 0 0 0 1.42 1.42l3.23-3.23a3.5 3.5 0 0 0 0-4.95l-.2-.2.8-.8a5 5 0 0 0 0-7.07M8.56 29.9a8.8 8.8 0 0 1-4.71-2.53l2.42-.55c.7.5 1.61.93 2.62 1.1 1.54.27 3.43-.07 5.4-2.03a33 33 0 0 1 2.85-2.57c.78-.6 1.5-1.05 2.19-1.23.76-.2 1.5-.08 2.09.44.5.45.8 1.12 1.03 1.78l.03.1c.41 1.22.62 1.84.83 2.22q.14.24.2.28t.3.14s.12.04.45-.13q.47-.26 1.18-.83l.27-.22c.38-.3.8-.65 1.23-.94a6 6 0 0 1 1.82-.9 1 1 0 0 1 .48 1.94q-.48.12-1.16.6-.53.38-1.08.83l-.31.25c-.47.37-1 .78-1.52 1.05a2.55 2.55 0 0 1-2.92-.25q-.44-.36-.69-.85c-.3-.55-.56-1.34-.92-2.38l-.09-.27c-.2-.59-.36-.83-.46-.92-.02-.02-.05-.06-.24 0-.3.07-.76.31-1.48.87q-1.04.81-2.67 2.41c-2.42 2.4-4.94 2.96-7.14 2.59"/></g>
+<text x="152" y="782.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">The records officer picks the right one. This is only a guide.</text>
+<text x="152" y="819.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Read on November 2, 2026. The rules for the first two are being rewritten.</text>
+</g>
+</svg>

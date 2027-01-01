@@ -47,6 +47,8 @@ Two enhancements extend it. CM-4(1) requires analysis "in a separate test enviro
 4. **If the change is significant, or the analysis can't tell:** notify the authorizing official before implementation. The official decides whether to start an authorization action. If so, the next plan is a targeted assessment of the affected controls ([Appendix C](appendix-c-security-assessment-plan-template.md), type "targeted assessment after a significant change"), the report is [Appendix D](appendix-d-security-assessment-report-template.md), and unaccepted deficiencies go to the POA&M.
 5. **An emergency change** may be implemented first. The analysis is completed afterward, within a stated time *(design: two business days)*, and the record says it was after the fact.
 
+![Questions that decide whether a change is significant.](../../images/diagrams/b14-compliance/art/apE-is-this-a-big-change.png){#fig-apE-is-this-a-big-change fig-alt="Is this a big change? Ask before you make it; a yes to any one usually means big. Does it hold new kinds of data? Does it connect to something new? Does it open a new door to the outside? Is it a new system or platform? Does it change facts about people? Does it change encryption? Does it remove a safeguard? Did the place or the mission change? If no, go ahead, then check that it still works. If yes or not sure, stop and call: tell the authorizing official first. In an emergency, fix it first, then write it up within two business days; the time is this workbook's recommendation."}
+
 ## The template
 
 ### 1. The change

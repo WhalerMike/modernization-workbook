@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="942" viewBox="0 0 1536 942" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Intune and Arc know the name, and do not put it in DNS</title>
+<desc id="figure-desc">Intune and Azure Arc know the name of a device, and they do not put it in DNS. Intune, for laptops and desktops: sets the hostname, can set the DNS suffix, and can turn self-registration on or off. It writes no record. Azure Arc, for servers outside Azure: keeps the name the server has, and reports the hostname and the full name. It writes no record. For comparison, Azure can write the A record for its own VMs, only for VMs in a linked network and only if autoregistration is on. So for laptops and desktops the DHCP server writes the record, because it hands out the address and knows both halves. For servers, Arc included, the build pipeline or IPAM writes it in the same run that builds the server. A PC that left the domain cannot sign its own DNS update, and a zone set to secure only will refuse it, as it should.</desc>
+<metadata id="figure-record">
+  <fmw:id>b08-ddi/ch04-intune-and-arc</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b08-ddi/04-active-directory-dns-departure.md</fmw:used-in>
+  <fmw:source>docs/books/b08-ddi/04-active-directory-dns-departure.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient></defs>
+<rect id="background" width="1536" height="942" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Intune and Arc Know the Name. They Do Not Put It in DNS.</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Who gives the name, and who writes the record?</text>
+</g>
+<g id="intune" data-name="intune">
+<rect x="35" y="136" width="466" height="423" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="464" height="421.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="464" height="420" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H490a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="268" y="177.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff" text-anchor="middle">Intune</text>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(218 218) scale(2.08)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-blue)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#0d55d8"/></g>
+<text x="268" y="350" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#0b3fb8" text-anchor="middle">Laptops and desktops</text>
+</g>
+<g id="intune-list" data-name="intune-list">
+<circle cx="67.75" cy="386.41" r="3.91" fill="#1158dc"/>
+<text x="83.85" y="394" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Sets the hostname</text>
+<circle cx="67.75" cy="423.9" r="3.91" fill="#1158dc"/>
+<text x="83.85" y="431.49" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Can set the DNS suffix</text>
+<circle cx="67.75" cy="461.39" r="3.91" fill="#1158dc"/>
+<text x="83.85" y="468.98" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Can turn self-registration on or off</text>
+<rect x="60" y="490" width="416" height="48" rx="8" fill="#c81e1e"/>
+<text x="268" y="523" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#fff" text-anchor="middle">Writes no record</text>
+</g>
+<g id="azure-arc" data-name="azure-arc">
+<rect x="535" y="136" width="466" height="423" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="536" y="135.5" width="464" height="421.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="536" y="134" width="464" height="420" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M536 200V144a10 10 0 0 1 10-10H990a10 10 0 0 1 10 10V200Z" fill="url(#hP)"/>
+<text x="768" y="177.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff" text-anchor="middle">Azure Arc</text>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(708.84 208.84) scale(4.93000)" fill="url(#ci-purple)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="768" y="350" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#5a1fcf" text-anchor="middle">Servers outside Azure</text>
+</g>
+<g id="azure-arc-list" data-name="azure-arc-list">
+<circle cx="567.75" cy="386.41" r="3.91" fill="#6a35e0"/>
+<text x="583.85" y="394" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Keeps the name the server has</text>
+<circle cx="567.75" cy="423.9" r="3.91" fill="#6a35e0"/>
+<text x="583.85" y="431.49" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Reports the hostname</text>
+<circle cx="567.75" cy="461.39" r="3.91" fill="#6a35e0"/>
+<text x="583.85" y="468.98" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Reports the full name (FQDN)</text>
+<rect x="560" y="490" width="416" height="48" rx="8" fill="#c81e1e"/>
+<text x="768" y="523" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#fff" text-anchor="middle">Writes no record</text>
+</g>
+<g id="azure-for-its-own-vms" data-name="azure-for-its-own-vms">
+<rect x="1035" y="136" width="466" height="423" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036" y="135.5" width="464" height="421.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036" y="134" width="464" height="420" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1036 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hG)"/>
+<text x="1268" y="177.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff" text-anchor="middle">Azure, for its own VMs</text>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(1218 218) scale(2.08)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-green)"/></g>
+<text x="1268" y="350" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#076540" text-anchor="middle">For comparison</text>
+</g>
+<g id="azure-for-its-own-vms-list" data-name="azure-for-its-own-vms-list">
+<circle cx="1067.75" cy="386.41" r="3.91" fill="#0a7a4b"/>
+<text x="1083.85" y="394" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Uses the VM name</text>
+<circle cx="1067.75" cy="423.9" r="3.91" fill="#0a7a4b"/>
+<text x="1083.85" y="431.49" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Only for VMs in a linked network</text>
+<circle cx="1067.75" cy="461.39" r="3.91" fill="#0a7a4b"/>
+<text x="1083.85" y="468.98" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Only if autoregistration is on</text>
+<rect x="1060" y="490" width="416" height="48" rx="8" fill="#0a7a4b"/>
+<text x="1268" y="523" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#fff" text-anchor="middle">Writes the A record</text>
+</g>
+<g id="the-dhcp-server-writes-the-record-36-590" data-name="the-dhcp-server-writes-the-record-36-590">
+<rect x="35" y="592" width="722" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="591.5" width="720" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="590" width="720" height="160" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-tag-48-filled-1" data-fmw-icon="fluent/tag_48_filled.svg" data-fmw-icon-sha256="43fbfd7a3cca70318fb56c875cd62edc6012914d68bf9216661f27b8d12473f5" transform="translate(47.57 603.57) scale(2.26780)" fill="url(#ci-blue)"><path d="M23.49 7.24c.8-.8 1.88-1.24 3-1.24h11.26C40.1 6 42 7.9 42 10.25v11.26c0 1.12-.45 2.2-1.24 3L24.52 40.75a4.25 4.25 0 0 1-6.01 0L7.25 29.5a4.25 4.25 0 0 1 0-6.02zM33.5 17a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"/></g>
+<text x="166" y="624" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">So for laptops and desktops</text>
+<text x="166" y="654" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8">The DHCP server writes the record</text>
+<text x="166" y="690" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">It hands out the address, so it knows both halves</text>
+</g>
+<g id="the-build-pipeline-or-ipam-writes-it-780-590" data-name="the-build-pipeline-or-ipam-writes-it-780-590">
+<rect x="779" y="592" width="722" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="591.5" width="720" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="590" width="720" height="160" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(800 612) scale(1.92)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-purple)" fill-rule="evenodd"/></g>
+<text x="910" y="624" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">So for servers, Arc included</text>
+<text x="910" y="654" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#5a1fcf">The build pipeline or IPAM writes it</text>
+<text x="910" y="690" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">In the same run that builds the server</text>
+</g>
+<g id="a-pc-that-left-the-domain-cannot-sign-its-own-dns-update-36-786" data-name="a-pc-that-left-the-domain-cannot-sign-its-own-dns-update-36-786">
+<rect x="35" y="788" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="787.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="786" width="1464" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(48.86 800.86) scale(2.88405)" fill="url(#ci-orange)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="152" y="856.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">A PC that left the domain cannot sign its own DNS update</text>
+<text x="152" y="893.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">A zone set to &quot;secure only&quot; will refuse it, as it should</text>
+</g>
+</svg>

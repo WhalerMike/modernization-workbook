@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 This chapter puts the How chapters together on one representative estate: two Active Directory forests, a SQL Server estate of about ninety instances, and a Microsoft 365 Government Community Cloud (GCC) destination. It walks the five phases (Discover, Normalize, Map, Migrate, Validate), shows what each phase hands to the next, describes the bridge to the agency's data platform, and lists the evidence bundle an assessor consumes and what the agency keeps when the contract ends.
 :::
 
+![The chapter on one page.](../../images/diagrams/b02-identity/art/ch11-opening.png){#fig-ch11-opening fig-alt="Chapter overview. Reference Deployment: A made-up agency does all of it. Part 1, Where they start: Two forests. Two Active Directories; About 90 SQL Servers; Going to GCC. Part 2, Five steps: One gate each. Discover; Normalize; Map; Migrate; Validate. Part 3, What they have: At the end. A bundle of proof; Their own files and rules; People who know how. What an assessor gets: The before and after lists; Who approved what; What drifted, and the fix. This is a pattern. It is not a real agency."}
+
 ::: {.callout-important}
 ## A framing pattern, not a real engagement
 This chapter describes a *pattern*: how the Federal Modernization Program's approach behaves against a typical federal civilian estate. It is not a report on a deployed and attested engagement. The agency is a composite, the counts are illustrative orders of magnitude, and there are no agency names, contractor names or calendar dates. When real engagement material can be released, measured results replace the illustrative figures.

@@ -22,9 +22,11 @@ lifecycle_review: 2027-04-01
 The two Azure emission paths, the activity log (control plane) and resource logs (data plane), and how to export each by CLI and Bicep. Why the program sends resource logs to resource-specific tables, and how Azure Policy's DeployIfNotExists enforces emission on new resources, with the limits that leave gaps if nobody runs a remediation task. Then the third emission path, the Microsoft 365 unified audit log: confirming it is on, registering for the Office 365 Management Activity API, the subscription and content rules that break first-time collectors, the GCC endpoints, and the license tiers that decide how long the evidence survives.
 :::
 
+![The chapter on one page.](../../images/diagrams/b12-security-operations/art/ch04-opening.png){#fig-ch04-opening fig-alt="Chapter overview. Azure Platform and Microsoft 365 Audit Logs: Three kinds of logs. Three ways to turn them on. Part 1, Azure changes: Who changed it?. On already, for 90 days; Send a copy from each subscription. Part 2, Inside each resource: Who read the secret?. Off until you turn it on; Let a policy do it; Old ones need a push. Part 3, Microsoft 365: Who opened the file?. Check that it is on; GCC has its own address; Ask for it again and again. Easy to get wrong: The wrong PowerShell window says 'off'; The license decides how long (180 days, or one year); One on does not turn on the others. 'Who made the vault?' and 'who read the secret?' are in different logs."}
+
 [Chapter 03](03-identity-telemetry.md) covered identity. Neither of the two pipelines in this chapter is touched by the Entra diagnostic setting: Azure resource activity has its own diagnostic settings, and Microsoft 365 workload activity (Exchange, SharePoint, OneDrive, Teams, Power Platform, Purview) lives in the unified audit log, read through its own API. An agency can have perfect identity telemetry and still be blind to what happened inside its subscriptions and its mailboxes.
 
-![Three emission paths, three mechanisms: subscription diagnostic settings for the activity log, per-resource settings enforced by Azure Policy for resource logs, and the Management Activity API for the unified audit log.](../../images/diagrams/b12-security-operations/svg/ch04-three-planes.svg){#fig-ch04-three-planes fig-alt="Three columns, each a stack of cards. Left, blue: Azure control plane, the activity log, collected by default and kept 90 days, exported by one diagnostic setting per subscription to the AzureActivity table; it records create, update, delete and action operations and RBAC changes but typically not reads. Middle, blue: Azure resource plane, resource logs, not collected by default, one diagnostic setting per resource, enforced by Azure Policy DeployIfNotExists plus remediation tasks, landing in resource-specific tables. Right, slate: Microsoft 365 unified audit log, verified with Get-AdminAuditLogConfig in Exchange Online PowerShell, collected through Office 365 Management Activity API subscriptions to five content types, retained 180 days or one year by license. All three columns point down to a violet card: one workspace, one verification loop."}
+![Three emission paths, three mechanisms: subscription diagnostic settings for the activity log, per-resource settings enforced by Azure Policy for resource logs, and the Management Activity API for the unified audit log.](../../images/diagrams/b12-security-operations/art/ch04-three-planes.png){#fig-ch04-three-planes fig-alt="Three kinds of logs need three ways to turn them on, and turning on one does not turn on the others. Changes in Azure, the activity log, is on already and kept 90 days: who made or deleted something and who changed access; send a copy from each subscription. Inside each resource, resource logs are off until you turn them on: who read a secret or opened a database; let an Azure Policy turn them on. Microsoft 365 audit is on for most tenants, so check yours: mail, files and Teams, collected through its own API and kept 180 days or a year, depending on the license. All three end up in one log store with one daily check."}
 
 ## Part 1: the Azure activity log
 
@@ -117,6 +119,8 @@ The source pages for this chapter suggested setting the activity log export once
 
 The program does both: a management-group setting for management-group events (policy assignments, hierarchy changes) and a subscription setting everywhere, enforced by policy (Part 3). That produces some duplicate events, which Microsoft accepts as the price of not missing any, and removes at query time with a hash of all fields:[^c04-activity-log]
 
+![Why every subscription needs its own activity log export.](../../images/diagrams/b12-security-operations/art/ch04-every-subscription.png){#fig-ch04-every-subscription fig-alt="One setting at the top is not enough: for the Azure activity log, every subscription needs its own. Setting it only on the top management group looks like it covers everything, but some events in subscriptions A, B and C never travel up. Do both: one setting at the top and one on every subscription, and remove the doubles later. Doubles are fine and gaps are not."}
+
 ```kusto
 AzureActivity
 | extend Hash = hash(dynamic_to_json(pack_all()))
@@ -190,6 +194,8 @@ The PowerShell and CLI forms are `Start-AzPolicyRemediation -Name <name> -Policy
 
 That comparison is also the program's answer to FedRAMP's KSI-MLA-EVC (configurations, especially infrastructure as code, continuously evaluated and tested) and KSI-MLA-LET (a current list of the event types logged).[^c04-ksi-mla] A policy assignment that evaluates continuously against the full inventory is that evaluation; a spreadsheet of resources somebody checked once is not. Servers outside Azure are governed through Azure Arc and machine configuration, covered in [Book 05](../b05-devices/index.md).
 
+![What a DeployIfNotExists policy fixes, and what needs a remediation task.](../../images/diagrams/b12-security-operations/art/ch04-old-things-stay-silent.png){#fig-ch04-old-things-stay-silent fig-alt="The policy only fixes new things; old resources stay silent until you tell it to go back. A database created after a DeployIfNotExists policy is assigned starts sending logs by itself, about 10 minutes later by default. Every old database made before the policy stays silent: it is only marked as non-compliant until you run a remediation task. A rising green line can fool you, so run a remediation task for each policy and then count against your full list."}
+
 ### Verify Azure emission
 
 Control-plane liveness, by subscription and category:
@@ -243,6 +249,8 @@ Get-AdminAuditLogConfig | Format-List UnifiedAuditLogIngestionEnabled
 
 `True` means auditing is on.[^c04-audit-enable]
 
+![The same audit check in two PowerShell modules.](../../images/diagrams/b12-security-operations/art/ch04-wrong-window.png){#fig-ch04-wrong-window fig-alt="Same command, wrong window, wrong answer: is Microsoft 365 auditing on? You type Get-AdminAuditLogConfig. In Exchange Online PowerShell you get the real answer, and True means it is on. In Security and Compliance PowerShell the property always says False, even when auditing is on. Write down which window you used, or you may report a problem that is not there."}
+
 ::: {.callout-warning}
 ## Run it in Exchange Online PowerShell, not Security & Compliance PowerShell
 `Get-AdminAuditLogConfig` exists in both modules, but in Security & Compliance PowerShell the `UnifiedAuditLogIngestionEnabled` property "is always `False`, even when auditing is turned on."[^c04-audit-enable] An operator or an automated check that runs it in the wrong session records a finding against a compliant tenant. The program's check script connects with `Connect-ExchangeOnline` and records the module in its output.
@@ -282,6 +290,8 @@ The Management Activity API relies on Entra ID and OAuth2; the collector is an a
 | GCC | `https://manage-gcc.office.com` | `login.microsoftonline.com` |
 
 GCC tenants sit in commercial Entra ID,[^c04-feature-avail] which is where the authority column comes from.[^c04-graph-deployments] The source page listed `login.windows.net` for GCC; the workbook uses `login.microsoftonline.com`, the commercial authority Microsoft documents.
+
+![The GCC host for the Management Activity API.](../../images/diagrams/b12-security-operations/art/ch04-gcc-door.png){#fig-ch04-gcc-door fig-alt="GCC uses a different door for audit logs, while almost everything else uses the normal address. Microsoft Graph in GCC uses graph.microsoft.com, the same as everyone else, and it works. For audit logs in GCC, the normal address, manage.office.com, is the wrong one: it fails while Graph still works, so the cause is hard to spot. Use manage-gcc.office.com, only for the Management Activity API."}
 
 ::: {.callout-note}
 ## GCC differs here even though it matches worldwide elsewhere
@@ -338,7 +348,7 @@ The rules, all from Microsoft's API reference and FAQ:[^c04-mgmt-api][^c04-mgmt-
 - Stopping a subscription loses whatever became available while it was stopped; restarting doesn't recover it.
 - Webhooks are optional and Microsoft is de-emphasizing them; polling the `/content` operation is the simpler design, and Microsoft reports that webhook notifications have lately been slower than polling.
 
-![The collector loop: start each subscription once, then list, fetch and deduplicate on every run, re-listing a trailing window because content arrives out of order.](../../images/diagrams/b12-security-operations/svg/ch04-audit-collector-loop.svg){#fig-ch04-audit-collector-loop fig-alt="Top to bottom, four cards joined by arrows. First, blue, once per content type: start subscription, waiting 15 minutes between start requests, with first content possibly taking up to 12 hours. Second, blue, every run: list available content in a window of 24 hours or less by availability time, following NextPageUri to the end. Third, blue: fetch each blob within 7 days of availability, with PublisherIdentifier on every call. Fourth, green: deduplicate on contentId and record Id and write to the workspace. A dashed violet arrow loops from the fourth card back to the listing step, labeled re-list a trailing window because events arrive out of order. A dashed red arrow from the fetch step leads to a red pill: outage over 7 days is a permanent gap."}
+![The collector loop: start each subscription once, then list, fetch and deduplicate on every run, re-listing a trailing window because content arrives out of order.](../../images/diagrams/b12-security-operations/art/ch04-audit-collector-loop.png){#fig-ch04-audit-collector-loop fig-alt="How to collect Microsoft 365 audit logs with the Management Activity API: ask, fetch, remove doubles and ask again. One, start once for each of five content types, waiting 15 minutes between them. Two, ask what is new, looking back a day at most, page by page. Three, fetch it within 7 days. Four, remove doubles by content ID and record ID, and save it in your store. Then ask again and look back a little, because events arrive out of order. At the start it can take 12 hours to see anything, so do not give up after one. If your collector is down, after 7 days the data is gone for good, so watch the collector too."}
 
 ::: {.callout-warning}
 ## Two timing rules that break first-time collectors
@@ -367,6 +377,8 @@ Turning on the unified audit log doesn't by itself meet M-26-14's baseline of si
 | Non-user entities (service principals, system events, application activity) | A fixed one year, not configurable; custom policies don't apply[^c04-audit-solutions] |
 
 Audit (Premium) comes with Microsoft 365 or Office 365 E5 and G5, the Microsoft Purview Suite, and the E5/G5 eDiscovery and Audit add-ons.[^c04-purview-sd] In GCC, Microsoft lists Audit (Standard), Audit (Premium), one-year log retention, the 10-year retention option and increased Management Activity API bandwidth as available.[^c04-purview-gcc]
+
+![Audit retention follows the license of the user who acted.](../../images/diagrams/b12-security-operations/art/ch04-license-decides.png){#fig-ch04-license-decides fig-alt="The license decides how long the audit record lasts, and it follows the person and not the agency. When someone with an E5-level license opens a file, Microsoft keeps the record one year by default for Exchange, SharePoint, OneDrive and Entra ID activity. When someone without one, or a guest, opens the same file in the same minute, Microsoft keeps it 180 days. So keep your own copy: send every record to your own store and keep them all for a year."}
 
 ::: {.callout-warning}
 ## Retention follows the user's license, not the tenant's

@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 The device states and which one each class of machine ends in. Three migration patterns for user PCs, the Arc path for servers, and where compute should run while its data stays put. How Kerberos service principal names and NTLM are resolved before any server leaves the domain, how device attributes and certificates replace OU placement and AD CS logon, and what device lifecycle looks like afterward. [Book 05](../b05-devices/index.md) carries the device and server detail, [Book 06](../b06-data-platform/index.md) the SQL Server estate, and [Book 07](../b07-pki/index.md) the certificates.
 :::
 
+![The chapter on one page.](../../images/diagrams/b01-transformation-arc/art/ch07-opening.png){#fig-ch07-opening fig-alt="Chapter overview. Compute Transformation: Each machine ends in one of two places. Part 1, Where it is now: In the domain. PCs (Group Policy); Servers (Group Policy). Part 2, How PCs move: Three ways. New PC, straight to the cloud; Wipe it and start again; Both for a while (A stop, not the end). Part 3, How servers move: In steps. Connect it to Azure Arc; Check it; Then leave the domain. Part 4, Where it ends: Two places. PC: Entra joined (Intune runs it); Server: Arc (Azure Policy checks it). Before it leaves the domain: Fix service names and old sign-in (SPN and NTLM); Give it a new certificate; Put its facts on the device. Hybrid is a bus stop. Do not live there."}
+
 > **Dependency chain:** Inventory → Plan → Identity → Policy → Network services → **Devices and servers** → Access plane → Retire AD DS → Prove steady state
 
 ## The compute claim

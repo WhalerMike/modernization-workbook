@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 How to interpret each of the three Arc-eligibility categories the audit assigns, how the audit output should drive triage and prioritization within each category, and the architectural distinction between SQL Server engine Entra authentication and server OS Entra sign-in: the Layer 1 versus Layer 2 separation that lets engine migration proceed on a host that is still domain-joined.
 :::
 
+![The chapter on one page.](../../images/diagrams/b06-data-platform/art/ch08-opening.png){#fig-ch08-opening fig-alt="Chapter overview. Reading the Audit: Three groups. Get all of them to the first one. Part 1, Group 1: Ready. Start moving logins. Part 2, Group 2: Almost. Connect it to Arc; Turn on Entra sign-in. Part 3, Group 3: Too old. Upgrade it; Or sign an exception (With an end date). Two doors, not one: Signing in to SQL Server (Do this now); Signing in to Windows on that server (A different job, for later). The server can stay in the domain while you do this."}
+
 ![The triage action for each category, and the path from Category 3 and 2 to Category 1.](../../images/diagrams/b06-data-platform/art/book-03-ch02-triage-by-category.png){fig-alt="Category 3 instances are upgraded, Category 2 instances are Arc-enabled and configured for Entra authentication, and both arrive at Category 1, Entra-auth-ready."}
 
 ## Interpreting Category 1: Entra-auth-ready
