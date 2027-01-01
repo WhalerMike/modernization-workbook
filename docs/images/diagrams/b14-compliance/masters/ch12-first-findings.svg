@@ -4,7 +4,8 @@
 <desc id="figure-desc">What the first test will likely find: common gaps in an older network and where to read about each one. The list of devices is not complete, and new ones wait for the next scan: Book 08. Names can be faked, because DNS answers are not signed: Book 08. Nobody reads the DNS logs, or they are not kept: Books 08 and 12. Old sign-ins leave no name, because NTLM still runs somewhere: Books 02 and 06. Passwords sit in databases and nobody changes them: Book 06. Certificates have no owner, because someone made them by hand: Book 07. Direct internet lines are not checked beyond the address and port: Book 09. This is what the workbook expects, not a real audit, and your own assessment will be different.</desc>
 <metadata id="figure-record">
   <fmw:id>b14-compliance/ch12-first-findings</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b14-compliance/12-the-series-as-a-map.md</fmw:used-in>

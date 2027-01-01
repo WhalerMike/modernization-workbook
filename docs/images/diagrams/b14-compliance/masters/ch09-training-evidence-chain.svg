@@ -4,7 +4,8 @@
 <desc id="figure-desc">How training becomes proof: three lists in, one count out. Who needs training, from HR and the sign-in system. Who finished, from the training system. Who practiced, from drills and exercises. They feed the training record: needed, done and late for each group, with counts only and no names in the summary. The security officer, or ISSO, checks it and chases the gaps. The assessor counts it again from the same files. A computer can count; it cannot say you passed. A person looks at the count and decides.</desc>
 <metadata id="figure-record">
   <fmw:id>b14-compliance/ch09-training-evidence-chain</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b14-compliance/09-training-and-awareness-controls.md</fmw:used-in>

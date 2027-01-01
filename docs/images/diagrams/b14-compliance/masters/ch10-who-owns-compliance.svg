@@ -4,7 +4,8 @@
 <desc id="figure-desc">Who owns compliance? Not the security office: each part has a name on it. They set the rules: the head of agency decides how much risk is too much; the CIO and CISO own the security program; the privacy official owns the privacy program. They own each system: the system owner has the plan, the fixes and the package; the security officer, or ISSO, does the daily work; shared services, the common control providers, run controls that others use. They check and prepare: the assessor tests it and fixes nothing; the recovery planner has the plan for a bad day; the supply chain lead asks whether we can trust the seller. The authorizing official is the only one who can accept the risk.</desc>
 <metadata id="figure-record">
   <fmw:id>b14-compliance/ch10-who-owns-compliance</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b14-compliance/10-who-owns-compliance.md</fmw:used-in>

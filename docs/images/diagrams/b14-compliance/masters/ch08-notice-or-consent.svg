@@ -4,7 +4,8 @@
 <desc id="figure-desc">Do you tell them, or ask them? You always tell, and sometimes you must also ask. Just tell: a law says to collect it, so show a notice first, say which law and why, and a yes is not needed. Tell and ask: it is their choice, so show a notice, get a clear yes, and let them change their mind. Web tracking: it depends; with no names, let them opt out, and with names over many visits they must opt in, and more approvals are needed. A box that is already checked is not a yes: leave it empty and let the person check it. Save the words you showed and the answers you got, because that is the proof.</desc>
 <metadata id="figure-record">
   <fmw:id>b14-compliance/ch08-notice-or-consent</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b14-compliance/08-privacy-pii-processing.md</fmw:used-in>

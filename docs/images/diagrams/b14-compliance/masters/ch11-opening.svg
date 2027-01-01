@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. The authorization package is what the authorizing official reads before saying yes. Part 1, four files, each pointing to another: the plan, what we said we do; the test plan, how we will check; the results, what we found; the to-do list, what is still open. Part 2, put it together by machine, not by hand: one open format, OSCAL; a short summary; and check that they agree. Part 3, one person decides and nobody else can: yes, with an end date; or yes, while it stays fresh, which is ongoing authorization; or no. Then keep it fresh: every month run the checks again; every three months read your providers&#x27; reports; every year an independent test. Every failed item is one of these: open, someone is fixing it; accepted for now, with an end date; or open again, because the end date passed. FedRAMP does not authorize your system; you do. You send FedRAMP a notice after you decide to use a service.</desc>
 <metadata id="figure-record">
   <fmw:id>b14-compliance/ch11-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b14-compliance/11-the-authorization-package.md</fmw:used-in>

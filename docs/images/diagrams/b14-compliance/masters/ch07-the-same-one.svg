@@ -4,7 +4,8 @@
 <desc id="figure-desc">Is this the same one we checked? You scanned one copy; is that the copy that is running? Build it on a build service, not a laptop. Sign it: the service signs what it made. Check it: look at the signature before you install. Run it: it is the one you scanned. The SLSA build levels: level 1, there is a record of how it was built; level 2, the record is signed by a hosted build service; level 3, nobody can reach in, because each build runs alone. If the signature does not match, do not install it, and find out why first.</desc>
 <metadata id="figure-record">
   <fmw:id>b14-compliance/ch07-the-same-one</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b14-compliance/07-supply-chain-risk-management.md</fmw:used-in>

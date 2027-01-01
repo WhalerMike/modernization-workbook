@@ -428,7 +428,7 @@ Every source below was opened on October 21, 2026.
 | PIV (IA-2, IA-5(2)) | PIV | Federal PKI | PIV card system | Nothing |
 | Device certificates (IA-5(2)) | Device and user auth (Intune) | Cloud PKI | Intune | Nothing |
 
-![This book's certificates and the engine that renews each.](../../images/diagrams/b14-compliance/svg/certs-clm.svg){fig-alt="Server, appliance and public TLS (SC-8, SC-12, SC-17) go to CyberArk Certificate Manager (renews and installs); CA certificates and CRLs (SC-17) go to the key ceremony and CRL schedule (renews; the platform only watches); PIV (IA-2, IA-5(2)) go to PIV card system (renews piv credentials); Device certificates (IA-5(2)) go to Intune (renews device certificates)."}
+![This book's certificates and the engine that renews each.](../../images/diagrams/b14-compliance/art/certs-clm.png){fig-alt="Which engine renews which certificate? One engine for each kind. Servers, appliances and public websites: CyberArk Certificate Manager renews and installs them. The authority's own certificates and revocation lists: a planned key ceremony and a schedule, and the platform only watches. PIV cards: the PIV card system, and the platform does nothing here. Laptops and phones: Intune renews them by itself."}
 
 For SC-13, no CMVP certificate names the CLM platform itself; the evidence is FIPS-mode Windows plus the HSM's own validation, and the ACME servers can't run in FIPS mode ([Book 07, Appendix C](../b07-pki/appendix-c-anatomy-of-the-clm-platform.md)).[^clm-acme]
 

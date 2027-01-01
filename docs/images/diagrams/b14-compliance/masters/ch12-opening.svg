@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Where to find each part, what comes first, and what is left at the end. First, names and identities: names and addresses, Book 08; people and sign-in, Books 02, 03 and 04; certificates, Book 07. Then build on them: network and cloud, Books 09 and 10; data, Book 06; security operations, Book 12. Last, prove it: governance, Book 13, and compliance, Book 14, this book. All along the way: train people, Book 16, and run it every day, Book 15. What is left at the end: not yet tested by an outsider, the provider&#x27;s part, records that stopped, and parts not built yet. You cannot protect what you cannot name, and that is why names come first.</desc>
 <metadata id="figure-record">
   <fmw:id>b14-compliance/ch12-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b14-compliance/12-the-series-as-a-map.md</fmw:used-in>

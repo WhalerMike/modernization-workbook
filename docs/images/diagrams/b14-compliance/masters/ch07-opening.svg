@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Most of your system was made by someone else, so know what is in it. Part 1, know the parts, see it, then fix it: list all software and hardware, required by OMB M-26-05, and get a parts list, an SBOM, for each release. Part 2, know the seller before you buy: check the seller, SR-6; put it in the contract, tell us if you are hacked, SR-8; and check whether the cloud service is FedRAMP certified. Part 3, find the flaws every day: is it on CISA&#x27;s list, the KEV catalog; does it matter here, a person decides; fix it by the deadline in BOD 26-04. Part 4, keep the proof, signed so it cannot change: prove it is the same copy with build provenance, and save it with the package. Software checks do not cover the agency strategy, PM-30; fake hardware, SR-11; or throwing things away safely, SR-12. You own the flaws in everything you install, from the day you install it.</desc>
 <metadata id="figure-record">
   <fmw:id>b14-compliance/ch07-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b14-compliance/07-supply-chain-risk-management.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">A contractor can write it; who can sign it? Some jobs belong only to the government. Government only, as NIST SP 800-37 says: the authorizing official, the CIO and CISO, the privacy official, and the top risk officials, meaning the senior accountable official for risk management and the risk executive. A contractor can help, with a government person over it: the security officer, the assessor, the recovery planner and the supply chain lead. System owner: we say government, too; NIST does not say, and this is the workbook&#x27;s recommendation.</desc>
 <metadata id="figure-record">
   <fmw:id>b14-compliance/ch10-who-can-sign</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b14-compliance/10-who-owns-compliance.md</fmw:used-in>

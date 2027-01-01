@@ -4,7 +4,8 @@
 <desc id="figure-desc">Bringing Active Directory back, for when the whole forest is gone; practice it before you need it. One: cut it off, and turn off every writable domain controller. Two: pause the cloud sync, or it may delete good accounts. Three: restore one domain controller in each domain on a closed network. Four: check it, is the data good? Five: add the others and build them new. Six: turn the sync back on, and look at the changes first. If it was an attack, change every administrator password, and reset the krbtgt account, before you add a second one. Follow the full runbook in this appendix.</desc>
 <metadata id="figure-record">
   <fmw:id>b14-compliance/apH-bring-it-back</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b14-compliance/appendix-h-ad-forest-recovery.md</fmw:used-in>

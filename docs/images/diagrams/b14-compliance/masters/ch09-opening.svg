@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. A machine can prove a setting; only a record can prove a lesson. Part 1, who, four groups: everyone, people with special access, people who build software, and people who respond. Part 2, when, and not just once a year: before they get access, when they change jobs, and at least once a year for basic awareness. Part 3, what, the same for everyone first: spot a fake message, AT-2(3); spot trouble on the inside, AT-2(2); and report a breach right away. Part 4, the proof, made from real lists: who should be trained, who finished, and who is late. It includes employees, contractors and senior leaders. We did the training is a promise; a list of names and dates is proof.</desc>
 <metadata id="figure-record">
   <fmw:id>b14-compliance/ch09-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b14-compliance/09-training-and-awareness-controls.md</fmw:used-in>

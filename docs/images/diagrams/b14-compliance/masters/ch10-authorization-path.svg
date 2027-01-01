@@ -4,7 +4,8 @@
 <desc id="figure-desc">One owner for each step: five steps to an authorization, and each one has a name. One: the system owner describes the system and plans it, and the authorizing official approves the plan. Two: the authorizing official chooses the assessor, not the system owner. Three: the assessor tests it and writes the report, and the privacy official checks the privacy part. Four: the system owner fixes things and builds the package, with a list of what is still open. Five: the authorizing official decides, and nobody else can do this one.</desc>
 <metadata id="figure-record">
   <fmw:id>b14-compliance/ch10-authorization-path</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b14-compliance/10-who-owns-compliance.md</fmw:used-in>

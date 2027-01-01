@@ -4,7 +4,8 @@
 <desc id="figure-desc">The old volumes, and where they went: look on the left and read the book on the right. Foundation and network: Books 02, 03, 04, 07, 08, 09 and 10. Data: Book 06. Security operations: Book 12, and Book 04 for administrator access. Rules and proof: Book 14, this book. Training: Book 16. Build it with code: Books 04, 10, 12 and 15. Automation: Book 15, and Book 04 for access. DNS, DHCP and addresses: Book 08. Daily operations: Books 15, 10 and 04. Governance platform: Book 13. If an old volume and a book disagree, trust the book: it was checked later and it shows its sources.</desc>
 <metadata id="figure-record">
   <fmw:id>b14-compliance/ch12-series-map</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b14-compliance/12-the-series-as-a-map.md</fmw:used-in>
