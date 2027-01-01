@@ -4,7 +4,8 @@
 <desc id="figure-desc">Eight numbered steps in two rows. Pre-flight records what the account can read. Read-only exports write the inventory. An assessment manifest records coverage, gaps and file hashes. A versioned commit stores the snapshot. Validation checks schema and hashes, with a dashed branch to a drift report against the prior snapshot. A gap analysis ranks what read-only access couldn&#x27;t see. A delegation request asks for read-only, time-bound access for one named account. When approved, a targeted elevated assessment fills only those gaps in Chapter 08.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch07-discovery-pipeline</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/07-read-only-discovery.md</fmw:used-in>

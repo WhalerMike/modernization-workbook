@@ -4,7 +4,8 @@
 <desc id="figure-desc">Server certificates now on autoenrollment (web, SQL, NPS, VPN), RADIUS and NPS server certificates (DM_030), AD FS and Web Application Proxy service TLS go to CyberArk Certificate Manager (renews and installs); Domain controller and LDAPS certificates go to AD CS autoenrollment (renews; the platform only watches); Intune device certificates (SCEP or PKCS) go to Intune (renews device certificates); AD FS token-signing and decrypting go to Platform-managed, or not X.509 (no clm lifecycle); Service principal certificates go to the app&#x27;s owner or Key Vault (outside book 07&#x27;s classes).</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/certs-clm</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/04-the-hidden-migration-surface.md</fmw:used-in>

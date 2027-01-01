@@ -4,7 +4,8 @@
 <desc id="figure-desc">Four panels from left to right, then two below. A gray card, Assessment host, Invoke-FMPADAssessment, runs as a gMSA with delegated read rights. It leads to a gray card, Eight collectors, Forest to trusts, listing topology and OUs, GPOs and DNS, AD CS, computers, users and groups, and trusts. That leads to a purple card, Output tree, JSON, CSV, XML, with AssessmentManifest.json holding a SHA-256 hash per file. An arrow, the commit, leads to a purple card, Gitea repository, Evidence repository, one branch and one commit per run. From the repository, a red arrow leads to a red card, Issues, Critical findings, such as unconstrained delegation and ESC template patterns, and a blue arrow leads to a blue card, Webhook, Planning documents, for device, GPO, PKI, DNS and identity plans.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch08-assessment-pipeline</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/08-assessing-the-forest.md</fmw:used-in>

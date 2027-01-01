@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three groups of inputs on the left. Identity artifacts are the phase readiness bundles, the pre- and post-migration SPN inventories and the provenance chain. Drift and boundary artifacts are the drift findings with remediation evidence and the GCC compensating-controls catalog. The Azure SSOT bridge contributes Purview Data Map collections, Fabric domain assignments and adaptive scopes, all keyed to the organizational registry. All three flow into the evidence bundle in the center. The bundle flows to the authorizing official, for ongoing authorization; to the security control assessor, for assessment; and to the next engagement, which starts from it instead of rediscovering the estate.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch11-evidence-bundle</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/11-reference-deployment.md</fmw:used-in>

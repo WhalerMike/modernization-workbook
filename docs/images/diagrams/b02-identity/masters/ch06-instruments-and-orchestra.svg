@@ -4,7 +4,8 @@
 <desc id="figure-desc">Four cards along the bottom. Three blue Consume cards: identity and sync (Entra Connect and Cloud Sync, Entra ID Governance, Entra ID Protection, Microsoft Graph); security posture (Defender for Identity, Secure Score, Zero Trust Assessment, CISA ScubaGear); and endpoints, servers and logs (Intune and Group Policy analytics, Azure Arc, Purview Audit and Sentinel). One orange Build card, program discovery, covers the OU tree and delegation, full GPO inventory, DNS, PKI health and trusts. All four send exported reports up to a purple governance pipeline card: file-based import adapters, cross-domain correlation, drift against desired state and remediation tracking. The pipeline feeds a green outcomes card: authorization evidence, drift reports, remediation status and owner accountability.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch06-instruments-and-orchestra</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/06-who-owns-the-migration.md</fmw:used-in>

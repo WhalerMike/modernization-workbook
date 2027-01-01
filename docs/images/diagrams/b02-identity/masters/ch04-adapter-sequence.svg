@@ -4,7 +4,8 @@
 <desc id="figure-desc">A left-to-right flow in three columns. The first column, in red, holds the three critical adapters: PKI and certificate services (DM_020, target issuers issuing before the first expiry wave), RADIUS, 802.1X and VPN (DM_030, parallel run then cut over clients), and LDAP proxy (DM_040, 30-day discovery then cut over in waves). An arrow labeled machine certificates runs from PKI to RADIUS. The second column, in orange, holds IPAM, DNS, DHCP and devices (high, DM_010 and DM_060) and time and file services (medium, DM_070 and DM_080). Both feed the third column, in green: retire the sync engine (DM_050), done last after every other adapter is validated, after which AD can be decommissioned.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch04-adapter-sequence</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/04-the-hidden-migration-surface.md</fmw:used-in>

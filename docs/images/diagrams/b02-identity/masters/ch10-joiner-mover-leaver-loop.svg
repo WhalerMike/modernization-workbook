@@ -4,7 +4,8 @@
 <desc id="figure-desc">Five boxes left to right. An orange box, HR record (hire date, leave date, job, organization), feeds a blue box, inbound provisioning, which creates and updates the account. That feeds a purple box, Lifecycle Workflows, listing joiner: TAP, enable; mover: re-scope access; leaver: disable, revoke, delete. That feeds a blue box, access packages: request, approve, expire. That feeds a purple box, access reviews: attest or remove. A dashed purple arrow labeled deny removes runs from access reviews back to access packages.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch10-joiner-mover-leaver-loop</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/10-migrating-and-governing.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three boxes left to right. A gray box, the client/server era, sessions: authenticate once, a ticket carries trust for hours, policy refreshed from a reachable domain controller, Windows-authenticated SQL Server and thick clients. An arrow labelled bridged by leads to a purple box, the governance substrate: a single source of truth for identity state, identity as the root namespace, deterministic addressing. An arrow labelled enables leads to a blue box, Zero Trust, continuous verification: every request evaluated, short-lived tokens with event-driven revocation, device, location and risk as inputs. A dashed red arrow labelled forced through leads from the session box to a red box, the boundary inspection point, titled sessions break here: latency, interruption and re-evaluation the session never expected.</desc>
 <metadata id="figure-record">
   <fmw:id>b02-identity/ch02-session-vs-telemetry</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b02-identity/02-the-structural-problem.md</fmw:used-in>
