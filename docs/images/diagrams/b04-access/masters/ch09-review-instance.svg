@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="670" viewBox="0 0 1536 670" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Inside one access review</title>
+<desc id="figure-desc">Left to right. A gray box, instance starts, takes a snapshot of who holds the access. It feeds a purple box, reviewers decide, listing owner, manager, sponsor or self, with justification and recommendations. An orange box, fallback reviewer, receives items where there is no manager or owner, and feeds back into the reviewers box. The reviewers box feeds an orange box, no-response default, listing no change, remove, approve, or take recommendations. That feeds a green box, auto-apply, which removes denied access at the end of the instance. A dashed arrow from auto-apply leads to a gray box, evidence: results CSV, review history, audit records.</desc>
+<metadata id="figure-record">
+  <fmw:id>b04-access/ch09-review-instance</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b04-access/09-access-governance.md</fmw:used-in>
+  <fmw:source>docs/books/b04-access/09-access-governance.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b04-access/svg/ch09-review-instance.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="cl-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#647ba2"/><stop offset="1" stop-color="#4c648c"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="670" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Inside One Access Review</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">No answer still ends in a decision.</text>
+</g>
+<g id="instance-starts-36" data-name="instance-starts-36">
+<rect x="35" y="152" width="302" height="219" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="151.5" width="300" height="217.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="150" width="300" height="216" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-calendar-ltr-48-filled-1" data-fmw-icon="fluent/calendar_ltr_48_filled.svg" data-fmw-icon-sha256="bd50b4aacec7025e03addee40cfbae64062cc109a9719b76b61f80c25eaf55e0" transform="translate(50.32 166.32) scale(1.52830)" fill="url(#ci-slate)"><path d="M6 12.25C6 8.8 8.8 6 12.25 6h23.5C39.2 6 42 8.8 42 12.25V14H6zm0 4.25v19.25C6 39.2 8.8 42 12.25 42h23.5C39.2 42 42 39.2 42 35.75V16.5zm12 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m6 2.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M15.5 34a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0"/></g>
+<text x="136" y="211.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#33475f">Instance starts</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="58" y="263.5" font-weight="400" fill="#1f2a44">Snapshot of who holds</tspan><tspan x="58" y="291.45" font-weight="400" fill="#1f2a44">the access</tspan></text>
+</g>
+<g id="fallback-reviewer-36" data-name="fallback-reviewer-36">
+<rect x="35" y="422" width="302" height="219" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="421.5" width="300" height="217.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="420" width="300" height="216" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-person-add-48-filled-1" data-fmw-icon="fluent/person_add_48_filled.svg" data-fmw-icon-sha256="2427998c857fa7c390fc29ee550139b84f4eee5772ff5842e1683558a5c36909" transform="translate(50.32 436.32) scale(1.52830)" fill="url(#ci-orange)"><path d="M22 4a10 10 0 1 0 0 20 10 10 0 0 0 0-20M10.25 28A4.25 4.25 0 0 0 6 32.25V33c0 3.76 1.94 6.57 4.92 8.38C13.85 43.16 17.79 44 22 44q1.76 0 3.43-.2A12.95 12.95 0 0 1 24.04 28zM46 35a11 11 0 1 1-22 0 11 11 0 0 1 22 0m-10-7a1 1 0 1 0-2 0v6h-6a1 1 0 1 0 0 2h6v6a1 1 0 1 0 2 0v-6h6a1 1 0 1 0 0-2h-6z"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2"><tspan x="136" y="467.48" font-weight="700" fill="#a04a00">Fallback</tspan><tspan x="136" y="495.8" font-weight="700" fill="#a04a00">reviewer</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="58" y="533.5" font-weight="400" fill="#1f2a44">When there is no</tspan><tspan x="58" y="561.45" font-weight="400" fill="#1f2a44">manager or owner</tspan></text>
+</g>
+<g id="reviewers-decide" data-name="reviewers-decide">
+<rect x="419" y="152" width="322" height="489" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="420" y="151.5" width="320" height="487.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="420" y="150" width="320" height="486" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M420 216V160a10 10 0 0 1 10-10H730a10 10 0 0 1 10 10V216Z" fill="url(#hP)"/>
+<text x="580" y="192.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#fff" text-anchor="middle">Reviewers decide</text>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(525 234) scale(2.29)"><circle cx="10.5" cy="16" r="5.6" fill="#7436ee"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#7436ee"/><circle cx="37.5" cy="16" r="5.6" fill="#7436ee"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#7436ee"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-purple)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-purple)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<circle cx="447.62" cy="370.07" r="3.83" fill="#6a35e0"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="463.38" y="377.5" font-weight="400" fill="#1f2a44">Owner, manager,</tspan><tspan x="463.38" y="406.75" font-weight="400" fill="#1f2a44">sponsor or self</tspan></text>
+<circle cx="447.62" cy="438.93" r="3.83" fill="#6a35e0"/>
+<text x="463.38" y="446.35" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Justification required</text>
+<circle cx="447.62" cy="478.53" r="3.83" fill="#6a35e0"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="463.38" y="485.95" font-weight="400" fill="#1f2a44">Recommendations</tspan><tspan x="463.38" y="515.2" font-weight="400" fill="#1f2a44">shown</tspan></text>
+</g>
+<g id="no-response" data-name="no-response">
+<rect x="809" y="152" width="252" height="489" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="810" y="151.5" width="250" height="487.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="810" y="150" width="250" height="486" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M810 216V160a10 10 0 0 1 10-10H1050a10 10 0 0 1 10 10V216Z" fill="url(#hO)"/>
+<text x="935" y="192.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#fff" text-anchor="middle">No response</text>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(881.76 225.76) scale(2.21850)" fill="url(#ci-orange)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="935" y="353.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="600" fill="#a04a00" text-anchor="middle">The default you set</text>
+<circle cx="837.38" cy="382.92" r="3.66" fill="#d96a10"/>
+<text x="852.42" y="390.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">No change</text>
+<circle cx="837.38" cy="420.76" r="3.66" fill="#d96a10"/>
+<text x="852.42" y="427.86" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Remove</text>
+<circle cx="837.38" cy="458.61" r="3.66" fill="#d96a10"/>
+<text x="852.42" y="465.7" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Approve</text>
+<circle cx="837.38" cy="496.45" r="3.66" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="852.42" y="503.54" font-weight="400" fill="#1f2a44">Take</tspan><tspan x="852.42" y="531.49" font-weight="400" fill="#1f2a44">recommendations</tspan></text>
+</g>
+<g id="auto-apply" data-name="auto-apply">
+<rect x="1109" y="236" width="182" height="333" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1110" y="235.5" width="180" height="331.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1110" y="234" width="180" height="330" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1110 300V244a10 10 0 0 1 10-10H1280a10 10 0 0 1 10 10V300Z" fill="url(#hG)"/>
+<text x="1200" y="275.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#fff" text-anchor="middle">Auto-apply</text>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(1156.22 311.22) scale(1.82410)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" text-anchor="middle"><tspan x="1200" y="422.5" font-weight="400" fill="#1f2a44">Denied access</tspan><tspan x="1200" y="450.38" font-weight="400" fill="#1f2a44">removed at</tspan><tspan x="1200" y="478.26" font-weight="400" fill="#1f2a44">close</tspan></text>
+</g>
+<g id="evidence" data-name="evidence">
+<rect x="1335" y="236" width="172" height="333" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1336" y="235.5" width="170" height="331.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1336" y="234" width="170" height="330" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M1336 300V244a10 10 0 0 1 10-10H1496a10 10 0 0 1 10 10V300Z" fill="url(#hSl)"/>
+<text x="1421" y="275.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#fff" text-anchor="middle">Evidence</text>
+<g id="icon-doc-1" data-fmw-original="fmw:color:doc" transform="translate(1386 318) scale(1.46)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-slate)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-slate)"/><path d="M15.5 21H32.5M15.5 28.5H32.5M15.5 36H26" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="1362.75" cy="411.73" r="3.23" fill="#5b6f8c"/>
+<text x="1376.05" y="418" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="400" fill="#1f2a44">Results CSV</text>
+<circle cx="1362.75" cy="445.17" r="3.23" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95"><tspan x="1376.05" y="451.44" font-weight="400" fill="#1f2a44">Review</tspan><tspan x="1376.05" y="476.14" font-weight="400" fill="#1f2a44">history</tspan></text>
+<circle cx="1362.75" cy="503.31" r="3.23" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95"><tspan x="1376.05" y="509.58" font-weight="400" fill="#1f2a44">Audit</tspan><tspan x="1376.05" y="534.28" font-weight="400" fill="#1f2a44">records</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M340 258L400.4 258" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M398.0 246L416 258L398.0 270Z" fill="#5b6f8c"/>
+<path d="M340 528L400.4 528" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M398.0 516L416 528L398.0 540Z" fill="#d96a10"/>
+<path d="M744 393L790.4 393" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M788.0 381L806 393L788.0 405Z" fill="#5b6f8c"/>
+<path d="M1064 393L1090.4 393" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1088.0 381L1106 393L1088.0 405Z" fill="#0a7a4b"/>
+<path d="M1293 393L1317.7 393" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round" stroke-dasharray="8 6"/>
+<path d="M1315.5 382L1332 393L1315.5 404Z" fill="#5b6f8c"/>
+</g>
+</svg>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="550" viewBox="0 0 1536 550" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">From permanent access to just enough</title>
+<desc id="figure-desc">Four boxes left to right joined by arrows. Red, traditional: permanent access; privileged and unprivileged access granted permanently and reviewed periodically. Orange, initial: access that expires, including privileged requests, with automated review. Blue, advanced: need-based and session-based access tailored to actions and resources, privileged requests included. Green, optimal: just-in-time, just-enough access, automated and tailored to individual actions and resources.</desc>
+<metadata id="figure-record">
+  <fmw:id>b04-access/ch02-privilege-maturity</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b04-access/02-why-standing-privilege-fails.md</fmw:used-in>
+  <fmw:source>docs/books/b04-access/02-why-standing-privilege-fails.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b04-access/svg/ch02-privilege-maturity.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="550" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">From Permanent Access to Just Enough</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">CISA&#x27;s four stages of Access Management.</text>
+</g>
+<g id="traditional" data-name="traditional">
+<rect x="35" y="136" width="338" height="383" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="336" height="381.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="336" height="380" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H362a10 10 0 0 1 10 10V200Z" fill="url(#hR)"/>
+<text x="204" y="177.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">Traditional</text>
+<g id="icon-fluent-lock-open-48-filled-1" data-fmw-icon="fluent/lock_open_48_filled.svg" data-fmw-icon-sha256="b95bb54234c7f7a49e1a06ee425e46ab01a011fa8980471c2fedcb6169fbbddb" transform="translate(144.84 208.84) scale(2.46500)" fill="url(#ci-red)"><path d="M37 4a9 9 0 0 1 9 9v1.75a1.25 1.25 0 1 1-2.5 0V13a6.5 6.5 0 1 0-13 0v5h2.25C36.2 18 39 20.8 39 24.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5C9 20.8 11.8 18 15.25 18H28v-5a9 9 0 0 1 9-9M24 28.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
+<text x="204" y="348.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="600" fill="#b01616" text-anchor="middle">Permanent access</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="204" y="385.3" font-weight="400" fill="#1f2a44">Privileged and unprivileged</tspan><tspan x="204" y="415.9" font-weight="400" fill="#1f2a44">access granted</tspan><tspan x="204" y="446.5" font-weight="400" fill="#1f2a44">permanently, reviewed</tspan><tspan x="204" y="477.1" font-weight="400" fill="#1f2a44">periodically</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M376 324L392.4 324" stroke="#5b6f8c" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M390.0 312L408 324L390.0 336Z" fill="#5b6f8c"/>
+<path d="M752 324L768.4 324" stroke="#5b6f8c" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M766.0 312L784 324L766.0 336Z" fill="#5b6f8c"/>
+<path d="M1128 324L1144.4 324" stroke="#5b6f8c" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1142.0 312L1160 324L1142.0 336Z" fill="#5b6f8c"/>
+</g>
+<g id="initial" data-name="initial">
+<rect x="411" y="136" width="338" height="383" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="412" y="135.5" width="336" height="381.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="412" y="134" width="336" height="380" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M412 200V144a10 10 0 0 1 10-10H738a10 10 0 0 1 10 10V200Z" fill="url(#hO)"/>
+<text x="580" y="177.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">Initial</text>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(520.84 208.84) scale(2.46500)" fill="url(#ci-orange)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="580" y="348.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="600" fill="#a04a00" text-anchor="middle">Access that expires</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="580" y="385.3" font-weight="400" fill="#1f2a44">Including privileged</tspan><tspan x="580" y="415.9" font-weight="400" fill="#1f2a44">requests; reviews</tspan><tspan x="580" y="446.5" font-weight="400" fill="#1f2a44">automated</tspan></text>
+</g>
+<g id="advanced" data-name="advanced">
+<rect x="787" y="136" width="338" height="383" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="788" y="135.5" width="336" height="381.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="788" y="134" width="336" height="380" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M788 200V144a10 10 0 0 1 10-10H1114a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="956" y="177.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">Advanced</text>
+<g id="icon-fluent-target-arrow-24-filled-1" data-fmw-icon="fluent/target_arrow_24_filled.svg" data-fmw-icon-sha256="8204d85b00133beb736fd53a9fafcb4ea8ba0a87bc5e4949d774d8046079c13a" transform="translate(896.84 208.84) scale(4.93000)" fill="url(#ci-blue)"><path d="M21.78 6.78a.75.75 0 0 0-.53-1.28H18.5V2.75a.75.75 0 0 0-1.28-.53l-2.5 2.5a.8.8 0 0 0-.22.53v2.84l-1.98 1.98a2 2 0 1 0 1.41 1.41l1.98-1.98h2.84q.31 0 .53-.22zM12 2q1.81 0 3.42.6l-1.4 1.41-.18.2A8.02 8.02 0 0 0 4 12a8 8 0 1 0 15.79-1.84l.2-.17 1.4-1.41q.6 1.6.61 3.42A10 10 0 1 1 12 2m0 4q.78 0 1.5.19v1.48l-.41.42-.05.05a4 4 0 1 0 2.82 2.82l.05-.05.42-.41h1.48A6.01 6.01 0 1 1 12 6"/></g>
+<text x="956" y="348.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="600" fill="#0b3fb8" text-anchor="middle">Need-based, per session</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="956" y="385.3" font-weight="400" fill="#1f2a44">Tailored to actions and</tspan><tspan x="956" y="415.9" font-weight="400" fill="#1f2a44">resources, privileged</tspan><tspan x="956" y="446.5" font-weight="400" fill="#1f2a44">requests included</tspan></text>
+</g>
+<g id="optimal" data-name="optimal">
+<rect x="1163" y="136" width="338" height="383" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1164" y="135.5" width="336" height="381.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1164" y="134" width="336" height="380" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1164 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hG)"/>
+<text x="1332" y="177.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">Optimal</text>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(1282 218) scale(2.08)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-green)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1332" y="348.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="600" fill="#076540" text-anchor="middle">Just in time, just enough</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="1332" y="385.3" font-weight="400" fill="#1f2a44">Automated, tailored to</tspan><tspan x="1332" y="415.9" font-weight="400" fill="#1f2a44">individual actions and</tspan><tspan x="1332" y="446.5" font-weight="400" fill="#1f2a44">resources</tspan></text>
+</g>
+</svg>

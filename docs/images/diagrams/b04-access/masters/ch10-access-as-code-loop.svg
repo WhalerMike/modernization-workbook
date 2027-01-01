@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="940" viewBox="0 0 1536 940" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Access as code</title>
+<desc id="figure-desc">Left to right. A gray box, repository, holds Conditional Access, PIM settings, groups, access packages and reviews as files. It feeds an orange box, pull request, with author and a different reviewer and automated checks such as the emergency-access exclusion. That feeds a blue box, pipeline, which applies through Microsoft Graph with a federated workload identity, report-only first. That feeds a blue box, Entra ID tenant. A purple box, drift monitor, compares the tenant with the baseline every six hours. A dashed red arrow labeled drift goes from the monitor back to the repository as an issue. A gray box, evidence store, receives commits, pipeline runs, audit records and drift results.</desc>
+<metadata id="figure-record">
+  <fmw:id>b04-access/ch10-access-as-code-loop</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b04-access/10-access-as-code-and-evidence.md</fmw:used-in>
+  <fmw:source>docs/books/b04-access/10-access-as-code-and-evidence.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b04-access/svg/ch10-access-as-code-loop.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="cl-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#647ba2"/><stop offset="1" stop-color="#4c648c"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="940" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Access as Code</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Every change starts in the repository, and drift comes back to it.</text>
+</g>
+<g id="repository" data-name="repository">
+<rect x="35" y="136" width="332" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="330" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="330" height="370" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H356a10 10 0 0 1 10 10V200Z" fill="url(#hSl)"/>
+<text x="201" y="176.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#fff" text-anchor="middle">Repository</text>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(151 218) scale(2.08)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-slate)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-slate)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" text-anchor="middle"><tspan x="201" y="350" font-weight="400" fill="#1f2a44">Policies, PIM settings,</tspan><tspan x="201" y="379.92" font-weight="400" fill="#1f2a44">groups, packages and</tspan><tspan x="201" y="409.84" font-weight="400" fill="#1f2a44">reviews as files</tspan></text>
+</g>
+<g id="pull-request" data-name="pull-request">
+<rect x="413" y="136" width="332" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="414" y="135.5" width="330" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="414" y="134" width="330" height="370" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M414 200V144a10 10 0 0 1 10-10H734a10 10 0 0 1 10 10V200Z" fill="url(#hO)"/>
+<text x="579" y="176.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#fff" text-anchor="middle">Pull request</text>
+<g id="icon-people2-1" data-fmw-original="fmw:color:people2" transform="translate(536 218) scale(1.79)"><circle cx="35.5" cy="17" r="6" fill="#ea6f0c"/><path d="M25.5 38.8V36.37C25.5 28.59 30.3 26 35.5 26S45.5 28.59 45.5 36.37V38.8Q45.5 41 43.3 41H27.7Q25.5 41 25.5 38.8Z" fill="#ea6f0c"/><circle cx="18" cy="13.5" r="8.4" fill="url(#ci-orange)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M3.5 40.8V37.44C3.5 28.11 10.46 25 18 25S32.5 28.11 32.5 37.44V40.8Q32.5 43 30.3 43H5.7Q3.5 43 3.5 40.8Z" fill="url(#ci-orange)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<circle cx="441.38" cy="329.4" r="3.66" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="456.43" y="336.5" font-weight="400" fill="#1f2a44">Author and a different</tspan><tspan x="456.43" y="364.45" font-weight="400" fill="#1f2a44">reviewer</tspan></text>
+<circle cx="441.38" cy="395.19" r="3.66" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="456.43" y="402.29" font-weight="400" fill="#1f2a44">Emergency-access</tspan><tspan x="456.43" y="430.24" font-weight="400" fill="#1f2a44">exclusion check</tspan></text>
+<circle cx="441.38" cy="460.98" r="3.66" fill="#d96a10"/>
+<text x="456.43" y="468.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Plan attached</text>
+</g>
+<g id="pipeline" data-name="pipeline">
+<rect x="791" y="136" width="332" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="792" y="135.5" width="330" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="792" y="134" width="330" height="370" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M792 200V144a10 10 0 0 1 10-10H1112a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="957" y="176.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#fff" text-anchor="middle">Pipeline</text>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(911 218) scale(1.92)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-blue)" fill-rule="evenodd"/></g>
+<circle cx="819.5" cy="335.74" r="3.74" fill="#1158dc"/>
+<text x="834.9" y="343" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Microsoft Graph</text>
+<circle cx="819.5" cy="374.46" r="3.74" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="834.9" y="381.72" font-weight="400" fill="#1f2a44">Federated workload</tspan><tspan x="834.9" y="410.32" font-weight="400" fill="#1f2a44">identity</tspan></text>
+<circle cx="819.5" cy="441.78" r="3.74" fill="#1158dc"/>
+<text x="834.9" y="449.04" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Report-only first</text>
+</g>
+<g id="entra-id-tenant" data-name="entra-id-tenant">
+<rect x="1169" y="136" width="332" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1170" y="135.5" width="330" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1170" y="134" width="330" height="370" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M1170 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="1335" y="176.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#fff" text-anchor="middle">Entra ID tenant</text>
+<g id="icon-entra-id-1" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(1250 218) scale(9.44444)">
+<path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
+  <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
+  <polygon points="4.636 10.199 4.688 10.231 9 12.927 9.001 12.927 9.001 12.927 9.001 5.276 9 5.275 4.636 10.199" fill="#cbf8ff"/>
+  <path d="m17.324,12.078c.751-.469.902-1.457.323-2.111l-4.921-5.551c-.397-.185-.842-.291-1.313-.291-.925,0-1.752.399-2.302,1.026l-.109.123h0s4.364,4.924,4.364,4.924h0s0,0,0,0l-4.365,2.728v4.073c.287,0,.573-.078.823-.234l7.5-4.688Z" fill="#074793"/>
+  <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
+  <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
+</g>
+</g>
+<g id="drift-monitor-1170" data-name="drift-monitor-1170">
+<rect x="1169" y="642" width="332" height="203" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1170" y="641.5" width="330" height="201.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1170" y="640" width="330" height="200" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-radar-20-filled-1" data-fmw-icon="fluent/radar_20_filled.svg" data-fmw-icon-sha256="d4e02bf5a2057e74bacaa2faafafad8e7d4d7ffe6e5ca38add8e88f6e50d34a9" transform="translate(1184.32 656.32) scale(3.66792)" fill="url(#ci-purple)"><path d="m14.28 3.24-1.09 1.1a6.5 6.5 0 1 0 1.4 10.26.75.75 0 0 1 1.07 1.06 8 8 0 1 1-1.38-12.42m-3.3 3.3 1.17-1.17a5.1 5.1 0 1 0 1.46 8.24.75.75 0 1 0-1.06-1.06 3.6 3.6 0 1 1-1.56-6.01m4.8-2.32c.3.3.3.77 0 1.06l-4.33 4.33a1.5 1.5 0 1 1-1.06-1.06l4.33-4.33c.3-.3.77-.3 1.06 0m1.47 9.03a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0M16.5 7.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5m1.5 3.75a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0m-.75-1.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5M15 11.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0m-.75-1.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5"/></g>
+<text x="1270" y="702.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#5a1fcf">Drift monitor</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="1192" y="753.5" font-weight="400" fill="#1f2a44">Tenant compared with the</tspan><tspan x="1192" y="781.45" font-weight="400" fill="#1f2a44">baseline every six hours</tspan></text>
+</g>
+<g id="evidence-store-742" data-name="evidence-store-742">
+<rect x="741" y="642" width="332" height="203" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="742" y="641.5" width="330" height="201.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="742" y="640" width="330" height="200" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-folder-1" data-fmw-original="fmw:color:folder" transform="translate(762 662) scale(1.29)"><path d="M3 11A3.5 3.5 0 0 1 6.5 7.5H17.5L22 12H41.5A3.5 3.5 0 0 1 45 15.5V20H3Z" fill="url(#ci-slate)"/><path d="M3 17.5H45V37.5A3.5 3.5 0 0 1 41.5 41H6.5A3.5 3.5 0 0 1 3 37.5Z" fill="url(#cl-slate)"/></g>
+<text x="842" y="702.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">Evidence store</text>
+<circle cx="771.38" cy="746.4" r="3.66" fill="#5b6f8c"/>
+<text x="786.42" y="753.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Commits and approvals</text>
+<circle cx="771.38" cy="780.38" r="3.66" fill="#5b6f8c"/>
+<text x="786.42" y="787.47" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Pipeline runs</text>
+<circle cx="771.38" cy="814.35" r="3.66" fill="#5b6f8c"/>
+<text x="786.42" y="821.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Drift results</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M370 320L394.4 320" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M392.0 308L410 320L392.0 332Z" fill="#5b6f8c"/>
+<path d="M748 320L772.4 320" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M770.0 308L788 320L770.0 332Z" fill="#5b6f8c"/>
+<path d="M1126 320L1150.4 320" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1148.0 308L1166 320L1148.0 332Z" fill="#5b6f8c"/>
+<path d="M1335 508L1335 619.1" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1322 616.5L1335 636L1348 616.5Z" fill="#6a35e0"/>
+<path d="M957 508L957 619.1" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round" stroke-dasharray="11 8"/>
+<path d="M944 616.5L957 636L970 616.5Z" fill="#5b6f8c"/>
+<path d="M1166 740L1092.9 740" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round" stroke-dasharray="11 8"/>
+<path d="M1095.5 727L1076 740L1095.5 753Z" fill="#5b6f8c"/>
+<path d="M1335 844L1335 900L201 900L201 526.2" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round" stroke-dasharray="12 9"/>
+<path d="M187 529.0L201 508L215 529.0Z" fill="#c81e1e"/>
+<text x="470" y="886" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#b01616" text-anchor="middle">drift opens an issue</text>
+</g>
+</svg>

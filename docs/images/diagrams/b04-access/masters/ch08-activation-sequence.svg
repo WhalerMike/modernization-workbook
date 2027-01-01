@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1424" viewBox="0 0 1536 1424" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">One activation that needs approval</title>
+<desc id="figure-desc">A sequence diagram with four participants: an eligible administrator on a standard account and a PAW, Privileged Identity Management with the role&#x27;s settings, Conditional Access with the authentication context policy, and an approver group outside the requester&#x27;s tier. Step 1, the administrator asks PIM to activate the role, with a duration within the maximum, a justification and a ticket number. Step 2, PIM tells Conditional Access an authentication context is required. Step 3, Conditional Access requires a fresh phishing-resistant sign-in with sign-in frequency every time. Step 4, the administrator resubmits the request with the new claim. PIM marks the request pending approval. Step 5, PIM sends the approval request by email and in Approve requests. A green frame, approved within 24 hours: step 6, the approver approves with their own justification; step 7, the role is active until the requested end time; at expiry it returns to eligible with no action needed. An orange frame, denied or no decision in 24 hours: step 6, the approver denies with justification or the request expires; step 7, the role stays eligible and a new request is needed. A purple note across the bottom says every step lands in the Microsoft Entra audit log, which keeps 30 days, and diagnostic settings export it to the log workspace for the retention AU-11 requires.</desc>
+<metadata id="figure-record">
+  <fmw:id>b04-access/ch08-activation-sequence</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b04-access/08-pim-self-request-with-approval.md</fmw:used-in>
+  <fmw:source>docs/books/b04-access/08-pim-self-request-with-approval.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b04-access/svg/ch08-activation-sequence.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="cl-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#7436ee"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="1424" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">One Activation That Needs Approval</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">What happens between asking for a role and holding it.</text>
+</g>
+<g id="participants" data-name="participants">
+<rect x="34" y="130" width="332" height="145" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="35" y="129.5" width="330" height="143.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="35" y="128" width="330" height="142" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(171 137) scale(1.21)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-slate)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-slate)"/></g>
+<text x="200" y="222" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#33475f" text-anchor="middle">Eligible administrator</text>
+<text x="200" y="252" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="400" fill="#1f2a44" text-anchor="middle">Standard account, PAW</text>
+<path d="M200 272V1290" stroke="#b6c3d6" stroke-width="3" stroke-dasharray="4 7"/>
+<rect x="414" y="130" width="332" height="145" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="415" y="129.5" width="330" height="143.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="415" y="128" width="330" height="142" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-privileged-identity-management-1" data-icon-id="microsoft:azure:pim" data-icon-sha256="dc24256babf9e22aaa67c539e71fb88c0bc67d075826455ed191446c7a924f2c" transform="translate(551 137) scale(3.22222)">
+<defs><linearGradient id="icon-privileged-identity-management-1-uuid-a95f546c-1bab-45e3-a992-32e1ccdf3207" x1="-85" y1="777.516" x2="-85" y2="795.516" gradientTransform="translate(94 795.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#773adc" /><stop offset=".82" stop-color="#a67af4" /></linearGradient><linearGradient id="icon-privileged-identity-management-1-uuid-d4ff18b4-5d19-4aff-aed3-936108a6fc93" x1="7.996" y1="779.969" x2="12.911" y2="785.714" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#225086" /><stop offset="1" stop-color="#0055c5" /></linearGradient><linearGradient id="icon-privileged-identity-management-1-uuid-fd3c4ed0-a5ff-43c4-b07e-a43aa771cccb" x1="9" y1="777.497" x2="9" y2="792.036" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#44dbf9" /><stop offset="1" stop-color="#cbf8ff" /></linearGradient><linearGradient id="icon-privileged-identity-management-1-uuid-1b86b618-fe52-4a1e-ba50-a1aad60142c3" x1="6.97" y1="779.196" x2="6.97" y2="791.703" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6df" /><stop offset="1" stop-color="#0294e4" /></linearGradient><linearGradient id="icon-privileged-identity-management-1-uuid-b51ef80d-2cfc-478a-a38f-46c743bfb91d" x1="12.463" y1="776.546" x2="12.463" y2="788.909" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#041642" /><stop offset="1" stop-color="#041642" stop-opacity=".25" /></linearGradient></defs><circle cx="9" cy="9" r="9" fill="url(#icon-privileged-identity-management-1-uuid-a95f546c-1bab-45e3-a992-32e1ccdf3207)" stroke-width="0" /><g><path d="m15.655,9.667l-5.773-6.512c-.461-.52-1.304-.52-1.766,0l-5.773,6.512c-.446.503-.329,1.263.249,1.625l5.773,3.609c.385.241.884.241,1.269,0l5.773-3.609c.578-.361.694-1.122.249-1.625h0Z" fill="url(#icon-privileged-identity-management-1-uuid-d4ff18b4-5d19-4aff-aed3-936108a6fc93)" stroke-width="0" /><polygon points="5.64 9.845 5.68 9.87 9 11.945 9 11.945 12.359 9.845 12.36 9.845 12.359 9.845 9 6.055 5.64 9.845" fill="url(#icon-privileged-identity-management-1-uuid-fd3c4ed0-a5ff-43c4-b07e-a43aa771cccb)" stroke-width="0" /><g><path d="m9.883,3.154c-.461-.52-1.304-.52-1.766,0l-5.773,6.512c-.446.503-.329,1.263.249,1.625,0,0,2.137,1.336,2.406,1.504.299.186.795.393,1.32.393.478,0,.921-.139,1.29-.375,0,0,0,0,.002,0l1.389-.868-3.359-2.1,3.444-3.885c.423-.483,1.06-.79,1.772-.79.363,0,.706.082,1.012.225l-1.985-2.239v-.002Z" fill="url(#icon-privileged-identity-management-1-uuid-1b86b618-fe52-4a1e-ba50-a1aad60142c3)" stroke-width="0" /><path d="m9,15.081c.221,0,.442-.06.634-.18l5.773-3.609c.578-.361.694-1.122.249-1.625l-5.773-6.512c-.231-.26-.557-.39-.883-.39v12.317Z" fill="url(#icon-privileged-identity-management-1-uuid-b51ef80d-2cfc-478a-a38f-46c743bfb91d)" fill-opacity=".5" isolation="isolate" opacity=".5" stroke-width="0" /></g></g>
+</g>
+<text x="580" y="222" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="700" fill="#0b3fb8" text-anchor="middle">Privileged Identity Management</text>
+<text x="580" y="252" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="400" fill="#1f2a44" text-anchor="middle">Role settings for the role</text>
+<path d="M580 272V1290" stroke="#b6c3d6" stroke-width="3" stroke-dasharray="4 7"/>
+<rect x="794" y="130" width="332" height="145" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="795" y="129.5" width="330" height="143.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="795" y="128" width="330" height="142" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-conditional-access-1" data-icon-id="microsoft:azure:conditional-access" data-icon-sha256="a2b134ba1ea7e774a0e493b3e4e4a8d4b72e5dfc6e1b350960360e1f0c26243a" transform="translate(931 137) scale(3.22222)">
+<defs><linearGradient id="icon-conditional-access-1-e2b13d81-97e0-465a-b9ed-b7f57e1b3f8c" x1="9" y1="16.79" x2="9" y2="1.21" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0078d4" /><stop offset="0.06" stop-color="#0a7cd7" /><stop offset="0.34" stop-color="#2e8ce1" /><stop offset="0.59" stop-color="#4897e9" /><stop offset="0.82" stop-color="#589eed" /><stop offset="1" stop-color="#5ea0ef" /></linearGradient></defs><path d="M16.08,8.44c0,4.57-5.62,8.25-6.85,9a.43.43,0,0,1-.46,0c-1.23-.74-6.85-4.42-6.85-9V2.94a.44.44,0,0,1,.43-.44C6.73,2.39,5.72.5,9,.5s2.27,1.89,6.65,2a.44.44,0,0,1,.43.44Z" fill="#0078d4" /><path d="M15.5,8.48c0,4.2-5.16,7.57-6.29,8.25a.4.4,0,0,1-.42,0C7.66,16.05,2.5,12.68,2.5,8.48v-5A.41.41,0,0,1,2.9,3C6.92,2.93,6,1.21,9,1.21S11.08,2.93,15.1,3a.41.41,0,0,1,.4.4Z" fill="url(#icon-conditional-access-1-e2b13d81-97e0-465a-b9ed-b7f57e1b3f8c)" /><path d="M11.85,7.66h-.4V6.24a2.62,2.62,0,0,0-.7-1.81,2.37,2.37,0,0,0-3.48,0,2.61,2.61,0,0,0-.7,1.81V7.66h-.4A.32.32,0,0,0,5.82,8v3.68a.32.32,0,0,0,.33.32h5.7a.32.32,0,0,0,.33-.32V8A.32.32,0,0,0,11.85,7.66Zm-1.55,0H7.7V6.22a1.43,1.43,0,0,1,.41-1,1.19,1.19,0,0,1,1.78,0,1.56,1.56,0,0,1,.16.2h0a1.4,1.4,0,0,1,.25.79Z" fill="#ffbd02" /><path d="M6.15,7.66h5.7a.32.32,0,0,1,.21.08L5.94,11.9a.33.33,0,0,1-.12-.24V8A.32.32,0,0,1,6.15,7.66Z" fill="#ffe452" /><path d="M11.85,7.66H6.15a.32.32,0,0,0-.21.08l6.12,4.16a.3.3,0,0,0,.12-.24V8A.32.32,0,0,0,11.85,7.66Z" fill="#ffd400" opacity="0.5" />
+</g>
+<text x="960" y="222" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#0b3fb8" text-anchor="middle">Conditional Access</text>
+<text x="960" y="252" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="400" fill="#1f2a44" text-anchor="middle">Authentication context policy</text>
+<path d="M960 272V1290" stroke="#b6c3d6" stroke-width="3" stroke-dasharray="4 7"/>
+<rect x="1174" y="130" width="332" height="145" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1175" y="129.5" width="330" height="143.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1175" y="128" width="330" height="142" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(1311 137) scale(1.21)"><circle cx="10.5" cy="16" r="5.6" fill="#7436ee"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#7436ee"/><circle cx="37.5" cy="16" r="5.6" fill="#7436ee"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#7436ee"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-purple)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-purple)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="1340" y="222" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#5a1fcf" text-anchor="middle">Approver group</text>
+<text x="1340" y="252" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="400" fill="#1f2a44" text-anchor="middle">Outside the requester&#x27;s tier</text>
+<path d="M1340 272V1290" stroke="#b6c3d6" stroke-width="3" stroke-dasharray="4 7"/>
+</g>
+<g id="approved-within-24-hours" data-name="approved-within-24-hours">
+<rect x="36" y="838" width="1464" height="236" rx="11" fill="#effaf4" stroke="#22a86d" stroke-width="2.2" stroke-dasharray="9 6"/>
+<rect x="36" y="838" width="270" height="40" rx="8" fill="#0a7a4b"/>
+<text x="171" y="865" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">Approved within 24 hours</text>
+</g>
+<g id="denied-or-no-decision" data-name="denied-or-no-decision">
+<rect x="36" y="1092" width="1464" height="190" rx="11" fill="#fff7ec" stroke="#e08a35" stroke-width="2.2" stroke-dasharray="9 6"/>
+<rect x="36" y="1092" width="400" height="40" rx="8" fill="#d96a10"/>
+<text x="236" y="1119" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">Denied, or no decision in 24 hours</text>
+<path d="M200 880V1072M200 1134V1280" stroke="#b6c3d6" stroke-width="3" stroke-dasharray="4 7"/>
+<path d="M580 880V1072M580 1134V1280" stroke="#b6c3d6" stroke-width="3" stroke-dasharray="4 7"/>
+<path d="M960 880V1072M960 1134V1280" stroke="#b6c3d6" stroke-width="3" stroke-dasharray="4 7"/>
+<path d="M1340 880V1072M1340 1134V1280" stroke="#b6c3d6" stroke-width="3" stroke-dasharray="4 7"/>
+</g>
+<g id="messages" data-name="messages">
+<path d="M204 372L561.7 372" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M559.5 361L576 372L559.5 383Z" fill="#5b6f8c"/>
+<circle cx="234" cy="372" r="19" fill="#5b6f8c"/>
+<text x="234" y="378.84" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.95" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<rect x="260.77" y="279" width="286.45" height="79" rx="4" fill="#fff"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" text-anchor="middle"><tspan x="404" y="302" font-weight="600" fill="#0b2a5b">Activate: duration within</tspan><tspan x="404" y="327.01" font-weight="600" fill="#0b2a5b">the maximum, justification,</tspan><tspan x="404" y="352.02" font-weight="600" fill="#0b2a5b">ticket number</tspan></text>
+<path d="M584 440L941.7 440" stroke="#1158dc" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M939.5 429L956 440L939.5 451Z" fill="#1158dc"/>
+<circle cx="614" cy="440" r="19" fill="#1158dc"/>
+<text x="614" y="446.84" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.95" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<rect x="662.92" y="372" width="242.16" height="54" rx="4" fill="#fff"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" text-anchor="middle"><tspan x="784" y="395" font-weight="600" fill="#0b3fb8">Authentication context</tspan><tspan x="784" y="420.01" font-weight="600" fill="#0b3fb8">required</tspan></text>
+<path d="M956 540L218.3 540" stroke="#1158dc" stroke-width="5" fill="none" stroke-linejoin="round" stroke-dasharray="10 7"/>
+<path d="M220.5 529L204 540L220.5 551Z" fill="#1158dc"/>
+<circle cx="926" cy="540" r="19" fill="#1158dc"/>
+<text x="926" y="546.84" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.95" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<rect x="404.34" y="472" width="323.33" height="54" rx="4" fill="#fff"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" text-anchor="middle"><tspan x="566" y="495" font-weight="600" fill="#0b3fb8">Fresh phishing-resistant sign-in</tspan><tspan x="566" y="520.01" font-weight="600" fill="#0b3fb8">(sign-in frequency: every time)</tspan></text>
+<path d="M204 632L561.7 632" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M559.5 621L576 632L559.5 643Z" fill="#5b6f8c"/>
+<circle cx="234" cy="632" r="19" fill="#5b6f8c"/>
+<text x="234" y="638.84" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.95" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<rect x="292.79" y="564" width="222.41" height="54" rx="4" fill="#fff"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" text-anchor="middle"><tspan x="404" y="587" font-weight="600" fill="#0b2a5b">Request resubmitted</tspan><tspan x="404" y="612.01" font-weight="600" fill="#0b2a5b">with the new claim</tspan></text>
+<path d="M584 668H646V706H596" stroke="#1158dc" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M600.5 695L584 706L600.5 717Z" fill="#1158dc"/>
+<text x="664" y="694" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="600" fill="#0b3fb8">Status: pending approval</text>
+<path d="M584 788L1321.7 788" stroke="#6a35e0" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M1319.5 777L1336 788L1319.5 799Z" fill="#6a35e0"/>
+<circle cx="614" cy="788" r="19" fill="#6a35e0"/>
+<text x="614" y="794.84" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.95" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<rect x="713.5" y="745" width="521.01" height="29" rx="4" fill="#fff"/>
+<text x="974" y="768" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="600" fill="#5a1fcf" text-anchor="middle">Approval request by email and in Approve requests</text>
+<path d="M1336 934L598.3 934" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M600.5 923L584 934L600.5 945Z" fill="#0a7a4b"/>
+<circle cx="1306" cy="934" r="19" fill="#0a7a4b"/>
+<text x="1306" y="940.84" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.95" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<rect x="734.48" y="891" width="423.04" height="29" rx="4" fill="#effaf4"/>
+<text x="946" y="914" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="600" fill="#076540" text-anchor="middle">Approve, with the approver&#x27;s justification</text>
+<path d="M576 992L218.3 992" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round" stroke-dasharray="10 7"/>
+<path d="M220.5 981L204 992L220.5 1003Z" fill="#0a7a4b"/>
+<circle cx="546" cy="992" r="19" fill="#0a7a4b"/>
+<text x="546" y="998.84" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.95" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+<rect x="270.85" y="924" width="210.3" height="54" rx="4" fill="#effaf4"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" text-anchor="middle"><tspan x="376" y="947" font-weight="600" fill="#076540">Role active until the</tspan><tspan x="376" y="972.01" font-weight="600" fill="#076540">requested end time</tspan></text>
+<path d="M584 1014H646V1048H596" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M600.5 1037L584 1048L600.5 1059Z" fill="#0a7a4b"/>
+<rect x="658" y="1016" width="470" height="32" rx="4" fill="#effaf4"/>
+<text x="664" y="1038" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="600" fill="#076540">At expiry: back to eligible, no action needed</text>
+<path d="M1336 1184L598.3 1184" stroke="#d96a10" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M600.5 1173L584 1184L600.5 1195Z" fill="#d96a10"/>
+<circle cx="1306" cy="1184" r="19" fill="#d96a10"/>
+<text x="1306" y="1190.84" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.95" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<rect x="713.04" y="1141" width="465.92" height="29" rx="4" fill="#fff7ec"/>
+<text x="946" y="1164" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="600" fill="#a04a00" text-anchor="middle">Deny with justification, or the request expires</text>
+<path d="M576 1256L218.3 1256" stroke="#d96a10" stroke-width="5" fill="none" stroke-linejoin="round" stroke-dasharray="10 7"/>
+<path d="M220.5 1245L204 1256L220.5 1267Z" fill="#d96a10"/>
+<circle cx="546" cy="1256" r="19" fill="#d96a10"/>
+<text x="546" y="1262.84" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.95" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+<rect x="257.22" y="1188" width="237.57" height="54" rx="4" fill="#fff7ec"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" text-anchor="middle"><tspan x="376" y="1211" font-weight="600" fill="#a04a00">Role stays eligible; a</tspan><tspan x="376" y="1236.01" font-weight="600" fill="#a04a00">new request is needed</tspan></text>
+</g>
+<g id="audit-log" data-name="audit-log">
+<rect x="35" y="1306" width="1466" height="95" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="1305.5" width="1464" height="93.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="1304" width="1464" height="92" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-doc-1" data-fmw-original="fmw:color:doc" transform="translate(60 1322) scale(1.17)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-purple)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-purple)"/><path d="M15.5 21H32.5M15.5 28.5H32.5M15.5 36H26" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="134" y="1342" font-weight="500" fill="#1f2a44">Every step lands in the Microsoft Entra audit log, which keeps 30 days. Diagnostic settings export it to the log workspace</tspan><tspan x="134" y="1370.81" font-weight="500" fill="#1f2a44">for the retention AU-11 requires.</tspan></text>
+</g>
+</svg>
