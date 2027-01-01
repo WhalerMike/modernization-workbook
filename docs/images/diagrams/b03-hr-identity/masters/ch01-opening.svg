@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Overview and Applicability: Let HR start every account change, not a help desk ticket. Part 1, Today: Tickets run it. Someone sends an email; IT types it in; Accounts get forgotten. Part 2, Two moves are coming: With or without us. HR moves to one system (Federal HR 2.0); Accounts move to the cloud (AD to Entra ID). Part 3, Use both: Build it in now. HR writes it once; Accounts follow; You can show why. Who and what it covers: Employees; Contractors (From their own source); Not laptops or servers (Book 05); Not app accounts (They need their own plan). HR says who works here. Everything else follows. This is our proposal. OPM does not require it.</desc>
 <metadata id="figure-record">
   <fmw:id>b03-hr-identity/ch01-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b03-hr-identity/01-overview-and-applicability.md</fmw:used-in>

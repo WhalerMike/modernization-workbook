@@ -4,7 +4,8 @@
 <desc id="figure-desc">From HR&#x27;s Words to Entra&#x27;s Fields: Translate once. Use it everywhere. OPM&#x27;s standard: What HR says. Office and duty station; Job, pay plan and grade; What happened, and when. Your model: One clean list. The person&#x27;s number; Codes for office and job; Kind of worker. Entra ID and AD: What systems read. Built-in fields first; Then a few extra slots; Dates and boss. Not in HR: Contractors come from their own sources: They go into the same clean list. A federal employee answers for them. Contractor sources are the contingent worker record, the PIV system and the suitability register. One source for each fact.</desc>
 <metadata id="figure-record">
   <fmw:id>b03-hr-identity/ch06-standard-attribute-layer</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b03-hr-identity/06-canonical-attribute-schema.md</fmw:used-in>

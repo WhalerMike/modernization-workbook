@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Execution Plan: Agree on the facts. Test the pipe. Then turn it on. Part 1, Agree: Phases 0 and 1. Tell the HR project; Who owns each fact?; Privacy says yes. Part 2, Build and try: Phases 2 and 3. Build it in a test tenant; Watch it, changes off; Then a small group. Part 3, Turn it on: Phases 4 and 5. Leavers first; One group at a time; Close the ticket path. Part 4, Keep it going: Phase 6. Keep checking; Report the numbers. Do not skip ahead: The first two phases look like nothing (Do them anyway); Bad facts with good tools (Are still bad facts). You pass each gate before you start the next phase. The numbers in the gates are ours. Set your own.</desc>
 <metadata id="figure-record">
   <fmw:id>b03-hr-identity/ch12-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b03-hr-identity/12-execution-plan.md</fmw:used-in>

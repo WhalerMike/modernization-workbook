@@ -4,7 +4,8 @@
 <desc id="figure-desc">Guard the Facts on the Way: At each step, send less. Step 1, HR: Private records. Step 2, Your pipeline: Inside your walls. No saved passwords. Step 3, Entra ID and AD: Only the facts a rule reads. Everyday log: No private facts: Only a number and a fingerprint. Locked store: The full copy: Few can open it. It has an end date. Lock the pipe, too: All of it is encrypted on the way. The links use TLS. The pipeline signs in with a managed identity or a certificate. The everyday log holds the person number and a payload hash.</desc>
 <metadata id="figure-record">
   <fmw:id>b03-hr-identity/appb-data-flow-protection</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b03-hr-identity/appendix-b-security-and-privacy.md</fmw:used-in>

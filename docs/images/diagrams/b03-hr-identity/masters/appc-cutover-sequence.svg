@@ -4,7 +4,8 @@
 <desc id="figure-desc">Switching a Group Over: One group of people at a time. Step 1, Test it: In plain words. Step 2, Sign it: HR, security, and the owner. Step 3, Dry run: Real data, no changes. Step 4, Switch: Be ready to go back. Step 5, Prove it: 7 days of changes, all from HR. Step 6, Close the old way: No more account tickets. It is done when HR is the only way in: Not on the day you turn it on.</desc>
 <metadata id="figure-record">
   <fmw:id>b03-hr-identity/appc-cutover-sequence</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b03-hr-identity/appendix-c-acceptance-and-cutover.md</fmw:used-in>

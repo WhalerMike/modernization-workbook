@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Privacy for Workforce Identity: Each fact you copy is someone&#x27;s private record. Part 1, What is private? Almost all of it. Names and numbers; Dates (A last day can be a secret); Sign-in logs. Part 2, Before you start: Ask privacy. Is there a public notice? (SORN); Is there a privacy review? (PIA). Part 3, Move less: Only what you need. No one reads it? Do not send it; Never the SSN; Use made-up people in tests. Part 4, Make it right: When it is wrong. Fix it at HR; Then every copy. Ask again when you: Add a new fact; Connect a new system; Use a fact in a new way; Let an AI read it. The privacy office decides. Bring them in first.</desc>
 <metadata id="figure-record">
   <fmw:id>b03-hr-identity/ch14-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b03-hr-identity/14-privacy-for-workforce-identity.md</fmw:used-in>

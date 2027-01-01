@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 Which identity data is personally identifiable information, and why correlation keys are the most sensitive of it. Whether the HR-to-directory flow is covered by an existing system-of-records notice. When a privacy impact assessment is required and which identity changes reopen it. Minimization and purpose limits for directory attributes. Disclosures to SaaS and cloud providers, the accounting they need, and the correction path when a worker's record is wrong. Retention, the Senior Agency Official for Privacy, and the NIST SP 800-53 PT family. A checklist an engineer runs before adding an attribute or an integration.
 :::
 
+![The chapter on one page.](../../images/diagrams/b03-hr-identity/art/ch14-opening.png){#fig-ch14-opening fig-alt="Chapter overview. Privacy for Workforce Identity: Each fact you copy is someone's private record. Part 1, What is private? Almost all of it. Names and numbers; Dates (A last day can be a secret); Sign-in logs. Part 2, Before you start: Ask privacy. Is there a public notice? (SORN); Is there a privacy review? (PIA). Part 3, Move less: Only what you need. No one reads it? Do not send it; Never the SSN; Use made-up people in tests. Part 4, Make it right: When it is wrong. Fix it at HR; Then every copy. Ask again when you: Add a new fact; Connect a new system; Use a fact in a new way; Let an AI read it. The privacy office decides. Bring them in first."}
+
 [Appendix B](appendix-b-security-and-privacy.md) assesses the data flow this book builds, once, at design time. This chapter is the standing version: the privacy obligations that attach every time the pipeline changes. It doesn't replace the agency's privacy office, which makes every determination below. It tells the identity engineer what to bring to that office and when, so that privacy work happens at design review and not at go-live. [Book 14, Chapter 08](../b14-compliance/08-privacy-pii-processing.md) covers the PT controls for any system; this chapter applies them to workforce identity.
 
 The examples use a fictional agency at `contoso.example`.
@@ -151,6 +153,8 @@ For workforce identity that means **one correction path, and it runs through the
 
 A directory-side edit would fix the symptom and leave the record wrong, and the next feed would overwrite it; it is also a drift event (Chapter 11).
 
+![How a wrong record gets fixed.](../../images/diagrams/b03-hr-identity/art/ch14-fix-a-wrong-record.png){#fig-ch14-fix-a-wrong-record fig-alt="A Worker Says 'That Is Wrong': How to fix it so that it stays fixed. Step 1, The worker calls: 'She is not my boss' Step 2, Send it to HR: Do not change it here. Step 3, HR fixes it: In the real record. Step 4, Every copy changes: By itself. Step 5, Look back: Did the wrong boss approve anything? HR has 10 working days to say 'we got it': That is a Privacy Act limit. For a contractor, the request goes to the contractor source."}
+
 **Partner persons.** People who belong to another organization (the External Partner Person class) have no agency HR record, but a directory of them, their access decisions and their sign-in logs is still retrieved by name and identifier, so the system-of-records question applies to them too. Collect only the attributes the agency's decisions read, and correct a wrong name or organization at the partner's source, not in the directory. [Chapter 15](15-external-partner-identity.md#privacy-records-and-redress) sets out the Privacy Act, minimization, records and redress points for the class.
 
 ## Retention
@@ -188,6 +192,8 @@ The other privacy-baseline controls this chapter uses are RA-8 (the PIA), PM-5(1
 ## The privacy checklist
 
 Run it before a change reaches the pipeline's change control (Chapter 12, Phase 6), and attach the answers to the change record. Each line names who answers.
+
+![Five questions before adding an attribute.](../../images/diagrams/b03-hr-identity/art/ch14-before-you-add-a-fact.png){#fig-ch14-before-you-add-a-fact fig-alt="Before You Add a Fact: Five questions. No answer? Stop and ask. Step 1, Who reads it? No one? Then stop. Step 2, Who owns it? HR, or the contractor source. Step 3, Does the notice cover it? Ask privacy. Step 4, Who can see it? And do they need to? Step 5, When is it deleted? Write down the rule. 'We might need it later' is not a reason: Collect it when you need it."}
 
 **Before adding an attribute**
 

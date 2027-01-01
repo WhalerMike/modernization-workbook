@@ -4,7 +4,8 @@
 <desc id="figure-desc">Before and After: The same people. A new path. Before, people pass notes. HR: Knows first. Email and tickets: Slow, and easy to miss. Active Directory: Typed in by hand. Entra ID: Gets a copy. After, HR starts it. HR: Sends each change. One clean record: Checked. Entra ID: Made by the pipeline. Active Directory: Only if needed. Each change has a date, a reason and a record: Before, it had an email, maybe.</desc>
 <metadata id="figure-record">
   <fmw:id>b03-hr-identity/ch13-reference-estate</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b03-hr-identity/13-reference-deployment.md</fmw:used-in>

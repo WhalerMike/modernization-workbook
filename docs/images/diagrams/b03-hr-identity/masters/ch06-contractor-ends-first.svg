@@ -4,7 +4,8 @@
 <desc id="figure-desc">When Does a Contractor&#x27;s Access End? On the first of these, not the last. The contract ends: On the end date. Not cleared: Suitability is withdrawn. The card ends: Turned off or expired. The sponsor leaves: And no one takes over. No end date means it never ends: So every contractor needs one. This is the program&#x27;s design. A reissued card does not end access.</desc>
 <metadata id="figure-record">
   <fmw:id>b03-hr-identity/ch06-contractor-ends-first</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b03-hr-identity/06-canonical-attribute-schema.md</fmw:used-in>

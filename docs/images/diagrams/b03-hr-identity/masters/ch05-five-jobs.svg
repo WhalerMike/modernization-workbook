@@ -4,7 +4,8 @@
 <desc id="figure-desc">Five Jobs in the Middle: What your code does with each change from HR. 1. Check: Something missing? Stop it. 2. Put in order: First things first. Try again if it fails. 3. Put in one shape: The same form, whatever HR sends. 4. Write it down: Before you send it. 5. Look back: Did it work? Read the log. Not sure about a record? Do not send it. A missing account is easier to fix than a wrong one.</desc>
 <metadata id="figure-record">
   <fmw:id>b03-hr-identity/ch05-five-jobs</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b03-hr-identity/05-the-provisioning-pipeline.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">What Did HR Just Tell Us? The first number of the code tells you. 1 _ _: Hired (Make the account). 5 _ _: Changed kind of job (Same person, new access). 7 _ _: Moved (Update the facts). 4 _ _: On leave (Keep it, with limits). 2 _ _: Back from leave (Lift the limits). 3 _ _: Left (Block first). 001, 002: Canceled or fixed (Undo it, or redo it). This is our reading, not an OPM rule: HR, security and privacy must agree on it. The codes are OPM nature-of-action codes on the SF-50. Contractors do not have them.</desc>
 <metadata id="figure-record">
   <fmw:id>b03-hr-identity/ch08-personnel-action-lifecycle</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b03-hr-identity/08-joiner-mover-leaver.md</fmw:used-in>

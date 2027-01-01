@@ -22,7 +22,7 @@ lifecycle_review: 2027-04-01
 Acceptance tests and who signs them. The validation report. Dry run, cutover and rollback. Proving HR is the sole source. Closing the ticket path. Where an agency does already run an HR connector.
 :::
 
-![Acceptance and cutover: acceptance tests by worker type, a signed validation report, a dry run on production data, cutover with rollback ready, seven days of proof that every change came from HR, then the ticket path closes for the population.](../../images/diagrams/b03-hr-identity/svg/appc-cutover-sequence.svg){fig-alt="Six boxes left to right: acceptance tests (business-language cases, by worker type); amber validation report (signed before cutover); dry run (production data, no writes); blue cutover (spot checks; rollback ready); green sole-source proof (every change for 7 days came from HR); red close the ticket path (manual account creation ends for the population)."}
+![Acceptance and cutover: acceptance tests by worker type, a signed validation report, a dry run on production data, cutover with rollback ready, seven days of proof that every change came from HR, then the ticket path closes for the population.](../../images/diagrams/b03-hr-identity/art/appc-cutover-sequence.png){fig-alt="Switching a Group Over: One group of people at a time. Step 1, Test it: In plain words. Step 2, Sign it: HR, security, and the owner. Step 3, Dry run: Real data, no changes. Step 4, Switch: Be ready to go back. Step 5, Prove it: 7 days of changes, all from HR. Step 6, Close the old way: No more account tickets. It is done when HR is the only way in: Not on the day you turn it on."}
 
 ## Acceptance
 

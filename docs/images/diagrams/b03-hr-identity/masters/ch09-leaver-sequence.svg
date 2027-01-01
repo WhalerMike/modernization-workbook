@@ -4,7 +4,8 @@
 <desc id="figure-desc">The Last Day, Step by Step: Block first. Delete last. Right away: 1. Turn off the account: No new sign-ins. Right away: 2. End every session: They must sign in again, and cannot. Together: 3. Cancel the card: PIV, and any copy on a phone. Together: 3. Wipe the devices: Their certificates go, too. Together: 3. Take back access: Groups, apps, admin rights. 4. Look back: Did all of it work? If not, someone must finish it by hand. 5. Last: Delete the account: Delete it too soon, and a certificate can stay on the laptop. Delete only under the approved rule for closing accounts.</desc>
 <metadata id="figure-record">
   <fmw:id>b03-hr-identity/ch09-leaver-sequence</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b03-hr-identity/09-credentials-and-certificates.md</fmw:used-in>

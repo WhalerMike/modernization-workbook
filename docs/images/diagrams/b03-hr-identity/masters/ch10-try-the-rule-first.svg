@@ -4,7 +4,8 @@
 <desc id="figure-desc">Try the Rule Before You Trust It: A small mistake can move thousands. Step 1, Make a test group: It opens nothing. Step 2, Compare: Is it the same as the old group? Step 3, A few real people: For one week. Step 4, Everyone: Then count them. Too many people moved? Go back. Decide how many is too many before you start.</desc>
 <metadata id="figure-record">
   <fmw:id>b03-hr-identity/ch10-try-the-rule-first</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b03-hr-identity/10-from-attributes-to-access.md</fmw:used-in>

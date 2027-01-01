@@ -4,7 +4,8 @@
 <desc id="figure-desc">From HR to a Working Account: Each step has one owner. Step 1, HR: Who works here, and when. Step 2, Check it: Is it right? Is it complete? Step 3, One clean record: The same words for everyone. Step 4, Make the account: In Entra ID, or in AD. Step 5, Use it: Badge, laptop, apps. Contractors come from a different list: HR 2.0 is for federal employees. Each step leaves a record: So you can see what happened, and why. Until the move is finished, the current Active Directory is also a source, and it is checked the same way.</desc>
 <metadata id="figure-record">
   <fmw:id>b03-hr-identity/ch01-two-migrations</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b03-hr-identity/01-overview-and-applicability.md</fmw:used-in>

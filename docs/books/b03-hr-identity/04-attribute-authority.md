@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 The four record families only the HR system can originate. The split between system of record and identity provider. Why effective dating makes proactive automation possible. The attribute authority map. The identifier layers and the identifier decision. Worker type as the attribute policy hangs from. Privacy: the disclosure basis for identity's use of personnel records. The operating rules.
 :::
 
+![The chapter on one page.](../../images/diagrams/b03-hr-identity/art/ch04-opening.png){#fig-ch04-opening fig-alt="Chapter overview. Attribute Authority: Every fact has one owner. Write down who it is. Part 1, HR owns: Who you are at work. That you work here; Your job and office; Your boss; The dates. Part 2, Entra ID owns: How you get in. Your sign-in; Your account name; Is this OK right now? Part 3, The badge office owns: The card. Your PIV card; Its certificates. The rules: One owner for each fact; Fix it where it starts; Never fix the copy; One number for each person. If two systems own a fact, no one does."}
+
 ## What a human capital system actually owns
 
 The human capital system of record — Oracle Fusion Cloud HCM for agencies on Federal HR 2.0, delivered as SaaS under the provider's own FedRAMP authorization[^c04-opm-award][^c04-fedramp-fusion] — isn't "the payroll system." It is the system where four categories of fact are *created* rather than copied:
@@ -64,7 +66,7 @@ This is not a bookkeeping nicety — it is what makes proactive automation possi
 
 The discipline that makes the source of authority operable is a written, governed answer to one question per attribute: *which system owns this?* An attribute is **authoritative** where it is created by a business act, and **derived** everywhere else. Derived attributes are computed, stamped, and read — never edited in place.
 
-![The authority map: the HR system of record, the identity platform, and card management and PKI each own one class of fact; consumers only derive.](../../images/diagrams/b03-hr-identity/svg/ch04-authority-map.svg){fig-alt="Three authoritative boxes on the left: HR system of record (person and affiliation keys, worker type and status, position, series and grade, organization and duty station, supervisor); identity platform (accounts and UPN, sessions and authentication, group membership by rule); card management and PKI (PIV and derived credentials, device certificates). HR feeds the identity platform as a governed projection and card management through sponsorship and status. The identity platform and card management feed a green consumers box: applications and token claims, access packages and reviews, Conditional Access, SIEM and audit joins."}
+![The authority map: the HR system of record, the identity platform, and card management and PKI each own one class of fact; consumers only derive.](../../images/diagrams/b03-hr-identity/art/ch04-authority-map.png){fig-alt="Who Owns Which Fact? Everyone else just reads them. HR: It owns. Do you work here?; Job, office, boss; Start and end dates. Entra ID: It owns. Your account name; How you sign in; Which groups you are in. Badge office and PKI: It owns. Your PIV card; Your certificates; Is the card still good? These only read: Apps, groups, reviews and logs: They never change a fact. HR facts also start the badge process."}
 
 | Attribute | Authoritative system | Derived consumers |
 |---|---|---|
@@ -83,6 +85,8 @@ The discipline that makes the source of authority operable is a written, governe
 
 The map has one rule with no exceptions: **corrections flow upstream.** When a token carries a wrong department, the fix is a correction to the HR record (or to the derivation rule) — never a hand-edit of the directory attribute, because a hand-edited projection is a new fragment (Chapter 02).
 
+![Corrections flow upstream.](../../images/diagrams/b03-hr-identity/art/ch04-fix-it-at-the-source.png){#fig-ch04-fix-it-at-the-source fig-alt="Wrong Title? Fix It at HR. Do not fix the copy. Fix it in the directory: It looks fixed. HR is still wrong; The next update puts it back; The other copies stay wrong. Fix it at HR: It is fixed. HR is right; Every copy gets the change; There is a record of it. Help desk: send the person to HR: It takes longer once. Then it stays fixed."}
+
 
 ## One person, layered identifiers
 
@@ -90,7 +94,7 @@ IA-4 requires managing identifiers by receiving authorization to assign them, se
 
 That takes more than one identifier, because each layer has its own lifecycle:
 
-![Layered identifiers: one enterprise person key the agency controls, with source, affiliation, directory and credential keys mapped to it.](../../images/diagrams/b03-hr-identity/svg/ch04-identifier-layers.svg){fig-alt="An amber box at the top, enterprise person key, never changes once assigned, assigned by the agency's identifier decision, often an existing enterprise ID such as a Mainframe PIN. Four boxes below it: source person key (changes with the source; Oracle PersonNumber today), affiliation key (per affiliation), directory object ID (per account), credential identifiers (per authenticator; PIV FASC-N or card UUID, certificate SKI)."}
+![Layered identifiers: one enterprise person key the agency controls, with source, affiliation, directory and credential keys mapped to it.](../../images/diagrams/b03-hr-identity/art/ch04-identifier-layers.png){fig-alt="One Person, Many Numbers: Only one of them never changes. Never changes: The person's own number: Your agency picks it, and keeps it for life. HR number: Changes with the HR system. Job number: New job, new number. Account ID: New account, new ID. Card number: New card, new number. Never use the Social Security number for this: It does not belong in the directory."}
 
 | Key | Identifies | Assigned by | Changes when |
 |---|---|---|---|

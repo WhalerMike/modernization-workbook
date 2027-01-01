@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 Six lifecycle metrics. The drift classes between the HR record and the directory, and the signal for each. What evidence each event leaves, and how long Entra ID keeps it. The control-support mapping for AC-2, PS-4, PS-5, PS-7, IA-4 and SI-12, and the monitoring and audit controls that consume it.
 :::
 
+![The chapter on one page.](../../images/diagrams/b03-hr-identity/art/ch11-opening.png){#fig-ch11-opening fig-alt="Chapter overview. Drift, Metrics and Evidence: Does the directory still match HR? Keep checking. Part 1, Compare: HR and the directory. What HR says; What is really there. Part 2, Find the gaps: Look for these. Gone, but still on; Nobody knows who it is; Hired, with no account; Changed by hand. Part 3, Fix it: At the right end. Fix the HR record; Or fix the rule; Never just the copy. Part 4, Count it: Six numbers. How fast did we block?; Were new hires ready?; Keep the proof. Good to know: Entra keeps logs 30 days (So copy them out); The first month looks bad (You are finding old mistakes). If you cannot say how fast, you do not know. 30 days is with a paid edition."}
+
 ## The measured lifecycle
 
 An event-driven lifecycle is also a measured one: every interval from event to action is a number.
@@ -39,13 +41,15 @@ An event-driven lifecycle is also a measured one: every interval from event to a
 
 None of these numbers exists in a ticket-driven estate, because the events they measure aren't recorded as events. Two inputs shape the leaver metrics and belong in their definitions. The Lifecycle Workflows schedule interval (Chapter 08), which is three hours by default and can be set from 1 to 24 hours,[^c11-lcw-schedule] shapes both the separation-to-block and the separation-to-revocation interval. The CRL publication interval of the PIV issuing CA (Chapter 09) shapes the separation-to-revocation interval only, because the block doesn't wait on the CRL.
 
+![The six lifecycle metrics.](../../images/diagrams/b03-hr-identity/art/ch11-six-numbers.png){#fig-ch11-six-numbers fig-alt="Six Numbers to Watch: Count them every month. How fast did we block? From the last day to 'off' How fast did we finish? Badge, laptop, all of it. How fast did we review? After someone moved. Were new hires ready? On day one. Do we know who it is? Each account matches a person. Did a rule do it? Not a person, by hand. With tickets, no one could count these: Now each event has a time on it."}
+
 These metrics are also what CA-7 asks for. Continuous monitoring requires the organization to establish system-level metrics, the frequencies for monitoring them and for assessing control effectiveness, and the response actions and reporting that follow.[^c11-nist-80053] The six metrics above are candidates for those system-level metrics; choosing them, and their thresholds, is the agency's decision.
 
 ## Drift between HR and the directory
 
 Drift is any difference between what the HR record says and what the directory holds. Each class has a detection signal and a default severity:
 
-![Drift and evidence: a scheduled comparison of the HR record with the directories finds each drift class; findings are closed at the right end, and every step leaves evidence.](../../images/diagrams/b03-hr-identity/svg/ch11-drift-evidence-loop.svg){#fig-ch11-drift-evidence-loop fig-alt="An amber HR record box (what should be true) and a blue directories and apps box (what is true) both feed a violet scheduled comparison box (missing, stale, orphan, attribute, write and credential drift). It feeds a green close-at-the-right-end box (fix the record or the rule, never the copy). Dashed lines from both go to a grey evidence box (provenance, workflow runs, findings, metrics)."}
+![Drift and evidence: a scheduled comparison of the HR record with the directories finds each drift class; findings are closed at the right end, and every step leaves evidence.](../../images/diagrams/b03-hr-identity/art/ch11-drift-evidence-loop.png){#fig-ch11-drift-evidence-loop fig-alt="Find It. Fix It. Write It Down. Then do it again. What should be: HR: Who works here. What is: The directory: Who has an account. On a schedule: Compare them: Missing, left over, wrong, or changed by hand. Fix the right end: Fix HR, or fix the rule: Not the copy. Keep: The proof: What you found, and what you did."}
 
 | Drift class | Example | Detection signal | Severity |
 |---|---|---|---|

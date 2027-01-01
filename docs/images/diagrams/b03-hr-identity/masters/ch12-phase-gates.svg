@@ -4,7 +4,8 @@
 <desc id="figure-desc">Seven Phases, Seven Gates: Pass one before you start the next. 0. Line up: Get accounts into both plans. 1. Agree: Who owns each fact? Is privacy OK? 2. Build: Join, move and leave, in a test tenant. 3. Try it: Watch first. Then a small group. 4. Turn it on: Leavers first. 5. Switch over: Group by group, as they move to Entra ID. 6. Keep going: Check it, and report it. These are not Book 00&#x27;s phase numbers: Chapter 12 shows how the two line up.</desc>
 <metadata id="figure-record">
   <fmw:id>b03-hr-identity/ch12-phase-gates</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b03-hr-identity/12-execution-plan.md</fmw:used-in>

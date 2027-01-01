@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Joiner, Mover, Leaver: Five things can happen to a worker. HR sees them first. Part 1, HR writes it down: With a code and a date. A personnel action (SF-50); When it starts. Part 2, What happened? Five kinds. Joined; Moved; Left; Came back; Changed kind (Contractor to employee). Part 3, The account follows: By itself. The pipeline makes it; Workflows do the rest. Be careful: On leave is not gone (Keep the account); An emergency cannot wait (Do it by hand, now); One wrong rule hits everyone (Set a limit). Start with leavers. That is where the risk is.</desc>
 <metadata id="figure-record">
   <fmw:id>b03-hr-identity/ch08-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b03-hr-identity/08-joiner-mover-leaver.md</fmw:used-in>

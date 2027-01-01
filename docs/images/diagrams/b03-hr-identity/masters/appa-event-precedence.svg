@@ -4,7 +4,8 @@
 <desc id="figure-desc">Two Things on One Day. Which Wins? Sort by date first. Then use these rules. Rule 1: Leaving wins: Drop the other changes, and write it down. Rule 2: Changed kind of worker? Do that first. Then do the move. Rule 3: On leave? Limit it. Do not treat it as leaving. Rule 4: Canceled or fixed? Start from the fixed record. Undo what was done. Keep a record of each choice: So you can say why.</desc>
 <metadata id="figure-record">
   <fmw:id>b03-hr-identity/appa-event-precedence</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b03-hr-identity/appendix-a-lifecycle-rules.md</fmw:used-in>

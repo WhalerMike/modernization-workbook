@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 The five events a worker record goes through and what each one causes in the directory. The personnel-action codes that trigger them. The division of labor between inbound provisioning and Lifecycle Workflows. Triggers, schedules and built-in tasks. The guardrails for running workflows at agency scale: execution limits, on-demand runs and reorganizations. Emergency termination, how one leaver event reaches all four tracks, rehire, conversion and deletion. The leaver sequence itself, including credentials, is in Chapter 09.
 :::
 
+![The chapter on one page.](../../images/diagrams/b03-hr-identity/art/ch08-opening.png){#fig-ch08-opening fig-alt="Chapter overview. Joiner, Mover, Leaver: Five things can happen to a worker. HR sees them first. Part 1, HR writes it down: With a code and a date. A personnel action (SF-50); When it starts. Part 2, What happened? Five kinds. Joined; Moved; Left; Came back; Changed kind (Contractor to employee). Part 3, The account follows: By itself. The pipeline makes it; Workflows do the rest. Be careful: On leave is not gone (Keep the account); An emergency cannot wait (Do it by hand, now); One wrong rule hits everyone (Set a limit). Start with leavers. That is where the risk is."}
+
 **This chapter is the HR track** of the companion guide's [four tracks](../guides/attribute-driven-migration.md#four-tracks): the HR record drives the lifecycle. A leaver still has to reach the other three tracks, which is the subject of *One leaver reaches four tracks* below.
 
 ## The lifecycle is an event stream
@@ -46,7 +48,7 @@ The controls in the table are NIST SP 800-53's. PS-4 requires, on termination, d
 
 For federal employees, every HR event above is recorded as a personnel action, and every personnel action carries a **nature-of-action (NOA) code**. The first digit of the code sets the family (1 for appointments, 3 for separations, 5 for conversions, 7 for position and miscellaneous changes, and so on); OPM's *Guide to Processing Personnel Actions* organizes its chapters around those codes.[^c08-gppa] That gives HR-driven identity a standard, government-wide trigger vocabulary instead of a locally invented one. Every accession, conversion and separation, and every correction or cancellation of one, must be documented on an SF-50, the Notification of Personnel Action. A few action types don't need an SF-50; realignment is one of them, so a mover feed can't assume one.[^c08-gppa]
 
-![Personnel actions drive the lifecycle: the nature-of-action family on each SF-50 classifies the HR event into one identity event.](../../images/diagrams/b03-hr-identity/svg/ch08-personnel-action-lifecycle.svg){fig-alt="An amber box on the left, SF-50 nature of action: first digit sets the family; effective date sets the time. Seven arrows fan out to: 1xx accessions, joiner; 5xx conversions, conversion; 7xx position, duty station and name changes, mover; 4xx nonpay or nonduty status, not a leaver; 2xx return to duty, reinstate; 3xx separations, leaver, block first; 001 and 002 corrections and cancellations, reverse or re-derive with evidence."}
+![Personnel actions drive the lifecycle: the nature-of-action family on each SF-50 classifies the HR event into one identity event.](../../images/diagrams/b03-hr-identity/art/ch08-personnel-action-lifecycle.png){fig-alt="What Did HR Just Tell Us? The first number of the code tells you. 1 _ _: Hired (Make the account). 5 _ _: Changed kind of job (Same person, new access). 7 _ _: Moved (Update the facts). 4 _ _: On leave (Keep it, with limits). 2 _ _: Back from leave (Lift the limits). 3 _ _: Left (Block first). 001, 002: Canceled or fixed (Undo it, or redo it). This is our reading, not an OPM rule: HR, security and privacy must agree on it. The codes are OPM nature-of-action codes on the SF-50. Contractors do not have them."}
 
 | NOA family (GPPA chapters) | Examples | Identity event |
 |---|---|---|
@@ -63,6 +65,8 @@ For federal employees, every HR event above is recorded as a personnel action, a
 : Proposed identity interpretation of OPM nature-of-action families[^c08-gppa] {.striped .hover}
 
 The table is a proposed interpretation, not an OPM rule. HR, security, labor-relations, privacy, and personnel-policy owners validate the mappings, exceptions, precedence rules, and actions before automation.
+
+![Leave is not a leaver.](../../images/diagrams/b03-hr-identity/art/ch08-leave-is-not-leaving.png){#fig-ch08-leave-is-not-leaving fig-alt="On Leave Is Not Gone: Do not treat them the same. On leave: Keep the person. Keep the account; Limit what it can do; Lift the limits when they return. Left: Block first. Turn off sign-in; Take back the badge and laptop; Delete the account last. Mix them up, and people come back to nothing: Think of a furlough."}
 
 Contractors and vendors have no SF-50 and no nature-of-action codes. Their joiner and leaver events are the contract or sponsorship start and end dates in their own source, and a sponsor's withdrawal is a leaver event (Chapter 06). The PIV card follows the same two events *(design guidance)*: the contractor joiner sends the sponsorship request, and a termination or expiry reported by the card management system is a contractor leaver input, while a reissue isn't ([Chapter 09](09-credentials-and-certificates.md#the-contractor-piv-path)).
 
@@ -87,7 +91,7 @@ Account state is where the two can collide. The inbound app maps SCIM `active` t
 
 The two also license differently. API-driven inbound provisioning is included from Microsoft Entra ID P1; Lifecycle Workflows need Microsoft Entra ID Governance or Microsoft Entra Suite.[^c08-licensing][^c08-lcw-overview] Microsoft Entra ID Governance is available in GCC.[^c08-licensing]
 
-![Who does what: inbound provisioning creates and updates accounts from the HR event; Lifecycle Workflows act on users who already exist and call custom task extensions.](../../images/diagrams/b03-hr-identity/svg/ch08-provisioning-and-workflows.svg){fig-alt="Left to right: an amber HR event box (effective-dated personnel action); a blue inbound provisioning box (create the account, keep attributes current, enable or disable from HR status); an arrow labelled dates and status to a green Lifecycle Workflows box (pre-hire and day-one tasks, mover re-evaluation, leaver tasks and extensions); and a violet custom task extensions box (card management, Intune, applications)."}
+![Who does what: inbound provisioning creates and updates accounts from the HR event; Lifecycle Workflows act on users who already exist and call custom task extensions.](../../images/diagrams/b03-hr-identity/art/ch08-provisioning-and-workflows.png){fig-alt="Two Services, Two Jobs: One makes the account. One does the rest. Step 1, HR: Something happened. Step 2, Provisioning: Makes the account. Keeps the facts right. Step 3, Lifecycle Workflows: Welcome mail, groups, last-day steps. Step 4, Your own steps: Badge, laptop, other apps. A workflow cannot make an account: The account must be there first. Your own steps run as custom task extensions."}
 
 ### Triggers and schedule
 
@@ -230,6 +234,8 @@ The separation record is an HR fact, but the person it describes touches all fou
 : One leaver event, four tracks {.striped .hover}
 
 Until those extensions exist, the program's fallback is a leaver checklist with a named owner per row, and the separation-to-revocation interval (Chapter 11) measures how long it takes. The task ceiling bites here: a four-track leaver can run long, so group steps inside one Logic App, or chain a leaver and a post-separation workflow *(design guidance)*. The companion guide's [four tracks](../guides/attribute-driven-migration.md#four-tracks) set out who owns each track.
+
+![What one separation has to reach.](../../images/diagrams/b03-hr-identity/art/ch08-one-leaver-five-things.png){#fig-ch08-one-leaver-five-things fig-alt="One Person Leaves. Five Things Must Happen. Entra does the first one by itself. The account: Turn it off. Take away groups. (Built in). The badge: Cancel the PIV card (You add this). The laptop and phone: Wipe them, or remove work data (You add this). The servers: Take away admin access (You add this). Robots and app accounts: Give them a new owner (You add this). Not built yet? Use a checklist: With a name next to each line."}
 
 ## Rehire and conversion
 
