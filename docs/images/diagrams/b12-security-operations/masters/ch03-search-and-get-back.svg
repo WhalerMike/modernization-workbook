@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="606" viewBox="0 0 1536 606" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Six months to search, one year to get back</title>
+<desc id="figure-desc">Six months to search and one year to get back: the federal minimum for logs, from OMB M-26-14. For the first six months you can search right now. From six months to one year you may have to get it back first and then search. The usual default in a Log Analytics workspace is only 30 days. Set it for each table: at least 183 days to search and 366 days in all, more if your records schedule says so.</desc>
+<metadata id="figure-record">
+  <fmw:id>b12-security-operations/ch03-search-and-get-back</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b12-security-operations/03-identity-telemetry.md</fmw:used-in>
+  <fmw:source>docs/books/b12-security-operations/03-identity-telemetry.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient></defs>
+<rect id="background" width="1536" height="606" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Six Months to Search. One Year to Get Back.</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The federal minimum for logs, from OMB M-26-14.</text>
+</g>
+<g id="axis" data-name="axis">
+<rect x="120" y="200" width="690" height="90" rx="10" fill="#0a7a4b"/>
+<rect x="810" y="200" width="690" height="90" rx="10" fill="#1158dc"/>
+<text x="465" y="254" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">Search it right now</text>
+<text x="1155" y="254" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">Get it back first, and then search</text>
+<rect x="120" y="330" width="115" height="70" rx="10" fill="#c81e1e"/>
+<text x="255" y="374" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">The usual default is only 30 days</text>
+<g id="connector-1">
+<path d="M120 160L120 300" stroke="#8fa3bd" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<text x="120" y="148" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#0b2a5b">Today</text>
+<g id="connector-2">
+<path d="M810 160L810 300" stroke="#8fa3bd" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<text x="810" y="148" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#0b2a5b" text-anchor="middle">6 months</text>
+<g id="connector-3">
+<path d="M1500 160L1500 300" stroke="#8fa3bd" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<text x="1500" y="148" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#0b2a5b" text-anchor="middle">1 year</text>
+</g>
+<g id="set-it-for-each-table-36-450" data-name="set-it-for-each-table-36-450">
+<rect x="35" y="452" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="451.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="450" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(56 472) scale(1.62)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-purple)" fill-rule="evenodd"/></g>
+<text x="152" y="520.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Set it for each table</text>
+<text x="152" y="557.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">At least 183 days to search, and 366 days in all. More if your records schedule says so.</text>
+</g>
+</svg>

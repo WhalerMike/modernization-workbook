@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="702" viewBox="0 0 1536 702" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">The license decides how long the record lasts</title>
+<desc id="figure-desc">The license decides how long the audit record lasts, and it follows the person and not the agency. When someone with an E5-level license opens a file, Microsoft keeps the record one year by default for Exchange, SharePoint, OneDrive and Entra ID activity. When someone without one, or a guest, opens the same file in the same minute, Microsoft keeps it 180 days. So keep your own copy: send every record to your own store and keep them all for a year.</desc>
+<metadata id="figure-record">
+  <fmw:id>b12-security-operations/ch04-license-decides</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b12-security-operations/04-platform-and-m365-telemetry.md</fmw:used-in>
+  <fmw:source>docs/books/b12-security-operations/04-platform-and-m365-telemetry.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="cl-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#7436ee"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="702" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">The License Decides How Long the Record Lasts</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">It follows the person, not the agency.</text>
+</g>
+<g id="opens-a-file-36-134" data-name="opens-a-file-36-134">
+<rect x="35" y="136" width="722" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="720" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="720" height="170" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(56 156) scale(1.88)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-green)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-green)"/></g>
+<text x="164" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Someone with an E5 license</text>
+<text x="164" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#076540">Opens a file</text>
+<text x="164" y="234.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">SharePoint, mail or sign-in</text>
+</g>
+<g id="one-year-880-134" data-name="one-year-880-134">
+<rect x="879" y="136" width="622" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="880" y="135.5" width="620" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="880" y="134" width="620" height="170" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-calendar-ltr-48-filled-1" data-fmw-icon="fluent/calendar_ltr_48_filled.svg" data-fmw-icon-sha256="bd50b4aacec7025e03addee40cfbae64062cc109a9719b76b61f80c25eaf55e0" transform="translate(891.76 147.76) scale(2.21850)" fill="url(#ci-green)"><path d="M6 12.25C6 8.8 8.8 6 12.25 6h23.5C39.2 6 42 8.8 42 12.25V14H6zm0 4.25v19.25C6 39.2 8.8 42 12.25 42h23.5C39.2 42 42 39.2 42 35.75V16.5zm12 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m6 2.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M15.5 34a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0"/></g>
+<text x="1008" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Microsoft keeps it</text>
+<text x="1008" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#076540">One year</text>
+</g>
+<g id="opens-the-same-file-36-334" data-name="opens-the-same-file-36-334">
+<rect x="35" y="336" width="722" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="335.5" width="720" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="334" width="720" height="170" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-person-2" data-fmw-original="fmw:color:person" transform="translate(56 356) scale(1.88)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-red)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-red)"/></g>
+<text x="164" y="368" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">Someone without one, or a guest</text>
+<text x="164" y="398" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#b01616">Opens the same file</text>
+<text x="164" y="434.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Same minute, same place</text>
+</g>
+<g id="180-days-880-334" data-name="180-days-880-334">
+<rect x="879" y="336" width="622" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="880" y="335.5" width="620" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="880" y="334" width="620" height="170" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-calendar-ltr-48-filled-2" data-fmw-icon="fluent/calendar_ltr_48_filled.svg" data-fmw-icon-sha256="bd50b4aacec7025e03addee40cfbae64062cc109a9719b76b61f80c25eaf55e0" transform="translate(891.76 347.76) scale(2.21850)" fill="url(#ci-red)"><path d="M6 12.25C6 8.8 8.8 6 12.25 6h23.5C39.2 6 42 8.8 42 12.25V14H6zm0 4.25v19.25C6 39.2 8.8 42 12.25 42h23.5C39.2 42 42 39.2 42 35.75V16.5zm12 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m6 2.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M15.5 34a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0"/></g>
+<text x="1008" y="368" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">Microsoft keeps it</text>
+<text x="1008" y="398" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#b01616">180 days</text>
+</g>
+<g id="so-keep-your-own-copy-36-546" data-name="so-keep-your-own-copy-36-546">
+<rect x="35" y="548" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="547.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="546" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-folder-1" data-fmw-original="fmw:color:folder" transform="translate(56 568) scale(1.62)"><path d="M3 11A3.5 3.5 0 0 1 6.5 7.5H17.5L22 12H41.5A3.5 3.5 0 0 1 45 15.5V20H3Z" fill="url(#ci-purple)"/><path d="M3 17.5H45V37.5A3.5 3.5 0 0 1 41.5 41H6.5A3.5 3.5 0 0 1 3 37.5Z" fill="url(#cl-purple)"/></g>
+<text x="152" y="616.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">So keep your own copy</text>
+<text x="152" y="653.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Send every record to your own store, and keep them all for a year</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M760 219L857.8 219" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M855.0 205.0L876 219.0L855.0 233.0Z" fill="#0a7a4b"/>
+<path d="M760 419L857.8 419" stroke="#c81e1e" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M855.0 405.0L876 419.0L855.0 433.0Z" fill="#c81e1e"/>
+</g>
+</svg>

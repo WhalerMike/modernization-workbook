@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="696" viewBox="0 0 1536 696" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Do not restart the clock every morning</title>
+<desc id="figure-desc">Do not restart the clock every morning. In this example a flaw has 14 days to fix. If you count from today, it always has 14 days left, so it is never late. If you count from the first day, on day 5 it has about 9 days left, on day 10 about 4, and by day 14 it is due. Save the day you first saw it, for every flaw on every machine, and never change it.</desc>
+<metadata id="figure-record">
+  <fmw:id>b12-security-operations/ch06-do-not-restart</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b12-security-operations/06-vulnerability-management.md</fmw:used-in>
+  <fmw:source>docs/books/b12-security-operations/06-vulnerability-management.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="696" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Do Not Restart the Clock Every Morning</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">An example: a flaw with 14 days to fix.</text>
+</g>
+<g id="count-from-today" data-name="count-from-today">
+<text x="36" y="206" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Count from today</text>
+<rect x="420" y="158" width="170" height="76" rx="8" fill="#c81e1e"/>
+<text x="505" y="190" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#fff" text-anchor="middle">Day 0</text>
+<text x="505" y="218" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="500" fill="#fff" text-anchor="middle">14 left</text>
+<rect x="610" y="158" width="170" height="76" rx="8" fill="#c81e1e"/>
+<text x="695" y="190" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#fff" text-anchor="middle">Day 5</text>
+<text x="695" y="218" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="500" fill="#fff" text-anchor="middle">14 left</text>
+<rect x="800" y="158" width="170" height="76" rx="8" fill="#c81e1e"/>
+<text x="885" y="190" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#fff" text-anchor="middle">Day 10</text>
+<text x="885" y="218" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="500" fill="#fff" text-anchor="middle">14 left</text>
+<rect x="990" y="158" width="170" height="76" rx="8" fill="#c81e1e"/>
+<text x="1075" y="190" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#fff" text-anchor="middle">Day 14</text>
+<text x="1075" y="218" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="500" fill="#fff" text-anchor="middle">14 left</text>
+<text x="420" y="270" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="600" fill="#b01616">Due: always 14 days from now</text>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(1232.67 150.67) scale(1.97200)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+</g>
+<g id="count-from-the-first-day" data-name="count-from-the-first-day">
+<text x="36" y="396" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Count from the first day</text>
+<rect x="420" y="348" width="170" height="76" rx="8" fill="#0a7a4b"/>
+<text x="505" y="380" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#fff" text-anchor="middle">Day 0</text>
+<text x="505" y="408" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="500" fill="#fff" text-anchor="middle">14 left</text>
+<rect x="610" y="348" width="170" height="76" rx="8" fill="#0a7a4b"/>
+<text x="695" y="380" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#fff" text-anchor="middle">Day 5</text>
+<text x="695" y="408" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="500" fill="#fff" text-anchor="middle">9 left</text>
+<rect x="800" y="348" width="170" height="76" rx="8" fill="#0a7a4b"/>
+<text x="885" y="380" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#fff" text-anchor="middle">Day 10</text>
+<text x="885" y="408" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="500" fill="#fff" text-anchor="middle">4 left</text>
+<rect x="990" y="348" width="170" height="76" rx="8" fill="#d96a10"/>
+<text x="1075" y="380" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#fff" text-anchor="middle">Day 14</text>
+<text x="1075" y="408" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="500" fill="#fff" text-anchor="middle">Due today</text>
+<text x="420" y="460" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="600" fill="#076540">Due: day 14, whatever happens</text>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(1232.67 340.67) scale(1.97200)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+</g>
+<g id="save-the-day-you-first-saw-it-36-540" data-name="save-the-day-you-first-saw-it-36-540">
+<rect x="35" y="542" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="541.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="540" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-lock-1" data-fmw-original="fmw:color:lock" transform="translate(56 562) scale(1.62)"><path d="M14.5 22V14.5A9.5 9.5 0 0 1 33.5 14.5V22" fill="none" stroke="url(#ci-purple)" stroke-width="5" stroke-linejoin="round"/><rect x="7" y="20" width="34" height="25" rx="4" fill="url(#ci-purple)"/><circle cx="24" cy="30.5" r="3.6" fill="#fff"/><rect x="22.3" y="31" width="3.4" height="8" rx="1.7" fill="#fff"/></g>
+<text x="152" y="610.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Save the day you first saw it</text>
+<text x="152" y="647.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">For every flaw, on every machine, and never change it</text>
+</g>
+</svg>

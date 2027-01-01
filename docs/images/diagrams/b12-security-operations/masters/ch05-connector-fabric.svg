@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="850" viewBox="0 0 1536 850" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">How each source gets in</title>
+<desc id="figure-desc">How each source gets into Microsoft Sentinel: three roads into the same place. From Microsoft, Entra ID and Defender XDR use built-in connectors and go straight in. From appliances, DNS, firewalls and web gateways send syslog through a Linux forwarder, or use a vendor connector. From databases, Azure SQL sends audit logs from Azure, and SQL Server uses the Windows log. In Sentinel, sign-ins, alerts, syslog and databases each have their own table. A shared format, ASIM, lets one rule read every DNS brand.</desc>
+<metadata id="figure-record">
+  <fmw:id>b12-security-operations/ch05-connector-fabric</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b12-security-operations/05-from-log-warehouse-to-detection.md</fmw:used-in>
+  <fmw:source>docs/books/b12-security-operations/05-from-log-warehouse-to-detection.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b12-security-operations/svg/ch05-connector-fabric.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="850" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">How Each Source Gets In</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Three roads into the same place.</text>
+</g>
+<g id="entra-id-and-defender-xdr-36-134" data-name="entra-id-and-defender-xdr-36-134">
+<rect x="35" y="136" width="622" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="620" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="620" height="160" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(56 156) scale(1.75)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="158" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">From Microsoft</text>
+<text x="158" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Entra ID and Defender XDR</text>
+<text x="158" y="233.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Built-in connectors</text>
+</g>
+<g id="straight-in-750-134" data-name="straight-in-750-134">
+<rect x="749" y="136" width="352" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="750" y="135.5" width="350" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="750" y="134" width="350" height="160" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="772" y="180" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b3fb8">Straight in</text>
+<rect x="-9" y="-120.4" width="18" height="29" rx="5" fill="#fff"/>
+<text x="0" y="-100" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#33475f" text-anchor="middle"></text>
+</g>
+<g id="flow0" data-name="flow0">
+<path d="M660 214L729.1 214" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M726.5 201L746 214L726.5 227Z" fill="#1158dc"/>
+<path d="M1104 214L1159.1 214" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1156.5 201L1176 214L1156.5 227Z" fill="#1158dc"/>
+</g>
+<g id="dns-firewalls-and-web-gateways-36-316" data-name="dns-firewalls-and-web-gateways-36-316">
+<rect x="35" y="318" width="622" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="317.5" width="620" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="316" width="620" height="160" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(48.31 330.31) scale(4.14120)" fill="url(#ci-slate)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="158" y="350" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">From appliances</text>
+<text x="158" y="380" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">DNS, firewalls and web gateways</text>
+<text x="158" y="415.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Syslog, or a vendor connector</text>
+</g>
+<g id="through-a-linux-helper-750-316" data-name="through-a-linux-helper-750-316">
+<rect x="749" y="318" width="352" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="750" y="317.5" width="350" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="750" y="316" width="350" height="160" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="772" y="362" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#33475f">Through a Linux helper</text>
+<rect x="-9" y="-120.4" width="18" height="29" rx="5" fill="#fff"/>
+<text x="0" y="-100" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#33475f" text-anchor="middle"></text>
+</g>
+<g id="flow1" data-name="flow1">
+<path d="M660 396L729.1 396" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M726.5 383L746 396L726.5 409Z" fill="#5b6f8c"/>
+<path d="M1104 396L1159.1 396" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1156.5 383L1176 396L1156.5 409Z" fill="#5b6f8c"/>
+</g>
+<g id="azure-sql-and-sql-server-36-498" data-name="azure-sql-and-sql-server-36-498">
+<rect x="35" y="500" width="622" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="499.5" width="620" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="498" width="620" height="160" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(56 520) scale(1.75)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-purple)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-purple)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="158" y="532" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">From databases</text>
+<text x="158" y="562" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Azure SQL and SQL Server</text>
+<text x="158" y="597.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Audit logs</text>
+</g>
+<g id="from-azure-or-the-windows-log-750-498" data-name="from-azure-or-the-windows-log-750-498">
+<rect x="749" y="500" width="352" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="750" y="499.5" width="350" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="750" y="498" width="350" height="160" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="772" y="544" font-weight="700" fill="#5a1fcf">From Azure, or the</tspan><tspan x="772" y="573.5" font-weight="700" fill="#5a1fcf">Windows log</tspan></text>
+<rect x="-9" y="-120.4" width="18" height="29" rx="5" fill="#fff"/>
+<text x="0" y="-100" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#33475f" text-anchor="middle"></text>
+</g>
+<g id="flow2" data-name="flow2">
+<path d="M660 578L729.1 578" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M726.5 565L746 578L726.5 591Z" fill="#6a35e0"/>
+<path d="M1104 578L1159.1 578" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1156.5 565L1176 578L1156.5 591Z" fill="#6a35e0"/>
+</g>
+<g id="sentinel" data-name="sentinel">
+<rect x="1179" y="136" width="322" height="527" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1180" y="135.5" width="320" height="525.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1180" y="134" width="320" height="524" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1180 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hG)"/>
+<text x="1340" y="177.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff" text-anchor="middle">Sentinel</text>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(1275 218) scale(2.71)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#08734b" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#08734b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1340" y="380" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#076540" text-anchor="middle">One place to look</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" text-anchor="middle"><tspan x="1340" y="418.72" font-weight="400" fill="#1f2a44">Sign-ins, alerts, syslog</tspan><tspan x="1340" y="451.36" font-weight="400" fill="#1f2a44">and databases, each in</tspan><tspan x="1340" y="484" font-weight="400" fill="#1f2a44">its own table</tspan></text>
+</g>
+<g id="one-reader-for-every-dns-brand-36-694" data-name="one-reader-for-every-dns-brand-36-694">
+<rect x="35" y="696" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="695.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="694" width="1464" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-link-48-filled-1" data-fmw-icon="fluent/link_48_filled.svg" data-fmw-icon-sha256="266ddd3ad17580700148cd962a4eb6abf05f56ec6b0a5e52f88c616435ed2cc8" transform="translate(48.86 708.86) scale(1.92270)" fill="url(#ci-orange)"><path d="M33.25 13c5.84 0 10.6 4.66 10.75 10.46v.79c0 5.84-4.66 10.6-10.46 10.75h-4.79a1.75 1.75 0 0 1-.14-3.5h4.64a7.25 7.25 0 0 0 7.25-7.01v-.74a7.25 7.25 0 0 0-7.01-7.25h-4.74a1.75 1.75 0 0 1-.14-3.5h4.64m-14 0a1.75 1.75 0 0 1 .14 3.5h-4.64a7.25 7.25 0 0 0-7.25 7.01v.74a7.25 7.25 0 0 0 7.01 7.25h4.74a1.75 1.75 0 0 1 .14 3.5h-4.64C8.91 35 4.15 30.34 4 24.54v-.79C4 17.91 8.66 13.15 14.46 13h4.79M14 22.25h20a1.75 1.75 0 0 1 .14 3.5H14a1.75 1.75 0 0 1-.14-3.5zh20z"/></g>
+<text x="152" y="764.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">One reader for every DNS brand</text>
+<text x="152" y="801.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">A shared format (ASIM) lets one rule read them all</text>
+</g>
+</svg>

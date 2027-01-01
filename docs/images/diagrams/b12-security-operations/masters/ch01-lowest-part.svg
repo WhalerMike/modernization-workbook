@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="736" viewBox="0 0 1536 736" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Your score is your lowest part</title>
+<desc id="figure-desc">Your score is your lowest part: how OMB M-26-14 measures logging maturity. In this example, knowing what you own is at level 3, collecting from all of it is at level 3, turning logs into alerts is at level 1, keeping logs long enough is at level 4 and managing logs well is at level 3. The overall score is level 1, and not the average. Alerts are part of the score and storage alone does not count. Agencies must reach level 3 in every element within 320 days of CISA&#x27;s Logging Reference Architecture, published August 20, 2026.</desc>
+<metadata id="figure-record">
+  <fmw:id>b12-security-operations/ch01-lowest-part</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b12-security-operations/01-you-cant-defend-what-you-cant-see.md</fmw:used-in>
+  <fmw:source>docs/books/b12-security-operations/01-you-cant-defend-what-you-cant-see.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="736" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Your Score Is Your Lowest Part</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">How OMB M-26-14 measures logging. The levels here are an example.</text>
+</g>
+<g id="bars" data-name="bars">
+<text x="420" y="186" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="600" fill="#1f2a44" text-anchor="end">Knowing what you own</text>
+<rect x="446" y="150" width="158" height="52" rx="8" fill="#1158dc"/>
+<rect x="616" y="150" width="158" height="52" rx="8" fill="#1158dc"/>
+<rect x="786" y="150" width="158" height="52" rx="8" fill="#1158dc"/>
+<rect x="956" y="150" width="158" height="52" rx="8" fill="#e3eaf4"/>
+<text x="1146" y="186" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b2a5b">Level 3</text>
+<text x="420" y="268" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="600" fill="#1f2a44" text-anchor="end">Collecting from all of it</text>
+<rect x="446" y="232" width="158" height="52" rx="8" fill="#1158dc"/>
+<rect x="616" y="232" width="158" height="52" rx="8" fill="#1158dc"/>
+<rect x="786" y="232" width="158" height="52" rx="8" fill="#1158dc"/>
+<rect x="956" y="232" width="158" height="52" rx="8" fill="#e3eaf4"/>
+<text x="1146" y="268" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b2a5b">Level 3</text>
+<text x="420" y="350" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="600" fill="#b01616" text-anchor="end">Turning logs into alerts</text>
+<rect x="446" y="314" width="158" height="52" rx="8" fill="#c81e1e"/>
+<rect x="616" y="314" width="158" height="52" rx="8" fill="#e3eaf4"/>
+<rect x="786" y="314" width="158" height="52" rx="8" fill="#e3eaf4"/>
+<rect x="956" y="314" width="158" height="52" rx="8" fill="#e3eaf4"/>
+<text x="1146" y="350" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#b01616">Level 1</text>
+<text x="420" y="432" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="600" fill="#1f2a44" text-anchor="end">Keeping logs long enough</text>
+<rect x="446" y="396" width="158" height="52" rx="8" fill="#1158dc"/>
+<rect x="616" y="396" width="158" height="52" rx="8" fill="#1158dc"/>
+<rect x="786" y="396" width="158" height="52" rx="8" fill="#1158dc"/>
+<rect x="956" y="396" width="158" height="52" rx="8" fill="#1158dc"/>
+<text x="1146" y="432" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b2a5b">Level 4</text>
+<text x="420" y="514" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="600" fill="#1f2a44" text-anchor="end">Managing logs well</text>
+<rect x="446" y="478" width="158" height="52" rx="8" fill="#1158dc"/>
+<rect x="616" y="478" width="158" height="52" rx="8" fill="#1158dc"/>
+<rect x="786" y="478" width="158" height="52" rx="8" fill="#1158dc"/>
+<rect x="956" y="478" width="158" height="52" rx="8" fill="#e3eaf4"/>
+<text x="1146" y="514" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b2a5b">Level 3</text>
+</g>
+<g id="your-score" data-name="your-score">
+<rect x="1269" y="152" width="232" height="383" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1270" y="151.5" width="230" height="381.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1270" y="150" width="230" height="380" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M1270 216V160a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V216Z" fill="url(#hR)"/>
+<text x="1385" y="192.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">Your score</text>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(1331.76 225.76) scale(2.21850)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="1385" y="359" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="600" fill="#b01616" text-anchor="middle">Level 1</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" text-anchor="middle"><tspan x="1385" y="401.56" font-weight="400" fill="#1f2a44">Not the</tspan><tspan x="1385" y="438.28" font-weight="400" fill="#1f2a44">average</tspan></text>
+</g>
+<g id="alerts-are-part-of-the-score-and-storage-alone-does-not-count-36-580" data-name="alerts-are-part-of-the-score-and-storage-alone-does-not-count-36-580">
+<rect x="35" y="582" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="581.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="580" width="1464" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(48.86 594.86) scale(1.92270)" fill="url(#ci-orange)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="152" y="650.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Alerts are part of the score, and storage alone does not count</text>
+<text x="152" y="687.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Agencies must reach Level 3 in every part within 320 days of CISA&#x27;s August 20, 2026 guide</text>
+</g>
+</svg>

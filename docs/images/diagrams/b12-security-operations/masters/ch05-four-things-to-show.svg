@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="726" viewBox="0 0 1536 726" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Four things to show for one alert</title>
+<desc id="figure-desc">Four things to show for one alert; pick a real one from last month and try it. The alert: what set it off, which rule, which account and when. The ticket: who got it, linked to the alert. The notes: what they did, with times, and automatic steps too. The ending: was it real, and if yes, how do you know it is fixed. The first two can be automatic and the last two need people, so make every playbook write down what it did.</desc>
+<metadata id="figure-record">
+  <fmw:id>b12-security-operations/ch05-four-things-to-show</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b12-security-operations/05-from-log-warehouse-to-detection.md</fmw:used-in>
+  <fmw:source>docs/books/b12-security-operations/05-from-log-warehouse-to-detection.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="cl-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#2c86f5"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="726" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Four Things to Show for One Alert</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Pick a real one from last month, and try it.</text>
+</g>
+<g id="the-alert" data-name="the-alert">
+<rect x="35" y="136" width="335" height="403" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="333" height="401.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="333" height="400" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H359a10 10 0 0 1 10 10V200Z" fill="url(#hR)"/>
+<text x="202.5" y="176.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">The alert</text>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(140.97 208.47) scale(2.56360)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="202.5" y="352.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="600" fill="#b01616" text-anchor="middle">What set it off?</text>
+<circle cx="63.62" cy="382.88" r="3.83" fill="#c81e1e"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="79.38" y="390.3" font-weight="400" fill="#1f2a44">Which rule, which</tspan><tspan x="79.38" y="419.55" font-weight="400" fill="#1f2a44">account, when</tspan></text>
+</g>
+<g id="the-ticket" data-name="the-ticket">
+<rect x="412" y="136" width="335" height="403" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="413" y="135.5" width="333" height="401.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="413" y="134" width="333" height="400" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M413 200V144a10 10 0 0 1 10-10H736a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="579.5" y="176.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">The ticket</text>
+<g id="icon-doc-1" data-fmw-original="fmw:color:doc" transform="translate(527.5 218) scale(2.17)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-blue)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-blue)"/><path d="M15.5 21H32.5M15.5 28.5H32.5M15.5 36H26" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="579.5" y="352.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="600" fill="#0b3fb8" text-anchor="middle">Who got it?</text>
+<circle cx="440.62" cy="382.88" r="3.83" fill="#1158dc"/>
+<text x="456.38" y="390.3" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Linked to the alert</text>
+</g>
+<g id="the-notes" data-name="the-notes">
+<rect x="789" y="136" width="335" height="403" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="790" y="135.5" width="333" height="401.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="790" y="134" width="333" height="400" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M790 200V144a10 10 0 0 1 10-10H1113a10 10 0 0 1 10 10V200Z" fill="url(#hP)"/>
+<text x="956.5" y="176.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">The notes</text>
+<g id="icon-fluent-chat-48-filled-1" data-fmw-icon="fluent/chat_48_filled.svg" data-fmw-icon-sha256="41738bebf545e5ae0d5d0d3c6efab1a57eb69cebf4276cba7128afaf8b862d39" transform="translate(894.97 208.47) scale(2.56360)" fill="url(#ci-purple)"><path d="M4 24a20 20 0 1 1 10.47 17.59l-8.24 2.34a1.75 1.75 0 0 1-2.16-2.16l2.34-8.24A20 20 0 0 1 4 24m12-3.75c0 .69.56 1.25 1.25 1.25h13.5a1.25 1.25 0 1 0 0-2.5h-13.5c-.69 0-1.25.56-1.25 1.25m1.25 6.25a1.25 1.25 0 1 0 0 2.5h9.5a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="956.5" y="352.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="600" fill="#5a1fcf" text-anchor="middle">What did they do?</text>
+<circle cx="817.62" cy="382.88" r="3.83" fill="#6a35e0"/>
+<text x="833.38" y="390.3" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">With times</text>
+<circle cx="817.62" cy="422.48" r="3.83" fill="#6a35e0"/>
+<text x="833.38" y="429.9" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Automatic steps too</text>
+</g>
+<g id="the-ending" data-name="the-ending">
+<rect x="1166" y="136" width="335" height="403" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1167" y="135.5" width="333" height="401.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1167" y="134" width="333" height="400" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1167 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hG)"/>
+<text x="1333.5" y="176.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">The ending</text>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(1271.97 208.47) scale(2.56360)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="1333.5" y="352.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="600" fill="#076540" text-anchor="middle">Was it real?</text>
+<circle cx="1194.62" cy="382.88" r="3.83" fill="#0a7a4b"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="1210.38" y="390.3" font-weight="400" fill="#1f2a44">If yes, how do you know it</tspan><tspan x="1210.38" y="419.55" font-weight="400" fill="#1f2a44">is fixed?</tspan></text>
+</g>
+<g id="the-first-two-can-be-automatic-the-last-two-need-people-36-570" data-name="the-first-two-can-be-automatic-the-last-two-need-people-36-570">
+<rect x="35" y="572" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="571.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="570" width="1464" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(56 592) scale(1.62)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-orange)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-orange)"/></g>
+<text x="152" y="640.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">The first two can be automatic. The last two need people.</text>
+<text x="152" y="677.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Make every playbook write down what it did</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M373 334L390.8 334" stroke="#5b6f8c" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M388.0 320.0L409.0 334.0L388.0 348.0Z" fill="#5b6f8c"/>
+<path d="M750 334L767.8 334" stroke="#5b6f8c" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M765.0 320.0L786.0 334.0L765.0 348.0Z" fill="#5b6f8c"/>
+<path d="M1127 334L1144.8 334" stroke="#5b6f8c" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1142.0 320.0L1163.0 334.0L1142.0 348.0Z" fill="#5b6f8c"/>
+</g>
+</svg>

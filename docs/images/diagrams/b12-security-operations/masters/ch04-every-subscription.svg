@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="820" viewBox="0 0 1536 820" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">One setting at the top is not enough</title>
+<desc id="figure-desc">One setting at the top is not enough: for the Azure activity log, every subscription needs its own. Setting it only on the top management group looks like it covers everything, but some events in subscriptions A, B and C never travel up. Do both: one setting at the top and one on every subscription, and remove the doubles later. Doubles are fine and gaps are not.</desc>
+<metadata id="figure-record">
+  <fmw:id>b12-security-operations/ch04-every-subscription</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b12-security-operations/04-platform-and-m365-telemetry.md</fmw:used-in>
+  <fmw:source>docs/books/b12-security-operations/04-platform-and-m365-telemetry.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="820" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">One Setting at the Top Is Not Enough</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">For the Azure activity log, every subscription needs its own.</text>
+</g>
+<g id="top-management-group-436-134" data-name="top-management-group-436-134">
+<rect x="435" y="136" width="666" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="436" y="135.5" width="664" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="436" y="134" width="664" height="130" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-tree-1" data-fmw-original="fmw:color:tree" transform="translate(456 156) scale(1.75)"><path d="M24 14V23M10.5 33V27A4 4 0 0 1 14.5 23H33.5A4 4 0 0 1 37.5 27V33" fill="none" stroke="#cf5200" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="16.5" y="2.5" width="15" height="14" rx="2.5" fill="url(#ci-orange)"/><rect x="3" y="31" width="15" height="14" rx="2.5" fill="url(#ci-orange)"/><rect x="30" y="31" width="15" height="14" rx="2.5" fill="url(#ci-orange)"/></g>
+<text x="558" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Set it here only</text>
+<text x="558" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#a04a00">Top management group</text>
+<text x="558" y="234.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Looks like it covers everything</text>
+</g>
+<g id="subscription-a-36-340" data-name="subscription-a-36-340">
+<rect x="35" y="342" width="466" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="341.5" width="464" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="340" width="464" height="140" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(48.86 354.86) scale(2.88405)" fill="url(#ci-slate)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="152" y="410.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Subscription A</text>
+<text x="152" y="446.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Some events never travel up</text>
+</g>
+<g id="subscription-b-536-340" data-name="subscription-b-536-340">
+<rect x="535" y="342" width="466" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="536" y="341.5" width="464" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="536" y="340" width="464" height="140" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-2" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(548.86 354.86) scale(2.88405)" fill="url(#ci-slate)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="652" y="410.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Subscription B</text>
+<text x="652" y="446.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Some events never travel up</text>
+</g>
+<g id="subscription-c-1036-340" data-name="subscription-c-1036-340">
+<rect x="1035" y="342" width="466" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036" y="341.5" width="464" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036" y="340" width="464" height="140" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-3" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(1048.86 354.86) scale(2.88405)" fill="url(#ci-slate)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="1152" y="410.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Subscription C</text>
+<text x="1152" y="446.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Some events never travel up</text>
+</g>
+<g id="do-both-36-520" data-name="do-both-36-520">
+<rect x="35" y="522" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="521.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="520" width="1464" height="126" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(48.86 534.86) scale(1.92270)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="152" y="590.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">Do both</text>
+<text x="152" y="627.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">One at the top, and one on every subscription. Remove the doubles later.</text>
+</g>
+<g id="doubles-are-fine-gaps-are-not-36-664" data-name="doubles-are-fine-gaps-are-not-36-664">
+<rect x="35" y="666" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="665.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="664" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(56 686) scale(1.62)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#4a14c6" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#4a14c6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="734.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Doubles are fine. Gaps are not.</text>
+<text x="152" y="771.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">An assessor can live with the same event twice</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M268 336L268 300L560 300L560 284.9" stroke="#c81e1e" stroke-width="6" fill="none" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<path d="M547 287.5L560 268L573 287.5Z" fill="#c81e1e"/>
+<path d="M768 336L768 300L768 300L768 284.9" stroke="#c81e1e" stroke-width="6" fill="none" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<path d="M755 287.5L768 268L781 287.5Z" fill="#c81e1e"/>
+<path d="M1268 336L1268 300L976 300L976 284.9" stroke="#c81e1e" stroke-width="6" fill="none" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<path d="M963 287.5L976 268L989 287.5Z" fill="#c81e1e"/>
+</g>
+</svg>

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="902" viewBox="0 0 1536 902" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Keeping logs is not watching them</title>
+<desc id="figure-desc">Keeping logs is not watching them; logs only help when someone acts on them. Six planes must send telemetry: identity, cloud platform, Microsoft 365, endpoints, network and data. All six send to the log store, where you can search six months and get back one year. Stop there and nothing happens: it is full of data and there is no alarm, which meets retention but not the review in AU-6. Go on, and rules read it all day, every day; then someone acts and writes it down. A source that was never connected makes no noise either: no data, no alarm and no error.</desc>
+<metadata id="figure-record">
+  <fmw:id>b12-security-operations/ch01-warehouse-not-detection</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b12-security-operations/01-you-cant-defend-what-you-cant-see.md</fmw:used-in>
+  <fmw:source>docs/books/b12-security-operations/01-you-cant-defend-what-you-cant-see.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b12-security-operations/svg/ch01-warehouse-not-detection.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="cl-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#2c86f5"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="cl-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#647ba2"/><stop offset="1" stop-color="#4c648c"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="902" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Keeping Logs Is Not Watching Them</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Logs only help when someone acts on them.</text>
+</g>
+<g id="identity" data-name="identity">
+<rect x="35" y="136" width="226" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="224" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="224" height="140" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(115 151) scale(1.38)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-slate)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-slate)"/></g>
+<text x="148" y="252" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#33475f" text-anchor="middle">Identity</text>
+</g>
+<g id="cloud" data-name="cloud">
+<rect x="283" y="136" width="226" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="284" y="135.5" width="224" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="284" y="134" width="224" height="140" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(363 151) scale(1.38)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-slate)"/></g>
+<text x="396" y="252" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#33475f" text-anchor="middle">Cloud</text>
+</g>
+<g id="microsoft-365" data-name="microsoft-365">
+<rect x="531" y="136" width="226" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="532" y="135.5" width="224" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="532" y="134" width="224" height="140" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-apps-1" data-fmw-original="fmw:color:apps" transform="translate(611 151) scale(1.38)"><rect x="4" y="4" width="18.5" height="18.5" rx="3" fill="url(#ci-slate)"/><rect x="25.5" y="4" width="18.5" height="18.5" rx="3" fill="url(#cl-slate)"/><rect x="4" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#cl-slate)"/><rect x="25.5" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#ci-slate)"/></g>
+<text x="644" y="252" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#33475f" text-anchor="middle">Microsoft 365</text>
+</g>
+<g id="endpoints" data-name="endpoints">
+<rect x="779" y="136" width="226" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="135.5" width="224" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="134" width="224" height="140" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(859 151) scale(1.38)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-slate)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#33486e"/></g>
+<text x="892" y="252" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#33475f" text-anchor="middle">Endpoints</text>
+</g>
+<g id="network" data-name="network">
+<rect x="1027" y="136" width="226" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1028" y="135.5" width="224" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1028" y="134" width="224" height="140" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-mesh-1" data-fmw-original="fmw:color:mesh" transform="translate(1107 151) scale(1.38)"><path d="M24 7L41 24L24 41L7 24ZM7 24H41M24 7L16 24L24 41L32 24Z" fill="none" stroke="#33486e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="7" r="5" fill="url(#ci-slate)"/><circle cx="41" cy="24" r="5" fill="url(#ci-slate)"/><circle cx="24" cy="41" r="5" fill="url(#ci-slate)"/><circle cx="7" cy="24" r="5" fill="url(#ci-slate)"/></g>
+<text x="1140" y="252" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#33475f" text-anchor="middle">Network</text>
+</g>
+<g id="data" data-name="data">
+<rect x="1275" y="136" width="226" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1276" y="135.5" width="224" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1276" y="134" width="224" height="140" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(1355 151) scale(1.38)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-slate)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-slate)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="1388" y="252" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#33475f" text-anchor="middle">Data</text>
+</g>
+<g id="the-log-store-336-338" data-name="the-log-store-336-338">
+<rect x="335" y="340" width="866" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="336" y="339.5" width="864" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="336" y="338" width="864" height="130" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-folder-1" data-fmw-original="fmw:color:folder" transform="translate(356 360) scale(1.75)"><path d="M3 11A3.5 3.5 0 0 1 6.5 7.5H17.5L22 12H41.5A3.5 3.5 0 0 1 45 15.5V20H3Z" fill="url(#ci-blue)"/><path d="M3 17.5H45V37.5A3.5 3.5 0 0 1 41.5 41H6.5A3.5 3.5 0 0 1 3 37.5Z" fill="url(#cl-blue)"/></g>
+<text x="458" y="372" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">All six send to</text>
+<text x="458" y="402" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#0b3fb8">The log store</text>
+<text x="458" y="438" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Six months you can search, one year you can get back</text>
+</g>
+<g id="nothing-happens-36-540" data-name="nothing-happens-36-540">
+<rect x="35" y="542" width="562" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="541.5" width="560" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="540" width="560" height="170" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-archive-48-filled-1" data-fmw-icon="fluent/archive_48_filled.svg" data-fmw-icon-sha256="fc7bf5cb388bd6c247e787641ed08f9ac109e23b4023ac67b8e17b03b8dc6469" transform="translate(47.76 553.76) scale(2.21850)" fill="url(#ci-red)"><path d="M8 17.4q.48.1 1 .1h30q.52 0 1-.1v18.35C40 39.2 37.2 42 33.75 42h-19.5A6.25 6.25 0 0 1 8 35.75zM20.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5zM39 6a3 3 0 0 1 3 3v3.5a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/></g>
+<text x="164" y="574" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">Stop here, and</text>
+<text x="164" y="604" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#b01616">Nothing happens</text>
+<text x="164" y="640.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Full of data, and no alarm</text>
+</g>
+<g id="rules-read-it-660-540" data-name="rules-read-it-660-540">
+<rect x="659" y="542" width="402" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="660" y="541.5" width="400" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="660" y="540" width="400" height="170" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(680 562) scale(1.67)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#4a14c6" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#4a14c6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="778" y="574" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Go on, and</text>
+<text x="778" y="604" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Rules read it</text>
+<text x="682" y="672.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">All day, every day</text>
+</g>
+<g id="someone-acts-1120-540" data-name="someone-acts-1120-540">
+<rect x="1119" y="542" width="382" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1120" y="541.5" width="380" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1120" y="540" width="380" height="170" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-person-2" data-fmw-original="fmw:color:person" transform="translate(1140 562) scale(1.67)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-green)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-green)"/></g>
+<text x="1238" y="574" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Then</text>
+<text x="1238" y="604" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">Someone acts</text>
+<text x="1142" y="672.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">And writes it down</text>
+</g>
+<g id="flow2" data-name="flow2">
+<path d="M460 472L460 519.1" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M447 516.5L460 536L473 516.5Z" fill="#c81e1e"/>
+<path d="M860 472L860 519.1" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M847 516.5L860 536L873 516.5Z" fill="#6a35e0"/>
+<path d="M1064 625L1099.1 625" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1096.5 612L1116 625L1096.5 638Z" fill="#0a7a4b"/>
+</g>
+<g id="a-source-that-was-never-connected-makes-no-noise-either-36-746" data-name="a-source-that-was-never-connected-makes-no-noise-either-36-746">
+<rect x="35" y="748" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="747.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="746" width="1464" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(48.86 760.86) scale(1.92270)" fill="url(#ci-orange)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="152" y="816.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">A source that was never connected makes no noise either</text>
+<text x="152" y="853.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">No data, no alarm and no error</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M148 278V304M396 278V304M644 278V304M892 278V304M1140 278V304M1388 278V304M148 304H1388M768 304V320" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M757 317.5L768 334L779 317.5Z" fill="#5b6f8c"/>
+</g>
+</svg>
