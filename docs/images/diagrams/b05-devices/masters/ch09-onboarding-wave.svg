@@ -4,7 +4,8 @@
 <desc id="figure-desc">Five cards from left to right. Step 1, gated, orange: Prepare, the resource group, tags, network check and a certificate-based onboarding service principal. Step 2, gated, blue: Connect, azcmagent connect with tags through the existing automation tool. Step 3, gated, blue: Baseline: license attestation, machine configuration, Update Manager and Defender for Servers. Step 4, observe, purple: Verify, connected, baseline evaluated, Defender onboarded and ESU coverage where needed. Step 5, gated, green: Close: delete certificate files, rotate or remove the credential and disable the onboarding GPO.</desc>
 <metadata id="figure-record">
   <fmw:id>b05-devices/ch09-onboarding-wave</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b05-devices/09-servers-under-azure-arc.md</fmw:used-in>

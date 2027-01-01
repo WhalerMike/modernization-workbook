@@ -4,7 +4,8 @@
 <desc id="figure-desc">A chain of seven cards: steps 1 to 4 run left to right, then steps 5 to 7 run right to left below them. Step 1, gray, inventory and parse: every linked GPO and every setting, using Get-GPOReport XML and Group Policy analytics. Step 2, orange, classify each setting as required, obsolete, high-risk or redundant. Step 3, blue, crosswalk to the closest Intune surface or none, referring to Appendix A. Step 4, orange, decide and record: migrate, replace, retire, or keep as a dated exception. Step 5, blue, sequence by population: a pilot cohort, then waves, with one authority per workload. Step 6, purple, freeze, then disable links: back up, disable the link per population, and watch. Step 7, green, retire the GPO: archive after the retention window, leaving only dated exceptions. A purple note with a dashed arrow into step 6 reads: evidence gate, the Intune setting reports Succeeded on the population before its GPO link is disabled.</desc>
 <metadata id="figure-record">
   <fmw:id>b05-devices/ch07-sunset-pipeline</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b05-devices/07-the-gpo-sunset-program.md</fmw:used-in>

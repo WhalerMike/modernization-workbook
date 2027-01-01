@@ -4,7 +4,8 @@
 <desc id="figure-desc">Five cards, left to right. Card 1, violet, Record: export the BitLocker recovery keys and the LAPS password, and record the reason and the approval. Card 2, blue, Act on the device: wipe for reuse or disposal, or retire a personal device; the action runs at next check-in. Card 3, slate, Intune: delete the Intune record; on Windows this triggers a retire if none ran. Card 4, orange, Autopilot: deregister from Windows Autopilot if the device is leaving for good, which Microsoft allows only after the Intune record is deleted. Card 5, red, Entra ID: delete the device object last, after a disable period; this permanently deletes the recovery keys stored on it. A note pointing at card 5 reads: hybrid joined, remove in Active Directory and let the change sync.</desc>
 <metadata id="figure-record">
   <fmw:id>b05-devices/ch10-retirement-sequence</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b05-devices/10-operating-and-evidencing-the-fleet.md</fmw:used-in>

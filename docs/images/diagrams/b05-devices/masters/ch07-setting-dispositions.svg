@@ -4,7 +4,8 @@
 <desc id="figure-desc">A decision tree that starts from a gray pill, one GPO setting from the inventory. Question 1, still required in the target operating model: if no, a green card, retire, do not trangray, obsolete, redundant or high-risk. If yes, question 2, native equivalent in the settings catalog or Endpoint security: if yes, a blue card, migrate to an Intune policy, settings catalog including ADMX, or an Endpoint security policy. If no, question 3, a cloud-native pattern that replaces the need rather than the setting: if yes, a blue card, replace with a cloud-native pattern such as Known Folder Move, Universal Print, Windows LAPS or update rings. If no, question 4, can a script enforce and prove it: if yes, an orange interim card, remediation script, detect and fix, licensed per user. If no, a red card, dated exception with owner, reason and review date, where the GPO stays linked for that population only.</desc>
 <metadata id="figure-record">
   <fmw:id>b05-devices/ch07-setting-dispositions</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b05-devices/07-the-gpo-sunset-program.md</fmw:used-in>

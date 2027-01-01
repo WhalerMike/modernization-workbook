@@ -4,7 +4,8 @@
 <desc id="figure-desc">Four cards left to right. A purple card tagged procurement, purchase order, holding the organizational node code and serial number. An arrow labeled phase 2 leads to a blue card tagged OEM or reseller, Autopilot registration, whose group tag holds the node code. An arrow labeled registration creates object leads to a blue card tagged Entra ID, device object, with the node code as an OrderID entry in its physical IDs. A green arrow labeled membership rule leads to a green card tagged Entra ID, dynamic device group, where the Autopilot profile, compliance and configuration are assigned.</desc>
 <metadata id="figure-record">
   <fmw:id>b05-devices/ch04-assignment-carrier</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b05-devices/04-intune-first-onboarding.md</fmw:used-in>

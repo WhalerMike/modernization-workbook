@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three rows of cards. Top row, decision makers: the sponsor and CIO in orange, who own scope, sequence and domain-unjoin timing; the authorizing official in orange, who accepts residual risk and standing exceptions; and the CISO and ISSO in purple, who set baselines, compliance rules and evidence. Middle row: endpoint engineering in blue, which designs and does Intune policy, enrollment and update rings; server infrastructure in blue, which designs and does Arc onboarding, machine configuration and patching; and application owners and packaging in gray, who decide for their app on packages, NTLM and SPN dependencies and test sign-off. Bottom row: security operations in purple, which operates Defender alerts and drift and compliance signals; the help desk in green, which supports with scoped device actions, recovery keys and LAPS; and end users in green, who enroll, pilot and report problems. Arrows run from the sponsor to endpoint engineering labeled scope, from the authorizing official to server infrastructure labeled risk decision, and from the CISO and ISSO to both engineering teams labeled requirements. A dashed two-way arrow labeled consulted connects application owners and endpoint engineering. Endpoint engineering sends signals to security operations and runbooks to the help desk, which supports end users.</desc>
 <metadata id="figure-record">
   <fmw:id>b05-devices/ch06-endpoint-owners</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b05-devices/06-who-owns-the-endpoint.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">A table with four columns: record, its own key, link to Entra ID, and hardware link. Procurement and CMDB: asset tag or purchase order line; no Entra link; serial number. Windows Autopilot registration: registration ID; no reliable link, because the Entra device ID property is being deprecated; serial number plus group tag and purchase order ID. Microsoft Entra ID device object: object ID and deviceId; is the anchor; no serial number on the object. Intune managed device: Intune device ID; azureADDeviceId; serialNumber. Defender for Endpoint machine: machine ID; aadDeviceId, only when Entra joined; no serial in the machine API. Azure Arc machine: Azure resource ID; managed identity principal ID; serial number in detected properties.</desc>
 <metadata id="figure-record">
   <fmw:id>b05-devices/ch03-correlation-keys</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b05-devices/03-where-device-and-server-data-lives.md</fmw:used-in>

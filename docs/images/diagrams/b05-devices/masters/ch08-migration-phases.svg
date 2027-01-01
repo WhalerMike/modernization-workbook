@@ -4,7 +4,8 @@
 <desc id="figure-desc">Seven cards in a chain, phases 1 to 4 left to right and phases 5 to 7 right to left below them, each with a phase number, focus, typical duration and the exit gate. Phase 1, gray, inventory and classify, 3 to 5 weeks, gate: a decision record for every setting and a captured baseline. Phase 2, orange, coexistence planning, 2 to 3 weeks, gate: pilot devices enrolled and co-managed, one authority per workload. Phase 3, blue, baseline authoring, 3 to 4 weeks, gate: policies built, unassigned and peer reviewed. Phase 4, blue, pilot, 4 to 6 weeks, gate: no unexplained conflicts on a representative five percent. Phase 5, blue, workload cutover in four waves, 8 to 12 weeks, gate: each wave watched 72 hours before the next. Phase 6, purple, verification and residual cleanup, about 2 weeks, gate: residual settings cleared and evidence collected. Phase 7, green, formal retirement, about 2 weeks plus a 90-day retention window, gate: GPOs archived and deleted, only dated exceptions remain. A red card beside the chain reads: rollback while a phase is open, remove assignments, return the slider, re-enable the link.</desc>
 <metadata id="figure-record">
   <fmw:id>b05-devices/ch08-migration-phases</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b05-devices/08-gpo-to-intune-policy-migration.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Left to right. A gray card, device attributes on the Entra device object, lists region, department, security tier, device role and environment, written through Microsoft Graph. It feeds a blue card, dynamic device groups, with example rules on extensionAttribute11 and extensionAttribute12. That feeds a blue card, assignment, listing include group, exclude groups for break-glass and staging, and an assignment filter on Intune properties such as join type, ownership, model or OS SKU. The assignment feeds a green card, one owning policy per setting, listing compliance, configuration, endpoint security and app protection. A dashed purple arrow from the compliance policy leads to a purple card, Conditional Access, require device to be marked as compliant, owned by Book 04.</desc>
 <metadata id="figure-record">
   <fmw:id>b05-devices/ch08-targeting-layers</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b05-devices/08-gpo-to-intune-policy-migration.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three blue cards on the left, each feeding a purple card on the right. The first blue card, Microsoft Entra roles for the tenant and directory, lists Conditional Access Administrator, Cloud Device Administrator, Hybrid Identity Administrator, and Intune Administrator marked avoid for daily work. The second, Intune RBAC for workstation management, lists Policy and Profile Manager, Endpoint Security Manager, Application Manager, Help Desk Operator and Read Only Operator, and notes that scope tags limit what each role sees. The third, Azure RBAC for Arc-enabled servers, lists Azure Connected Machine Onboarding and Azure Connected Machine Resource Administrator, and notes that Contributor on a server is an indirect admin. The purple card, labeled Program design, One access model, reads: each team mapped in all three planes, privileged roles eligible through PIM, high-impact changes behind a second approver.</desc>
 <metadata id="figure-record">
   <fmw:id>b05-devices/ch06-three-permission-planes</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b05-devices/06-who-owns-the-endpoint.md</fmw:used-in>

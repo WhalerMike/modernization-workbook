@@ -4,7 +4,8 @@
 <desc id="figure-desc">Five cards in a row, left to right. L0, Record, in gray: desired state written down. L1, Observe, in purple: read-only audits and drift. L2, Advise, in purple: change-set previewed, not applied. L3 ceiling, Gated, in green: human approves, applied through the provider API; the arrow into it is labeled approval reference. L4, Autonomous, in red: no human in the loop, refused by default; the dashed red arrow into it is labeled blocked.</desc>
 <metadata id="figure-record">
   <fmw:id>b05-devices/ch05-actuation-ladder</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b05-devices/05-the-governed-manual-and-retrofit-paths.md</fmw:used-in>

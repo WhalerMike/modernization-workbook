@@ -4,7 +4,8 @@
 <desc id="figure-desc">Left to right. A gray card, administrator, two tenant-wide changes: add computer OUs to the sync scope, and publish the SCP with tenant ID and verified domain in each forest, or push it by GPO. An arrow labelled once per forest leads to a gray card, every domain-joined Windows device: the Automatic Device Join task runs at domain join and sign-in and retries hourly, reads the SCP, and writes a certificate to the computer object. An arrow labelled next sync cycle leads to a blue card, Microsoft Entra ID: device object created, registration completes, users get a Primary Refresh Token. A dashed red line from the device card leads to a red card, missing from every step: no per-device gate, no ownership check, no position check, no reconciliation.</desc>
 <metadata id="figure-record">
   <fmw:id>b05-devices/ch02-the-flip</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b05-devices/02-the-hybrid-join-trap.md</fmw:used-in>

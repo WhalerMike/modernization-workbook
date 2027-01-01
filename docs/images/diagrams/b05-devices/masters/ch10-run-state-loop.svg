@@ -4,7 +4,8 @@
 <desc id="figure-desc">A green card, desired state, lists the policy library: compliance, configuration, endpoint security and update rings. An arrow leads to a blue card, Intune and Defender for Endpoint, which deliver policy and collect per-device status, compliance state and alerts. An arrow leads to a gray card, devices, Windows 11 Entra joined. An arrow labelled reports leads to a purple card, scheduled comparison, listing compliance drift, configuration conflicts, update lag, inventory mismatches and Defender alerts. Two arrows leave it: a green one labelled fix at the source to an orange card, close the finding, either change the policy through change control or remediate the device; and a dashed purple one to a purple card, evidence store, holding audit logs, compliance exports, reports and decision records. A dashed purple arrow also runs from the orange card to the evidence store. An amber arrow labelled change the policy runs from the close the finding card back to the policy library. A dashed blue arrow labelled compliance state runs from the Intune and Defender card to a purple card, Conditional Access, owned by Book 04.</desc>
 <metadata id="figure-record">
   <fmw:id>b05-devices/ch10-run-state-loop</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b05-devices/10-operating-and-evidencing-the-fleet.md</fmw:used-in>

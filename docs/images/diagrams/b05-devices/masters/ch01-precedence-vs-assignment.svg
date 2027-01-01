@@ -4,7 +4,8 @@
 <desc id="figure-desc">Two columns. Left column, gray, Group Policy: precedence by position. Four stacked boxes connected by arrows labelled then: local policy, site-linked GPOs, domain-linked GPOs, and OU-linked GPOs from parent to child. The last box notes that the closest container wins and enforced links override. Right column, blue, Intune: flat assignment. A box of policies assigned to include and exclude groups leads to a purple box, assignment filters evaluated at check-in, which leads to the device. A red box below the device reads: two configuration policies set one setting differently, so the conflict is reported and the setting may not apply.</desc>
 <metadata id="figure-record">
   <fmw:id>b05-devices/ch01-precedence-vs-assignment</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b05-devices/01-why-group-policy-cant-come-to-the-cloud.md</fmw:used-in>
