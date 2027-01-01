@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 The five constraints every phase of the program obeys, and the seven phases and six gates that [Book 01, Chapter 12](../b01-transformation-arc/12-migration-roadmap.md) sets for the whole workbook. One table maps the program's master project plan, which numbers its phases differently, onto those phases and gates. Then the five workstreams that run in parallel, the critical path through them, what the plan needs in licenses, infrastructure and people, the risks that shape it, and the success measures it is judged by.
 :::
 
+![The chapter on one page.](../../images/diagrams/b00-orientation/art/ch05-opening.png){#fig-ch05-opening fig-alt="Chapter overview. The Program Plan: Phases and Gates: Seven phases. Six gates. You cannot skip a gate. Part 1, Get ready: Phases 0 and 1. Look at everything; Design it. Part 2, Try it: Phase 2. One division; Be ready to go back. Part 3, Do it: Phases 3 and 4. Group by group; Turn off the old parts. Part 4, Finish: Phases 5 and 6. AD goes away; Keep it healthy. Rules for every phase: Start from the true source; Admin rights run out; Drift has an owner; Keep the old path until the new one works. Look at all of it before you change any of it."}
+
 ## One plan, three altitudes
 
 The [charter](03-the-charter.md) sets the program's approach in five verbs: **assess** the estate, **define** the target, **plan** the waves, **execute** under control, and **validate and sustain**. The program plan turns those verbs into phases, and each phase into entry work, deliverables and an exit gate.

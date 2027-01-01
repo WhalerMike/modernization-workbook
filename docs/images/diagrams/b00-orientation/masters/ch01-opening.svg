@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Why Modernize, and Why Now: Your directory has been running things no one wrote down. Part 1, What AD does quietly: By where things sit. Who may manage whom; Which settings apply; Who gets in. Part 2, Now the clocks run: Dates you did not pick. Federal policy (M-22-09, BOD 25-01, M-26-14); Support that ends (No more security fixes). Part 3, So run one program: Not a pile of projects. One plan; Steps with gates; Named owners. What the clocks do not say: No rule says &quot;turn off AD&quot;; Some are orders. Some are advice; Read the paper, and check the date. Move AD without writing it down, and you lose how it all worked.</desc>
 <metadata id="figure-record">
   <fmw:id>b00-orientation/ch01-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b00-orientation/01-why-modernize-now.md</fmw:used-in>

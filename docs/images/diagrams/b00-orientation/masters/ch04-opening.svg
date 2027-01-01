@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. The Modernization Principles: Fifteen rules. Each one points to the book with the details. Part 1, Start with the truth: The base. One true source; Every change leaves a record; Keep looking for drift. Part 2, Change the directory: From places to facts. Use facts, not folders; HR starts each account; Look for what is hidden. Part 3, Change the rest: Devices, data, access. Devices and servers; Who gets in; SQL Server. Part 4, Keep it going: People and proof. Teach people; Zero Trust; Go step by step. The main idea: One place says what should be; Other tools make it so; Then you check. When you are stuck, come back to these.</desc>
 <metadata id="figure-record">
   <fmw:id>b00-orientation/ch04-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b00-orientation/04-the-principles.md</fmw:used-in>

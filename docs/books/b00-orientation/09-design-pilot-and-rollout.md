@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 Book 01's Phases 1 to 3 as the program office runs them. Phase 1, Foundation, turns the approved plans into designs and blueprints and builds the shared foundation they need, ending at gate G1. Phase 2, the pilot, proves the full pattern on one division against measured success criteria, with a rollback for every surface, ending at G2. Phase 3, general rollout, scales it in waves defined by attribute values rather than by OUs, ending at G3. For each phase: the milestones, the corrections this book makes to the master plan, and the gate checklist. The working detail stays in the domain books, which are linked throughout.
 :::
 
+![The chapter on one page.](../../images/diagrams/b00-orientation/art/ch09-opening.png){#fig-ch09-opening fig-alt="Chapter overview. Design, Pilot and Rollout: Draw it. Try it on one group. Then do the rest. Part 1, Foundation: Phase 1. Turn plans into designs; Build what all will share. Part 2, Pilot: Phase 2. One division; Measure it; A way back for each part. Part 3, Rollout: Phase 3. In waves; Chosen by facts, not folders; Check after each one. Each phase ends at a gate: G1: the design is ready; G2: the pilot worked; G3: everyone has moved. If the pilot did not work, more people will not fix it."}
+
 ## From approved plans to a moving estate
 
 Pre-flight ends with a committed assessment and no open priority-one findings ([Chapter 08](08-pre-flight-and-assessment.md)). Phase 1 opens by generating the eight modernization plans from it and approving them, the last two steps of that chapter's assessment sequence. The next three phases of [Book 01's roadmap](../b01-transformation-arc/12-migration-roadmap.md) are where the estate starts to move:

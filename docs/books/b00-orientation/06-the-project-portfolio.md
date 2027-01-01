@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 What a complementary project is and the shape every project charter shares. The seven chartered projects in their suggested order, why that order holds and where it bends, and an eighth project, Content Delivery Modernization, that draws on the endpoint and network projects, and how the projects sit inside the program's workstreams and gates. For each project: what it delivers, how its success is judged at pilot scale, what it leaves out, and which book carries it in depth.
 :::
 
+![The chapter on one page.](../../images/diagrams/b00-orientation/art/ch06-opening.png){#fig-ch06-opening fig-alt="Chapter overview. The Complementary Projects: Eight projects, so each team knows its part. Part 1, People and access: Who gets in. 1. Identity; 5. Admin access. Part 2, Devices and network: What they use. 2. Devices; 3. Network; 8. Content delivery. Part 3, Data and apps: What they reach. 6. Databases; 7. Software parts lists. Part 4, Proof: For all of them. 4. Monitoring and evidence. Each project says: What it will deliver; How you know it worked; What it leaves out; Which book has the details. The numbers are a good order, not a law."}
+
 ## Why the program has projects
 
 The Federal Modernization Workbook supplies the principles, the architecture and the governance framing. A program that stopped there would be a reading list. The complementary projects take the gaps the program finds most often and charter each one as executable work, with its own sponsor, lead, domain leads, pilot scope and success criteria.

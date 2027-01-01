@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Pre-Flight: Platform and Assessment: Before you move anything, build the desk and take the list. Part 1, Build the host: One place to work. A Windows Server; One library for all the files; Guard it like a domain controller. Part 2, Look: Do not change. Read what you can; Ask for the rest; Twelve areas of AD. Part 3, Write it down: In the library. What you found; What is wrong. Part 4, Gate G0: Ready to plan. The list is complete; No critical problem is open. Then: Eight plans, one for each area; Someone approves each one. You cannot plan for what you have not found.</desc>
 <metadata id="figure-record">
   <fmw:id>b00-orientation/ch08-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b00-orientation/08-pre-flight-and-assessment.md</fmw:used-in>

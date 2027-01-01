@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. The Complementary Projects: Eight projects, so each team knows its part. Part 1, People and access: Who gets in. 1. Identity; 5. Admin access. Part 2, Devices and network: What they use. 2. Devices; 3. Network; 8. Content delivery. Part 3, Data and apps: What they reach. 6. Databases; 7. Software parts lists. Part 4, Proof: For all of them. 4. Monitoring and evidence. Each project says: What it will deliver; How you know it worked; What it leaves out; Which book has the details. The numbers are a good order, not a law.</desc>
 <metadata id="figure-record">
   <fmw:id>b00-orientation/ch06-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b00-orientation/06-the-project-portfolio.md</fmw:used-in>

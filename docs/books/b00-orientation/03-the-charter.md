@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 The charter of the Federal Modernization Program: why it exists, the problem it solves, its six objectives and its scope. It sets out the guiding principles in short form, turns each success criterion into something a sponsor can measure at a named gate, and describes the five-step approach, the main risks and assumptions, who decides what, and the first steps.
 :::
 
+![The chapter on one page.](../../images/diagrams/b00-orientation/art/ch03-opening.png){#fig-ch03-opening fig-alt="Chapter overview. The Program Charter: One page that says why, what, and who. Part 1, The problem: Rules hidden in AD. Structure no one wrote down; The same fact in many places; Found out too late. Part 2, Six goals: What we want. One true source; Rules you can read; Drift gets caught; Move in waves; No tear-out; Proof as you go. Part 3, How we know: At each gate. Six things to check; Someone signs; With proof. What it does not do: Replace your audit rules; Do the guarding itself (Your tools still do that); Run your move for you. If a sponsor cannot check it, it is not a goal."}
+
 ## What the charter is for
 
 [Chapter 01](01-why-modernize-now.md) made the case for modernizing now. This chapter writes that case down as a commitment. A charter is short on purpose. It doesn't replace the plan ([Chapter 05](05-the-program-plan.md)), the principles ([Chapter 04](04-the-principles.md)) or the decision rights ([Chapter 07](07-who-runs-the-program.md)). It is the page the sponsor signs, and the page every later decision is checked against: is this inside the scope we chartered, does it serve one of the objectives, and does it move a success criterion?

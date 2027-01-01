@@ -14,7 +14,7 @@
       "evidence": [
         "examples/start-kit/README.md:303 — # A large forest, unattended, logging every step; if it stops, run the same line with -Resume.",
         "examples/start-kit/README.md:191 — a missing module fails that collector alone and the run continues",
-        "docs/books/b00-orientation/08-pre-flight-and-assessment.md:236 — with provenance on every file (M-009)."
+        "docs/books/b00-orientation/08-pre-flight-and-assessment.md:238 — with provenance on every file (M-009)."
       ],
       "note": "The re-run procedure is in the kit's README, not on a site page. Book 00 Chapter 08 supplies the gate criterion, not the fix."
     },
