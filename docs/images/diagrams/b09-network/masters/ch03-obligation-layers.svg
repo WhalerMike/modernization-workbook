@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three different things. Goals, from TIC 3.0: four use cases, none called SASE; a catalog of capabilities, which are goals to reach and not products to buy; and CISA can still see on every path you use. Orders with force: outbound DNS through Protective DNS only, under 6 U.S.C. 663 note; BOD 23-02, management pages off the internet or behind a separate enforcement point; BOD 26-02, end-of-support edge devices gone by August 5, 2027; M-26-15, post-quantum key exchange on anything that ends TLS or IPsec; and M-26-14, logs of source and destination addresses, ports and sessions. Your own promises in the security plan: guard the boundary with SC-7, SC-7(4) and SC-7(8); protect data in transit with SC-8, SC-8(1) and AC-4, using TLS or IPsec; and watch, with a second path, under SI-4, CA-7 and CP-8.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch03-obligation-layers</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/03-what-tic-3-requires.md</fmw:used-in>

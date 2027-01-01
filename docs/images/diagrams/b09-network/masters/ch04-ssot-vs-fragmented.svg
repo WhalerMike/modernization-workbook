@@ -4,7 +4,8 @@
 <desc id="figure-desc">Every copy that can be changed can also disagree. Many small stores: Service A and Service B each keep their own customers, and the two drift apart. Which one is right? It takes jobs to compare them, there are two designs and two sets of mistakes, and drift grows with every copy. One source of truth has one writer and one design, and everything in it agrees. From it come a read copy that can be made again any time, a cache that can be thrown away any time, and a separate store as a planned exception for a customer whose rules demand it.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch04-ssot-vs-fragmented</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/04-logical-centralization-and-token-security.md</fmw:used-in>

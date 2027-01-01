@@ -4,7 +4,8 @@
 <desc id="figure-desc">Where Windows RADIUS hands over. NPS today checks against Active Directory computer and user objects, cannot see device health and does not support cloud-only devices. Managed PCs, wired and Wi-Fi, move to a NAC platform that checks the certificate with EAP-TLS and asks Intune for compliance. Remote access moves to a VPN or ZTNA connected to Microsoft Entra ID with SAML, so Conditional Access applies. Devices that cannot sign in go to a limited segment, known by address and behavior. Move each job when its AD objects retire, not on a date.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch07-radius-target</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/07-network-access-control.md</fmw:used-in>

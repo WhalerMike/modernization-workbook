@@ -4,7 +4,8 @@
 <desc id="figure-desc">Turn on network access control in four phases. Weeks 1 to 4, watch: check every port, block nothing, and write down who would fail. Weeks 5 to 10, wired: enforce at workstation ports. Weeks 11 to 14, Wi-Fi: move to the new network, then close the old one. Weeks 15 to 20, devices: tighten each type and test with a rogue device. Skip the watching and the printers go dark, along with badge readers and anything else that cannot sign in.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch07-four-phases</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/07-network-access-control.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Guard the system that steers every office, because whoever controls it decides where all the traffic goes. The governor is one controller with many edges: it sets routes for every office, and its edges face the internet. Protect it with few administrators, strong sign-in and no management page on the internet; a reviewed baseline, so a routing change is a change request; fast patching, with three days for the most dangerous flaws under BOD 26-04; replacing old hardware before support ends under BOD 26-02; and logs kept off the box in the agency&#x27;s own system.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch02-guard-the-governor</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/02-transport-is-physics-control-is-compliance.md</fmw:used-in>

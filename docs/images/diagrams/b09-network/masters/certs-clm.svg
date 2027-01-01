@@ -4,7 +4,8 @@
 <desc id="figure-desc">This book&#x27;s certificates and the engine that renews each. CyberArk Certificate Manager renews and installs the RADIUS server certificate presented in EAP-TLS, certificates for replacement NAC servers (ISE, ClearPass and others) and RadSec, SD-WAN edge and network-device certificates, and those on firewalls, VPN concentrators and load balancers. Intune renews EAP-TLS machine certificates on devices. The NPS administrator renews the NPS extension client certificate for Entra MFA, which is outside Book 07&#x27;s classes. The TLS-inspection signing CA is platform-managed or not X.509, so there is no lifecycle for the CLM platform to manage.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/certs-clm</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/07-network-access-control.md</fmw:used-in>

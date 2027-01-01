@@ -4,7 +4,8 @@
 <desc id="figure-desc">What a branch still needs from a domain controller. A Windows PC leaves to the internet nearby. Through the internet exit, Entra sign-in, Microsoft 365 and other cloud applications keep working with no domain controller. Through a private path, these need one: signing in to the domain, tickets for on-premises services, Group Policy, password changes, hybrid join, and NTLM checks that servers make. If nobody builds the private path, cloud applications keep working while sign-in, policy and password changes fail.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch06-dc-dependencies</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/06-legacy-protocols-on-re-routed-paths.md</fmw:used-in>

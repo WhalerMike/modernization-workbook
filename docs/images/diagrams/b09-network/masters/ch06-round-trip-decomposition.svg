@@ -4,7 +4,8 @@
 <desc id="figure-desc">One screen asks the database 30 questions, one at a time. Today the office to the exit takes 20 to 30 ms one way and the exit to the cloud 40 to 60 ms, so each question takes 120 to 180 ms there and back. A better branch exit cuts the first part to 5 to 15 ms, and each question takes 90 to 150 ms; the branch can only change the first part. Thirty questions one by one take 3.6 to 5.4 seconds today and 2.7 to 4.5 seconds with a better exit, 17 to 25 percent less. Three questions sent together take 0.36 to 0.54 seconds today and 0.27 to 0.45 seconds with a better exit, about ten times less. These are planning numbers; put in your own measurements.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch06-round-trip-decomposition</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/06-legacy-protocols-on-re-routed-paths.md</fmw:used-in>

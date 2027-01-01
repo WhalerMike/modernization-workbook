@@ -4,7 +4,8 @@
 <desc id="figure-desc">A field office reaches Microsoft 365 over three measured paths: a lean path for calls, a bulk path for files and a 5G path for outages. Parity rebuilds one lost packet in each group of four, like RAID parity. Duplication sends a copy on each of two paths, like RAID mirroring. Straight to Microsoft, only path choice helps; through a regional hub, parity protects the leg from office to hub.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch05-more-than-one-path</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/05-sd-wan-sase-and-governed-transport.md</fmw:used-in>

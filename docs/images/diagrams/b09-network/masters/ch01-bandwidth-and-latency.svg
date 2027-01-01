@@ -4,7 +4,8 @@
 <desc id="figure-desc">A bigger pipe does not shorten the trip: bandwidth is how much fits, and latency is how long it takes. If you buy a faster circuit on the same long route, you get more at once but no sooner, because the distance is the same. If you move the exit closer to the office, you get a faster answer, because the detour is gone. An inspection point has an address too: a cloud service far away is still a detour.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch01-bandwidth-and-latency</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/01-why-physics-decides-the-architecture.md</fmw:used-in>

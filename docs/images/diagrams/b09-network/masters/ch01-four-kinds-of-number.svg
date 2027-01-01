@@ -4,7 +4,8 @@
 <desc id="figure-desc">Four kinds of number not to mix in one business case. Fixed by physics or published by a standards body, such as 5 microseconds for each kilometer. Arithmetic that anyone can work out again, such as 7,390 km makes 37 ms. Measured on a real network with a method, such as your own latency samples. Assumed, a planning value to be replaced, such as 5 ms for inspection. A number with no label is treated as an assumption until someone shows otherwise.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch01-four-kinds-of-number</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/01-why-physics-decides-the-architecture.md</fmw:used-in>

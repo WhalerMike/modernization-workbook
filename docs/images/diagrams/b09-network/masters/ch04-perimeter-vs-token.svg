@@ -4,7 +4,8 @@
 <desc id="figure-desc">What guards the data, before and after. Trust the network: Domain A and Domain B each sit behind their own wall with their own database, and the weak point is one long-lived password; steal it once and the store is open. Check every request: Customer A and Customer B each show a token each time to one shared store, and each one sees only its own data. The store has no stored password: a new token is used each time and runs out by itself.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch04-perimeter-vs-token</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/04-logical-centralization-and-token-security.md</fmw:used-in>

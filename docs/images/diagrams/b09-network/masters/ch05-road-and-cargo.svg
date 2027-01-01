@@ -4,7 +4,8 @@
 <desc id="figure-desc">SD-WAN picks the road and SASE checks the cargo, and neither does the other&#x27;s job. SD-WAN, at the branch, chooses a path for each application, encrypts every circuit, switches when a link goes bad and measures each application. SASE security, at a nearby cloud point, filters web and cloud applications, stops malware, opens private applications to the right people and sends logs to CISA. Check where the cloud point is: if it is far from the office, the detour is back.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch05-road-and-cargo</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/05-sd-wan-sase-and-governed-transport.md</fmw:used-in>

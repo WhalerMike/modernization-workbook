@@ -4,7 +4,8 @@
 <desc id="figure-desc">Two meanings of centralize. One source of truth is almost always right: one place has the real answer, copies come from it, and it can live in three regions. One server in one place is sometimes right: far users wait, one failure reaches everyone, and some data must stay elsewhere. Aim for the first, and use the second only as far as it stays safe and cheap.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch04-two-meanings</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/04-logical-centralization-and-token-security.md</fmw:used-in>

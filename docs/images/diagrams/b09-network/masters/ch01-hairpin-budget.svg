@@ -4,7 +4,8 @@
 <desc id="figure-desc">What a cross-country detour costs a voice call, one way from mouth to ear. The target is 150 ms, under which calls feel natural. The phones use 50 to 80 ms coding and smoothing the sound. That leaves 70 to 100 ms for the network. A detour from Seattle to Virginia and back is 7,390 km, at least 37 ms, and longer routes and inspection bring it to about 60 ms. A local exit from Seattle to a nearby region is a few tens of kilometers and takes 5 to 15 ms with inspection included, a planning assumption to replace with your own measurement.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch01-hairpin-budget</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/01-why-physics-decides-the-architecture.md</fmw:used-in>

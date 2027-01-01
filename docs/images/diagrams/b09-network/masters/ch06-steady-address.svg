@@ -4,7 +4,8 @@
 <desc id="figure-desc">What the server sees decides if the connection lives. If the route changes but the address stays the same, the server sees no difference and the connection stays up. If the exit changes and the address is new, the server sees a stranger, the connection drops, and the user signs in again. Give each branch a steady, known exit address; location rules for cloud sign-in depend on it too.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch06-steady-address</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/06-legacy-protocols-on-re-routed-paths.md</fmw:used-in>

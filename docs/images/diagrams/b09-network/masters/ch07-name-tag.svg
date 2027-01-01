@@ -4,7 +4,8 @@
 <desc id="figure-desc">A MAC address is a name tag, not an ID, because anyone can copy it. A printer says it is a printer by sending its MAC address, and so can an attacker with a copied address. A laptop shows a certificate whose key stays on the device, and an attacker cannot copy the key if it is held in the TPM. Use MAC addresses only when a device can do nothing better, and let it reach only the one system it needs.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch07-name-tag</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/07-network-access-control.md</fmw:used-in>

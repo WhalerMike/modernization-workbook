@@ -4,7 +4,8 @@
 <desc id="figure-desc">A proposal for later, not a decision yet. Every device already knows who is signed in, which application is used, and if the device is healthy. The flat network today throws that away: all traffic looks alike, people sign in once and ride for hours, and there are problems nobody can explain. The proposed overlay leases a path, called an OverlayTunnel, that carries user, application, device posture, location, token, lease and certificate chain, ends when its short token ends, and chooses a route for each application. What you gain is proof: each path shows who allowed it, a stolen session ends soon, and traffic leaves nearby. The program watches and records; it does not route packets or end tunnels.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch05-overlay-tunnel</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/05-sd-wan-sase-and-governed-transport.md</fmw:used-in>

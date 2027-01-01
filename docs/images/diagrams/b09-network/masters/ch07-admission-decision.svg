@@ -4,7 +4,8 @@
 <desc id="figure-desc">Before a device gets on the network. First check: can it answer 802.1X? If no, the switch checks if it is a known device type by MAC address; if yes, printers, phones and cameras go to their own segment and reach their own system only; a registered visitor goes to the guest segment with internet only; and an unknown device goes to quarantine. Second check: is its certificate good, from the device identity CA and not revoked? If no, quarantine, with a help page only. Third check: is it healthy in Intune? If not yet, repair, with update servers only. If both checks passed, production, with agency resources under network rules. After it is on, it can be moved at any time by Change of Authorization if its health changes, or at the check every 8 hours.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch07-admission-decision</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/07-network-access-control.md</fmw:used-in>

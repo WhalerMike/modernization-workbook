@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three questions before you copy data. One, who holds the truth? One writer; everything else is a copy. Two, how old may a copy be? Pick the oldest that is still correct. Three, which road does it need? Instant agreement stays in the region, and the rest is sent later. Instant agreement across an ocean costs a round trip every time, so ask for it only where you need it.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch04-three-questions</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/04-logical-centralization-and-token-security.md</fmw:used-in>

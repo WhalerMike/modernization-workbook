@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three parts steer every branch: the manager sets up every edge, the validator checks each edge before it joins, and the controller sends out routes and policy. One internet-facing edge in every office replaces a few well-guarded exits. They need protection of their own: strong sign-in, a fixed baseline and component inventory, fast patching on BOD 26-04 windows, hardware replaced before support ends under BOD 26-02, and logs kept off the box. It has already happened: in ED 26-03 in 2026, attackers used a sign-in bypass in a widely used SD-WAN manager and controller.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch05-governor-attack-surface</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/05-sd-wan-sase-and-governed-transport.md</fmw:used-in>

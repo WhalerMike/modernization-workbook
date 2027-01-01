@@ -4,7 +4,8 @@
 <desc id="figure-desc">Two kinds of traffic on two kinds of road. Traffic that cannot wait, such as voice, sign-in, databases agreeing with each other and clocks, takes the quick road: short, quiet, with small packets. Traffic that can wait, such as backups, snapshots, updates, patches, reports and copies, takes the wide road: big, and it may be slower. SD-WAN gives a better road and fewer bad moments: it avoids poor routes, repairs lost packets and switches fast. It cannot beat the distance: New York to London and back is still at least 56 ms.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch05-path-classes</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/05-sd-wan-sase-and-governed-transport.md</fmw:used-in>

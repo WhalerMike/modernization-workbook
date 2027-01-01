@@ -4,7 +4,8 @@
 <desc id="figure-desc">The countdown for old edge devices under BOD 26-02, counted from February 5, 2026. By May 5, 2026, list devices on CISA&#x27;s end-of-support list and report them. By February 5, 2027, remove listed devices whose support has ended. By August 5, 2027, remove every end-of-support edge device found. By February 5, 2028, keep looking and replace each one before support ends. You are replacing the hardware anyway, so choose the branch design before you order it.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch03-edge-deadlines</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/03-what-tic-3-requires.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Direct internet access fixes one thing. It helps because the detour is gone and traffic leaves near the user. It does not help with protection: no inspection, encryption or monitoring comes with the pipe. It adds a new boundary: the branch is now an outside edge that someone must watch. A bare local exit is faster and less protected, so put the protection in place before the traffic moves.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch02-one-problem</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/02-transport-is-physics-control-is-compliance.md</fmw:used-in>
