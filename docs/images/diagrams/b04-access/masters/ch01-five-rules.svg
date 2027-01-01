@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="534" viewBox="0 0 1536 534" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Five rules, no priority order</title>
+<desc id="figure-desc">The five evaluation rules. One: all must pass, so every policy that applies has to be satisfied. Two: block wins, and one block ends the sign-in. Three: each policy says whether all its controls are needed or any one. Four: a policy applies only if all its assignments match. Five: exclusions win, because excluded beats included, so each exclusion is a hole.</desc>
+<metadata id="figure-record">
+  <fmw:id>b04-access/ch01-five-rules</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b04-access/01-access-is-a-policy-decision.md</fmw:used-in>
+  <fmw:source>docs/books/b04-access/01-access-is-a-policy-decision.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="534" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Five Rules, No Priority Order</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Conditional Access does not work like Group Policy.</text>
+</g>
+<g id="all-must-pass" data-name="all-must-pass">
+<rect x="35" y="136" width="274" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="272" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="272" height="370" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="74" cy="174" r="25" fill="#1158dc"/>
+<text x="74" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(126 186) scale(1.92)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-blue)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="172" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8" text-anchor="middle">All must pass</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="172" y="366" font-weight="400" fill="#1f2a44">Every policy that</tspan><tspan x="172" y="394.8" font-weight="400" fill="#1f2a44">applies has to be</tspan><tspan x="172" y="423.6" font-weight="400" fill="#1f2a44">satisfied</tspan></text>
+</g>
+<g id="block-wins" data-name="block-wins">
+<rect x="333" y="136" width="274" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="334" y="135.5" width="272" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="334" y="134" width="272" height="370" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<circle cx="372" cy="174" r="25" fill="#c81e1e"/>
+<text x="372" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(415.57 177.57) scale(2.26780)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="470" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616" text-anchor="middle">Block wins</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="470" y="366" font-weight="400" fill="#1f2a44">One block ends the</tspan><tspan x="470" y="394.8" font-weight="400" fill="#1f2a44">sign-in</tspan></text>
+</g>
+<g id="all-or-one" data-name="all-or-one">
+<rect x="631" y="136" width="274" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="632" y="135.5" width="272" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="632" y="134" width="272" height="370" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="670" cy="174" r="25" fill="#1158dc"/>
+<text x="670" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(722 186) scale(1.92)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-blue)" fill-rule="evenodd"/></g>
+<text x="768" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8" text-anchor="middle">All or one</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="768" y="366" font-weight="400" fill="#1f2a44">Each policy says if all</tspan><tspan x="768" y="394.8" font-weight="400" fill="#1f2a44">its controls are</tspan><tspan x="768" y="423.6" font-weight="400" fill="#1f2a44">needed, or any one</tspan></text>
+</g>
+<g id="every-condition" data-name="every-condition">
+<rect x="929" y="136" width="274" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="930" y="135.5" width="272" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="930" y="134" width="272" height="370" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="968" cy="174" r="25" fill="#1158dc"/>
+<text x="968" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<g id="icon-fluent-filter-32-filled-1" data-fmw-icon="fluent/filter_32_filled.svg" data-fmw-icon-sha256="a7d1ff6570cad8574a046441709c9e120e3218a26c02e1e58713af321e63ef3e" transform="translate(1011.57 177.57) scale(3.40170)" fill="url(#ci-blue)"><path d="M3 9.25C3 8.56 3.56 8 4.25 8h23.5a1.25 1.25 0 1 1 0 2.5H4.25C3.56 10.5 3 9.94 3 9.25m4 7c0-.69.56-1.25 1.25-1.25h15.5a1.25 1.25 0 1 1 0 2.5H8.25c-.69 0-1.25-.56-1.25-1.25M12.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="1066" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8" text-anchor="middle">Every condition</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="1066" y="366" font-weight="400" fill="#1f2a44">A policy applies only if</tspan><tspan x="1066" y="394.8" font-weight="400" fill="#1f2a44">all its assignments</tspan><tspan x="1066" y="423.6" font-weight="400" fill="#1f2a44">match</tspan></text>
+</g>
+<g id="exclusions-win" data-name="exclusions-win">
+<rect x="1227" y="136" width="274" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1228" y="135.5" width="272" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1228" y="134" width="272" height="370" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<circle cx="1266" cy="174" r="25" fill="#d96a10"/>
+<text x="1266" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<g id="icon-fluent-lock-open-48-filled-1" data-fmw-icon="fluent/lock_open_48_filled.svg" data-fmw-icon-sha256="b95bb54234c7f7a49e1a06ee425e46ab01a011fa8980471c2fedcb6169fbbddb" transform="translate(1309.57 177.57) scale(2.26780)" fill="url(#ci-orange)"><path d="M37 4a9 9 0 0 1 9 9v1.75a1.25 1.25 0 1 1-2.5 0V13a6.5 6.5 0 1 0-13 0v5h2.25C36.2 18 39 20.8 39 24.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5C9 20.8 11.8 18 15.25 18H28v-5a9 9 0 0 1 9-9M24 28.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
+<text x="1364" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00" text-anchor="middle">Exclusions win</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="1364" y="366" font-weight="400" fill="#1f2a44">Excluded beats</tspan><tspan x="1364" y="394.8" font-weight="400" fill="#1f2a44">included, so each one</tspan><tspan x="1364" y="423.6" font-weight="400" fill="#1f2a44">is a hole</tspan></text>
+</g>
+</svg>

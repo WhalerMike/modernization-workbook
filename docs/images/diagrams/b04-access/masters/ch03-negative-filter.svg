@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="666" viewBox="0 0 1536 666" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Why a PAW rule is written as a block</title>
+<desc id="figure-desc">An unregistered device has an empty label. With a rule that applies if the label is PAW, a positive match, the device slips past because the policy doesn&#x27;t apply. With a rule that blocks if the label is not PAW, a negative match, the device is blocked because an empty label is not PAW.</desc>
+<metadata id="figure-record">
+  <fmw:id>b04-access/ch03-negative-filter</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b04-access/03-the-conditional-access-model.md</fmw:used-in>
+  <fmw:source>docs/books/b04-access/03-the-conditional-access-model.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="666" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Why a PAW Rule Is Written as a Block</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">An unregistered device has no label, so a rule that looks for one never sees it.</text>
+</g>
+<g id="rule-apply-if-the-label-is-paw" data-name="rule-apply-if-the-label-is-paw">
+<rect x="30" y="134" width="1476" height="236" rx="13" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="54" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Rule: apply if the label is PAW</text>
+</g>
+<g id="label-empty-54-198" data-name="label-empty-54-198">
+<rect x="53" y="200" width="432" height="149" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="199.5" width="430" height="147.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="198" width="430" height="146" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(74 220) scale(1.62)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-slate)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#33486e"/></g>
+<text x="170" y="232" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Unregistered device</text>
+<text x="170" y="262" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Label: empty</text>
+</g>
+<g id="a-positive-match-570-198" data-name="a-positive-match-570-198">
+<rect x="569" y="200" width="392" height="149" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="570" y="199.5" width="390" height="147.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="570" y="198" width="390" height="146" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-filter-32-filled-1" data-fmw-icon="fluent/filter_32_filled.svg" data-fmw-icon-sha256="a7d1ff6570cad8574a046441709c9e120e3218a26c02e1e58713af321e63ef3e" transform="translate(583.40 213.40) scale(2.66220)" fill="url(#ci-red)"><path d="M3 9.25C3 8.56 3.56 8 4.25 8h23.5a1.25 1.25 0 1 1 0 2.5H4.25C3.56 10.5 3 9.94 3 9.25m4 7c0-.69.56-1.25 1.25-1.25h15.5a1.25 1.25 0 1 1 0 2.5H8.25c-.69 0-1.25-.56-1.25-1.25M12.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="680" y="265.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">A positive match</text>
+</g>
+<g id="device-slips-past-1046-198" data-name="device-slips-past-1046-198">
+<rect x="1045" y="200" width="438" height="149" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1046" y="199.5" width="436" height="147.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1046" y="198" width="436" height="146" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-lock-open-48-filled-1" data-fmw-icon="fluent/lock_open_48_filled.svg" data-fmw-icon-sha256="b95bb54234c7f7a49e1a06ee425e46ab01a011fa8980471c2fedcb6169fbbddb" transform="translate(1059.04 213.04) scale(1.87340)" fill="url(#ci-red)"><path d="M37 4a9 9 0 0 1 9 9v1.75a1.25 1.25 0 1 1-2.5 0V13a6.5 6.5 0 1 0-13 0v5h2.25C36.2 18 39 20.8 39 24.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5C9 20.8 11.8 18 15.25 18H28v-5a9 9 0 0 1 9-9M24 28.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
+<text x="1160" y="267.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Device slips past</text>
+<text x="1160" y="302.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">The policy does not apply</text>
+</g>
+<g id="rule-block-if-the-label-is-not-paw" data-name="rule-block-if-the-label-is-not-paw">
+<rect x="30" y="400" width="1476" height="236" rx="13" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="54" y="440" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">Rule: block if the label is not PAW</text>
+</g>
+<g id="label-empty-54-464" data-name="label-empty-54-464">
+<rect x="53" y="466" width="432" height="149" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="465.5" width="430" height="147.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="464" width="430" height="146" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-laptop-2" data-fmw-original="fmw:color:laptop" transform="translate(74 486) scale(1.62)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-slate)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#33486e"/></g>
+<text x="170" y="498" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Unregistered device</text>
+<text x="170" y="528" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Label: empty</text>
+</g>
+<g id="a-negative-match-570-464" data-name="a-negative-match-570-464">
+<rect x="569" y="466" width="392" height="149" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="570" y="465.5" width="390" height="147.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="570" y="464" width="390" height="146" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-filter-32-filled-2" data-fmw-icon="fluent/filter_32_filled.svg" data-fmw-icon-sha256="a7d1ff6570cad8574a046441709c9e120e3218a26c02e1e58713af321e63ef3e" transform="translate(583.40 479.40) scale(2.66220)" fill="url(#ci-green)"><path d="M3 9.25C3 8.56 3.56 8 4.25 8h23.5a1.25 1.25 0 1 1 0 2.5H4.25C3.56 10.5 3 9.94 3 9.25m4 7c0-.69.56-1.25 1.25-1.25h15.5a1.25 1.25 0 1 1 0 2.5H8.25c-.69 0-1.25-.56-1.25-1.25M12.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="680" y="531.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">A negative match</text>
+</g>
+<g id="device-is-blocked-1046-464" data-name="device-is-blocked-1046-464">
+<rect x="1045" y="466" width="438" height="149" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1046" y="465.5" width="436" height="147.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1046" y="464" width="436" height="146" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(1066 486) scale(1.58)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-green)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1160" y="533.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">Device is blocked</text>
+<text x="1160" y="568.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">An empty label is not PAW</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M488 271L547.8 271" stroke="#c81e1e" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M545.0 257L566 271L545.0 285Z" fill="#c81e1e"/>
+<path d="M964 271L1023.8 271" stroke="#c81e1e" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1021.0 257L1042 271L1021.0 285Z" fill="#c81e1e"/>
+<path d="M488 537L547.8 537" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M545.0 523L566 537L545.0 551Z" fill="#0a7a4b"/>
+<path d="M964 537L1023.8 537" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1021.0 523L1042 537L1021.0 551Z" fill="#0a7a4b"/>
+</g>
+</svg>

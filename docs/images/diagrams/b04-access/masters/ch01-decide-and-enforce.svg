@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="574" viewBox="0 0 1536 574" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">One place decides, many places enforce</title>
+<desc id="figure-desc">The workbook&#x27;s reading of NIST SP 800-207 in Microsoft Entra ID, left to right. Signals: user and group, device and location, application, and risk. Policy engine: Conditional Access weighs every signal against policy and decides. Policy administrator: token issuance issues the token the decision allows, or refuses. Enforcement points: applications and gateways accept only tokens that Entra ID issued.</desc>
+<metadata id="figure-record">
+  <fmw:id>b04-access/ch01-decide-and-enforce</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b04-access/01-access-is-a-policy-decision.md</fmw:used-in>
+  <fmw:source>docs/books/b04-access/01-access-is-a-policy-decision.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="cl-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fae78"/><stop offset="1" stop-color="#15945c"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="574" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">One Place Decides, Many Places Enforce</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Policy lives in one spot, where the agency can read it, test it and prove it.</text>
+</g>
+<g id="signals" data-name="signals">
+<rect x="35" y="136" width="332" height="413" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="330" height="411.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="330" height="410" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H356a10 10 0 0 1 10 10V200Z" fill="url(#hSl)"/>
+<text x="201" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">Signals</text>
+<g id="icon-fluent-radar-20-filled-1" data-fmw-icon="fluent/radar_20_filled.svg" data-fmw-icon-sha256="d4e02bf5a2057e74bacaa2faafafad8e7d4d7ffe6e5ca38add8e88f6e50d34a9" transform="translate(141.84 208.84) scale(5.91600)" fill="url(#ci-slate)"><path d="m14.28 3.24-1.09 1.1a6.5 6.5 0 1 0 1.4 10.26.75.75 0 0 1 1.07 1.06 8 8 0 1 1-1.38-12.42m-3.3 3.3 1.17-1.17a5.1 5.1 0 1 0 1.46 8.24.75.75 0 1 0-1.06-1.06 3.6 3.6 0 1 1-1.56-6.01m4.8-2.32c.3.3.3.77 0 1.06l-4.33 4.33a1.5 1.5 0 1 1-1.06-1.06l4.33-4.33c.3-.3.77-.3 1.06 0m1.47 9.03a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0M16.5 7.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5m1.5 3.75a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0m-.75-1.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5M15 11.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0m-.75-1.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5"/></g>
+<text x="201" y="349" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#33475f" text-anchor="middle">What is known</text>
+<circle cx="63.75" cy="379.85" r="3.91" fill="#5b6f8c"/>
+<text x="79.85" y="387.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">User and group</text>
+<circle cx="63.75" cy="420.33" r="3.91" fill="#5b6f8c"/>
+<text x="79.85" y="427.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Device and location</text>
+<circle cx="63.75" cy="460.81" r="3.91" fill="#5b6f8c"/>
+<text x="79.85" y="468.4" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Application</text>
+<circle cx="63.75" cy="501.29" r="3.91" fill="#5b6f8c"/>
+<text x="79.85" y="508.88" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Risk</text>
+</g>
+<g id="policy-engine" data-name="policy-engine">
+<rect x="413" y="136" width="332" height="413" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="414" y="135.5" width="330" height="411.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="414" y="134" width="330" height="410" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M414 200V144a10 10 0 0 1 10-10H734a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="579" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">Policy engine</text>
+<g id="icon-conditional-access-1" data-icon-id="microsoft:azure:conditional-access" data-icon-sha256="a2b134ba1ea7e774a0e493b3e4e4a8d4b72e5dfc6e1b350960360e1f0c26243a" transform="translate(529 218) scale(5.55556)">
+<defs><linearGradient id="icon-conditional-access-1-e2b13d81-97e0-465a-b9ed-b7f57e1b3f8c" x1="9" y1="16.79" x2="9" y2="1.21" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0078d4" /><stop offset="0.06" stop-color="#0a7cd7" /><stop offset="0.34" stop-color="#2e8ce1" /><stop offset="0.59" stop-color="#4897e9" /><stop offset="0.82" stop-color="#589eed" /><stop offset="1" stop-color="#5ea0ef" /></linearGradient></defs><path d="M16.08,8.44c0,4.57-5.62,8.25-6.85,9a.43.43,0,0,1-.46,0c-1.23-.74-6.85-4.42-6.85-9V2.94a.44.44,0,0,1,.43-.44C6.73,2.39,5.72.5,9,.5s2.27,1.89,6.65,2a.44.44,0,0,1,.43.44Z" fill="#0078d4" /><path d="M15.5,8.48c0,4.2-5.16,7.57-6.29,8.25a.4.4,0,0,1-.42,0C7.66,16.05,2.5,12.68,2.5,8.48v-5A.41.41,0,0,1,2.9,3C6.92,2.93,6,1.21,9,1.21S11.08,2.93,15.1,3a.41.41,0,0,1,.4.4Z" fill="url(#icon-conditional-access-1-e2b13d81-97e0-465a-b9ed-b7f57e1b3f8c)" /><path d="M11.85,7.66h-.4V6.24a2.62,2.62,0,0,0-.7-1.81,2.37,2.37,0,0,0-3.48,0,2.61,2.61,0,0,0-.7,1.81V7.66h-.4A.32.32,0,0,0,5.82,8v3.68a.32.32,0,0,0,.33.32h5.7a.32.32,0,0,0,.33-.32V8A.32.32,0,0,0,11.85,7.66Zm-1.55,0H7.7V6.22a1.43,1.43,0,0,1,.41-1,1.19,1.19,0,0,1,1.78,0,1.56,1.56,0,0,1,.16.2h0a1.4,1.4,0,0,1,.25.79Z" fill="#ffbd02" /><path d="M6.15,7.66h5.7a.32.32,0,0,1,.21.08L5.94,11.9a.33.33,0,0,1-.12-.24V8A.32.32,0,0,1,6.15,7.66Z" fill="#ffe452" /><path d="M11.85,7.66H6.15a.32.32,0,0,0-.21.08l6.12,4.16a.3.3,0,0,0,.12-.24V8A.32.32,0,0,0,11.85,7.66Z" fill="#ffd400" opacity="0.5" />
+</g>
+<text x="579" y="349" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#0b3fb8" text-anchor="middle">Conditional Access</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" text-anchor="middle"><tspan x="579" y="386.44" font-weight="400" fill="#1f2a44">Weighs every signal</tspan><tspan x="579" y="417.72" font-weight="400" fill="#1f2a44">against policy and decides</tspan></text>
+</g>
+<g id="policy-administrator" data-name="policy-administrator">
+<rect x="791" y="136" width="332" height="413" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="792" y="135.5" width="330" height="411.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="792" y="134" width="330" height="410" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M792 200V144a10 10 0 0 1 10-10H1112a10 10 0 0 1 10 10V200Z" fill="url(#hP)"/>
+<text x="957" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">Policy administrator</text>
+<g id="icon-entra-id-1" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(907 218) scale(5.55556)">
+<path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
+  <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
+  <polygon points="4.636 10.199 4.688 10.231 9 12.927 9.001 12.927 9.001 12.927 9.001 5.276 9 5.275 4.636 10.199" fill="#cbf8ff"/>
+  <path d="m17.324,12.078c.751-.469.902-1.457.323-2.111l-4.921-5.551c-.397-.185-.842-.291-1.313-.291-.925,0-1.752.399-2.302,1.026l-.109.123h0s4.364,4.924,4.364,4.924h0s0,0,0,0l-4.365,2.728v4.073c.287,0,.573-.078.823-.234l7.5-4.688Z" fill="#074793"/>
+  <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
+  <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
+</g>
+<text x="957" y="349" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#5a1fcf" text-anchor="middle">Token issuance</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" text-anchor="middle"><tspan x="957" y="386.44" font-weight="400" fill="#1f2a44">Issues the token the</tspan><tspan x="957" y="417.72" font-weight="400" fill="#1f2a44">decision allows, or refuses</tspan></text>
+</g>
+<g id="enforcement-points" data-name="enforcement-points">
+<rect x="1169" y="136" width="332" height="413" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1170" y="135.5" width="330" height="411.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1170" y="134" width="330" height="410" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1170 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hG)"/>
+<text x="1335" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">Enforcement points</text>
+<g id="icon-apps-1" data-fmw-original="fmw:color:apps" transform="translate(1285 218) scale(2.08)"><rect x="4" y="4" width="18.5" height="18.5" rx="3" fill="url(#ci-green)"/><rect x="25.5" y="4" width="18.5" height="18.5" rx="3" fill="url(#cl-green)"/><rect x="4" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#cl-green)"/><rect x="25.5" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#ci-green)"/></g>
+<text x="1335" y="349" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#076540" text-anchor="middle">Apps and gateways</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" text-anchor="middle"><tspan x="1335" y="386.44" font-weight="400" fill="#1f2a44">Accept only tokens that</tspan><tspan x="1335" y="417.72" font-weight="400" fill="#1f2a44">Entra ID issued</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M370 339L391.8 339" stroke="#5b6f8c" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M389.0 325.0L410.0 339.0L389.0 353.0Z" fill="#5b6f8c"/>
+<path d="M748 339L769.8 339" stroke="#5b6f8c" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M767.0 325.0L788.0 339.0L767.0 353.0Z" fill="#5b6f8c"/>
+<path d="M1126 339L1147.8 339" stroke="#5b6f8c" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1145.0 325.0L1166.0 339.0L1145.0 353.0Z" fill="#5b6f8c"/>
+</g>
+</svg>

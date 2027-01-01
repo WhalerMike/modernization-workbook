@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="642" viewBox="0 0 1536 642" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">All three, or leave the glass alone</title>
+<desc id="figure-desc">Three conditions must all hold before emergency access is used: privileged access through PIM is not available; there is an active incident, critical outage or legal duty that cannot wait; and at least two senior administrators know. Then: take only the action needed, end within four hours, review within 24 hours, and replace or re-secure the credential.</desc>
+<metadata id="figure-record">
+  <fmw:id>b04-access/ch06-break-glass-test</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b04-access/06-who-decides-access.md</fmw:used-in>
+  <fmw:source>docs/books/b04-access/06-who-decides-access.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="642" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">All Three, or Leave the Glass Alone</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Convenience and a missed deadline are not emergencies.</text>
+</g>
+<g id="pim-is-not-available-36-134" data-name="pim-is-not-available-36-134">
+<rect x="35" y="136" width="450" height="179" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="448" height="177.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="448" height="176" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-privileged-identity-management-1" data-icon-id="microsoft:azure:pim" data-icon-sha256="dc24256babf9e22aaa67c539e71fb88c0bc67d075826455ed191446c7a924f2c" transform="translate(56 156) scale(4.33333)">
+<defs><linearGradient id="icon-privileged-identity-management-1-uuid-a95f546c-1bab-45e3-a992-32e1ccdf3207" x1="-85" y1="777.516" x2="-85" y2="795.516" gradientTransform="translate(94 795.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#773adc" /><stop offset=".82" stop-color="#a67af4" /></linearGradient><linearGradient id="icon-privileged-identity-management-1-uuid-d4ff18b4-5d19-4aff-aed3-936108a6fc93" x1="7.996" y1="779.969" x2="12.911" y2="785.714" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#225086" /><stop offset="1" stop-color="#0055c5" /></linearGradient><linearGradient id="icon-privileged-identity-management-1-uuid-fd3c4ed0-a5ff-43c4-b07e-a43aa771cccb" x1="9" y1="777.497" x2="9" y2="792.036" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#44dbf9" /><stop offset="1" stop-color="#cbf8ff" /></linearGradient><linearGradient id="icon-privileged-identity-management-1-uuid-1b86b618-fe52-4a1e-ba50-a1aad60142c3" x1="6.97" y1="779.196" x2="6.97" y2="791.703" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6df" /><stop offset="1" stop-color="#0294e4" /></linearGradient><linearGradient id="icon-privileged-identity-management-1-uuid-b51ef80d-2cfc-478a-a38f-46c743bfb91d" x1="12.463" y1="776.546" x2="12.463" y2="788.909" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#041642" /><stop offset="1" stop-color="#041642" stop-opacity=".25" /></linearGradient></defs><circle cx="9" cy="9" r="9" fill="url(#icon-privileged-identity-management-1-uuid-a95f546c-1bab-45e3-a992-32e1ccdf3207)" stroke-width="0" /><g><path d="m15.655,9.667l-5.773-6.512c-.461-.52-1.304-.52-1.766,0l-5.773,6.512c-.446.503-.329,1.263.249,1.625l5.773,3.609c.385.241.884.241,1.269,0l5.773-3.609c.578-.361.694-1.122.249-1.625h0Z" fill="url(#icon-privileged-identity-management-1-uuid-d4ff18b4-5d19-4aff-aed3-936108a6fc93)" stroke-width="0" /><polygon points="5.64 9.845 5.68 9.87 9 11.945 9 11.945 12.359 9.845 12.36 9.845 12.359 9.845 9 6.055 5.64 9.845" fill="url(#icon-privileged-identity-management-1-uuid-fd3c4ed0-a5ff-43c4-b07e-a43aa771cccb)" stroke-width="0" /><g><path d="m9.883,3.154c-.461-.52-1.304-.52-1.766,0l-5.773,6.512c-.446.503-.329,1.263.249,1.625,0,0,2.137,1.336,2.406,1.504.299.186.795.393,1.32.393.478,0,.921-.139,1.29-.375,0,0,0,0,.002,0l1.389-.868-3.359-2.1,3.444-3.885c.423-.483,1.06-.79,1.772-.79.363,0,.706.082,1.012.225l-1.985-2.239v-.002Z" fill="url(#icon-privileged-identity-management-1-uuid-1b86b618-fe52-4a1e-ba50-a1aad60142c3)" stroke-width="0" /><path d="m9,15.081c.221,0,.442-.06.634-.18l5.773-3.609c.578-.361.694-1.122.249-1.625l-5.773-6.512c-.231-.26-.557-.39-.883-.39v12.317Z" fill="url(#icon-privileged-identity-management-1-uuid-b51ef80d-2cfc-478a-a38f-46c743bfb91d)" fill-opacity=".5" isolation="isolate" opacity=".5" stroke-width="0" /></g></g>
+</g>
+<text x="152" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Condition 1</text>
+<text x="152" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">PIM is not available</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="152" y="233.5" font-weight="400" fill="#1f2a44">The normal privileged path is</tspan><tspan x="152" y="262.75" font-weight="400" fill="#1f2a44">down</tspan></text>
+</g>
+<g id="plus" data-name="plus">
+<text x="510" y="236" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="46.2" font-weight="700" fill="#a04a00" text-anchor="middle">+</text>
+<text x="1018" y="236" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="46.2" font-weight="700" fill="#a04a00" text-anchor="middle">+</text>
+</g>
+<g id="it-cannot-wait-544-134" data-name="it-cannot-wait-544-134">
+<rect x="543" y="136" width="450" height="179" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="544" y="135.5" width="448" height="177.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="544" y="134" width="448" height="176" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(556.86 148.86) scale(1.92270)" fill="url(#ci-orange)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="660" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Condition 2</text>
+<text x="660" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">It cannot wait</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="660" y="233.5" font-weight="400" fill="#1f2a44">Active incident, critical outage</tspan><tspan x="660" y="262.75" font-weight="400" fill="#1f2a44">or legal duty</tspan></text>
+</g>
+<g id="two-people-know-1052-134" data-name="two-people-know-1052-134">
+<rect x="1051" y="136" width="450" height="179" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1052" y="135.5" width="448" height="177.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1052" y="134" width="448" height="176" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(1072 156) scale(1.62)"><circle cx="10.5" cy="16" r="5.6" fill="#ea6f0c"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#ea6f0c"/><circle cx="37.5" cy="16" r="5.6" fill="#ea6f0c"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#ea6f0c"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-orange)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-orange)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="1168" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Condition 3</text>
+<text x="1168" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">Two people know</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="1168" y="233.5" font-weight="400" fill="#1f2a44">Senior administrators, at</tspan><tspan x="1168" y="262.75" font-weight="400" fill="#1f2a44">least</tspan></text>
+</g>
+<g id="band" data-name="band">
+<rect x="30" y="396" width="1476" height="216" rx="13" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="54" y="436" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Use the emergency account</text>
+</g>
+<g id="only-the-action-needed-54-456" data-name="only-the-action-needed-54-456">
+<rect x="53" y="458" width="326" height="135" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="457.5" width="324" height="133.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="456" width="324" height="132" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-target-arrow-24-filled-1" data-fmw-icon="fluent/target_arrow_24_filled.svg" data-fmw-icon-sha256="8204d85b00133beb736fd53a9fafcb4ea8ba0a87bc5e4949d774d8046079c13a" transform="translate(68.14 472.14) scale(3.15520)" fill="url(#ci-red)"><path d="M21.78 6.78a.75.75 0 0 0-.53-1.28H18.5V2.75a.75.75 0 0 0-1.28-.53l-2.5 2.5a.8.8 0 0 0-.22.53v2.84l-1.98 1.98a2 2 0 1 0 1.41 1.41l1.98-1.98h2.84q.31 0 .53-.22zM12 2q1.81 0 3.42.6l-1.4 1.41-.18.2A8.02 8.02 0 0 0 4 12a8 8 0 1 0 15.79-1.84l.2-.17 1.4-1.41q.6 1.6.61 3.42A10 10 0 1 1 12 2m0 4q.78 0 1.5.19v1.48l-.41.42-.05.05a4 4 0 1 0 2.82 2.82l.05-.05.42-.41h1.48A6.01 6.01 0 1 1 12 6"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2"><tspan x="156" y="504.48" font-weight="700" fill="#b01616">Only the action</tspan><tspan x="156" y="532.8" font-weight="700" fill="#b01616">needed</tspan></text>
+</g>
+<g id="end-within-four-hours-417-456" data-name="end-within-four-hours-417-456">
+<rect x="416" y="458" width="326" height="135" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="417" y="457.5" width="324" height="133.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="417" y="456" width="324" height="132" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(431.14 472.14) scale(1.57760)" fill="url(#ci-red)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2"><tspan x="519" y="504.48" font-weight="700" fill="#b01616">End within four</tspan><tspan x="519" y="532.8" font-weight="700" fill="#b01616">hours</tspan></text>
+</g>
+<g id="review-within-24-hours-780-456" data-name="review-within-24-hours-780-456">
+<rect x="779" y="458" width="326" height="135" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="457.5" width="324" height="133.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="456" width="324" height="132" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-eye-48-filled-1" data-fmw-icon="fluent/eye_48_filled.svg" data-fmw-icon-sha256="d619fac91ab219c880d649d5ee251267cceb6662c4bf1f01f6b40814be35e174" transform="translate(794.14 472.14) scale(1.57760)" fill="url(#ci-red)"><path d="M41.56 26.13a1.25 1.25 0 0 0 2.38-.76C43.85 25.1 38.84 10 24 10S4.15 25.1 4.06 25.37c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2"><tspan x="882" y="504.48" font-weight="700" fill="#b01616">Review within 24</tspan><tspan x="882" y="532.8" font-weight="700" fill="#b01616">hours</tspan></text>
+</g>
+<g id="replace-the-credential-1143-456" data-name="replace-the-credential-1143-456">
+<rect x="1142" y="458" width="326" height="135" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1143" y="457.5" width="324" height="133.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1143" y="456" width="324" height="132" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(1157.14 472.14) scale(2.36640)" fill="url(#ci-red)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2"><tspan x="1245" y="504.48" font-weight="700" fill="#b01616">Replace the</tspan><tspan x="1245" y="532.8" font-weight="700" fill="#b01616">credential</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M260 314V350H1276V314M768 314V350" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M768 350L768 375.1" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M755 372.5L768 392L781 372.5Z" fill="#c81e1e"/>
+<path d="M380 522L398.4 522" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M396.0 510L414 522L396.0 534Z" fill="#c81e1e"/>
+<path d="M743 522L761.4 522" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M759.0 510L777 522L759.0 534Z" fill="#c81e1e"/>
+<path d="M1106 522L1124.4 522" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1122.0 510L1140 522L1122.0 534Z" fill="#c81e1e"/>
+</g>
+</svg>

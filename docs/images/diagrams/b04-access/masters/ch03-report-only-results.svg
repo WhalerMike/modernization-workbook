@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="824" viewBox="0 0 1536 824" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">What report-only is telling you</title>
+<desc id="figure-desc">The four report-only results. Success: the user already met the policy and would notice nothing. User action required: the user would have been prompted for MFA or terms of use. Failure: the user would have been stopped; this is what a block looks like. Not applied: the policy did not match, for example because the user is excluded.</desc>
+<metadata id="figure-record">
+  <fmw:id>b04-access/ch03-report-only-results</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b04-access/03-the-conditional-access-model.md</fmw:used-in>
+  <fmw:source>docs/books/b04-access/03-the-conditional-access-model.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="824" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">What Report-Only Is Telling You</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Nothing is enforced, but the log shows what would have happened.</text>
+</g>
+<g id="report-only-policy-36-390" data-name="report-only-policy-36-390">
+<rect x="35" y="392" width="332" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="391.5" width="330" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="390" width="330" height="160" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-eye-48-filled-1" data-fmw-icon="fluent/eye_48_filled.svg" data-fmw-icon-sha256="d619fac91ab219c880d649d5ee251267cceb6662c4bf1f01f6b40814be35e174" transform="translate(48.31 404.31) scale(2.07060)" fill="url(#ci-blue)"><path d="M41.56 26.13a1.25 1.25 0 0 0 2.38-.76C43.85 25.1 38.84 10 24 10S4.15 25.1 4.06 25.37c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35"><tspan x="158" y="447.79" font-weight="700" fill="#0b3fb8">Report-only</tspan><tspan x="158" y="479.65" font-weight="700" fill="#0b3fb8">policy</tspan></text>
+</g>
+<g id="already-met-the-policy-560-134" data-name="already-met-the-policy-560-134">
+<rect x="559" y="136" width="942" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="560" y="135.5" width="940" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="560" y="134" width="940" height="150" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(572.31 148.31) scale(2.07060)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="682" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Success</text>
+<text x="682" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#076540">Already met the policy</text>
+<text x="682" y="234" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">The user would notice nothing</text>
+</g>
+<g id="would-have-been-prompted-560-304" data-name="would-have-been-prompted-560-304">
+<rect x="559" y="306" width="942" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="560" y="305.5" width="940" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="560" y="304" width="940" height="150" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(580 326) scale(1.75)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-orange)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-orange)"/></g>
+<text x="682" y="338" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">User action required</text>
+<text x="682" y="368" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#a04a00">Would have been prompted</text>
+<text x="682" y="404" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">For MFA or terms of use</text>
+</g>
+<g id="would-have-been-stopped-560-474" data-name="would-have-been-stopped-560-474">
+<rect x="559" y="476" width="942" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="560" y="475.5" width="940" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="560" y="474" width="940" height="150" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(572.31 488.31) scale(2.07060)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="682" y="508" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">Failure</text>
+<text x="682" y="538" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#b01616">Would have been stopped</text>
+<text x="682" y="574" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">This is what a block looks like</text>
+</g>
+<g id="the-policy-did-not-match-560-644" data-name="the-policy-did-not-match-560-644">
+<rect x="559" y="646" width="942" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="560" y="645.5" width="940" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="560" y="644" width="940" height="150" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-filter-32-filled-1" data-fmw-icon="fluent/filter_32_filled.svg" data-fmw-icon-sha256="a7d1ff6570cad8574a046441709c9e120e3218a26c02e1e58713af321e63ef3e" transform="translate(572.31 658.31) scale(3.10590)" fill="url(#ci-slate)"><path d="M3 9.25C3 8.56 3.56 8 4.25 8h23.5a1.25 1.25 0 1 1 0 2.5H4.25C3.56 10.5 3 9.94 3 9.25m4 7c0-.69.56-1.25 1.25-1.25h15.5a1.25 1.25 0 1 1 0 2.5H8.25c-.69 0-1.25-.56-1.25-1.25M12.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="682" y="678" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Not applied</text>
+<text x="682" y="708" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#33475f">The policy did not match</text>
+<text x="682" y="744" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">For example, the user is excluded</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M370 470H470M470 209.0V719.0" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M470 209L539.1 209" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M536.5 196.0L556 209.0L536.5 222.0Z" fill="#0a7a4b"/>
+<path d="M470 379L539.1 379" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M536.5 366.0L556 379.0L536.5 392.0Z" fill="#d96a10"/>
+<path d="M470 549L539.1 549" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M536.5 536.0L556 549.0L536.5 562.0Z" fill="#c81e1e"/>
+<path d="M470 719L539.1 719" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M536.5 706.0L556 719.0L536.5 732.0Z" fill="#5b6f8c"/>
+</g>
+</svg>

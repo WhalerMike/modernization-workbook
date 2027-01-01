@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="736" viewBox="0 0 1536 736" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Which workloads can Conditional Access block?</title>
+<desc id="figure-desc">Which workload identities Conditional Access can block. A single-tenant service principal assigned to the policy directly is covered. A service principal assigned through a group is not enforced. A managed identity is not covered; use access reviews instead. A multitenant or SaaS app, from Microsoft or a third party, is not covered.</desc>
+<metadata id="figure-record">
+  <fmw:id>b04-access/ch05-workload-coverage</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b04-access/05-applications-and-workload-identities.md</fmw:used-in>
+  <fmw:source>docs/books/b04-access/05-applications-and-workload-identities.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="cl-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ee7f7e"/><stop offset="1" stop-color="#e03b3a"/></linearGradient></defs>
+<rect id="background" width="1536" height="736" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Which Workloads Can Conditional Access Block?</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Only one kind, and only when you name it directly.</text>
+</g>
+<g id="single-tenant-service-principal-36-134" data-name="single-tenant-service-principal-36-134">
+<rect x="35" y="136" width="902" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="900" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="900" height="128" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(56 156) scale(1.58)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-green)" fill-rule="evenodd"/></g>
+<text x="150" y="204.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#076540">Single-tenant service principal</text>
+<text x="150" y="240.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Assigned to the policy directly</text>
+</g>
+<g id="covered-1080-134" data-name="covered-1080-134">
+<rect x="1079" y="136" width="422" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1080" y="135.5" width="420" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1080" y="134" width="420" height="128" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(1093.40 149.40) scale(1.77480)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="1190" y="202.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#076540">Covered</text>
+</g>
+<g id="service-principal-in-a-group-36-280" data-name="service-principal-in-a-group-36-280">
+<rect x="35" y="282" width="902" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="281.5" width="900" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="280" width="900" height="128" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(56 302) scale(1.58)"><circle cx="10.5" cy="16" r="5.6" fill="#e03b3a"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#e03b3a"/><circle cx="37.5" cy="16" r="5.6" fill="#e03b3a"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#e03b3a"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-red)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-red)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="150" y="350.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#b01616">Service principal in a group</text>
+<text x="150" y="386.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Assigned through the group</text>
+</g>
+<g id="not-enforced-1080-280" data-name="not-enforced-1080-280">
+<rect x="1079" y="282" width="422" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1080" y="281.5" width="420" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1080" y="280" width="420" height="128" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(1093.40 295.40) scale(1.77480)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="1190" y="348.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#b01616">Not enforced</text>
+</g>
+<g id="managed-identity-36-426" data-name="managed-identity-36-426">
+<rect x="35" y="428" width="902" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="427.5" width="900" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="426" width="900" height="128" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(56 448) scale(1.58)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-red)"/></g>
+<text x="150" y="496.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#b01616">Managed identity</text>
+<text x="150" y="532.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Use access reviews instead</text>
+</g>
+<g id="not-covered-1080-426" data-name="not-covered-1080-426">
+<rect x="1079" y="428" width="422" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1080" y="427.5" width="420" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1080" y="426" width="420" height="128" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-2" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(1093.40 441.40) scale(1.77480)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="1190" y="494.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#b01616">Not covered</text>
+</g>
+<g id="multitenant-or-saas-app-36-572" data-name="multitenant-or-saas-app-36-572">
+<rect x="35" y="574" width="902" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="573.5" width="900" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="572" width="900" height="128" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-apps-1" data-fmw-original="fmw:color:apps" transform="translate(56 594) scale(1.58)"><rect x="4" y="4" width="18.5" height="18.5" rx="3" fill="url(#ci-red)"/><rect x="25.5" y="4" width="18.5" height="18.5" rx="3" fill="url(#cl-red)"/><rect x="4" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#cl-red)"/><rect x="25.5" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#ci-red)"/></g>
+<text x="150" y="642.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#b01616">Multitenant or SaaS app</text>
+<text x="150" y="678.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Microsoft and third-party</text>
+</g>
+<g id="not-covered-1080-572" data-name="not-covered-1080-572">
+<rect x="1079" y="574" width="422" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1080" y="573.5" width="420" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1080" y="572" width="420" height="128" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-3" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(1093.40 587.40) scale(1.77480)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="1190" y="640.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#b01616">Not covered</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M940 198L1056.5 198" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1053.5 183L1076 198L1053.5 213Z" fill="#0a7a4b"/>
+<path d="M940 344L1056.5 344" stroke="#c81e1e" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1053.5 329L1076 344L1053.5 359Z" fill="#c81e1e"/>
+<path d="M940 490L1056.5 490" stroke="#c81e1e" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1053.5 475L1076 490L1053.5 505Z" fill="#c81e1e"/>
+<path d="M940 636L1056.5 636" stroke="#c81e1e" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1053.5 621L1076 636L1053.5 651Z" fill="#c81e1e"/>
+</g>
+</svg>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="736" viewBox="0 0 1536 736" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">When in doubt, the app is high risk</title>
+<desc id="figure-desc">Four questions that set an application&#x27;s risk tier; stop at the first yes. Not classified yet: R1, until the governance office decides. Any one R1 sign, such as an application permission or no owner: R1. Every R3 sign, such as sign-in scopes only and one small team: R3. Anything else: R2, moderate risk.</desc>
+<metadata id="figure-record">
+  <fmw:id>b04-access/ch06-tier-test</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b04-access/06-who-decides-access.md</fmw:used-in>
+  <fmw:source>docs/books/b04-access/06-who-decides-access.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="736" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">When in Doubt, the App Is High Risk</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Work down the list and stop at the first yes.</text>
+</g>
+<g id="not-classified-yet-36-134" data-name="not-classified-yet-36-134">
+<rect x="35" y="136" width="542" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="540" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="540" height="128" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(56 156) scale(1.46)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#33486e" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#33486e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="144" y="201.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">Not classified yet?</text>
+</g>
+<g id="r0" data-name="r0">
+<rect x="739" y="136" width="762" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="740" y="135.5" width="760" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="740" y="134" width="760" height="128" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-person-warning-48-filled-1" data-fmw-icon="fluent/person_warning_48_filled.svg" data-fmw-icon-sha256="98d7bb7b2d83c50b47ad0e3e7f9a38f0803c5549a46588569864cce9153b62c9" transform="translate(755.04 153.04) scale(1.87340)" fill="url(#ci-red)"><path d="M24 4a10 10 0 1 0 0 20 10 10 0 0 0 0-20M12.25 28A4.25 4.25 0 0 0 8 32.25V33c0 3.76 1.94 6.57 4.92 8.38 2.47 1.5 5.64 2.33 9.1 2.56-.08-.8.06-1.66.46-2.46L29.22 28zm31.24 18h-17a2.5 2.5 0 0 1-2.23-3.62l8.5-17a2.5 2.5 0 0 1 4.47 0l8.5 17A2.5 2.5 0 0 1 43.49 46M36 31a1 1 0 1 0-2 0v6a1 1 0 1 0 2 0zm-1 11.25a1.25 1.25 0 1 0 0-2.5 1.25 1.25 0 0 0 0 2.5"/></g>
+<text x="860" y="212" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="44.1" font-weight="700" fill="#b01616">R1</text>
+<text x="948" y="206" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Until the governance office decides</text>
+</g>
+<g id="any-one-r1-sign-36-280" data-name="any-one-r1-sign-36-280">
+<rect x="35" y="282" width="542" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="281.5" width="540" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="280" width="540" height="128" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-search-2" data-fmw-original="fmw:color:search" transform="translate(56 302) scale(1.46)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#33486e" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#33486e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="144" y="347.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">Any one R1 sign?</text>
+</g>
+<g id="r1" data-name="r1">
+<rect x="739" y="282" width="762" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="740" y="281.5" width="760" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="740" y="280" width="760" height="128" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(755.04 299.04) scale(1.87340)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="860" y="358" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="44.1" font-weight="700" fill="#b01616">R1</text>
+<text x="948" y="352" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Such as an application permission, or no owner</text>
+</g>
+<g id="every-r3-sign-36-426" data-name="every-r3-sign-36-426">
+<rect x="35" y="428" width="542" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="427.5" width="540" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="426" width="540" height="128" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-search-3" data-fmw-original="fmw:color:search" transform="translate(56 448) scale(1.46)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#33486e" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#33486e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="144" y="493.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">Every R3 sign?</text>
+</g>
+<g id="r2" data-name="r2">
+<rect x="739" y="428" width="762" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="740" y="427.5" width="760" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="740" y="426" width="760" height="128" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(755.04 445.04) scale(1.87340)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="860" y="504" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="44.1" font-weight="700" fill="#076540">R3</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="948" y="498" font-weight="400" fill="#1f2a44">Such as sign-in scopes only, and one small</tspan><tspan x="948" y="527.38" font-weight="400" fill="#1f2a44">team</tspan></text>
+</g>
+<g id="anything-else-36-572" data-name="anything-else-36-572">
+<rect x="35" y="574" width="542" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="573.5" width="540" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="572" width="540" height="128" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-filter-32-filled-1" data-fmw-icon="fluent/filter_32_filled.svg" data-fmw-icon-sha256="a7d1ff6570cad8574a046441709c9e120e3218a26c02e1e58713af321e63ef3e" transform="translate(49.59 587.59) scale(2.58825)" fill="url(#ci-slate)"><path d="M3 9.25C3 8.56 3.56 8 4.25 8h23.5a1.25 1.25 0 1 1 0 2.5H4.25C3.56 10.5 3 9.94 3 9.25m4 7c0-.69.56-1.25 1.25-1.25h15.5a1.25 1.25 0 1 1 0 2.5H8.25c-.69 0-1.25-.56-1.25-1.25M12.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="144" y="639.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">Anything else</text>
+</g>
+<g id="r3" data-name="r3">
+<rect x="739" y="574" width="762" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="740" y="573.5" width="760" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="740" y="572" width="760" height="128" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(762 598) scale(1.58)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-orange)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="860" y="650" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="44.1" font-weight="700" fill="#a04a00">R2</text>
+<text x="948" y="644" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Moderate risk</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M580 198L716.5 198" stroke="#c81e1e" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M713.5 183L736 198L713.5 213Z" fill="#c81e1e"/>
+<path d="M580 344L716.5 344" stroke="#c81e1e" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M713.5 329L736 344L713.5 359Z" fill="#c81e1e"/>
+<path d="M580 490L716.5 490" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M713.5 475L736 490L713.5 505Z" fill="#0a7a4b"/>
+<path d="M580 636L716.5 636" stroke="#d96a10" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M713.5 621L736 636L713.5 651Z" fill="#d96a10"/>
+</g>
+</svg>

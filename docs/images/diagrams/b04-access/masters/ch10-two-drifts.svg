@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="650" viewBox="0 0 1536 650" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Every drift is one of two things</title>
+<desc id="figure-desc">When the tenant and the repository differ, the drift is one of two things. Nobody approved it, so it is unauthorized or accidental: fix the tenant by redeploying the repository version, and find out who made the change. It was intended, usually an emergency change: fix the repository by exporting the monitor results first and then opening a pull request.</desc>
+<metadata id="figure-record">
+  <fmw:id>b04-access/ch10-two-drifts</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b04-access/10-access-as-code-and-evidence.md</fmw:used-in>
+  <fmw:source>docs/books/b04-access/10-access-as-code-and-evidence.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="650" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Every Drift Is One of Two Things</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The question is which side is wrong: the tenant or the repository.</text>
+</g>
+<g id="the-tenant-and-the-repository-differ-36-290" data-name="the-tenant-and-the-repository-differ-36-290">
+<rect x="35" y="292" width="332" height="183" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="291.5" width="330" height="181.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="290" width="330" height="180" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(48.86 304.86) scale(1.92270)" fill="url(#ci-orange)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="152" y="330.5" font-weight="700" fill="#a04a00">The tenant and</tspan><tspan x="152" y="360" font-weight="700" fill="#a04a00">the repository</tspan><tspan x="152" y="389.5" font-weight="700" fill="#a04a00">differ</tspan></text>
+</g>
+<g id="nobody-approved-it-500-134" data-name="nobody-approved-it-500-134">
+<rect x="499" y="136" width="452" height="217" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="500" y="135.5" width="450" height="215.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="500" y="134" width="450" height="214" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-person-warning-48-filled-1" data-fmw-icon="fluent/person_warning_48_filled.svg" data-fmw-icon-sha256="98d7bb7b2d83c50b47ad0e3e7f9a38f0803c5549a46588569864cce9153b62c9" transform="translate(512.67 148.67) scale(1.97200)" fill="url(#ci-red)"><path d="M24 4a10 10 0 1 0 0 20 10 10 0 0 0 0-20M12.25 28A4.25 4.25 0 0 0 8 32.25V33c0 3.76 1.94 6.57 4.92 8.38 2.47 1.5 5.64 2.33 9.1 2.56-.08-.8.06-1.66.46-2.46L29.22 28zm31.24 18h-17a2.5 2.5 0 0 1-2.23-3.62l8.5-17a2.5 2.5 0 0 1 4.47 0l8.5 17A2.5 2.5 0 0 1 43.49 46M36 31a1 1 0 1 0-2 0v6a1 1 0 1 0 2 0zm-1 11.25a1.25 1.25 0 1 0 0-2.5 1.25 1.25 0 0 0 0 2.5"/></g>
+<text x="618" y="205.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Nobody approved it</text>
+<text x="618" y="241.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Unauthorized or accidental</text>
+</g>
+<g id="fix-the-tenant-1030-134" data-name="fix-the-tenant-1030-134">
+<rect x="1029" y="136" width="472" height="217" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1030" y="135.5" width="470" height="215.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1030" y="134" width="470" height="214" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-undo-48-filled-1" data-fmw-icon="fluent/arrow_undo_48_filled.svg" data-fmw-icon-sha256="a668e1b5d9413b2af7a3f4dc8d26c1aeec8d9b6db7a86c9f04f648d144868767" transform="translate(1042.67 148.67) scale(1.97200)" fill="url(#ci-red)"><path d="M7 5.5a1.5 1.5 0 1 1 3 0v11.48l7.9-8.06c5.57-6.3 14.95-6.16 19.93-.67 5 5.52 3.38 13.31.03 17.23h-.01l-2.26 2.55-2.54 2.54-4.24 4.16-8.25 8.33-.5.5a1.5 1.5 0 1 1-2.12-2.12l.5-.5 8.25-8.34 4.25-4.17 2.47-2.46 2.18-2.46c2.63-3.09 3.74-9.14.02-13.24-3.74-4.12-11.05-4.37-15.49.67l-.02.03L12.22 19H23.5a1.5 1.5 0 1 1 0 3h-15A1.5 1.5 0 0 1 7 20.5z"/></g>
+<text x="1148" y="206.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#b01616">Fix the tenant</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="1148" y="242.08" font-weight="400" fill="#1f2a44">Redeploy the repository</tspan><tspan x="1148" y="271.98" font-weight="400" fill="#1f2a44">version, and find out who</tspan></text>
+</g>
+<g id="it-was-intended-500-406" data-name="it-was-intended-500-406">
+<rect x="499" y="408" width="452" height="217" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="500" y="407.5" width="450" height="215.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="500" y="406" width="450" height="214" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(512.67 420.67) scale(1.97200)" fill="url(#ci-blue)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="618" y="477.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">It was intended</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="618" y="513.72" font-weight="400" fill="#1f2a44">Usually an emergency</tspan><tspan x="618" y="543.62" font-weight="400" fill="#1f2a44">change</tspan></text>
+</g>
+<g id="fix-the-repository-1030-406" data-name="fix-the-repository-1030-406">
+<rect x="1029" y="408" width="472" height="217" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1030" y="407.5" width="470" height="215.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1030" y="406" width="470" height="214" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-branch-fork-32-filled-1" data-fmw-icon="fluent/branch_fork_32_filled.svg" data-fmw-icon-sha256="5e6159c34fab811cb8871b7c2be3350cba4616b06c6803e3381395f748e6394e" transform="translate(1042.67 420.67) scale(2.95800)" fill="url(#ci-blue)"><path d="M10 11.9a5 5 0 1 0-2 0v8.2a5 5 0 1 0 2 0V18h9a5 5 0 0 0 5-5v-1.1a5 5 0 1 0-2 0V13a3 3 0 0 1-3 3h-9z"/></g>
+<text x="1148" y="478.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8">Fix the repository</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="1148" y="514.08" font-weight="400" fill="#1f2a44">Export the results first, then</tspan><tspan x="1148" y="543.98" font-weight="400" fill="#1f2a44">open a pull request</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M954 241L1007.8 241" stroke="#c81e1e" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1005.0 227L1026 241L1005.0 255Z" fill="#c81e1e"/>
+<path d="M954 513L1007.8 513" stroke="#1158dc" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1005.0 499L1026 513L1005.0 527Z" fill="#1158dc"/>
+<path d="M370 380H436M436 241V513" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M436 241L479.1 241" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M476.5 228L496 241L476.5 254Z" fill="#c81e1e"/>
+<path d="M436 513L479.1 513" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M476.5 500L496 513L476.5 526Z" fill="#1158dc"/>
+</g>
+</svg>
