@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="696" viewBox="0 0 1536 696" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">The setting that hides its own tracks</title>
+<desc id="figure-desc">The setting that hides its own tracks: automatic correction always says all good. With ApplyAndAutoCorrect, a setting is OK, someone changes it, the tool puts it back and it is OK again; the report says always compliant, and nobody knows it was changed. With Audit or ApplyAndMonitor, the setting is OK, someone changes it, the change is reported and you fix it; the report says that it changed and when. If you need to know that it moved, do not let it fix itself. Use silent correction only for small, safe settings.</desc>
+<metadata id="figure-record">
+  <fmw:id>b12-security-operations/ch07-hides-its-tracks</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b12-security-operations/07-patch-configuration-and-baselines.md</fmw:used-in>
+  <fmw:source>docs/books/b12-security-operations/07-patch-configuration-and-baselines.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="696" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">The Setting That Hides Its Own Tracks</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Automatic correction always says &quot;all good.&quot;</text>
+</g>
+<g id="correct-it-by-itself" data-name="correct-it-by-itself">
+<text x="36" y="206" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Correct it by itself</text>
+<rect x="400" y="158" width="176" height="76" rx="8" fill="#5b6f8c"/>
+<text x="488" y="205" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#fff" text-anchor="middle">OK</text>
+</g>
+<g id="flow0" data-name="flow0">
+<path d="M578 196L588.9 196" stroke="#5b6f8c" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<path d="M587.5 189L598 196L587.5 203Z" fill="#5b6f8c"/>
+<rect x="600" y="158" width="176" height="76" rx="8" fill="#d96a10"/>
+<text x="688" y="205" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#fff" text-anchor="middle">Changed</text>
+<path d="M778 196L788.9 196" stroke="#5b6f8c" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<path d="M787.5 189L798 196L787.5 203Z" fill="#5b6f8c"/>
+<rect x="800" y="158" width="176" height="76" rx="8" fill="#c81e1e"/>
+<text x="888" y="205" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#fff" text-anchor="middle">Put back</text>
+<path d="M978 196L988.9 196" stroke="#5b6f8c" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<path d="M987.5 189L998 196L987.5 203Z" fill="#5b6f8c"/>
+<rect x="1000" y="158" width="176" height="76" rx="8" fill="#5b6f8c"/>
+<text x="1088" y="205" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#fff" text-anchor="middle">OK</text>
+</g>
+<g id="correct-it-by-itself2" data-name="correct-it-by-itself2">
+<text x="400" y="272" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#b01616">The report says: always compliant</text>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(1242.67 150.67) scale(1.97200)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+</g>
+<g id="watch-and-report" data-name="watch-and-report">
+<text x="36" y="396" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Watch, and report</text>
+<rect x="400" y="348" width="176" height="76" rx="8" fill="#5b6f8c"/>
+<text x="488" y="395" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#fff" text-anchor="middle">OK</text>
+</g>
+<g id="flow1" data-name="flow1">
+<path d="M578 386L588.9 386" stroke="#5b6f8c" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<path d="M587.5 379L598 386L587.5 393Z" fill="#5b6f8c"/>
+<rect x="600" y="348" width="176" height="76" rx="8" fill="#d96a10"/>
+<text x="688" y="395" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#fff" text-anchor="middle">Changed</text>
+<path d="M778 386L788.9 386" stroke="#5b6f8c" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<path d="M787.5 379L798 386L787.5 393Z" fill="#5b6f8c"/>
+<rect x="800" y="348" width="176" height="76" rx="8" fill="#0a7a4b"/>
+<text x="888" y="395" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#fff" text-anchor="middle">Reported</text>
+<path d="M978 386L988.9 386" stroke="#5b6f8c" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<path d="M987.5 379L998 386L987.5 393Z" fill="#5b6f8c"/>
+<rect x="1000" y="348" width="176" height="76" rx="8" fill="#5b6f8c"/>
+<text x="1088" y="395" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#fff" text-anchor="middle">You fix it</text>
+</g>
+<g id="watch-and-report2" data-name="watch-and-report2">
+<text x="400" y="462" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#076540">The report says: it changed, and when</text>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(1242.67 340.67) scale(1.97200)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+</g>
+<g id="if-you-need-to-know-that-it-moved-do-not-let-it-fix-itself-36-540" data-name="if-you-need-to-know-that-it-moved-do-not-let-it-fix-itself-36-540">
+<rect x="35" y="542" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="541.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="540" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-eye-48-filled-1" data-fmw-icon="fluent/eye_48_filled.svg" data-fmw-icon-sha256="d619fac91ab219c880d649d5ee251267cceb6662c4bf1f01f6b40814be35e174" transform="translate(48.86 554.86) scale(1.92270)" fill="url(#ci-purple)"><path d="M41.56 26.13a1.25 1.25 0 0 0 2.38-.76C43.85 25.1 38.84 10 24 10S4.15 25.1 4.06 25.37c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></g>
+<text x="152" y="610.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">If you need to know that it moved, do not let it fix itself</text>
+<text x="152" y="647.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Use silent correction only for small, safe settings</text>
+</g>
+</svg>

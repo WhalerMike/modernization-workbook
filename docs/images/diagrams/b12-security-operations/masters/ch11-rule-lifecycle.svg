@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="756" viewBox="0 0 1536 756" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">The life of a detection rule</title>
+<desc id="figure-desc">The life of a detection rule: a new rule earns its place. One, write it in the code library with a reason. Two, try it on old data and on a known bad example. Three, alert only: people look every day and count mistakes. Four, make it real: it now opens incidents, with the false-positive rate recorded. Five, review it at least every quarter: does it still fire, do its logs still arrive, was it turned off automatically? Then adjust it and try again. If it is no longer useful, take it out of the library and the SIEM.</desc>
+<metadata id="figure-record">
+  <fmw:id>b12-security-operations/ch11-rule-lifecycle</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b12-security-operations/11-detection-engineering-and-response.md</fmw:used-in>
+  <fmw:source>docs/books/b12-security-operations/11-detection-engineering-and-response.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b12-security-operations/svg/ch11-rule-lifecycle.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="756" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">The Life of a Detection Rule</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">A new rule earns its place.</text>
+</g>
+<g id="write-it-134" data-name="write-it-134">
+<rect x="35" y="136" width="269.2" height="383" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="267.2" height="381.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="267.2" height="380" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="74" cy="174" r="25" fill="#5b6f8c"/>
+<text x="74" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<g id="icon-fluent-code-24-filled-1" data-fmw-icon="fluent/code_24_filled.svg" data-fmw-icon-sha256="99df95507dba8f1c4de8e32c96795c7020cdab2e5cdedd763ba6f70d6e1df82b" transform="translate(115.17 177.57) scale(4.53560)" fill="url(#ci-slate)"><path d="M14.04 1.71a1 1 0 0 1 1.92.58l-6 20a1 1 0 0 1-1.92-.58zM6.3 6.3a1 1 0 0 1 1.42 1.42L3.4 12l4.3 4.3a1 1 0 0 1-1.42 1.4l-5-5a1 1 0 0 1 0-1.4zm10 0a1 1 0 0 1 1.42 0l5 5a1 1 0 0 1 0 1.42l-5 5a1 1 0 0 1-1.42-1.42L20.6 12l-4.3-4.3a1 1 0 0 1 0-1.4"/></g>
+<text x="169.6" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.83" font-weight="700" fill="#33475f" text-anchor="middle">Write it</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" text-anchor="middle"><tspan x="169.6" y="368.48" font-weight="400" fill="#1f2a44">In the code library,</tspan><tspan x="169.6" y="396.64" font-weight="400" fill="#1f2a44">with a reason</tspan></text>
+</g>
+<g id="try-it-on-old-data-134" data-name="try-it-on-old-data-134">
+<rect x="334.2" y="136" width="269.2" height="383" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="335.2" y="135.5" width="267.2" height="381.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="335.2" y="134" width="267.2" height="380" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="373.2" cy="174" r="25" fill="#1158dc"/>
+<text x="373.2" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(422.8 186) scale(1.92)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#0d55d8" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#0d55d8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="468.8" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.83" font-weight="700" fill="#0b3fb8" text-anchor="middle">Try it on old data</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" text-anchor="middle"><tspan x="468.8" y="368.48" font-weight="400" fill="#1f2a44">And on a known bad</tspan><tspan x="468.8" y="396.64" font-weight="400" fill="#1f2a44">example</tspan></text>
+</g>
+<g id="alert-only-134" data-name="alert-only-134">
+<rect x="633.4" y="136" width="269.2" height="383" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="634.4" y="135.5" width="267.2" height="381.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="634.4" y="134" width="267.2" height="380" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<circle cx="672.4" cy="174" r="25" fill="#d96a10"/>
+<text x="672.4" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<g id="icon-fluent-eye-48-filled-1" data-fmw-icon="fluent/eye_48_filled.svg" data-fmw-icon-sha256="d619fac91ab219c880d649d5ee251267cceb6662c4bf1f01f6b40814be35e174" transform="translate(713.57 177.57) scale(2.26780)" fill="url(#ci-orange)"><path d="M41.56 26.13a1.25 1.25 0 0 0 2.38-.76C43.85 25.1 38.84 10 24 10S4.15 25.1 4.06 25.37c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></g>
+<text x="768" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.83" font-weight="700" fill="#a04a00" text-anchor="middle">Alert only</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" text-anchor="middle"><tspan x="768" y="368.48" font-weight="400" fill="#1f2a44">People look every day,</tspan><tspan x="768" y="396.64" font-weight="400" fill="#1f2a44">and count mistakes</tspan></text>
+</g>
+<g id="make-it-real-134" data-name="make-it-real-134">
+<rect x="932.6" y="136" width="269.2" height="383" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="933.6" y="135.5" width="267.2" height="381.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="933.6" y="134" width="267.2" height="380" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<circle cx="971.6" cy="174" r="25" fill="#0a7a4b"/>
+<text x="971.6" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(1012.77 177.57) scale(2.26780)" fill="url(#ci-green)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="1067.2" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.83" font-weight="700" fill="#076540" text-anchor="middle">Make it real</text>
+<text x="1067.2" y="368.48" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44" text-anchor="middle">It now opens incidents</text>
+</g>
+<g id="review-it-134" data-name="review-it-134">
+<rect x="1231.8" y="136" width="269.2" height="383" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1232.8" y="135.5" width="267.2" height="381.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1232.8" y="134" width="267.2" height="380" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<circle cx="1270.8" cy="174" r="25" fill="#6a35e0"/>
+<text x="1270.8" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<g id="icon-fluent-calendar-ltr-48-filled-1" data-fmw-icon="fluent/calendar_ltr_48_filled.svg" data-fmw-icon-sha256="bd50b4aacec7025e03addee40cfbae64062cc109a9719b76b61f80c25eaf55e0" transform="translate(1311.97 177.57) scale(2.26780)" fill="url(#ci-purple)"><path d="M6 12.25C6 8.8 8.8 6 12.25 6h23.5C39.2 6 42 8.8 42 12.25V14H6zm0 4.25v19.25C6 39.2 8.8 42 12.25 42h23.5C39.2 42 42 39.2 42 35.75V16.5zm12 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m6 2.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M15.5 34a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0"/></g>
+<text x="1366.4" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.83" font-weight="700" fill="#5a1fcf" text-anchor="middle">Review it</text>
+<text x="1366.4" y="368.48" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44" text-anchor="middle">At least every quarter</text>
+</g>
+<g id="no-longer-useful-take-it-out-36-600" data-name="no-longer-useful-take-it-out-36-600">
+<rect x="35" y="602" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="601.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="600" width="1464" height="126" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(48.86 614.86) scale(1.92270)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="152" y="670.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">No longer useful? Take it out.</text>
+<text x="152" y="707.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">From the library and from the SIEM</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M306.2 324L317.9 324" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M315.7 313.0L332.2 324.0L315.7 335.0Z" fill="#5b6f8c"/>
+<path d="M605.4 324L617.1 324" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M614.9 313.0L631.4 324.0L614.9 335.0Z" fill="#5b6f8c"/>
+<path d="M904.6 324L916.3 324" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M914.0999999999999 313.0L930.5999999999999 324.0L914.0999999999999 335.0Z" fill="#5b6f8c"/>
+<path d="M1203.8 324L1215.5 324" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1213.3 313.0L1229.8 324.0L1213.3 335.0Z" fill="#5b6f8c"/>
+<path d="M1365 518V556H171V544" stroke="#6a35e0" stroke-width="6" fill="none" stroke-linejoin="round" stroke-dasharray="10 7"/>
+<path d="M171 552V538" stroke="#6a35e0" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M158 537.5L171 518L184 537.5Z" fill="#6a35e0"/>
+<rect x="633.97" y="541.56" width="268.06" height="31.9" rx="5" fill="#fff"/>
+<text x="768" y="564" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#5a1fcf" text-anchor="middle">Adjust it, and try again</text>
+</g>
+</svg>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="908" viewBox="0 0 1536 908" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Use the tool you already own first</title>
+<desc id="figure-desc">Use the tool you already own first; ask this for every cloud you use. Do we already own this cloud&#x27;s own posture tool? Yes: use it for that cloud, such as AWS Config and Security Hub for AWS, or the hardening guide for VMware. Not yet: plan which one you will turn on, such as Security Command Center for Google Cloud or Cloud Guard for Oracle. Before you buy, look up its FedRAMP listing and write down how it fits your boundary. For Azure, and to join the others, use Defender for Cloud: it sees Azure, AWS and Google Cloud and does not see Oracle Cloud. Every finding goes into the same queue, with the same name for each asset.</desc>
+<metadata id="figure-record">
+  <fmw:id>b12-security-operations/ch08-owned-tool-first</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b12-security-operations/08-cloud-native-posture.md</fmw:used-in>
+  <fmw:source>docs/books/b12-security-operations/08-cloud-native-posture.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b12-security-operations/svg/ch08-owned-tool-first.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="908" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Use the Tool You Already Own First</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Ask this for every cloud you use.</text>
+</g>
+<g id="do-we-already-own-this-clouds-own-checking-tool-36-134" data-name="do-we-already-own-this-clouds-own-checking-tool-36-134">
+<rect x="35" y="136" width="702" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="700" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="700" height="140" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(56 156) scale(1.83)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#33486e" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#33486e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="162" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">The question</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35"><tspan x="162" y="198" font-weight="700" fill="#33475f">Do we already own this cloud&#x27;s own</tspan><tspan x="162" y="229.86" font-weight="700" fill="#33475f">checking tool?</tspan></text>
+</g>
+<g id="look-up-its-fedramp-listing-800-134" data-name="look-up-its-fedramp-listing-800-134">
+<rect x="799" y="136" width="702" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="800" y="135.5" width="700" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="800" y="134" width="700" height="140" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(820 156) scale(1.83)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-orange)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="926" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Before you buy</text>
+<text x="926" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#a04a00">Look up its FedRAMP listing</text>
+<text x="926" y="233.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">And write down how it fits your boundary</text>
+</g>
+<g id="use-it-for-that-cloud-36-350" data-name="use-it-for-that-cloud-36-350">
+<rect x="35" y="352" width="702" height="193" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="351.5" width="700" height="191.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="350" width="700" height="190" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(46.84 362.84) scale(2.46500)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="174" y="384" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Yes</text>
+<text x="174" y="414" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#076540">Use it, for that cloud</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="174" y="450.5" font-weight="400" fill="#1f2a44">AWS: Config and Security Hub. VMware: its</tspan><tspan x="174" y="481.05" font-weight="400" fill="#1f2a44">hardening guide.</tspan></text>
+</g>
+<g id="plan-which-one-you-will-turn-on-800-350" data-name="plan-which-one-you-will-turn-on-800-350">
+<rect x="799" y="352" width="702" height="193" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="800" y="351.5" width="700" height="191.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="800" y="350" width="700" height="190" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-calendar-ltr-48-filled-1" data-fmw-icon="fluent/calendar_ltr_48_filled.svg" data-fmw-icon-sha256="bd50b4aacec7025e03addee40cfbae64062cc109a9719b76b61f80c25eaf55e0" transform="translate(810.84 362.84) scale(2.46500)" fill="url(#ci-orange)"><path d="M6 12.25C6 8.8 8.8 6 12.25 6h23.5C39.2 6 42 8.8 42 12.25V14H6zm0 4.25v19.25C6 39.2 8.8 42 12.25 42h23.5C39.2 42 42 39.2 42 35.75V16.5zm12 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m6 2.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M15.5 34a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0"/></g>
+<text x="938" y="384" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Not yet</text>
+<text x="938" y="414" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#a04a00">Plan which one you will turn on</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="938" y="450.5" font-weight="400" fill="#1f2a44">Google: Security Command Center. Oracle: Cloud</tspan><tspan x="938" y="481.05" font-weight="400" fill="#1f2a44">Guard.</tspan></text>
+</g>
+<g id="defender-for-cloud-36-576" data-name="defender-for-cloud-36-576">
+<rect x="35" y="578" width="1466" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="577.5" width="1464" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="576" width="1464" height="140" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(56 598) scale(1.88)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-blue)"/></g>
+<text x="164" y="610" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">For Azure, and to join the others</text>
+<text x="164" y="640" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#0b3fb8">Defender for Cloud</text>
+<text x="164" y="676.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">It sees Azure, AWS and Google. It does not see Oracle.</text>
+</g>
+<g id="every-finding-goes-into-the-same-queue-36-752" data-name="every-finding-goes-into-the-same-queue-36-752">
+<rect x="35" y="754" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="753.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="752" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(56 774) scale(1.62)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-purple)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="822.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Every finding goes into the same queue</text>
+<text x="152" y="859.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">With the same name for each asset</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M386 278L386 327.8" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M372 325.0L386 346L400 325.0Z" fill="#0a7a4b"/>
+<path d="M560 278L560 312L1150 312L1150 329.1" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1137 326.5L1150 346L1163 326.5Z" fill="#d96a10"/>
+</g>
+</svg>

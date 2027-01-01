@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="878" viewBox="0 0 1536 878" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">One label, three places that obey it</title>
+<desc id="figure-desc">One label and three places that obey it, because the label travels with the file. It starts with a file or a message, and the network cannot tell what is in it. Then a Microsoft Purview sensitivity label says what it is, put on by a person or by a rule and kept inside the file. In Microsoft 365, across mail, files and Teams, it blocks sharing outside and finds Social Security numbers. On the laptop, Windows and Mac, it blocks print and USB and watches network copies. In other cloud applications, Defender for Cloud Apps checks uploads and downloads. The label can also lock the file with encryption, so it stays protected wherever it goes. Every block and every override is logged.</desc>
+<metadata id="figure-record">
+  <fmw:id>b12-security-operations/ch09-label-signal-surfaces</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b12-security-operations/09-data-protection-and-classification.md</fmw:used-in>
+  <fmw:source>docs/books/b12-security-operations/09-data-protection-and-classification.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b12-security-operations/svg/ch09-label-signal-surfaces.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="cl-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#7436ee"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="cl-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#647ba2"/><stop offset="1" stop-color="#4c648c"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="878" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">One Label, Three Places That Obey It</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The label travels with the file.</text>
+</g>
+<g id="a-file-or-a-message-36-134" data-name="a-file-or-a-message-36-134">
+<rect x="35" y="136" width="502" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="500" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="500" height="170" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-doc-1" data-fmw-original="fmw:color:doc" transform="translate(56 156) scale(1.83)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-slate)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-slate)"/><path d="M15.5 21H32.5M15.5 28.5H32.5M15.5 36H26" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="162" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">It starts with</text>
+<text x="162" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">A file or a message</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="162" y="233" font-weight="400" fill="#1f2a44">The network cannot tell what is in</tspan><tspan x="162" y="261.6" font-weight="400" fill="#1f2a44">it</tspan></text>
+</g>
+<g id="a-label-says-what-it-is-620-134" data-name="a-label-says-what-it-is-620-134">
+<rect x="619" y="136" width="882" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="620" y="135.5" width="880" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="620" y="134" width="880" height="170" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-tag-48-filled-1" data-fmw-icon="fluent/tag_48_filled.svg" data-fmw-icon-sha256="43fbfd7a3cca70318fb56c875cd62edc6012914d68bf9216661f27b8d12473f5" transform="translate(631.21 147.21) scale(2.36640)" fill="url(#ci-blue)"><path d="M23.49 7.24c.8-.8 1.88-1.24 3-1.24h11.26C40.1 6 42 7.9 42 10.25v11.26c0 1.12-.45 2.2-1.24 3L24.52 40.75a4.25 4.25 0 0 1-6.01 0L7.25 29.5a4.25 4.25 0 0 1 0-6.02zM33.5 17a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"/></g>
+<text x="754" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Then</text>
+<text x="754" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#0b3fb8">A label says what it is</text>
+<text x="754" y="234.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Put on by a person or by a rule, and kept inside the file</text>
+</g>
+<g id="in-microsoft-365" data-name="in-microsoft-365">
+<rect x="35" y="378" width="466" height="313" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="377.5" width="464" height="311.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="376" width="464" height="310" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M36 442V386a10 10 0 0 1 10-10H490a10 10 0 0 1 10 10V442Z" fill="url(#hP)"/>
+<text x="268" y="418.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">In Microsoft 365</text>
+<g id="icon-apps-1" data-fmw-original="fmw:color:apps" transform="translate(226 460) scale(1.75)"><rect x="4" y="4" width="18.5" height="18.5" rx="3" fill="url(#ci-purple)"/><rect x="25.5" y="4" width="18.5" height="18.5" rx="3" fill="url(#cl-purple)"/><rect x="4" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#cl-purple)"/><rect x="25.5" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#ci-purple)"/></g>
+<text x="268" y="574.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="600" fill="#5a1fcf" text-anchor="middle">Mail, files and Teams</text>
+<circle cx="63.62" cy="604.88" r="3.83" fill="#6a35e0"/>
+<text x="79.38" y="612.3" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Blocks sharing outside</text>
+<circle cx="63.62" cy="644.48" r="3.83" fill="#6a35e0"/>
+<text x="79.38" y="651.9" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Finds Social Security numbers</text>
+</g>
+<g id="on-the-laptop" data-name="on-the-laptop">
+<rect x="535" y="378" width="466" height="313" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="536" y="377.5" width="464" height="311.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="536" y="376" width="464" height="310" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M536 442V386a10 10 0 0 1 10-10H990a10 10 0 0 1 10 10V442Z" fill="url(#hP)"/>
+<text x="768" y="418.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">On the laptop</text>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(726 460) scale(1.75)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-purple)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#4a14c6"/></g>
+<text x="768" y="574.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="600" fill="#5a1fcf" text-anchor="middle">Windows and Mac</text>
+<circle cx="563.62" cy="604.88" r="3.83" fill="#6a35e0"/>
+<text x="579.38" y="612.3" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Blocks print and USB</text>
+<circle cx="563.62" cy="644.48" r="3.83" fill="#6a35e0"/>
+<text x="579.38" y="651.9" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Watches network copies</text>
+</g>
+<g id="in-other-cloud-apps" data-name="in-other-cloud-apps">
+<rect x="1035" y="378" width="466" height="313" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036" y="377.5" width="464" height="311.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036" y="376" width="464" height="310" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M1036 442V386a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V442Z" fill="url(#hP)"/>
+<text x="1268" y="418.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">In other cloud apps</text>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(1226 460) scale(1.75)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-purple)"/></g>
+<text x="1268" y="574.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="600" fill="#5a1fcf" text-anchor="middle">Defender for Cloud Apps</text>
+<circle cx="1063.62" cy="604.88" r="3.83" fill="#6a35e0"/>
+<text x="1079.38" y="612.3" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Checks uploads</text>
+<circle cx="1063.62" cy="644.48" r="3.83" fill="#6a35e0"/>
+<text x="1079.38" y="651.9" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Checks downloads</text>
+</g>
+<g id="the-label-can-also-lock-the-file-36-722" data-name="the-label-can-also-lock-the-file-36-722">
+<rect x="35" y="724" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="723.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="722" width="1464" height="126" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-lock-1" data-fmw-original="fmw:color:lock" transform="translate(56 744) scale(1.62)"><path d="M14.5 22V14.5A9.5 9.5 0 0 1 33.5 14.5V22" fill="none" stroke="url(#ci-green)" stroke-width="5" stroke-linejoin="round"/><rect x="7" y="20" width="34" height="25" rx="4" fill="url(#ci-green)"/><circle cx="24" cy="30.5" r="3.6" fill="#fff"/><rect x="22.3" y="31" width="3.4" height="8" rx="1.7" fill="#fff"/></g>
+<text x="152" y="792.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">The label can also lock the file</text>
+<text x="152" y="829.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Then it stays protected, wherever it goes. Every block and every override is logged.</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M540 219L596.5 219" stroke="#1158dc" stroke-width="9" fill="none" stroke-linejoin="round"/>
+<path d="M593.5 204L616 219L593.5 234Z" fill="#1158dc"/>
+<path d="M1060 308V340M268 340H1268" stroke="#1158dc" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M268 340V358" stroke="#1158dc" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M257 355.5L268 372L279 355.5Z" fill="#1158dc"/>
+<path d="M768 340V358" stroke="#1158dc" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M757 355.5L768 372L779 355.5Z" fill="#1158dc"/>
+<path d="M1268 340V358" stroke="#1158dc" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1257 355.5L1268 372L1279 355.5Z" fill="#1158dc"/>
+</g>
+</svg>

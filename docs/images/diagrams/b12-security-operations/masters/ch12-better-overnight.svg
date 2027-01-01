@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="664" viewBox="0 0 1536 664" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">How a bad number looks better overnight</title>
+<desc id="figure-desc">How a bad number looks better overnight; in this example nobody fixed anything. On Monday there are 10 open flaws and 5 are late, so 50 percent are on time. On Tuesday 40 new flaws came in, so 50 are open and the same 5 are still late, and the number says 90 percent on time. Count these two instead: how many you closed on time, and how many are late right now.</desc>
+<metadata id="figure-record">
+  <fmw:id>b12-security-operations/ch12-better-overnight</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b12-security-operations/12-evidence-metrics-and-continuous-monitoring.md</fmw:used-in>
+  <fmw:source>docs/books/b12-security-operations/12-evidence-metrics-and-continuous-monitoring.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient></defs>
+<rect id="background" width="1536" height="664" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">How a Bad Number Looks Better Overnight</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">An example. Nobody fixed anything.</text>
+</g>
+<g id="dots" data-name="dots">
+<text x="36" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b2a5b">Monday</text>
+<rect x="230" y="166" width="24" height="28" rx="5" fill="#c81e1e"/>
+<rect x="262" y="166" width="24" height="28" rx="5" fill="#c81e1e"/>
+<rect x="294" y="166" width="24" height="28" rx="5" fill="#c81e1e"/>
+<rect x="326" y="166" width="24" height="28" rx="5" fill="#c81e1e"/>
+<rect x="358" y="166" width="24" height="28" rx="5" fill="#c81e1e"/>
+<rect x="390" y="166" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="422" y="166" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="454" y="166" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="486" y="166" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="518" y="166" width="24" height="28" rx="5" fill="#1158dc"/>
+<text x="1476" y="196" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00" text-anchor="end">50 percent on time</text>
+<text x="1476" y="230" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44" text-anchor="end">10 open, 5 late</text>
+<text x="36" y="392" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b2a5b">Tuesday</text>
+<rect x="230" y="356" width="24" height="28" rx="5" fill="#c81e1e"/>
+<rect x="262" y="356" width="24" height="28" rx="5" fill="#c81e1e"/>
+<rect x="294" y="356" width="24" height="28" rx="5" fill="#c81e1e"/>
+<rect x="326" y="356" width="24" height="28" rx="5" fill="#c81e1e"/>
+<rect x="358" y="356" width="24" height="28" rx="5" fill="#c81e1e"/>
+<rect x="390" y="356" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="422" y="356" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="454" y="356" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="486" y="356" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="518" y="356" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="550" y="356" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="582" y="356" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="614" y="356" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="646" y="356" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="678" y="356" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="710" y="356" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="742" y="356" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="774" y="356" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="806" y="356" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="838" y="356" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="870" y="356" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="902" y="356" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="934" y="356" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="966" y="356" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="998" y="356" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="230" y="394" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="262" y="394" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="294" y="394" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="326" y="394" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="358" y="394" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="390" y="394" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="422" y="394" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="454" y="394" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="486" y="394" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="518" y="394" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="550" y="394" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="582" y="394" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="614" y="394" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="646" y="394" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="678" y="394" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="710" y="394" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="742" y="394" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="774" y="394" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="806" y="394" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="838" y="394" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="870" y="394" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="902" y="394" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="934" y="394" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="966" y="394" width="24" height="28" rx="5" fill="#1158dc"/>
+<rect x="998" y="394" width="24" height="28" rx="5" fill="#1158dc"/>
+<text x="1476" y="386" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540" text-anchor="end">90 percent on time</text>
+<text x="1476" y="420" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44" text-anchor="end">50 open, 5 late</text>
+<text x="230" y="472" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#b01616">40 new flaws came in. The same 5 are still late.</text>
+</g>
+<g id="count-these-two-instead-36-508" data-name="count-these-two-instead-36-508">
+<rect x="35" y="510" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="509.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="508" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(56 530) scale(1.62)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-purple)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="578.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Count these two instead</text>
+<text x="152" y="615.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">How many you closed on time, and how many are late right now</text>
+</g>
+</svg>

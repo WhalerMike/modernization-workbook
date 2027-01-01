@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="696" viewBox="0 0 1536 696" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">People are messy, malware is often on time</title>
+<desc id="figure-desc">People are messy and malware is often on time: how a computer asking DNS for the same name can give itself away. When a person is browsing, the gaps between lookups are all different. When malware is calling home, the lookups come at a regular interval, in this example every 60 seconds all day. Good programs can be regular too, so put update checks and monitors on a list with an owner and an end date.</desc>
+<metadata id="figure-record">
+  <fmw:id>b12-security-operations/ch11-on-time</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b12-security-operations/11-detection-engineering-and-response.md</fmw:used-in>
+  <fmw:source>docs/books/b12-security-operations/11-detection-engineering-and-response.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="696" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">People Are Messy. Malware Is Often On Time.</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">How a computer asking for the same name can give itself away.</text>
+</g>
+<g id="a-person-browsing" data-name="a-person-browsing">
+<text x="36" y="206" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">A person browsing</text>
+<g id="connector-1">
+<path d="M400 220L1290 220" stroke="#8fa3bd" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<rect x="420" y="168" width="12" height="52" rx="4" fill="#0a7a4b"/>
+<rect x="442" y="168" width="12" height="52" rx="4" fill="#0a7a4b"/>
+<rect x="458" y="168" width="12" height="52" rx="4" fill="#0a7a4b"/>
+<rect x="560" y="168" width="12" height="52" rx="4" fill="#0a7a4b"/>
+<rect x="571" y="168" width="12" height="52" rx="4" fill="#0a7a4b"/>
+<rect x="690" y="168" width="12" height="52" rx="4" fill="#0a7a4b"/>
+<rect x="702" y="168" width="12" height="52" rx="4" fill="#0a7a4b"/>
+<rect x="718" y="168" width="12" height="52" rx="4" fill="#0a7a4b"/>
+<rect x="730" y="168" width="12" height="52" rx="4" fill="#0a7a4b"/>
+<rect x="905" y="168" width="12" height="52" rx="4" fill="#0a7a4b"/>
+<rect x="1010" y="168" width="12" height="52" rx="4" fill="#0a7a4b"/>
+<rect x="1022" y="168" width="12" height="52" rx="4" fill="#0a7a4b"/>
+<rect x="1200" y="168" width="12" height="52" rx="4" fill="#0a7a4b"/>
+<rect x="1215" y="168" width="12" height="52" rx="4" fill="#0a7a4b"/>
+<text x="400" y="262" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#076540">The gaps are all different</text>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(1358 156) scale(1.75)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-green)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-green)"/></g>
+</g>
+<g id="malware-calling-home" data-name="malware-calling-home">
+<text x="36" y="396" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Malware calling home</text>
+<g id="connector-2">
+<path d="M400 410L1290 410" stroke="#8fa3bd" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<rect x="420" y="358" width="12" height="52" rx="4" fill="#c81e1e"/>
+<rect x="484" y="358" width="12" height="52" rx="4" fill="#c81e1e"/>
+<rect x="548" y="358" width="12" height="52" rx="4" fill="#c81e1e"/>
+<rect x="612" y="358" width="12" height="52" rx="4" fill="#c81e1e"/>
+<rect x="676" y="358" width="12" height="52" rx="4" fill="#c81e1e"/>
+<rect x="740" y="358" width="12" height="52" rx="4" fill="#c81e1e"/>
+<rect x="804" y="358" width="12" height="52" rx="4" fill="#c81e1e"/>
+<rect x="868" y="358" width="12" height="52" rx="4" fill="#c81e1e"/>
+<rect x="932" y="358" width="12" height="52" rx="4" fill="#c81e1e"/>
+<rect x="996" y="358" width="12" height="52" rx="4" fill="#c81e1e"/>
+<rect x="1060" y="358" width="12" height="52" rx="4" fill="#c81e1e"/>
+<rect x="1124" y="358" width="12" height="52" rx="4" fill="#c81e1e"/>
+<rect x="1188" y="358" width="12" height="52" rx="4" fill="#c81e1e"/>
+<rect x="1252" y="358" width="12" height="52" rx="4" fill="#c81e1e"/>
+<text x="400" y="452" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#b01616">Every 60 seconds, all day</text>
+<g id="icon-fluent-bot-48-filled-1" data-fmw-icon="fluent/bot_48_filled.svg" data-fmw-icon-sha256="94ed49b7a6de6211728bceb6b51cc9588e70460b18f9674de4d0788268ace22c" transform="translate(1350.31 338.31) scale(2.07060)" fill="url(#ci-red)"><path d="M25.25 5.25a1.25 1.25 0 1 0-2.5 0V7h-7.5A4.25 4.25 0 0 0 11 11.25v8.5C11 22.1 12.9 24 15.25 24h17.5C35.1 24 37 22.1 37 19.75v-8.5C37 8.9 35.1 7 32.75 7h-7.5zM19 18a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m12.5-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M8 32.25C8 29.9 9.9 28 12.25 28h23.5C38.1 28 40 29.9 40 32.25v1.05c0 3.15-1.53 5.89-4.34 7.79C32.9 42.96 28.94 44 24 44s-8.9-1.04-11.66-2.91C9.54 39.19 8 36.45 8 33.3z"/></g>
+</g>
+<g id="good-programs-can-be-regular-too-36-540" data-name="good-programs-can-be-regular-too-36-540">
+<rect x="35" y="542" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="541.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="540" width="1464" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(56 562) scale(1.62)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-orange)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="610.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Good programs can be regular too</text>
+<text x="152" y="647.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Put update checks and monitors on a list, with an owner and an end date</text>
+</g>
+</svg>

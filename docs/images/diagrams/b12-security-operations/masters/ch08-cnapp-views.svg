@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="782" viewBox="0 0 1536 782" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Five views of the same cloud</title>
+<desc id="figure-desc">Five views of the same cloud, each asking a different question. Settings: is it set up wrong, supporting CM-6. Workloads: is there a known flaw, RA-5. Exposure: who can reach it, SC-7. Rights: is there too much access, AC-6. Code: is it wrong before it ships, SA-11. Put together they can show a road for an attacker: open to the internet, with a known flaw, and with rights to the database is one urgent finding. It goes into the same queue as everything else, with the asset&#x27;s name and the time.</desc>
+<metadata id="figure-record">
+  <fmw:id>b12-security-operations/ch08-cnapp-views</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b12-security-operations/08-cloud-native-posture.md</fmw:used-in>
+  <fmw:source>docs/books/b12-security-operations/08-cloud-native-posture.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b12-security-operations/svg/ch08-cnapp-views.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="782" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Five Views of the Same Cloud</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Each one asks a different question.</text>
+</g>
+<g id="settings" data-name="settings">
+<rect x="35" y="136" width="278" height="233" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="276" height="231.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="276" height="230" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(135 155) scale(1.62)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-slate)" fill-rule="evenodd"/></g>
+<text x="174" y="274" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f" text-anchor="middle">Settings</text>
+<text x="174" y="308" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44" text-anchor="middle">Is it set up wrong?</text>
+<text x="174" y="344" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#5b6f8c" text-anchor="middle">CM-6</text>
+</g>
+<g id="workloads" data-name="workloads">
+<rect x="332" y="136" width="278" height="233" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="333" y="135.5" width="276" height="231.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="333" y="134" width="276" height="230" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(424.86 147.86) scale(3.84540)" fill="url(#ci-slate)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="471" y="274" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f" text-anchor="middle">Workloads</text>
+<text x="471" y="308" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44" text-anchor="middle">Is there a known flaw?</text>
+<text x="471" y="344" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#5b6f8c" text-anchor="middle">RA-5</text>
+</g>
+<g id="exposure" data-name="exposure">
+<rect x="629" y="136" width="278" height="233" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="630" y="135.5" width="276" height="231.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="630" y="134" width="276" height="230" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(729 155) scale(1.62)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#33486e" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#33486e" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#33486e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="768" y="274" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f" text-anchor="middle">Exposure</text>
+<text x="768" y="308" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44" text-anchor="middle">Who can reach it?</text>
+<text x="768" y="344" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#5b6f8c" text-anchor="middle">SC-7</text>
+</g>
+<g id="rights" data-name="rights">
+<rect x="926" y="136" width="278" height="233" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="927" y="135.5" width="276" height="231.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="927" y="134" width="276" height="230" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(1018.86 147.86) scale(2.88405)" fill="url(#ci-slate)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="1065" y="274" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f" text-anchor="middle">Rights</text>
+<text x="1065" y="308" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44" text-anchor="middle">Too much access?</text>
+<text x="1065" y="344" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#5b6f8c" text-anchor="middle">AC-6</text>
+</g>
+<g id="code" data-name="code">
+<rect x="1223" y="136" width="278" height="233" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1224" y="135.5" width="276" height="231.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1224" y="134" width="276" height="230" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-code-24-filled-1" data-fmw-icon="fluent/code_24_filled.svg" data-fmw-icon-sha256="99df95507dba8f1c4de8e32c96795c7020cdab2e5cdedd763ba6f70d6e1df82b" transform="translate(1315.86 147.86) scale(3.84540)" fill="url(#ci-slate)"><path d="M14.04 1.71a1 1 0 0 1 1.92.58l-6 20a1 1 0 0 1-1.92-.58zM6.3 6.3a1 1 0 0 1 1.42 1.42L3.4 12l4.3 4.3a1 1 0 0 1-1.42 1.4l-5-5a1 1 0 0 1 0-1.4zm10 0a1 1 0 0 1 1.42 0l5 5a1 1 0 0 1 0 1.42l-5 5a1 1 0 0 1-1.42-1.42L20.6 12l-4.3-4.3a1 1 0 0 1 0-1.4"/></g>
+<text x="1362" y="274" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f" text-anchor="middle">Code</text>
+<text x="1362" y="308" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44" text-anchor="middle">Wrong before it ships?</text>
+<text x="1362" y="344" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#5b6f8c" text-anchor="middle">SA-11</text>
+</g>
+<g id="a-road-for-an-attacker-36-430" data-name="a-road-for-an-attacker-36-430">
+<rect x="35" y="432" width="1466" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="431.5" width="1464" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="430" width="1464" height="160" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-road-cone-48-filled-1" data-fmw-icon="fluent/road_cone_48_filled.svg" data-fmw-icon-sha256="d0085da5c91cf507d64ec2dfb546fe0aedd355369cd2bcd7ca6cf8a8f04f1574" transform="translate(46.84 442.84) scale(2.46500)" fill="url(#ci-red)"><path d="M22.39 4a2.5 2.5 0 0 0-2.43 1.91A651 651 0 0 1 15.19 24H25.5a1.5 1.5 0 1 1 0 3H14.36l-1.1 4H27.5a1.5 1.5 0 0 1 0 3H12.44q-.97 3.6-1.86 7H5.5a1.5 1.5 0 0 0 0 3h37a1.5 1.5 0 1 0 0-3h-5.08L28.05 5.86A2.5 2.5 0 0 0 25.63 4z"/></g>
+<text x="174" y="464" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">Put together</text>
+<text x="174" y="494" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="33.6" font-weight="700" fill="#b01616">A road for an attacker</text>
+<text x="174" y="531" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Open to the internet, with a known flaw, and with rights to the database: one urgent finding</text>
+</g>
+<g id="it-goes-into-the-same-queue-as-everything-else-36-626" data-name="it-goes-into-the-same-queue-as-everything-else-36-626">
+<rect x="35" y="628" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="627.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="626" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(56 648) scale(1.62)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-purple)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="696.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">It goes into the same queue as everything else</text>
+<text x="152" y="733.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">With the asset&#x27;s name and the time</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M174 368V396M471 368V396M768 368V396M1065 368V396M1362 368V396M174 396H1362M768 396V412" stroke="#c81e1e" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M757 409.5L768 426L779 409.5Z" fill="#c81e1e"/>
+</g>
+</svg>
