@@ -46,12 +46,12 @@
 <circle cx="974" cy="353.76" r="4.08" fill="#d96a10"/>
 <text x="990.8" y="361.68" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">When to look again</text>
 </g>
-<g id="no-gap-belongs-in-neither-36-470" data-name="no-gap-belongs-in-neither-36-470">
+<g id="every-gap-goes-on-one-of-them-36-470" data-name="every-gap-goes-on-one-of-them-36-470">
 <rect x="35" y="472" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
 <rect x="36" y="471.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
 <rect x="36" y="470" width="1464" height="126" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
 <g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(48.86 484.86) scale(1.92270)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
-<text x="152" y="540.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">No gap belongs in neither</text>
+<text x="152" y="540.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Every gap goes on one of them</text>
 <text x="152" y="577.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">And &quot;permanent&quot; still gets a review date</text>
 </g>
 </svg>
