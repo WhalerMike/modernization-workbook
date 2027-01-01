@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="786" viewBox="0 0 1536 786" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Kinds of AI Identity</title>
+<desc id="figure-desc">Chapter overview. Kinds of AI Identity: Ask one question: when it opens a door, whose badge does it use? Part 1, Your badge: It works for you. It can go where you can. Part 2, Its own badge: It works alone. Only what you gave it. Part 3, A badge like a person&#x27;s: It has a mailbox. Only if it must. Part 4, No badge: A saved key. Nobody can see it. What it runs as today: A regular app (Most AI); A managed identity (Azure keeps the key); A trusted partner (No key to store). New: Microsoft agent IDs: One mold (It holds the key); Many copies (Each has a name); A sponsor (Required). The model does not sign in. The thing around it does. That is what you need to find.</desc>
+<metadata id="figure-record">
+  <fmw:id>b17-ai-identity/ch04-opening</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b17-ai-identity/04-kinds-of-ai-identity.md</fmw:used-in>
+  <fmw:source>docs/books/b17-ai-identity/04-kinds-of-ai-identity.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="cl-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#647ba2"/><stop offset="1" stop-color="#4c648c"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="786" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Kinds of AI Identity</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Ask one question: when it opens a door, whose badge does it use?</text>
+</g>
+<g id="your-badge" data-name="your-badge">
+<rect x="29" y="130" width="335" height="205" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="30" y="129.5" width="333" height="203.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="30" y="128" width="333" height="202" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M30 220V138a10 10 0 0 1 10-10H353a10 10 0 0 1 10 10V220Z" fill="url(#hB)"/>
+<text x="50" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="72" cy="174" r="24" fill="#fff"/>
+<text x="72" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#1158dc" text-anchor="middle">1</text>
+<text x="110" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">Your badge</text>
+<text x="110" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">It works for you</text>
+</g>
+<g id="it-can-go-where-you-can-0-238" data-name="it-can-go-where-you-can-0-238">
+<rect x="50" y="238" width="293" height="74" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="1.7"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(64 251) scale(1)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-blue)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-blue)"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="124" y="269" font-weight="700" fill="#0b3fb8">It can go where</tspan><tspan x="124" y="296" font-weight="700" fill="#0b3fb8">you can</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="its-own-badge" data-name="its-own-badge">
+<rect x="410" y="130" width="335" height="205" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="411" y="129.5" width="333" height="203.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="411" y="128" width="333" height="202" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M411 220V138a10 10 0 0 1 10-10H734a10 10 0 0 1 10 10V220Z" fill="url(#hB)"/>
+<text x="431" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="453" cy="174" r="24" fill="#fff"/>
+<text x="453" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#1158dc" text-anchor="middle">2</text>
+<text x="491" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">Its own badge</text>
+<text x="491" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">It works alone</text>
+</g>
+<g id="only-what-you-gave-it-1-238" data-name="only-what-you-gave-it-1-238">
+<rect x="431" y="238" width="293" height="74" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="1.7"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(440.60 246.60) scale(1.77480)" fill="url(#ci-blue)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="505" y="269" font-weight="700" fill="#0b3fb8">Only what you</tspan><tspan x="505" y="296" font-weight="700" fill="#0b3fb8">gave it</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="a-badge-like-a-persons" data-name="a-badge-like-a-persons">
+<rect x="791" y="130" width="335" height="205" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="792" y="129.5" width="333" height="203.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="792" y="128" width="333" height="202" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M792 220V138a10 10 0 0 1 10-10H1115a10 10 0 0 1 10 10V220Z" fill="url(#hO)"/>
+<text x="812" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="834" cy="174" r="24" fill="#fff"/>
+<text x="834" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#d96a10" text-anchor="middle">3</text>
+<text x="872" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="700" fill="#fff">A badge like a person&#x27;s</text>
+<text x="872" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">It has a mailbox</text>
+</g>
+<g id="only-if-it-must-2-238" data-name="only-if-it-must-2-238">
+<rect x="812" y="238" width="293" height="74" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.7"/>
+<g id="icon-fluent-mail-48-filled-1" data-fmw-icon="fluent/mail_48_filled.svg" data-fmw-icon-sha256="2f903b425345300e8b2a7f2b2aad8ab093e3f059699892e31e5498d2bece44b8" transform="translate(821.60 246.60) scale(1.18320)" fill="url(#ci-orange)"><path d="M4.02 13.75A6.25 6.25 0 0 1 10.25 8h27.5a6.25 6.25 0 0 1 6.24 5.83L24 24.35zM4 16.57v17.18C4 37.2 6.8 40 10.25 40h27.5C41.2 40 44 37.2 44 33.75v-17.1L24.58 26.87c-.36.2-.8.2-1.17 0z"/></g>
+<text x="886" y="282.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#a04a00">Only if it must</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="no-badge" data-name="no-badge">
+<rect x="1172" y="130" width="335" height="205" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1173" y="129.5" width="333" height="203.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1173" y="128" width="333" height="202" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M1173 220V138a10 10 0 0 1 10-10H1496a10 10 0 0 1 10 10V220Z" fill="url(#hR)"/>
+<text x="1193" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="1215" cy="174" r="24" fill="#fff"/>
+<text x="1215" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#c81e1e" text-anchor="middle">4</text>
+<text x="1253" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">No badge</text>
+<text x="1253" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">A saved key</text>
+</g>
+<g id="nobody-can-see-it-3-238" data-name="nobody-can-see-it-3-238">
+<rect x="1193" y="238" width="293" height="74" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.7"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(1202.60 246.60) scale(1.18320)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="1267" y="282.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#b01616">Nobody can see it</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="what-it-runs-as-today-350" data-name="what-it-runs-as-today-350">
+<rect x="30" y="350" width="1476" height="146" rx="13" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="54" y="388" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">What it runs as today</text>
+</g>
+<g id="a-regular-app-b0-350" data-name="a-regular-app-b0-350">
+<rect x="54" y="404" width="466.67" height="72" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.7"/>
+<g id="icon-apps-1" data-fmw-original="fmw:color:apps" transform="translate(68 418) scale(0.92)"><rect x="4" y="4" width="18.5" height="18.5" rx="3" fill="url(#ci-slate)"/><rect x="25.5" y="4" width="18.5" height="18.5" rx="3" fill="url(#cl-slate)"/><rect x="4" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#cl-slate)"/><rect x="25.5" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#ci-slate)"/></g>
+<text x="122" y="435" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#33475f">A regular app</text>
+<text x="122" y="458" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="400" fill="#1f2a44">Most AI</text>
+</g>
+<g id="a-managed-identity-b1-350" data-name="a-managed-identity-b1-350">
+<rect x="534.67" y="404" width="466.67" height="72" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.7"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(548.67 418) scale(0.92)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-slate)"/></g>
+<text x="602.67" y="435" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#33475f">A managed identity</text>
+<text x="602.67" y="458" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="400" fill="#1f2a44">Azure keeps the key</text>
+</g>
+<g id="a-trusted-partner-b2-350" data-name="a-trusted-partner-b2-350">
+<rect x="1015.33" y="404" width="466.67" height="72" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.7"/>
+<g id="icon-fluent-link-48-filled-1" data-fmw-icon="fluent/link_48_filled.svg" data-fmw-icon-sha256="266ddd3ad17580700148cd962a4eb6abf05f56ec6b0a5e52f88c616435ed2cc8" transform="translate(1025.30 413.97) scale(1.08460)" fill="url(#ci-slate)"><path d="M33.25 13c5.84 0 10.6 4.66 10.75 10.46v.79c0 5.84-4.66 10.6-10.46 10.75h-4.79a1.75 1.75 0 0 1-.14-3.5h4.64a7.25 7.25 0 0 0 7.25-7.01v-.74a7.25 7.25 0 0 0-7.01-7.25h-4.74a1.75 1.75 0 0 1-.14-3.5h4.64m-14 0a1.75 1.75 0 0 1 .14 3.5h-4.64a7.25 7.25 0 0 0-7.25 7.01v.74a7.25 7.25 0 0 0 7.01 7.25h4.74a1.75 1.75 0 0 1 .14 3.5h-4.64C8.91 35 4.15 30.34 4 24.54v-.79C4 17.91 8.66 13.15 14.46 13h4.79M14 22.25h20a1.75 1.75 0 0 1 .14 3.5H14a1.75 1.75 0 0 1-.14-3.5zh20z"/></g>
+<text x="1083.33" y="435" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#33475f">A trusted partner</text>
+<text x="1083.33" y="458" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="400" fill="#1f2a44">No key to store</text>
+</g>
+<g id="new-microsoft-agent-ids-516" data-name="new-microsoft-agent-ids-516">
+<rect x="30" y="516" width="1476" height="146" rx="13" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<text x="54" y="554" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#5a1fcf">New: Microsoft agent IDs</text>
+</g>
+<g id="one-mold-b0-516" data-name="one-mold-b0-516">
+<rect x="54" y="570" width="466.67" height="72" rx="9" fill="#fff" stroke="#8250f0" stroke-width="1.7"/>
+<g id="icon-fluent-ruler-48-filled-1" data-fmw-icon="fluent/ruler_48_filled.svg" data-fmw-icon-sha256="69e0b43c2f7b49edff8446df8a2ff2be00831ecd1866e239bf007a9547f26896" transform="translate(63.97 579.97) scale(1.08460)" fill="url(#ci-purple)"><path d="M14.02 7.82A4.25 4.25 0 0 1 18.25 4h11.5C32.1 4 34 5.9 34 8.25v31.5C34 42.1 32.1 44 29.75 44h-11.5A4.25 4.25 0 0 1 14 39.75V8.25q0-.23.02-.43m2.48 2.43v2.5h4.25a1.25 1.25 0 1 0 0-2.5zm0 6.25V19h8.25a1.25 1.25 0 1 0 0-2.5zm0 6.25v2.5h4.25a1.25 1.25 0 1 0 0-2.5zm0 6.25v2.5h8.25a1.25 1.25 0 1 0 0-2.5zm0 6.25v2.5h4.25a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="122" y="601" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#5a1fcf">One mold</text>
+<text x="122" y="624" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="400" fill="#1f2a44">It holds the key</text>
+</g>
+<g id="many-copies-b1-516" data-name="many-copies-b1-516">
+<rect x="534.67" y="570" width="466.67" height="72" rx="9" fill="#fff" stroke="#8250f0" stroke-width="1.7"/>
+<g id="icon-fluent-lightbulb-48-filled-1" data-fmw-icon="fluent/lightbulb_48_filled.svg" data-fmw-icon-sha256="91a43aa9d9aca0af7199bfadb135021a5da93436f7744bfbf0f0af591c298706" transform="translate(544.64 579.97) scale(1.08460)" fill="url(#ci-purple)"><path d="M24 4a14.5 14.5 0 0 0-9.79 25.2q.68.62.87 1.34l1.27 4.96h15.3l1.27-4.96q.19-.71.87-1.34A14.5 14.5 0 0 0 24 4m7 34H17l.61 2.43a4.75 4.75 0 0 0 4.6 3.57h3.57a4.75 4.75 0 0 0 4.6-3.57z"/></g>
+<text x="602.67" y="601" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#5a1fcf">Many copies</text>
+<text x="602.67" y="624" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="400" fill="#1f2a44">Each has a name</text>
+</g>
+<g id="a-sponsor-b2-516" data-name="a-sponsor-b2-516">
+<rect x="1015.33" y="570" width="466.67" height="72" rx="9" fill="#fff" stroke="#8250f0" stroke-width="1.7"/>
+<g id="icon-person-2" data-fmw-original="fmw:color:person" transform="translate(1029.33 584) scale(0.92)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-purple)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-purple)"/></g>
+<text x="1083.33" y="601" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#5a1fcf">A sponsor</text>
+<text x="1083.33" y="624" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="400" fill="#1f2a44">Required</text>
+</g>
+<g id="closing-line" data-name="closing-line">
+<rect x="30" y="682" width="1476" height="84" rx="12" fill="#0b2a5b"/>
+<text x="768" y="720" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff" text-anchor="middle">The model does not sign in. The thing around it does.</text>
+<text x="768" y="750" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#dbe7ff" text-anchor="middle">That is what you need to find</text>
+</g>
+</svg>

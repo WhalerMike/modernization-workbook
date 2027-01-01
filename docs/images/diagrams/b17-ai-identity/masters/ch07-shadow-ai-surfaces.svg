@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="830" viewBox="0 0 1536 830" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Four Places AI Hides</title>
+<desc id="figure-desc">Four Places AI Hides: No single tool sees them all. On the web: People use it in a browser. Behind a click: &quot;Allow this app to read your mail?&quot; On a laptop: A helper that someone installed. In your cloud: A team built one. Look it up: Is it in our records? Yes: It has an owner. Good. No: That is shadow AI.</desc>
+<metadata id="figure-record">
+  <fmw:id>b17-ai-identity/ch07-shadow-ai-surfaces</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b17-ai-identity/07-monitoring-drift-and-shadow-ai.md</fmw:used-in>
+  <fmw:source>docs/books/b17-ai-identity/07-monitoring-drift-and-shadow-ai.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b17-ai-identity/svg/ch07-shadow-ai-surfaces.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="cl-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#647ba2"/><stop offset="1" stop-color="#4c648c"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="830" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Four Places AI Hides</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">No single tool sees them all.</text>
+</g>
+<g id="on-the-web-134" data-name="on-the-web-134">
+<rect x="35" y="136" width="350" height="283" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="348" height="281.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="348" height="280" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(166 158) scale(1.83)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#33486e" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#33486e" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#33486e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="210" y="286" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#33475f" text-anchor="middle">On the web</text>
+<text x="210" y="328.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44" text-anchor="middle">People use it in a browser</text>
+</g>
+<g id="behind-a-click-134" data-name="behind-a-click-134">
+<rect x="407" y="136" width="350" height="283" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="408" y="135.5" width="348" height="281.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="408" y="134" width="348" height="280" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-apps-1" data-fmw-original="fmw:color:apps" transform="translate(538 158) scale(1.83)"><rect x="4" y="4" width="18.5" height="18.5" rx="3" fill="url(#ci-slate)"/><rect x="25.5" y="4" width="18.5" height="18.5" rx="3" fill="url(#cl-slate)"/><rect x="4" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#cl-slate)"/><rect x="25.5" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#ci-slate)"/></g>
+<text x="582" y="286" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#33475f" text-anchor="middle">Behind a click</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" text-anchor="middle"><tspan x="582" y="328.5" font-weight="400" fill="#1f2a44">&quot;Allow this app to read</tspan><tspan x="582" y="359.62" font-weight="400" fill="#1f2a44">your mail?&quot;</tspan></text>
+</g>
+<g id="on-a-laptop-134" data-name="on-a-laptop-134">
+<rect x="779" y="136" width="350" height="283" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="135.5" width="348" height="281.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="134" width="348" height="280" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(910 158) scale(1.83)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-slate)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#33486e"/></g>
+<text x="954" y="286" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#33475f" text-anchor="middle">On a laptop</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" text-anchor="middle"><tspan x="954" y="328.5" font-weight="400" fill="#1f2a44">A helper that someone</tspan><tspan x="954" y="359.62" font-weight="400" fill="#1f2a44">installed</tspan></text>
+</g>
+<g id="in-your-cloud-134" data-name="in-your-cloud-134">
+<rect x="1151" y="136" width="350" height="283" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1152" y="135.5" width="348" height="281.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1152" y="134" width="348" height="280" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(1282 158) scale(1.83)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-slate)"/></g>
+<text x="1326" y="286" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#33475f" text-anchor="middle">In your cloud</text>
+<text x="1326" y="328.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44" text-anchor="middle">A team built one</text>
+</g>
+<g id="f" data-name="f">
+<path d="M210 418V438M582 418V438M954 418V438M1326 418V438M210 438H1326M768 438V456" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M757 453.5L768 470L779 453.5Z" fill="#6a35e0"/>
+</g>
+<g id="is-it-in-our-records-236-474" data-name="is-it-in-our-records-236-474">
+<rect x="235" y="476" width="1066" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="236" y="475.5" width="1064" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="236" y="474" width="1064" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(256 496) scale(1.83)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#4a14c6" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#4a14c6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="362" y="508" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Look it up</text>
+<text x="362" y="538" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#5a1fcf">Is it in our records?</text>
+</g>
+<g id="f2" data-name="f2">
+<path d="M768 604V624M396 624H1140" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M396 624V642" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M385 639.5L396 656L407 639.5Z" fill="#6a35e0"/>
+<path d="M1140 624V642" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1129 639.5L1140 656L1151 639.5Z" fill="#6a35e0"/>
+</g>
+<g id="it-has-an-owner-good-36-660" data-name="it-has-an-owner-good-36-660">
+<rect x="35" y="662" width="722" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="661.5" width="720" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="660" width="720" height="140" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(47.76 673.76) scale(2.21850)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="164" y="694" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Yes</text>
+<text x="164" y="724" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#076540">It has an owner. Good.</text>
+</g>
+<g id="that-is-shadow-ai-780-660" data-name="that-is-shadow-ai-780-660">
+<rect x="779" y="662" width="722" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="661.5" width="720" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="660" width="720" height="140" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(791.76 673.76) scale(2.21850)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="908" y="694" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">No</text>
+<text x="908" y="724" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#b01616">That is shadow AI</text>
+</g>
+</svg>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="668" viewBox="0 0 1536 668" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Old AI, New AI</title>
+<desc id="figure-desc">Old AI, New AI: Both are in your directory. They look different. Most AI today: It looks like any other app. Nothing says &quot;AI&quot;; You must keep your own list; Two named owners. New agents: They are marked as agents. You can filter for them; A sponsor is required; Many powerful roles are blocked. Some tools make agent IDs for you: You may have some already. Go and look.</desc>
+<metadata id="figure-record">
+  <fmw:id>b17-ai-identity/ch04-old-ai-new-ai</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b17-ai-identity/04-kinds-of-ai-identity.md</fmw:used-in>
+  <fmw:source>docs/books/b17-ai-identity/04-kinds-of-ai-identity.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="cl-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#647ba2"/><stop offset="1" stop-color="#4c648c"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="668" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Old AI, New AI</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Both are in your directory. They look different.</text>
+</g>
+<g id="most-ai-today" data-name="most-ai-today">
+<rect x="35" y="136" width="718" height="353" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="716" height="351.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="716" height="350" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M36 198V144a10 10 0 0 1 10-10H742a10 10 0 0 1 10 10V198Z" fill="url(#hSl)"/>
+<text x="56" y="175.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff">Most AI today</text>
+<g id="icon-apps-1" data-fmw-original="fmw:color:apps" transform="translate(66 281) scale(2.5)"><rect x="4" y="4" width="18.5" height="18.5" rx="3" fill="url(#ci-slate)"/><rect x="25.5" y="4" width="18.5" height="18.5" rx="3" fill="url(#cl-slate)"/><rect x="4" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#cl-slate)"/><rect x="25.5" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#ci-slate)"/></g>
+<text x="220" y="240" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#33475f">It looks like any other app</text>
+<circle cx="226.38" cy="273.58" r="4.33" fill="#5b6f8c"/>
+<text x="244.22" y="282" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="400" fill="#1f2a44">Nothing says &quot;AI&quot;</text>
+<circle cx="226.38" cy="315.91" r="4.33" fill="#5b6f8c"/>
+<text x="244.22" y="324.33" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="400" fill="#1f2a44">You must keep your own list</text>
+<circle cx="226.38" cy="358.24" r="4.33" fill="#5b6f8c"/>
+<text x="244.22" y="366.66" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="400" fill="#1f2a44">Two named owners</text>
+</g>
+<g id="new-agents" data-name="new-agents">
+<rect x="783" y="136" width="718" height="353" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="784" y="135.5" width="716" height="351.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="784" y="134" width="716" height="350" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M784 198V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V198Z" fill="url(#hB)"/>
+<text x="804" y="175.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff">New agents</text>
+<g id="icon-fluent-lightbulb-48-filled-1" data-fmw-icon="fluent/lightbulb_48_filled.svg" data-fmw-icon-sha256="91a43aa9d9aca0af7199bfadb135021a5da93436f7744bfbf0f0af591c298706" transform="translate(803.01 270.01) scale(2.95800)" fill="url(#ci-blue)"><path d="M24 4a14.5 14.5 0 0 0-9.79 25.2q.68.62.87 1.34l1.27 4.96h15.3l1.27-4.96q.19-.71.87-1.34A14.5 14.5 0 0 0 24 4m7 34H17l.61 2.43a4.75 4.75 0 0 0 4.6 3.57h3.57a4.75 4.75 0 0 0 4.6-3.57z"/></g>
+<text x="968" y="240" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#0b3fb8">They are marked as agents</text>
+<circle cx="974.38" cy="273.58" r="4.33" fill="#1158dc"/>
+<text x="992.23" y="282" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="400" fill="#1f2a44">You can filter for them</text>
+<circle cx="974.38" cy="315.91" r="4.33" fill="#1158dc"/>
+<text x="992.23" y="324.33" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="400" fill="#1f2a44">A sponsor is required</text>
+<circle cx="974.38" cy="358.24" r="4.33" fill="#1158dc"/>
+<text x="992.23" y="366.66" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="400" fill="#1f2a44">Many powerful roles are blocked</text>
+</g>
+<g id="some-tools-make-agent-ids-for-you-36-520" data-name="some-tools-make-agent-ids-for-you-36-520">
+<rect x="35" y="522" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="521.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="520" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(56 542) scale(1.62)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#4a14c6" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#4a14c6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="590.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Some tools make agent IDs for you</text>
+<text x="152" y="627.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">You may have some already. Go and look.</text>
+</g>
+</svg>

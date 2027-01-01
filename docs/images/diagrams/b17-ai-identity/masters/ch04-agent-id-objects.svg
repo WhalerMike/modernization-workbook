@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="820" viewBox="0 0 1536 820" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">One Mold, Many Agents</title>
+<desc id="figure-desc">One Mold, Many Agents: How Microsoft makes agent IDs. The mold (blueprint): It holds the key: And the access every copy starts with. Copy 1: Agent: It has its own name. Copy 2: Agent: It has its own access. If needed: A user account: For a mailbox. In preview. Lose the key, and you lose every copy: So do not mix important agents with test ones. Every copy must have a sponsor: A person who says why it exists. These are Microsoft Entra Agent ID objects: the agent identity blueprint, agent identities, and the optional agent&#x27;s user account, which pairs with one agent identity.</desc>
+<metadata id="figure-record">
+  <fmw:id>b17-ai-identity/ch04-agent-id-objects</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b17-ai-identity/04-kinds-of-ai-identity.md</fmw:used-in>
+  <fmw:source>docs/books/b17-ai-identity/04-kinds-of-ai-identity.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b17-ai-identity/svg/ch04-agent-id-objects.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="820" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">One Mold, Many Agents</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">How Microsoft makes agent IDs.</text>
+</g>
+<g id="it-holds-the-key-236-134" data-name="it-holds-the-key-236-134">
+<rect x="235" y="136" width="1066" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="236" y="135.5" width="1064" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="236" y="134" width="1064" height="140" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-ruler-48-filled-1" data-fmw-icon="fluent/ruler_48_filled.svg" data-fmw-icon-sha256="69e0b43c2f7b49edff8446df8a2ff2be00831ecd1866e239bf007a9547f26896" transform="translate(247.57 147.57) scale(2.26780)" fill="url(#ci-blue)"><path d="M14.02 7.82A4.25 4.25 0 0 1 18.25 4h11.5C32.1 4 34 5.9 34 8.25v31.5C34 42.1 32.1 44 29.75 44h-11.5A4.25 4.25 0 0 1 14 39.75V8.25q0-.23.02-.43m2.48 2.43v2.5h4.25a1.25 1.25 0 1 0 0-2.5zm0 6.25V19h8.25a1.25 1.25 0 1 0 0-2.5zm0 6.25v2.5h4.25a1.25 1.25 0 1 0 0-2.5zm0 6.25v2.5h8.25a1.25 1.25 0 1 0 0-2.5zm0 6.25v2.5h4.25a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="366" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">The mold (blueprint)</text>
+<text x="366" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#0b3fb8">It holds the key</text>
+<text x="366" y="235" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">And the access every copy starts with</text>
+</g>
+<g id="f" data-name="f">
+<path d="M768 278V298M268 298H768" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M268 298V316" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M257 313.5L268 330L279 313.5Z" fill="#1158dc"/>
+<path d="M768 298V316" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M757 313.5L768 330L779 313.5Z" fill="#1158dc"/>
+<path d="M768 298H1268" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round" stroke-dasharray="14 9"/>
+<path d="M1268 298L1268 313.1" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1255 310.5L1268 330L1281 310.5Z" fill="#d96a10"/>
+</g>
+<g id="agent-36-334" data-name="agent-36-334">
+<rect x="35" y="336" width="466" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="335.5" width="464" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="334" width="464" height="160" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-lightbulb-48-filled-1" data-fmw-icon="fluent/lightbulb_48_filled.svg" data-fmw-icon-sha256="91a43aa9d9aca0af7199bfadb135021a5da93436f7744bfbf0f0af591c298706" transform="translate(47.76 347.76) scale(2.21850)" fill="url(#ci-blue)"><path d="M24 4a14.5 14.5 0 0 0-9.79 25.2q.68.62.87 1.34l1.27 4.96h15.3l1.27-4.96q.19-.71.87-1.34A14.5 14.5 0 0 0 24 4m7 34H17l.61 2.43a4.75 4.75 0 0 0 4.6 3.57h3.57a4.75 4.75 0 0 0 4.6-3.57z"/></g>
+<text x="164" y="368" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Copy 1</text>
+<text x="164" y="398" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#0b3fb8">Agent</text>
+<text x="164" y="435" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">It has its own name</text>
+</g>
+<g id="agent-536-334" data-name="agent-536-334">
+<rect x="535" y="336" width="466" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="536" y="335.5" width="464" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="536" y="334" width="464" height="160" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-lightbulb-48-filled-2" data-fmw-icon="fluent/lightbulb_48_filled.svg" data-fmw-icon-sha256="91a43aa9d9aca0af7199bfadb135021a5da93436f7744bfbf0f0af591c298706" transform="translate(547.76 347.76) scale(2.21850)" fill="url(#ci-blue)"><path d="M24 4a14.5 14.5 0 0 0-9.79 25.2q.68.62.87 1.34l1.27 4.96h15.3l1.27-4.96q.19-.71.87-1.34A14.5 14.5 0 0 0 24 4m7 34H17l.61 2.43a4.75 4.75 0 0 0 4.6 3.57h3.57a4.75 4.75 0 0 0 4.6-3.57z"/></g>
+<text x="664" y="368" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Copy 2</text>
+<text x="664" y="398" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#0b3fb8">Agent</text>
+<text x="664" y="435" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">It has its own access</text>
+</g>
+<g id="a-user-account-1036-334" data-name="a-user-account-1036-334">
+<rect x="1035" y="336" width="466" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036" y="335.5" width="464" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036" y="334" width="464" height="160" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-mail-48-filled-1" data-fmw-icon="fluent/mail_48_filled.svg" data-fmw-icon-sha256="2f903b425345300e8b2a7f2b2aad8ab093e3f059699892e31e5498d2bece44b8" transform="translate(1047.76 347.76) scale(2.21850)" fill="url(#ci-orange)"><path d="M4.02 13.75A6.25 6.25 0 0 1 10.25 8h27.5a6.25 6.25 0 0 1 6.24 5.83L24 24.35zM4 16.57v17.18C4 37.2 6.8 40 10.25 40h27.5C41.2 40 44 37.2 44 33.75v-17.1L24.58 26.87c-.36.2-.8.2-1.17 0z"/></g>
+<text x="1164" y="368" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">If needed</text>
+<text x="1164" y="398" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#a04a00">A user account</text>
+<text x="1164" y="435" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">For a mailbox. In preview.</text>
+</g>
+<g id="lose-the-key-and-you-lose-every-copy-36-530" data-name="lose-the-key-and-you-lose-every-copy-36-530">
+<rect x="35" y="532" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="531.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="530" width="1464" height="126" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(48.86 544.86) scale(2.88405)" fill="url(#ci-red)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="152" y="600.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Lose the key, and you lose every copy</text>
+<text x="152" y="637.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">So do not mix important agents with test ones</text>
+</g>
+<g id="every-copy-must-have-a-sponsor-36-672" data-name="every-copy-must-have-a-sponsor-36-672">
+<rect x="35" y="674" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="673.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="672" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(56 694) scale(1.62)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-purple)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-purple)"/></g>
+<text x="152" y="742.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Every copy must have a sponsor</text>
+<text x="152" y="779.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">A person who says why it exists</text>
+</g>
+</svg>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="894" viewBox="0 0 1536 894" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Is It &quot;High-Impact&quot; AI? Ask one question.</title>
+<desc id="figure-desc">Is It &quot;High-Impact&quot; AI? Ask one question. Ask: Could its answer change someone&#x27;s rights or safety? High-impact: Seven things to do. Test it, and study the effects; Keep watching it; Train the people who use it; Let people appeal. Not high-impact: Still not free. List it; Give it an owner; Protect how it signs in. The Chief AI Officer runs this process: Write down the answer, and why. The picture shows four of the seven minimum practices in OMB M-25-21, section 4(b). Oversight with a way to stop it, feedback, and the impact assessment are in the chapter&#x27;s table.</desc>
+<metadata id="figure-record">
+  <fmw:id>b17-ai-identity/ch02-is-it-high-impact</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b17-ai-identity/02-what-federal-ai-rules-require.md</fmw:used-in>
+  <fmw:source>docs/books/b17-ai-identity/02-what-federal-ai-rules-require.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="894" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Is It &quot;High-Impact&quot; AI?</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Ask one question.</text>
+</g>
+<g id="could-its-answer-change-someones-rights-or-safety-236-134" data-name="could-its-answer-change-someones-rights-or-safety-236-134">
+<rect x="235" y="136" width="1066" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="236" y="135.5" width="1064" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="236" y="134" width="1064" height="130" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-question-circle-48-filled-1" data-fmw-icon="fluent/question_circle_48_filled.svg" data-fmw-icon-sha256="9c618d0b6fa59c45781639146d1cb1ac03cc94fe1765c6768c63b7ffd3d646ca" transform="translate(247.94 147.94) scale(2.16920)" fill="url(#ci-orange)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m.25 28a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3m0-19A6.37 6.37 0 0 0 18 19.25a1.25 1.25 0 0 0 2.47.25l.02-.12.02-.32a3.9 3.9 0 0 1 3.74-3.56A3.87 3.87 0 0 1 28 19.25c0 1.19-.42 2.04-1.62 3.4l-.2.23-1.03 1.1c-1.64 1.77-2.32 2.99-2.31 4.78a1.25 1.25 0 0 0 2.44.35l.03-.12.02-.12v-.13l.01-.16c.04-.8.4-1.49 1.28-2.5l.19-.22 1.01-1.08c1.91-2.06 2.68-3.41 2.68-5.53A6.36 6.36 0 0 0 24.25 13"/></g>
+<text x="362" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Ask</text>
+<text x="362" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#a04a00">Could its answer change someone&#x27;s rights or safety?</text>
+</g>
+<g id="f" data-name="f">
+<path d="M768 268V288M396 288H1140" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M396 288V322" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M385 319.5L396 336L407 319.5Z" fill="#d96a10"/>
+<path d="M1140 288V322" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1129 319.5L1140 336L1151 319.5Z" fill="#d96a10"/>
+<rect x="367.31" y="290.54" width="57.37" height="33.35" rx="5" fill="#fff"/>
+<text x="396" y="314" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#b01616" text-anchor="middle">Yes</text>
+<rect x="1114.53" y="290.54" width="50.94" height="33.35" rx="5" fill="#fff"/>
+<text x="1140" y="314" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#076540" text-anchor="middle">No</text>
+</g>
+<g id="high-impact" data-name="high-impact">
+<rect x="35" y="342" width="718" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="341.5" width="716" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="340" width="716" height="370" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M36 404V350a10 10 0 0 1 10-10H742a10 10 0 0 1 10 10V404Z" fill="url(#hR)"/>
+<text x="56" y="381.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff">High-impact</text>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(55.01 486.01) scale(2.95800)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="220" y="446" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#b01616">Seven things to do</text>
+<circle cx="226.25" cy="479.75" r="4.25" fill="#c81e1e"/>
+<text x="243.75" y="488" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Test it, and study the effects</text>
+<circle cx="226.25" cy="521.25" r="4.25" fill="#c81e1e"/>
+<text x="243.75" y="529.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Keep watching it</text>
+<circle cx="226.25" cy="562.75" r="4.25" fill="#c81e1e"/>
+<text x="243.75" y="571" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Train the people who use it</text>
+<circle cx="226.25" cy="604.25" r="4.25" fill="#c81e1e"/>
+<text x="243.75" y="612.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Let people appeal</text>
+</g>
+<g id="not-high-impact" data-name="not-high-impact">
+<rect x="783" y="342" width="718" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="784" y="341.5" width="716" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="784" y="340" width="716" height="370" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M784 404V350a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V404Z" fill="url(#hG)"/>
+<text x="804" y="381.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff">Not high-impact</text>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(803.01 486.01) scale(2.95800)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="968" y="446" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#076540">Still not free</text>
+<circle cx="974.25" cy="479.75" r="4.25" fill="#0a7a4b"/>
+<text x="991.75" y="488" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">List it</text>
+<circle cx="974.25" cy="521.25" r="4.25" fill="#0a7a4b"/>
+<text x="991.75" y="529.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Give it an owner</text>
+<circle cx="974.25" cy="562.75" r="4.25" fill="#0a7a4b"/>
+<text x="991.75" y="571" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Protect how it signs in</text>
+</g>
+<g id="the-chief-ai-officer-runs-this-process-36-746" data-name="the-chief-ai-officer-runs-this-process-36-746">
+<rect x="35" y="748" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="747.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="746" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(56 768) scale(1.62)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-purple)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-purple)"/></g>
+<text x="152" y="816.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">The Chief AI Officer runs this process</text>
+<text x="152" y="853.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Write down the answer, and why</text>
+</g>
+</svg>
