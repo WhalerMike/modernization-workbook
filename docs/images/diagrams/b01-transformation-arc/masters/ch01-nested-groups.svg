@@ -5,7 +5,7 @@
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch01-nested-groups</fmw:id>
   <fmw:status>draft</fmw:status>
-  <fmw:version>4</fmw:version>
+  <fmw:version>5</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/01-why-modernization-is-hard.md</fmw:used-in>
   <fmw:source>docs/books/b01-transformation-arc/01-why-modernization-is-hard.md</fmw:source>
@@ -38,7 +38,7 @@
 <rect x="157" y="201" width="186" height="98" rx="7" fill="#e4f1fe"/>
 <g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(170.24 226.24) scale(0.99)"><circle cx="10.5" cy="16" r="5.6" fill="#2c86f5"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#2c86f5"/><circle cx="37.5" cy="16" r="5.6" fill="#4a14c6"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4a14c6"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-blue)" stroke="#e4f1fe" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-blue)" stroke="#e4f1fe" stroke-width="2.6" paint-order="stroke"/></g>
 <text x="228" y="246" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.38" font-weight="700" fill="#0b2a5b">Group A</text>
-<text x="228" y="268" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28" font-weight="500" fill="#1f2a44">All-Employees</text>
+<text x="228" y="268" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.65" font-weight="500" fill="#1f2a44">All-Employees</text>
 <circle cx="156" cy="214" r="16" fill="#0b2a5b"/>
 <text x="156" y="219.76" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.64" font-weight="700" fill="#fff" text-anchor="middle">1</text>
 <text x="352" y="224" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.97"><tspan font-weight="600" fill="#0b2a5b">Purpose:</tspan><tspan dx="4" font-weight="400" fill="#1f2a44">General workforce</tspan></text>
@@ -54,7 +54,7 @@
 <rect x="157" y="327" width="186" height="98" rx="7" fill="#e4f1fe"/>
 <g id="icon-people-2" data-fmw-original="fmw:color:people" transform="translate(170.24 352.24) scale(0.99)"><circle cx="10.5" cy="16" r="5.6" fill="#2c86f5"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#2c86f5"/><circle cx="37.5" cy="16" r="5.6" fill="#4a14c6"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4a14c6"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-blue)" stroke="#e4f1fe" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-blue)" stroke="#e4f1fe" stroke-width="2.6" paint-order="stroke"/></g>
 <text x="228" y="372" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.38" font-weight="700" fill="#0b2a5b">Group B</text>
-<text x="228" y="394" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28" font-weight="500" fill="#1f2a44">Finance-Users</text>
+<text x="228" y="394" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.65" font-weight="500" fill="#1f2a44">Finance-Users</text>
 <circle cx="156" cy="340" r="16" fill="#0b2a5b"/>
 <text x="156" y="345.76" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.64" font-weight="700" fill="#fff" text-anchor="middle">2</text>
 <text x="352" y="350" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.97"><tspan font-weight="600" fill="#0b2a5b">Purpose:</tspan><tspan dx="4" font-weight="400" fill="#1f2a44">Finance application access</tspan></text>
@@ -70,7 +70,7 @@
 <rect x="157" y="453" width="186" height="98" rx="7" fill="#e4f1fe"/>
 <g id="icon-people-3" data-fmw-original="fmw:color:people" transform="translate(170.24 478.24) scale(0.99)"><circle cx="10.5" cy="16" r="5.6" fill="#2c86f5"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#2c86f5"/><circle cx="37.5" cy="16" r="5.6" fill="#4a14c6"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4a14c6"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-blue)" stroke="#e4f1fe" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-blue)" stroke="#e4f1fe" stroke-width="2.6" paint-order="stroke"/></g>
 <text x="228" y="498" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.38" font-weight="700" fill="#0b2a5b">Group C</text>
-<text x="228" y="520" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28" font-weight="500" fill="#1f2a44">Project-Alpha</text>
+<text x="228" y="520" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.65" font-weight="500" fill="#1f2a44">Project-Alpha</text>
 <circle cx="156" cy="466" r="16" fill="#0b2a5b"/>
 <text x="156" y="471.76" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.64" font-weight="700" fill="#fff" text-anchor="middle">3</text>
 <text x="352" y="476" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.97"><tspan font-weight="600" fill="#0b2a5b">Purpose:</tspan><tspan dx="4" font-weight="400" fill="#1f2a44">Project collaboration</tspan></text>
@@ -86,7 +86,7 @@
 <rect x="157" y="579" width="186" height="98" rx="7" fill="#e4f1fe"/>
 <g id="icon-people-4" data-fmw-original="fmw:color:people" transform="translate(170.24 604.24) scale(0.99)"><circle cx="10.5" cy="16" r="5.6" fill="#2c86f5"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#2c86f5"/><circle cx="37.5" cy="16" r="5.6" fill="#4a14c6"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4a14c6"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-blue)" stroke="#e4f1fe" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-blue)" stroke="#e4f1fe" stroke-width="2.6" paint-order="stroke"/></g>
 <text x="228" y="624" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.38" font-weight="700" fill="#0b2a5b">Group D</text>
-<text x="228" y="646" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28" font-weight="500" fill="#1f2a44">Privileged-Access</text>
+<text x="228" y="646" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.65" font-weight="500" fill="#1f2a44">Privileged-Access</text>
 <circle cx="156" cy="592" r="16" fill="#0b2a5b"/>
 <text x="156" y="597.76" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.64" font-weight="700" fill="#fff" text-anchor="middle">4</text>
 <text x="352" y="602" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.97"><tspan font-weight="600" fill="#0b2a5b">Purpose:</tspan><tspan dx="4" font-weight="400" fill="#1f2a44">Elevated permissions</tspan></text>
