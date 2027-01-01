@@ -39,7 +39,7 @@ The earlier chapters establish what to build. This one is about the order in whi
 4. **Handle Microsoft 365 traffic through its own documented exception.** SC-7(4) requires each exception to the traffic flow policy to be documented "with a supporting mission or business need and duration of that need," and reviewed on a defined cadence.[^c13-sp80053] [Chapter 12](12-microsoft-365-traffic.md) and [Appendix A](appendix-a-optimize-exemption-instruments.md) carry the exemption and its instruments.
 5. **Register the supporting evidence**, and confirm CISA telemetry parity before any legacy circuit or MTIPS service ends ([Chapter 03](03-what-tic-3-requires.md) explains why CLAW parity is the exit criterion).
 
-Doing these out of order, and above all lighting up fast connections before the security layer is live, is in the workbook's judgment the most costly mistake in branch modernization. A field office moved from a centralized hairpin to ungoverned local breakout has lost assessed boundary protection relative to where it started: a compliance regression with better latency.
+Doing these out of order, and above all lighting up fast connections before the security layer is live, is in the program's experience the most common and most costly mistake in branch modernization. A field office moved from a centralized hairpin to ungoverned local breakout has lost assessed boundary protection relative to where it started: a compliance regression with better latency.
 
 ## The phases behind the sequence
 

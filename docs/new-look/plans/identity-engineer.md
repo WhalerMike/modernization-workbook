@@ -9,10 +9,10 @@ hide-description: true
 
 ## Week 1: the identity books
 
-- [Book 02 — Identity & Directory](../../books/b02-identity/index.md) (Book, 15 chapters, about 8 hr 58 min). Active Directory to Entra ID: why identity matters, what changes, who owns it, and how to do it.
+- [Book 02 — Identity & Directory](../../books/b02-identity/index.md) (Book, 15 chapters, about 8 hr 59 min). Active Directory to Entra ID: why identity matters, what changes, who owns it, and how to do it.
 - [Book 04 — Access & Privilege](../../books/b04-access/index.md) (Book, 14 chapters, about 8 hr 17 min). Conditional Access, privileged roles, applications and access governance: why every access decision is a policy decision, and how to run it.
 
-*Milestone 1: about 17 hr 15 min.*
+*Milestone 1: about 17 hr 16 min.*
 
 ## Week 2: privileged access
 
@@ -35,5 +35,5 @@ hide-description: true
 
 *Milestone 4: about 20 hr 3 min.*
 
-**Whole plan:** about 54 hr 1 min of reading and video, plus the labs.
+**Whole plan:** about 54 hr 2 min of reading and video, plus the labs.
 
