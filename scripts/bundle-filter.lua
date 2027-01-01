@@ -11,7 +11,9 @@
 --     callout is kept only if other text remains.
 --   * Quarto conditional content: `.content-visible when-format="docx"` is
 --     kept, content meant only for other formats is dropped.
---   * A callout's `title` attribute becomes a bold first line.
+--   * A callout's `title` attribute becomes a bold first line. So does a heading that
+--     titles a callout, which keeps it out of the contents list; its anchor stays, so links
+--     to it work. A chapter's closing section (CLOSING) keeps its heading.
 --   * Links to other site pages or files cannot resolve inside a downloaded
 --     .docx, so relative links become plain text. External links and links
 --     to headings (#...) are kept.
@@ -312,6 +314,17 @@ local function Openers(doc)
   return doc
 end
 
+-- Callout titles. Runs after Openers, which looks for the "In this chapter" heading.
+local CLOSING = { ["What this chapter establishes"] = true, ["Key takeaways"] = true }
+
+local function CalloutTitles(block)
+  if not has_class(block, "^callout") then return nil end
+  local first = block.content[1]
+  if not first or first.t ~= "Header" or CLOSING[pandoc.utils.stringify(first.content)] then return nil end
+  block.content[1] = pandoc.Para({ pandoc.Span({ pandoc.Strong(first.content) }, pandoc.Attr(first.identifier)) })
+  return block
+end
+
 -- Chapter endnotes. Runs last, after links are flattened, so the links to
 -- the notes survive.
 local function Endnotes(doc)
@@ -383,5 +396,6 @@ return {
   { Image = Image, Link = Link },
   { Pandoc = Revisions },
   { Pandoc = Openers },
+  { Div = CalloutTitles },
   { Pandoc = Endnotes },
 }

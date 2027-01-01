@@ -89,6 +89,22 @@ Until it is published, every such page carries its status in a banner at the top
 
 Until research is Proved, a book takes it only as a link: a line pointing the reader to the research page, with no new claims in the book. Where a book already carries design that rests on research still in review, the book says so. The contractor PIV path in Books 03, 04 and 07 is the current example: each place it appears carries a **Pending proof** note pointing to the research page's Proved criteria.
 
+### The label you see on a page {#page-label}
+
+A page can carry more than one of these fields. Readers see one label, worked out by [`scripts/page_status.py`](https://github.com/WhalerMike/modernization-workbook/blob/main/scripts/page_status.py):
+
+| Label | What it means |
+|---|---|
+| **Reviewed** | The editor approved this exact text |
+| **Changed since review** | The editor approved the page, and its text has changed since |
+| **Awaiting review** | The page hasn't been approved yet |
+| **Baseline edition** | The page is part of the baseline edition and isn't behind the review gate |
+| **Draft** | The page isn't behind the review gate and isn't in a baseline edition yet |
+
+: The label on a page {.striped}
+
+A page behind the [review gate](reviewers-guide.md#review-gate) shows one of the first three, whatever its other fields say.
+
 ## Agency-neutral books
 
 The books never name a specific agency as their subject, and the workbook is independent analysis, not an official publication of any agency. Research pages may name an agency only as a cited public source for its documented practice, for example its privacy impact assessment or an inspector general report about it. Any recommendation stays agency-neutral, and nothing in the workbook is endorsed by any agency. Products are named because the workbook's examples use them; naming one isn't an endorsement.
