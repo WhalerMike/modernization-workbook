@@ -74,7 +74,7 @@ The tool grows quickly. Release 3.1.0 holds 364 tests. By the pillar each test d
 The left column is the content of the SCuBA baselines that has no Zero Trust Assessment test in 3.1.0: none of its tests checks SPF, DKIM, external forwarding, SharePoint sharing settings or Power Platform governance.[^c05-baselines][^c05-zta-code] The middle row on threat policies is new. The source paper for this chapter said SCuBA's Defender baseline, now its Security Suite baseline, had essentially no Zero Trust Assessment counterpart; release 3.1.0 tests Safe Links, Safe Attachments, anti-phishing and anti-spam policies and Teams protection policies.[^c05-zta-release][^c05-zta-code] The overlap will keep moving as both tools release.
 
 ::: {.callout-warning}
-## ILLUSTRATIVE — replace before external release
+## An older snapshot, for scale only
 An earlier analysis of Microsoft's public demo report, with 295 checks, put about 47% of the Zero Trust Assessment's checks (140) in an area a SCuBA baseline also covers, almost all of it Identity, and about 53% (155) in areas with no SCuBA baseline. Those figures predate release 3.1.0, which has 364 tests and adds threat-protection checks that change the split. Your tenant's split comes from running both tools against it; [Chapter 09](09-running-the-assessment.md) shows how the program ingests both reports, and [Chapter 10](10-evidence-not-verdicts.md) shows how it reconciles them at the control level.
 :::
 
