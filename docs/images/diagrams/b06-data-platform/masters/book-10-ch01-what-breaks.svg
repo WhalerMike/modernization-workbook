@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="610" viewBox="0 0 1536 610" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">What breaks if AD CS goes first</title>
+<desc id="figure-desc">A table of SQL Server&#x27;s three AD CS dependencies. TLS server certificate: if AD CS goes first it expires with no CA to renew it and clients that validate it refuse to connect; reissue it from the retained AD CS hierarchy through the CLM platform and bind it before the old one expires or its CA goes offline. Certificates behind type C logins: signed modules and endpoints break; check the issuer, replace AD CS-issued certificates, re-sign modules and reconfigure endpoints. Certificate-based sign-in, the interim posture: domain controllers lose the certificates that smart card sign-in needs; keep those certificates on AD CS autoenrollment until the last domain controller retires.</desc>
+<metadata id="figure-record">
+  <fmw:id>b06-data-platform/book-10-ch01-what-breaks</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b06-data-platform/22-where-sql-server-touches-adcs.md</fmw:used-in>
+  <fmw:source>docs/books/b06-data-platform/22-where-sql-server-touches-adcs.md</fmw:source>
+  <fmw:source>docs/images/sql-server/diagrams/svg/book-10-ch01-what-breaks.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f3f8c"/><stop offset="1" stop-color="#082a63"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient></defs>
+<rect id="background" width="1536" height="610" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">What Breaks If AD CS Goes First</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Move each dependency before its issuer goes away.</text>
+</g>
+<g id="table" data-name="table">
+<path d="M36 190V142a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V190Z" fill="url(#hN)"/>
+<text x="120" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff">Dependency</text>
+<text x="456" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff">If AD CS goes first</text>
+<text x="976" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff">Migration path</text>
+</g>
+<g id="tls-server-certificate" data-name="tls-server-certificate">
+<rect x="36" y="190" width="1464" height="140" rx="0" fill="#fff"/>
+<g id="icon-fluent-lock-closed-48-filled-1" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(49.60 231.60) scale(1.18320)" fill="url(#ci-blue)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text x="120" y="268.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#0b2a5b">TLS server certificate</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="456" y="253.33" font-weight="500" fill="#1f2a44">It expires with no CA to renew it; clients that</tspan><tspan x="456" y="283.23" font-weight="500" fill="#1f2a44">validate the certificate refuse to connect</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="976" y="223.43" font-weight="400" fill="#1f2a44">Reissue from the retained AD CS hierarchy</tspan><tspan x="976" y="253.33" font-weight="400" fill="#1f2a44">through the CLM platform; bind it before the</tspan><tspan x="976" y="283.23" font-weight="400" fill="#1f2a44">old one expires or its CA goes offline,</tspan><tspan x="976" y="313.13" font-weight="400" fill="#1f2a44">whichever comes first</tspan></text>
+<g id="connector-1">
+<path d="M36 330L1500 330" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="certificates-behind-type-c-logins" data-name="certificates-behind-type-c-logins">
+<rect x="36" y="330" width="1464" height="120" rx="0" fill="#f6f9fe"/>
+<g id="icon-fluent-signature-32-filled-1" data-fmw-icon="fluent/signature_32_filled.svg" data-fmw-icon-sha256="90315fe1985179d59b299339e3adbf09ef143ba56dbe47f0598f5e70ea27602a" transform="translate(49.60 361.60) scale(1.77480)" fill="url(#ci-blue)"><path d="M24.54 3.46a5 5 0 0 0-7.07 0L4.39 16.54a3 3 0 0 0-.8 1.45l-1.56 6.79a1 1 0 0 0 1.2 1.2L10 24.41a3 3 0 0 0 1.45-.8l10.87-10.88.2.2a1.5 1.5 0 0 1 0 2.12l-3.24 3.23a1 1 0 0 0 1.42 1.42l3.23-3.23a3.5 3.5 0 0 0 0-4.95l-.2-.2.8-.8a5 5 0 0 0 0-7.07M8.56 29.9a8.8 8.8 0 0 1-4.71-2.53l2.42-.55c.7.5 1.61.93 2.62 1.1 1.54.27 3.43-.07 5.4-2.03a33 33 0 0 1 2.85-2.57c.78-.6 1.5-1.05 2.19-1.23.76-.2 1.5-.08 2.09.44.5.45.8 1.12 1.03 1.78l.03.1c.41 1.22.62 1.84.83 2.22q.14.24.2.28t.3.14s.12.04.45-.13q.47-.26 1.18-.83l.27-.22c.38-.3.8-.65 1.23-.94a6 6 0 0 1 1.82-.9 1 1 0 0 1 .48 1.94q-.48.12-1.16.6-.53.38-1.08.83l-.31.25c-.47.37-1 .78-1.52 1.05a2.55 2.55 0 0 1-2.92-.25q-.44-.36-.69-.85c-.3-.55-.56-1.34-.92-2.38l-.09-.27c-.2-.59-.36-.83-.46-.92-.02-.02-.05-.06-.24 0-.3.07-.76.31-1.48.87q-1.04.81-2.67 2.41c-2.42 2.4-4.94 2.96-7.14 2.59"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2"><tspan x="120" y="383.04" font-weight="700" fill="#0b2a5b">Certificates behind type</tspan><tspan x="120" y="414.24" font-weight="700" fill="#0b2a5b">C logins</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="456" y="383.33" font-weight="500" fill="#1f2a44">Signed modules and endpoints break if an</tspan><tspan x="456" y="413.23" font-weight="500" fill="#1f2a44">AD CS-issued certificate can&#x27;t be replaced</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="976" y="368.38" font-weight="400" fill="#1f2a44">Check the issuer; replace AD CS-issued</tspan><tspan x="976" y="398.28" font-weight="400" fill="#1f2a44">certificates, re-sign modules, reconfigure</tspan><tspan x="976" y="428.18" font-weight="400" fill="#1f2a44">endpoints</tspan></text>
+<g id="connector-2">
+<path d="M36 450L1500 450" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="certificate-based-sign-in-interim" data-name="certificate-based-sign-in-interim">
+<rect x="36" y="450" width="1464" height="124" rx="0" fill="#fff"/>
+<g id="icon-fluent-fingerprint-48-filled-1" data-fmw-icon="fluent/fingerprint_48_filled.svg" data-fmw-icon-sha256="cf60f9a0649b876222f2607b9ad9873f78dc914026dd40d502dfef41157a0b54" transform="translate(49.60 483.60) scale(1.18320)" fill="url(#ci-blue)"><path d="M15.25 9.9c2.32-1.34 5.6-2.02 9.02-1.88 3.43.14 6.83 1.08 9.4 2.8a1.5 1.5 0 1 0 1.66-2.5c-3.12-2.09-7.1-3.14-10.94-3.3s-7.7.59-10.64 2.28a1.5 1.5 0 0 0 1.5 2.6m10.46.9a1.5 1.5 0 0 0-.42 2.97c5.7.8 9.07 4.03 11.1 7.34a22 22 0 0 1 2.84 7.62 1.5 1.5 0 0 0 2.97-.46c-.17-1.05-.9-4.9-3.25-8.73a18 18 0 0 0-13.24-8.75m-6.88 10.5c-3.66 2.95-5.82 9.32-1.85 17.55a1.5 1.5 0 0 1-2.7 1.3c-4.45-9.21-2.3-17.2 2.67-21.19a11.3 11.3 0 0 1 8.7-2.47c3.17.45 6.23 2.3 8.64 5.63a1.5 1.5 0 0 1-2.43 1.76c-2-2.77-4.38-4.1-6.63-4.42a8.3 8.3 0 0 0-6.4 1.84m4.65 19.54c-2.48-5.08-3.2-9.33-2.72-12.1a4.7 4.7 0 0 1 1.32-2.8c.57-.51 1.38-.8 2.53-.7 1.55.15 2.24.65 2.66 1.2.5.67.78 1.63 1.1 3.08l.12.54c.59 2.71 1.38 6.37 5.1 9.2a1.5 1.5 0 0 0 1.82-2.4c-2.82-2.14-3.4-4.79-4-7.54l-.11-.46c-.3-1.38-.7-2.96-1.64-4.22-1.03-1.37-2.57-2.17-4.77-2.38a6.2 6.2 0 0 0-4.8 1.43 7.6 7.6 0 0 0-2.3 4.55c-.6 3.63.37 8.54 2.99 13.91a1.5 1.5 0 0 0 2.7-1.31M11.6 10.96a1.5 1.5 0 0 1-.1 2.12 18 18 0 0 0-3.32 4.16 1.5 1.5 0 0 1-2.6-1.48c.42-.76 1.74-2.92 3.9-4.9a1.5 1.5 0 0 1 2.12.1m24.86 17.51a1.5 1.5 0 1 0-2.94.56c.56 2.97 1.93 5.45 4.43 7a1.5 1.5 0 0 0 1.58-2.56c-1.6-.99-2.62-2.62-3.07-5m-12.33.03a1.5 1.5 0 0 1 1.62 1.37c.46 5.4 3.15 8.8 3.88 9.64a1.5 1.5 0 1 1-2.25 1.98 20 20 0 0 1-4.62-11.37 1.5 1.5 0 0 1 1.37-1.62M20.1 14.23a1.5 1.5 0 0 0-1.19-2.75c-6.86 2.98-10 8.05-11.37 12.62a24 24 0 0 0-.8 9.6 1.5 1.5 0 0 0 2.97-.4c-.12-.87-.46-4.41.7-8.35 1.16-3.88 3.79-8.16 9.7-10.72"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2"><tspan x="120" y="505.04" font-weight="700" fill="#0b2a5b">Certificate-based sign-in</tspan><tspan x="120" y="536.24" font-weight="700" fill="#0b2a5b">(interim)</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="456" y="490.38" font-weight="500" fill="#1f2a44">Domain controllers lose the certificates that</tspan><tspan x="456" y="520.28" font-weight="500" fill="#1f2a44">smart card sign-in needs, so the NTLM</tspan><tspan x="456" y="550.18" font-weight="500" fill="#1f2a44">exceptions lose their fallback</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="976" y="490.38" font-weight="400" fill="#1f2a44">Keep domain controller certificates on AD CS</tspan><tspan x="976" y="520.28" font-weight="400" fill="#1f2a44">autoenrollment until the last domain controller</tspan><tspan x="976" y="550.18" font-weight="400" fill="#1f2a44">retires</tspan></text>
+<g id="connector-3">
+<path d="M36 574L1500 574" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="grid" data-name="grid">
+<g id="connector-4">
+<path d="M436 190L436 574" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-5">
+<path d="M956 190L956 574" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<rect x="36" y="132" width="1464" height="442" rx="10" fill="none" stroke="#8fb2e6" stroke-width="1.8"/>
+</g>
+</svg>
