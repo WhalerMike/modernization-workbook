@@ -14,7 +14,7 @@
 <rect id="background" width="1536" height="540" fill="#ffffff"/>
 <g id="heading" data-name="heading">
 <text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Six DHCP Options to Keep Under Control</text>
-<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Each one quietly changes where a device sends its traffic.</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Each one shapes how a device joins the network.</text>
 </g>
 <g id="dns-servers" data-name="dns-servers">
 <rect x="35" y="136" width="466" height="179" rx="12" fill="#0b2a5b" opacity=".05"/>
