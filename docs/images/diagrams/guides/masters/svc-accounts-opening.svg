@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Move One Service Account at a Time: Start with a password nobody dares to change. End with one nobody has to. Part 1, Look: Before you touch it. Where does it run?; What names does it hold? (SPNs); Who owns it? Part 2, Choose: Eight questions. Entra ID (If it can move to the cloud); gMSA or dMSA (If it needs Kerberos); Retire it (If nobody uses it). Part 3, Switch: Then run both. Change the service; Move the names; Watch for 30 days. Part 4, Finish: Slowly. Turn off the old one; Wait 90 days; Then delete it. Never do this: Put it in an admin group; Give an app a password (Use a certificate, or no key at all); Delete on the first day (You may need to go back). One account, one change, and always a way back.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/svc-accounts-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/service-account-migration.md</fmw:used-in>

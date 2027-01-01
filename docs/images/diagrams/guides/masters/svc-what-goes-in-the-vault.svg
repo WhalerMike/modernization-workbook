@@ -4,7 +4,8 @@
 <desc id="figure-desc">What Goes in the Password Vault? Only passwords that a person could know. In CyberArk: A user account used as a service (Until you delete it); An old account you must keep (Until its end date); The account you are replacing (You may need it to go back). Not in CyberArk: A gMSA or dMSA (AD takes care of the password); A managed identity (There is no password); An app with a certificate (Its key is in Key Vault or on the server). When you switch, tell the vault: Or it will try to put a password back into the service.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/svc-what-goes-in-the-vault</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/service-account-migration.md</fmw:used-in>

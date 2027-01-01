@@ -4,7 +4,8 @@
 <desc id="figure-desc">Get These Right the First Time: Some you cannot change later. How often the password changes: You set it only once. We say 30 days. The name: No one else in the forest can have it. How long the name is: 15 characters at most. Which servers can use it: One group, just for this app. How strong the tickets are: AES256 only. Does anything sign in to it? No? Make it &quot;outbound only&quot; Learn documents the password interval as set only at creation; a different interval needs a new gMSA.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/svc-right-the-first-time</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/service-account-migration.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">One Short Name, Everywhere: So you can find it again after it moves. The system: payroll (an example). In AD today: gmsa-payroll: Its gMSA. In Azure later: id-payroll-prod-... Its managed identity. If it needs an app: payroll: Its app registration. The tags go with it, too: Same owners, same system number.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/msa-one-short-name</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/msa-request-pack.md</fmw:used-in>

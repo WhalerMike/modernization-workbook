@@ -4,7 +4,8 @@
 <desc id="figure-desc">How Long Does It Take to Be Done? About four months. Most of that is waiting. Step 1, Switch: Day 1. Step 2, Run both: For 30 days. Step 3, Turn off the old one: Do not delete it. Step 4, Wait: 90 more days. Step 5, Delete it: If nothing used it. Broke something in the first 30 days? Switch back. The old account still works. An account that a dMSA replaced is never deleted.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/svc-thirty-then-ninety</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/service-account-migration.md</fmw:used-in>

@@ -10,8 +10,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: a4c6402007dab810a4f482ba9ab56a4c2f9ee89204e837bd6e2de857ecb602f7
-last-reviewed: 2026-11-27
+reviewed-sha256: d39dd18bb9d502df1233c8bbb256f4ff404fcd067aa0a4230e1215590d81ec84
+last-reviewed: 2027-01-01
 ---
 # For the Authorizing Official: Evidence over Attestation {.unnumbered}
 
@@ -30,6 +30,8 @@ The pitch and the framing are this workbook's design guidance. The facts come fr
 
 <!-- form-start -->
 **The point:** you're the only official who can accept security and privacy risk on the agency's behalf. The program brings you every risk it carries, in writing, with an end date. In return, you get evidence produced by the work itself, in place of attestation assembled before each assessment.
+
+![What the program asks of the authorizing official, and what it gives back.](../../images/diagrams/guides/art/brief-ao-ask-and-get.png){#fig-brief-ao-ask-and-get fig-alt="What We Ask of You, and What You Get: For the authorizing official. We ask you to: Own the risk. Agree which risks are yours; Put each end date on your calendar; Back the first four weeks. We only look. You get: Proof, not promises. Facts decide if a step is done; Each change has its own record; Big changes always wait for a person. No surprise risks: Each one comes in writing, with an end date."}
 
 **What you hold**
 

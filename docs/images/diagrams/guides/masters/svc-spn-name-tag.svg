@@ -4,7 +4,8 @@
 <desc id="figure-desc">An SPN Is a Name Tag: It tells Windows which account runs the service. Step 1, Your PC asks: &quot;Where is SQL on sql01?&quot; Step 2, Windows looks for the name: Whose tag is it? Step 3, It finds one account: And makes a ticket for it. Step 4, You are in: You never saw the account. A name tag is not a key: It needs no certificate and holds no secret. SPN means service principal name, for example MSSQLSvc/sql01.contoso.example:1433.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/svc-spn-name-tag</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/service-account-migration.md</fmw:used-in>

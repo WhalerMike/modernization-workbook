@@ -13,8 +13,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Books 02, 04, 13"
 review-status: approved
-reviewed-sha256: ed035619efa6a015ea53893e6ecb4e16113b520f8522829eb78687d422cb8d29
-last-reviewed: 2026-12-02
+reviewed-sha256: c684dc470e05e479236f88236b8719a55bc15eb6918f83131f41db9e7627ac75
+last-reviewed: 2027-01-01
 ---
 # The Managed Service Account Standard {.unnumbered}
 
@@ -24,6 +24,8 @@ last-reviewed: 2026-12-02
 ## In this guide
 First the workbook's recommended standard for every managed service account, from request to retirement: who does what, the settings as one table of the workbook's recommended rules, how SailPoint and ServiceNow enforce them, the one-time setup in a forest, the steps S1 to S12, and a new gMSA for a new workload. Then the request pack that puts it to work: what the pack holds and the one-way split between this public workbook and your agency. Which form to use when, how a request moves through SailPoint and ServiceNow, and who runs each kind of change. How to fill in and check the CSV. The tags every account carries, in AD now and in Entra later, and how its name lines up with Entra's. How the name suggester builds the names, and how SailPoint's form and workflow can call the same rules. Then how to use Copilot, and what couldn't be verified.
 :::
+
+![The standard on one page.](../../images/diagrams/guides/art/msa-standard-opening.png){#fig-msa-standard-opening fig-alt="Chapter overview. The Managed Service Account Standard: Every account is asked for, made, watched and retired the same way. Part 1, Ask: The owner. Fill in one form; Two owners and a sponsor; A script checks it. Part 2, Approve: People. SailPoint says yes; ServiceNow keeps the record (It never approves). Part 3, Make it: A machine. It builds just what was approved; It reads it back, to be sure. Part 4, Watch it: Until it is gone. Did anything change?; Owners check it again (On a schedule); Retire it when it is done. Why let a machine do it? It leaves a full record; It cannot skip a step; People still decide. Machines run the steps. People make the decisions."}
 
 ::: {.callout-important}
 ## A recommended design, with fictional examples
@@ -65,6 +67,8 @@ Automation has limits, and the standard keeps them: account approvals still come
 | A person | Approves in SailPoint; runs the dMSA steps (Domain Admins), `Uninstall-ADServiceAccount` on the hosts, and every delete; sends a dMSA's change request writes from its approved plan; accepts risk | Clicks through a portal to do what the pipeline does |
 
 : Who does what in the standard (design guidance) {.striped .hover}
+
+![Who does what, and what each one never does.](../../images/diagrams/guides/art/msa-who-does-what.png){#fig-msa-who-does-what fig-alt="Who Does What? Each one has a job, and one thing it must never do. Columns: who; what it does; what it never does. SailPoint: Approves each request. Never: makes the account. ServiceNow: Keeps the record. Never: approves. The pipeline: Makes the account. Never: acts without a yes. CyberArk: Holds the old password. Never: holds a gMSA. A person: Decides, and deletes. Never: clicks through what a script does."}
 
 The pipeline's identity, `gmsa-msapipe`, is itself a gMSA, but it doesn't live in the service-account OU. It and its `DL-gMSA-msapipe-Hosts` group sit in `<tier0-service-account-ou>`, with the assessment gMSA `gmsa-fmpassess` and its `DL-gMSA-fmpassess-Hosts` group and the help desk request pipeline's gMSA `gmsa-fmphelpdsk` and its `DL-gMSA-fmphelpdsk-Hosts` group, and the pipeline has no permission entry there ([WD-187](../../about/decision-register.md#wd-187), [WD-188](../../about/decision-register.md#wd-188)). The help desk gMSA is there because it signs in as an app that can reset passwords; if the pipeline could add a computer to its group, a stolen pipeline credential could reach an identity that changes users in Entra ID. If its host group sat in `<retriever-group-ou>`, its member right could add any computer to that group, and the computer could then retrieve the pipeline's own password; its SPN and description rights would reach its own account the same way. Microsoft's enterprise access model keeps a lower plane from controlling a higher one.[^sam-eam] A Tier 0 administrator changes these six objects by hand, and Chapter 06's plan refuses any write to them. It holds only the rights the plan's calls need: membership of `DL-gMSA-Creators`, write of `msDS-GroupMSAMembership` on the accounts it creates, the right to disable accounts and move them into the holding OU, and three change rights ([recommendation WD-185](../../about/decision-register.md#wd-185)): write of `member` on the groups in `<retriever-group-ou>`, and write of `servicePrincipalName` and of `description` on the gMSAs in `<service-account-ou>`. Each is scoped to objects that hold only application managed service accounts or their retriever groups. It has two named owners and a sponsor like every other non-person identity, and its own certification.
 
@@ -126,6 +130,8 @@ A role suffix is added only where one system needs more than one managed service
 
 : Role suffixes {.striped .hover}
 
+![How to read a managed service account's name.](../../images/diagrams/guides/art/msa-read-the-name.png){#fig-msa-read-the-name fig-alt="How to Read the Name: gmsa-hrdb-sql (an example). gmsa: What kind? A gMSA. Or dmsa for a dMSA. hrdb: Which system? Its short name, the same one everywhere. sql: Which job? Only if the system has more than one. 15 characters at most: Too long? Shorten the middle part. Lowercase letters, digits and hyphens only."}
+
 A name that doesn't fit is shortened at `<app>`, never at the prefix or the suffix: `gmsa-payroll-rs` is 15 characters, so a system called `payrollreports` needs a shorter short name on its record, not a longer account name.
 
 ### How SailPoint and ServiceNow enforce it {#msa-standard-enforcement}
@@ -144,6 +150,8 @@ The standard isn't left to an approver's memory. Each rule is checked where the 
 | 8. Drift | Every account in AD that SailPoint, the register or a request doesn't explain, and every setting off the standard | Chapter 12's reconciliation (NPI-STD-10 to -19), posted as ServiceNow findings | In place |
 
 : Where each rule is enforced (design guidance) {.striped .hover}
+
+![Where each rule is checked.](../../images/diagrams/guides/art/msa-checked-again-and-again.png){#fig-msa-checked-again-and-again fig-alt="Who Checks the Rules? Everyone. If one check misses it, another one may catch it. The form: It will not let you leave a blank. A script: It says no before a person looks. The approver: Is there a good reason? What is the risk? The change record: No approval number? It stops. The pipeline: It checks it all again. A daily search: Does any account break the rules? A drift check: Did anyone change it by hand?"}
 
 A change to an account that already exists (S12) goes through the same rows: the request pack's change request with its change type picked from a list, the same workflow and approval, the same change record, and Chapter 06's plan. The request pack's [name suggester](#names-suggester) builds every name these rows check from the system's fields, so the form, the workflow and an owner's own check apply one rule set.
 
@@ -217,7 +225,7 @@ Each setting below is the workbook's recommendation, with its reason in the deci
 
 Each step names who runs it, what it supports and the evidence it leaves. KSIs come from [Book 13, Appendix A](../b13-governance/appendix-a-requirements-mapping.md#controls-behind-service-accounts-and-other-non-person-identities), the workbook's one control-to-indicator table ([recommendation WD-169](../../about/decision-register.md#wd-169)). For IA-5 the rows give KSI-IAM-SNU first: FedRAMP's exact indicator for IA-5 is KSI-IAM-APM, and the program pairs non-user authenticators with KSI-IAM-SNU, which cites IA-5(2) ([Book 02, Chapter 10](../b02-identity/10-migrating-and-governing.md)).
 
-![The managed service account standard from request to retirement, S1 to S11: people decide and approve, the pipeline and scheduled runs do the rest (design guidance).](../../images/diagrams/guides/svg/msa-standard-lifecycle.svg){#fig-msa-standard-lifecycle fig-alt="Eleven step cards in four rows of three, read left to right, colored by who acts: amber where a person decides or acts, blue where a machine or script runs the step. Row 1: S1 Request, amber, the owner asks in the access management tool and Chapter 12 checks every field; S2 Decide, amber, the application owner, where the decision path gives the target and Chapter 03 records it; S3 Approve, amber, approvers in SailPoint, while ServiceNow records the change and never approves. Row 2: S4 Create, blue, the pipeline, where gmsa-msapipe runs the approved plan: the gMSA, AES256, 30 days and its retriever group; S5 Install and restrict, blue, hosts and Group Policy, with Test-ADServiceAccount on each host and no privileged group; S6 Register and close, blue, SailPoint and Chapter 12, where the task closes only on the re-read of AD and SailPoint. Row 3: S7 Watch, blue, scheduled runs of Defender for Identity, VK-NPI-06 and Chapter 06, where an unrequested gMSA is drift; S8 Attest, amber, the two owners, through SailPoint certification by risk tier, where a revoke opens a task; S9 Owner change and orphans, blue, the HR-driven workflow, a transfer on the owner's HR event, and an orphan disabled first, then 30 days to claim. Row 4: S10 Retire, amber, the pipeline then a person: disable and move, after 90 days a person uninstalls and deletes, and a dMSA's old account is never deleted; S11 Move to Entra, blue, Chapter 05, Migration C, reached by a dashed arrow from S7 labeled workload moves. A note says blue means a machine or script runs the step and amber means a person decides or acts."}
+![The managed service account standard from request to retirement, S1 to S11: people decide and approve, the pipeline and scheduled runs do the rest (design guidance).](../../images/diagrams/guides/art/msa-standard-lifecycle.png){#fig-msa-standard-lifecycle fig-alt="One Account, From Start to End: Orange: a person. Blue: a machine. S1. Ask: The owner (a person). S2. Decide: The app owner (a person). S3. Approve: In SailPoint (a person). S4. Make it: The pipeline (a machine). S5. Install it: Each server (a machine). S6. Record it: Then close the ticket (a machine). S7. Watch it: On a schedule (a machine). S8. Check it again: The two owners (a person). S9. New owner? Hand it over (a person). S10. Retire it: A person deletes it (a machine). S11. Move it to Entra: When the app can (a person). Need to change it later? One change at a time, and it goes through S3 to S6 again. A person deletes the account at the end of S10; a script turns it off and moves it first."}
 
 | Step | What happens | Runs it | Supports | KSIs | Evidence |
 |---|---|---|---|---|---|
@@ -335,6 +343,8 @@ The learning path's [Module 15](../../training/non-person-identity/15-your-first
 | Record the change | `06-servicenow-change-template.docx` | The fields ServiceNow's change model requires before Implement. Requiring them makes the record complete; ServiceNow never approves ([recommendation WD-162](../../about/decision-register.md#wd-162)) |
 
 : The forms {.striped .hover}
+
+![Which form to use.](../../images/diagrams/guides/art/msa-which-form.png){#fig-msa-which-form fig-alt="Which Form Do I Need? What do you want to do? Get a new account: Form 01. Replace an old one: Form 02. Hand it to a new owner: Form 03. Retire it: Form 04. Add a server, a name or a new end date: Form 07. Forms 05 and 06 are for other people: 05 is for the approver. 06 is for the ServiceNow change."}
 
 ### Changes, and who runs each {#changes}
 
@@ -466,6 +476,8 @@ So the workbook recommends one short name for a system everywhere *(design guida
 | Its app registration, if the target is one | The same short name; the workbook sets no prefix for app registrations, and the Cloud Adoption Framework gives none |
 
 : One short name (design guidance) {.striped .hover}
+
+![One short name for a system, everywhere.](../../images/diagrams/guides/art/msa-one-short-name.png){#fig-msa-one-short-name fig-alt="One Short Name, Everywhere: So you can find it again after it moves. The system: payroll (an example). In AD today: gmsa-payroll: Its gMSA. In Azure later: id-payroll-prod-... Its managed identity. If it needs an app: payroll: Its app registration. The tags go with it, too: Same owners, same system number."}
 
 The AD name doesn't carry the environment or the region: 15 characters leave no room, and the forest already says which environment an account is in. The tags carry them.
 

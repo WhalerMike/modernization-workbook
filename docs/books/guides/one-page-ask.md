@@ -10,8 +10,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: 70fcc6d5790c8be9496d6f8bcc3d47f704b8a3e7533b31c1ac70cf920c7df667
-last-reviewed: 2026-11-07
+reviewed-sha256: 9ddfd49318dc3ca22353bb65bae8a96b986ba76c0d2e568b60a277ee156290a5
+last-reviewed: 2027-01-01
 ---
 # The One-Page Ask {.unnumbered}
 
@@ -25,6 +25,8 @@ last-reviewed: 2026-11-07
 ## Design guidance
 The one-page framing and the four local numbers are this workbook's design guidance, so adapt them freely. The dates and rules come from the chapters linked below, where each is footnoted to its primary source. Check them again before the meeting.
 :::
+
+![What to bring to the meeting.](../../images/diagrams/guides/art/one-page-ask-what-to-bring.png){#fig-one-page-ask-what-to-bring fig-alt="What to Bring to the Meeting: One page. One decision. Old servers: How many run Windows Server 2019? Contractors: How many are not in the HR system? Leavers: How many days until they lose access? HR 2.0: What is your wave, and when? Ask for one thing: Four weeks to look. We change nothing. Leave with an answer: Yes, yes with changes, or not now, and why."}
 
 ## How to fill it in
 

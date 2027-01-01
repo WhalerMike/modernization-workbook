@@ -12,8 +12,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 02"
 review-status: approved
-reviewed-sha256: e1561d36e760d162e44117929f29710e1acf9a3d6468654c6e2216c34171678d
-last-reviewed: 2026-12-17
+reviewed-sha256: f2f29c295341c02e9cc9da8d40f04ef11119e3e7708c872be3d364c4d7c44fe0
+last-reviewed: 2027-01-01
 ---
 # Service Accounts: From User Accounts to gMSAs to Microsoft Entra Workload Identities
 
@@ -27,6 +27,8 @@ How to compare every kind of service identity the program will meet, choose a ta
 
 **The other guides in the track.** [*Non-Person Identity: An Implementation Guide*](non-person-identity-implementation.md) runs the whole track as gates G1 to G6, for every non-person identity (AD service accounts, app registrations, managed identities, AI agents, and the workload identities in AWS GovCloud (US) and OCI), and holds the gate checklist; this guide is the detail under its Steps 2 and 5. [*Non-Person Identity: Zero Trust, SASE and Other Clouds*](non-person-identity-zero-trust-sase.md) is the *why*: what keeping a service account costs in Zero Trust and SASE terms, and which certificates each move adds or removes. [*The Managed Service Account Standard*](msa-request-pack.md) is how every gMSA and dMSA is requested in the agency's system access management tool, approved in SailPoint, created by a pipeline, watched with Defender for Identity, attested and retired, with the request forms and their checker. For gMSAs alone, the [Non-Person Identity topic](../../topics/non-person-identity.md#start-here) gives three routes through all of them. The scripted, reviewed versions of the same work are the Non-Person Identity kit's; this guide points to them rather than repeating them.
 :::
+
+![The guide on one page.](../../images/diagrams/guides/art/svc-accounts-opening.png){#fig-svc-accounts-opening fig-alt="Chapter overview. Move One Service Account at a Time: Start with a password nobody dares to change. End with one nobody has to. Part 1, Look: Before you touch it. Where does it run?; What names does it hold? (SPNs); Who owns it? Part 2, Choose: Eight questions. Entra ID (If it can move to the cloud); gMSA or dMSA (If it needs Kerberos); Retire it (If nobody uses it). Part 3, Switch: Then run both. Change the service; Move the names; Watch for 30 days. Part 4, Finish: Slowly. Turn off the old one; Wait 90 days; Then delete it. Never do this: Put it in an admin group; Give an app a password (Use a certificate, or no key at all); Delete on the first day (You may need to go back). One account, one change, and always a way back."}
 
 ::: {.callout-tip}
 ## Watch, present or train
@@ -43,7 +45,7 @@ How to compare every kind of service identity the program will meet, choose a ta
 
 **The placeholders.** The commands are exact. Each `<placeholder>` is listed, grouped by migration, under [Placeholders](#placeholders) at the end of the guide; replace them once, everywhere.
 
-![From a user account used as a service, through the decision path, to a gMSA, a dMSA or a Microsoft Entra workload identity.](../../images/diagrams/guides/svg/service-account-journey.svg){#fig-sam-journey fig-alt="Left to right. A red start card, a user account used as a service, whose password is set and rotated by hand and whose SPNs carry high Kerberoasting exposure, leads to a violet card for steps A1 and S2, inventory and then the decision path: questions 1 to 8 in order, the first yes is the target, a hybrid workload at question 4 takes Entra and Kerberos as two dispositions, two owners and a sponsor, and the disposition recorded in Chapter 03. From it, five lanes in question order. Question 1, slate: retire, for an account disabled, unused or with no owner, through the decommission process. Questions 2 to 4, blue, Re-Platform through Migration C to a Microsoft Entra workload identity: C1 a user-assigned managed identity on Azure, C2 an Arc-enabled server's own identity, C3 an app registration with a certificate where there's no Arc agent, C4 federation for CI/CD and other clouds, C5 retire the on-premises account; never a client secret, and a hybrid workload also goes on to questions 5 to 8 for Kerberos. Questions 5 and 6, amber, the time-limited exception: question 5, already a gMSA or dMSA, Keep; question 6, no managed account possible, KeepKerberos with the authorizing official's acceptance; an SPN owner and an end date recorded by D08 and never after G5 or the island's end of life. Question 7, green, Re-Platform through Migration B to a dMSA on Windows Server 2025: a 2025 domain controller and every host on 2025; B0 the old account has AES keys, B1 create the dMSA, B2 start the migration, B3 wait 30 days (Learn: at least 14, 28 recommended), then complete; the original account stays disabled and is never deleted. Question 8, green, Re-Platform through Migration A to a gMSA: A1 inventory the account, SPNs and hosts, A2 a KDS root key at least 10 hours old, A3 create the gMSA, A4 install and test on each host, A5 switch the workload and move the SPNs, A6 verify with a 30-day parallel run, A7 disable and delete after 90 days; an sMSA is replaced by a gMSA the same way. The Migration C lane leads to a blue end-state card, a Microsoft Entra workload identity using OAuth to Entra-protected resources. The exception, dMSA and gMSA lanes lead to a slate card for question 9, the Kerberos island: accounts stay in AD while Kerberos is needed, on a dated island list, until the resource is retired or replatformed. A dashed blue arrow from the island to the end state is labeled S11, Migration C: when the workload moves. Along the bottom, a violet band, the managed service account standard, machines run the steps and people decide, runs left to right: S1 request in the access management tool; S3 SailPoint approves and ServiceNow records the change, never approves; S4 the pipeline creates the gMSA, and people run the dMSA steps and deletes; S5 to S10 install, watch, attest and retire, with evidence kept."}
+![From a user account used as a service, through the decision path, to a gMSA, a dMSA or a Microsoft Entra workload identity.](../../images/diagrams/guides/art/service-account-journey.png){#fig-sam-journey fig-alt="Five Ways This Can End: The questions decide. You do not have to guess. An old service account: A person set its password. Retire it: Nobody uses it, or nobody owns it. Move it to Entra ID: It works with the cloud. Keep it for now: It has an end date. Replace it with a dMSA: All servers run Windows Server 2025. Replace it with a gMSA: Everything else. Some need two answers: One for the cloud, and one for Kerberos on your own servers. The order follows the decision path: retire, then Entra ID, then keep with an end date, then dMSA, then gMSA."}
 
 ## The kinds of service identity compared {#comparison}
 
@@ -72,6 +74,8 @@ Three things the table makes plain:
 - **A gMSA is a better password, not a different protocol.** Its password is long, random and rotated, but it still exists, any host allowed to retrieve it holds it, and it works only while AD does.[^sam-dmsa-overview] A dMSA binds the secret to the machine.
 - **Managed identities are the end state only for workloads on Azure or on an Arc-enabled server.** A managed identity can be assigned only to an Azure resource, or used through an Arc-enabled server's agent ([Book 02, Chapter 08](../b02-identity/08-assessing-the-forest.md#service-accounts)).
 
+![Who keeps the password, for each kind of account.](../../images/diagrams/guides/art/svc-who-keeps-the-password.png){#fig-svc-who-keeps-the-password fig-alt="Who Keeps the Password? That is the real difference between them. A user account: A person keeps it. Often it never changes; It can be guessed, if it has an SPN. gMSA or dMSA: Windows keeps it. It changes every 30 days; Nobody knows it; It works only while AD does. Managed identity: Azure keeps it. You never see it; No password to guess; Only for Azure and Azure Arc. Nothing in Entra ID speaks Kerberos for a service: If it must use Kerberos, it keeps an account in AD. 30 days is the default interval. A dMSA changes its secret periodically in the same way."}
+
 ## SPNs and service accounts {#spns}
 
 A service principal name (SPN) is how Kerberos finds the account behind a service. Most of this guide's steps touch one, so this section explains what it is, what goes wrong, and who answers for it.
@@ -80,7 +84,11 @@ A service principal name (SPN) is how Kerberos finds the account behind a servic
 
 **How a client uses it.** The client composes the SPN from what it knows, such as the server's name and port,[^sam-spn-compose] and asks the domain for a service ticket for that service.[^sam-kerberos-overview] The domain issues the ticket for whichever account holds the SPN. The client never needs to know that account's name.[^sam-spn]
 
+![An SPN is a name, not a credential.](../../images/diagrams/guides/art/svc-spn-name-tag.png){#fig-svc-spn-name-tag fig-alt="An SPN Is a Name Tag: It tells Windows which account runs the service. Step 1, Your PC asks: 'Where is SQL on sql01?' Step 2, Windows looks for the name: Whose tag is it? Step 3, It finds one account: And makes a ticket for it. Step 4, You are in: You never saw the account. A name tag is not a key: It needs no certificate and holds no secret. SPN means service principal name, for example MSSQLSvc/sql01.contoso.example:1433."}
+
 **One SPN, one account.** "A given SPN can be registered on only one account", and it has to be the account the service runs as.[^sam-spn] For SQL Server, Learn's table gives the two failures: an SPN on the wrong account makes authentication fail, and an SPN that isn't found sends connections to NTLM, silently.[^sam-sql-spn-register] That's why A5 moves each SPN from the old account to the gMSA in the same change window as the switch, and why `setspn -S`, which "verifies that there are no duplicate SPNs" before adding one, and `setspn -X`, which searches for duplicates, are the checks to run.[^sam-setspn]
+
+![What happens when an SPN is on the right account, the wrong one, or none.](../../images/diagrams/guides/art/svc-spn-one-account.png){#fig-svc-spn-one-account fig-alt="One Name, One Account: What happens when that rule breaks? On the right account: It works. Windows makes a Kerberos ticket. On the wrong account: It fails. People cannot sign in; You will hear about it. Missing: It looks fine. Windows uses NTLM, the old way; Nobody tells you. So move the name and the service together: In the same change, not the day after. The example is SQL Server."}
 
 **Why an SPN makes a user account a target.** Defender for Identity's alert for Kerberoasting describes the attack: attackers "enumerate service accounts and their respective SPNs", request service tickets, extract their hashes and keep them "for later use in an offline brute force attack".[^sam-mdi-spn] A password a person chose years ago is what that attack is after. Defender for Identity's advice is long and complex passwords for accounts with SPNs,[^sam-mdi-spn] and a gMSA's or dMSA's password is long, generated and rotated by Active Directory; Learn's dMSA overview names Kerberoasting as "a common issue with traditional service accounts" that a dMSA helps prevent.[^sam-dmsa-overview] This is why Book 02 ranks a user account with SPNs as the highest priority to replace ([Book 02, Chapter 08](../b02-identity/08-assessing-the-forest.md#service-accounts)).
 
@@ -89,6 +97,8 @@ A service principal name (SPN) is how Kerberos finds the account behind a servic
 **Who registers it.** The account the SQL Server service runs as can register its own SPN at startup if it has the right to, which Learn's steps grant as "Validated write to service principal name"; otherwise a domain administrator registers it by hand.[^sam-sql-spn-register] This guide's steps move SPNs explicitly instead (A5), so the change is in the reviewed plan.
 
 **Two meanings of "owner".** The account an SPN is written on *holds* it, and only one account may. The program's **SPN owner** is a person: a named, enabled member who answers for an account's SPNs. Chapter 03 requires one for every account kept on Kerberos and every kept account with an SPN (NPI-MAT-06), and Chapter 06 checks it (NPI-KRB-05). The SPN owner confirms which services and clients use each SPN, approves moving it, is the person called when Kerberos to that service breaks, and makes sure it's removed when the account retires. The island list carries each kept account's SPNs and SPN owner to the program's SPN retirement (P4.6), which removes the SPNs that still depend on AD before AD is retired (design guidance for the duties; the requirement is Chapter 03's).
+
+![The account that holds an SPN and the person who answers for it.](../../images/diagrams/guides/art/svc-spn-two-owners.png){#fig-svc-spn-two-owners fig-alt="'Who Owns This SPN?' Has Two Answers: Ask for both. The account that holds it: In AD. Only one account can; It is the one the service runs as; Windows uses this. The person who answers for it: In your records. A real person, by name; Knows which service uses it; You call this person. Is it kept on Kerberos? It must have both. A check looks for an owner who still works here."}
 
 **Common service classes, and where each matters here.**
 
@@ -187,6 +197,8 @@ The program vaults the standing accounts that just-in-time access can't remove, 
 
 : CyberArk's part for each kind of service identity (design guidance where CyberArk's documentation is silent) {.striped .hover}
 
+![What the password vault holds, and what it doesn't.](../../images/diagrams/guides/art/svc-what-goes-in-the-vault.png){#fig-svc-what-goes-in-the-vault fig-alt="What Goes in the Password Vault? Only passwords that a person could know. In CyberArk: A user account used as a service (Until you delete it); An old account you must keep (Until its end date); The account you are replacing (You may need it to go back). Not in CyberArk: A gMSA or dMSA (AD takes care of the password); A managed identity (There is no password); An app with a certificate (Its key is in Key Vault or on the server). When you switch, tell the vault: Or it will try to put a password back into the service."}
+
 **Discovery.** The CPM's service account scan looks for the accounts that services, tasks and application pools run as,[^sam-cyberark-lifecycle] so it may list a gMSA or dMSA a workload now runs as. Don't onboard one: there's no password to manage. SailPoint, not CyberArk, is the inventory of managed service accounts ([Who does what](msa-request-pack.md#msa-standard-roles)), and of the service principals in Entra ID.
 
 [**Client secrets and the Azure Application Keys plugin.**]{#cyberark-client-secrets} The plugin creates a new client secret on the target app registration with Graph's `addPassword`, removes the old one with `removePassword`, and stores the new value in the vault. It signs in as an app registration of its own, with that app's client secret, and needs the Graph application permission `Application.ReadWrite.OwnedBy` and ownership of every target, or `Application.ReadWrite.All`. CyberArk's page warns that an application that owns a privileged application can add credentials to it and sign in as it.[^sam-cyberark-appkeys] Three of the workbook's recommendations stand against it. Its own logon app would hold a new client secret, which the recommended default prohibition rules out. It would own the apps it rotates, and an owner can act as the app ([Book 04, Chapter 05](../b04-access/05-applications-and-workload-identities.md#ownership)). And it renews the secret on its own schedule, where Book 13 says an excepted secret is never renewed on the app registration without its owner's approval. So the workbook recommends keeping excepted secrets in Key Vault under Book 13's rotation windows, and not using the plugin unless the agency changes those rules ([questions](#questions)).
@@ -220,6 +232,8 @@ sc.exe qc <service>
 ### A2. Make sure there is a KDS root key, and that it's old enough
 
 A gMSA needs one KDS root key in the forest. The domain controllers wait up to 10 hours from its creation before they allow a gMSA to be created, so that the key replicates first.[^sam-kds] Check for one:
+
+![One KDS root key for the forest, then a 10-hour wait.](../../images/diagrams/guides/art/svc-wait-ten-hours.png){#fig-svc-wait-ten-hours fig-alt="One Key for the Whole Forest. Then Wait. Do this once, before the first gMSA. Step 1, Is there a key? Look first. Step 2, No? Make one: Only one, ever. Step 3, Wait 10 hours: So every domain controller has it. Step 4, Now make a gMSA: Not before. Saw a trick to skip the wait? It is for a test lab with one domain controller. Never in production. This is the KDS root key. A Domain Admin or Enterprise Admin makes it."}
 
 ```powershell
 Get-KdsRootKey
@@ -263,6 +277,8 @@ Before you create it:
 - **Retrievers are a group.** Learn recommends a security group of the hosts; the hosts in it are the gMSA's blast radius.[^sam-gmsa-manage] The workbook recommends always one domain local group per gMSA, `DL-gMSA-<app>-Hosts`, so a host added for one account can't use another ([WD-160](../../about/decision-register.md#wd-160): its options and reasons).
 - **The name and the OU.** `gmsa-<app>`, 15 characters or fewer before the `$`, in `<service-account-ou>` ([the standard's settings](msa-request-pack.md#msa-standard-settings)).
 
+![What to settle before creating a gMSA.](../../images/diagrams/guides/art/svc-right-the-first-time.png){#fig-svc-right-the-first-time fig-alt="Get These Right the First Time: Some you cannot change later. How often the password changes: You set it only once. We say 30 days. The name: No one else in the forest can have it. How long the name is: 15 characters at most. Which servers can use it: One group, just for this app. How strong the tickets are: AES256 only. Does anything sign in to it? No? Make it 'outbound only' Learn documents the password interval as set only at creation; a different interval needs a new gMSA."}
+
 Create the hosts' group in `<retriever-group-ou>`, where the standard keeps the applications' retriever groups ([Set it up once](msa-request-pack.md#msa-standard-setup), step 2), and add the hosts, as Learn's containers page does:[^sam-containers]
 
 ```powershell
@@ -293,6 +309,8 @@ Get-ADServiceAccount -Identity "<gmsa-name>" -Properties PrincipalsAllowedToRetr
 ### A4. Install and test it on each host
 
 A host picks up its new group membership after a restart.[^sam-containers] Then, on each host, in an elevated PowerShell session, install the gMSA and test that the host can retrieve its password:[^sam-gmsa-manage] [^sam-sql-gmsa]
+
+![Install and test on every host.](../../images/diagrams/guides/art/svc-true-on-every-server.png){#fig-svc-true-on-every-server fig-alt="'True' on Every Server: Do not go on until you see it. Step 1, Add it to the group: The server, not the person. Step 2, Restart the server: Or it does not know yet. Step 3, Install the gMSA: On that server. Step 4, Test it: It must say True. It says False? Not in the group, not restarted, or it cannot use AES256. The test is Test-ADServiceAccount."}
 
 ```powershell
 Install-ADServiceAccount -Identity <gmsa-name>
@@ -327,6 +345,8 @@ Set-ADComputer -Identity <resource-computer> -PrincipalsAllowedToDelegateToAccou
 Each is a write Chapter 06's plan doesn't make yet, so in production it's a person's step under the change record, reviewed like the plan (design guidance).
 
 Do this in one change window, because an SPN left on the old account while the service runs as the gMSA breaks Kerberos to the service: each SPN must be on exactly one account, the one the service runs as ([SPNs and service accounts](#spns); [Book 02, Chapter 11](../b02-identity/11-reference-deployment.md)).
+
+![The switch, all in one change.](../../images/diagrams/guides/art/svc-the-switch.png){#fig-svc-the-switch fig-alt="The Switch: All in One Change: If you stop halfway, people cannot sign in. 1. Check delegation: Can it act for anyone, anywhere? Fix that first. 2. Take the name off the old account: The SPN. 3. Put it on the gMSA: Now it is on one account again. 4. Change the service: Use the gMSA. Leave the password blank. 5. Give it the same rights: Only the ones it needs. 6. Test it, end to end: Before you go home. Unconstrained delegation must be changed to constrained delegation before the switch."}
 
 Move each SPN from the old account to the gMSA, removing it first:[^sam-set-adsa] [^sam-set-aduser]
 
@@ -380,6 +400,8 @@ Test the application end to end. Learn says to validate that the service works u
 
 After a clean 30 days, disable the old account and move it to the holding OU; don't delete it now:
 
+![Thirty days running both, then ninety days disabled.](../../images/diagrams/guides/art/svc-thirty-then-ninety.png){#fig-svc-thirty-then-ninety fig-alt="How Long Does It Take to Be Done? About four months. Most of that is waiting. Step 1, Switch: Day 1. Step 2, Run both: For 30 days. Step 3, Turn off the old one: Do not delete it. Step 4, Wait: 90 more days. Step 5, Delete it: If nothing used it. Broke something in the first 30 days? Switch back. The old account still works. An account that a dMSA replaced is never deleted."}
+
 ```powershell
 Disable-ADAccount -Identity <old-account>
 Move-ADObject -Identity <old-account-dn> -TargetPath "<holding-ou>"
@@ -429,9 +451,13 @@ A dMSA supersedes the old account: once the migration completes, the old account
 - Every Windows Server 2025 domain controller has the August 2025 update or later (see [Who may create a dMSA](#sam-dmsa-create-right)).
 - The old account has AES keys (B0).
 
+![When a dMSA is possible.](../../images/diagrams/guides/art/svc-can-you-use-a-dmsa.png){#fig-svc-can-you-use-a-dmsa fig-alt="Can You Use a dMSA? All four must be yes. A 2025 domain controller: At least one. 2025 on every server: That uses the account. It is a user account now: Not already a gMSA. No open delegation: It cannot act for anyone, anywhere. Four times yes: Use a dMSA. Any no: Use a gMSA, or keep the one you have. One more: install the August 2025 update first: On every Windows Server 2025 domain controller. Open delegation means unconstrained delegation."}
+
 ### Who may create a dMSA {#sam-dmsa-create-right}
 
 In May 2025, researchers published an attack they called BadSuccessor. Anyone who could create a dMSA, or write its attributes, could point it at any account, Domain Admins included, and the KDC would treat the dMSA as that account's successor without a real migration. Any domain with one Windows Server 2025 domain controller was exposed, whether or not it used dMSAs.[^sam-badsuccessor] Microsoft fixed it as CVE-2025-53779 in the August 12, 2025 updates (KB5063878, and the hotpatch KB5064010), for Windows Server 2025 only. Its FAQ says the attacker needs write access to two dMSA attributes, `msDS-groupMSAMembership` and `msDS-ManagedAccountPrecededByLink`, and that success "could gain domain administrator privileges."[^sam-cve-53779]
+
+![Why so few people may create a dMSA.](../../images/diagrams/guides/art/svc-who-may-make-a-dmsa.png){#fig-svc-who-may-make-a-dmsa fig-alt="Who May Make a dMSA? Almost nobody. Here is why. Step 1, In May 2025: Researchers found a trick. Step 2, Make a fake 'successor': For any account, even an admin. Step 3, Windows believed it: And gave it that account's power. Step 4, Microsoft fixed it: With the August 2025 update. Our rule: only Domain Admins: And look for anyone who can 'create all objects' in an OU. The researchers called the attack BadSuccessor."}
 
 Learn gives no guidance on delegating the right to create dMSAs beyond its create step's "Domain Admins or Enterprise Admins, or equivalent AD permissions."[^sam-dmsa-setup] The program treats that right as Tier 0 *(design guidance)*:
 
@@ -487,6 +513,8 @@ Get-ADServiceAccount -Identity <dmsa-name> -Properties msDS-DelegatedMSAState | 
 
 Learn's overview says to wait at least two ticket lifetimes ("equivalent to 14 days") after the security descriptor changes before completing the migration, and recommends keeping the service in the start state for four ticket lifetimes (28 days); to delay the migration if domain controllers are partitioned or replication is broken; and to watch sites where replication takes longer than the default ticket renewal time of 10 hours, because the dMSA's `msDS-groupMSAMembership` is checked and updated at every ticket renewal.[^sam-dmsa-overview] The workbook recommends waiting 30 days from the start of the migration, its parallel run for every conversion; that covers the 28 days Learn recommends with margin *(design guidance, [WD-124](../../about/decision-register.md#wd-124))*. Then:
 
+![A dMSA takes over in stages.](../../images/diagrams/guides/art/svc-dmsa-takes-over.png){#fig-svc-dmsa-takes-over fig-alt="A dMSA Takes Over Slowly: Start, wait, then finish. Step 1, Start: Old and new both work. Step 2, Wait: We say 30 days. Step 3, Finish: The names move by themselves. Step 4, The old one turns off: By itself. Never delete the old account: You need it if you ever have to go back. Microsoft Learn says to wait at least 14 days and recommends 28."}
+
 ```powershell
 Complete-ADServiceAccountMigration -Identity <dmsa-name> -SupersededAccount "<old-account-dn>"
 Get-ADUser -Identity <old-account> -Properties ServicePrincipalName | Select-Object SamAccountName, Enabled, ServicePrincipalName
@@ -512,6 +540,8 @@ After an undo, `Enable-ADAccount -Identity <old-account>` if the account was dis
 This step starts when the workload moves to Azure, or gains a call to Graph or an Azure API, and only for what it reaches with OAuth. What it still reaches with Kerberos keeps its gMSA or dMSA until that resource changes. The scripted version is [Chapter 05](../../project-plans/developer-workbooks/non-person-identity/05-workload-identity-federation-and-managed-identities.md) for the identity and its credential, and [Chapter 07](../../project-plans/developer-workbooks/non-person-identity/07-least-privilege-for-service-principals.md) for its permissions.
 
 Learn's order of preference for an app's credential: a managed identity whenever possible; an identity from a platform that manages its own credentials (federation) where the app doesn't run on Azure; otherwise a certificate from a trusted CA, kept in a vault; never a password credential (secret).[^sam-app-cred]
+
+![Four ways to Entra ID, by where the workload runs.](../../images/diagrams/guides/art/svc-four-ways-to-entra.png){#fig-svc-four-ways-to-entra fig-alt="Going to Entra ID? Pick One of Four: Where does the program run? In Azure: A managed identity (No key). On a server with Azure Arc: The server's own identity (No key). On a server without Arc: An app with a certificate (180 days at most). In a build tool or another cloud: Trust that platform (No key). Never a client secret: It is just another password."}
 
 **Carry the tags and the name.** The Entra identity that replaces the account gets the account's tags, read from the AD description. Until a tenant check confirms custom security attributes in GCC ([recommendation WD-176](../../about/decision-register.md#wd-176)), they go in the service principal's `tags` (one `npi:<Key>=<Value>` string per key) and `notes` (the whole string); a managed identity's service principal can't be modified directly, so a user-assigned managed identity gets them as Azure resource tags, which aren't inherited from its resource group, and a system-assigned one as tags on the resource it belongs to. Once confirmed, they become custom security attributes in the `NonPersonIdentity` set. Name a user-assigned managed identity `id-<app>-<environment>-<region>-<###>`, the Cloud Adoption Framework's form, with the gMSA's `<app>` ([WD-175](../../about/decision-register.md#wd-175); [the tags and names](msa-request-pack.md#tags)). The request pack's checker writes both forms for each account when it's requested.
 
@@ -658,6 +688,8 @@ When the cloud identity has carried production traffic for the 30-day parallel r
 
 **What can't move.** Learn has no Entra identity that a service can use for Kerberos or NTLM to an on-premises resource; a workload that authenticates that way to a file share, a SQL Server login mapped to a Windows account, or a Kerberos-only application keeps its gMSA or dMSA until that resource changes ([Book 06, Chapter 09](../b06-data-platform/09-what-arc-provides-to-sql-server.md#the-managed-identity-and-the-service-account)). Those accounts carry an end date and, where they hold SPNs, an SPN owner on Chapter 06's island list.
 
+![What keeps an Active Directory identity for now.](../../images/diagrams/guides/art/svc-what-cannot-move.png){#fig-svc-what-cannot-move fig-alt="What Cannot Move Yet? Entra ID cannot do Kerberos for a service. A Windows file share: That the service opens. A SQL login: Tied to a Windows account. An old app: That knows only Kerberos. These keep a gMSA or dMSA: Until the other side changes. Write each one on a list, with an end date: We call it the Kerberos island."}
+
 **Rollback (C).** Switch the application's configuration back to the on-premises identity, which stays enabled through the parallel run; remove the new identity's role assignments and Graph grants from the export taken before the change.
 
 ## Sending mail from a gMSA workload {#mail-from-gmsa}
@@ -674,6 +706,8 @@ Choose by where the mail server is:
 | Learn's other options | High Volume Email (internal recipients only), Azure Communication Services Email, or hybrid relay through the on-premises servers | An HVE account, an ACS resource, or M1 or M2 | [M4](#sam-m4) |
 
 : Sending mail from a gMSA workload {.striped .hover}
+
+![How a gMSA workload sends mail.](../../images/diagrams/guides/art/svc-how-it-sends-mail.png){#fig-svc-how-it-sends-mail fig-alt="A gMSA Has No Mailbox. How Does It Send Mail? It depends on where your mail is. Your own Exchange server: Best. It signs in as the gMSA; It sends from a shared mailbox. Your own Exchange server: If the app cannot sign in. Allow only its IP address; This is the weakest way. Exchange Online: Give it an Entra identity. It sends through Microsoft Graph; Only from one mailbox. Never use a person's mailbox: People leave. The mail stops."}
 
 **GCC availability**, as Learn states it (read November 11, 2026):
 
@@ -731,6 +765,8 @@ Get-ADPermission "<connector-name>" -User "NT AUTHORITY\ANONYMOUS LOGON" | where
 A gMSA can't sign in to Exchange Online, so the workload sends as a Microsoft Entra workload identity: the app registration with a certificate from [C3](#sam-c3), or on an Arc-enabled host the Arc managed identity from [C2](#sam-c2). Graph `sendMail` sends a message from a mailbox and needs the `Mail.Send` application permission.[^sam-sendmail] RBAC for Applications in Exchange Online grants that permission with a resource scope, so the identity can send only as the mailboxes in scope; it replaces Application Access Policies.[^sam-app-rbac]
 
 Don't consent `Mail.Send` to the identity in Microsoft Entra ID. Learn says the two grants are a union, so an unscoped Entra grant beside a scoped Exchange grant leaves no effective scoping.[^sam-app-rbac] Read the identity's service principal (as a Global Reader or Application Administrator in Microsoft Graph PowerShell):
+
+![Two grants add up; the wider one wins.](../../images/diagrams/guides/art/svc-permissions-add-up.png){#fig-svc-permissions-add-up fig-alt="Two Permissions Do Not Cancel Out: They add up. You set in Exchange: Send from one mailbox only. Someone said yes in Entra ID: Send from any mailbox. What the app gets: Any mailbox: The big one wins. So give it only the small one: And test that another mailbox says no. The permission is Mail.Send. The small grant is made with RBAC for Applications in Exchange Online, whose availability in GCC is not yet specified: test it in your tenant."}
 
 ```powershell
 Connect-MgGraph -TenantId <tenant-id> -Scopes 'Application.Read.All'

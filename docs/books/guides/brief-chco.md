@@ -10,8 +10,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: 7c6ec1f8341088ad9462d17eebe64379ee0f46ba0f0c48a69879dfa3738a6a21
-last-reviewed: 2026-11-07
+reviewed-sha256: d5eaf855b3302f8b07cb30b46f60e9da3af5f0d6e8453d4463a1b43692774e97
+last-reviewed: 2027-01-01
 ---
 # For the CHCO: HR 2.0 and the Contractor Source {.unnumbered}
 
@@ -30,6 +30,8 @@ The pitch and the framing are this workbook's design guidance. The facts come fr
 
 <!-- form-start -->
 **The point:** the agency doesn't choose whether to implement Federal HR 2.0. It does choose whether identity rides along. Onboarding is the cheapest moment it will get, and adding the feed afterward means reopening connections that are already live.
+
+![The window for the identity feed.](../../images/diagrams/guides/art/brief-chco-the-window.png){#fig-brief-chco-the-window fig-alt="The Door Is Open for About Five Months: Federal HR 2.0 and your identity feed. Step 1, Months 1 to 5: Plan the connections. Ask for the identity feed. Step 2, About month 5: They go live. The door closes. Step 3, Months 6 to 8: Test, move the data, and switch. After that, you have to reopen it: That costs more. What about contractors? HR 2.0 does not have them. Choose another source now. The months come from a sample timeline of about eight months. Confirm your agency's dates with the HR 2.0 program office."}
 
 **The window**
 

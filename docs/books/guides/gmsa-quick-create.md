@@ -10,8 +10,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-06-01
 review-status: approved
-reviewed-sha256: b9fbca0c78bac327a5dbbbb42221ab7e972c8572c5b8e7d3395310084b6fc8f7
-last-reviewed: 2026-12-02
+reviewed-sha256: 5ddabc010e2e728e8f047ef0e8aa962294d4bc7019016da847bfced22cbe7ed6
+last-reviewed: 2027-01-01
 ---
 # Create a gMSA and Its Host Group: The Short Version {.unnumbered}
 
@@ -20,6 +20,8 @@ A group managed service account (gMSA) is a service account whose password Activ
 Moving an **existing** user account to a gMSA has more steps (its SPNs, its delegation, a 30-day parallel run and disabling the old account): use [the service account guide, Migration A](service-account-migration.md#migration-a). For the same path with labs, see [Module 15: Your first gMSA](../../training/non-person-identity/15-your-first-gmsa.md).
 
 The examples use a fictional application, `timesheet`, on hosts `TIME01` and `TIME02` in `corp.contoso.example`. Replace `<domain-dn>`, `<domain-fqdn>` and `<DOMAIN>` with your domain's distinguished name, DNS name and NetBIOS name.
+
+![The five steps.](../../images/diagrams/guides/art/gmsa-quick-opening.png){#fig-gmsa-quick-opening fig-alt="Chapter overview. Make a gMSA in Five Steps: For a new app. The password takes care of itself. Part 1, Make a group: Step 1. Put the servers in it (Not people). Part 2, Make the gMSA: Step 2. Tie it to that group; New password every 30 days. Part 3, Check it: Step 3. Read it back. Part 4, Test each server: Step 4. Restart it first; It must say True. Part 5, Run the service: Step 5. Leave the password blank. Before you start: The forest key is 10 hours old; SailPoint said yes; ServiceNow has the record. In production, the pipeline does Steps 1 to 3. Do them by hand only in a test domain."}
 
 ## Who runs what
 
@@ -133,6 +135,8 @@ Test-ADServiceAccount -Identity gmsa-timesheet
 
 Set the service's logon to the gMSA, with the `$` and a **blank** password. Active Directory supplies the password.
 
+![Why the password is left blank.](../../images/diagrams/guides/art/gmsa-blank-password.png){#fig-gmsa-blank-password fig-alt="Leave the Password Blank: It feels wrong. It is right. The service needs to start: It asks Windows for the password. Is this server in the group? Windows checks. Yes: Windows fills in the password. No: The service does not start. Put a $ after the name: Like this: gmsa-timesheet$. For SQL Server, use SQL Server Configuration Manager."}
+
 ```powershell
 sc.exe config TimesheetSvc obj= "<DOMAIN>\gmsa-timesheet$" password= ""
 sc.exe qmanagedaccount TimesheetSvc
@@ -153,6 +157,8 @@ Creating and running a gMSA needs no certificate from CyberArk, and nothing else
 - **A TLS certificate is a separate request.** If SQL Server or an IIS site also encrypts its connections, its server certificate comes from CyberArk Certificate Manager through its own request, as for any server, whatever account the service runs as. The gMSA then only gets read access to that certificate's private key ([Book 06, Chapter 22](../b06-data-platform/22-where-sql-server-touches-adcs.md#certificates-and-the-clm-platform)).
 
 CyberArk has a part only when a gMSA **replaces** a vaulted account (Migration A): that account comes off its vault usages at the switch, and its vault entry goes when it's deleted ([CyberArk hand-offs](msa-request-pack.md#msa-standard-cyberark)). A new application has no such account.
+
+![What a new gMSA needs from CyberArk.](../../images/diagrams/guides/art/gmsa-nothing-from-cyberark.png){#fig-gmsa-nothing-from-cyberark fig-alt="Do I Need Something From CyberArk? For a new gMSA, no. A place in the vault? No. Nobody knows the password. A certificate for sign-in? No. Kerberos does not use one. A certificate for encryption? Only if the service needs TLS. That is its own request. Are you replacing an old account? Then tell CyberArk. It holds the old password."}
 
 ## Later: add or remove a host
 

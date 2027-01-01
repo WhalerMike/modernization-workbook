@@ -10,8 +10,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: 24113116c5f07f4dfe11e63a1bd5594fdf257bdc945459d5eb6fd4a17de2f678
-last-reviewed: 2026-11-07
+reviewed-sha256: ece79e69e6f5908b4dbd99f99f138256713b84604842f46c605aa04f53fc9a40
+last-reviewed: 2027-01-01
 ---
 # Charter Sign-Off Sheet {.unnumbered}
 
@@ -34,6 +34,8 @@ The roles and gate authorities come from [Book 00, Chapter 03](../b00-orientatio
 4. **Record gate decisions where the program records them.** This sheet names who decides. The pull request that merges a gate decision records who made it.
 
 [Book 00, Chapter 07](../b00-orientation/07-who-runs-the-program.md) has the full decision matrix and the workstream RACI.
+
+![Who decides at each gate.](../../images/diagrams/guides/art/charter-who-says-go.png){#fig-charter-who-says-go fig-alt="Who Says 'Go' at Each Gate? Six gates. Put a name on each one. G0. Ready to plan: The steward. G1. Foundation is done: The steward. G2. Pilot is clean: Two people: the steward and the sponsor. G3. Rollout is done: The sponsor and the steering committee. G4. Nothing uses AD: The steward. G5. AD is retired: Two people: the sponsor and the CIO. Start with three names: The sponsor, the authorizing official and the steward."}
 
 ## The form
 

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Who May Make a dMSA? Almost nobody. Here is why. Step 1, In May 2025: Researchers found a trick. Step 2, Make a fake &quot;successor&quot;: For any account, even an admin. Step 3, Windows believed it: And gave it that account&#x27;s power. Step 4, Microsoft fixed it: With the August 2025 update. Our rule: only Domain Admins: And look for anyone who can &quot;create all objects&quot; in an OU. The researchers called the attack BadSuccessor.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/svc-who-may-make-a-dmsa</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/service-account-migration.md</fmw:used-in>

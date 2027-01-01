@@ -10,8 +10,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: ec97a36b31629c3440c550a48a9d43c9d1cd5353fd150fbd589c8a189e091cdd
-last-reviewed: 2026-11-07
+reviewed-sha256: 819ccf647b2dbab41c5f6b75cfed328d64ed3a3c80a0a41d443fd7acf5e20bf4
+last-reviewed: 2027-01-01
 ---
 # For the CISO: Leavers and Account Findings {.unnumbered}
 
@@ -30,6 +30,8 @@ The pitch and the framing are this workbook's design guidance. The facts come fr
 
 <!-- form-start -->
 **The point:** an orphaned account isn't an administrator's mistake. It's the guaranteed output of systems that share no event channel with HR, so sweeps remove a batch and the accounts come back. Fix the wiring, not the symptom.
+
+![Sweeping accounts, or fixing the cause.](../../images/diagrams/guides/art/brief-ciso-fix-the-leak.png){#fig-brief-ciso-fix-the-leak fig-alt="Sweep Again, or Fix the Leak? Why old accounts keep coming back. Sweep: Again and again. A review finds some; You turn them off; Next year, there are more. Fix the leak: Once. HR says: she left; Every system hears it; The accounts turn off. Measure it from the first day: How many days does it take for a leaver to lose access?"}
 
 **One leaver, day by day**
 

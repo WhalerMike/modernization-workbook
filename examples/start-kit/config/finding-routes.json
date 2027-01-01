@@ -46,7 +46,7 @@
       "evidence": [
         "docs/books/b06-data-platform/r06-ntlm-detection-and-remediation.md:134 — remove the SPN from the **disabled or wrong** account, leaving exactly one enabled owner",
         "docs/books/b06-data-platform/r06-ntlm-detection-and-remediation.md:169 — Spec3-D1.7 should report zero CRITICAL collisions",
-        "docs/books/guides/service-account-migration.md:83 — A given SPN can be registered on only one account"
+        "docs/books/guides/service-account-migration.md:89 — A given SPN can be registered on only one account"
       ],
       "note": "R06 is written for MSSQLSvc, but the collision repair (setspn -L, -Q, -D) applies to any service class."
     },
@@ -61,8 +61,8 @@
       "confidence": "low",
       "evidence": [
         "docs/books/b01-transformation-arc/07-compute-transformation.md:89 — **Retire** it, often the cheapest option for end-of-life applications.",
-        "docs/books/guides/msa-request-pack.md:350 — `RemoveSpn` | The SPNs removed",
-        "docs/books/guides/service-account-migration.md:91 — makes sure it's removed when the account retires"
+        "docs/books/guides/msa-request-pack.md:360 — `RemoveSpn` | The SPNs removed",
+        "docs/books/guides/service-account-migration.md:99 — makes sure it's removed when the account retires"
       ],
       "note": "No page addresses an SPN whose host is gone. Book 01 gives the per-SPN decision (migrate, retire, island). The RemoveSpn change covers only gMSAs and dMSAs; for a user account, use R06's setspn -D pattern (#repair-a-collision)."
     },
@@ -78,7 +78,7 @@
       "evidence": [
         "docs/books/guides/non-person-identity-implementation.md:629 — Delete 90 days after it's disabled, with no sign-in seen in that time, through the decommission ticket",
         "docs/books/guides/non-person-identity-implementation.md:159 — Confirm it against domain controller and Entra sign-in logs",
-        "docs/books/guides/service-account-migration.md:115 — Is the account disabled, unused, or without an owner after inventory? | Retire it"
+        "docs/books/guides/service-account-migration.md:125 — Is the account disabled, unused, or without an owner after inventory? | Retire it"
       ]
     },
     "DELEG-UNCONSTRAINED-HOST": {
@@ -153,9 +153,9 @@
       "ready": "After checking domain controller and Entra sign-in logs, either the host and service that use the account are recorded, or it is retired through the disable-first decommission path.",
       "confidence": "high",
       "evidence": [
-        "docs/books/guides/service-account-migration.md:115 — Is the account disabled, unused, or without an owner after inventory? | Retire it",
+        "docs/books/guides/service-account-migration.md:125 — Is the account disabled, unused, or without an owner after inventory? | Retire it",
         "docs/books/guides/non-person-identity-implementation.md:159 — as a lead, not a verdict.",
-        "docs/books/guides/service-account-migration.md:218 — Record every host, every service, application pool and task that uses the account"
+        "docs/books/guides/service-account-migration.md:230 — Record every host, every service, application pool and task that uses the account"
       ],
       "note": "Rule out SVC-SERVER-UNREACHABLE first: an account can show no host only because its server couldn't be read. The Non-Person Identity kit's matching rule is NPI-INV-10."
     },

@@ -4,7 +4,8 @@
 <desc id="figure-desc">One Name, One Account: What happens when that rule breaks? On the right account: It works. Windows makes a Kerberos ticket. On the wrong account: It fails. People cannot sign in; You will hear about it. Missing: It looks fine. Windows uses NTLM, the old way; Nobody tells you. So move the name and the service together: In the same change, not the day after. The example is SQL Server.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/svc-spn-one-account</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/service-account-migration.md</fmw:used-in>

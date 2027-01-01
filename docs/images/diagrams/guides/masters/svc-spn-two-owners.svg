@@ -4,7 +4,8 @@
 <desc id="figure-desc">&quot;Who Owns This SPN?&quot; Has Two Answers: Ask for both. The account that holds it: In AD. Only one account can; It is the one the service runs as; Windows uses this. The person who answers for it: In your records. A real person, by name; Knows which service uses it; You call this person. Is it kept on Kerberos? It must have both. A check looks for an owner who still works here.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/svc-spn-two-owners</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/service-account-migration.md</fmw:used-in>
