@@ -5,13 +5,13 @@
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch03-platform-host</fmw:id>
   <fmw:status>draft</fmw:status>
-  <fmw:version>3</fmw:version>
+  <fmw:version>4</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/03-platform-foundation.md</fmw:used-in>
   <fmw:source>docs/books/b01-transformation-arc/03-platform-foundation.md</fmw:source>
   <fmw:source>docs/images/diagrams/b01-transformation-arc/art/ch03-platform-host.png</fmw:source>
 </metadata>
-<defs><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="sv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4658"/><stop offset="1" stop-color="#1a2231"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a97f7"/><stop offset="1" stop-color="#0f55cc"/></linearGradient><linearGradient id="cl-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8ec0fb"/><stop offset="1" stop-color="#4a97f7"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8d55ee"/><stop offset="1" stop-color="#4d1fb6"/></linearGradient><linearGradient id="cl-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfa0f7"/><stop offset="1" stop-color="#8d55ee"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f08c2b"/><stop offset="1" stop-color="#c04f00"/></linearGradient><linearGradient id="ci-deep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a6bb0"/><stop offset="1" stop-color="#0a3a75"/></linearGradient><linearGradient id="cl-deep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#86b6e0"/><stop offset="1" stop-color="#1a6bb0"/></linearGradient></defs>
+<defs><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="cl-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#2c86f5"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-deep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#115a9e"/><stop offset="1" stop-color="#0a437f"/></linearGradient><linearGradient id="cl-deep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a73b6"/><stop offset="1" stop-color="#115a9e"/></linearGradient><linearGradient id="ci-lite" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#27a5ff"/><stop offset="1" stop-color="#1580f0"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient></defs>
 <rect id="background" width="1536" height="1024" fill="#ffffff"/>
 <g id="heading" data-name="heading">
 <text x="46" y="46" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="40" font-weight="700" fill="#0b2a5b" letter-spacing="-0.8">Platform Host Architecture</text>
@@ -22,7 +22,7 @@
 <rect x="46" y="103.5" width="1144" height="108.5" rx="9" fill="#0b2a5b" opacity=".08"/>
 <rect x="46" y="102" width="1144" height="107" rx="9" fill="url(#tP)" stroke="#6d42d8" stroke-width="1.8"/>
 <text x="62" y="129" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#5b2fc0">People</text>
-<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(98 130) scale(1.71)"><circle cx="10.5" cy="16" r="5.6" fill="#8d55ee"/><path d="M1 39V30.84C1 25.9 4.8 24 7.65 24H13.35C16.2 24 20 25.9 20 30.84V39Z" fill="#8d55ee" stroke-linejoin="round"/><circle cx="37.5" cy="16" r="5.6" fill="#8d55ee"/><path d="M28 39V30.84C28 25.9 31.8 24 34.65 24H40.35C43.2 24 47 25.9 47 30.84V39Z" fill="#8d55ee" stroke-linejoin="round"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-purple)" stroke="#f6f2fe" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 43V34.32C10.5 27.3 15.9 24.6 19.95 24.6H28.05C32.1 24.6 37.5 27.3 37.5 34.32V43Z" fill="url(#ci-purple)" stroke="#f6f2fe" stroke-width="2.6" paint-order="stroke" stroke-linejoin="round"/></g>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(98 130) scale(1.75)"><circle cx="10.5" cy="16" r="5.6" fill="#2c86f5"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#2c86f5"/><circle cx="37.5" cy="16" r="5.6" fill="#4a14c6"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4a14c6"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-blue)" stroke="#f6f2fe" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-blue)" stroke="#f6f2fe" stroke-width="2.6" paint-order="stroke"/></g>
 <text x="219" y="157" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#5b2fc0" letter-spacing="-0.2">Administrators and reviewers</text>
 <text x="219" y="184" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17.5" font-weight="400" fill="#1f2a44">Certificate-based access only</text>
 <rect x="580" y="108" width="356" height="96" rx="8" fill="#fff" stroke="#ddd2f8" stroke-width="1.2"/>
@@ -45,32 +45,40 @@
 <rect x="27" y="252" width="1180" height="378" rx="12" fill="#eaf5fe" stroke="#1f7ad1" stroke-width="2.2"/>
 <text x="42" y="281" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#0a4a9c" letter-spacing="-0.2">One platform host (Windows Server 2025)</text>
 <text x="43" y="306" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#1f2a44">Five roles, centrally managed and monitored</text>
-<g id="server-tower-1" data-fmw-original="fmw:hardware:server-tower">
-<path d="M54 354L95.6 338H214L182 354Z" fill="#4b5768"/><path d="M182 354L214 338V544.8L182 564Z" fill="#141b28"/>
-<rect x="54" y="354" width="128" height="210" rx="4" fill="url(#sv)"/>
-<rect x="65.2" y="370" width="105.6" height="14.74" rx="1.5" fill="#0d1420" stroke="#56657c" stroke-width="0.8"/>
-<rect x="71.6" y="376.01" width="79.36" height="2.91" rx="0.6" fill="#3ea2ff"/>
-<rect x="65.2" y="391.34" width="105.6" height="14.74" rx="1.5" fill="#0d1420" stroke="#56657c" stroke-width="0.8"/>
-<rect x="71.6" y="397.35" width="79.36" height="2.91" rx="0.6" fill="#3ea2ff"/>
-<rect x="65.2" y="412.68" width="105.6" height="14.74" rx="1.5" fill="#0d1420" stroke="#56657c" stroke-width="0.8"/>
-<rect x="71.6" y="418.69" width="79.36" height="2.91" rx="0.6" fill="#3ea2ff"/>
-<rect x="65.2" y="434.02" width="105.6" height="14.74" rx="1.5" fill="#0d1420" stroke="#56657c" stroke-width="0.8"/>
-<rect x="71.6" y="440.03" width="79.36" height="2.91" rx="0.6" fill="#3ea2ff"/>
-<rect x="65.2" y="463.12" width="105.6" height="3.49" rx="0.5" fill="#0d1420"/>
-<rect x="65.2" y="472.82" width="105.6" height="3.49" rx="0.5" fill="#0d1420"/>
-<rect x="65.2" y="482.52" width="105.6" height="3.49" rx="0.5" fill="#0d1420"/>
-<rect x="65.2" y="492.22" width="105.6" height="3.49" rx="0.5" fill="#0d1420"/>
-<rect x="65.2" y="501.92" width="105.6" height="3.49" rx="0.5" fill="#0d1420"/>
-<rect x="65.2" y="511.62" width="105.6" height="3.49" rx="0.5" fill="#0d1420"/>
-<rect x="65.2" y="521.32" width="105.6" height="3.49" rx="0.5" fill="#0d1420"/>
-<circle cx="118" cy="544.6" r="5.6" fill="#0d1420" stroke="#3ea2ff" stroke-width="1.4"/></g>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="137.36" cy="564.46" rx="94.08" ry="6.61" fill="#0b1a33" opacity=".16"/>
+<path d="M50 355.6L127.28 340.26V568L50 550.3Z" fill="url(#tw-side)"/><path d="M50 355.6L123.92 332L218 340.26V344.39H127.28Z" fill="#5a667a"/>
+<path d="M127.28 340.26H218V560.92L127.28 568Z" fill="url(#tw-front)"/><path d="M127.28 340.26V568" stroke="#7b889d" stroke-width="2.02"/>
+<rect x="136.35" y="355.6" width="72.58" height="16.05" rx="1.34" fill="#0a0e15" stroke="#3d4859" stroke-width="0.84"/>
+<rect x="139.26" y="367.4" width="66.77" height="2.6" rx="0.94" fill="url(#tw-led)"/>
+<rect x="136.35" y="374.95" width="72.58" height="16.05" rx="1.34" fill="#0a0e15" stroke="#3d4859" stroke-width="0.84"/>
+<rect x="139.26" y="386.75" width="66.77" height="2.6" rx="0.94" fill="url(#tw-led)"/>
+<rect x="136.35" y="394.3" width="72.58" height="16.05" rx="1.34" fill="#0a0e15" stroke="#3d4859" stroke-width="0.84"/>
+<rect x="139.26" y="406.1" width="66.77" height="2.6" rx="0.94" fill="url(#tw-led)"/>
+<rect x="136.35" y="413.66" width="72.58" height="16.05" rx="1.34" fill="#0a0e15" stroke="#3d4859" stroke-width="0.84"/>
+<rect x="139.26" y="425.46" width="66.77" height="2.6" rx="0.94" fill="url(#tw-led)"/>
+<rect x="136.35" y="433.01" width="72.58" height="16.05" rx="1.34" fill="#0a0e15" stroke="#3d4859" stroke-width="0.84"/>
+<rect x="139.26" y="444.81" width="66.77" height="2.6" rx="0.94" fill="url(#tw-led)"/>
+<rect x="136.35" y="457.08" width="72.58" height="77.88" rx="1.34" fill="#0a0e15" stroke="#323c4b" stroke-width="0.84"/>
+<rect x="139.98" y="461.33" width="65.32" height="2.12" rx="0.47" fill="#2b3442"/>
+<rect x="139.98" y="467.82" width="65.32" height="2.12" rx="0.47" fill="#2b3442"/>
+<rect x="139.98" y="474.31" width="65.32" height="2.12" rx="0.47" fill="#2b3442"/>
+<rect x="139.98" y="480.8" width="65.32" height="2.12" rx="0.47" fill="#2b3442"/>
+<rect x="139.98" y="487.29" width="65.32" height="2.12" rx="0.47" fill="#2b3442"/>
+<rect x="139.98" y="493.78" width="65.32" height="2.12" rx="0.47" fill="#2b3442"/>
+<rect x="139.98" y="500.27" width="65.32" height="2.12" rx="0.47" fill="#2b3442"/>
+<rect x="139.98" y="506.76" width="65.32" height="2.12" rx="0.47" fill="#2b3442"/>
+<rect x="139.98" y="513.25" width="65.32" height="2.12" rx="0.47" fill="#2b3442"/>
+<rect x="139.98" y="519.74" width="65.32" height="2.12" rx="0.47" fill="#2b3442"/>
+<rect x="139.98" y="526.23" width="65.32" height="2.12" rx="0.47" fill="#2b3442"/>
+<circle cx="172.64" cy="549.12" r="4.37" fill="#0a0e15" stroke="#45b0ff" stroke-width="1.85"/></g>
 <text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17.5" text-anchor="middle"><tspan x="134" y="588" font-weight="700" fill="#0b2a5b">Windows</tspan><tspan x="134" y="609" font-weight="700" fill="#0b2a5b">Server 2025</tspan></text>
 </g>
 <g id="role-1" data-name="role-1">
 <rect x="242" y="318" width="177" height="283" rx="8" fill="#fff" stroke="#4d93e0" stroke-width="1.7"/>
 <text x="256" y="341" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="600" fill="#0b5cb8">Role 1</text>
 <text x="256" y="366" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#0b5cb8">Source of truth</text>
-<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(302.5 396) scale(1.17)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-blue)"/><ellipse cx="24" cy="11" rx="17" ry="7.6" fill="url(#cl-blue)"/><path d="M7 20C7 24.2 14.6 27.6 24 27.6S41 24.2 41 20" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 29C7 33.2 14.6 36.6 24 36.6S41 33.2 41 29" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(299.5 392) scale(1.29)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-blue)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-blue)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
 <circle cx="258.75" cy="469.05" r="2.55" fill="#1f2a44"/>
 <text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15"><tspan x="269.25" y="474" font-weight="400" fill="#1f2a44">Version-controlled</tspan><tspan x="269.25" y="493.2" font-weight="400" fill="#1f2a44">repository</tspan></text>
 <circle cx="258.75" cy="511.05" r="2.55" fill="#1f2a44"/>
@@ -82,7 +90,7 @@
 <rect x="436" y="318" width="176" height="283" rx="8" fill="#fff" stroke="#8a63ea" stroke-width="1.7"/>
 <text x="450" y="341" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="600" fill="#5b2fc0">Role 2</text>
 <text x="450" y="366" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#5b2fc0">Reverse proxy</text>
-<g id="icon-shield-1" data-fmw-original="fmw:color:shield" transform="translate(496 396) scale(1.17)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#cl-purple)"/><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4Z" fill="url(#ci-purple)"/></g>
+<g id="icon-shield-1" data-fmw-original="fmw:color:shield" transform="translate(493 392) scale(1.29)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-lite)"/><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4Z" fill="url(#ci-purple)"/></g>
 <circle cx="452.75" cy="469.05" r="2.55" fill="#1f2a44"/>
 <text x="463.25" y="474" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#1f2a44">IIS</text>
 <circle cx="452.75" cy="491.85" r="2.55" fill="#1f2a44"/>
@@ -96,7 +104,7 @@
 <rect x="630" y="318" width="179" height="283" rx="8" fill="#fff" stroke="#35a37b" stroke-width="1.7"/>
 <text x="644" y="341" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="600" fill="#076540">Role 3</text>
 <text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="19"><tspan x="644" y="366" font-weight="700" fill="#076540">Authentication</tspan><tspan x="644" y="388.8" font-weight="700" fill="#076540">bridge</tspan></text>
-<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(691.5 396) scale(1.17)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0f55cc" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(688.5 392) scale(1.29)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
 <circle cx="646.75" cy="469.05" r="2.55" fill="#1f2a44"/>
 <text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15"><tspan x="657.25" y="474" font-weight="400" fill="#1f2a44">Domain-joined</tspan><tspan x="657.25" y="493.2" font-weight="400" fill="#1f2a44">(Kerberos)</tspan></text>
 <circle cx="646.75" cy="511.05" r="2.55" fill="#1f2a44"/>
@@ -108,7 +116,7 @@
 <rect x="827" y="318" width="178" height="283" rx="8" fill="#fff" stroke="#e8892b" stroke-width="1.7"/>
 <text x="841" y="341" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="600" fill="#a84300">Role 4</text>
 <text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="19"><tspan x="841" y="366" font-weight="700" fill="#a84300">Transformation</tspan><tspan x="841" y="388.8" font-weight="700" fill="#a84300">engine</tspan></text>
-<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(888 396) scale(1.17)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-orange)" fill-rule="evenodd"/></g>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(885 392) scale(1.29)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-orange)" fill-rule="evenodd"/></g>
 <circle cx="843.75" cy="469.05" r="2.55" fill="#1f2a44"/>
 <text x="854.25" y="474" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#1f2a44">PowerShell</text>
 <circle cx="843.75" cy="491.85" r="2.55" fill="#1f2a44"/>
@@ -122,7 +130,7 @@
 <rect x="1023" y="318" width="167" height="283" rx="8" fill="#fff" stroke="#8a63ea" stroke-width="1.7"/>
 <text x="1037" y="341" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="600" fill="#5b2fc0">Role 5</text>
 <text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="19"><tspan x="1037" y="366" font-weight="700" fill="#5b2fc0">Adapter</tspan><tspan x="1037" y="388.8" font-weight="700" fill="#5b2fc0">dispatcher</tspan></text>
-<g id="icon-tree-1" data-fmw-original="fmw:color:tree" transform="translate(1078.5 396) scale(1.17)"><path d="M24 14V23M10.5 33V27A4 4 0 0 1 14.5 23H33.5A4 4 0 0 1 37.5 27V33" fill="none" stroke="#4d1fb6" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="16.5" y="2.5" width="15" height="14" rx="2.5" fill="url(#ci-purple)"/><rect x="3" y="31" width="15" height="14" rx="2.5" fill="url(#ci-purple)"/><rect x="30" y="31" width="15" height="14" rx="2.5" fill="url(#ci-purple)"/></g>
+<g id="icon-tree-1" data-fmw-original="fmw:color:tree" transform="translate(1075.5 392) scale(1.29)"><path d="M24 14V23M10.5 33V27A4 4 0 0 1 14.5 23H33.5A4 4 0 0 1 37.5 27V33" fill="none" stroke="#4a14c6" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="16.5" y="2.5" width="15" height="14" rx="2.5" fill="url(#ci-purple)"/><rect x="3" y="31" width="15" height="14" rx="2.5" fill="url(#ci-purple)"/><rect x="30" y="31" width="15" height="14" rx="2.5" fill="url(#ci-purple)"/></g>
 <circle cx="1039.75" cy="469.05" r="2.55" fill="#1f2a44"/>
 <text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15"><tspan x="1050.25" y="474" font-weight="400" fill="#1f2a44">One contract per</tspan><tspan x="1050.25" y="493.2" font-weight="400" fill="#1f2a44">dependency</tspan><tspan x="1050.25" y="512.4" font-weight="400" fill="#1f2a44">category</tspan></text>
 <circle cx="1039.75" cy="530.25" r="2.55" fill="#1f2a44"/>
@@ -138,25 +146,33 @@
 <rect x="1312" y="252" width="204" height="373" rx="10" fill="#fff7ed" stroke="#e8892b" stroke-width="1.8"/>
 <text x="1329" y="280" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#a84300">Recovery</text>
 <text x="1329" y="307" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.5" font-weight="600" fill="#a84300">Standby replica</text>
-<g id="server-tower-2" data-fmw-original="fmw:hardware:server-tower">
-<path d="M1356 331.4L1380.44 322H1450L1431.2 331.4Z" fill="#4b5768"/><path d="M1431.2 331.4L1450 322V440.72L1431.2 452Z" fill="#141b28"/>
-<rect x="1356" y="331.4" width="75.2" height="120.6" rx="2.35" fill="url(#sv)"/>
-<rect x="1362.58" y="340.8" width="62.04" height="8.45" rx="1.5" fill="#0d1420" stroke="#56657c" stroke-width="0.8"/>
-<rect x="1366.34" y="344.25" width="46.62" height="1.67" rx="0.6" fill="#3ea2ff"/>
-<rect x="1362.58" y="353.03" width="62.04" height="8.45" rx="1.5" fill="#0d1420" stroke="#56657c" stroke-width="0.8"/>
-<rect x="1366.34" y="356.48" width="46.62" height="1.67" rx="0.6" fill="#3ea2ff"/>
-<rect x="1362.58" y="365.26" width="62.04" height="8.45" rx="1.5" fill="#0d1420" stroke="#56657c" stroke-width="0.8"/>
-<rect x="1366.34" y="368.71" width="46.62" height="1.67" rx="0.6" fill="#3ea2ff"/>
-<rect x="1362.58" y="377.5" width="62.04" height="8.45" rx="1.5" fill="#0d1420" stroke="#56657c" stroke-width="0.8"/>
-<rect x="1366.34" y="380.94" width="46.62" height="1.67" rx="0.6" fill="#3ea2ff"/>
-<rect x="1362.58" y="394.18" width="62.04" height="2" rx="0.5" fill="#0d1420"/>
-<rect x="1362.58" y="399.74" width="62.04" height="2" rx="0.5" fill="#0d1420"/>
-<rect x="1362.58" y="405.3" width="62.04" height="2" rx="0.5" fill="#0d1420"/>
-<rect x="1362.58" y="410.86" width="62.04" height="2" rx="0.5" fill="#0d1420"/>
-<rect x="1362.58" y="416.42" width="62.04" height="2" rx="0.5" fill="#0d1420"/>
-<rect x="1362.58" y="421.98" width="62.04" height="2" rx="0.5" fill="#0d1420"/>
-<rect x="1362.58" y="427.54" width="62.04" height="2" rx="0.5" fill="#0d1420"/>
-<circle cx="1393.6" cy="440.88" r="3.29" fill="#0d1420" stroke="#3ea2ff" stroke-width="1.4"/></g>
+<g id="server-tower-2" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="1404.88" cy="450.05" rx="52.64" ry="3.64" fill="#0b1a33" opacity=".16"/>
+<path d="M1356 335L1399.24 326.55V452L1356 442.25Z" fill="url(#tw-side)"/><path d="M1356 335L1397.36 322L1450 326.55V328.82H1399.24Z" fill="#5a667a"/>
+<path d="M1399.24 326.55H1450V448.1L1399.24 452Z" fill="url(#tw-front)"/><path d="M1399.24 326.55V452" stroke="#7b889d" stroke-width="1.13"/>
+<rect x="1404.32" y="335" width="40.61" height="8.84" rx="0.75" fill="#0a0e15" stroke="#3d4859" stroke-width="0.47"/>
+<rect x="1405.94" y="341.5" width="37.36" height="1.43" rx="0.52" fill="url(#tw-led)"/>
+<rect x="1404.32" y="345.66" width="40.61" height="8.84" rx="0.75" fill="#0a0e15" stroke="#3d4859" stroke-width="0.47"/>
+<rect x="1405.94" y="352.16" width="37.36" height="1.43" rx="0.52" fill="url(#tw-led)"/>
+<rect x="1404.32" y="356.32" width="40.61" height="8.84" rx="0.75" fill="#0a0e15" stroke="#3d4859" stroke-width="0.47"/>
+<rect x="1405.94" y="362.82" width="37.36" height="1.43" rx="0.52" fill="url(#tw-led)"/>
+<rect x="1404.32" y="366.98" width="40.61" height="8.84" rx="0.75" fill="#0a0e15" stroke="#3d4859" stroke-width="0.47"/>
+<rect x="1405.94" y="373.48" width="37.36" height="1.43" rx="0.52" fill="url(#tw-led)"/>
+<rect x="1404.32" y="377.64" width="40.61" height="8.84" rx="0.75" fill="#0a0e15" stroke="#3d4859" stroke-width="0.47"/>
+<rect x="1405.94" y="384.14" width="37.36" height="1.43" rx="0.52" fill="url(#tw-led)"/>
+<rect x="1404.32" y="390.9" width="40.61" height="42.9" rx="0.75" fill="#0a0e15" stroke="#323c4b" stroke-width="0.47"/>
+<rect x="1406.35" y="393.24" width="36.55" height="1.17" rx="0.26" fill="#2b3442"/>
+<rect x="1406.35" y="396.81" width="36.55" height="1.17" rx="0.26" fill="#2b3442"/>
+<rect x="1406.35" y="400.39" width="36.55" height="1.17" rx="0.26" fill="#2b3442"/>
+<rect x="1406.35" y="403.97" width="36.55" height="1.17" rx="0.26" fill="#2b3442"/>
+<rect x="1406.35" y="407.54" width="36.55" height="1.17" rx="0.26" fill="#2b3442"/>
+<rect x="1406.35" y="411.12" width="36.55" height="1.17" rx="0.26" fill="#2b3442"/>
+<rect x="1406.35" y="414.69" width="36.55" height="1.17" rx="0.26" fill="#2b3442"/>
+<rect x="1406.35" y="418.26" width="36.55" height="1.17" rx="0.26" fill="#2b3442"/>
+<rect x="1406.35" y="421.84" width="36.55" height="1.17" rx="0.26" fill="#2b3442"/>
+<rect x="1406.35" y="425.42" width="36.55" height="1.17" rx="0.26" fill="#2b3442"/>
+<rect x="1406.35" y="428.99" width="36.55" height="1.17" rx="0.26" fill="#2b3442"/>
+<circle cx="1424.62" cy="441.6" r="2.44" fill="#0a0e15" stroke="#45b0ff" stroke-width="1.03"/></g>
 <g id="icon-doc-1" data-fmw-original="fmw:color:doc" transform="translate(1424 398) scale(1.17)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-blue)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-blue)"/><path d="M15.5 21H32.5M15.5 28.5H32.5M15.5 36H26" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
 <circle cx="1332.75" cy="471.05" r="2.55" fill="#1f2a44"/>
 <text x="1343.25" y="476" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#1f2a44">Cold by default</text>
@@ -181,26 +197,34 @@
 <rect x="59" y="696" width="427" height="194" rx="10" fill="#0b2a5b" opacity=".05"/>
 <rect x="60" y="695.5" width="425" height="192.5" rx="9" fill="#0b2a5b" opacity=".08"/>
 <rect x="60" y="694" width="425" height="191" rx="9" fill="#eceff4" stroke="#64748b" stroke-width="1.8"/>
-<g id="server-tower-3" data-fmw-original="fmw:hardware:server-tower">
-<path d="M76 723L94.2 716H146L132 723Z" fill="#4b5768"/><path d="M132 723L146 716V829.6L132 838Z" fill="#141b28"/>
-<rect x="76" y="723" width="56" height="115" rx="1.75" fill="url(#sv)"/>
-<rect x="80.9" y="730" width="46.2" height="8.21" rx="1.5" fill="#0d1420" stroke="#56657c" stroke-width="0.8"/>
-<rect x="83.7" y="733.35" width="34.72" height="1.62" rx="0.6" fill="#3ea2ff"/>
-<rect x="80.9" y="741.88" width="46.2" height="8.21" rx="1.5" fill="#0d1420" stroke="#56657c" stroke-width="0.8"/>
-<rect x="83.7" y="745.23" width="34.72" height="1.62" rx="0.6" fill="#3ea2ff"/>
-<rect x="80.9" y="753.76" width="46.2" height="8.21" rx="1.5" fill="#0d1420" stroke="#56657c" stroke-width="0.8"/>
-<rect x="83.7" y="757.11" width="34.72" height="1.62" rx="0.6" fill="#3ea2ff"/>
-<rect x="80.9" y="765.64" width="46.2" height="8.21" rx="1.5" fill="#0d1420" stroke="#56657c" stroke-width="0.8"/>
-<rect x="83.7" y="768.99" width="34.72" height="1.62" rx="0.6" fill="#3ea2ff"/>
-<rect x="80.9" y="781.84" width="46.2" height="1.94" rx="0.5" fill="#0d1420"/>
-<rect x="80.9" y="787.24" width="46.2" height="1.94" rx="0.5" fill="#0d1420"/>
-<rect x="80.9" y="792.64" width="46.2" height="1.94" rx="0.5" fill="#0d1420"/>
-<rect x="80.9" y="798.04" width="46.2" height="1.94" rx="0.5" fill="#0d1420"/>
-<rect x="80.9" y="803.44" width="46.2" height="1.94" rx="0.5" fill="#0d1420"/>
-<rect x="80.9" y="808.84" width="46.2" height="1.94" rx="0.5" fill="#0d1420"/>
-<rect x="80.9" y="814.24" width="46.2" height="1.94" rx="0.5" fill="#0d1420"/>
-<circle cx="104" cy="827.2" r="2.45" fill="#0d1420" stroke="#3ea2ff" stroke-width="1.4"/></g>
-<g id="icon-ad-2" data-fmw-original="fmw:color:ad" transform="translate(106 780) scale(1.29)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#eceff4" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0f55cc" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<g id="server-tower-3" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="112.4" cy="836.17" rx="39.2" ry="3.42" fill="#0b1a33" opacity=".16"/>
+<path d="M76 728.2L108.2 720.27V838L76 828.85Z" fill="url(#tw-side)"/><path d="M76 728.2L106.8 716L146 720.27V722.4H108.2Z" fill="#5a667a"/>
+<path d="M108.2 720.27H146V834.34L108.2 838Z" fill="url(#tw-front)"/><path d="M108.2 720.27V838" stroke="#7b889d" stroke-width="0.84"/>
+<rect x="111.98" y="728.2" width="30.24" height="8.3" rx="0.56" fill="#0a0e15" stroke="#3d4859" stroke-width="0.35"/>
+<rect x="113.19" y="734.3" width="27.82" height="1.34" rx="0.49" fill="url(#tw-led)"/>
+<rect x="111.98" y="738.2" width="30.24" height="8.3" rx="0.56" fill="#0a0e15" stroke="#3d4859" stroke-width="0.35"/>
+<rect x="113.19" y="744.3" width="27.82" height="1.34" rx="0.49" fill="url(#tw-led)"/>
+<rect x="111.98" y="748.21" width="30.24" height="8.3" rx="0.56" fill="#0a0e15" stroke="#3d4859" stroke-width="0.35"/>
+<rect x="113.19" y="754.31" width="27.82" height="1.34" rx="0.49" fill="url(#tw-led)"/>
+<rect x="111.98" y="758.21" width="30.24" height="8.3" rx="0.56" fill="#0a0e15" stroke="#3d4859" stroke-width="0.35"/>
+<rect x="113.19" y="764.31" width="27.82" height="1.34" rx="0.49" fill="url(#tw-led)"/>
+<rect x="111.98" y="768.22" width="30.24" height="8.3" rx="0.56" fill="#0a0e15" stroke="#3d4859" stroke-width="0.35"/>
+<rect x="113.19" y="774.32" width="27.82" height="1.34" rx="0.49" fill="url(#tw-led)"/>
+<rect x="111.98" y="780.66" width="30.24" height="40.26" rx="0.56" fill="#0a0e15" stroke="#323c4b" stroke-width="0.35"/>
+<rect x="113.49" y="782.86" width="27.22" height="1.1" rx="0.24" fill="#2b3442"/>
+<rect x="113.49" y="786.21" width="27.22" height="1.1" rx="0.24" fill="#2b3442"/>
+<rect x="113.49" y="789.57" width="27.22" height="1.1" rx="0.24" fill="#2b3442"/>
+<rect x="113.49" y="792.92" width="27.22" height="1.1" rx="0.24" fill="#2b3442"/>
+<rect x="113.49" y="796.28" width="27.22" height="1.1" rx="0.24" fill="#2b3442"/>
+<rect x="113.49" y="799.63" width="27.22" height="1.1" rx="0.24" fill="#2b3442"/>
+<rect x="113.49" y="802.99" width="27.22" height="1.1" rx="0.24" fill="#2b3442"/>
+<rect x="113.49" y="806.34" width="27.22" height="1.1" rx="0.24" fill="#2b3442"/>
+<rect x="113.49" y="809.7" width="27.22" height="1.1" rx="0.24" fill="#2b3442"/>
+<rect x="113.49" y="813.05" width="27.22" height="1.1" rx="0.24" fill="#2b3442"/>
+<rect x="113.49" y="816.41" width="27.22" height="1.1" rx="0.24" fill="#2b3442"/>
+<circle cx="127.1" cy="828.24" r="1.82" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.77"/></g>
+<g id="icon-ad-2" data-fmw-original="fmw:color:ad" transform="translate(102 774) scale(1.38)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#eceff4" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
 <text x="181" y="736" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#0b2a5b" letter-spacing="-0.2">Active Directory forest</text>
 <text x="181" y="760" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#1f2a44">(Read-only)</text>
 <circle cx="187.25" cy="788.71" r="2.21" fill="#1f2a44"/>
@@ -239,9 +263,9 @@
 <defs><linearGradient id="icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313" x1="-1194.321" y1="9.128" x2="-1190.755" y2="9.128" gradientTransform="matrix(-1, 0, 0, 1, -1179.887, 0)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#32bedd" /><stop offset="0.998" stop-color="#9cebff" stop-opacity="0.5" /></linearGradient><linearGradient id="icon-azure-arc-1-e690cc62-d1a2-4325-90ca-ac2fe51a5b58" x1="80.363" y1="9.135" x2="83.929" y2="9.135" gradientTransform="translate(-76.796)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#005ba1" /><stop offset="0.998" stop-color="#005ba1" stop-opacity="0" /></linearGradient><linearGradient id="icon-azure-arc-1-ff649864-6b4c-4fa8-bcca-c12b2b910f3c" x1="3.555" y1="9.326" x2="14.434" y2="9.326" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#005ba1" /><stop offset="0.974" stop-color="#32bedd" /></linearGradient></defs><g id="icon-azure-arc-1-a826c017-5e9e-4208-897f-2ade2eb58cd6"><polygon points="7.132 4.469 3.567 6.542 0 4.468 3.567 2.395 7.132 4.469" fill="#5ea0ef" /><polygon points="7.132 13.794 3.566 11.735 3.566 15.867 7.132 13.794" fill="#005ba1" /><polygon points="3.567 6.542 3.566 6.541 3.566 6.542 0 4.468 0 13.801 3.566 15.874 7.132 13.801 7.132 13.794 3.566 15.867 3.566 11.735 7.132 13.794 7.132 4.469 3.567 6.542" fill="#0078d4" /><polygon points="10.868 4.469 14.433 6.542 18 4.468 14.433 2.395 10.868 4.469" fill="#9cebff" /><polygon points="10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794" fill="#32bedd" /><polygon points="14.433 6.535 14.434 6.535 14.434 6.535 14.434 11.728 10.868 13.794 10.868 4.462 14.433 6.535" fill="url(#icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313)" /><polygon points="10.868 4.469 14.433 6.542 18 4.468 14.433 2.395 10.868 4.469" fill="#9cebff" /><polygon points="14.433 6.542 10.868 4.469 10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794 10.868 13.801 14.434 15.874 18 13.801 18 4.468 18 4.468 14.433 6.542" fill="#50e6ff" /><polygon points="10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794" fill="#32bedd" /><polygon points="14.433 6.535 14.434 6.535 14.434 6.535 14.434 11.728 10.868 13.794 10.868 4.462 14.433 6.535" fill="url(#icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313)" /><polygon points="3.567 6.541 3.566 6.541 3.566 6.541 3.566 11.734 7.132 13.801 7.132 4.469 3.567 6.541" fill="url(#icon-azure-arc-1-e690cc62-d1a2-4325-90ca-ac2fe51a5b58)" /><path d="M14.423,10.126c-.624,1.556-3.066,2.584-5.348,2.584l-.081,0-.08,0c-2.282,0-4.724-1.028-5.348-2.584,0,0-.025-1.561,0-1.713C4.02,10.15,6.4,11.435,8.859,11.435l.135,0,.136,0c2.455,0,4.839-1.285,5.293-3.022C14.448,8.565,14.423,10.126,14.423,10.126ZM13.4,5.942A6.653,6.653,0,0,1,9.13,7.416l-.136,0-.135,0a6.656,6.656,0,0,1-4.267-1.47l-.856.5C4.553,7.809,6.8,8.69,8.914,8.69h.161c2.115,0,4.366-.883,5.181-2.251Z" fill="url(#icon-azure-arc-1-ff649864-6b4c-4fa8-bcca-c12b2b910f3c)" /></g>
 </g>
 <text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14.4" text-anchor="middle"><tspan x="957" y="799" font-weight="600" fill="#0b2a5b">Azure</tspan><tspan x="957" y="816.86" font-weight="600" fill="#0b2a5b">Arc</tspan></text>
-<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(1068 735) scale(0.96)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#0f55cc" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#0f55cc" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#0f55cc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(1066 732) scale(1.04)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#2c86f5" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#2c86f5" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#2c86f5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
 <text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14.4" text-anchor="middle"><tspan x="1091" y="799" font-weight="600" fill="#0b2a5b">IPAM /</tspan><tspan x="1091" y="816.86" font-weight="600" fill="#0b2a5b">Network (NAC)</tspan></text>
-<g id="icon-desk-1" data-fmw-original="fmw:color:desk" transform="translate(1215 735) scale(0.96)"><rect x="3" y="6" width="42" height="32" rx="3.5" fill="url(#ci-blue)"/><rect x="7.5" y="10.5" width="33" height="21" rx="1" fill="#fff"/><path d="M17 42.5H31" fill="none" stroke="#0f55cc" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="icon-desk-1" data-fmw-original="fmw:color:desk" transform="translate(1213 732) scale(1.04)"><rect x="3" y="6" width="42" height="32" rx="3.5" fill="url(#ci-blue)"/><rect x="7.5" y="10.5" width="33" height="21" rx="1" fill="#fff"/><path d="M17 42.5H31" fill="none" stroke="#0d55d8" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
 <text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14.4" text-anchor="middle"><tspan x="1238" y="799" font-weight="600" fill="#0b2a5b">ITSM /</tspan><tspan x="1238" y="816.86" font-weight="600" fill="#0b2a5b">PAM</tspan></text>
 <g id="more-dots"><circle cx="1372" cy="760" r="5" fill="#0b5cb8"/><circle cx="1388" cy="760" r="5" fill="#0b5cb8"/><circle cx="1404" cy="760" r="5" fill="#0b5cb8"/></g>
 <text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.4" text-anchor="middle"><tspan x="1388" y="799" font-weight="600" fill="#0b2a5b">More</tspan><tspan x="1388" y="815.62" font-weight="600" fill="#0b2a5b">(defined by contract)</tspan></text>
@@ -266,25 +290,25 @@
 </g>
 <g id="outcomes" data-name="outcomes">
 <rect x="27" y="923" width="1482" height="88" rx="10" fill="#f0f7fe" stroke="#a9cdf2" stroke-width="1.6"/>
-<g id="icon-lock-1" data-fmw-original="fmw:color:lock" transform="translate(51 944) scale(0.96)"><path d="M14.5 22V14.5A9.5 9.5 0 0 1 33.5 14.5V22" fill="none" stroke="url(#ci-deep)" stroke-width="5" stroke-linejoin="round"/><rect x="7" y="20" width="34" height="25" rx="4" fill="url(#ci-deep)"/><circle cx="24" cy="30.5" r="3.6" fill="#fff"/><rect x="22.3" y="31" width="3.4" height="8" rx="1.7" fill="#fff"/></g>
+<g id="icon-lock-1" data-fmw-original="fmw:color:lock" transform="translate(47 940) scale(1.15)"><path d="M14.5 22V14.5A9.5 9.5 0 0 1 33.5 14.5V22" fill="none" stroke="url(#ci-deep)" stroke-width="5" stroke-linejoin="round"/><rect x="7" y="20" width="34" height="25" rx="4" fill="url(#ci-deep)"/><circle cx="24" cy="30.5" r="3.6" fill="#fff"/><rect x="22.3" y="31" width="3.4" height="8" rx="1.7" fill="#fff"/></g>
 <text x="117" y="947" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17.4" font-weight="700" fill="#0b2a5b">Security</text>
 <text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14.6"><tspan x="117" y="971" font-weight="400" fill="#1f2a44">Certificate-based access,</tspan><tspan x="117" y="991.44" font-weight="400" fill="#1f2a44">least privilege, auditable</tspan></text>
-<g id="icon-doc-2" data-fmw-original="fmw:color:doc" transform="translate(353 944) scale(0.96)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-deep)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-deep)"/><path d="M15.5 21H32.5M15.5 28.5H32.5M15.5 36H26" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="icon-doc-2" data-fmw-original="fmw:color:doc" transform="translate(349 940) scale(1.15)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-deep)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-deep)"/><path d="M15.5 21H32.5M15.5 28.5H32.5M15.5 36H26" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
 <text x="419" y="947" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17.4" font-weight="700" fill="#0b2a5b">Traceability</text>
 <text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14.6"><tspan x="419" y="971" font-weight="400" fill="#1f2a44">All plans, changes,</tspan><tspan x="419" y="991.44" font-weight="400" fill="#1f2a44">and results logged</tspan></text>
 <g id="connector-11">
 <path d="M333 941L333 993" stroke="#a9c6ea" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
-<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(635 944) scale(0.96)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-deep)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(631 940) scale(1.15)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-deep)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
 <text x="701" y="947" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17.4" font-weight="700" fill="#0b2a5b">Controlled execution</text>
 <text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14.6"><tspan x="701" y="971" font-weight="400" fill="#1f2a44">Writes only via authorized</tspan><tspan x="701" y="991.44" font-weight="400" fill="#1f2a44">plans and adapter contracts</tspan></text>
 <g id="connector-12">
 <path d="M615 941L615 993" stroke="#a9c6ea" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
-<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(939 944) scale(0.96)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-deep)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(935 940) scale(1.15)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-deep)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
 <text x="1005" y="947" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17.4" font-weight="700" fill="#0b2a5b">Resilience</text>
 <text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14.6"><tspan x="1005" y="971" font-weight="400" fill="#1f2a44">Standby replica with</tspan><tspan x="1005" y="991.44" font-weight="400" fill="#1f2a44">witness-gated failover</tspan></text>
 <g id="connector-13">
 <path d="M919 941L919 993" stroke="#a9c6ea" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
-<g id="icon-bars-1" data-fmw-original="fmw:color:bars" transform="translate(1229 944) scale(0.96)"><rect x="4" y="29" width="10.5" height="15" rx="2" fill="url(#cl-deep)"/><rect x="18.7" y="18" width="10.5" height="26" rx="2" fill="#0a3a75"/><rect x="33.4" y="5" width="10.5" height="39" rx="2" fill="url(#ci-deep)"/></g>
+<g id="icon-bars-1" data-fmw-original="fmw:color:bars" transform="translate(1225 940) scale(1.15)"><rect x="3" y="29" width="11.5" height="15" rx="2" fill="url(#ci-deep)"/><rect x="18.2" y="18" width="11.5" height="26" rx="2" fill="url(#ci-deep)"/><rect x="33.4" y="5" width="11.5" height="39" rx="2" fill="url(#ci-deep)"/></g>
 <text x="1295" y="947" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17.4" font-weight="700" fill="#0b2a5b">Operational value</text>
 <text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14.6"><tspan x="1295" y="971" font-weight="400" fill="#1f2a44">Single, governed platform</tspan><tspan x="1295" y="991.44" font-weight="400" fill="#1f2a44">for modernization</tspan></text>
 <g id="connector-14">

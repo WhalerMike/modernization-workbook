@@ -5,13 +5,13 @@
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch06-hybrid-resolution</fmw:id>
   <fmw:status>draft</fmw:status>
-  <fmw:version>3</fmw:version>
+  <fmw:version>4</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/06-network-services.md</fmw:used-in>
   <fmw:source>docs/books/b01-transformation-arc/06-network-services.md</fmw:source>
   <fmw:source>docs/images/diagrams/b01-transformation-arc/art/ch06-hybrid-resolution.png</fmw:source>
 </metadata>
-<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a97f7"/><stop offset="1" stop-color="#0f55cc"/></linearGradient><linearGradient id="cl-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8ec0fb"/><stop offset="1" stop-color="#4a97f7"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8d55ee"/><stop offset="1" stop-color="#4d1fb6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#27ae72"/><stop offset="1" stop-color="#066844"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#627ca3"/><stop offset="1" stop-color="#2c4268"/></linearGradient><linearGradient id="cl-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a9b8d0"/><stop offset="1" stop-color="#627ca3"/></linearGradient><linearGradient id="ci-deep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a6bb0"/><stop offset="1" stop-color="#0a3a75"/></linearGradient><linearGradient id="ci-screen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7cc8fb"/><stop offset="1" stop-color="#3aa0f0"/></linearGradient></defs>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="cl-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#647ba2"/><stop offset="1" stop-color="#4c648c"/></linearGradient><linearGradient id="ci-deep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#115a9e"/><stop offset="1" stop-color="#0a437f"/></linearGradient><linearGradient id="ci-lite" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#27a5ff"/><stop offset="1" stop-color="#1580f0"/></linearGradient><linearGradient id="ci-screen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7cc8fb"/><stop offset="1" stop-color="#3aa0f0"/></linearGradient></defs>
 <rect id="background" width="1536" height="1024" fill="#ffffff"/>
 <g id="heading" data-name="heading">
 <text x="48" y="38" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="36" font-weight="700" fill="#0b2a5b" letter-spacing="-0.8">Hybrid DNS Resolution Through Azure DNS Private Resolver</text>
@@ -26,7 +26,7 @@
 <text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20"><tspan x="164" y="164" font-weight="400" fill="#1f2a44">Agency network</tspan><tspan x="164" y="192" font-weight="400" fill="#1f2a44">(clients and servers)</tspan></text>
 <rect x="435" y="105" width="666" height="145" rx="10" fill="#e4f1fe" stroke="#1f7ad1" stroke-width="2"/>
 <g id="icon-unit-1" data-fmw-original="fmw:color:unit" transform="translate(464 114) scale(1.92)"><rect x="10" y="3" width="28" height="42" rx="3.5" fill="url(#ci-deep)"/><path d="M17 15H31M17 24H31" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="35.5" r="2.6" fill="#fff"/></g>
-<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(520 168) scale(1.17)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#0f55cc" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#0f55cc" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#0f55cc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(520 168) scale(1.17)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#2c86f5" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#2c86f5" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#2c86f5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
 <text x="582" y="139" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#0a4a9c" letter-spacing="-0.3">Governed DNS authority</text>
 <circle cx="606.7" cy="164.8" r="3.2" fill="#1f2a44"/>
 <text x="619.86" y="171" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.8" font-weight="400" fill="#1f2a44">Runs outside Active Directory</text>
@@ -76,7 +76,7 @@
 <rect x="439" y="402" width="658" height="257" rx="11" fill="#0b2a5b" opacity=".05"/>
 <rect x="440" y="401.5" width="656" height="255.5" rx="10" fill="#0b2a5b" opacity=".08"/>
 <rect x="440" y="400" width="656" height="254" rx="10" fill="#f3f0fe" stroke="#1f5fd1" stroke-width="2.4"/>
-<g id="icon-mesh-1" data-fmw-original="fmw:color:mesh" transform="translate(556 408) scale(1.46)"><path d="M24 7L41 24L24 41L7 24ZM7 24H41M24 7L16 24L24 41L32 24Z" fill="none" stroke="#4d1fb6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="7" r="5" fill="url(#ci-purple)"/><circle cx="41" cy="24" r="5" fill="url(#ci-purple)"/><circle cx="24" cy="41" r="5" fill="url(#ci-purple)"/><circle cx="7" cy="24" r="5" fill="url(#ci-purple)"/></g>
+<g id="icon-mesh-1" data-fmw-original="fmw:color:mesh" transform="translate(556 408) scale(1.46)"><path d="M24 7L41 24L24 41L7 24ZM7 24H41M24 7L16 24L24 41L32 24Z" fill="none" stroke="#4a14c6" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="7" r="5" fill="url(#ci-purple)"/><circle cx="41" cy="24" r="5" fill="url(#ci-purple)"/><circle cx="24" cy="41" r="5" fill="url(#ci-purple)"/><circle cx="7" cy="24" r="5" fill="url(#ci-purple)"/></g>
 <text x="658" y="436" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="23" font-weight="700" fill="#0a4a9c" letter-spacing="-0.3">Azure DNS Private Resolver</text>
 <text x="658" y="467" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" fill="#1f2a44">Bridges on-premises and Azure DNS</text>
 <rect x="453" y="490" width="309" height="152" rx="8" fill="#e4f1fe" stroke="#1f7ad1" stroke-width="1.8"/>
@@ -128,7 +128,7 @@
 <rect x="206" y="683" width="529" height="188" rx="10" fill="#0b2a5b" opacity=".05"/>
 <rect x="207" y="682.5" width="527" height="186.5" rx="9" fill="#0b2a5b" opacity=".08"/>
 <rect x="207" y="681" width="527" height="185" rx="9" fill="#f7fbff" stroke="#1f7ad1" stroke-width="1.8"/>
-<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(224 696) scale(1.54)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-slate)"/><ellipse cx="24" cy="11" rx="17" ry="7.6" fill="url(#cl-slate)"/><path d="M7 20C7 24.2 14.6 27.6 24 27.6S41 24.2 41 20" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 29C7 33.2 14.6 36.6 24 36.6S41 33.2 41 29" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(224 696) scale(1.54)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-slate)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-slate)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
 <text x="322" y="715" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20.6" font-weight="700" fill="#0a4a9c" letter-spacing="-0.2">Azure private DNS zones</text>
 <circle cx="334.4" cy="745.19" r="2.99" fill="#1f2a44"/>
 <text x="346.72" y="751" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17.6" font-weight="400" fill="#1f2a44">privatelink.database.windows.net</text>
@@ -143,7 +143,7 @@
 <rect x="801" y="683" width="529" height="188" rx="10" fill="#0b2a5b" opacity=".05"/>
 <rect x="802" y="682.5" width="527" height="186.5" rx="9" fill="#0b2a5b" opacity=".08"/>
 <rect x="802" y="681" width="527" height="185" rx="9" fill="#f7fbff" stroke="#1f7ad1" stroke-width="1.8"/>
-<g id="icon-monitor-1" data-fmw-original="fmw:color:monitor" transform="translate(824 698) scale(1.79)"><rect x="2.5" y="5" width="43" height="30" rx="3.5" fill="url(#ci-blue)"/><rect x="6.5" y="9" width="35" height="22" rx="1" fill="url(#ci-screen)"/><path d="M20 35H28L29.5 41H34A2 2 0 0 1 36 43V44H12V43A2 2 0 0 1 14 41H18.5Z" fill="#0f55cc"/></g>
+<g id="icon-monitor-1" data-fmw-original="fmw:color:monitor" transform="translate(824 698) scale(1.79)"><rect x="2.5" y="5" width="43" height="30" rx="3.5" fill="url(#ci-deep)"/><rect x="6.5" y="9" width="35" height="22" rx="1" fill="url(#ci-screen)"/><path d="M20 35H28L29.5 41H34A2 2 0 0 1 36 43V44H12V43A2 2 0 0 1 14 41H18.5Z" fill="#0a437f"/></g>
 <text x="946" y="715" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20.6" font-weight="700" fill="#0a4a9c" letter-spacing="-0.2">Virtual networks (spoke)</text>
 <circle cx="941.65" cy="745.18" r="2.48" fill="#1f2a44"/>
 <text x="951.87" y="750" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14.6" font-weight="400" fill="#1f2a44">Uses Azure-provided DNS (168.63.129.16)</text>
@@ -156,7 +156,7 @@
 </g>
 <g id="takeaway" data-name="takeaway">
 <rect x="41" y="899" width="1454" height="105" rx="10" fill="#dceefd"/>
-<g id="icon-shield-1" data-fmw-original="fmw:color:shield" transform="translate(122 911) scale(1.71)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#cl-blue)"/><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4Z" fill="url(#ci-blue)"/></g>
+<g id="icon-shield-1" data-fmw-original="fmw:color:shield" transform="translate(122 911) scale(1.71)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-lite)"/><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4Z" fill="#0a5bd0"/></g>
 <text x="784" y="946" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" fill="#0a4a9c" text-anchor="middle" letter-spacing="-0.4">One hybrid name resolution path in both directions.</text>
 <text x="811" y="977" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.4" font-weight="400" fill="#24499a" text-anchor="middle">On-premises forwards Azure names to the inbound endpoint. Azure virtual networks forward on-premises names to the outbound endpoint.</text>
 </g>
