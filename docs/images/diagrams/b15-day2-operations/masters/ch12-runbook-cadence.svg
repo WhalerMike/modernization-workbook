@@ -4,7 +4,8 @@
 <desc id="figure-desc">The Work, by Day, Week, Month and Quarter: A short list for each one. Every day: Is the sync working?; Is every log coming in?; Close tickets with proof. Every week: Do the alarms still ring?; Any late fixes?; Any mystery devices? Every month: Make the package again; Check the settings; Review the top admins. Every quarter: Review the other admins; What keeps breaking?; Update the tests. Every job leaves a record: Skip one, and you can see which proof is missing. The timing is this workbook&#x27;s recommendation.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/ch12-runbook-cadence</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/12-the-day-two-runbook.md</fmw:used-in>

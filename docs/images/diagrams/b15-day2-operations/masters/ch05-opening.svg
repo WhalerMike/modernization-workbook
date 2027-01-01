@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. The Service Catalogs: A menu for every common change, so nobody has to click around. Part 1, People: Ten items. Join, move, leave; Password, MFA, unlock; Groups and licenses; Guests and exceptions. Part 2, Phones: Seven items. Numbers and calling rules; Addresses for 911; Call records. Every item has: One clear thing to change; The right person to say yes; A last look (Did it work?). Take the most care with: Resets (Attackers ask for these); Leavers (These fail audits); 911 addresses (Someone&#x27;s life may depend on it). Choose from the menu. Do not ask for a favor.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/ch05-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/05-the-service-catalogs.md</fmw:used-in>

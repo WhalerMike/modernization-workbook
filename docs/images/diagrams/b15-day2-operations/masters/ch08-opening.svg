@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Control Automation: Microsoft 365 and Azure: Let Microsoft&#x27;s own tools do the testing. You do the owning. Part 1, Microsoft 365: What does the testing. ScubaGear (CISA&#x27;s own rules); Microsoft Graph (Sign-in settings); Purview (Data and audit logs). Part 2, Azure: What does the testing. Azure Policy (Looks once a day); Defender for Cloud (Finds weak spots). Part 3, Your part: For every finding. One owner; One due date; Close it on a new test. Remember: The ticket tool only looks; A green check is not the whole control; A score is not proof. The tool finds it. A person owns it. The next test closes it.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/ch08-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/08-control-automation-m365-and-azure.md</fmw:used-in>

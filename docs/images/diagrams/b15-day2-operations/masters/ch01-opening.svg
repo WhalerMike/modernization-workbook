@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Modernization Succeeds or Fails at the Help Desk: You are not judged on the day you move. You are judged on the day after. Part 1, Every day: The same few requests. &quot;I cannot sign in&quot;; &quot;I start on Monday&quot;; &quot;Add her to the group&quot; Part 2, The danger: A reset gives away an account. Attackers call and pretend; A password sent by email; An admin account left on. Part 3, The safe way: Three questions. Where does it go?; Who may say yes?; What proves it? Who does the work: People help themselves (When they can); Machines do it (When there is a &quot;yes&quot;); The help desk (Only what is left). Make the right way the easy way. Or people will find another way.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/ch01-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/01-the-help-desk-decides.md</fmw:used-in>

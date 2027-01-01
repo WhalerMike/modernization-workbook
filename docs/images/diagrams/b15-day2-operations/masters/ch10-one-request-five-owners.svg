@@ -4,7 +4,8 @@
 <desc id="figure-desc">One Request, Five Owners: Each step has its own owner. Service desk: 1. Take it in: Check who is asking. The right approver: 2. Say yes, or no: Never the one who does it. A machine, if it can: 3. Do it: With a short-time role. CMDB owner: 4. Write it down: On the right device or person. System owner: 5. Look again, and close it: Save the proof.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/ch10-one-request-five-owners</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/10-who-runs-day-two.md</fmw:used-in>

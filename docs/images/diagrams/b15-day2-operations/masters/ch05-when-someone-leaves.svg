@@ -4,7 +4,8 @@
 <desc id="figure-desc">When Someone Leaves: Four things, and each one needs proof. Step 1, Turn off the account: On time, every time. Step 2, End every session: They may still be signed in. Step 3, Close the other apps: Not just the main one. Step 4, Give away what they own: Files, groups, and service accounts. Do not forget the robots: A service account with no owner is a problem waiting to happen.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/ch05-when-someone-leaves</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/05-the-service-catalogs.md</fmw:used-in>

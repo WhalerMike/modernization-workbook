@@ -4,7 +4,8 @@
 <desc id="figure-desc">Seven Steps to Connect a New App: Check first. Then connect. Step 1, Ask: Who wants it, and what data does it get? Step 2, Is it allowed? No answer, no setup. Step 3, Connect it: One sign-in. No local passwords. Step 4, Date the keys: Every key has an end date. Step 5, Let people in: Only the ones on the list. Step 6, Leavers are out: On the same day. Step 7, Watch, and ask again: Is it still allowed? Step 2 is a gate. Nothing gets past it. Check FedRAMP first, and write down what you found. The chapter calls these intake and authorization, register and configure, credentials, provision and authorize, lifecycle, evidence, and attest and exit.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/ch06-verify-then-configure</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/06-saas-integration-governance.md</fmw:used-in>

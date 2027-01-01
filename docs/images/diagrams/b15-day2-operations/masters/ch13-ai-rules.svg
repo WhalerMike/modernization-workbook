@@ -4,7 +4,8 @@
 <desc id="figure-desc">Let AI Help You Write Code, Safely: It writes fast. It also makes things up. Use an approved tool: Not your own account. No real data: No names, no passwords. Read every line: Two people, by name. Look up each command: It may not exist. Check what it adds: New parts need a review. Say that AI helped: Write it in the record. &quot;The AI wrote it&quot; is never a reason: A person is always responsible for it.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/ch13-ai-rules</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/13-building-day-two-automation-in-house.md</fmw:used-in>

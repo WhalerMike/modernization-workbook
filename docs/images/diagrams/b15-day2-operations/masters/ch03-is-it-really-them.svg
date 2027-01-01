@@ -4,7 +4,8 @@
 <desc id="figure-desc">How to Know It Is Really Them: What you know can be stolen. What you have is harder. Not good enough: A stranger can do this. They know a birthday or a boss&#x27;s name; The phone number looks right; They email from that account; They sound like them. Good: A stranger cannot. They sign in with a passkey or PIV card; They come in and show their PIV card; They show it on a watched video call. Always tell the real person, by another channel: If it was not them, they will let you know. The agency CISO decides which checks count.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/ch03-is-it-really-them</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/03-intake-triage-and-routing.md</fmw:used-in>

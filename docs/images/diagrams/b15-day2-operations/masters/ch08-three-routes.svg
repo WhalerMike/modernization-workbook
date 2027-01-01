@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three Ways to Turn a Finding into a Ticket: Pick one for each kind of finding. Use the vendor&#x27;s link: Defender for Cloud makes the ticket. Easy to turn on; Updates once a day. Use the ServiceNow import: It brings in the results. It matches them to your devices; It does not test anything. Write your own reader: It looks, and cannot change. Covers Microsoft 365 too; It also saves the proof. Any way you choose: One finding, one ticket, one clock. Two ways for the same finding means two tickets: Then nobody knows which one is right.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/ch08-three-routes</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/08-control-automation-m365-and-azure.md</fmw:used-in>

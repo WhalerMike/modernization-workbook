@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. The CMDB and Asset Identity: Every ticket points at something. Make sure it points at the right thing. Part 1, Find: Machines look, not people. Your own servers; Azure; Microsoft 365. Part 2, Match: By official name first. The names list is the truth; The CMDB is a copy. Part 3, Use: One thing, one record. Send work to the owner; Patch it; Prove it was fixed. What goes wrong: Missing (Nobody knows it is there); Double (Listed twice); Ghost (Gone, but still listed); No owner (Nobody to ask). If they do not match, the copy is wrong. Fix it at the source.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/ch07-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/07-the-cmdb-and-asset-identity.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Five Rules for Every Change: If one is missing, we treat the change as not allowed. Start from the truth: HR or the official list. Not an email. Get a &quot;yes&quot;: From the right person. Use the smallest key: And only for a short time. Check that it worked: Look again. &quot;Done&quot; is not proof. Save the record: By itself, every time. It may still be a good change: But you cannot prove it was.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/ch02-five-rules</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/02-day-two-is-where-compliance-lives.md</fmw:used-in>

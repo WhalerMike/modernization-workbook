@@ -4,7 +4,8 @@
 <desc id="figure-desc">The Same System, One Year Later: It passed its test on day one. Then people started using it. Run by hand: The proof goes stale. People click in the admin site; No approval is saved; Before the audit: a rush for screenshots. Run by the system: The proof stays fresh. Each request has a type and an owner; Someone says yes before it runs; A record is saved every time. The authorizing official sees one of these two systems: Findings on the left. Steady proof on the right.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/ch02-two-estates-after-go-live</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/02-day-two-is-where-compliance-lives.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Is It Really Gone? Do not delete it yet. Ask first. Step 1, Nothing heard: For longer than normal. Step 2, Ask the owner: &quot;Is it gone, or just quiet?&quot; Step 3, Mark it retired: Keep the history. Step 4, Delete it later: After every open item is closed. Deleted devices do not come back: And you can lose the key that unlocks the disk. Deleting a device object in Microsoft Entra ID also deletes the BitLocker recovery keys stored on it.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/ch07-is-it-gone</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/07-the-cmdb-and-asset-identity.md</fmw:used-in>

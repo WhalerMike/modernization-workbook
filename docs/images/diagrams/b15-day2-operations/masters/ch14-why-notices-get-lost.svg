@@ -4,7 +4,8 @@
 <desc id="figure-desc">The Email Went to Someone Who Left: Why vendor notices get lost. Azure: Nobody is told unless someone sets up an alert. Microsoft 365: Each admin sees their own list. AWS: It goes to the address on the account. Oracle Cloud: It goes to one administrator. Google Cloud: It goes to the contacts you typed in. Do not wait for the email. Go and read the page. A reader can do it every week, for all five.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/ch14-why-notices-get-lost</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/14-provider-notices.md</fmw:used-in>

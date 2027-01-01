@@ -4,7 +4,8 @@
 <desc id="figure-desc">Fifteen Minutes to Share Your Directory: The steps are easy. That is the problem. Step 1, Search: The app is in the gallery. Step 2, Follow the guide: The vendor wrote it. Step 3, Click &quot;save&quot;: Nothing asks if it is allowed. Step 4, A copy leaves: Names, emails, job titles. And it keeps copying, every day: Until someone turns it off. Microsoft does not block it. You have to. In GCC, you see the same app gallery as everyone else.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/ch06-fifteen-minutes</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/06-saas-integration-governance.md</fmw:used-in>

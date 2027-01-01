@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Help Desk Authority in Entra ID: What the help desk can do, whose account, and when to stop. Part 1, The role: What you can do. Reset a password; Fix a lost sign-in; Add to an approved app. Part 2, The place: Which people you can help. Your offices only (An administrative unit); Not the protected list. Part 3, The time: Off until you need it. Turn it on for the job; Put in the ticket number; It turns itself off. Stop, and send it up: The user is an admin; You are not sure who it is; Someone is rushing you. Never the help desk: Let an app read data; Turn off MFA; Change sign-in rules. In Active Directory, the folder decided. In Entra, the account decides. Look at who it is before you act.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/ch04-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/04-help-desk-authority-in-entra.md</fmw:used-in>

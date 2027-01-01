@@ -4,7 +4,8 @@
 <desc id="figure-desc">They Lost Every Way to Sign In: Here is how to get them back in, safely. Step 1, Check who it is: In person, or on a watched video call. Step 2, Sign them out: Everywhere, right now. Step 3, Remove what was lost: The old phone, app or key. Step 4, Give a short pass: It works once, for a short time. Step 5, They set up a new one: Within 10 minutes. Never turn off MFA to help someone: The pass does the job. There is no need to open the door. The pass is a Temporary Access Pass. The 10 minutes applies to a one-time pass used to register a passwordless method.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/ch04-lost-every-method</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/04-help-desk-authority-in-entra.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">When Someone Dials 911: Teams has to know which floor they are on. Step 1, Make the map: Which network is on which floor. Step 2, Teams asks: &quot;Where am I?&quot; Step 3, The call goes out: With the address. Step 4, 911 gets it: They know where to go. At the same time: Your security desk is told. Teams in a web browser: It cannot do this. Turn off calling there. You changed the network: It can take 4 hours to catch up. Turn off PSTN calling for the Teams web client. The map is the Location Information Service.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/ch05-emergency-location</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/05-the-service-catalogs.md</fmw:used-in>

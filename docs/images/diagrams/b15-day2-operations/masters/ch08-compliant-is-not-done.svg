@@ -4,7 +4,8 @@
 <desc id="figure-desc">&quot;Compliant&quot; Does Not Mean Done: Microsoft says so itself. What the green check says: This setting is right. The machine could test it; It passed today. What it does not say: The whole control is met. Some parts have no test; People and papers are not checked. Use the check as one piece of proof: Then add what it cannot see. The caveat is from Microsoft&#x27;s documentation for Azure Policy regulatory compliance initiatives.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/ch08-compliant-is-not-done</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/08-control-automation-m365-and-azure.md</fmw:used-in>

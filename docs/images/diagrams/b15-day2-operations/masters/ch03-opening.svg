@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Intake, Triage and Routing: How a request gets in, who looks at it, and where it goes next. Part 1, In: One front door. The web form; The old mailbox; The machines. Part 2, Sort: By the &quot;yes&quot; it needs. Six questions (Dangerous ones first); &quot;From Microsoft&quot;? (Check before you act). Part 3, Send: Three lanes. Simple (Help desk); Needs an owner (Access team); Not for us (Security or engineering). Part 4, Do: Then prove it. Check the person; Use the machine first; Save the record. Never: Chase someone for a &quot;yes&quot;; Approve your own work; Trust a voice on the phone. It does not matter who is asking, or how loud. It matters what kind of &quot;yes&quot; it needs.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/ch03-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/03-intake-triage-and-routing.md</fmw:used-in>

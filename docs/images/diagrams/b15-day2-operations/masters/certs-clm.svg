@@ -4,7 +4,8 @@
 <desc id="figure-desc">Which Engine Renews Which Certificate? The help desk does not renew any of them by hand. A laptop or phone: Intune. Renews it by itself. A PIV card: The PIV card system. Send them to the card office. A server: CyberArk Certificate Manager. Renews and installs it. Sign-in to an outside app: The owner of that app. Not in the platform. The laptop and phone row is for device certificates, including a device held back by 802.1X. The outside app row is the SAML signing certificate, renewed by the app&#x27;s owner or in Key Vault.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/certs-clm</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/appendix-a-help-desk-task-reference.md</fmw:used-in>

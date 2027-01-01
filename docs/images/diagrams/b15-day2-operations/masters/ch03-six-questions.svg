@@ -4,7 +4,8 @@
 <desc id="figure-desc">Six Questions, in This Order: Stop at the first &quot;yes.&quot; 1. Does it say it is from Microsoft? Do not act on it. Check first. (A3). 2. Is the account an admin? Send it up (Not ours). 3. Is it a special case? App consent, or a broken sync link (A3). 4. Does it change who can get in? Needs the owner (A2). 5. Only their own account? Needs a supervisor or manager (A1). 6. None of these: Help them, after a check (A0). The dangerous ones come first on purpose: A busy person should catch them before anything else.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/ch03-six-questions</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/03-intake-triage-and-routing.md</fmw:used-in>

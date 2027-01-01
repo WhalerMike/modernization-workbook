@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Who Runs Day Two: Hundreds of small decisions every week. Each one needs a name. Part 1, Decide: They can say no. CISO; Change board; Authorizing official. Part 2, Keep it right: Things get old. The catalog; The steps to follow; The list of devices. Part 3, Do: They never approve it. Service desk (First); Cloud services (Next); Engineering (Last). Part 4, Watch: Every day. Security operations. How it falls apart: The desk approves its own resets; A change with no record; A rule changed to clear a backlog. The one who says yes is never the one who does it.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/ch10-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/10-who-runs-day-two.md</fmw:used-in>

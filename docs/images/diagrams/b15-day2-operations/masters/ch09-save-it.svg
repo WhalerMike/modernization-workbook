@@ -4,7 +4,8 @@
 <desc id="figure-desc">Save It Before It Disappears: Security Hub is not a place to keep proof. Today: A problem is found. Next 90 days: You can still see it there. After that: It is gone. Copy it to your own records right away: The auditor may ask about it next year. It starts from today, not from before: Turn it on, and it only sees new problems. AWS Security Hub CSPM keeps a finding for 90 days after its most recent update.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/ch09-save-it</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/09-control-automation-aws-and-vmware.md</fmw:used-in>

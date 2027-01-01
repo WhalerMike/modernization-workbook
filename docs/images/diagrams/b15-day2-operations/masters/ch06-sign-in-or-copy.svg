@@ -4,7 +4,8 @@
 <desc id="figure-desc">Sign In, or Send a Copy? The two kinds of connection carry very different risk. Sign in only: The app learns who you are. A little data, when you sign in; It cannot make or remove accounts; A lighter review. Send a copy: The app keeps a list of your people. Data goes there all the time; Leavers can be removed by machine; Sign an agreement first. No copy means someone must remove people by hand: So write down who does it, and when. The first is assertion-only, with SAML or OpenID Connect. The second is a standing replica, with SCIM provisioning.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/ch06-sign-in-or-copy</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/06-saas-integration-governance.md</fmw:used-in>

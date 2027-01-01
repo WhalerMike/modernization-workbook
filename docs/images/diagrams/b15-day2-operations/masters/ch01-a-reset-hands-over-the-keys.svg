@@ -4,7 +4,8 @@
 <desc id="figure-desc">A Reset Hands Over the Keys: Watch what happens to the account. Before: Only Pat can sign in. The reset: Pat&#x27;s old methods are deleted. The gap: The account waits for a new owner. After: Whoever signs up first has it. Attackers know this. They call and say they are Pat. CISA has warned about it since 2023. So treat every reset like giving away the account: Check the person, tell the real owner, and raise an alert. Pat is a made-up user. The warning is the CISA joint advisory on the Scattered Spider group, first published in November 2023.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/ch01-a-reset-hands-over-the-keys</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/01-the-help-desk-decides.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three Ways the List Goes Wrong: And what it does to your patching. Missing: It is there, but not listed. Nobody patches it; Your score looks great, and is wrong. Double: One thing, listed twice. You fix one copy; The other stays open. Ghost: Listed, but long gone. Work goes to nobody; Your score looks bad, and is wrong. And everything needs an owner: With no owner, the ticket just sits there.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/ch07-three-ways</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/07-the-cmdb-and-asset-identity.md</fmw:used-in>

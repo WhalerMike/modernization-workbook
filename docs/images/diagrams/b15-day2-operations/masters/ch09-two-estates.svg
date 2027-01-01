@@ -4,7 +4,8 @@
 <desc id="figure-desc">In the Cloud, or in Your Own Building: Who makes the proof? AWS: Amazon runs the building. Amazon writes many of the tests; You turn them on; You fix what they find; Some proof comes from Amazon. VMware: You run everything. You choose the rules; You run the tests; You fix what they find; All of the proof is yours. Both end the same way: One finding, one ticket, one record.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/ch09-two-estates</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/09-control-automation-aws-and-vmware.md</fmw:used-in>

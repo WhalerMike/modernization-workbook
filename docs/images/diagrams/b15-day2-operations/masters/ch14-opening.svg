@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Provider Notices: Your vendors tell you what is about to change. Is anyone reading it? Part 1, Collect: Once a week. Microsoft, AWS, Google, Oracle; Read the page, not the email. Part 2, Sort: Six kinds. Broken, or a security risk; Ending, or changing; Repairs, or just news. Part 3, Act: Or write it down. A ticket, with the date; Or the weekly list; Close it when it is over. Why they get lost: It went to someone who left; It could have been a fake; Nobody owned it. They told you. Make sure someone heard.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/ch14-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/14-provider-notices.md</fmw:used-in>

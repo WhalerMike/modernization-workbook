@@ -4,7 +4,8 @@
 <desc id="figure-desc">Never Run a Script Someone Sent You: Let them fill in the blanks. Nothing more. No: They send a command. They wrote it; You run it, as an admin; What if it was not them? Yes: They fill in a form. Only names and values; The script is ours, and was reviewed; We save before and after. They choose what. We choose how. No passwords in the form, either.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/ch12-never-run-a-pasted-script</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/12-the-day-two-runbook.md</fmw:used-in>

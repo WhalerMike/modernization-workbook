@@ -4,7 +4,8 @@
 <desc id="figure-desc">Use the Smallest Key That Works: Five help desk roles, from small to huge. Password Administrator: Reset a password. Helpdesk Administrator: That, and sign people out. Authentication Administrator: Fix lost sign-in methods. User Administrator: Make, change and delete accounts. Privileged Authentication Admin: Reset anyone, even top admins (Not the help desk). The role may let you do more than you should: The ticket says what is allowed. The log shows what you did. The last role is Tier 0 and stays outside the help desk.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/ch04-smallest-key</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/04-help-desk-authority-in-entra.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Four Steps from Ticket to Proof: They go around again and again. Step 1, Match: Which test proves which rule? Step 2, Test: On a schedule. Step 3, Find the gap: Give it an owner and a date. Step 4, Send it: Into the package. Can no machine see it? A person signs for it. Like a written policy, or a walk through the building.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/ch11-attestation-loop</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/11-attestation-and-the-compliance-app.md</fmw:used-in>

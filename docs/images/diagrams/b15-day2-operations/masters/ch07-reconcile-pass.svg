@@ -4,7 +4,8 @@
 <desc id="figure-desc">A New Thing Showed Up. What Is It? Match it by name first. Never by its cloud ID first. Step 1, Something reports in: Name, address, and time. Step 2, Seen before? The CMDB checks for a match. Step 3, Is it on the official list? Look it up by name or address. Yes: Now you can trust it. No, and nobody approved it: That is a finding. No, but it is allowed: Fix the official list, not the copy.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/ch07-reconcile-pass</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/07-the-cmdb-and-asset-identity.md</fmw:used-in>

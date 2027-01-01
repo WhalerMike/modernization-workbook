@@ -4,7 +4,8 @@
 <desc id="figure-desc">Six Kinds of Notice: Each kind has its own owner. Incident: It is broken now. Owner: Service desk supervisor. Security: Your data or account. Owner: Security operations. Retirement: It is going away. Owner: System owner. Maintenance: They will work on it. Owner: Platform owner. Change: It will act differently. Owner: Platform owner. Advisory: Good to know. Owner: Platform owner. The kind tells you who decides: Nobody has to ask around.</desc>
 <metadata id="figure-record">
   <fmw:id>b15-day2-operations/ch14-six-kinds</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b15-day2-operations/14-provider-notices.md</fmw:used-in>
