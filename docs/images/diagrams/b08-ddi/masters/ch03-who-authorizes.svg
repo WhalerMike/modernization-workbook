@@ -4,7 +4,8 @@
 <desc id="figure-desc">FedRAMP certifies the cloud service once, for every agency to reuse. Your agency authorizes its own system, including the settings you choose and the connections you turn on. The authorizing official accepts the risk of this specific use. A Marketplace listing is the start of your decision, not the end.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch03-who-authorizes</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/03-federal-requirements.md</fmw:used-in>

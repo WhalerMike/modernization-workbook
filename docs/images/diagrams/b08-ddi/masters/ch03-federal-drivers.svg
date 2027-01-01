@@ -4,7 +4,8 @@
 <desc id="figure-desc">Six sources of federal requirements for DNS, and the guide that shows how to meet them. OMB M-22-09: encrypt DNS wherever it is technically supported. 6 U.S.C. 663 note and CISA: use Protective DNS for all DNS leaving the agency. OMB M-26-14: keep the logs, six months searchable and one year retrievable. OMB M-08-23 with SP 800-53 SC-20 and SC-21: sign and validate with DNSSEC on agency domains. OMB M-21-07: move to IPv6, with 80 percent due by the end of fiscal year 2025. TIC 3.0: five DNS capabilities, from sinkholing to domain monitoring. NIST SP 800-81 Rev. 3, the Secure DNS Deployment Guide, is guidance and not a mandate.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch03-federal-drivers</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/03-federal-requirements.md</fmw:used-in>

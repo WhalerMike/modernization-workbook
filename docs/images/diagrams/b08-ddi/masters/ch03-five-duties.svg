@@ -4,7 +4,8 @@
 <desc id="figure-desc">Read together, the federal sources describe a resolver the agency controls, with five duties. Log every query and who asked. Encrypt from the client and on to the next server. Filter by sending outbound lookups through Protective DNS. Sign agency zones and validate the answers. Hold the line by stopping devices from going around it. No source names a product.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch03-five-duties</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/03-federal-requirements.md</fmw:used-in>

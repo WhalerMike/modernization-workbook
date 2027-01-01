@@ -4,7 +4,8 @@
 <desc id="figure-desc">Six DHCP options that shape how a device joins the network. Option 6, DNS servers: which resolver the device uses. Option 15, domain name: what a short name means. Option 119, search list: where short names are tried, in order. Option 81, client name: who writes the DNS record. Option 82, relay info: which switch port the device is on. Option 252, web proxy file: with the wrong value, the proxy is skipped.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch05-dhcp-options</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/05-edge-interception-and-bypass.md</fmw:used-in>

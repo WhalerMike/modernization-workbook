@@ -4,7 +4,8 @@
 <desc id="figure-desc">Two names for two different things. The host name follows where it runs: srv1.azure.int.agency.example before a move becomes srv1.aws.int.agency.example after it. The service name follows what it is: grants.agency.example stays the same before and after. Users, certificates and firewall rules follow the service name, so a move does not break them.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch08-host-and-service</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/08-reference-architecture.md</fmw:used-in>

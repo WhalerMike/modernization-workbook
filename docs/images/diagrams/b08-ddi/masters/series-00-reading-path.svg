@@ -4,7 +4,8 @@
 <desc id="figure-desc">The book in four questions. Why, the problem: Chapters 01 DNS is the control plane, 02 split-brain DNS and 03 federal requirements. What, the hard parts and the answer: Chapters 04 leaving AD DNS, 05 edge interception, 06 DNS identity and DNSSEC, 07 private endpoints and IPAM, and 08 reference architecture. Who, the owners: Chapter 09 who owns DNS, DHCP and IPAM. How, running it: Chapters 10 migration sequence, 11 operating the plane, and 12 selection, cost and risk.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/series-00-reading-path</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/index.md</fmw:used-in>

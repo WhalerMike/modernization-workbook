@@ -4,7 +4,8 @@
 <desc id="figure-desc">The workbook&#x27;s recommended position on DNSSEC. Always sign public zones: every agency .gov domain, which OMB M-08-23 requires. Always check on every agency resolver, with the internet&#x27;s root key as the starting point. Sign internal zones only if required, because NIST calls the value limited for most organizations.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch06-where-to-sign</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/06-dns-identity-and-dnssec.md</fmw:used-in>

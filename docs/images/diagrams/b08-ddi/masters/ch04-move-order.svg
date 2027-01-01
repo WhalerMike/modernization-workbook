@@ -4,7 +4,8 @@
 <desc id="figure-desc">The order of moving off AD DNS. One, list everything: zones, forwarders, records and owners. Two, forwarders: test each one and drop the dead ones. Three, zones: create them on the new platform. Four, registration: give each group of devices a way to register. Five, the domain controller locator records move last, with the last domain controller.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch04-move-order</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/04-active-directory-dns-departure.md</fmw:used-in>

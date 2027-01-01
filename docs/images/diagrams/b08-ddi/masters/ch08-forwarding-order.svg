@@ -4,7 +4,8 @@
 <desc id="figure-desc">The agency resolver goes first. Right order: device, agency resolver, SASE DNS if used, Protective DNS. Wrong order: device, SASE DNS, agency resolver, Protective DNS. In the wrong order, block lists, DNSSEC checks and logs no longer come first.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch08-forwarding-order</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/08-reference-architecture.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">A Windows PC asks over HTTPS, and Windows DNS on an updated Server 2025 accepts it, so the first half is encrypted. From Windows DNS to Protective DNS, run by CISA, the second half still goes out in plain text. Two ways to fix the second half: a resolver that encrypts upstream, or a local proxy that does it for Windows.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch05-half-encrypted</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/05-edge-interception-and-bypass.md</fmw:used-in>

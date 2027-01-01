@@ -4,7 +4,8 @@
 <desc id="figure-desc">A DNS fault that looks like a certificate error. A server in AWS connects to a service. The certificate is valid, has the right name and comes from a trusted CA. The revocation check needs an address that is only in AD DNS. There is no answer, because AWS has no rule for that name. A strict client fails the connection, and the ticket blames the certificate. A lenient client connects without checking, so a revoked certificate would pass. Make revocation addresses resolve everywhere: on premises, in every cloud and at every branch.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch06-certificate-split-brain</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/06-dns-identity-and-dnssec.md</fmw:used-in>

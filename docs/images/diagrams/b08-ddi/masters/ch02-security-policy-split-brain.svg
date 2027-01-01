@@ -4,7 +4,8 @@
 <desc id="figure-desc">A query for a known-bad site gets different answers from three resolvers. The agency resolver blocks it because it has the rule. The AWS resolver allows it because its rule was never created. The Azure resolver allows it because its rule has drifted. A block list protects only the queries that reach it, so every new cloud network has to be attached to the policy. You are as safe as your weakest resolver.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch02-security-policy-split-brain</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/02-split-brain-dns.md</fmw:used-in>

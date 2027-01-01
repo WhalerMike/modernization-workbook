@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three ways to run DDI, to choose on evidence from your own estate. A cloud service hosted by the vendor gives one place for every cloud; check its FedRAMP listing and sync limits. Your own servers running a DDI product stay inside your boundary; check if it writes to the cloud or only reads. Cloud tools managed as code use Azure and AWS resolvers, scripted, with no DDI product and no single address plan across clouds. For a small agency in one cloud, the third can be enough on its own.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch12-three-models</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/12-selection-cost-and-residual-risk.md</fmw:used-in>

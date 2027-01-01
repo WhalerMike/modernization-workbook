@@ -4,7 +4,8 @@
 <desc id="figure-desc">Corporate administrators see and manage everything and set policy for the whole estate. Division A and Division B each run their own part, with people in manager, operator and auditor roles, and automation limited to its own zones and its own addresses. Everything goes into one audit trail: who changed what, from every division and every script.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch11-delegated-administration</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/11-operating-the-control-plane.md</fmw:used-in>

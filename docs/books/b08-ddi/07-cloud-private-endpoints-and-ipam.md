@@ -52,6 +52,8 @@ The platforms differ just as much in what they record, where they drop queries a
 
 Two points follow for the policy plane. Every platform logs in its own format, to its own store, and two of them (AWS and Google Cloud) omit cached answers, so a query that never reaches an agency resolver reaches the SOC only if each platform's log is collected separately ([Chapter 11](11-operating-the-control-plane.md) lists the collection points for each platform). And failure behavior differs in kind, not just timing: Google Cloud returns SERVFAIL, Oracle stops at the failed rule, and AWS and Azure move to another target, so a dead on-premises forwarder target looks different from each cloud. Forward to at least two agency resolvers from every platform, and alert on the upstream failure counts each platform exposes *(design guidance)*.
 
+![What each platform does when a forwarding target stops answering.](../../images/diagrams/b08-ddi/art/ch07-forwarder-failure.png){#fig-ch07-forwarder-failure fig-alt="What each cloud does when a forwarder stops answering. AWS and Azure try the next server, if you gave them more than one. Google Cloud returns an error, SERVFAIL, after every target is tried. Oracle Cloud stops at that rule and never falls through to the internet. VMware NSX does not document it, so test it before you depend on it."}
+
 ### What this means for the agency's estate
 
 Consider an estate of the kind this book is written for: Microsoft 365 GCC Moderate with workloads in commercial Azure, most AWS workloads in AWS GovCloud (US) with a contact center in AWS commercial Regions, VMware on premises beside a DDI grid and AD DNS, and an HR platform hosted on Oracle Cloud ([Appendix C](appendix-c-applicability.md) explains why GovCloud (US) is a valid Moderate location). Read against the two tables, that estate meets the rows this way *(design guidance throughout, except where cited)*:
@@ -80,7 +82,7 @@ For each platform, confirm the forwarding configuration a workload network actua
 
 ## Azure DNS and private endpoints
 
-![Every origin forwards the service's public zone to one resolution point inside Azure.](../../images/diagrams/b08-ddi/svg/ch07-private-endpoint-forwarding.svg){#fig-ch07-private-endpoint-forwarding fig-alt="On-premises resolvers, a Route 53 VPC Resolver outbound rule, a Cloud DNS forwarding zone and the branch SD-WAN path all forward the service's public zone, such as blob.core.windows.net, to the Azure DNS Private Resolver inbound endpoint, which answers from the Private DNS zone privatelink.blob.core.windows.net linked to its virtual network with the private endpoint address."}
+![Every origin forwards the service's public zone to one resolution point inside Azure.](../../images/diagrams/b08-ddi/art/ch07-private-endpoint-forwarding.png){#fig-ch07-private-endpoint-forwarding fig-alt="For a private endpoint, every origin forwards the service's public name, such as blob.core.windows.net, to the Azure DNS Private Resolver inbound endpoint: on premises through conditional forwarders at the agency resolvers, AWS through a Route 53 outbound rule in the VPC Resolver, Google Cloud through a forwarding zone in Cloud DNS, and the branch SD-WAN path through the agency resolver. The resolver answers from the private DNS zone privatelink.blob.core.windows.net, linked to its network, with the private address, so traffic stays private."}
 
 Azure private endpoints are the most common source of private-IP split-brain in hybrid environments (Chapter 02). Getting them right takes deliberate DNS design rather than reliance on Azure's default public resolution.
 
@@ -94,9 +96,13 @@ Three behaviors catch teams out:
 - **One zone per service type, everywhere.** Microsoft recommends a single private DNS zone of each name across all networks; separate zones with the same name for different networks need manual record merging, and a zone already serving one service should not be associated with a second service's private endpoints.[^c07-azpe]
 - **The NXDOMAIN trap.** Once a network uses a `privatelink` zone for a service type, a lookup for a public resource of that type that has its own private endpoint elsewhere (for example, a partner's storage account) returns NXDOMAIN, because the CNAME leads into your private zone where no record exists. Microsoft's fix is the "fallback to internet" setting on the zone's virtual network link.[^c07-azpezones]
 
+![The NXDOMAIN trap, and the setting that avoids it.](../../images/diagrams/b08-ddi/art/ch07-nxdomain-trap.png){#fig-ch07-nxdomain-trap fig-alt="Why a partner's storage account suddenly disappears. One, you ask for a partner's storage account. Two, Azure looks inside your own private zone. Three, it is not found, because the record is in their zone and not yours. To fix it, turn on fallback to internet, a setting on the zone's network link, and Azure then asks public DNS as well."}
+
 ### Zones to plan for
 
 Use Microsoft's recommended zone names: records are generated automatically only for those names.[^c07-azpezones] Conditional forwarders on non-Azure resolvers must point at the **public DNS zone forwarder** for each service, for example `database.windows.net`, not `privatelink.database.windows.net`.[^c07-azpe] Every zone in the table holds A records.
+
+![Forward the public service zone, not the privatelink zone.](../../images/diagrams/b08-ddi/art/ch07-forward-public-name.png){#fig-ch07-forward-public-name fig-alt="Forward the public name, such as database.windows.net: Azure follows it to the private zone and gives the private address. Do not forward privatelink.database.windows.net, because Microsoft says to forward the public zone instead. It works because the public name is an alias that leads into the private zone."}
 
 | Service | Private DNS zone (Azure commercial) | Forward from other resolvers |
 |---|---|---|
@@ -130,7 +136,7 @@ DDI platforms that synchronize records with Azure DNS have documented limits. In
 
 ### The Azure DNS Private Resolver in a hub-and-spoke network
 
-![The resolver in the hub serves both directions of hybrid resolution.](../../images/diagrams/b08-ddi/svg/ch07-hub-spoke-resolver.svg){#fig-ch07-hub-spoke-resolver fig-alt="On-premises DNS servers forward the Azure service public zones to the inbound endpoint in the hub virtual network, which answers from private DNS zones linked to the hub. Spoke workloads use an outbound endpoint and forwarding ruleset in the hub to reach on-premises namespaces; the ruleset is not linked to the hub when a rule targets the inbound endpoint."}
+![The resolver in the hub serves both directions of hybrid resolution.](../../images/diagrams/b08-ddi/art/ch07-hub-spoke-resolver.png){#fig-ch07-hub-spoke-resolver fig-alt="One Azure DNS Private Resolver in the hub virtual network serves every spoke. On-premises DNS servers ask for Azure names at the inbound endpoint, which answers questions from outside Azure using private DNS zones linked to the hub. Workloads in spoke networks ask for agency names, which go out through the outbound endpoint and its list of forwarding rules to the on-premises DNS servers. Do not make a loop: if a rule points at the inbound endpoint, do not link that rule list to the hub."}
 
 The DNS Private Resolver is the managed bridge between on-premises DNS and Azure: inbound endpoints receive queries from on-premises (over ExpressRoute or VPN) and answer from private zones linked to their virtual network; outbound endpoints, with forwarding rulesets linked to virtual networks, send Azure-originated queries for named domains to on-premises or other clouds.[^c07-azpr] It is a recursive resolver and forwarding service, not an authoritative server, so on-premises DNS reaches Azure private zones by conditional forwarding to the inbound endpoint, never by NS delegation to it.[^c07-arch] In a hub-and-spoke network the resolver sits in the hub. The design rules that matter:
 
@@ -143,6 +149,8 @@ The DNS Private Resolver is the managed bridge between on-premises DNS and Azure
 - **Don't mix custom and Azure-provided DNS.** A virtual network's DNS server list is not a dependable primary-and-fallback chain; some clients (CoreDNS in AKS, for example) pick among the listed servers, so listing a custom resolver alongside `168.63.129.16` sends some queries to a server that cannot answer the custom namespace. Microsoft's guidance is to list only the custom servers and have them forward to Azure.[^c07-aksdns] (Microsoft makes one exception: with Azure VPN Gateway and custom DNS servers, `168.63.129.16` must be added to the list.[^c07-azvnetdns])
 - **Wildcard rules.** A `.` rule must point at a server that resolves public names, because some Azure services depend on public resolution.[^c07-azrulesets]
 - **Resilience.** The service has built-in high availability and zone redundancy within a region.[^c07-azpr] For regional resilience, deploy a resolver in each region the landing zone spans and configure on-premises forwarders with the inbound endpoints of both regions.[^c07-hybriddns]
+
+![The Azure-provided DNS address answers only inside Azure.](../../images/diagrams/b08-ddi/art/ch07-azure-dns-address.png){#fig-ch07-azure-dns-address fig-alt="The address 168.63.129.16 works only inside Azure. When an on-premises server forwards to it, nobody answers, the server asks the internet without telling anyone, and the result is a public address and the wrong path. When it forwards to the inbound endpoint, Azure answers over ExpressRoute or VPN, checks the private zone linked to the hub, and gives a private address and the right path."}
 
 Microsoft's public DNS zones, used for internet-facing names, are a separate service hosted on an anycast network of authoritative servers.[^c07-azpubdns] They matter here only as the public half of the split-horizon pattern below.
 
@@ -261,7 +269,7 @@ For the Route 53 VPC Resolver in the same depth, with GovCloud differences, and 
 
 ## SDN–IPAM consistency across cloud providers and VMware
 
-![Enterprise IPAM is the authority; integration depth differs by platform.](../../images/diagrams/b08-ddi/svg/ch07-sdn-ipam.svg){#fig-ch07-sdn-ipam fig-alt="Enterprise IPAM, where address blocks are reserved first, feeds AWS VPC IPAM, which can allocate from an external IPAM in commercial Regions but not GovCloud, and VMware Cloud Foundation 9.1 and NSX, which have native allocation and FQDN registration. Azure Virtual Network Manager IPAM mirrors enterprise reservations as static CIDRs, and Google Cloud internal ranges rely on discovery and reconciliation."}
+![Enterprise IPAM is the authority; integration depth differs by platform.](../../images/diagrams/b08-ddi/art/ch07-sdn-ipam.png){#fig-ch07-sdn-ipam fig-alt="Address blocks are reserved in the enterprise IPAM first, and then a network is created. Two platforms ask the IPAM: AWS VPC IPAM, in commercial Regions only and not GovCloud, and VMware Cloud Foundation 9.1 with NSX, which has blocks and names built in. For the others you keep them in step: copy the reservations into Azure IPAM as fixed ranges, and discover, compare and correct Google Cloud and AWS GovCloud."}
 
 Each cloud provider, and VMware, has its own software-defined networking constructs and native address management. Unintegrated, they allocate address space independently of the enterprise DDI plane, recreating for addresses the same divergence that split-brain DNS creates for names.
 

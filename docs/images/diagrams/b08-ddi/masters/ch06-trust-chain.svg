@@ -4,7 +4,8 @@
 <desc id="figure-desc">Four links in order. First the name: DNS points to the real server. Then the certificate: the name matches, and it is not revoked. Then the policy: access is allowed by name, not by address. Last the token: it goes to the service it was meant for. If DNS is wrong, everything after it is wrong too.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch06-trust-chain</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/06-dns-identity-and-dnssec.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">How DNS proves you own a name, without opening a web server to the internet. One, ask for a certificate. Two, prove it by writing a secret TXT record in DNS. Three, the CA checks by reading it back. Four, receive the certificate. Five, clean up by removing the record. Give the script one small permission: it may write TXT records for its own names, and nothing else.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch11-acme-dns</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/11-operating-the-control-plane.md</fmw:used-in>

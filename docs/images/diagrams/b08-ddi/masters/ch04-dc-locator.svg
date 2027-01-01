@@ -4,7 +4,8 @@
 <desc id="figure-desc">Four steps a computer takes to find a domain controller. One, ask DNS who offers sign-in for this domain. Two, get a list: the SRV records name the domain controllers. Three, knock with a short LDAP ping to the candidates. Four, use the first answer and remember it for next time. Domain controllers write these records themselves, so they need a DNS service that accepts their signed updates.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch04-dc-locator</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/04-active-directory-dns-departure.md</fmw:used-in>

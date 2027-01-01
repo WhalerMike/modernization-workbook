@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three usual causes when a private name gives a public address, and the fix for each. Cause 1: the zone is not linked to the network that is asking; link the zone. Cause 2: the server forwards to 168.63.129.16 from outside Azure; forward to the inbound endpoint. Cause 3: a Windows forwarder gives up too soon because of a short timeout; set it above four seconds.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch11-public-address-causes</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/11-operating-the-control-plane.md</fmw:used-in>

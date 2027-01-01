@@ -4,7 +4,8 @@
 <desc id="figure-desc">DNSSEC proves an answer and does not hide the question. It proves who answered: the zone&#x27;s real servers. It proves nothing was changed on the way to the resolver. It proves a name does not exist, so nobody can fake a no. It does not hide your lookups; encrypted DNS does that.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch06-what-dnssec-does</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/06-dns-identity-and-dnssec.md</fmw:used-in>

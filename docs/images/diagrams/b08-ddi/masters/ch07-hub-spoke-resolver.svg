@@ -4,7 +4,8 @@
 <desc id="figure-desc">One Azure DNS Private Resolver in the hub virtual network serves every spoke. On-premises DNS servers ask for Azure names at the inbound endpoint, which answers questions from outside Azure using private DNS zones linked to the hub. Workloads in spoke networks ask for agency names, which go out through the outbound endpoint and its list of forwarding rules to the on-premises DNS servers. Do not make a loop: if a rule points at the inbound endpoint, do not link that rule list to the hub.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch07-hub-spoke-resolver</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/07-cloud-private-endpoints-and-ipam.md</fmw:used-in>

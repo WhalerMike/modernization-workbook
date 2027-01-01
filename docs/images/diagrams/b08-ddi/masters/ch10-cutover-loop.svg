@@ -4,7 +4,8 @@
 <desc id="figure-desc">The same six steps for every move: one zone, one scope or one group of devices at a time. One, lower the TTL and write down the old value. Two, copy the records, as a dry run first. Three, check from everywhere, forward and reverse. Four, switch one thing at a time. Five, watch logs, drift and SRV checks. Six, restore the TTL and close the change. If step 3 or step 5 fails, go back to the old server: it was never changed, so it can still answer.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch10-cutover-loop</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/10-migration-sequence.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Each redirect address on an app is a DNS name you must keep. When you own the name, the user signs in to Microsoft Entra ID, the token is sent to the registered name, and your app gets it as intended. When the name points to something you deleted, the token is sent to the same name and someone else who claimed the old address gets it. Delete the redirect address when you delete the app. Use no wildcards, HTTPS only, and a short list.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch06-redirect-addresses</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/06-dns-identity-and-dnssec.md</fmw:used-in>

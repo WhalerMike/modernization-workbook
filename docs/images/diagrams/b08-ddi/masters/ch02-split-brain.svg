@@ -4,7 +4,8 @@
 <desc id="figure-desc">Someone looks up app.agency.example. The on-premises resolver answers with a private address, so traffic stays inside. A cloud resolver answers with a public address, so traffic goes out. This is split-horizon when it is on purpose: designed, written down and governed. It is split-brain when it is by accident: two systems drifted apart.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch02-split-brain</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/02-split-brain-dns.md</fmw:used-in>

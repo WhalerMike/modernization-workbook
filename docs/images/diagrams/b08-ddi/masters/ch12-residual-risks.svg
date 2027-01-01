@@ -4,7 +4,8 @@
 <desc id="figure-desc">Four risks that remain with one control plane, and what to do about each. Copies fall behind when a cloud misses an update: watch the sync and test after big changes. Management goes down: no changes can be made, but names still resolve; decide now who may act by hand. Encrypted bypass, if device rules have gaps: close them on the device and the network. Authorization level: Moderate does not cover High, so check the level before you buy.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch12-residual-risks</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/12-selection-cost-and-residual-risk.md</fmw:used-in>

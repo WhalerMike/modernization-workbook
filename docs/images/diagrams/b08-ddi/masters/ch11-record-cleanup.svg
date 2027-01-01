@@ -4,7 +4,8 @@
 <desc id="figure-desc">Old records do not remove themselves, and each platform needs its own cleaner. Windows DNS uses aging and scavenging, set for each zone and each server. Azure Private DNS cleans up only VM records; remove everything else with the script that made it. The control plane removes records when the DHCP lease ends. A name that points at something deleted can be claimed by someone else, who then receives your visitors.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch11-record-cleanup</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/11-operating-the-control-plane.md</fmw:used-in>

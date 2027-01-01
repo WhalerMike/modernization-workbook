@@ -4,7 +4,8 @@
 <desc id="figure-desc">Security operations needs two logs to answer one question. The alert, from the query log, says that 10.2.3.4 asked for a bad site. The lease, from the DHCP log, says who had that address then. The answer is this device at this time, and now someone can act. Keep both logs for the same length of time: without the lease, an address from last month names nobody.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch11-address-to-device</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/11-operating-the-control-plane.md</fmw:used-in>

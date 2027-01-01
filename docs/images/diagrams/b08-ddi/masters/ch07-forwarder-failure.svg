@@ -4,7 +4,8 @@
 <desc id="figure-desc">What each cloud does when a forwarder stops answering. AWS and Azure try the next server, if you gave them more than one. Google Cloud returns an error, SERVFAIL, after every target is tried. Oracle Cloud stops at that rule and never falls through to the internet. VMware NSX does not document it, so test it before you depend on it.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch07-forwarder-failure</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/07-cloud-private-endpoints-and-ipam.md</fmw:used-in>

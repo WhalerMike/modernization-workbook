@@ -47,7 +47,7 @@ DNS was designed to answer one question: what is the address for this name? In a
 
 ## Why, what, who, how
 
-![The book's four questions and the chapters that answer each.](../../images/diagrams/b08-ddi/svg/series-00-reading-path.svg){fig-alt="Four cards left to right. Why, the problem, in red: Chapters 01 DNS is the control plane, 02 split-brain DNS and 03 federal requirements. What, the hard surfaces and the answer, in blue: Chapters 04 AD DNS departure, 05 edge interception, 06 DNS identity and DNSSEC, 07 private endpoints and IPAM, and 08 reference architecture. Who, the owners, in violet: Chapter 09 who owns DNS, DHCP and IPAM. How, running it, in green: Chapters 10 migration sequence, 11 operating the plane and 12 selection, cost and risk."}
+![The book's four questions and the chapters that answer each.](../../images/diagrams/b08-ddi/art/series-00-reading-path.png){fig-alt="The book in four questions. Why, the problem: Chapters 01 DNS is the control plane, 02 split-brain DNS and 03 federal requirements. What, the hard parts and the answer: Chapters 04 leaving AD DNS, 05 edge interception, 06 DNS identity and DNSSEC, 07 private endpoints and IPAM, and 08 reference architecture. Who, the owners: Chapter 09 who owns DNS, DHCP and IPAM. How, running it: Chapters 10 migration sequence, 11 operating the plane, and 12 selection, cost and risk."}
 
 | | Question | Chapters |
 |---|---|---|

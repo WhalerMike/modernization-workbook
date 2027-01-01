@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three ways to look up the same Azure private endpoint. From Azure, a VM in the linked network asks the private DNS zone and gets 10.1.0.4, the private path. From AWS with the rule in place, an EC2 instance&#x27;s query is forwarded by Route 53 to the Azure inbound endpoint and gets 10.1.0.4, the private path. From AWS with the rule missing or stale, Route 53 asks the internet, public DNS still gives an answer, and the traffic takes the wrong path or is refused. The name still resolves, so nothing looks broken.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch02-private-ip-split-brain</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/02-split-brain-dns.md</fmw:used-in>

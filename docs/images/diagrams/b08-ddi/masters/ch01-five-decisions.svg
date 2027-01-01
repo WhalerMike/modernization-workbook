@@ -4,7 +4,8 @@
 <desc id="figure-desc">Five settings carry most of the risk, and Chapter 08 settles each one. One: where the edge sends DNS, to an agency resolver or past it. Two: the forwarding order, which resolver is asked first. Three: cloud rules, who owns forwarding in each cloud. Four: the Active Directory inventory, done before AD goes. Five: revocation addresses, which everyone must be able to reach.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch01-five-decisions</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/01-dns-is-the-control-plane.md</fmw:used-in>

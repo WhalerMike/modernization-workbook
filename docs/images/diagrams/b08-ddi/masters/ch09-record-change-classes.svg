@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three kinds of record change. Standard changes are approved in advance: ordinary records inside your own namespace. Automatic changes need no approval for each one: private endpoints and DHCP, where the policy behind them is controlled. High-impact changes go to the change board: zones, forwarding, SRV, mail, wildcards and block lists. All three go into one audit trail: who changed what, when, and how.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch09-record-change-classes</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/09-who-owns-dns.md</fmw:used-in>

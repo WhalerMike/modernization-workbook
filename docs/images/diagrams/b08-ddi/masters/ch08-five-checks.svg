@@ -4,7 +4,8 @@
 <desc id="figure-desc">Five checks to run before the next change, on what is running and not on what the design says. One, where the edge sends DNS: read the target on every branch and confirm each one is an agency resolver. Two, forwarding order: trace a query step by step and confirm the agency resolver is first. Three, cloud forwarding: ask for one name from everywhere and compare the answers. Four, the AD inventory: find the export and confirm it is dated and matches. Five, revocation addresses: fetch one answer from each place and confirm every one replies.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch08-five-checks</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/08-reference-architecture.md</fmw:used-in>

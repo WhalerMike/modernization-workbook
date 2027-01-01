@@ -4,7 +4,8 @@
 <desc id="figure-desc">DNS was built for one job, turning names into addresses, and has six today. Private paths: it keeps cloud traffic on a private address. Cloud front doors: it picks the Microsoft 365 entry point a user reaches. Security filter: it blocks known-bad sites before a connection. Certificate checks: it finds the address that says if a certificate is revoked. Service identity: the name stays when the address changes. Application map: one wildcard name can stand for many applications.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch01-six-jobs</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/01-dns-is-the-control-plane.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">In Azure, undoing a link can erase records. While a network link is on with autoregistration, Azure writes a record for each VM. When you remove the link to undo a change, the records vanish, and Microsoft says they cannot be restored. Only undo it this way if Azure did not write the records. For the rest, decide before the change how you will bring them back.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch10-unlink-warning</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/10-migration-sequence.md</fmw:used-in>

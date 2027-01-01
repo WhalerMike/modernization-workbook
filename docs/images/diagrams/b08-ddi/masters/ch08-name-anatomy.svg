@@ -4,7 +4,8 @@
 <desc id="figure-desc">How to read the name test.grants.agency.example. The label test is the environment: production or not. The label grants is the system: one owner, one boundary and one set of rules. The label agency.example is the agency&#x27;s registered domain. Add cloud and region labels only where something depends on them. Leave the org chart out of DNS, because departments change and names should not.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch08-name-anatomy</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/08-reference-architecture.md</fmw:used-in>

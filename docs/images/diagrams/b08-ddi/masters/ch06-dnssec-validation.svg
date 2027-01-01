@@ -4,7 +4,8 @@
 <desc id="figure-desc">Most devices do not check DNSSEC themselves; they trust their resolver. The agency resolver checks signed zones with our keys, and gives no answer, SERVFAIL, for a bad signature. Someone else&#x27;s resolver uses their rules and their keys, so we do not know and cannot prove a check was made. Both query signed DNS zones, where each answer carries a signature.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch06-dnssec-validation</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/06-dns-identity-and-dnssec.md</fmw:used-in>
