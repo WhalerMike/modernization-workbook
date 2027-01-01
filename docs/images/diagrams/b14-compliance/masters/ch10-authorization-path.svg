@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="962" viewBox="0 0 1536 962" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">One owner for each step</title>
+<desc id="figure-desc">One owner for each step: five steps to an authorization, and each one has a name. One: the system owner describes the system and plans it, and the authorizing official approves the plan. Two: the authorizing official chooses the assessor, not the system owner. Three: the assessor tests it and writes the report, and the privacy official checks the privacy part. Four: the system owner fixes things and builds the package, with a list of what is still open. Five: the authorizing official decides, and nobody else can do this one.</desc>
+<metadata id="figure-record">
+  <fmw:id>b14-compliance/ch10-authorization-path</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b14-compliance/10-who-owns-compliance.md</fmw:used-in>
+  <fmw:source>docs/books/b14-compliance/10-who-owns-compliance.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b14-compliance/svg/ch10-authorization-path.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="cl-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#2c86f5"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="962" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">One Owner for Each Step</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Five steps to an authorization. Each one has a name.</text>
+</g>
+<g id="1-describe-the-system-and-plan-it-36-134" data-name="1-describe-the-system-and-plan-it-36-134">
+<rect x="35" y="136" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="1464" height="126" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(56 156) scale(1.83)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-blue)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="162" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">System owner</text>
+<text x="162" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#0b3fb8">1. Describe the system and plan it</text>
+<text x="162" y="235" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">The authorizing official approves the plan</text>
+</g>
+<g id="2-choose-the-assessor-36-300" data-name="2-choose-the-assessor-36-300">
+<rect x="35" y="302" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="301.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="300" width="1464" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(56 322) scale(1.83)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-orange)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-orange)"/></g>
+<text x="162" y="334" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Authorizing official</text>
+<text x="162" y="364" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#a04a00">2. Choose the assessor</text>
+<text x="162" y="401" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Not the system owner</text>
+</g>
+<g id="3-test-it-and-write-the-report-36-466" data-name="3-test-it-and-write-the-report-36-466">
+<rect x="35" y="468" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="467.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="466" width="1464" height="126" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(56 488) scale(1.83)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#33486e" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#33486e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="162" y="500" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Assessor</text>
+<text x="162" y="530" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#33475f">3. Test it, and write the report</text>
+<text x="162" y="567" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">The privacy official checks the privacy part</text>
+</g>
+<g id="4-fix-things-and-build-the-package-36-632" data-name="4-fix-things-and-build-the-package-36-632">
+<rect x="35" y="634" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="633.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="632" width="1464" height="126" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-folder-1" data-fmw-original="fmw:color:folder" transform="translate(56 654) scale(1.83)"><path d="M3 11A3.5 3.5 0 0 1 6.5 7.5H17.5L22 12H41.5A3.5 3.5 0 0 1 45 15.5V20H3Z" fill="url(#ci-blue)"/><path d="M3 17.5H45V37.5A3.5 3.5 0 0 1 41.5 41H6.5A3.5 3.5 0 0 1 3 37.5Z" fill="url(#cl-blue)"/></g>
+<text x="162" y="666" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">System owner</text>
+<text x="162" y="696" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#0b3fb8">4. Fix things, and build the package</text>
+<text x="162" y="733" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">With a list of what is still open</text>
+</g>
+<g id="5-decide-36-798" data-name="5-decide-36-798">
+<rect x="35" y="800" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="799.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="798" width="1464" height="126" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-signature-32-filled-1" data-fmw-icon="fluent/signature_32_filled.svg" data-fmw-icon-sha256="90315fe1985179d59b299339e3adbf09ef143ba56dbe47f0598f5e70ea27602a" transform="translate(47.94 811.94) scale(3.25380)" fill="url(#ci-green)"><path d="M24.54 3.46a5 5 0 0 0-7.07 0L4.39 16.54a3 3 0 0 0-.8 1.45l-1.56 6.79a1 1 0 0 0 1.2 1.2L10 24.41a3 3 0 0 0 1.45-.8l10.87-10.88.2.2a1.5 1.5 0 0 1 0 2.12l-3.24 3.23a1 1 0 0 0 1.42 1.42l3.23-3.23a3.5 3.5 0 0 0 0-4.95l-.2-.2.8-.8a5 5 0 0 0 0-7.07M8.56 29.9a8.8 8.8 0 0 1-4.71-2.53l2.42-.55c.7.5 1.61.93 2.62 1.1 1.54.27 3.43-.07 5.4-2.03a33 33 0 0 1 2.85-2.57c.78-.6 1.5-1.05 2.19-1.23.76-.2 1.5-.08 2.09.44.5.45.8 1.12 1.03 1.78l.03.1c.41 1.22.62 1.84.83 2.22q.14.24.2.28t.3.14s.12.04.45-.13q.47-.26 1.18-.83l.27-.22c.38-.3.8-.65 1.23-.94a6 6 0 0 1 1.82-.9 1 1 0 0 1 .48 1.94q-.48.12-1.16.6-.53.38-1.08.83l-.31.25c-.47.37-1 .78-1.52 1.05a2.55 2.55 0 0 1-2.92-.25q-.44-.36-.69-.85c-.3-.55-.56-1.34-.92-2.38l-.09-.27c-.2-.59-.36-.83-.46-.92-.02-.02-.05-.06-.24 0-.3.07-.76.31-1.48.87q-1.04.81-2.67 2.41c-2.42 2.4-4.94 2.96-7.14 2.59"/></g>
+<text x="162" y="832" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Authorizing official</text>
+<text x="162" y="862" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#076540">5. Decide</text>
+<text x="162" y="899" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Nobody else can do this one</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M768 263L768 279.1" stroke="#6a35e0" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M755 276.5L768 296L781 276.5Z" fill="#6a35e0"/>
+<path d="M768 429L768 445.1" stroke="#6a35e0" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M755 442.5L768 462L781 442.5Z" fill="#6a35e0"/>
+<path d="M768 595L768 611.1" stroke="#6a35e0" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M755 608.5L768 628L781 608.5Z" fill="#6a35e0"/>
+<path d="M768 761L768 777.1" stroke="#6a35e0" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M755 774.5L768 794L781 774.5Z" fill="#6a35e0"/>
+</g>
+</svg>

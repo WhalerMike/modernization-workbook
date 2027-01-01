@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="808" viewBox="0 0 1536 808" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Start at least 60 days early</title>
+<desc id="figure-desc">Start at least 60 days early: a new system that looks people up by name needs a public notice, a system of records notice or SORN. Tell OMB and Congress and wait 30 days. Publish it in the Federal Register. Let people comment on the new uses for 30 more days. Now you can use it, for the uses you listed. The two 30-day waits cannot run at the same time, and OMB can also ask for longer. If you already have a notice that covers it, check first, because a government-wide one may fit.</desc>
+<metadata id="figure-record">
+  <fmw:id>b14-compliance/ch08-sixty-days</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b14-compliance/08-privacy-pii-processing.md</fmw:used-in>
+  <fmw:source>docs/books/b14-compliance/08-privacy-pii-processing.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="808" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Start at Least 60 Days Early</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">A new system that looks people up by name needs a public notice.</text>
+</g>
+<g id="tell-omb-and-congress-134" data-name="tell-omb-and-congress-134">
+<rect x="35" y="136" width="341" height="343" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="339" height="341.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="339" height="340" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<circle cx="74" cy="174" r="25" fill="#d96a10"/>
+<text x="74" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<g id="icon-fluent-mail-48-filled-1" data-fmw-icon="fluent/mail_48_filled.svg" data-fmw-icon-sha256="2f903b425345300e8b2a7f2b2aad8ab093e3f059699892e31e5498d2bece44b8" transform="translate(151.07 177.57) scale(2.26780)" fill="url(#ci-orange)"><path d="M4.02 13.75A6.25 6.25 0 0 1 10.25 8h27.5a6.25 6.25 0 0 1 6.24 5.83L24 24.35zM4 16.57v17.18C4 37.2 6.8 40 10.25 40h27.5C41.2 40 44 37.2 44 33.75v-17.1L24.58 26.87c-.36.2-.8.2-1.17 0z"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" text-anchor="middle"><tspan x="205.5" y="328" font-weight="700" fill="#a04a00">Tell OMB and</tspan><tspan x="205.5" y="362.5" font-weight="700" fill="#a04a00">Congress</tspan></text>
+<text x="205.5" y="407" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44" text-anchor="middle">Wait 30 days</text>
+</g>
+<g id="publish-it-134" data-name="publish-it-134">
+<rect x="410" y="136" width="341" height="343" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="411" y="135.5" width="339" height="341.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="411" y="134" width="339" height="340" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="449" cy="174" r="25" fill="#1158dc"/>
+<text x="449" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<g id="icon-fluent-megaphone-loud-48-filled-1" data-fmw-icon="fluent/megaphone_loud_48_filled.svg" data-fmw-icon-sha256="51fbf9f1552a1adcc77253b6a42be1792dab3b75e330bbee1195061b61476c94" transform="translate(526.07 177.57) scale(2.26780)" fill="url(#ci-blue)"><path d="M18.62 8.44a4.25 4.25 0 0 1 6.7-.81l14.6 14.96.19.2a4.25 4.25 0 0 1-1.2 6.5l-.24.13-7.2 3.31q.52 1.3.53 2.77a7.5 7.5 0 0 1-14.13 3.51l-3.46 1.6c-1.5.7-3.27.44-4.52-.62l-.25-.22-2.37-2.35a4.25 4.25 0 0 1-.8-4.93l12.02-23.8zm1.53 29.52a5 5 0 0 0 9.05-4.18zM45.25 15a1.25 1.25 0 0 1 0 2.5h-5a1.25 1.25 0 0 1 0-2.5zm-4.38-9.63a1.25 1.25 0 0 1 1.76 1.76l-4.5 4.5a1.25 1.25 0 1 1-1.76-1.76zM31.6 2.74a1.25 1.25 0 0 1 2.36.78l-.03.13-1.5 4.5a1.25 1.25 0 0 1-2.38-.8l1.5-4.5z"/></g>
+<text x="580.5" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#0b3fb8" text-anchor="middle">Publish it</text>
+<text x="580.5" y="372.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44" text-anchor="middle">In the Federal Register</text>
+</g>
+<g id="let-people-comment-134" data-name="let-people-comment-134">
+<rect x="785" y="136" width="341" height="343" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="786" y="135.5" width="339" height="341.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="786" y="134" width="339" height="340" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<circle cx="824" cy="174" r="25" fill="#6a35e0"/>
+<text x="824" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<g id="icon-fluent-chat-48-filled-1" data-fmw-icon="fluent/chat_48_filled.svg" data-fmw-icon-sha256="41738bebf545e5ae0d5d0d3c6efab1a57eb69cebf4276cba7128afaf8b862d39" transform="translate(901.07 177.57) scale(2.26780)" fill="url(#ci-purple)"><path d="M4 24a20 20 0 1 1 10.47 17.59l-8.24 2.34a1.75 1.75 0 0 1-2.16-2.16l2.34-8.24A20 20 0 0 1 4 24m12-3.75c0 .69.56 1.25 1.25 1.25h13.5a1.25 1.25 0 1 0 0-2.5h-13.5c-.69 0-1.25.56-1.25 1.25m1.25 6.25a1.25 1.25 0 1 0 0 2.5h9.5a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="955.5" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#5a1fcf" text-anchor="middle">Let people comment</text>
+<text x="955.5" y="372.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44" text-anchor="middle">30 more days</text>
+</g>
+<g id="now-you-can-use-it-134" data-name="now-you-can-use-it-134">
+<rect x="1160" y="136" width="341" height="343" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1161" y="135.5" width="339" height="341.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1161" y="134" width="339" height="340" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<circle cx="1199" cy="174" r="25" fill="#0a7a4b"/>
+<text x="1199" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(1276.07 177.57) scale(2.26780)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="1330.5" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#076540" text-anchor="middle">Now you can use it</text>
+<text x="1330.5" y="372.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44" text-anchor="middle">For the uses you listed</text>
+</g>
+<g id="the-two-30-day-waits-cannot-run-at-the-same-time-36-510" data-name="the-two-30-day-waits-cannot-run-at-the-same-time-36-510">
+<rect x="35" y="512" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="511.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="510" width="1464" height="126" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(48.86 524.86) scale(1.92270)" fill="url(#ci-red)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="152" y="580.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">The two 30-day waits cannot run at the same time</text>
+<text x="152" y="617.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">OMB can also ask for longer</text>
+</g>
+<g id="already-have-a-notice-that-covers-it-36-652" data-name="already-have-a-notice-that-covers-it-36-652">
+<rect x="35" y="654" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="653.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="652" width="1464" height="126" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(56 674) scale(1.62)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#33486e" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#33486e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="722.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Already have a notice that covers it?</text>
+<text x="152" y="759.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Check first. A government-wide one may fit.</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M378 304L393.7 304" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M391.5 293.0L408.0 304.0L391.5 315.0Z" fill="#5b6f8c"/>
+<path d="M753 304L768.7 304" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M766.5 293.0L783.0 304.0L766.5 315.0Z" fill="#5b6f8c"/>
+<path d="M1128 304L1143.7 304" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1141.5 293.0L1158.0 304.0L1141.5 315.0Z" fill="#5b6f8c"/>
+</g>
+</svg>
