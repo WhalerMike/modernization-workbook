@@ -4,7 +4,8 @@
 <desc id="figure-desc">Which certificate profile to use, after the trusted certificate profile. For Wi-Fi, VPN and web apps: SCEP from Cloud PKI, where the device makes its own key. For sign-in to the tenant: SCEP from Cloud PKI or AD CS, with the issuing CA in the Entra trust store. For signing email: PKCS from AD CS, requested by the connector. For reading encrypted email, where old mail needs the old keys: imported PKCS from the CA that keeps the keys, so every device gets the same certificate.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch06-pick-a-profile</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/06-device-and-user-certificates.md</fmw:used-in>

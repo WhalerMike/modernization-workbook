@@ -4,7 +4,8 @@
 <desc id="figure-desc">Four steps to change an application&#x27;s certificate without an outage. Add the new key to the app while the old one is still valid. Switch the workload to sign with it. Confirm in the sign-in log, which shows which key ID was used. Remove the old key only after the log agrees. Both keys work for about 36 days: a 180-day certificate, renewed at 80 percent of its life.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch08-app-rollover</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/08-lifecycle-monitoring-and-decommissioning.md</fmw:used-in>

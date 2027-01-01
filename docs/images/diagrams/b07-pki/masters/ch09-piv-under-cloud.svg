@@ -4,7 +4,8 @@
 <desc id="figure-desc">HSPD-12 and FIPS 201-3 set one credential for employees and contractors, and OMB M-19-17 makes it the primary one. The PIV card, from the Federal PKI, holds the PIV authentication certificate. A derived PIV credential on a phone is bound by proving possession of the card and delivered through Intune. Both go to Microsoft Entra ID certificate-based authentication, which checks trust and the CRL, matches one user and counts the factors. Conditional Access then requires phishing-resistant MFA for the agency&#x27;s own people, and leads to agency applications over SAML or OIDC. The HR leaver gate acts at separation: it disables the account and revokes sessions, and revokes the card and derived credentials. Another agency on its own Entra ID comes in through trust of its MFA, and a partner through SAML or WS-Fed with the MFA grant rather than a strength.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch09-piv-under-cloud</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/09-federal-workforce-credentials.md</fmw:used-in>

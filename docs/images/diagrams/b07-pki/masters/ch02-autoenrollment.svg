@@ -4,7 +4,8 @@
 <desc id="figure-desc">Autoenrollment needs three parts: a Group Policy setting with auto-enrollment enabled; template permissions of Read, Enroll and Autoenroll; and a published template that at least one CA offers. Then it runs by itself: the client checks every eight hours, and a certificate can renew after 80 percent of its life. Entra-joined devices have no Group Policy, so they are out of its reach.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch02-autoenrollment</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/02-what-ad-cs-holds-up.md</fmw:used-in>

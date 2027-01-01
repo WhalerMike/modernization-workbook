@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three questions for every certificate found. What class is it: device, server, public TLS and so on? Who renews it, as one named owner? Who issued it, with a record that explains where it came from? If all three are answered, keep it in the inventory and bind it to a renewal engine. With no owner and no record, treat it as a finding: hidden equipment, or a certificate nobody approved.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch08-unknown-certificate</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/08-lifecycle-monitoring-and-decommissioning.md</fmw:used-in>

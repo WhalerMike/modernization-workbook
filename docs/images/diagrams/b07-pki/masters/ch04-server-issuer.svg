@@ -4,7 +4,8 @@
 <desc id="figure-desc">Who issues a server&#x27;s certificate depends on who has to trust the name. If the internet must trust it, a public CA issues it and the lifecycle platform renews it, because public lifetimes keep getting shorter. If only the agency must trust it, such as web, SQL Server, RADIUS or a VPN gateway, retained AD CS issues it and the lifecycle platform renews it, with an owner and an alert for every certificate. For a domain controller, including LDAPS, retained AD CS issues it through autoenrollment until the last domain controller retires. When Active Directory is gone, server certificates move to a standalone CA under the same root, so no new trust is needed.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch04-server-issuer</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/04-the-target-pki.md</fmw:used-in>

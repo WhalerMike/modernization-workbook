@@ -4,7 +4,8 @@
 <desc id="figure-desc">Five certificate classes, what renews each, and who answers for its expiry. Device and user certificates for Wi-Fi, VPN and S/MIME are renewed by Intune; endpoint engineering answers. PIV cards are renewed by the card system; the PIV office answers. Domain controllers are renewed by autoenrollment; the PKI administrators answer. Internal and public TLS is renewed by the lifecycle platform; the server, network or application team answers. Code signing is renewed by request, never unattended; the application owner answers.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch05-renewal-owners</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/05-who-owns-the-certificate-estate.md</fmw:used-in>

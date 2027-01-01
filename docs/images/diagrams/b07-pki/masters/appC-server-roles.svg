@@ -4,7 +4,8 @@
 <desc id="figure-desc">The server roles of CyberArk Certificate Manager, Self-Hosted: the same software, switched on for different jobs. A load balancer gives one name for the web console, the API, agents and SCEP. Two or more web services servers run the console, API, sign-in, agents and EST, and SCEP if used. Separate ACME servers, not in FIPS mode, have their own load balancer name, because ACME cannot run on a server in FIPS mode. Two or more back-end servers issue, renew, install, revoke, discover and validate. Log and event servers, two at larger sizes, are the only ones that send to the SIEM, email and SNMP. The Message Bus links every server to every other, across sites, over TLS on port 8883. All servers use one active SQL Server Always On database. An HSM pair or a software key protects the database&#x27;s secrets; if the HSM cannot be reached, the platform stops.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/appC-server-roles</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/appendix-c-anatomy-of-the-clm-platform.md</fmw:used-in>

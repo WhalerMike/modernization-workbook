@@ -4,7 +4,8 @@
 <desc id="figure-desc">Four issuers and what each serves. Microsoft Cloud PKI serves managed devices through SCEP and Intune: Windows, macOS, iOS and Android. Retained AD CS serves what only it can: domain controllers and LDAPS, servers, NPS and RADIUS, network devices, and code signing. A public CA serves names the internet must trust. The Federal PKI issues PIV cards through the card management system. CyberArk Certificate Manager, the certificate lifecycle platform, handles discovery, inventory, ownership and renewal for AD CS and public CA certificates. Microsoft Entra ID is a relying party, not an issuer: it checks certificates from Cloud PKI, AD CS and the Federal PKI against its trust store.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch04-issuer-map</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/04-the-target-pki.md</fmw:used-in>

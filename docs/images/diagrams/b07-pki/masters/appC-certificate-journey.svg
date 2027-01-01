@@ -4,7 +4,8 @@
 <desc id="figure-desc">One certificate&#x27;s journey in seven steps. One, find it through network scans, CA import and agents. Two, own it: rules give it a folder and a named owner. Three, issue it: the platform asks the CA. Four, install it: a driver or agent puts it in place. Five, check it with scans, revocation and expiry notices. Six, renew it before expiry, going back to step 3. Seven, end it: revoked or retired when no longer needed. Every step is logged: events go to the SIEM, and the inventory is the evidence an assessor reads.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/appC-certificate-journey</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/appendix-c-anatomy-of-the-clm-platform.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">A typical two-tier AD CS deployment. Tier 1, the offline root CA, is standalone and not domain-joined, and is online only to sign issuing CAs and its CRL. Tier 2, the enterprise issuing CAs, are domain-joined and issue from templates stored in AD. The issuing CAs publish to Public Key Services in the forest configuration partition: Certificate Templates, Enrollment Services, NTAuthCertificates, AIA and CDP, KRA and OID. There are three ways to enroll: autoenrollment for domain members every eight hours; NDES using SCEP for devices without domain credentials; and CES and CEP over HTTPS, off-network or from other forests. Both tiers publish to CRL and AIA locations, where relying parties check status and build the chain; the Online Responder for OCSP is optional.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch02-adcs-topology</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/02-what-ad-cs-holds-up.md</fmw:used-in>

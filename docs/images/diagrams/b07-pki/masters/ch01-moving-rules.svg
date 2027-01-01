@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three rules that change under certificates already issued. Lifetimes are getting shorter: public TLS allows 200 days today, 100 days from March 2027 and 47 days from March 2029. Mapping is already stricter: domain controllers need a strong mapping, enforced since February 2025, with no way back since September 2025. Algorithms are on a horizon: today&#x27;s signature algorithms are deprecated after 2030 and disallowed after 2035.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch01-moving-rules</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/01-why-certificates-outlive-every-migration.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Six migration waves and the gate that ends each, as planning figures for a single forest. Wave 1, Assess, weeks 1 to 4: every template classified and Critical and High findings closed. Wave 2, Foundation, weeks 5 to 8: issuing CA live, trust on 99 percent of devices, and a test certificate validates. Wave 3, Pilot, weeks 9 to 16: 95 percent issuance success and every pilot relying party accepts the new chain. Wave 4, Scale, weeks 17 to 28: every managed device holds its cloud certificates. Wave 5, Cutover, weeks 29 to 36: domains managed and AD FS certificate sign-in off. Wave 6, Decommission, weeks 37 to 44: the AD CS parts that served only moved workloads are retired. Every wave has a way back, rehearsed before it starts, except the first, which only reads.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch07-migration-waves</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/07-coexistence-and-migration.md</fmw:used-in>

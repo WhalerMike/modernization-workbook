@@ -4,7 +4,8 @@
 <desc id="figure-desc">Two ways to retire AD CS. On the directory&#x27;s clock, retiring it with the forest: the cutover is declared complete, issued certificates keep working, the first expiry finds no issuer left to renew, and the outage comes weeks or months later, far from its cause. On the certificate&#x27;s clock, running PKI as its own program: inventory and classify every template, have the new issuer live before the first expiry, move renewals use case by use case, and retire AD CS last, with evidence.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch01-two-clocks</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/01-why-certificates-outlive-every-migration.md</fmw:used-in>

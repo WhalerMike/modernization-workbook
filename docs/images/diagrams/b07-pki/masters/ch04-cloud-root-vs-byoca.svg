@@ -4,7 +4,8 @@
 <desc id="figure-desc">Two ways to anchor Cloud PKI. With a Cloud PKI root CA, the cloud root has its key in Azure Managed HSM and is valid 5 to 25 years, and signs a cloud issuing CA valid 2 to 10 years that serves Intune devices through SCEP; the cost is that RADIUS, VPN gateways, web servers and every other relying party need the new root. With bring your own CA, recommended here, your offline AD CS root keeps its key on premises and signs both the AD CS issuing CA, for domain controllers and servers, and a cloud issuing CA whose validity your root sets; the gain is that everyone already trusts the root, though you still deploy the new issuing CA certificate. With BYOCA the root CRL becomes a production dependency and must stay reachable over HTTP, including from Entra ID.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch04-cloud-root-vs-byoca</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/04-the-target-pki.md</fmw:used-in>

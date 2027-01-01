@@ -4,7 +4,8 @@
 <desc id="figure-desc">When someone leaves, one HR event starts two things. First, disable the account and revoke sessions, so cloud sign-in ends at once, with no CRL involved. In parallel, revoke the card and derived credentials, so everywhere else follows when the issuing CA publishes its next CRL. If the card is not returned, FIPS 201-3 sets a limit of 18 hours from the moment of notice.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch09-leaver-order</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/09-federal-workforce-credentials.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">The migration gate in four steps. Find: score each finding, with Critical fixed at once and High within two weeks. Fix: one change at a time, with a change record and a tested backup. Verify: the assessment shows nothing exposed after its 24-hour refresh, and ESC5 is checked by hand. Gate: migration may start, with the closed findings on record.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch03-migration-gate</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/03-hardening-what-stays.md</fmw:used-in>

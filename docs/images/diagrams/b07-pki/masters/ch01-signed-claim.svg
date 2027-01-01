@@ -4,7 +4,8 @@
 <desc id="figure-desc">A certificate says that the holder of this key is entitled to this name. The subject is a person, device or server that holds the private key. The CA checks that the key and the name belong together and then signs. Relying parties believe the claim because they trust the CA. Once handed out, the certificate travels: moving the directory does not move it, and it works until it expires or is revoked.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch01-signed-claim</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/01-why-certificates-outlive-every-migration.md</fmw:used-in>

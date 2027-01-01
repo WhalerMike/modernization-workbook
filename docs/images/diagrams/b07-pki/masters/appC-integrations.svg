@@ -4,7 +4,8 @@
 <desc id="figure-desc">What CyberArk Certificate Manager connects to. In the center, the platform holds inventory, owners and policy, and requests, renews, installs and revokes. Issuers: AD CS, enterprise or standalone; public CAs such as DigiCert and Sectigo; and AWS Private CA and ACM. Where certificates are installed: Windows and IIS without an agent; appliances such as F5, NetScaler and Palo Alto; key stores in PEM, Java and PKCS 12; and cloud and Kubernetes, through Key Vault, AWS and cert-manager. Also connected: Microsoft Entra ID for console sign-in with SAML or OIDC and SCIM; the CyberArk vault for target passwords; self-service requests through ACME, EST, SCEP and REST; the SIEM, by syslog over TLS on port 6514; optionally ServiceNow, through a third-party app and a MID Server; and Kubernetes discovery, which needs the SaaS and so leaves the agency boundary.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/appC-integrations</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/appendix-c-anatomy-of-the-clm-platform.md</fmw:used-in>

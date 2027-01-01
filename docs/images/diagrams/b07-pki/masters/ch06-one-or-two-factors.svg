@@ -4,7 +4,8 @@
 <desc id="figure-desc">Whether a certificate counts as one factor or two depends on what protects the private key. On a PIV card, a PIN unlocks the key, so it counts as two factors once you add a rule for its policy OID. A certificate stored on the PC has no PIN and no biometric, so it counts as one factor, the tenant default. Only a two-factor certificate passes the phishing-resistant strength; a one-factor certificate needs a second method, such as a passkey.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch06-one-or-two-factors</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/06-device-and-user-certificates.md</fmw:used-in>

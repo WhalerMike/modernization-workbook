@@ -4,7 +4,8 @@
 <desc id="figure-desc">Seven steps of a certificate sign-in. One: the user enters a username and Entra ID finds the user&#x27;s home. Two: the user chooses a certificate or smart card. Three: the client is redirected to the certificate endpoint. Four: the user picks a certificate. Five: Entra ID checks the chain against the trust store and each CA&#x27;s CRL. Six: the username bindings find exactly one user. Seven: the binding rules decide if the certificate counts as one factor or two. A multifactor certificate signs the user in when Conditional Access asks for MFA; a single-factor certificate needs one more step, such as a passkey or phone sign-in. Turn off TLS inspection for the certificate endpoint, or the certificate never reaches Entra ID.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch06-cba-sign-in</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/06-device-and-user-certificates.md</fmw:used-in>

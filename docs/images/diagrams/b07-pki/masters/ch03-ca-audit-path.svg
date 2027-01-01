@@ -4,7 +4,8 @@
 <desc id="figure-desc">How CA audit evidence reaches the SIEM. Two settings are needed together: the CA audit filter, AuditFilter 127, selects which operations are audited, and the Certification Services audit subcategory, set by Group Policy, lets Windows write the events. The CA&#x27;s Security log is sized to survive a collection outage. Windows Event Forwarding sends events to a collector and then to the SIEM, which alerts on ten baseline events: 4870, 4882, 4885 to 4888, 4890, 4892, 4896 and 4897. Domain controllers also send event 5136, from directory change auditing and a SACL on Public Key Services. A Defender for Identity sensor on the CA reads the same evidence for its posture assessments and alerts.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch03-ca-audit-path</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/03-hardening-what-stays.md</fmw:used-in>

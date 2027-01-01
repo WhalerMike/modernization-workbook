@@ -4,7 +4,8 @@
 <desc id="figure-desc">Who decides to revoke a certificate depends on the reason. Routine, because it was replaced, retired or the person left: the certificate owner decides and the certificate manager does it. Compromise of a key or a CA: the CISO decides, because it is an incident decision, and the certificate manager does it as part of the response. Keep one role apart: the person who revokes is not the person who changes CRL timing or CA settings.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch05-who-revokes</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/05-who-owns-the-certificate-estate.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Until a relying party loads a newer CRL, a revoked certificate still works. Now: you revoke it on the CA. Then the CA publishes a new CRL at an address that works. Later each system loads it; Entra ID waits until its cached copy is due. At last it is refused everywhere. If you cannot wait, act on the account: disable it and revoke its sessions, and cloud sign-in stops right away.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch08-revocation-delay</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/08-lifecycle-monitoring-and-decommissioning.md</fmw:used-in>

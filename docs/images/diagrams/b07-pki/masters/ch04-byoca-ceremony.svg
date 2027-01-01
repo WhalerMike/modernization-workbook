@@ -4,7 +4,8 @@
 <desc id="figure-desc">How your root signs a cloud issuing CA. Intune creates a request. At a key ceremony, your offline root, powered on for this, signs it. Intune loads the certificate, whose validity and hash the signer set. At renewal, the renewed CA is staged for testing and then activated. Before you sign, add an HTTP address for AIA, because AD CS uses LDAP by default. After you sign, keep the root CRL on schedule, because sign-in now depends on it.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch04-byoca-ceremony</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/04-the-target-pki.md</fmw:used-in>

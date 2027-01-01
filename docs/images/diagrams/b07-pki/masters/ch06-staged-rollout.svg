@@ -4,7 +4,8 @@
 <desc id="figure-desc">Staged rollout lets some users try certificate sign-in while the rest stay on AD FS. Five steps. Prepare the trust store, CRLs and matches. Pilot with 10 to 20 users on mixed cards and devices. Grow, with at most 10 groups and 200 users when a group is new. Convert the whole domain to managed sign-in. Clean up by removing the rollout groups. Plan for people without a working card: give them a Temporary Access Pass or another method before you start.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch06-staged-rollout</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/06-device-and-user-certificates.md</fmw:used-in>

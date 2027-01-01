@@ -4,7 +4,8 @@
 <desc id="figure-desc">The teams in the certificate estate. Deciders: the sponsor and CIO, for the hierarchy, AD CS retirement and renewal owners; the CISO and ISSO, for issuance policy, trust anchors and evidence; and the authorizing official, for exceptions with no end date. Running the issuers: PKI administrators, for AD CS, Cloud PKI, templates and CRLs; the lifecycle platform owner, for inventory, discovery and TLS renewal; and the PIV office, for cards through the Federal PKI. Putting certificates to work: the identity team, for the Entra trust store and bindings; endpoint engineering, for Intune certificate profiles; and server and network teams, for server TLS, 802.1X and RADIUS. Application owners decide for their own TLS and code signing. Security operations watches audit events, findings and drift.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch05-certificate-estate-owners</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/05-who-owns-the-certificate-estate.md</fmw:used-in>

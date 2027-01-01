@@ -4,7 +4,8 @@
 <desc id="figure-desc">Where a certificate is installed decides whether it can move. On an Intune-managed device, such as a laptop, phone or tablet, it can migrate to Cloud PKI through an Intune profile. On a server or domain controller, which Intune does not manage, it needs a named issuer first and stays on AD CS until then. With a key history, where old mail and files still need the old keys, the issuer and keys stay and only delivery can move.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch02-where-it-ends</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/02-what-ad-cs-holds-up.md</fmw:used-in>

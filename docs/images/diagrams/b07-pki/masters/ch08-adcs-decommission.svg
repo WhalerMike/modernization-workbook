@@ -4,7 +4,8 @@
 <desc id="figure-desc">The gate to start: cutover is complete, 30 days have passed without incident, and what stays is documented. Nine steps. One, confirm nothing still depends on the CA. Two, stop issuing: remove templates, unlink autoenrollment and deny requests. Three, back up the database and key and archive them. Four, revoke and publish a last CRL, valid past the last revoked certificate. Five, uninstall NDES and web services before the CA. Six, remove trust from Entra, Intune, NTAuth and the lifecycle platform. Seven, keep the CRL and AIA addresses answering until the last expiry. Eight, clean up domain controllers once they hold new certificates. Nine, record it in the evidence repository. With bring your own CA, the root stays, and so does any CA that signed the cloud issuing CA; both keep publishing CRLs.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch08-adcs-decommission</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/08-lifecycle-monitoring-and-decommissioning.md</fmw:used-in>

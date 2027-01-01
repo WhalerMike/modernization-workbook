@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three assurance levels from NIST SP 800-63-4 measure different things. IAL asks who you are: how carefully the person was checked; PIV proofing meets IAL3. AAL asks if it is really you now: how strong the sign-in is; the PIV key cannot leave the card. FAL asks if the message can be trusted: how well the sign-in result is protected between two systems. A high score on one says nothing about the others.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch09-assurance-levels</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/09-federal-workforce-credentials.md</fmw:used-in>

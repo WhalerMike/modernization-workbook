@@ -4,7 +4,8 @@
 <desc id="figure-desc">For synced users, the certificate match starts in Active Directory. An AD administrator can edit altSecurityIdentities. Entra Connect copies the value for every synced user. Microsoft Entra ID stores it as certificateUserIds, which matches a certificate to a user. At sign-in, that certificate is now that user, so whoever holds the card gets in. AD administrators and the Connect servers are therefore part of cloud sign-in security.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch05-sync-risk</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/05-who-owns-the-certificate-estate.md</fmw:used-in>

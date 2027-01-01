@@ -4,7 +4,8 @@
 <desc id="figure-desc">Five steps for changing a CA safely. One, check use: who used this template in the last 90 days? Two, back up the database and private key before any change. Three, test on a test CA or a copy of the template. Four, make the change in production inside the change window. Five, confirm that a real request still works and the finding clears. Back out if a workload you did not expect is denied: restore the template from its export, or put it back on the issuance list.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch03-safe-change</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/03-hardening-what-stays.md</fmw:used-in>

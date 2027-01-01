@@ -4,7 +4,8 @@
 <desc id="figure-desc">Trust runs in both directions while two issuers run. On premises: AD CS with an offline root and issuing CAs, domain-joined servers such as RADIUS, VPN and web servers, and the NTAuth store of CAs allowed to issue logon certificates. In the Microsoft cloud: the Entra ID trust store with every CA in the user chain, Cloud PKI with a cloud root or bring your own CA, and Intune-managed devices with trust profiles for both chains. AD CS is uploaded to the Entra trust store with its CRL URLs, and reaches devices through a trust profile. Cloud PKI reaches domain-joined servers by Group Policy, reaches devices through a trust profile, and is added to NTAuth only if it issues logon certificates. LDAP-only CRL addresses fail in the cloud, because Entra ID and Entra-joined devices cannot read them, so publish over HTTP.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch07-trust-directions</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/07-coexistence-and-migration.md</fmw:used-in>

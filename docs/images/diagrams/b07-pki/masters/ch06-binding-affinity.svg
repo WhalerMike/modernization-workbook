@@ -4,7 +4,8 @@
 <desc id="figure-desc">Low affinity matches on a name that could be issued twice: principal name, email address, subject, or issuer and subject. Two certificates can match, so any certificate with the same name signs in. High affinity matches on something that belongs to one certificate: issuer and serial number, subject key identifier, or the SHA-1 of the public key. Only one certificate matches, and it is recommended for production. Sign-in is only as secure as the weakest match you allow.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch06-binding-affinity</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/06-device-and-user-certificates.md</fmw:used-in>
