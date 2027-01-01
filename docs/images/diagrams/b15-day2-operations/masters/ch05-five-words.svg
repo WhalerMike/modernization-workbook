@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="608" viewBox="0 0 1536 608" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Five Words Cover Everything</title>
+<desc id="figure-desc">Five Words Cover Everything: Every change to a person&#x27;s account is one of these. Add: They join. Move: New job, new access. Take away the old. Change: One more thing, or one less. Delete: They leave. Reset: They lost a way in. Attackers like &quot;reset&quot; best: &quot;Delete&quot; is the one that fails audits.</desc>
+<metadata id="figure-record">
+  <fmw:id>b15-day2-operations/ch05-five-words</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b15-day2-operations/05-the-service-catalogs.md</fmw:used-in>
+  <fmw:source>docs/books/b15-day2-operations/05-the-service-catalogs.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="608" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Five Words Cover Everything</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Every change to a person&#x27;s account is one of these.</text>
+</g>
+<g id="add-134" data-name="add-134">
+<rect x="35" y="136" width="275.6" height="293" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="273.6" height="291.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="273.6" height="290" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(128.8 158) scale(1.83)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-green)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-green)"/></g>
+<text x="172.8" y="286" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="35.7" font-weight="700" fill="#076540" text-anchor="middle">Add</text>
+<text x="172.8" y="333.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44" text-anchor="middle">They join</text>
+</g>
+<g id="move-134" data-name="move-134">
+<rect x="332.6" y="136" width="275.6" height="293" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="333.6" y="135.5" width="273.6" height="291.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="333.6" y="134" width="273.6" height="290" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-folder-arrow-right-48-filled-1" data-fmw-icon="fluent/folder_arrow_right_48_filled.svg" data-fmw-icon-sha256="ffe7639b2ef62ab45b674a9a7544eec3d478be71c85b38ae25db280742ddee09" transform="translate(418.34 149.94) scale(2.16920)" fill="url(#ci-blue)"><path d="M4 12.25C4 8.8 6.8 6 10.25 6h6.46c1 0 1.95.4 2.66 1.1l3.38 3.38-5.15 5.15q-.37.37-.89.37H4zm0 6.25v16.25C4 38.2 6.8 41 10.25 41h13.8A13 13 0 0 1 44 24.62v-7.37C43.99 13.8 41.2 11 37.74 11H25.77l-6.4 6.4c-.7.7-1.66 1.1-2.66 1.1zM35 23a11 11 0 1 1 0 22 11 11 0 0 1 0-22m-8 11a1 1 0 0 0 1 1h11.59l-3.3 3.3a1 1 0 0 0 1.42 1.4l5-5a1 1 0 0 0 0-1.4l-5-5a1 1 0 0 0-1.42 1.4l3.3 3.3H28a1 1 0 0 0-1 1"/></g>
+<text x="470.4" y="286" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="35.7" font-weight="700" fill="#0b3fb8" text-anchor="middle">Move</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" text-anchor="middle"><tspan x="470.4" y="333.1" font-weight="400" fill="#1f2a44">New job, new</tspan><tspan x="470.4" y="364.22" font-weight="400" fill="#1f2a44">access. Take away</tspan><tspan x="470.4" y="395.33" font-weight="400" fill="#1f2a44">the old.</tspan></text>
+</g>
+<g id="change-134" data-name="change-134">
+<rect x="630.2" y="136" width="275.6" height="293" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="631.2" y="135.5" width="273.6" height="291.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="631.2" y="134" width="273.6" height="290" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-tag-48-filled-1" data-fmw-icon="fluent/tag_48_filled.svg" data-fmw-icon-sha256="43fbfd7a3cca70318fb56c875cd62edc6012914d68bf9216661f27b8d12473f5" transform="translate(715.94 149.94) scale(2.16920)" fill="url(#ci-slate)"><path d="M23.49 7.24c.8-.8 1.88-1.24 3-1.24h11.26C40.1 6 42 7.9 42 10.25v11.26c0 1.12-.45 2.2-1.24 3L24.52 40.75a4.25 4.25 0 0 1-6.01 0L7.25 29.5a4.25 4.25 0 0 1 0-6.02zM33.5 17a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"/></g>
+<text x="768" y="286" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="35.7" font-weight="700" fill="#33475f" text-anchor="middle">Change</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" text-anchor="middle"><tspan x="768" y="333.1" font-weight="400" fill="#1f2a44">One more thing, or</tspan><tspan x="768" y="364.22" font-weight="400" fill="#1f2a44">one less</tspan></text>
+</g>
+<g id="delete-134" data-name="delete-134">
+<rect x="927.8" y="136" width="275.6" height="293" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="928.8" y="135.5" width="273.6" height="291.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="928.8" y="134" width="273.6" height="290" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(1013.54 149.94) scale(2.16920)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="1065.6" y="286" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="35.7" font-weight="700" fill="#b01616" text-anchor="middle">Delete</text>
+<text x="1065.6" y="333.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44" text-anchor="middle">They leave</text>
+</g>
+<g id="reset-134" data-name="reset-134">
+<rect x="1225.4" y="136" width="275.6" height="293" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1226.4" y="135.5" width="273.6" height="291.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1226.4" y="134" width="273.6" height="290" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(1311.14 149.94) scale(3.25380)" fill="url(#ci-orange)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="1363.2" y="286" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="35.7" font-weight="700" fill="#a04a00" text-anchor="middle">Reset</text>
+<text x="1363.2" y="333.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44" text-anchor="middle">They lost a way in</text>
+</g>
+<g id="attackers-like-reset-best-36-460" data-name="attackers-like-reset-best-36-460">
+<rect x="35" y="462" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="461.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="460" width="1464" height="126" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(48.86 474.86) scale(1.92270)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="152" y="530.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Attackers like &quot;reset&quot; best</text>
+<text x="152" y="567.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">&quot;Delete&quot; is the one that fails audits</text>
+</g>
+</svg>

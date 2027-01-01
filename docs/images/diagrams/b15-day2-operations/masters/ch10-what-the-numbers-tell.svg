@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="842" viewBox="0 0 1536 842" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">What the Numbers Tell You</title>
+<desc id="figure-desc">What the Numbers Tell You: Look at these every week. A role was used with no ticket: Ask why, today. Work that came in by email: The front door is not working. More late tickets: Too few people, or stuck work. More tickets sent up: The steps are missing something. More failed ID checks: An attack, or a check that is too hard. Do not ask people to count their own work: Let the ticket tool make the numbers.</desc>
+<metadata id="figure-record">
+  <fmw:id>b15-day2-operations/ch10-what-the-numbers-tell</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b15-day2-operations/10-who-runs-day-two.md</fmw:used-in>
+  <fmw:source>docs/books/b15-day2-operations/10-who-runs-day-two.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="842" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">What the Numbers Tell You</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Look at these every week.</text>
+</g>
+<g id="a-role-was-used-with-no-ticket-134" data-name="a-role-was-used-with-no-ticket-134">
+<rect x="35" y="136" width="1466" height="99" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="1464" height="97.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="1464" height="96" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(53.38 143.38) scale(2.41373)" fill="url(#ci-red)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="148" y="191" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#b01616">A role was used with no ticket</text>
+<text x="640" y="191" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Ask why, today</text>
+</g>
+<g id="work-that-came-in-by-email-244" data-name="work-that-came-in-by-email-244">
+<rect x="35" y="246" width="1466" height="99" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="245.5" width="1464" height="97.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="244" width="1464" height="96" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-mail-48-filled-1" data-fmw-icon="fluent/mail_48_filled.svg" data-fmw-icon-sha256="2f903b425345300e8b2a7f2b2aad8ab093e3f059699892e31e5498d2bece44b8" transform="translate(53.38 253.38) scale(1.60915)" fill="url(#ci-red)"><path d="M4.02 13.75A6.25 6.25 0 0 1 10.25 8h27.5a6.25 6.25 0 0 1 6.24 5.83L24 24.35zM4 16.57v17.18C4 37.2 6.8 40 10.25 40h27.5C41.2 40 44 37.2 44 33.75v-17.1L24.58 26.87c-.36.2-.8.2-1.17 0z"/></g>
+<text x="148" y="301" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#b01616">Work that came in by email</text>
+<text x="640" y="301" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">The front door is not working</text>
+</g>
+<g id="more-late-tickets-354" data-name="more-late-tickets-354">
+<rect x="35" y="356" width="1466" height="99" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="355.5" width="1464" height="97.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="354" width="1464" height="96" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(53.38 363.38) scale(1.60915)" fill="url(#ci-orange)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="148" y="411" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#a04a00">More late tickets</text>
+<text x="640" y="411" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Too few people, or stuck work</text>
+</g>
+<g id="more-tickets-sent-up-464" data-name="more-tickets-sent-up-464">
+<rect x="35" y="466" width="1466" height="99" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="465.5" width="1464" height="97.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="464" width="1464" height="96" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-up-48-filled-1" data-fmw-icon="fluent/arrow_up_48_filled.svg" data-fmw-icon-sha256="3fc5a91d61c9848b1f0aa62796ae29846e719692378afa41ce41f7a84cf47089" transform="translate(53.38 473.38) scale(1.60915)" fill="url(#ci-orange)"><path d="M24 44.25a1.5 1.5 0 0 1-1.5-1.5V10.91l-12.18 12.4a1.5 1.5 0 1 1-2.14-2.11l14.75-15 .02-.02a1.5 1.5 0 0 1 2.14.04L39.82 21.2a1.5 1.5 0 1 1-2.14 2.1L25.5 10.91v31.84c0 .83-.67 1.5-1.5 1.5"/></g>
+<text x="148" y="521" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#a04a00">More tickets sent up</text>
+<text x="640" y="521" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">The steps are missing something</text>
+</g>
+<g id="more-failed-id-checks-574" data-name="more-failed-id-checks-574">
+<rect x="35" y="576" width="1466" height="99" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="575.5" width="1464" height="97.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="574" width="1464" height="96" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-person-warning-48-filled-1" data-fmw-icon="fluent/person_warning_48_filled.svg" data-fmw-icon-sha256="98d7bb7b2d83c50b47ad0e3e7f9a38f0803c5549a46588569864cce9153b62c9" transform="translate(53.38 583.38) scale(1.60915)" fill="url(#ci-blue)"><path d="M24 4a10 10 0 1 0 0 20 10 10 0 0 0 0-20M12.25 28A4.25 4.25 0 0 0 8 32.25V33c0 3.76 1.94 6.57 4.92 8.38 2.47 1.5 5.64 2.33 9.1 2.56-.08-.8.06-1.66.46-2.46L29.22 28zm31.24 18h-17a2.5 2.5 0 0 1-2.23-3.62l8.5-17a2.5 2.5 0 0 1 4.47 0l8.5 17A2.5 2.5 0 0 1 43.49 46M36 31a1 1 0 1 0-2 0v6a1 1 0 1 0 2 0zm-1 11.25a1.25 1.25 0 1 0 0-2.5 1.25 1.25 0 0 0 0 2.5"/></g>
+<text x="148" y="631" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8">More failed ID checks</text>
+<text x="640" y="631" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">An attack, or a check that is too hard</text>
+</g>
+<g id="do-not-ask-people-to-count-their-own-work-36-694" data-name="do-not-ask-people-to-count-their-own-work-36-694">
+<rect x="35" y="696" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="695.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="694" width="1464" height="126" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-bars-1" data-fmw-original="fmw:color:bars" transform="translate(56 716) scale(1.62)"><rect x="3" y="29" width="11.5" height="15" rx="2" fill="url(#ci-green)"/><rect x="18.2" y="18" width="11.5" height="26" rx="2" fill="url(#ci-green)"/><rect x="33.4" y="5" width="11.5" height="39" rx="2" fill="url(#ci-green)"/></g>
+<text x="152" y="764.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">Do not ask people to count their own work</text>
+<text x="152" y="801.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Let the ticket tool make the numbers</text>
+</g>
+</svg>

@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="790" viewBox="0 0 1536 790" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Control Automation: Microsoft 365 and Azure</title>
+<desc id="figure-desc">Chapter overview. Control Automation: Microsoft 365 and Azure: Let Microsoft&#x27;s own tools do the testing. You do the owning. Part 1, Microsoft 365: What does the testing. ScubaGear (CISA&#x27;s own rules); Microsoft Graph (Sign-in settings); Purview (Data and audit logs). Part 2, Azure: What does the testing. Azure Policy (Looks once a day); Defender for Cloud (Finds weak spots). Part 3, Your part: For every finding. One owner; One due date; Close it on a new test. Remember: The ticket tool only looks; A green check is not the whole control; A score is not proof. The tool finds it. A person owns it. The next test closes it.</desc>
+<metadata id="figure-record">
+  <fmw:id>b15-day2-operations/ch08-opening</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b15-day2-operations/08-control-automation-m365-and-azure.md</fmw:used-in>
+  <fmw:source>docs/books/b15-day2-operations/08-control-automation-m365-and-azure.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="790" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Control Automation: Microsoft 365 and Azure</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Let Microsoft&#x27;s own tools do the testing. You do the owning.</text>
+</g>
+<g id="microsoft-365" data-name="microsoft-365">
+<rect x="29" y="130" width="462" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="30" y="129.5" width="460" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="30" y="128" width="460" height="370" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M30 220V138a10 10 0 0 1 10-10H480a10 10 0 0 1 10 10V220Z" fill="url(#hB)"/>
+<text x="50" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="72" cy="174" r="24" fill="#fff"/>
+<text x="72" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#1158dc" text-anchor="middle">1</text>
+<text x="110" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">Microsoft 365</text>
+<text x="110" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">What does the testing</text>
+</g>
+<g id="scubagear-0-238" data-name="scubagear-0-238">
+<rect x="50" y="238" width="420" height="74" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="1.7"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(64 251) scale(1)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-blue)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="124" y="270" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#0b3fb8">ScubaGear</text>
+<text x="124" y="294" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">CISA&#x27;s own rules</text>
+</g>
+<g id="microsoft-graph-0-322" data-name="microsoft-graph-0-322">
+<rect x="50" y="322" width="420" height="74" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="1.7"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(64 335) scale(1)"><circle cx="10.5" cy="16" r="5.6" fill="#2c86f5"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#2c86f5"/><circle cx="37.5" cy="16" r="5.6" fill="#4a14c6"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4a14c6"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="124" y="354" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#0b3fb8">Microsoft Graph</text>
+<text x="124" y="378" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">Sign-in settings</text>
+</g>
+<g id="purview-0-406" data-name="purview-0-406">
+<rect x="50" y="406" width="420" height="74" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="1.7"/>
+<g id="icon-fluent-tag-48-filled-1" data-fmw-icon="fluent/tag_48_filled.svg" data-fmw-icon-sha256="43fbfd7a3cca70318fb56c875cd62edc6012914d68bf9216661f27b8d12473f5" transform="translate(59.60 414.60) scale(1.18320)" fill="url(#ci-blue)"><path d="M23.49 7.24c.8-.8 1.88-1.24 3-1.24h11.26C40.1 6 42 7.9 42 10.25v11.26c0 1.12-.45 2.2-1.24 3L24.52 40.75a4.25 4.25 0 0 1-6.01 0L7.25 29.5a4.25 4.25 0 0 1 0-6.02zM33.5 17a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"/></g>
+<text x="124" y="438" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#0b3fb8">Purview</text>
+<text x="124" y="462" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">Data and audit logs</text>
+</g>
+<g id="flow-0" data-name="flow-0">
+<path d="M492 313L508 313" stroke="#1158dc" stroke-width="13" fill="none" stroke-linejoin="round"/>
+<path d="M504.0 293.0L534.0 313.0L504.0 333.0Z" fill="#1158dc"/>
+</g>
+<g id="azure" data-name="azure">
+<rect x="537" y="130" width="462" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="538" y="129.5" width="460" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="538" y="128" width="460" height="370" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M538 220V138a10 10 0 0 1 10-10H988a10 10 0 0 1 10 10V220Z" fill="url(#hB)"/>
+<text x="558" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="580" cy="174" r="24" fill="#fff"/>
+<text x="580" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#1158dc" text-anchor="middle">2</text>
+<text x="618" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">Azure</text>
+<text x="618" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">What does the testing</text>
+</g>
+<g id="azure-policy-1-238" data-name="azure-policy-1-238">
+<rect x="558" y="238" width="420" height="116" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="1.7"/>
+<g id="icon-fluent-ruler-48-filled-1" data-fmw-icon="fluent/ruler_48_filled.svg" data-fmw-icon-sha256="69e0b43c2f7b49edff8446df8a2ff2be00831ecd1866e239bf007a9547f26896" transform="translate(567.60 267.60) scale(1.18320)" fill="url(#ci-blue)"><path d="M14.02 7.82A4.25 4.25 0 0 1 18.25 4h11.5C32.1 4 34 5.9 34 8.25v31.5C34 42.1 32.1 44 29.75 44h-11.5A4.25 4.25 0 0 1 14 39.75V8.25q0-.23.02-.43m2.48 2.43v2.5h4.25a1.25 1.25 0 1 0 0-2.5zm0 6.25V19h8.25a1.25 1.25 0 1 0 0-2.5zm0 6.25v2.5h4.25a1.25 1.25 0 1 0 0-2.5zm0 6.25v2.5h8.25a1.25 1.25 0 1 0 0-2.5zm0 6.25v2.5h4.25a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="632" y="291" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#0b3fb8">Azure Policy</text>
+<text x="632" y="315" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">Looks once a day</text>
+</g>
+<g id="defender-for-cloud-1-364" data-name="defender-for-cloud-1-364">
+<rect x="558" y="364" width="420" height="116" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="1.7"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(572 398) scale(1)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-blue)"/></g>
+<text x="632" y="417" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#0b3fb8">Defender for Cloud</text>
+<text x="632" y="441" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">Finds weak spots</text>
+</g>
+<g id="flow-1" data-name="flow-1">
+<path d="M1000 313L1016 313" stroke="#1158dc" stroke-width="13" fill="none" stroke-linejoin="round"/>
+<path d="M1012.0 293.0L1042.0 313.0L1012.0 333.0Z" fill="#1158dc"/>
+</g>
+<g id="your-part" data-name="your-part">
+<rect x="1045" y="130" width="462" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1046" y="129.5" width="460" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1046" y="128" width="460" height="370" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1046 220V138a10 10 0 0 1 10-10H1496a10 10 0 0 1 10 10V220Z" fill="url(#hG)"/>
+<text x="1066" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="1088" cy="174" r="24" fill="#fff"/>
+<text x="1088" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#0a7a4b" text-anchor="middle">3</text>
+<text x="1126" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">Your part</text>
+<text x="1126" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">For every finding</text>
+</g>
+<g id="one-owner-2-238" data-name="one-owner-2-238">
+<rect x="1066" y="238" width="420" height="74" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.7"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(1080 251) scale(1)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-green)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-green)"/></g>
+<text x="1140" y="282.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#076540">One owner</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="one-due-date-2-322" data-name="one-due-date-2-322">
+<rect x="1066" y="322" width="420" height="74" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.7"/>
+<g id="icon-fluent-calendar-ltr-48-filled-1" data-fmw-icon="fluent/calendar_ltr_48_filled.svg" data-fmw-icon-sha256="bd50b4aacec7025e03addee40cfbae64062cc109a9719b76b61f80c25eaf55e0" transform="translate(1075.60 330.60) scale(1.18320)" fill="url(#ci-green)"><path d="M6 12.25C6 8.8 8.8 6 12.25 6h23.5C39.2 6 42 8.8 42 12.25V14H6zm0 4.25v19.25C6 39.2 8.8 42 12.25 42h23.5C39.2 42 42 39.2 42 35.75V16.5zm12 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m6 2.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M15.5 34a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0"/></g>
+<text x="1140" y="366.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#076540">One due date</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="close-it-on-a-new-test-2-406" data-name="close-it-on-a-new-test-2-406">
+<rect x="1066" y="406" width="420" height="74" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.7"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(1080 419) scale(1)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#08734b" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#08734b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1140" y="450.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#076540">Close it on a new test</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="remember-518" data-name="remember-518">
+<rect x="30" y="518" width="1476" height="148" rx="13" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="54" y="556" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Remember</text>
+</g>
+<g id="the-ticket-tool-only-looks-b0-518" data-name="the-ticket-tool-only-looks-b0-518">
+<rect x="54" y="572" width="466.67" height="74" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.7"/>
+<g id="icon-fluent-eye-48-filled-1" data-fmw-icon="fluent/eye_48_filled.svg" data-fmw-icon-sha256="d619fac91ab219c880d649d5ee251267cceb6662c4bf1f01f6b40814be35e174" transform="translate(63.97 582.97) scale(1.08460)" fill="url(#ci-red)"><path d="M41.56 26.13a1.25 1.25 0 0 0 2.38-.76C43.85 25.1 38.84 10 24 10S4.15 25.1 4.06 25.37c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></g>
+<text x="122" y="616" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#b01616">The ticket tool only looks</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48"></text>
+</g>
+<g id="a-green-check-is-not-the-whole-control-b1-518" data-name="a-green-check-is-not-the-whole-control-b1-518">
+<rect x="534.67" y="572" width="466.67" height="74" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.7"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(544.64 582.97) scale(1.08460)" fill="url(#ci-red)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="602.67" y="603" font-weight="700" fill="#b01616">A green check is not the whole</tspan><tspan x="602.67" y="629" font-weight="700" fill="#b01616">control</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48"></text>
+</g>
+<g id="a-score-is-not-proof-b2-518" data-name="a-score-is-not-proof-b2-518">
+<rect x="1015.33" y="572" width="466.67" height="74" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.7"/>
+<g id="icon-bars-1" data-fmw-original="fmw:color:bars" transform="translate(1029.33 587) scale(0.92)"><rect x="3" y="29" width="11.5" height="15" rx="2" fill="url(#ci-red)"/><rect x="18.2" y="18" width="11.5" height="26" rx="2" fill="url(#ci-red)"/><rect x="33.4" y="5" width="11.5" height="39" rx="2" fill="url(#ci-red)"/></g>
+<text x="1083.33" y="616" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#b01616">A score is not proof</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48"></text>
+</g>
+<g id="closing-line" data-name="closing-line">
+<rect x="30" y="686" width="1476" height="84" rx="12" fill="#0b2a5b"/>
+<text x="768" y="738" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff" text-anchor="middle">The tool finds it. A person owns it. The next test closes it.</text>
+</g>
+</svg>

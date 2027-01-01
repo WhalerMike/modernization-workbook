@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="666" viewBox="0 0 1536 666" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Which Engine Renews Which Certificate? The help desk does not renew any of them by hand.</title>
+<desc id="figure-desc">Which Engine Renews Which Certificate? The help desk does not renew any of them by hand. A laptop or phone: Intune. Renews it by itself. A PIV card: The PIV card system. Send them to the card office. A server: CyberArk Certificate Manager. Renews and installs it. Sign-in to an outside app: The owner of that app. Not in the platform. The laptop and phone row is for device certificates, including a device held back by 802.1X. The outside app row is the SAML signing certificate, renewed by the app&#x27;s owner or in Key Vault.</desc>
+<metadata id="figure-record">
+  <fmw:id>b15-day2-operations/certs-clm</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b15-day2-operations/appendix-a-help-desk-task-reference.md</fmw:used-in>
+  <fmw:source>docs/books/b15-day2-operations/appendix-a-help-desk-task-reference.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b15-day2-operations/svg/certs-clm.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="cl-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f08a35"/><stop offset="1" stop-color="#ea6f0c"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="666" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Which Engine Renews Which Certificate?</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The help desk does not renew any of them by hand.</text>
+</g>
+<g id="a-laptop-or-phone" data-name="a-laptop-or-phone">
+<rect x="35" y="136" width="1466" height="115" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="1464" height="113.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="1464" height="112" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(64 156) scale(1.42)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-green)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#08734b"/></g>
+<text x="160" y="199" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#076540">A laptop or phone</text>
+<text x="640" y="199" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#1f2a44">Intune</text>
+<text x="1476" y="199" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="end">Renews it by itself</text>
+</g>
+<g id="fa-laptop-or-phone" data-name="fa-laptop-or-phone">
+<path d="M560 190L608.4 190" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M606.0 178L624 190L606.0 202Z" fill="#0a7a4b"/>
+</g>
+<g id="a-piv-card" data-name="a-piv-card">
+<rect x="35" y="264" width="1466" height="115" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="263.5" width="1464" height="113.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="262" width="1464" height="112" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(64 284) scale(1.42)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-slate)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-slate)"/></g>
+<text x="160" y="327" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">A PIV card</text>
+<text x="640" y="327" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#1f2a44">The PIV card system</text>
+<text x="1476" y="327" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="end">Send them to the card office</text>
+</g>
+<g id="fa-piv-card" data-name="fa-piv-card">
+<path d="M560 318L608.4 318" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M606.0 306L624 318L606.0 330Z" fill="#5b6f8c"/>
+</g>
+<g id="a-server" data-name="a-server">
+<rect x="35" y="392" width="1466" height="115" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="391.5" width="1464" height="113.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="390" width="1464" height="112" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(57.77 405.77) scale(3.35240)" fill="url(#ci-blue)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="160" y="455" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8">A server</text>
+<text x="640" y="455" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#1f2a44">CyberArk Certificate Manager</text>
+<text x="1476" y="455" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="end">Renews and installs it</text>
+</g>
+<g id="fa-server" data-name="fa-server">
+<path d="M560 446L608.4 446" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M606.0 434L624 446L606.0 458Z" fill="#1158dc"/>
+</g>
+<g id="sign-in-to-an-outside-app" data-name="sign-in-to-an-outside-app">
+<rect x="35" y="520" width="1466" height="115" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="519.5" width="1464" height="113.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="518" width="1464" height="112" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-apps-1" data-fmw-original="fmw:color:apps" transform="translate(64 540) scale(1.42)"><rect x="4" y="4" width="18.5" height="18.5" rx="3" fill="url(#ci-orange)"/><rect x="25.5" y="4" width="18.5" height="18.5" rx="3" fill="url(#cl-orange)"/><rect x="4" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#cl-orange)"/><rect x="25.5" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#ci-orange)"/></g>
+<text x="160" y="583" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#a04a00">Sign-in to an outside app</text>
+<text x="640" y="583" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#1f2a44">The owner of that app</text>
+<text x="1476" y="583" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="end">Not in the platform</text>
+</g>
+<g id="fsign-in-to-an-outside-app" data-name="fsign-in-to-an-outside-app">
+<path d="M560 574L608.4 574" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M606.0 562L624 574L606.0 586Z" fill="#d96a10"/>
+</g>
+</svg>

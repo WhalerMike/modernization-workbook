@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="924" viewBox="0 0 1536 924" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">The Six Hardest Calls</title>
+<desc id="figure-desc">The Six Hardest Calls: Each one could hand the keys to a stranger. &quot;I lost my passkey&quot;: Sign them out, remove it, give a short pass. &quot;My PIN does not work&quot;: Check who it is, then reset Windows Hello. &quot;I have a new laptop&quot;: Add the new one, and retire the old one. &quot;My disk is locked&quot;: Only for the laptop&#x27;s registered user. &quot;It says I am blocked&quot;: Find out why. Do not turn off the rule. An emergency account was used: Not ours. Call security right now. Every call starts the same way: who is this? And every call ends the same way: save the record, and tell the person.</desc>
+<metadata id="figure-record">
+  <fmw:id>b15-day2-operations/apB-six-calls</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b15-day2-operations/appendix-b-recovery-and-escalation-runbooks.md</fmw:used-in>
+  <fmw:source>docs/books/b15-day2-operations/appendix-b-recovery-and-escalation-runbooks.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="924" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">The Six Hardest Calls</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Each one could hand the keys to a stranger.</text>
+</g>
+<g id="i-lost-my-passkey-134" data-name="i-lost-my-passkey-134">
+<rect x="35" y="136" width="1466" height="95" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="1464" height="93.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="1464" height="92" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(54.99 142.99) scale(2.31316)" fill="url(#ci-red)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="148" y="189" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#b01616">&quot;I lost my passkey&quot;</text>
+<text x="620" y="189" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Sign them out, remove it, give a short pass</text>
+</g>
+<g id="my-pin-does-not-work-240" data-name="my-pin-does-not-work-240">
+<rect x="35" y="242" width="1466" height="95" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="241.5" width="1464" height="93.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="240" width="1464" height="92" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(60.72 254.72) scale(1.3)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-blue)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#0d55d8"/></g>
+<text x="148" y="295" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8">&quot;My PIN does not work&quot;</text>
+<text x="620" y="295" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Check who it is, then reset Windows Hello</text>
+</g>
+<g id="i-have-a-new-laptop-346" data-name="i-have-a-new-laptop-346">
+<rect x="35" y="348" width="1466" height="95" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="347.5" width="1464" height="93.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="346" width="1464" height="92" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-laptop-2" data-fmw-original="fmw:color:laptop" transform="translate(60.72 360.72) scale(1.3)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-blue)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#0d55d8"/></g>
+<text x="148" y="401" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8">&quot;I have a new laptop&quot;</text>
+<text x="620" y="401" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Add the new one, and retire the old one</text>
+</g>
+<g id="my-disk-is-locked-452" data-name="my-disk-is-locked-452">
+<rect x="35" y="454" width="1466" height="95" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="453.5" width="1464" height="93.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="452" width="1464" height="92" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-lock-closed-48-filled-1" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(54.99 460.99) scale(1.54210)" fill="url(#ci-orange)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text x="148" y="507" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#a04a00">&quot;My disk is locked&quot;</text>
+<text x="620" y="507" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Only for the laptop&#x27;s registered user</text>
+</g>
+<g id="it-says-i-am-blocked-558" data-name="it-says-i-am-blocked-558">
+<rect x="35" y="560" width="1466" height="95" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="559.5" width="1464" height="93.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="558" width="1464" height="92" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(54.99 566.99) scale(1.54210)" fill="url(#ci-orange)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="148" y="613" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#a04a00">&quot;It says I am blocked&quot;</text>
+<text x="620" y="613" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Find out why. Do not turn off the rule.</text>
+</g>
+<g id="an-emergency-account-was-used-664" data-name="an-emergency-account-was-used-664">
+<rect x="35" y="666" width="1466" height="95" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="665.5" width="1464" height="93.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="664" width="1464" height="92" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(54.99 672.99) scale(1.54210)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="148" y="719" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#b01616">An emergency account was used</text>
+<text x="620" y="719" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Not ours. Call security right now.</text>
+</g>
+<g id="every-call-starts-the-same-way-who-is-this-36-776" data-name="every-call-starts-the-same-way-who-is-this-36-776">
+<rect x="35" y="778" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="777.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="776" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(56 798) scale(1.62)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-purple)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-purple)"/></g>
+<text x="152" y="846.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Every call starts the same way: who is this?</text>
+<text x="152" y="883.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">And every call ends the same way: save the record, and tell the person</text>
+</g>
+</svg>
