@@ -4,7 +4,8 @@
 <desc id="figure-desc">Two maps. In the first, a Portland office asks a DNS server in the East where Microsoft 365 is, is given an eastern front door, and its traffic crosses the country on its own local circuit, at least 45 ms round trip. In the second, the agency DNS server is near the office, so the answer is a nearby front door. Probes stay green in both cases, so the check has to be made from the office.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch12-dns-trap</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/12-microsoft-365-traffic.md</fmw:used-in>

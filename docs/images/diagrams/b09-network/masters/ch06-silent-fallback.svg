@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="672" viewBox="0 0 1536 672" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Silent fallback to an older sign-in</title>
+<desc id="figure-desc">When Kerberos cannot reach a domain controller, Windows falls back to NTLM. One, the PC asks for a ticket, and Kerberos needs a domain controller. Two, there is no answer because the path is missing or down. Three, Windows tries NTLM without telling anyone. Four, the server now needs to ask the domain controller itself. The need has moved, not gone, and NTLM is weaker. Give the branch a path to a domain controller.</desc>
+<metadata id="figure-record">
+  <fmw:id>b09-network/ch06-silent-fallback</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b09-network/06-legacy-protocols-on-re-routed-paths.md</fmw:used-in>
+  <fmw:source>docs/books/b09-network/06-legacy-protocols-on-re-routed-paths.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="672" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Silent Fallback to an Older Sign-In</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">When Kerberos cannot reach a domain controller, Windows tries NTLM.</text>
+</g>
+<g id="ask-for-a-ticket-134" data-name="ask-for-a-ticket-134">
+<rect x="35" y="136" width="341" height="353" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="339" height="351.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="339" height="350" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="74" cy="174" r="25" fill="#5b6f8c"/>
+<text x="74" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(151.07 177.57) scale(3.40170)" fill="url(#ci-slate)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="205.5" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f" text-anchor="middle">Ask for a ticket</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="205.5" y="369.05" font-weight="400" fill="#1f2a44">Kerberos needs a domain</tspan><tspan x="205.5" y="397.85" font-weight="400" fill="#1f2a44">controller</tspan></text>
+</g>
+<g id="no-answer-134" data-name="no-answer-134">
+<rect x="410" y="136" width="341" height="353" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="411" y="135.5" width="339" height="351.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="411" y="134" width="339" height="350" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<circle cx="449" cy="174" r="25" fill="#c81e1e"/>
+<text x="449" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(526.07 177.57) scale(2.26780)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="580.5" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616" text-anchor="middle">No answer</text>
+<text x="580.5" y="369.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44" text-anchor="middle">The path is missing or down</text>
+</g>
+<g id="try-ntlm-134" data-name="try-ntlm-134">
+<rect x="785" y="136" width="341" height="353" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="786" y="135.5" width="339" height="351.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="786" y="134" width="339" height="350" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<circle cx="824" cy="174" r="25" fill="#d96a10"/>
+<text x="824" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<g id="icon-fluent-arrow-undo-48-filled-1" data-fmw-icon="fluent/arrow_undo_48_filled.svg" data-fmw-icon-sha256="a668e1b5d9413b2af7a3f4dc8d26c1aeec8d9b6db7a86c9f04f648d144868767" transform="translate(901.07 177.57) scale(2.26780)" fill="url(#ci-orange)"><path d="M7 5.5a1.5 1.5 0 1 1 3 0v11.48l7.9-8.06c5.57-6.3 14.95-6.16 19.93-.67 5 5.52 3.38 13.31.03 17.23h-.01l-2.26 2.55-2.54 2.54-4.24 4.16-8.25 8.33-.5.5a1.5 1.5 0 1 1-2.12-2.12l.5-.5 8.25-8.34 4.25-4.17 2.47-2.46 2.18-2.46c2.63-3.09 3.74-9.14.02-13.24-3.74-4.12-11.05-4.37-15.49.67l-.02.03L12.22 19H23.5a1.5 1.5 0 1 1 0 3h-15A1.5 1.5 0 0 1 7 20.5z"/></g>
+<text x="955.5" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00" text-anchor="middle">Try NTLM</text>
+<text x="955.5" y="369.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44" text-anchor="middle">Without telling anyone</text>
+</g>
+<g id="the-server-asks-134" data-name="the-server-asks-134">
+<rect x="1160" y="136" width="341" height="353" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1161" y="135.5" width="339" height="351.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1161" y="134" width="339" height="350" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<circle cx="1199" cy="174" r="25" fill="#d96a10"/>
+<text x="1199" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(1276.07 177.57) scale(4.53560)" fill="url(#ci-orange)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="1330.5" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00" text-anchor="middle">The server asks</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="1330.5" y="369.05" font-weight="400" fill="#1f2a44">It now needs the domain</tspan><tspan x="1330.5" y="397.85" font-weight="400" fill="#1f2a44">controller itself</tspan></text>
+</g>
+<g id="the-need-has-moved-not-gone-36-516" data-name="the-need-has-moved-not-gone-36-516">
+<rect x="35" y="518" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="517.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="516" width="1464" height="126" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(48.86 530.86) scale(1.92270)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="152" y="586.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">The need has moved, not gone</text>
+<text x="152" y="623.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">And NTLM is weaker. Give the branch a path to a domain controller.</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M378 309L393.7 309" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M391.5 298.0L408.0 309.0L391.5 320.0Z" fill="#5b6f8c"/>
+<path d="M753 309L768.7 309" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M766.5 298.0L783.0 309.0L766.5 320.0Z" fill="#5b6f8c"/>
+<path d="M1128 309L1143.7 309" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1141.5 298.0L1158.0 309.0L1141.5 320.0Z" fill="#5b6f8c"/>
+</g>
+</svg>

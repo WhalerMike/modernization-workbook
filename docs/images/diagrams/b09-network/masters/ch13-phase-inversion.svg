@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="776" viewBox="0 0 1536 776" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">How the cloud gets the blame</title>
+<desc id="figure-desc">How the cloud gets the blame when nobody measured the road to it. One, you move to the cloud before the branches are governed or measured. Two, it is slow and costs more than the plan said. Three, you look at the numbers, and there are only cloud numbers, so the cloud is blamed. Four, you buy more cloud: more servers, more caches and more copies. The bill goes up again and the loop repeats, until people want to leave the cloud. To stop it, measure some branches first, before the next move, so the road shows up in the numbers too. This chain is the workbook&#x27;s own inference.</desc>
+<metadata id="figure-record">
+  <fmw:id>b09-network/ch13-phase-inversion</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b09-network/13-sequencing-cost-and-evidence.md</fmw:used-in>
+  <fmw:source>docs/books/b09-network/13-sequencing-cost-and-evidence.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b09-network/svg/ch13-phase-inversion.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="776" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">How the Cloud Gets the Blame</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">When nobody measured the road to it. This chain is the workbook&#x27;s own inference.</text>
+</g>
+<g id="you-move-to-the-cloud-134" data-name="you-move-to-the-cloud-134">
+<rect x="35" y="136" width="341" height="343" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="339" height="341.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="339" height="340" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<circle cx="74" cy="174" r="25" fill="#c81e1e"/>
+<text x="74" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(159.5 186) scale(1.92)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-red)"/></g>
+<text x="205.5" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616" text-anchor="middle">You move to the cloud</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="205.5" y="369.05" font-weight="400" fill="#1f2a44">Before the branches are</tspan><tspan x="205.5" y="397.85" font-weight="400" fill="#1f2a44">measured</tspan></text>
+</g>
+<g id="it-is-slow-and-costs-more-134" data-name="it-is-slow-and-costs-more-134">
+<rect x="410" y="136" width="341" height="343" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="411" y="135.5" width="339" height="341.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="411" y="134" width="339" height="340" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="449" cy="174" r="25" fill="#5b6f8c"/>
+<text x="449" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(526.07 177.57) scale(2.26780)" fill="url(#ci-slate)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" text-anchor="middle"><tspan x="580.5" y="328" font-weight="700" fill="#33475f">It is slow and costs</tspan><tspan x="580.5" y="359.05" font-weight="700" fill="#33475f">more</tspan></text>
+<text x="580.5" y="400.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44" text-anchor="middle">Than the plan said</text>
+</g>
+<g id="you-look-at-the-numbers-134" data-name="you-look-at-the-numbers-134">
+<rect x="785" y="136" width="341" height="343" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="786" y="135.5" width="339" height="341.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="786" y="134" width="339" height="340" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<circle cx="824" cy="174" r="25" fill="#d96a10"/>
+<text x="824" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<g id="icon-bars-1" data-fmw-original="fmw:color:bars" transform="translate(909.5 186) scale(1.92)"><rect x="3" y="29" width="11.5" height="15" rx="2" fill="url(#ci-orange)"/><rect x="18.2" y="18" width="11.5" height="26" rx="2" fill="url(#ci-orange)"/><rect x="33.4" y="5" width="11.5" height="39" rx="2" fill="url(#ci-orange)"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" text-anchor="middle"><tspan x="955.5" y="328" font-weight="700" fill="#a04a00">You look at the</tspan><tspan x="955.5" y="359.05" font-weight="700" fill="#a04a00">numbers</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="955.5" y="400.1" font-weight="400" fill="#1f2a44">There are only cloud</tspan><tspan x="955.5" y="428.9" font-weight="400" fill="#1f2a44">numbers</tspan></text>
+</g>
+<g id="you-buy-more-cloud-134" data-name="you-buy-more-cloud-134">
+<rect x="1160" y="136" width="341" height="343" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1161" y="135.5" width="339" height="341.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1161" y="134" width="339" height="340" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<circle cx="1199" cy="174" r="25" fill="#c81e1e"/>
+<text x="1199" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(1276.07 177.57) scale(4.53560)" fill="url(#ci-red)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="1330.5" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616" text-anchor="middle">You buy more cloud</text>
+<text x="1330.5" y="369.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44" text-anchor="middle">More servers, more caches</text>
+</g>
+<g id="loop" data-name="loop">
+<path d="M1318 478L1318 530L948 530L948 496.9" stroke="#c81e1e" stroke-width="6" fill="none" stroke-linejoin="round" stroke-dasharray="10 8"/>
+<path d="M935 499.5L948 480L961 499.5Z" fill="#c81e1e"/>
+<text x="1133" y="566" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#c81e1e" text-anchor="middle">And the bill goes up again</text>
+</g>
+<g id="measure-some-branches-first-36-600" data-name="measure-some-branches-first-36-600">
+<rect x="35" y="602" width="1466" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="601.5" width="1464" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="600" width="1464" height="140" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(56 622) scale(1.88)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#08734b" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#08734b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="164" y="634" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">How to stop it</text>
+<text x="164" y="664" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#076540">Measure some branches first</text>
+<text x="164" y="700.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Before the next move. Then the road shows up in the numbers too.</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M378 304L393.7 304" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M391.5 293.0L408.0 304.0L391.5 315.0Z" fill="#5b6f8c"/>
+<path d="M753 304L768.7 304" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M766.5 293.0L783.0 304.0L766.5 315.0Z" fill="#5b6f8c"/>
+<path d="M1128 304L1143.7 304" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1141.5 293.0L1158.0 304.0L1141.5 315.0Z" fill="#5b6f8c"/>
+</g>
+</svg>

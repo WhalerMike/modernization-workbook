@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="850" viewBox="0 0 1536 850" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Before a device gets on the network</title>
+<desc id="figure-desc">Before a device gets on the network. First check: can it answer 802.1X? If no, the switch checks if it is a known device type by MAC address; if yes, printers, phones and cameras go to their own segment and reach their own system only; a registered visitor goes to the guest segment with internet only; and an unknown device goes to quarantine. Second check: is its certificate good, from the device identity CA and not revoked? If no, quarantine, with a help page only. Third check: is it healthy in Intune? If not yet, repair, with update servers only. If both checks passed, production, with agency resources under network rules. After it is on, it can be moved at any time by Change of Authorization if its health changes, or at the check every 8 hours.</desc>
+<metadata id="figure-record">
+  <fmw:id>b09-network/ch07-admission-decision</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b09-network/07-network-access-control.md</fmw:used-in>
+  <fmw:source>docs/books/b09-network/07-network-access-control.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b09-network/svg/ch07-admission-decision.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="850" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Before a Device Gets On the Network</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Two checks for a managed device, and a place for everything else.</text>
+</g>
+<g id="can-it-answer-802-1x-36-134" data-name="can-it-answer-802-1x-36-134">
+<rect x="35" y="136" width="472" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="470" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="470" height="130" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(56 156) scale(1.5)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#cf5200" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#cf5200" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="146" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Check</text>
+<text x="146" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Can it answer 802.1X?</text>
+</g>
+<g id="is-its-certificate-good-36-314" data-name="is-its-certificate-good-36-314">
+<rect x="35" y="316" width="472" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="315.5" width="470" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="314" width="470" height="130" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-search-2" data-fmw-original="fmw:color:search" transform="translate(56 336) scale(1.5)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#cf5200" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#cf5200" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="146" y="348" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Check</text>
+<text x="146" y="378" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Is its certificate good?</text>
+</g>
+<g id="is-it-healthy-in-intune-36-494" data-name="is-it-healthy-in-intune-36-494">
+<rect x="35" y="496" width="472" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="495.5" width="470" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="494" width="470" height="130" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-search-3" data-fmw-original="fmw:color:search" transform="translate(56 516) scale(1.5)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#cf5200" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#cf5200" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="146" y="528" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Check</text>
+<text x="146" y="558" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Is it healthy in Intune?</text>
+</g>
+<g id="production-36-674" data-name="production-36-674">
+<rect x="35" y="676" width="472" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="675.5" width="470" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="674" width="470" height="140" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(48.67 688.67) scale(1.97200)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="154" y="708" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Both checks passed</text>
+<text x="154" y="738" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#076540">Production</text>
+<text x="154" y="773" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Agency resources</text>
+</g>
+<g id="quarantine-580-314" data-name="quarantine-580-314">
+<rect x="579" y="316" width="426" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="580" y="315.5" width="424" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="580" y="314" width="424" height="130" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(593.40 329.40) scale(1.77480)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="690" y="348" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">No, or unknown</text>
+<text x="690" y="378" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Quarantine</text>
+<text x="690" y="412.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">A help page only</text>
+</g>
+<g id="repair-580-494" data-name="repair-580-494">
+<rect x="579" y="496" width="426" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="580" y="495.5" width="424" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="580" y="494" width="424" height="130" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(600 516) scale(1.5)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-orange)" fill-rule="evenodd"/></g>
+<text x="690" y="528" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Not yet</text>
+<text x="690" y="558" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Repair</text>
+<text x="690" y="592.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Update servers only</text>
+</g>
+<g id="is-it-a-known-device-type-580-134" data-name="is-it-a-known-device-type-580-134">
+<rect x="579" y="136" width="426" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="580" y="135.5" width="424" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="580" y="134" width="424" height="130" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(600 156) scale(1.38)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-orange)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="684" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">No</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2"><tspan x="684" y="198" font-weight="700" fill="#a04a00">Is it a known device</tspan><tspan x="684" y="226.32" font-weight="700" fill="#a04a00">type?</tspan></text>
+</g>
+<g id="printers-phones-cameras-1076-134" data-name="printers-phones-cameras-1076-134">
+<rect x="1075" y="136" width="426" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1076" y="135.5" width="424" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1076" y="134" width="424" height="130" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(1090.50 150.50) scale(2.95800)" fill="url(#ci-slate)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="1174" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Yes</text>
+<text x="1174" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#33475f">Printers, phones, cameras</text>
+<text x="1174" y="231.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Their own system only</text>
+</g>
+<g id="guest-1076-314" data-name="guest-1076-314">
+<rect x="1075" y="316" width="426" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1076" y="315.5" width="424" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1076" y="314" width="424" height="130" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(1096 336) scale(1.5)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#33486e" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#33486e" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#33486e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1186" y="348" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Registered visitor</text>
+<text x="1186" y="378" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Guest</text>
+<text x="1186" y="412.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Internet only</text>
+</g>
+<g id="yes" data-name="yes">
+<text x="290" y="297" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#0a7a4b">Yes</text>
+<text x="290" y="477" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#0a7a4b">Yes</text>
+<text x="290" y="657" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#0a7a4b">Yes</text>
+</g>
+<g id="flow2" data-name="flow2">
+<path d="M1008 199L1055.1 199" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1052.5 186L1072 199L1052.5 212Z" fill="#5b6f8c"/>
+<path d="M1036 199V379" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1036 379L1055.1 379" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1052.5 366L1072 379L1052.5 392Z" fill="#5b6f8c"/>
+<path d="M792 267L792 293.1" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M779 290.5L792 310L805 290.5Z" fill="#c81e1e"/>
+<text x="811" y="297" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#c81e1e">No</text>
+</g>
+<g id="it-can-be-moved-at-any-time-580-674" data-name="it-can-be-moved-at-any-time-580-674">
+<rect x="579" y="676" width="922" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="580" y="675.5" width="920" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="580" y="674" width="920" height="140" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-sync-24-filled-1" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(592.67 688.67) scale(3.94400)" fill="url(#ci-purple)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<text x="698" y="708" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">After it is on</text>
+<text x="698" y="738" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">It can be moved at any time</text>
+<text x="698" y="773.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">If its health changes, or at the check every 8 hours</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M271 267L271 293.1" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M258 290.5L271 310L284 290.5Z" fill="#0a7a4b"/>
+<path d="M510 199L559.1 199" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M556.5 186L576 199L556.5 212Z" fill="#d96a10"/>
+<path d="M271 447L271 473.1" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M258 470.5L271 490L284 470.5Z" fill="#0a7a4b"/>
+<path d="M510 379L559.1 379" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M556.5 366L576 379L556.5 392Z" fill="#c81e1e"/>
+<path d="M271 627L271 653.1" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M258 650.5L271 670L284 650.5Z" fill="#0a7a4b"/>
+<path d="M510 559L559.1 559" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M556.5 546L576 559L556.5 572Z" fill="#d96a10"/>
+</g>
+</svg>

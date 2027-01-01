@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="686" viewBox="0 0 1536 686" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Name what you give up</title>
+<desc id="figure-desc">Name what you give up before an assessor asks. Malware scanning in the path, SI-3: nobody opens the files on the way. Seeing inside encrypted traffic, SI-4(10): only if your system selected this control. Blocking by application or action, AC-4: no cloud app gateway on this path. Detailed network records, AU-3: you see addresses, not the user or the file, which come from the service&#x27;s own logs. Encryption is not on the list, because the traffic is still protected with TLS and SRTP (SC-8).</desc>
+<metadata id="figure-record">
+  <fmw:id>b09-network/ch12-what-you-give-up</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b09-network/12-microsoft-365-traffic.md</fmw:used-in>
+  <fmw:source>docs/books/b09-network/12-microsoft-365-traffic.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="686" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Name What You Give Up</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">An assessor will ask. Answer first.</text>
+</g>
+<g id="malware-scanning-in-the-path-36-134" data-name="malware-scanning-in-the-path-36-134">
+<rect x="35" y="136" width="722" height="169" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="720" height="167.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="720" height="166" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(56 156) scale(1.83)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#b01616" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#b01616" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="162" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">SI-3</text>
+<text x="162" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Malware scanning in the path</text>
+<text x="162" y="234" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Nobody opens the files on the way</text>
+</g>
+<g id="seeing-inside-encrypted-traffic-780-134" data-name="seeing-inside-encrypted-traffic-780-134">
+<rect x="779" y="136" width="722" height="169" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="135.5" width="720" height="167.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="134" width="720" height="166" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-eye-48-filled-1" data-fmw-icon="fluent/eye_48_filled.svg" data-fmw-icon-sha256="d619fac91ab219c880d649d5ee251267cceb6662c4bf1f01f6b40814be35e174" transform="translate(791.94 147.94) scale(2.16920)" fill="url(#ci-orange)"><path d="M41.56 26.13a1.25 1.25 0 0 0 2.38-.76C43.85 25.1 38.84 10 24 10S4.15 25.1 4.06 25.37c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></g>
+<text x="906" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">SI-4(10)</text>
+<text x="906" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Seeing inside encrypted traffic</text>
+<text x="906" y="234" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Only if your system chose this control</text>
+</g>
+<g id="blocking-by-app-or-action-36-324" data-name="blocking-by-app-or-action-36-324">
+<rect x="35" y="326" width="722" height="169" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="325.5" width="720" height="167.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="324" width="720" height="166" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(47.94 337.94) scale(2.16920)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="162" y="358" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">AC-4</text>
+<text x="162" y="388" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Blocking by app or action</text>
+<text x="162" y="424" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">No cloud app gateway on this path</text>
+</g>
+<g id="detailed-network-records-780-324" data-name="detailed-network-records-780-324">
+<rect x="779" y="326" width="722" height="169" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="325.5" width="720" height="167.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="324" width="720" height="166" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(800 346) scale(1.83)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-red)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="906" y="358" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">AU-3</text>
+<text x="906" y="388" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Detailed network records</text>
+<text x="906" y="424" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">You see addresses, not the user or the file</text>
+</g>
+<g id="encryption-is-not-on-the-list-36-530" data-name="encryption-is-not-on-the-list-36-530">
+<rect x="35" y="532" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="531.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="530" width="1464" height="126" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-lock-closed-48-filled-1" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(48.86 544.86) scale(1.92270)" fill="url(#ci-green)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text x="152" y="600.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">Encryption is not on the list</text>
+<text x="152" y="637.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">The traffic is still protected with TLS and SRTP (SC-8)</text>
+</g>
+</svg>

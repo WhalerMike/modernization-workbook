@@ -4,7 +4,8 @@
 <desc id="figure-desc">Side by side. In commercial Microsoft 365, Microsoft tells the SD-WAN how well each circuit serves Outlook, Teams and files, and the SD-WAN sends circuit details and usage back. In GCC Moderate neither feed exists, so the edge chooses a path with its own probes alone.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch12-informed-network-routing</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/12-microsoft-365-traffic.md</fmw:used-in>

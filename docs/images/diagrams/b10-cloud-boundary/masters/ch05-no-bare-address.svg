@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="722" viewBox="0 0 1536 722" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">No public address without a guard</title>
+<desc id="figure-desc">No public address without a guard: how an internet application should be reached. From the internet, an application in many regions goes through Azure Front Door, which filters web traffic at the edge. An application in one region goes through Application Gateway, which filters it and needs DDoS protection on its network. A policy rule blocks any other public address, and inside the private group, Corp, there are none at all.</desc>
+<metadata id="figure-record">
+  <fmw:id>b10-cloud-boundary/ch05-no-bare-address</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b10-cloud-boundary/05-the-landing-zone.md</fmw:used-in>
+  <fmw:source>docs/books/b10-cloud-boundary/05-the-landing-zone.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="cl-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fae78"/><stop offset="1" stop-color="#15945c"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="722" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">No Public Address Without a Guard</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">How an internet app should be reached.</text>
+</g>
+<g id="the-internet-36-250" data-name="the-internet-36-250">
+<rect x="35" y="252" width="302" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="251.5" width="300" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="250" width="300" height="170" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(56 272) scale(1.75)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#33486e" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#33486e" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#33486e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35"><tspan x="158" y="307.79" font-weight="700" fill="#33475f">The</tspan><tspan x="158" y="339.65" font-weight="700" fill="#33475f">internet</tspan></text>
+</g>
+<g id="azure-front-door-450-134" data-name="azure-front-door-450-134">
+<rect x="449" y="136" width="562" height="183" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="450" y="135.5" width="560" height="181.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="450" y="134" width="560" height="180" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(470 156) scale(1.92)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-blue)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="580" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Many regions</text>
+<text x="580" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#0b3fb8">Azure Front Door</text>
+<text x="580" y="234" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Filters web traffic at the edge</text>
+</g>
+<g id="application-gateway-450-350" data-name="application-gateway-450-350">
+<rect x="449" y="352" width="562" height="183" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="450" y="351.5" width="560" height="181.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="450" y="350" width="560" height="180" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-shield-check-2" data-fmw-original="fmw:color:shield-check" transform="translate(470 372) scale(1.92)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-purple)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="580" y="384" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">One region</text>
+<text x="580" y="414" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#5a1fcf">Application Gateway</text>
+<text x="580" y="450" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Filters it, and needs DDoS protection</text>
+</g>
+<g id="your-app-1120-250" data-name="your-app-1120-250">
+<rect x="1119" y="252" width="382" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1120" y="251.5" width="380" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1120" y="250" width="380" height="170" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-apps-1" data-fmw-original="fmw:color:apps" transform="translate(1140 272) scale(1.92)"><rect x="4" y="4" width="18.5" height="18.5" rx="3" fill="url(#ci-green)"/><rect x="25.5" y="4" width="18.5" height="18.5" rx="3" fill="url(#cl-green)"/><rect x="4" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#cl-green)"/><rect x="25.5" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#ci-green)"/></g>
+<text x="1250" y="328.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#076540">Your app</text>
+</g>
+<g id="a-rule-blocks-any-other-public-address-36-566" data-name="a-rule-blocks-any-other-public-address-36-566">
+<rect x="35" y="568" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="567.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="566" width="1464" height="126" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(48.86 580.86) scale(1.92270)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="152" y="636.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">A rule blocks any other public address</text>
+<text x="152" y="673.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Inside the private group (Corp), there are none at all</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M340 335H394V224M394 335V440" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M394 224L429.1 224" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M426.5 211L446 224L426.5 237Z" fill="#1158dc"/>
+<path d="M394 440L429.1 440" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M426.5 427L446 440L426.5 453Z" fill="#6a35e0"/>
+<path d="M1014 224H1066V335M1014 440H1066V335" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1066 335L1099.1 335" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1096.5 322L1116 335L1096.5 348Z" fill="#0a7a4b"/>
+</g>
+</svg>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="746" viewBox="0 0 1536 746" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Two providers can share one pipe</title>
+<desc id="figure-desc">Two providers can share one pipe, so check the building and not the bill. Fiber from provider A and fiber from provider B look like two paths, but one digger cuts both when they enter in the same conduit. Cable or fiber together with 5G are really two paths: one keeps working, because one is in the ground and one is in the air. 5G is for emergencies: it keeps an office working and is not extra capacity.</desc>
+<metadata id="figure-record">
+  <fmw:id>b09-network/ch11-two-paths</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b09-network/11-field-office-wan-transformation.md</fmw:used-in>
+  <fmw:source>docs/books/b09-network/11-field-office-wan-transformation.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="746" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Two Providers Can Share One Pipe</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Check the building, not the bill.</text>
+</g>
+<g id="looks-like-two-paths-36" data-name="looks-like-two-paths-36">
+<rect x="36" y="134" width="716" height="430" rx="13" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="60" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Looks like two paths</text>
+</g>
+<g id="fiber-from-provider-a-64-196" data-name="fiber-from-provider-a-64-196">
+<rect x="63" y="198" width="318" height="123" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="64" y="197.5" width="316" height="121.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="64" y="196" width="316" height="120" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(84 218) scale(1.12)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#33486e" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#33486e" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#33486e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="156" y="239.94" font-weight="700" fill="#33475f">Fiber from</tspan><tspan x="156" y="265.9" font-weight="700" fill="#33475f">provider A</tspan></text>
+</g>
+<g id="fiber-from-provider-b-408-196" data-name="fiber-from-provider-b-408-196">
+<rect x="407" y="198" width="318" height="123" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="408" y="197.5" width="316" height="121.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="408" y="196" width="316" height="120" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-globe-2" data-fmw-original="fmw:color:globe" transform="translate(428 218) scale(1.12)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#33486e" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#33486e" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#33486e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2"><tspan x="500" y="239.48" font-weight="700" fill="#33475f">Fiber from</tspan><tspan x="500" y="267.8" font-weight="700" fill="#33475f">provider B</tspan></text>
+</g>
+<g id="one-digger-cuts-both-64-386" data-name="one-digger-cuts-both-64-386">
+<rect x="63" y="388" width="662" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="64" y="387.5" width="660" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="64" y="386" width="660" height="150" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(75.94 399.94) scale(2.16920)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="190" y="462.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#b01616">One digger cuts both</text>
+<text x="190" y="498.94" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">They enter in the same conduit</text>
+</g>
+<g id="fr" data-name="fr">
+<path d="M222 320L222 365.1" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M209 362.5L222 382L235 362.5Z" fill="#c81e1e"/>
+<path d="M566 320L566 365.1" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M553 362.5L566 382L579 362.5Z" fill="#c81e1e"/>
+</g>
+<g id="really-two-paths-784" data-name="really-two-paths-784">
+<rect x="784" y="134" width="716" height="430" rx="13" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="808" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Really two paths</text>
+</g>
+<g id="cable-or-fiber-812-196" data-name="cable-or-fiber-812-196">
+<rect x="811" y="198" width="318" height="123" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="812" y="197.5" width="316" height="121.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="812" y="196" width="316" height="120" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-globe-3" data-fmw-original="fmw:color:globe" transform="translate(832 218) scale(1.12)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#33486e" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#33486e" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#33486e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="904" y="252.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#33475f">Cable or fiber</text>
+</g>
+<g id="5g-1156-196" data-name="5g-1156-196">
+<rect x="1155" y="198" width="318" height="123" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1156" y="197.5" width="316" height="121.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1156" y="196" width="316" height="120" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-rocket-48-filled-1" data-fmw-icon="fluent/rocket_48_filled.svg" data-fmw-icon-sha256="0d2b53b75c16ca861dcbeedb3bacd8d2deb1846f1a8216d7abc76b5b14a13d31" transform="translate(1171.05 213.05) scale(1.33110)" fill="url(#ci-slate)"><path d="M14.37 38.87a1.25 1.25 0 0 1 1.76 1.76l-2.5 2.5a1.25 1.25 0 1 1-1.76-1.76zm-3.5-3.5a1.25 1.25 0 0 1 1.76 1.76l-4.5 4.5a1.25 1.25 0 1 1-1.76-1.76zM36.75 5C40.2 5 43 7.8 43 11.25v1.54c0 4.3-1.71 8.44-4.76 11.49l-1.35 1.34a7.25 7.25 0 0 1-1 9l-3 3.01c-.5.5-1.29.5-1.77 0l-3.14-3.13c-1.27.98-3.11.89-4.28-.28l-.42-.43-2.21 3.61a1.25 1.25 0 0 1-1.95.23l-8.75-8.75a1.25 1.25 0 0 1 .23-1.95l3.6-2.2-.42-.43a3.25 3.25 0 0 1-.28-4.28l-3.13-3.14a1.25 1.25 0 0 1 0-1.76l3-3.01a7.25 7.25 0 0 1 9-1l1.35-1.35A16.3 16.3 0 0 1 35.22 5zM7.37 31.87a1.25 1.25 0 1 1 1.76 1.76l-2.5 2.5a1.25 1.25 0 1 1-1.76-1.76zM35.2 7.5c-3.64 0-7.14 1.45-9.72 4.03l-9.94 9.94c-.3.3-.3.77 0 1.06l9.92 9.92c.3.3.77.3 1.06 0l9.94-9.94a13.8 13.8 0 0 0 4.03-9.72v-1.54a3.75 3.75 0 0 0-3.75-3.75zm-5.71 6a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
+<text x="1248" y="253.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#33475f">5G</text>
+</g>
+<g id="one-keeps-working-812-386" data-name="one-keeps-working-812-386">
+<rect x="811" y="388" width="662" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="812" y="387.5" width="660" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="812" y="386" width="660" height="150" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(823.94 399.94) scale(2.16920)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="938" y="462.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#076540">One keeps working</text>
+<text x="938" y="498.94" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">One is in the ground, one is in the air</text>
+</g>
+<g id="fg" data-name="fg">
+<path d="M970 320L970 365.1" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M957 362.5L970 382L983 362.5Z" fill="#0a7a4b"/>
+<path d="M1314 320L1314 365.1" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1301 362.5L1314 382L1327 362.5Z" fill="#0a7a4b"/>
+</g>
+<g id="5g-is-for-emergencies-36-590" data-name="5g-is-for-emergencies-36-590">
+<rect x="35" y="592" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="591.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="590" width="1464" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(48.86 604.86) scale(1.92270)" fill="url(#ci-orange)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="152" y="660.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">5G is for emergencies</text>
+<text x="152" y="697.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">It keeps an office working. It is not extra capacity.</text>
+</g>
+</svg>

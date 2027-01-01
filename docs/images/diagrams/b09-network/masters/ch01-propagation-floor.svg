@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="980" viewBox="0 0 1536 980" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Every delay has two parts</title>
+<desc id="figure-desc">Every delay has two parts. Distance belongs to physics: about 5 microseconds for every kilometer of fiber, and nothing makes it shorter. Everything else is where the work pays off: waiting in queues and on busy links, lost packets sent again, and routes that wander. The least a round trip can take on perfectly straight fiber: within a metro, 50 km, 0.5 ms; across a region, 1,000 km, 10 ms; New York to London, 5,570 km, 56 ms; New York to Singapore, 15,330 km, 153 ms. One way is half of each: 0.25, 5, 28 and 77 ms. Real paths take longer, because they bend and wait, so measure yours.</desc>
+<metadata id="figure-record">
+  <fmw:id>b09-network/ch01-propagation-floor</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b09-network/01-why-physics-decides-the-architecture.md</fmw:used-in>
+  <fmw:source>docs/books/b09-network/01-why-physics-decides-the-architecture.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b09-network/svg/ch01-propagation-floor.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient></defs>
+<rect id="background" width="1536" height="980" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Every Delay Has Two Parts</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">One belongs to physics. The other you can work on.</text>
+</g>
+<g id="distance" data-name="distance">
+<rect x="35" y="136" width="718" height="339" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="716" height="337.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="716" height="336" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H742a10 10 0 0 1 10 10V200Z" fill="url(#hR)"/>
+<text x="394" y="177.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff" text-anchor="middle">Distance</text>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(344 218) scale(2.08)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#b01616" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#b01616" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#b01616" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="394" y="350" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#b01616" text-anchor="middle">Nothing makes it shorter</text>
+<text x="394" y="388.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="middle">About 5 microseconds for every kilometer of fiber</text>
+</g>
+<g id="everything-else" data-name="everything-else">
+<rect x="783" y="136" width="718" height="339" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="784" y="135.5" width="716" height="337.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="784" y="134" width="716" height="336" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M784 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hG)"/>
+<text x="1142" y="177.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff" text-anchor="middle">Everything else</text>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(1100 218) scale(1.75)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-green)" fill-rule="evenodd"/></g>
+<text x="1142" y="333" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#076540" text-anchor="middle">This is where the work pays off</text>
+<circle cx="811.75" cy="363.85" r="3.91" fill="#0a7a4b"/>
+<text x="827.85" y="371.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Waiting in queues and busy links</text>
+<circle cx="811.75" cy="404.33" r="3.91" fill="#0a7a4b"/>
+<text x="827.85" y="411.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Lost packets sent again</text>
+<circle cx="811.75" cy="444.81" r="3.91" fill="#0a7a4b"/>
+<text x="827.85" y="452.4" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Routes that wander</text>
+</g>
+<g id="table" data-name="table">
+<rect x="35" y="502" width="1466" height="303" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="501.5" width="1464" height="301.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="500" width="1464" height="300" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="66" y="546" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b3fb8">The least a round trip can take, on perfectly straight fiber</text>
+</g>
+<g id="c0" data-name="c0">
+<rect x="59" y="572" width="344" height="207" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="60" y="571.5" width="342" height="205.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="60" y="570" width="342" height="204" rx="11" fill="#fff" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="80" y="608" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#33475f">Within a metro</text>
+<text x="80" y="638" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">50 km</text>
+<text x="80" y="704" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="48.3" font-weight="800" fill="#b01616">0.5 ms</text>
+<text x="80" y="744" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">0.25 ms one way</text>
+</g>
+<g id="c1" data-name="c1">
+<rect x="417" y="572" width="344" height="207" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="418" y="571.5" width="342" height="205.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="418" y="570" width="342" height="204" rx="11" fill="#fff" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="438" y="608" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#33475f">Across a region</text>
+<text x="438" y="638" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">1,000 km</text>
+<text x="438" y="704" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="48.3" font-weight="800" fill="#b01616">10 ms</text>
+<text x="438" y="744" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">5 ms one way</text>
+</g>
+<g id="c2" data-name="c2">
+<rect x="775" y="572" width="344" height="207" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="776" y="571.5" width="342" height="205.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="776" y="570" width="342" height="204" rx="11" fill="#fff" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="796" y="608" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#33475f">New York to London</text>
+<text x="796" y="638" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">5,570 km</text>
+<text x="796" y="704" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="48.3" font-weight="800" fill="#b01616">56 ms</text>
+<text x="796" y="744" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">28 ms one way</text>
+</g>
+<g id="c3" data-name="c3">
+<rect x="1133" y="572" width="344" height="207" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1134" y="571.5" width="342" height="205.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1134" y="570" width="342" height="204" rx="11" fill="#fff" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="1154" y="608" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#33475f">New York to Singapore</text>
+<text x="1154" y="638" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">15,330 km</text>
+<text x="1154" y="704" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="48.3" font-weight="800" fill="#b01616">153 ms</text>
+<text x="1154" y="744" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">77 ms one way</text>
+</g>
+<g id="real-paths-take-longer-36-824" data-name="real-paths-take-longer-36-824">
+<rect x="35" y="826" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="825.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="824" width="1464" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(56 846) scale(1.62)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#cf5200" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#cf5200" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="894.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Real paths take longer</text>
+<text x="152" y="931.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">They bend, and they wait. Measure yours.</text>
+</g>
+</svg>

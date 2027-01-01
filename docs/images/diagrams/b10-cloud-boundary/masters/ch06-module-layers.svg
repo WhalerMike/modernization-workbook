@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="888" viewBox="0 0 1536 888" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Build it in layers</title>
+<desc id="figure-desc">Build the network as code in layers; each one rests on the layer below. Foundation, the platform module: management groups, subscriptions or accounts, and organization rules. Address plan, the ipam module: the source of truth for every address. Above it, side by side: names, the ddi module, for DNS, DNSSEC signing, block lists and DHCP; and roads, the network module, for the hub, segmentation, firewall and routes. On top, the enforcement edge, the SASE or TIC 3.0 capability set, checks traffic on the way out. Every layer writes its result to the evidence record.</desc>
+<metadata id="figure-record">
+  <fmw:id>b10-cloud-boundary/ch06-module-layers</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b10-cloud-boundary/06-ipam-and-network-as-code.md</fmw:used-in>
+  <fmw:source>docs/books/b10-cloud-boundary/06-ipam-and-network-as-code.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b10-cloud-boundary/svg/ch06-module-layers.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="cl-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#7436ee"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="888" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Build It in Layers</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Each one rests on the layer below.</text>
+</g>
+<g id="enforcement-edge-36-134" data-name="enforcement-edge-36-134">
+<rect x="35" y="136" width="1052" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="1050" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="1050" height="130" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(56 156) scale(1.75)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-green)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="158" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">On top</text>
+<text x="158" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#076540">Enforcement edge</text>
+<text x="158" y="233.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Checks traffic on the way out (SASE)</text>
+</g>
+<g id="names-36-330" data-name="names-36-330">
+<rect x="35" y="332" width="514" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="331.5" width="512" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="330" width="512" height="130" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(56 352) scale(1.62)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#2c86f5" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#2c86f5" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#2c86f5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="364" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">ddi</text>
+<text x="152" y="394" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8">Names</text>
+<text x="152" y="429.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">DNS and DHCP</text>
+</g>
+<g id="roads-574-330" data-name="roads-574-330">
+<rect x="573" y="332" width="514" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="574" y="331.5" width="512" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="574" y="330" width="512" height="130" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(594 352) scale(1.62)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-blue)" fill-rule="evenodd"/></g>
+<text x="690" y="364" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">network</text>
+<text x="690" y="394" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8">Roads</text>
+<text x="690" y="429.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Hub, firewall, routes</text>
+</g>
+<g id="address-plan-36-526" data-name="address-plan-36-526">
+<rect x="35" y="528" width="1052" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="527.5" width="1050" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="526" width="1050" height="130" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(56 548) scale(1.75)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-orange)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-orange)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="158" y="560" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">ipam</text>
+<text x="158" y="590" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#a04a00">Address plan</text>
+<text x="158" y="625.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">The source of truth for every address</text>
+</g>
+<g id="foundation-36-722" data-name="foundation-36-722">
+<rect x="35" y="724" width="1052" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="723.5" width="1050" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="722" width="1050" height="130" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(56 744) scale(1.75)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-slate)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
+<text x="158" y="756" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">platform</text>
+<text x="158" y="786" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#33475f">Foundation</text>
+<text x="158" y="821.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Groups, subscriptions, organization rules</text>
+</g>
+<g id="evidence" data-name="evidence">
+<rect x="1199" y="136" width="302" height="721" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1200" y="135.5" width="300" height="719.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1200" y="134" width="300" height="718" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M1200 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hP)"/>
+<text x="1350" y="176.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">Evidence</text>
+<g id="icon-doc-check-1" data-fmw-original="fmw:color:doc-check" transform="translate(1295 218) scale(2.29)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-purple)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-purple)"/><path d="M15.5 18.5H27M15.5 25H24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 34L24.6 38.4L33 29" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1350" y="359" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#5a1fcf" text-anchor="middle">What was built</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" text-anchor="middle"><tspan x="1350" y="396.44" font-weight="400" fill="#1f2a44">Every layer writes its</tspan><tspan x="1350" y="427.72" font-weight="400" fill="#1f2a44">result here</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M292 326L292 284.9" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M279 287.5L292 268L305 287.5Z" fill="#0a7a4b"/>
+<path d="M292 522L292 480.9" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M279 483.5L292 464L305 483.5Z" fill="#1158dc"/>
+<path d="M830 326L830 284.9" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M817 287.5L830 268L843 287.5Z" fill="#0a7a4b"/>
+<path d="M830 522L830 480.9" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M817 483.5L830 464L843 483.5Z" fill="#1158dc"/>
+<path d="M561 718L561 676.9" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M548 679.5L561 660L574 679.5Z" fill="#d96a10"/>
+<path d="M1090 199L1180.4 199" stroke="#6a35e0" stroke-width="6" fill="none" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<path d="M1178.0 187L1196 199L1178.0 211Z" fill="#6a35e0"/>
+<path d="M1090 395L1180.4 395" stroke="#6a35e0" stroke-width="6" fill="none" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<path d="M1178.0 383L1196 395L1178.0 407Z" fill="#6a35e0"/>
+<path d="M1090 591L1180.4 591" stroke="#6a35e0" stroke-width="6" fill="none" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<path d="M1178.0 579L1196 591L1178.0 603Z" fill="#6a35e0"/>
+<path d="M1090 787L1180.4 787" stroke="#6a35e0" stroke-width="6" fill="none" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<path d="M1178.0 775L1196 787L1178.0 799Z" fill="#6a35e0"/>
+</g>
+</svg>

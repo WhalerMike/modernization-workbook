@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="690" viewBox="0 0 1536 690" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Many stores, or one source of truth</title>
+<desc id="figure-desc">Every copy that can be changed can also disagree. Many small stores: Service A and Service B each keep their own customers, and the two drift apart. Which one is right? It takes jobs to compare them, there are two designs and two sets of mistakes, and drift grows with every copy. One source of truth has one writer and one design, and everything in it agrees. From it come a read copy that can be made again any time, a cache that can be thrown away any time, and a separate store as a planned exception for a customer whose rules demand it.</desc>
+<metadata id="figure-record">
+  <fmw:id>b09-network/ch04-ssot-vs-fragmented</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b09-network/04-logical-centralization-and-token-security.md</fmw:used-in>
+  <fmw:source>docs/books/b09-network/04-logical-centralization-and-token-security.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b09-network/svg/ch04-ssot-vs-fragmented.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="690" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Many Stores, or One Source of Truth</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Every copy that can be changed can also disagree.</text>
+</g>
+<g id="many-small-stores-30" data-name="many-small-stores-30">
+<rect x="30" y="134" width="716" height="520" rx="13" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="54" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Many small stores</text>
+</g>
+<g id="one-source-of-truth-790" data-name="one-source-of-truth-790">
+<rect x="790" y="134" width="716" height="520" rx="13" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="814" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">One source of truth</text>
+</g>
+<g id="service-a-54-206" data-name="service-a-54-206">
+<rect x="53" y="208" width="302" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="207.5" width="300" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="206" width="300" height="150" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(74 228) scale(1.62)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-red)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-red)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="170" y="240" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">Its own customers</text>
+<text x="170" y="270" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Service A</text>
+</g>
+<g id="service-b-424-206" data-name="service-b-424-206">
+<rect x="423" y="208" width="302" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="424" y="207.5" width="300" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="424" y="206" width="300" height="150" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-db-2" data-fmw-original="fmw:color:db" transform="translate(444 228) scale(1.62)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-red)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-red)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="540" y="240" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">Its own customers</text>
+<text x="540" y="270" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Service B</text>
+</g>
+<g id="drift" data-name="drift">
+<path d="M373.6 281L404.4 281" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<path d="M402.0 269L420 281L402.0 293Z" fill="#c81e1e"/>
+<path d="M376.0 269L358 281L376.0 293Z" fill="#c81e1e"/>
+</g>
+<g id="which-one-is-right-54-396" data-name="which-one-is-right-54-396">
+<rect x="53" y="398" width="672" height="239" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="397.5" width="670" height="237.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="396" width="670" height="236" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(74 418) scale(1.67)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#b01616" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#b01616" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="172" y="468.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#b01616">Which one is right?</text>
+<circle cx="179.88" cy="496.82" r="4" fill="#c81e1e"/>
+<text x="196.32" y="504.58" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Jobs to compare them</text>
+<circle cx="179.88" cy="533.96" r="4" fill="#c81e1e"/>
+<text x="196.32" y="541.71" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Two designs, two sets of mistakes</text>
+<circle cx="179.88" cy="571.09" r="4" fill="#c81e1e"/>
+<text x="196.32" y="578.84" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">More drift with every copy</text>
+</g>
+<g id="source-of-truth-814-206" data-name="source-of-truth-814-206">
+<rect x="813" y="208" width="672" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="814" y="207.5" width="670" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="814" y="206" width="670" height="150" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-db-3" data-fmw-original="fmw:color:db" transform="translate(834 228) scale(1.83)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-green)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-green)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="940" y="240" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">One writer, one design</text>
+<text x="940" y="270" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#076540">Source of truth</text>
+<text x="940" y="306" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Everything here agrees</text>
+</g>
+<g id="read-copy-814-430" data-name="read-copy-814-430">
+<rect x="813" y="432" width="216" height="205" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="814" y="431.5" width="214" height="203.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="814" y="430" width="214" height="202" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-sync-24-filled-1" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(829.05 447.05) scale(2.66220)" fill="url(#ci-slate)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="906" y="473.94" font-weight="700" fill="#33475f">Read</tspan><tspan x="906" y="499.9" font-weight="700" fill="#33475f">copy</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"><tspan x="836" y="534" font-weight="400" fill="#1f2a44">Made again any</tspan><tspan x="836" y="560" font-weight="400" fill="#1f2a44">time</tspan></text>
+</g>
+<g id="d0" data-name="d0">
+<path d="M921 360L921 410.4" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M909 408.0L921 426L933 408.0Z" fill="#5b6f8c"/>
+</g>
+<g id="cache-1042-430" data-name="cache-1042-430">
+<rect x="1041" y="432" width="216" height="205" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1042" y="431.5" width="214" height="203.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1042" y="430" width="214" height="202" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(1057.05 447.05) scale(1.33110)" fill="url(#ci-slate)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="1134" y="486.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#33475f">Cache</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"><tspan x="1064" y="534" font-weight="400" fill="#1f2a44">Thrown away any</tspan><tspan x="1064" y="560" font-weight="400" fill="#1f2a44">time</tspan></text>
+</g>
+<g id="d1" data-name="d1">
+<path d="M1149 360L1149 410.4" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1137 408.0L1149 426L1161 408.0Z" fill="#5b6f8c"/>
+</g>
+<g id="separate-store-1270-430" data-name="separate-store-1270-430">
+<rect x="1269" y="432" width="216" height="205" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1270" y="431.5" width="214" height="203.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1270" y="430" width="214" height="202" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-lock-closed-48-filled-1" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(1285.05 447.05) scale(1.33110)" fill="url(#ci-orange)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="1362" y="473.94" font-weight="700" fill="#a04a00">Separate</tspan><tspan x="1362" y="499.9" font-weight="700" fill="#a04a00">store</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"><tspan x="1292" y="534" font-weight="400" fill="#1f2a44">A planned</tspan><tspan x="1292" y="560" font-weight="400" fill="#1f2a44">exception</tspan></text>
+</g>
+<g id="d2" data-name="d2">
+<path d="M1377 360L1377 410.4" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1365 408.0L1377 426L1389 408.0Z" fill="#d96a10"/>
+</g>
+</svg>
