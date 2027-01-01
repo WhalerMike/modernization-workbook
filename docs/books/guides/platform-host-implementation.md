@@ -24,6 +24,8 @@ last-reviewed: 2026-12-06
 How an agency on Microsoft 365 GCC (Moderate) builds the program's platform host, Gitea behind IIS on one Windows Server 2025 machine, and keeps proving that the host talks only to what it should. First, how to read the guide, where each part of the host is already described, what the lab could and couldn't prove, and the prerequisites as one access request and one release manifest. Then one step per build milestone, M-001 to M-007, followed by the nightly backup and the cold restore, a short note on the optional hot standby, and the read-only interface check with its evidence. Then the federal requirements and KSIs, the RACI, the dangers, the implementation checklist and what couldn't be verified.
 :::
 
+![The guide on one page.](../../images/diagrams/guides/art/phost-opening.png){#fig-phost-opening fig-alt="Chapter overview. Build the Host From a List: Then check it against the same list, every day. Part 1, Before: Ask once. Eleven things to ask for; The right files, checked. Part 2, Build: Steps 1 and 2. Lock down the server; One front door. Part 3, Connect: Steps 3 to 5. AD sign-in; Entra sign-in, with MFA; A copy of the code. Part 4, Guard: Steps 6 and 7. Every change needs a yes; Azure Arc watches it. Part 5, Prove: Step 8. Check it daily; Keep the proof. If it breaks: A backup each night; Back in 4 hours; Practice once a year. If it is not on the list, it should not be on the host."}
+
 ::: {.callout-tip}
 ## Code, labs and training
 **Code:** the kit [`examples/platform-host`](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/platform-host) holds the read-only interface check (two collectors and the check, PH-01 to PH-12), the settings files, the release manifest, the evidence records and a script that builds a disposable lab host. The `Platform host lab` workflow builds that lab host on a fresh Windows Server 2025 machine and runs the check against it; every output block in this guide marked *lab output* comes from that run.
@@ -97,6 +99,8 @@ The build needs the items below. They are the same ones the steps name, collecte
 **Owner:** the infrastructure lead. **Authority:** *Design guidance* ([Appendix B, F.3](../b10-cloud-boundary/appendix-b-platform-host-interfaces.md#f.3-build-time-supply-chain)).
 
 Every binary the build downloads is pinned to a URL and a SHA-256 in the kit's [`manifest/release-manifest.json`](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/platform-host/manifest/release-manifest.json). The manifest is the upgrade's change record: a new version means a new manifest, reviewed like any other change.
+
+![Check each download against the manifest.](../../images/diagrams/guides/art/phost-right-file.png){#fig-phost-right-file fig-alt="Is This the Right File? Check before you install, every time. Step 1, Download it: From the maker. Step 2, Get its fingerprint: The SHA-256. Step 3, Does it match the list? Every character. Step 4, Yes? Install it: No? Stop. A new version means a new list: And someone else has to approve it."}
 
 | Component | Version | Where the hash comes from |
 |---|---|---|
@@ -181,6 +185,8 @@ An agency with an internal artifact mirror substitutes its own URLs and keeps th
    ```
 
 The lab ran items 5 to 7 in their lab form (*lab output*):
+
+![The two published ports.](../../images/diagrams/guides/art/phost-two-doors.png){#fig-phost-two-doors fig-alt="Two Doors. Everything Else Is a Wall. What can reach the host from the network? Open to users: Port 443: Web. Everyone comes in here. Open to users: Port 2222: Git over SSH. Admins only: Port 5986: From the admin network. Closed: Port 80, and all others: Nothing should answer. Gitea itself talks only to this machine: Port 3000 never answers on the network."}
 
 ```text
 == M-001 (lab): folders, ACLs, firewall, TLS protocols
@@ -300,6 +306,8 @@ SSH host key on 2222:
 
 The refusal reaches the client as "Internal Server Error (no message for end users)". Gitea's own log on the host says why: `main` requires signed commits and the smoke test's commit isn't signed (*lab output*, the matching lines of `gitea.log`):
 
+![When a push is refused without a reason.](../../images/diagrams/guides/art/phost-please-sign-it.png){#fig-phost-please-sign-it fig-alt="'Internal Server Error' May Mean 'Please Sign It': When Git says no and does not say why. Step 1, You push your change: It looks fine. Step 2, Git says 'server error': That is not much help. Step 3, Look in Gitea's own log: Not at the message. Step 4, Sign your change: And push again. Tell new people on their first day: Every change to the main branch must be signed."}
+
 ```text
 2026/11/26 05:52:58 .../hook_verification.go:42:verifyCommits() [E] Unable to check commits from 20db0586f1b66d91ffa5bb22f581c7b911804d03 to 11968973faaaa4b467207f23e517259f96484c1a in <Repository 1:fmp/canon>: Unverified commit: 11968973faaaa4b467207f23e517259f96484c1a
 2026/11/26 05:52:58 .../private/hook_pre_receive.go:180:preReceiveBranch() [E] Internal error: Unable to check commits from 20db0586f1b66d91ffa5bb22f581c7b911804d03 to 11968973faaaa4b467207f23e517259f96484c1a: Unverified commit: 11968973faaaa4b467207f23e517259f96484c1a
@@ -307,6 +315,8 @@ The refusal reaches the client as "Internal Server Error (no message for end use
 ```
 
 So a contributor refused for an unsigned commit sees a server error, not the reason. Tell contributors to sign before their first push, and read Gitea's log, not the client's message, when a push to a protected branch fails.
+
+![How a request reaches Gitea.](../../images/diagrams/guides/art/phost-front-door.png){#fig-phost-front-door fig-alt="One Front Door: How a request gets to Gitea. Step 1, You: Your browser or Git. Step 2, The front door: IIS locks the traffic and keeps a log. Step 3, Gitea: Inside the same machine. Step 4, Is it you? AD or Entra ID checks. Going around the front door? You cannot. Gitea does not listen outside."}
 
 ## Step 3 (M-003): Directory sign-in over LDAPS {#step-3}
 
@@ -362,6 +372,8 @@ Invoke-RestMethod -Method Post -Uri "$base/repos/migrate" -Headers $h -ContentTy
 ```
 
 The mirror is a quarantine copy: its syncs never pass through the receive hooks, so canon moves into the authoritative repository only by a push or merged pull request from it ([Appendix B, F.1](../b10-cloud-boundary/appendix-b-platform-host-interfaces.md#f.1-github-upstream-pull-mirror)). The lab mirrored a small public repository the same way (*lab output*):
+
+![The mirror is a copy, not the record.](../../images/diagrams/guides/art/phost-copy-is-not-the-record.png){#fig-phost-copy-is-not-the-record fig-alt="The Copy Is Not the Record: Code from outside waits in its own place. Step 1, Outside: Someone else's code. Step 2, The copy: It updates by itself. Nobody uses it yet. Step 3, A person looks: And asks to bring it in. Step 4, The record: Checked and signed. Why wait? The copy skips our checks. The record does not."}
 
 ```text
 == M-005 (lab): administrator, organization, teams, pull mirror
@@ -439,6 +451,8 @@ The lab protected `main` and added one webhook (*lab output*):
 **Owner:** infrastructure lead; the database team for PostgreSQL. **Authority:** *Gitea-documented* for the dump and restore; WD-178 for the targets.
 
 WD-178 makes a cold standby the default: a 24-hour recovery point and a 4-hour recovery time.
+
+![The recovery point and the recovery time.](../../images/diagrams/guides/art/phost-two-numbers.png){#fig-phost-two-numbers fig-alt="How Much Can You Lose? How Long Can You Wait? Two numbers to agree on. 24 hours: How much work we could lose. A backup runs each night. 4 hours: How long until we are back. A spare server waits, turned off. Never tried it? Then you do not know. Practice a restore at least once a year, and after each upgrade. Two live copies at once? No. They would disagree."}
 
 1. **The nightly job.** A scheduled task under the gMSA stops Gitea, runs `gitea dump` (Gitea's single archive of the repositories, the data folder, the configuration and a database dump), starts Gitea again, and ships the archive to Blob (full production) or to the local and SMB targets (single host), with 30-day retention ([Appendix B, C.4](../b10-cloud-boundary/appendix-b-platform-host-interfaces.md#c.4-azure-blob-backup-target)). Gitea's documentation says to shut Gitea down while the backup runs.[^phg-gitea-backup] The dump command, in Windows PowerShell 5.1:
 

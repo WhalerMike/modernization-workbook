@@ -4,7 +4,8 @@
 <desc id="figure-desc">&quot;Internal Server Error&quot; May Mean &quot;Please Sign It&quot;: When Git says no and does not say why. Step 1, You push your change: It looks fine. Step 2, Git says &quot;server error&quot;: That is not much help. Step 3, Look in Gitea&#x27;s own log: Not at the message. Step 4, Sign your change: And push again. Tell new people on their first day: Every change to the main branch must be signed.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/phost-please-sign-it</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/platform-host-implementation.md</fmw:used-in>

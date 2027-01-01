@@ -4,7 +4,8 @@
 <desc id="figure-desc">Who Can Open Everything? Nobody, until you need it. Step 1, Most days: The feature is off. Nobody has it. Step 2, A file is locked: And its owner has left. Step 3, Ask, and get a yes: One person, a short time. Step 4, Open it. Turn it off. Write it down. Practice before you need it: And again every three months. This is the super user feature of Rights Management. Microsoft does not list it for GCC, so test it in your own tenant first.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/ipimpl-who-can-open-everything</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/information-protection-implementation.md</fmw:used-in>

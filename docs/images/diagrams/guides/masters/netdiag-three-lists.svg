@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three Lists That Should Agree: When they do not, find out which one is wrong. Microsoft&#x27;s list: Where traffic should go. Your PAC file: Where you told the PCs to go. What the PCs did: Where it really went. The PCs follow the file, but it is the wrong place: Fix the file. The PCs do not follow the file: Something else is steering. Microsoft&#x27;s list is the boss: Do not build your own from what you captured.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/netdiag-three-lists</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/network-diagnostics.md</fmw:used-in>

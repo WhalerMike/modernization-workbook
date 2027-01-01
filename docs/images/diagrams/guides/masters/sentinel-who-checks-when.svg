@@ -4,7 +4,8 @@
 <desc id="figure-desc">Who Checks What, and When? Rules wear out. Look after them. Every day: Is any log quiet? Every week: Did any rule fail? Every month: Does it match the plan? What did it cost? Every 3 months: Test each rule again. Every year: Read the whole plan. Write down what you found: That is your proof.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/sentinel-who-checks-when</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/sentinel-implementation.md</fmw:used-in>

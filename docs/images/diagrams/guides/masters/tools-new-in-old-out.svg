@@ -4,7 +4,8 @@
 <desc id="figure-desc">New One In. Then Old One Out. Never a day with nobody watching. Step 1, The old tool: Still on. Step 2, Add the new tool: On the same PC. Step 3, Does it report? Check, do not guess. Step 4, Now remove the old one: Then the next group. Turning off an old log system? Move its logs first. You may have to keep them for years.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/tools-new-in-old-out</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/security-tool-selection-implementation.md</fmw:used-in>

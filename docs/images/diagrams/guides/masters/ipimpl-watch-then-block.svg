@@ -4,7 +4,8 @@
 <desc id="figure-desc">Watch First. Then Block. How every rule goes live. Step 1, Test: Pretend to block. See what it catches. Step 2, Fix: Too many false alarms? Change it. Step 3, A few people: Now it is real. Step 4, Everyone: With a short list of exceptions. Each exception has an end date: Or it stays forever. This is the path for data loss prevention policies. Auto-labeling policies run in simulation first, too.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/ipimpl-watch-then-block</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/information-protection-implementation.md</fmw:used-in>

@@ -23,6 +23,8 @@ last-reviewed: 2026-12-16
 How an agency runs Microsoft Sentinel as a working detection service, as eight gates. First, what the books already cover, what is available in GCC, and the order of the gates. Then each gate: what done looks like, the steps, a **Validate** step with the result that passes, the federal requirements and KSIs it supports, and the evidence. Then who does what, the dangers and what couldn't be verified.
 :::
 
+![The guide on one page.](../../images/diagrams/guides/art/sentinel-opening.png){#fig-sentinel-opening fig-alt="Chapter overview. Microsoft Sentinel: Is Anyone Watching? Storing logs is not the same as seeing an attack. Part 1, Know: Gates 1 and 2. What is there now?; One row for each log. Part 2, Collect: Gates 3 and 4. Connect it; Tell me if it goes quiet; Keep it long enough. Part 3, Detect: Gate 5. Keep rules in code; Make each one go off once (As a test). Part 4, Run it: Gates 6 to 8. Know what it costs; Move to the Defender portal; Check each month. One date does not move: March 31, 2027 (Support for Sentinel in the Azure portal ends). A log that no rule reads is just storage."}
+
 ## How to read this guide
 
 [Book 12](../b12-security-operations/index.md) owns the design of security operations. This guide puts that design in working order and adds the commands that prove each step. It links to the design rather than repeating it:
@@ -226,6 +228,8 @@ Write one row per source in a **source register**. It is the working part of the
 
 : The source register's columns {.striped .hover}
 
+![One row in the source register.](../../images/diagrams/guides/art/sentinel-one-row-each.png){#fig-sentinel-one-row-each fig-alt="One Row for Each Log: Can you fill in every box? Where does it come from? Which system sends it. Who fixes it? When it stops. How long can we search it? Six months at least. How long do we keep it? A year at least. How long may it be quiet? Before someone gets a call. Which rule reads it? None? Then say why you keep it. Six months searchable and one year retrievable is the floor in OMB M-26-14; your records schedule may ask for more."}
+
 For example, with illustrative values:
 
 ```csv
@@ -270,6 +274,8 @@ Windows events,SecurityEvent,183,1095,1h,Servers,FMP-DET-19,j,
 ## Step 3: Connect sources and prove delivery {#step-3-connect-sources-and-prove-delivery}
 
 [Book 12, Chapter 05](../b12-security-operations/05-from-log-warehouse-to-detection.md#microsoft-sentinel-connector-architecture) gives the path for each source: Entra ID, Defender XDR, DNS, secure web gateway, SQL, privileged access and threat intelligence. Work through the register in this order:
+
+![Why a quiet source needs an alarm.](../../images/diagrams/guides/art/sentinel-quiet-is-dangerous.png){#fig-sentinel-quiet-is-dangerous fig-alt="The Most Dangerous Alarm Is a Quiet One: Nothing looks broken. Step 1, A log stops coming: Nobody notices. Step 2, The rules still run: But they have nothing to read. Step 3, No alerts: It looks like a calm day. Step 4, It is not: You are blind. So make silence an alarm: Each log has a limit. How long may it be quiet? Test it: Stop one on purpose. Did someone get a call?"}
 
 1. **Free sources first.** Azure activity, Microsoft 365 audit records (`OfficeActivity`), Defender incidents and alerts, and Sentinel health data carry no Sentinel charge.[^sen-bill] They give the SOC something to work with while the paid sources are planned.
 2. **Identity next.** Most attacks on a cloud tenant show up in sign-in and audit logs first *(risk-based recommended)*.
@@ -407,7 +413,11 @@ Windows events,SecurityEvent,183,1095,1h,Servers,FMP-DET-19,j,
 
 : Which kind of rule to write {.striped .hover}
 
+![Which kind of rule to write.](../../images/diagrams/guides/art/sentinel-which-kind-of-rule.png){#fig-sentinel-which-kind-of-rule fig-alt="Which Kind of Rule Should I Write? What does it need to read? Only Defender's data: A Defender custom detection. Only Sentinel's data: A Sentinel rule. Both: A Sentinel rule. Send Defender's data to Sentinel first. In GCC, one search cannot read both: As of December 2026."}
+
 **Choose the pipeline.** Sentinel's Repositories feature syncs from GitHub or Azure DevOps, but it is in preview,[^sen-feat] and creating a connection needs the Owner role on the resource group.[^sen-repo] The steps below use the agency's own pipeline and ordinary Azure deployments instead. The same Bicep files work with either.
+
+![The rules in the repository and the rules in the workspace.](../../images/diagrams/guides/art/sentinel-two-lists-of-rules.png){#fig-sentinel-two-lists-of-rules fig-alt="The Rule in the Code. The Rule in the Portal. Are they the same? In the code: What you agreed to. Two people looked at it; You can see who changed it. In the portal: What is really running. Someone turned one off; Someone added one by hand. Compare them each month: Every difference is a change that nobody wrote down."}
 
 1. **Write the rule as a Bicep file.** This one is FMP-DET-23, a deleted diagnostic setting. It reads `AzureActivity`, which is free to ingest:
 
@@ -534,6 +544,8 @@ Windows events,SecurityEvent,183,1095,1h,Servers,FMP-DET-19,j,
 
 Sentinel's bill comes mostly from how much data arrives and how long it stays. Cut the waste, not the coverage.
 
+![What to cut first, and what never to cut.](../../images/diagrams/guides/art/sentinel-cut-this-first.png){#fig-sentinel-cut-this-first fig-alt="Do Not Save Money by Going Blind: What to cut first. 1. Logs that arrive twice: Cut one. 2. Events nobody needs: Stop them at the source. 3. Logs that are not about security: Put them somewhere cheaper. 4. Copies that Defender already has: It keeps 30 days. Never: a log that a rule reads: In cheap storage, the rule cannot read it. After each cut, test the rules again: Do they still go off?"}
+
 1. **Measure.** Run the volume query below for a full month.
 2. **Know what is already paid for.** The first 90 days of retention in a Sentinel workspace are included. Longer analytics retention is charged.[^sen-bill] Six months of searchable detection data therefore has a price. Put it in the budget, because it is part of the design.
 3. **Cut in this order** *(risk-based recommended)*:
@@ -584,6 +596,8 @@ Sentinel's bill comes mostly from how much data arrives and how long it stays. C
 ## Step 7: Move to the Defender portal {#step-7-move-to-the-defender-portal}
 
 After **March 31, 2027**, Sentinel is supported only in the Defender portal. The workspace, its data and its billing stay the same.[^sen-portal] What changes is how incidents are made, and that breaks automation that nobody looks at.
+
+![What the move to the Defender portal can break.](../../images/diagrams/guides/art/sentinel-what-breaks.png){#fig-sentinel-what-breaks fig-alt="The Portal Is Moving. What Breaks? Your data stays where it is. The way alerts come in changes. Rules that ask 'who made this?': Now it always says Microsoft XDR. Tickets that copy the description: That part will be blank. Rules that look at the title: Titles can change. Several alerts: May become one. Trial alerts: You cannot see them there. Move the test one first: Follow one real example from alert to closed ticket."}
 
 **Check these first.** Each one can stop the move or surprise the SOC:
 
@@ -682,6 +696,8 @@ Detections decay: sources go quiet, queries break and thresholds stop making sen
 | Yearly | The register, with the Agency Logging Plan | CISO |
 
 : The operating rhythm; the frequencies are risk-based recommended {.striped .hover}
+
+![The operating rhythm.](../../images/diagrams/guides/art/sentinel-who-checks-when.png){#fig-sentinel-who-checks-when fig-alt="Who Checks What, and When? Rules wear out. Look after them. Every day: Is any log quiet? Every week: Did any rule fail? Every month: Does it match the plan? What did it cost? Every 3 months: Test each rule again. Every year: Read the whole plan. Write down what you found: That is your proof."}
 
 [Book 12, Chapter 12](../b12-security-operations/12-evidence-metrics-and-continuous-monitoring.md#the-metric-set) defines the metrics to report, and [Chapter 11](../b12-security-operations/11-detection-engineering-and-response.md#rule-lifecycle-and-testing) the rule review.
 

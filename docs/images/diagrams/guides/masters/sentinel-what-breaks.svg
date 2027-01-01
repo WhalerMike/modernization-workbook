@@ -4,7 +4,8 @@
 <desc id="figure-desc">The Portal Is Moving. What Breaks? Your data stays where it is. The way alerts come in changes. Rules that ask &quot;who made this?&quot;: Now it always says Microsoft XDR. Tickets that copy the description: That part will be blank. Rules that look at the title: Titles can change. Several alerts: May become one. Trial alerts: You cannot see them there. Move the test one first: Follow one real example from alert to closed ticket.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/sentinel-what-breaks</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/sentinel-implementation.md</fmw:used-in>

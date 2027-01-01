@@ -23,6 +23,8 @@ last-reviewed: 2026-12-15
 How an agency decides whether a security tool it already owns is good enough, or whether it needs a specialist, as eight gates run in order. First, how this guide divides the work with the books, what is available in GCC, and the order of the gates. Then each gate: what done looks like, the steps, a **Validate** step with the result that passes, the federal requirements and KSIs it supports, and the evidence. Then the record templates, who decides what, the dangers and what couldn't be verified.
 :::
 
+![The guide on one page.](../../images/diagrams/guides/art/tools-opening.png){#fig-tools-opening fig-alt="Chapter overview. Choose a Security Tool by Testing It: A list of features says what it could do. A test says what it did. Part 1, Know: Gates 1 and 2. What do we own?; What must it do? (Name no product). Part 2, Test: Gates 3 to 5. Pick two or three; Agree on the pass mark first; Run them side by side. Part 3, Decide: Gate 6. What did each one miss?; Sign it, with the reasons. Part 4, Move: Gates 7 and 8. New one in, then old one out; Retire the old one. Stop early: One tool does the job, and nothing overlaps? (Write that down. You are done.). Start with the tool whose contract ends first."}
+
 ## How to read this guide
 
 The evaluation [*Microsoft's Security Suite or Specialist Tools*](../../evaluations/microsoft-security-suite-or-specialists.md) gives the market evidence: what agencies have authorized, where Microsoft's suite is strong, and a six-step rule for choosing. This guide turns that rule into work an agency can run and prove. It doesn't repeat the evaluation's product tables, and it doesn't pick a winner.
@@ -146,6 +148,8 @@ Run the gates once per function, such as endpoint detection or SIEM. G1 covers e
 
 Agencies are already expected to know this. The MEGABYTE Act of 2016 had OMB direct each CIO to keep a comprehensive inventory of software licenses, track them, and analyze usage "to make cost-effective decisions."[^sts-megabyte]
 
+![The four marks for each security function.](../../images/diagrams/guides/art/tools-four-marks.png){#fig-tools-four-marks fig-alt="Give Each Job One of Four Marks: Which one is it for you? One tool: Good. Leave it. Overlap: Two tools, one job. Owned, but off: You pay, and nobody uses it. Nothing: Nobody is watching. 'On' in the license list does not mean it works: It may not cover a single PC."}
+
 1. Fill in the **Security operations** tables of [Book 14, Appendix B](../b14-compliance/appendix-b-product-inventory-questionnaire.md#security-operations), and the identity and device tables that apply.
 2. Export the Microsoft 365 licenses, including the service plans inside each one.
 3. For each tool, add four facts: the function it serves, its owner, its renewal date, and the share of the estate it covers today.
@@ -198,6 +202,8 @@ Agencies are already expected to know this. The MEGABYTE Act of 2016 had OMB dir
 ## Step 2: Write the requirement {#step-2-write-the-requirement}
 
 Write what the function must do before anyone names a product. A requirement copied from a product's data sheet will always select that product.
+
+![A requirement that names no product.](../../images/diagrams/guides/art/tools-name-no-product.png){#fig-tools-name-no-product fig-alt="Write What You Need. Name No Product. If you copy a brochure, you will buy the brochure. Not like this: A product in disguise. 'Must have SuperScan AI'; Only one company can pass. Like this: A test anyone can take. 'Cut off a PC in 15 minutes'; You can time it. Ask someone from another team to read it: Can they tell which one you like? Then write it again. SuperScan AI is a made-up name, and 15 minutes is an example."}
 
 1. Use the [requirement record](#requirement-record). One record per function.
 2. Give each requirement an ID, a source, a way to test it and a pass mark.
@@ -349,6 +355,8 @@ How two tools share an estate depends on the function.
 
 Microsoft advises against running two products that do the same job on one device, because they can conflict and slow it down. Where both must run, it recommends turning off duplicate functions and setting mutual exclusions.[^sts-sxs] So in a pilot, one product protects and the other watches:
 
+![In a pilot, one product protects and the other watches.](../../images/diagrams/guides/art/tools-one-watches.png){#fig-tools-one-watches fig-alt="One Protects. One Watches. Two active tools on one PC can fight. The tool you have now: Active. It stops threats; Nothing changes for users. The one you are testing: Passive. It only watches; It tells you what it saw. Watching is not blocking: To test blocking, give each tool its own group of PCs. This is how Microsoft Defender Antivirus can run beside another product."}
+
 1. Keep today's product as the active antivirus.
 2. Run Microsoft Defender Antivirus in **passive mode** on the pilot devices. The device must be onboarded to Defender for Endpoint.[^sts-avcompat]
 3. On **Windows Server**, passive mode isn't automatic. Set the `ForceDefenderPassiveMode` registry value *before* onboarding the server.[^sts-avcompat]
@@ -383,6 +391,8 @@ A pilot is the exception. To compare detections, both tools need the same events
 ### Record the results
 
 For every test, record the technique, the time, whether each tool raised an alert, how long it took and what the analyst had to do. Record misses as carefully as hits. Log analyst hours each day: nobody remembers them accurately a month later.
+
+![Coverage needs a denominator (example numbers).](../../images/diagrams/guides/art/tools-covered-of-what.png){#fig-tools-covered-of-what fig-alt="'100 Percent Covered.' Of What? A tool cannot see what it never met. This is an example. The tool says: 100 of 100 PCs: All the ones it knows. Your own list says: 125 PCs: All the ones you have. So the real answer is: 80 percent. Who are the other 25? And if the tool has a PC that is not on your list? Fix the list. The numbers are made up."}
 
 **Done when.** Every test in the plan has a result for every tool, and coverage, effort and cost are filled in.
 
@@ -486,6 +496,8 @@ For every test, record the technique, the time, whether each tool raised an aler
 
 **A license already paid for is a reason to test a tool first, not a reason to choose it.** Equally, a familiar console is a reason to count retraining as a cost, not a reason to skip the pilot.
 
+![The four outcomes.](../../images/diagrams/guides/art/tools-four-endings.png){#fig-tools-four-endings fig-alt="Four Ways It Can End: All four are good answers, if you tested. Use what you own: It passed every 'must' Keep the special tool: It does something the other cannot. Use both: Each has its own part. Write down where the line is. Neither: Both failed a 'must'. Look again. We already paid for it: That is a reason to test it. It is not a reason to choose it."}
+
 **Done when.** The CISO has signed the decision, and the authorizing official has decided each remaining gap.
 
 ::: {.callout-important}
@@ -511,6 +523,8 @@ For every test, record the technique, the time, whether each tool raised an aler
 ## Step 7: Make the change safely {#step-7-make-the-change-safely}
 
 If G6 kept today's tool, skip to G8. Otherwise the main risk is a period when neither tool is watching.
+
+![Overlap, then remove.](../../images/diagrams/guides/art/tools-new-in-old-out.png){#fig-tools-new-in-old-out fig-alt="New One In. Then Old One Out. Never a day with nobody watching. Step 1, The old tool: Still on. Step 2, Add the new tool: On the same PC. Step 3, Does it report? Check, do not guess. Step 4, Now remove the old one: Then the next group. Turning off an old log system? Move its logs first. You may have to keep them for years."}
 
 1. **Move in rings,** each with exit criteria ([change safety](../b00-orientation/appendix-d-control-states-and-evidence.md#change-safety)).
 2. **Overlap, then remove.** The new tool must report from a device before the old one is removed.
@@ -552,6 +566,8 @@ If G6 kept today's tool, skip to G8. Otherwise the main risk is a period when ne
 ## Step 8: Retire the overlap and reassess {#step-8-retire-the-overlap-and-reassess}
 
 An old agent left running is still software with high privileges, still a cost, and no longer anyone's job.
+
+![What an old tool leaves behind.](../../images/diagrams/guides/art/tools-really-gone.png){#fig-tools-really-gone fig-alt="Is It Really Gone? Old tools leave things behind. The program: On a PC someone forgot. Its accounts and keys: They still open doors. Its safe list: Folders nobody scans. Your data: On their servers. The contract: It renews by itself. Searched, and found nothing? Did the same search find it before? If not, it proves nothing."}
 
 1. Uninstall the old tool everywhere. Remove the exclusions made for it.
 2. Remove its service accounts, API keys, firewall rules and SIEM connectors.

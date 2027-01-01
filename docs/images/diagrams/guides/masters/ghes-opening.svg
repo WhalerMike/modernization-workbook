@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. GitHub on Your Own Servers: For when a rule says &quot;GitHub&quot; and the code must stay in your building. Part 1, First: Ask why. Does a rule name GitHub? (If not, use Gitea); Get the license (One for each person). Part 2, The server: Hyper-V. Windows Server 2022 (The newest one GitHub lists); GitHub&#x27;s own image; Only the ports you use. Part 3, Sign-in: Entra ID. Only people you choose; With MFA. Part 4, The workers: Runners. On their own servers; Only for named projects. Keep it alive: Back it up (And test a restore); Upgrade on time (Each release has an end date). We wrote these steps from GitHub&#x27;s and Microsoft&#x27;s pages. We have not run them yet.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/ghes-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/github-enterprise-server-on-hyper-v.md</fmw:used-in>

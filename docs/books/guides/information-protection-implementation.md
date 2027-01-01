@@ -12,8 +12,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 20"
 review-status: approved
-reviewed-sha256: 539104f7bc2ac3f4b82d6631b502c527f2a90e0303290114973a10ec8be2d6b3
-last-reviewed: 2026-12-06
+reviewed-sha256: d8c24ea88563bd36c1e4920ab9ffd84bb136d4b44cc43c582609bc561dfcf84e
+last-reviewed: 2027-01-01
 ---
 # Information Protection with Microsoft Purview: An Implementation Guide
 
@@ -23,6 +23,8 @@ last-reviewed: 2026-12-06
 ## In this guide
 How an agency builds the information protection that [Book 20](../b20-information-protection/index.md) designs, as twelve gates an operator can run in order, one for each chapter of the book. First, how the guide and the book divide the work, government-cloud availability feature by feature with what isn't available in GCC, the order of the gates and the shells the commands run in. Then each gate: what done looks like, the Book 20 procedure to follow, a **Validate** step with read-only commands from Microsoft Learn and the result that passes, the federal requirements and KSIs it supports, and the evidence. Then the synthetic events, the dangers, what couldn't be verified, and where the operating artifacts already live.
 :::
+
+![The twelve gates on one page.](../../images/diagrams/guides/art/ipimpl-opening.png){#fig-ipimpl-opening fig-alt="Chapter overview. Protect the Data Itself: A label is not protection until it is on the file, and it works. Part 1, Decide: Gate 1. What data do we have?; Who owns it? Part 2, Label: Gates 2 to 4. Make the labels; Give them to people, in rings; Label the sites, too. Part 3, Lock: Gates 5 to 7. Turn on encryption; Protect mail; Open locked files in SharePoint. Part 4, Catch: Gates 8 and 9. Stop data from leaving; Label what people missed. Watch and prove it: Gates 10 to 12: Keep a record of use; Keep it out of AI chats; Test it, and file the proof. Each step starts small: a test, then a few people, then everyone."}
 
 ::: {.callout-tip}
 ## Watch, present or train
@@ -146,6 +148,8 @@ Read on Microsoft Learn on November 24, 2026, from "Plan for Microsoft Purview c
 
 : GCC gaps and their interim paths {.striped .hover}
 
+![What isn't in GCC yet, and the interim path (read November 24, 2026).](../../images/diagrams/guides/art/ipimpl-not-in-gcc-yet.png){#fig-ipimpl-not-in-gcc-yet fig-alt="Not in GCC Yet? Here Is What to Do. As of November 24, 2026. Check again before you plan. A default label for a whole library: Label files by rule, after they are saved. Extra sign-in checks for one site: Limit what people can do on their own PCs. Teams files in the big inventory: Look in SharePoint and OneDrive. Labels by themselves on phone apps: They get a label when they are saved. AI controls past Copilot: Block other AI sites on the PC. Write down the gap, and what you did: It is a decision, not a failure."}
+
 Licensing is the other half: many of these features need an E5- or G5-level plan or an add-on. Book 20 states the license each chapter needs, from the Microsoft Purview service description; a feature the tenant isn't licensed for is a licensing decision, recorded the same way.
 
 ## The order of the gates {#the-path-on-one-page}
@@ -168,6 +172,8 @@ Licensing is the other half: many of these features need an E5- or G5-level plan
 : The twelve gates of information protection {.striped .hover}
 
 The numbering follows the book, but three steps come early. **G10's first step** (confirm that auditing is on) runs in week one, because every later Validate step searches the audit log. **G5's activation check and recovery rehearsal** come before G3 publishes an encrypting label beyond ring 1, so nothing is encrypted that the agency can't recover. **G7's label integration** comes before G9 scans SharePoint and OneDrive, because the services can't read encrypted files until it's on. Otherwise: G2 needs G1; G3 needs G2; G4 needs G3's container labels; G6 needs G5; G8 and G9 need G3; G11 needs G3, G8 and G10; G12 runs once the others have their first evidence.
+
+![Three steps that come early.](../../images/diagrams/guides/art/ipimpl-three-early-steps.png){#fig-ipimpl-three-early-steps fig-alt="Three Steps Come Early: Do not wait for their turn. Week 1: turn on the log: Every later check needs it (Gate 10). Before you lock files: practice opening one: What if its owner is gone? (Gate 5). Before auto-labels: let SharePoint read them: Or it cannot scan them (Gate 7). The rest can go in order: The numbers follow the book."}
 
 ## Prerequisites {#prerequisites}
 
@@ -316,6 +322,8 @@ Labels reach users through label policies, a pilot first, with defaults for docu
 
 Labels applied to teams, Microsoft 365 groups and SharePoint sites set their privacy, guest access, sharing and unmanaged-device access; the files inside don't inherit them. Follow [Book 20, Chapter 04](../b20-information-protection/04-teams-groups-and-sharepoint-containers.md): the [container classes](../b20-information-protection/04-teams-groups-and-sharepoint-containers.md#b20-04-container-classes-and-their-settings), [prerequisites](../b20-information-protection/04-teams-groups-and-sharepoint-containers.md#b20-04-prerequisites) (group label support in Entra ID and the label sync) and [enforcement](../b20-information-protection/04-teams-groups-and-sharepoint-containers.md#b20-04-enforcement).
 
+![A site's label and a file's label do different jobs.](../../images/diagrams/guides/art/ipimpl-site-and-file-labels.png){#fig-ipimpl-site-and-file-labels fig-alt="A Label on the Box Is Not a Label on the Letter: Sites and files need their own. A label on the site: Who can come in?. Is it private?; Can guests join?; Can I use my own PC? A label on the file: Who can open it?. It can lock the file; The lock goes with the file. The files do not get the site's label: You have to label both."}
+
 **Done when.** Every CUI-bearing team and site carries the container label its class needs; new teams and sites require a label; and the guest, sharing and unmanaged-device tests pass.
 
 **GCC.** Container labels are available; authentication context through labels is on the engineering backlog (interim path above).
@@ -358,6 +366,8 @@ Labels applied to teams, Microsoft 365 groups and SharePoint sites set their pri
 ## Step 5: Rights Management and recovery {#step-5-rights-management-and-recovery}
 
 The Azure Rights Management service encrypts labeled content and mail. The agency decides activation and onboarding deliberately, and keeps a just-in-time way to recover encrypted content when its owner is gone. Follow [Book 20, Chapter 05](../b20-information-protection/05-rights-management-and-recovery.md): [the decisions](../b20-information-protection/05-rights-management-and-recovery.md#b20-05-decide-activation-onboarding-and-recovery), [activate and stage the service](../b20-information-protection/05-rights-management-and-recovery.md#how-activate-and-stage-the-rights-management-service) and [recover through a super user, just in time](../b20-information-protection/05-rights-management-and-recovery.md#how-recover-encrypted-content-through-a-super-user-just-in-time). The tenant key choice is [Book 12, Chapter 09](../b12-security-operations/09-data-protection-and-classification.md#keys-the-agency-controls).
+
+![Recovery of encrypted content, off until it's needed.](../../images/diagrams/guides/art/ipimpl-who-can-open-everything.png){#fig-ipimpl-who-can-open-everything fig-alt="Who Can Open Everything? Nobody, until you need it. Step 1, Most days: The feature is off. Nobody has it. Step 2, A file is locked: And its owner has left. Step 3, Ask, and get a yes: One person, a short time. Step 4, Open it. Turn it off. Write it down. Practice before you need it: And again every three months. This is the super user feature of Rights Management. Microsoft does not list it for GCC, so test it in your own tenant first."}
 
 **Done when.** The service is active; the onboarding control matches the ring; the super user feature is off with no standing super users; and the decryption-continuity test, including recovery, passes.
 
@@ -474,6 +484,8 @@ Until label integration is on, SharePoint and OneDrive can't search, scan, co-au
 
 Each DLP policy starts from a data outcome ("CUI isn't sent outside the agency except through the approved partner path"), runs in simulation as its pilot, then enforces ring by ring, with overrides and exceptions that stay narrow and expire. Follow [Book 20, Chapter 08](../b20-information-protection/08-dlp-and-endpoint-controls.md): [design from data outcomes](../b20-information-protection/08-dlp-and-endpoint-controls.md#design-from-data-outcomes), [workload DLP](../b20-information-protection/08-dlp-and-endpoint-controls.md#how-workload-dlp-from-simulation-to-enforcement) and [endpoint DLP on Windows](../b20-information-protection/08-dlp-and-endpoint-controls.md#how-endpoint-dlp-on-windows-devices). Book 12's first DLP baseline is in [Book 12, Chapter 09](../b12-security-operations/09-data-protection-and-classification.md).
 
+![A DLP policy from simulation to enforcement.](../../images/diagrams/guides/art/ipimpl-watch-then-block.png){#fig-ipimpl-watch-then-block fig-alt="Watch First. Then Block. How every rule goes live. Step 1, Test: Pretend to block. See what it catches. Step 2, Fix: Too many false alarms? Change it. Step 3, A few people: Now it is real. Step 4, Everyone: With a short list of exceptions. Each exception has an end date: Or it stays forever. This is the path for data loss prevention policies. Auto-labeling policies run in simulation first, too."}
+
 **Done when.** Every outcome has its policy in `Enable` for everyone in scope, the ring versions are retired, every exception is in the register with an expiry, and the synthetic content is blocked on each surface with an alert.
 
 **GCC.** DLP for SharePoint, OneDrive, email and Teams, endpoint DLP and the alerts dashboard are available; the simulation-mode dashboard isn't listed separately, so the program treats `TestWithoutNotifications` as the pilot whether or not the dashboard is there.
@@ -516,6 +528,8 @@ Each DLP policy starts from a data outcome ("CUI isn't sent outside the agency e
 
 What users didn't label is found by sensitive information types, custom types kept as code, exact data match and classifiers, and labeled by service-side policies that run in simulation first. Follow [Book 20, Chapter 09](../b20-information-protection/09-auto-labeling-and-sensitive-information-types.md): [the classifier ladder](../b20-information-protection/09-auto-labeling-and-sensitive-information-types.md#the-classifier-ladder), [custom types as code](../b20-information-protection/09-auto-labeling-and-sensitive-information-types.md#custom-types-as-code), [exact data match](../b20-information-protection/09-auto-labeling-and-sensitive-information-types.md#exact-data-match) and [service-side auto-labeling](../b20-information-protection/09-auto-labeling-and-sensitive-information-types.md#how-service-side-auto-labeling-from-simulation-to-rollout).
 
+![Test a custom type with what it should match and what it shouldn't.](../../images/diagrams/guides/art/ipimpl-find-and-skip.png){#fig-ipimpl-find-and-skip fig-alt="Teach It What to Find, and What to Skip: Test with both. It should catch this: A good sample. Made-up, but it looks real; Did it find it? It should skip this: A bad sample. It looks close, but it is not; Did it leave it alone? Never turn it on without a yes: The person who owns the data decides."}
+
 **Done when.** Every custom type matches its positive sample and not its negative one; each auto-labeling policy has a simulation precision record and moved to `Enable` only with the policy owner's approval; and no policy turned itself on after the seven-day option.
 
 **GCC.** Service-side auto-labeling and exact data match are available; named entity types and new Exchange conditions are in development; client-side auto-labeling on mobile is on the engineering backlog; custom trainable classifiers aren't listed.
@@ -556,6 +570,8 @@ What users didn't label is found by sensitive information types, custom types ke
 ## Step 10: Audit, insider risk and communication compliance {#step-10-audit-insider-risk-and-communication-compliance}
 
 Audit is the floor: on, retained and routed to the log platform. Insider Risk Management and Communication Compliance come only after a charter settles the privacy, legal and labor-relations questions. Follow [Book 20, Chapter 10](../b20-information-protection/10-audit-insider-risk-and-communication-compliance.md): [audit is the floor](../b20-information-protection/10-audit-insider-risk-and-communication-compliance.md#audit-is-the-floor), [turn on, retain and test Purview Audit](../b20-information-protection/10-audit-insider-risk-and-communication-compliance.md#how-turn-on-retain-and-test-purview-audit), [the charter](../b20-information-protection/10-audit-insider-risk-and-communication-compliance.md#the-charter-comes-first) and [insider risk and communication compliance](../b20-information-protection/10-audit-insider-risk-and-communication-compliance.md#how-insider-risk-management-and-communication-compliance-under-a-charter). Routing to the log platform is [Book 12, Chapter 04](../b12-security-operations/04-platform-and-m365-telemetry.md).
+
+![A charter comes before insider risk monitoring.](../../images/diagrams/guides/art/ipimpl-charter-first.png){#fig-ipimpl-charter-first fig-alt="Before You Watch People, Agree on the Rules: Logs come first. Watching people comes last. Step 1, Keep the log: Everyone needs this. Step 2, Write a charter: Privacy, legal and labor relations. Step 3, Name who may look: A short list. Step 4, Then turn it on: Not before. No charter? Then no watching. The log is still on. This is about Insider Risk Management and Communication Compliance."}
 
 **Done when.** Unified audit ingestion is on; the retention policies the evidence contract needs exist; the synthetic label events are found by search and in the log platform; and, where the charter is signed, the role groups hold only the people the role register names.
 

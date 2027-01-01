@@ -4,7 +4,8 @@
 <desc id="figure-desc">The Number Got Better. The User Did Not. A fast answer may come from the wrong place. This is a lab example. Straight to the service: No box in the middle. Connect: 21 ms; First words: 85 ms. Through an inspecting box: It answers for the service. Connect: 3 ms. Looks great!; First words: 2,090 ms. Do not trust &quot;connect&quot; alone: Look at who signed the certificate, and when the first words arrive. These numbers come from a simulated network, not from any product or agency.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/netdiag-fast-but-wrong</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/network-diagnostics.md</fmw:used-in>

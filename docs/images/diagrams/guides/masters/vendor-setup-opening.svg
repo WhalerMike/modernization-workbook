@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Connect SailPoint and ServiceNow: Four parts, in this order. Practice in a test system first. Part 1, Part A: SailPoint can see. HR: who works here; AD and Entra ID: their accounts; Did something change? Part 2, Part B: ServiceNow&#x27;s front door. People ask here; Problems land here. Part 3, Part C: Do the work. A flow makes the change; A change record for it. Part 4, Part D: Service accounts. A form for each request; Checked before a person looks. Before you start: We read these steps. We have not run them (Check each button name in your version). Let it look first. Let it change things later.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/vendor-setup-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/snow-sailpoint-vendor-setup.md</fmw:used-in>

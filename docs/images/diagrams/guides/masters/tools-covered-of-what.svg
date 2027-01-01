@@ -4,7 +4,8 @@
 <desc id="figure-desc">&quot;100 Percent Covered.&quot; Of What? A tool cannot see what it never met. This is an example. The tool says: 100 of 100 PCs: All the ones it knows. Your own list says: 125 PCs: All the ones you have. So the real answer is: 80 percent. Who are the other 25? And if the tool has a PC that is not on your list? Fix the list. The numbers are made up.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/tools-covered-of-what</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/security-tool-selection-implementation.md</fmw:used-in>

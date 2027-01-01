@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Choose a Security Tool by Testing It: A list of features says what it could do. A test says what it did. Part 1, Know: Gates 1 and 2. What do we own?; What must it do? (Name no product). Part 2, Test: Gates 3 to 5. Pick two or three; Agree on the pass mark first; Run them side by side. Part 3, Decide: Gate 6. What did each one miss?; Sign it, with the reasons. Part 4, Move: Gates 7 and 8. New one in, then old one out; Retire the old one. Stop early: One tool does the job, and nothing overlaps? (Write that down. You are done.). Start with the tool whose contract ends first.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/tools-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/security-tool-selection-implementation.md</fmw:used-in>

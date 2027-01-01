@@ -4,7 +4,8 @@
 <desc id="figure-desc">Do Not Save Money by Going Blind: What to cut first. 1. Logs that arrive twice: Cut one. 2. Events nobody needs: Stop them at the source. 3. Logs that are not about security: Put them somewhere cheaper. 4. Copies that Defender already has: It keeps 30 days. Never: a log that a rule reads: In cheap storage, the rule cannot read it. After each cut, test the rules again: Do they still go off?</desc>
 <metadata id="figure-record">
   <fmw:id>guides/sentinel-cut-this-first</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/sentinel-implementation.md</fmw:used-in>

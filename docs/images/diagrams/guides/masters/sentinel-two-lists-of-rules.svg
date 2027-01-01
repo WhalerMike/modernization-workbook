@@ -4,7 +4,8 @@
 <desc id="figure-desc">The Rule in the Code. The Rule in the Portal. Are they the same? In the code: What you agreed to. Two people looked at it; You can see who changed it. In the portal: What is really running. Someone turned one off; Someone added one by hand. Compare them each month: Every difference is a change that nobody wrote down.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/sentinel-two-lists-of-rules</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/sentinel-implementation.md</fmw:used-in>

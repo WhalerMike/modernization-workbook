@@ -23,6 +23,8 @@ When Copilot is slow at one site, the firewall gets blamed first. Sometimes that
 Four steps: scope the case, collect evidence, write findings, and review them. The [network diagnostics kit](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/network-diagnostics) does the collecting and checking. Its first workload profile is Microsoft 365 Copilot. The kit has been run against a simulated network and its own tests, not against a live tenant or an agency's network.
 :::
 
+![The guide on one page.](../../images/diagrams/guides/art/netdiag-opening.png){#fig-netdiag-opening fig-alt="Chapter overview. Is It the Network? Prove It. Copilot is slow at one site. Everyone blames the firewall. Look first. Part 1, Ask: Step 1. Which site?; When?; Who said we may test? Part 2, Measure: Step 2. Run Microsoft's test; Run our kit; Try another path, too. Part 3, Write: Step 3. What happened; Why, if you can prove it. Part 4, Check: Step 4. Someone else reads it; Then change one thing. Be honest about what you know: It is possible; It looks right; It is proved. Say what you saw. Do not say more."}
+
 This guide builds on three chapters and doesn't repeat them. [Book 09, Chapter 12](../b09-network/12-microsoft-365-traffic.md) explains why Microsoft's bypass guidance collides with an inspect-everything boundary, and how a documented exception resolves it. [Book 08, Chapter 02](../b08-ddi/02-split-brain-dns.md) covers resolvers that give different answers. [Book 10, Chapter 09](../b10-cloud-boundary/09-equivalents-and-exceptions.md) sets the rule for substitute signals: label them derived. What those chapters don't give is the step-by-step test that shows which condition a site is in.
 
 ## What each check can and can't show
@@ -42,6 +44,8 @@ This guide builds on three chapters and doesn't repeat them. [Book 09, Chapter 1
 : The checks and their limits {.striped .hover}
 
 **A low TCP time can be bad news.** An inspecting proxy completes the TCP connection itself, so the number improves while the user's experience gets worse. In the worked example below, TCP connect time fell from 21 ms to 3 ms on the path that delayed the response by two seconds. Read `TLS-ISSUER` before any latency figure.
+
+![A fast connect time can hide a slow answer (simulated network).](../../images/diagrams/guides/art/netdiag-fast-but-wrong.png){#fig-netdiag-fast-but-wrong fig-alt="The Number Got Better. The User Did Not. A fast answer may come from the wrong place. This is a lab example. Straight to the service: No box in the middle. Connect: 21 ms; First words: 85 ms. Through an inspecting box: It answers for the service. Connect: 3 ms. Looks great!; First words: 2,090 ms. Do not trust 'connect' alone: Look at who signed the certificate, and when the first words arrive. These numbers come from a simulated network, not from any product or agency."}
 
 **A capture alone won't settle inspection.** TLS 1.3 encrypts the server's certificate,[^nd-rfc] so a packet capture no longer shows who issued it. The kit's probe makes its own connection and reads the issuer directly.
 
@@ -71,6 +75,8 @@ A proxy automatic configuration (PAC) file tells a browser which addresses go di
 
 Read the two route checks together. If `PAC-ROUTE` passes and `ENDPOINT-ROUTE` fails, clients are obeying a PAC file that's wrong. If both fail, something isn't following the file.
 
+![The endpoint list, the PAC file and what clients did.](../../images/diagrams/guides/art/netdiag-three-lists.png){#fig-netdiag-three-lists fig-alt="Three Lists That Should Agree: When they do not, find out which one is wrong. Microsoft's list: Where traffic should go. Your PAC file: Where you told the PCs to go. What the PCs did: Where it really went. The PCs follow the file, but it is the wrong place: Fix the file. The PCs do not follow the file: Something else is steering. Microsoft's list is the boss: Do not build your own from what you captured."}
+
 **Route and decryption are separate questions.** Microsoft treats bypassing a proxy and bypassing decryption as separate decisions: a proxy can stay in the path without decrypting.[^nd-tls] A failed route check doesn't show that traffic was inspected, and a passed one doesn't show that it wasn't. `TLS-ISSUER` answers that.
 
 The list is the authority, not the capture. Microsoft says not to build Microsoft 365 definitions, such as URLs and domains, from network traces.[^nd-tls] A PAC file also can't steer Teams media, which has no names; check that against routes and firewall rules.
@@ -80,6 +86,8 @@ Each result becomes one evidence record: what was expected, what was observed, t
 ## Step 3: Write findings
 
 Keep what happened apart from why. A finding is either an **observation** or a **cause**, and carries one of four confidence levels.
+
+![An observation is not a cause.](../../images/diagrams/guides/art/netdiag-what-and-why.png){#fig-netdiag-what-and-why fig-alt="'What Happened?' Is Not 'Why?': Write them down apart. What happened: You saw it. The test failed; At this site, at this time. Why: Did you prove it?. Change one thing; Test again; Did the problem go away? Two results from one report count as one: They can share the same mistake."}
 
 | Level | Meaning | What the validator requires |
 |---|---|---|
@@ -125,6 +133,8 @@ This kit tests a path when someone runs it. It doesn't watch the path overnight.
 | Storage | Azure Monitor metrics, 30 days by default; Log Analytics, for as long as you choose | Decide the history you need before you start |
 
 : Connection Monitor's concepts, and what each one means for a rollout {.striped .hover}
+
+![A test on demand, and monitoring between tests.](../../images/diagrams/guides/art/netdiag-photo-and-camera.png){#fig-netdiag-photo-and-camera fig-alt="A Test Is a Photo. Monitoring Is a Camera. You need both. This kit: A photo. You run it; It looks at one path, now; It can help prove a cause. Connection Monitor: A camera. It runs day and night; It tells you when something changed; It cannot say why. No data is not good news: It shows as 'Indeterminate'. That is not a pass."}
 
 **It has the same blind spot as any TCP test.** Its round-trip time is the time to whatever answers, so an inspecting proxy can make a path look faster. It also can't name the hop at fault on an on-premises network, and it doesn't check a PAC file. *Design guidance:* let Connection Monitor show when a path changed, then run this kit to find out what changed.
 

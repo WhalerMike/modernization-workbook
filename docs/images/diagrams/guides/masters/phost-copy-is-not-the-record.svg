@@ -4,7 +4,8 @@
 <desc id="figure-desc">The Copy Is Not the Record: Code from outside waits in its own place. Step 1, Outside: Someone else&#x27;s code. Step 2, The copy: It updates by itself. Nobody uses it yet. Step 3, A person looks: And asks to bring it in. Step 4, The record: Checked and signed. Why wait? The copy skips our checks. The record does not.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/phost-copy-is-not-the-record</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/platform-host-implementation.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three Steps Come Early: Do not wait for their turn. Week 1: turn on the log: Every later check needs it (Gate 10). Before you lock files: practice opening one: What if its owner is gone? (Gate 5). Before auto-labels: let SharePoint read them: Or it cannot scan them (Gate 7). The rest can go in order: The numbers follow the book.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/ipimpl-three-early-steps</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/information-protection-implementation.md</fmw:used-in>

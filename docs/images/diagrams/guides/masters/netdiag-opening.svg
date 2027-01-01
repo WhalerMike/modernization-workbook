@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Is It the Network? Prove It. Copilot is slow at one site. Everyone blames the firewall. Look first. Part 1, Ask: Step 1. Which site?; When?; Who said we may test? Part 2, Measure: Step 2. Run Microsoft&#x27;s test; Run our kit; Try another path, too. Part 3, Write: Step 3. What happened; Why, if you can prove it. Part 4, Check: Step 4. Someone else reads it; Then change one thing. Be honest about what you know: It is possible; It looks right; It is proved. Say what you saw. Do not say more.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/netdiag-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/network-diagnostics.md</fmw:used-in>

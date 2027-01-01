@@ -4,7 +4,8 @@
 <desc id="figure-desc">Is This the Right File? Check before you install, every time. Step 1, Download it: From the maker. Step 2, Get its fingerprint: The SHA-256. Step 3, Does it match the list? Every character. Step 4, Yes? Install it: No? Stop. A new version means a new list: And someone else has to approve it.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/phost-right-file</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/platform-host-implementation.md</fmw:used-in>
