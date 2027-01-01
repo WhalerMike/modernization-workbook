@@ -13,7 +13,7 @@ configuration instead:
 
 1. Read _quarto.yml and newlook/_quarto-newlook.yml.
 2. Replace the navbar with one generated from the folders (Learning
-   paths, Books, Guides, Workbooks, Watch, Reference), so new books, guides,
+   paths, Books, How-to guides, Build with code, Watch, Reference), so new books, guides,
    learning paths and workbooks appear in it by themselves.
 3. Keep the current sidebars, and add each book's Word edition to its section.
 4. Append the overlay's render list, pre- and post-render scripts, resources,
@@ -110,6 +110,8 @@ def navbar(root: Path, base_nav: dict) -> dict:
                 reference.append({"text": "---"})
             reference += copy.deepcopy(item["menu"])
     reference += [{"text": "---"},
+                  # Where each assessment finding gets fixed, who owns it, and what shows it is ready to close.
+                  {"href": "docs/new-look/findings.md", "text": "From findings to action"},
                   {"href": "docs/new-look/gcc-availability.md", "text": "GCC availability"},
                   {"href": "docs/evaluations/index.md", "text": "Evaluations"},
                   {"href": "docs/downloads.md", "text": "Downloads"},
@@ -135,8 +137,8 @@ def navbar(root: Path, base_nav: dict) -> dict:
             {"href": "docs/new-look/tasks.md", "text": "Tasks"},
             {"text": "Learning paths", "menu": paths_menu},
             {"text": "Books", "menu": books},
-            {"text": "Guides", "menu": guides},
-            {"text": "Workbooks", "menu": workbooks},
+            {"text": "How-to guides", "menu": guides},
+            {"text": "Build with code", "menu": workbooks},
             {"text": "Watch", "menu": [{"href": "docs/presentations/watch.md", "text": "Videos"},
                                        {"href": "docs/presentations/index.md", "text": "Presentations"},
                                        {"href": "docs/start-here.md", "text": "Start here"}]},
