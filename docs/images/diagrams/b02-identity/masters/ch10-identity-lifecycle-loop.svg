@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1024" viewBox="0 0 1536 1024" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Identity lifecycle loop</title>
+<desc id="figure-desc">Authoritative sources, HR, contractor and personnel security records, send identity events to four lifecycle events: joiner, mover, leaver and rehire. Normalization and provisioning matches, standardizes and provisions the records into Microsoft Entra ID. Access is then derived through dynamic groups, administrative units, access packages and application roles, and reaches Microsoft 365, Azure, SaaS and on-premises applications, data platforms and infrastructure. Below, continuous validation has four parts: access reviews, lifecycle workflows, monitoring and drift detection, and evidence and reporting. Lines run from resources to evidence and from access reviews back to the lifecycle events.</desc>
+<metadata id="figure-record">
+  <fmw:id>b02-identity/ch10-identity-lifecycle-loop</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>2</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b02-identity/10-migrating-and-governing.md</fmw:used-in>
+  <fmw:source>docs/books/b02-identity/10-migrating-and-governing.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b02-identity/art/ch10-identity-lifecycle-loop.png</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f3f8c"/><stop offset="1" stop-color="#082a63"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="cl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d6eafd"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="cl-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fae78"/><stop offset="1" stop-color="#15945c"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="gR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfeedd"/><stop offset="1" stop-color="#cfeedd"/></linearGradient></defs>
+<rect id="background" width="1536" height="1024" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="38" y="45" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="46.2" font-weight="700" fill="#0a1a78" letter-spacing="-.2">Identity Lifecycle Loop</text>
+<text x="38" y="76" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.68" font-weight="400" fill="#1f3f9a" letter-spacing="-.1">Authoritative data drives identity. Identity drives access. Continuous validation closes the loop.</text>
+</g>
+<g id="chapter" data-name="chapter">
+<rect x="1164" y="7" width="336" height="88" rx="6" fill="#dfe9f8" stroke="#c5d6ee" stroke-width="1"/>
+<text x="1182" y="33" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.48" font-weight="600" fill="#0b2a5b">Federal Modernization Workbook</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.59"><tspan x="1182" y="57" font-weight="500" fill="#0b2a5b">Book 02 – Identity &amp; Directory</tspan><tspan x="1182" y="80.7" font-weight="500" fill="#0b2a5b">Chapter 10 – Migrating and Governing</tspan></text>
+</g>
+<g id="authoritative-sources" data-name="authoritative-sources">
+<rect x="40" y="94" width="866" height="193" rx="8" fill="#eaf3fd" stroke="#a9cdf2" stroke-width="1.4"/>
+<text x="470" y="117" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="700" fill="#0b2a5b" text-anchor="middle">Authoritative Sources</text>
+<text x="470" y="138" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.33" font-weight="500" fill="#0b2a5b" text-anchor="middle">Trusted data about people, roles and status</text>
+<rect x="50" y="151" width="269" height="126" rx="7" fill="#dcebfd" stroke="#a9cdf2" stroke-width="1.4"/>
+<circle cx="89" cy="186" r="27" fill="#fff" stroke="#0b3fb8" stroke-width="2.4"/>
+<g id="icon-fluent-person-accounts-24-filled-1" data-fmw-icon="fluent/person_accounts_24_filled.svg" data-fmw-icon-sha256="58cdb8818aecff21c759a78a2fc35691564d11c575ba036b999aac72bd59e173" transform="translate(69.83 166.83) scale(1.59732)" fill="url(#ci-blue)"><path d="M13 14.05V14H4.25C3.01 14 2 15 2 16.25v.92q0 .88.51 1.6Q4.85 22 10 22q.53 0 1.04-.03-.04-.23-.04-.47v-5c0-1.2.86-2.22 2-2.45M10 2a5 5 0 1 1 0 10 5 5 0 0 1 0-10m4 13h-.5c-.83 0-1.5.67-1.5 1.5v5c0 .83.67 1.5 1.5 1.5h8c.83 0 1.5-.67 1.5-1.5v-5c0-.83-.67-1.5-1.5-1.5H21v-1.25c0-.97-.78-1.75-1.75-1.75h-3.5c-.97 0-1.75.78-1.75 1.75zm1.5-1.25q.02-.23.25-.25h3.5q.23.02.25.25V15h-4z"/></g>
+<text x="129" y="180" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#0b2a5b">HR</text>
+<circle cx="133.3" cy="199.64" r="2.24" fill="#1f2a44"/>
+<text x="142.54" y="204" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.86" font-weight="400" fill="#1f2a44">Employees</text>
+<circle cx="133.3" cy="218.92" r="2.24" fill="#1f2a44"/>
+<text x="142.54" y="223.27" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.86" font-weight="400" fill="#1f2a44">Position, org, location</text>
+<circle cx="133.3" cy="238.19" r="2.24" fill="#1f2a44"/>
+<text x="142.54" y="242.54" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.86" font-weight="400" fill="#1f2a44">Hire, transfer, termination</text>
+<circle cx="133.3" cy="257.46" r="2.24" fill="#1f2a44"/>
+<text x="142.54" y="261.82" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.86" font-weight="400" fill="#1f2a44">Status changes</text>
+<rect x="334" y="151" width="273" height="126" rx="7" fill="#d8f0e3" stroke="#a5dcc2" stroke-width="1.4"/>
+<circle cx="373" cy="186" r="27" fill="#fff" stroke="#0a7a4b" stroke-width="2.4"/>
+<g id="icon-office-1" data-fmw-original="fmw:color:office" transform="translate(355.18 168.18) scale(0.74)"><rect x="4" y="16" width="17" height="28" rx="1.5" fill="url(#cl-green)"/><rect x="22.5" y="3" width="21" height="41" rx="1.5" fill="url(#ci-green)"/><path d="M8.5 23H16.5M8.5 29.5H16.5M8.5 36H16.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="27" y="8.5" width="4" height="4" rx="0.5" fill="#fff"/><rect x="35" y="8.5" width="4" height="4" rx="0.5" fill="#fff"/><rect x="27" y="16" width="4" height="4" rx="0.5" fill="#fff"/><rect x="35" y="16" width="4" height="4" rx="0.5" fill="#fff"/><rect x="27" y="23.5" width="4" height="4" rx="0.5" fill="#fff"/><rect x="35" y="23.5" width="4" height="4" rx="0.5" fill="#fff"/><rect x="27" y="31" width="4" height="4" rx="0.5" fill="#fff"/><rect x="35" y="31" width="4" height="4" rx="0.5" fill="#fff"/><rect x="1.5" y="43" width="45" height="2.6" rx="1" fill="url(#ci-green)"/></g>
+<text x="413" y="180" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#0b2a5b">Contractor</text>
+<circle cx="417.6" cy="199.25" r="2.45" fill="#1f2a44"/>
+<text x="427.68" y="204" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.12" font-weight="400" fill="#1f2a44">Vendor records</text>
+<circle cx="417.6" cy="218.54" r="2.45" fill="#1f2a44"/>
+<text x="427.68" y="223.3" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.12" font-weight="400" fill="#1f2a44">Contract details</text>
+<circle cx="417.6" cy="237.84" r="2.45" fill="#1f2a44"/>
+<text x="427.68" y="242.59" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.12" font-weight="400" fill="#1f2a44">Start, extension, end</text>
+<circle cx="417.6" cy="257.14" r="2.45" fill="#1f2a44"/>
+<text x="427.68" y="261.89" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.12" font-weight="400" fill="#1f2a44">Role and sponsor</text>
+<rect x="621" y="151" width="275" height="126" rx="7" fill="#feeab8" stroke="#f0c766" stroke-width="1.4"/>
+<circle cx="660" cy="186" r="27" fill="#fff" stroke="#c86f00" stroke-width="2.4"/>
+<g id="icon-card-1" data-fmw-original="fmw:color:card" transform="translate(642.18 168.18) scale(0.74)"><rect x="2" y="8" width="44" height="32" rx="4.5" fill="url(#ci-orange)"/><rect x="7" y="15" width="11" height="9" rx="1.8" fill="#ffd35c"/><path d="M7 19.5H18M12.5 15V24" fill="none" stroke="#b98a12" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><rect x="7" y="30" width="18" height="3" rx="1.5" fill="#feeab8"/><circle cx="36" cy="18" r="4.4" fill="#feeab8"/><path d="M28.5 31.5C28.5 26.5 31.5 24.6 36 24.6S43.5 26.5 43.5 31.5Z" fill="#feeab8"/></g>
+<text x="700" y="180" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#0b2a5b">Personnel Security</text>
+<circle cx="704.6" cy="199.25" r="2.45" fill="#1f2a44"/>
+<text x="714.68" y="204" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.12" font-weight="400" fill="#1f2a44">Clearance status</text>
+<circle cx="704.6" cy="218.54" r="2.45" fill="#1f2a44"/>
+<text x="714.68" y="223.3" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.12" font-weight="400" fill="#1f2a44">Eligibility</text>
+<circle cx="704.6" cy="237.84" r="2.45" fill="#1f2a44"/>
+<text x="714.68" y="242.59" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.12" font-weight="400" fill="#1f2a44">Access requirements</text>
+<circle cx="704.6" cy="257.14" r="2.45" fill="#1f2a44"/>
+<text x="714.68" y="261.89" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.12" font-weight="400" fill="#1f2a44">Investigation updates</text>
+</g>
+<g id="identity-events" data-name="identity-events">
+<path d="M317 288V311H349M620 288V311H588" stroke="#4b5b7a" stroke-width="2.6" fill="none" stroke-linejoin="round"/>
+<text x="468" y="309" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.85" font-weight="700" fill="#0b2a5b" text-anchor="middle">Identity events</text>
+<text x="469" y="329" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.54" font-weight="500" fill="#1f2a44" text-anchor="middle">(create, update, disable, rehire)</text>
+<path d="M459 336.5L468 350L477 336.5Z" fill="#4b5b7a"/>
+</g>
+<g id="identity-lifecycle-events" data-name="identity-lifecycle-events">
+<rect x="40" y="350" width="682" height="229" rx="8" fill="#eaf3fd" stroke="#a9cdf2" stroke-width="1.4"/>
+<text x="388" y="373" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="700" fill="#0b2a5b" text-anchor="middle">Identity Lifecycle Events</text>
+<text x="394" y="395" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.54" font-weight="500" fill="#0b2a5b" text-anchor="middle">Real-world changes drive identity and access</text>
+<rect x="51" y="406" width="167" height="163" rx="6" fill="#cbe3fc" stroke="#8dbdf0" stroke-width="1.4"/>
+<circle cx="79" cy="431" r="18" fill="#0b3fb8"/>
+<path d="M70 431H88M79 422V440" stroke="#fff" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<text x="109" y="437" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.48" font-weight="700" fill="#0b2a5b">Joiner</text>
+<circle cx="63.15" cy="465.84" r="2.14" fill="#1f2a44"/>
+<text x="71.97" y="470" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.23" font-weight="400" fill="#1f2a44">New hire or contractor</text>
+<circle cx="63.15" cy="485.25" r="2.14" fill="#1f2a44"/>
+<text x="71.97" y="489.4" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.23" font-weight="400" fill="#1f2a44">Create identity</text>
+<circle cx="63.15" cy="504.65" r="2.14" fill="#1f2a44"/>
+<text x="71.97" y="508.81" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.23" font-weight="400" fill="#1f2a44">Assign baseline access</text>
+<circle cx="63.15" cy="524.05" r="2.14" fill="#1f2a44"/>
+<text x="71.97" y="528.21" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.23" font-weight="400" fill="#1f2a44">Start onboarding</text>
+<rect x="230" y="406" width="166" height="163" rx="6" fill="#cdebdb" stroke="#8fd6b8" stroke-width="1.4"/>
+<circle cx="258" cy="431" r="18" fill="#0a7a4b"/>
+<path d="M249 427H264M267 436H252" stroke="#fff" stroke-width="2.4" fill="none" stroke-linejoin="round"/>
+<path d="M263.0 423L269 427L263.0 431Z" fill="#fff"/>
+<path d="M253.0 432L247 436L253.0 440Z" fill="#fff"/>
+<text x="288" y="437" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.48" font-weight="700" fill="#0b2a5b">Mover</text>
+<circle cx="242.05" cy="465.97" r="2.07" fill="#1f2a44"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="12.81"><tspan x="250.59" y="470" font-weight="400" fill="#1f2a44">Change role, org,</tspan><tspan x="250.59" y="485.86" font-weight="400" fill="#1f2a44">location</tspan></text>
+<circle cx="242.05" cy="500.62" r="2.07" fill="#1f2a44"/>
+<text x="250.59" y="504.65" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="12.81" font-weight="400" fill="#1f2a44">Re-derive entitlements</text>
+<circle cx="242.05" cy="519.41" r="2.07" fill="#1f2a44"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="12.81"><tspan x="250.59" y="523.44" font-weight="400" fill="#1f2a44">Remove no-longer-valid</tspan><tspan x="250.59" y="539.3" font-weight="400" fill="#1f2a44">access</tspan></text>
+<circle cx="242.05" cy="554.06" r="2.07" fill="#1f2a44"/>
+<text x="250.59" y="558.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="12.81" font-weight="400" fill="#1f2a44">Apply new access</text>
+<rect x="407" y="406" width="153" height="163" rx="6" fill="#fee3a0" stroke="#f0c040" stroke-width="1.4"/>
+<circle cx="435" cy="431" r="18" fill="#c86f00"/>
+<path d="M426 431H444" stroke="#fff" stroke-width="3" fill="none" stroke-linejoin="round"/>
+<text x="465" y="437" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.48" font-weight="700" fill="#0b2a5b">Leaver</text>
+<circle cx="418.9" cy="466.17" r="1.97" fill="#1f2a44"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="12.18"><tspan x="427.02" y="470" font-weight="400" fill="#1f2a44">Terminate or contract</tspan><tspan x="427.02" y="485.08" font-weight="400" fill="#1f2a44">end</tspan></text>
+<circle cx="418.9" cy="499.12" r="1.97" fill="#1f2a44"/>
+<text x="427.02" y="502.94" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="12.18" font-weight="400" fill="#1f2a44">Disable identity</text>
+<circle cx="418.9" cy="516.98" r="1.97" fill="#1f2a44"/>
+<text x="427.02" y="520.81" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="12.18" font-weight="400" fill="#1f2a44">Remove all access</text>
+<circle cx="418.9" cy="534.84" r="1.97" fill="#1f2a44"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="12.18"><tspan x="427.02" y="538.67" font-weight="400" fill="#1f2a44">Retain records per</tspan><tspan x="427.02" y="553.75" font-weight="400" fill="#1f2a44">policy</tspan></text>
+<rect x="572" y="406" width="146" height="163" rx="6" fill="#dccffa" stroke="#b79df0" stroke-width="1.4"/>
+<circle cx="600" cy="431" r="18" fill="#5a1fcf"/>
+<g id="loop-1" data-fmw-original="fmw:marker:loop">
+<path d="M591.54 427.92A9 9 0 0 1 607.63 426.23" stroke="#fff" stroke-width="2.16" fill="none"/>
+<path d="M605.07 427.83L610.2 424.63L609.17 430.68Z" fill="#fff"/>
+<path d="M608.46 434.08A9 9 0 0 1 592.37 435.77" stroke="#fff" stroke-width="2.16" fill="none"/>
+<path d="M594.93 434.17L589.8 437.37L590.83 431.32Z" fill="#fff"/>
+</g>
+<text x="630" y="437" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.48" font-weight="700" fill="#0b2a5b">Rehire</text>
+<circle cx="583.75" cy="466.37" r="1.87" fill="#1f2a44"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="11.55"><tspan x="591.45" y="470" font-weight="400" fill="#1f2a44">Former</tspan><tspan x="591.45" y="484.3" font-weight="400" fill="#1f2a44">employee/contractor</tspan></text>
+<circle cx="583.75" cy="497.61" r="1.87" fill="#1f2a44"/>
+<text x="591.45" y="501.24" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="11.55" font-weight="400" fill="#1f2a44">Re-validate status</text>
+<circle cx="583.75" cy="514.55" r="1.87" fill="#1f2a44"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="11.55"><tspan x="591.45" y="518.18" font-weight="400" fill="#1f2a44">Re-derive access from</tspan><tspan x="591.45" y="532.48" font-weight="400" fill="#1f2a44">current data</tspan></text>
+<circle cx="583.75" cy="545.79" r="1.87" fill="#1f2a44"/>
+<text x="591.45" y="549.42" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="11.55" font-weight="400" fill="#1f2a44">Apply current policies</text>
+</g>
+<g id="normalization-and-provisioning" data-name="normalization-and-provisioning">
+<g id="connector-1">
+<path d="M375 603L363.45 579.2L375 584.91L386.55 579.2Z" fill="#1c4b91"/>
+<path d="M375 579L375 586.34" stroke="#1c4b91" stroke-width="7" fill="none" stroke-linecap="round"/></g>
+<rect x="51" y="605" width="671" height="141" rx="8" fill="#e3effd" stroke="#b9d4f2" stroke-width="1.3"/>
+<g id="icon-fluent-merge-24-filled-1" data-fmw-icon="fluent/merge_24_filled.svg" data-fmw-icon-sha256="ef89b20494ac9597718dbab6c4229ea95dc1f5be646c2bbda08e65a9731b27c4" transform="translate(77.92 615.92) scale(2.83968)" fill="url(#ci-blue)"><path d="M3 7a1 1 0 0 1 1-1h2.76a4 4 0 0 1 2.83 1.17l2.95 2.95a3 3 0 0 0 2.12.88h3.92L15.3 7.71a1 1 0 0 1 1.42-1.41l5 5a1 1 0 0 1 0 1.4l-5 5a1 1 0 0 1-1.42-1.4l3.3-3.3h-3.97a3 3 0 0 0-2.08.88l-2.95 2.95A4 4 0 0 1 6.76 18H4a1 1 0 1 1 0-2h2.76a2 2 0 0 0 1.41-.59l2.95-2.95a5 5 0 0 1 .54-.46 5 5 0 0 1-.54-.46L8.17 8.59A2 2 0 0 0 6.76 8H4a1 1 0 0 1-1-1"/></g>
+<text x="175" y="634" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.37" font-weight="700" fill="#0b2a5b" letter-spacing="-.1">Normalization and Provisioning</text>
+<text x="175" y="656" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.17" font-weight="500" fill="#0b2a5b">Normalize, validate, enrich and provision identities</text>
+<circle cx="179.55" cy="675.31" r="2.41" fill="#1f2a44"/>
+<text x="189.49" y="680" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.91" font-weight="400" fill="#1f2a44">De-duplicate and match records</text>
+<circle cx="179.55" cy="693.49" r="2.41" fill="#1f2a44"/>
+<text x="189.49" y="698.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.91" font-weight="400" fill="#1f2a44">Apply attribute and naming standards</text>
+<circle cx="179.55" cy="711.67" r="2.41" fill="#1f2a44"/>
+<text x="189.49" y="716.35" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.91" font-weight="400" fill="#1f2a44">Provision and update Entra ID</text>
+<circle cx="179.55" cy="729.84" r="2.41" fill="#1f2a44"/>
+<text x="189.49" y="734.53" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.91" font-weight="400" fill="#1f2a44">Trigger downstream updates (groups, roles, apps)</text>
+</g>
+<g id="microsoft-entra-id" data-name="microsoft-entra-id">
+<rect x="750" y="352" width="214" height="379" rx="9" fill="#0b2a5b" opacity=".05"/>
+<rect x="751" y="351.5" width="212" height="377.5" rx="8" fill="#0b2a5b" opacity=".08"/>
+<rect x="751" y="350" width="212" height="376" rx="8" fill="url(#tB)" stroke="#4d93e0" stroke-width="1.6"/>
+<path d="M751 409V360a10 10 0 0 1 10-10H953a10 10 0 0 1 10 10V409Z" fill="url(#hB)"/>
+<text x="858" y="377" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.53" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-.1">Microsoft Entra ID</text>
+<text x="858" y="398" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.91" font-weight="500" fill="#fff" text-anchor="middle">Cloud identity and policy</text>
+<g id="icon-entra-id-1" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(801 428) scale(6.22222)">
+<path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
+  <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
+  <polygon points="4.636 10.199 4.688 10.231 9 12.927 9.001 12.927 9.001 12.927 9.001 5.276 9 5.275 4.636 10.199" fill="#cbf8ff"/>
+  <path d="m17.324,12.078c.751-.469.902-1.457.323-2.111l-4.921-5.551c-.397-.185-.842-.291-1.313-.291-.925,0-1.752.399-2.302,1.026l-.109.123h0s4.364,4.924,4.364,4.924h0s0,0,0,0l-4.365,2.728v4.073c.287,0,.573-.078.823-.234l7.5-4.688Z" fill="#074793"/>
+  <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
+  <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
+</g>
+<circle cx="777.6" cy="570.25" r="2.45" fill="#1f2a44"/>
+<text x="787.68" y="575" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.12" font-weight="400" fill="#1f2a44">User and group objects</text>
+<circle cx="777.6" cy="593.86" r="2.45" fill="#1f2a44"/>
+<text x="787.68" y="598.62" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.12" font-weight="400" fill="#1f2a44">Authoritative attributes</text>
+<circle cx="777.6" cy="617.48" r="2.45" fill="#1f2a44"/>
+<text x="787.68" y="622.23" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.12" font-weight="400" fill="#1f2a44">Administrative units</text>
+<circle cx="777.6" cy="641.1" r="2.45" fill="#1f2a44"/>
+<text x="787.68" y="645.85" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.12" font-weight="400" fill="#1f2a44">Lifecycle workflows</text>
+<circle cx="777.6" cy="664.71" r="2.45" fill="#1f2a44"/>
+<text x="787.68" y="669.46" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.12" font-weight="400" fill="#1f2a44">Conditional Access</text>
+<circle cx="777.6" cy="688.33" r="2.45" fill="#1f2a44"/>
+<text x="787.68" y="693.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.12" font-weight="400" fill="#1f2a44">ID Protection</text>
+</g>
+<g id="access-derivation" data-name="access-derivation">
+<rect x="990" y="350" width="248" height="383" rx="8" fill="#eaf3fd" stroke="#a9cdf2" stroke-width="1.4"/>
+<text x="1103" y="375" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.53" font-weight="700" fill="#0b2a5b" text-anchor="middle">Access Derivation</text>
+<text x="1119" y="395" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.91" font-weight="500" fill="#0b2a5b" text-anchor="middle">Translate identity into access</text>
+<rect x="999" y="407" width="231" height="69" rx="6" fill="#f8fbff" stroke="#c5dcf5" stroke-width="1.2"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(1010.24 418.24) scale(0.99)"><circle cx="10.5" cy="16" r="5.6" fill="#2c86f5"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#2c86f5"/><circle cx="37.5" cy="16" r="5.6" fill="#4a14c6"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4a14c6"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-blue)" stroke="#f8fbff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-blue)" stroke="#f8fbff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="1073" y="438" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.33" font-weight="700" fill="#0b2a5b">Dynamic groups</text>
+<text x="1073" y="457" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="11.76" font-weight="400" fill="#1f2a44">Attribute-based membership</text>
+<rect x="999" y="480" width="231" height="68" rx="6" fill="#f8fbff" stroke="#c5dcf5" stroke-width="1.2"/>
+<g id="icon-administrative-unit-1" data-icon-id="microsoft:azure:administrative-units" data-icon-sha256="2634e1d403837c75a0a70c35faaf5885a66c049732e63611278f69018f43f5a8" transform="translate(1010 491) scale(2.66667)">
+<defs><linearGradient id="icon-administrative-unit-1-a4852e6f-4e48-47a6-8cb7-c54017c43896" x1="9.282" y1="12.079" x2="16.974" y2="7.637" gradientUnits="userSpaceOnUse"><stop offset="0.384" stop-color="#005ba1" /><stop offset="0.829" stop-color="#0078d4" /></linearGradient><linearGradient id="icon-administrative-unit-1-e9ec38c7-14e5-4f51-830b-8f784d857a1c" x1="5.573" y1="12.94" x2="14.846" y2="7.422" gradientUnits="userSpaceOnUse"><stop offset="0.392" stop-color="#0078d4" /><stop offset="0.961" stop-color="#5ea0ef" /></linearGradient><linearGradient id="icon-administrative-unit-1-be37cc05-c8f6-46a5-965b-6b22ddf4e748" x1="7.118" y1="784.39" x2="7.118" y2="775.34" gradientTransform="matrix(1, 0, 0, -1, 0, 791.516)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#83b9f9" /><stop offset="1" stop-color="#5ea0ef" /></linearGradient><linearGradient id="icon-administrative-unit-1-e2db3f99-97fd-4415-9052-5130a97f875b" x1="6.919" y1="788.428" x2="7.502" y2="781.18" gradientTransform="matrix(1, 0, 0, -1, 0, 791.516)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#83b9f9" /><stop offset="0.9" stop-color="#5ea0ef" /></linearGradient></defs><g id="icon-administrative-unit-1-fb2dd499-27de-4c23-b64f-536384c41986"><g><path d="M16.235,12.663a3.93,3.93,0,0,0-2.49-3.53,2.045,2.045,0,1,0-2.295-.017c-1.483.423-2.3,1.712-2.49,3.547a.661.661,0,0,0,.587.717l6.053.032a.644.644,0,0,0,.652-.635v-.008A.226.226,0,0,0,16.235,12.663Z" fill="url(#icon-administrative-unit-1-a4852e6f-4e48-47a6-8cb7-c54017c43896)" /><path d="M14.524,13.255C14.275,11.247,13.3,9.54,11.5,8.966a2.485,2.485,0,1,0-2.789-.021c-1.8.514-2.8,2.081-3.025,4.31a.8.8,0,0,0,.713.872l7.355.039a.781.781,0,0,0,.792-.772v-.01A.284.284,0,0,0,14.524,13.255Z" fill="url(#icon-administrative-unit-1-e9ec38c7-14e5-4f51-830b-8f784d857a1c)" /><path d="M11.6,15.029a.97.97,0,0,0,.97-.97.543.543,0,0,0,0-.114c-.383-3.05-2.12-5.528-5.43-5.528s-5.121,2.1-5.479,5.5a.977.977,0,0,0,.872,1.068Z" fill="url(#icon-administrative-unit-1-be37cc05-c8f6-46a5-965b-6b22ddf4e748)" /><path d="M7.185,9.142a3.036,3.036,0,0,1-1.631-.489l1.631,4.281,1.63-4.248A3.105,3.105,0,0,1,7.185,9.142Z" fill="#fff" opacity="0.8" /><circle cx="7.16" cy="6.085" r="3.058" fill="url(#icon-administrative-unit-1-e2db3f99-97fd-4415-9052-5130a97f875b)" /><g><rect x="1.715" width="2.086" height="0.604" fill="#0078d4" /><polygon points="17.079 0.604 17.418 0.604 17.418 0.932 18 0.932 18 0 17.079 0 17.079 0.604" fill="#0078d4" /><polygon points="0.964 17.354 0.667 17.354 0.667 17.015 0 17.015 0 18 0.964 18 0.964 17.354" fill="#0078d4" /><polygon points="17.418 17.047 17.418 17.354 17.079 17.354 17.079 18 18 18 18 17.047 17.418 17.047" fill="#0078d4" /><polygon points="0.667 0.911 0.667 0.604 0.964 0.604 0.964 0 0 0 0 0.911 0.667 0.911" fill="#0078d4" /><rect x="4.839" width="2.086" height="0.604" fill="#0078d4" /><rect x="7.952" width="2.086" height="0.604" fill="#0078d4" /><rect x="11.075" width="2.086" height="0.604" fill="#0078d4" /><rect x="14.199" width="2.086" height="0.604" fill="#0078d4" /><rect x="1.736" y="17.354" width="2.086" height="0.604" fill="#0078d4" /><rect x="4.849" y="17.354" width="2.086" height="0.604" fill="#0078d4" /><rect x="7.973" y="17.354" width="2.086" height="0.604" fill="#0078d4" /><rect x="11.096" y="17.354" width="2.086" height="0.604" fill="#0078d4" /><rect x="14.209" y="17.354" width="2.086" height="0.604" fill="#0078d4" /><rect x="17.396" y="1.641" width="0.604" height="2.086" fill="#0078d4" /><rect x="17.396" y="4.754" width="0.604" height="2.086" fill="#0078d4" /><rect x="17.396" y="7.878" width="0.604" height="2.086" fill="#0078d4" /><rect x="17.396" y="10.991" width="0.604" height="2.086" fill="#0078d4" /><rect x="17.396" y="14.114" width="0.604" height="2.086" fill="#0078d4" /><rect y="1.62" width="0.604" height="2.086" fill="#0078d4" /><rect y="4.744" width="0.604" height="2.086" fill="#0078d4" /><rect y="7.856" width="0.604" height="2.086" fill="#0078d4" /><rect y="10.98" width="0.604" height="2.086" fill="#0078d4" /><rect y="14.093" width="0.604" height="2.086" fill="#0078d4" /></g></g></g>
+</g>
+<text x="1073" y="511" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.33" font-weight="700" fill="#0b2a5b">Administrative units</text>
+<text x="1073" y="530" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="12.6" font-weight="400" fill="#1f2a44">Delegate management</text>
+<rect x="999" y="552" width="231" height="68" rx="6" fill="#f8fbff" stroke="#c5dcf5" stroke-width="1.2"/>
+<g id="icon-entra-id-governance-1" data-icon-id="microsoft:entra:id-governance" data-icon-sha256="b19ae8a696a9c351444d1ae37602a29b8ac2e29a1779089d436f09feb61249e3" transform="translate(1010 563) scale(2.66667)">
+<defs>
+    <linearGradient id="icon-entra-id-governance-1-f13c7428-fd1f-409a-aa83-518164fbbc0c" x1="9" y1="7.11" x2="9" y2="14.2" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a67af4" />
+      <stop offset="1" stop-color="#552f99" />
+    </linearGradient>
+    <linearGradient id="icon-entra-id-governance-1-a6b01360-3b65-4cb5-8c1b-eed2f64af70c" x1="8.8" y1="3.31" x2="9.32" y2="9.75" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a67af4" />
+      <stop offset="1" stop-color="#552f99" />
+    </linearGradient>
+  </defs>
+  
+  <g>
+    <path d="M2.15,11.75a7.34,7.34,0,0,1,1-7.2,1.94,1.94,0,0,1-.7-.83,8.48,8.48,0,0,0-1.17,8.6A3.1,3.1,0,0,1,2.15,11.75ZM5.94,1.14a3.14,3.14,0,0,1,.62.9A7.5,7.5,0,0,1,9,1.61,7.33,7.33,0,0,1,13.33,3a2.15,2.15,0,0,1,.55-.69h0L14,2.22A8.44,8.44,0,0,0,5.94,1.14Zm9.91,5.12a7.32,7.32,0,0,1-1,7.19,2,2,0,0,1,.43.4,1.94,1.94,0,0,1,.27.43,8.48,8.48,0,0,0,1.17-8.6A3.13,3.13,0,0,1,15.85,6.26ZM11.44,16A7.25,7.25,0,0,1,9,16.39H9A7.32,7.32,0,0,1,4.67,15a2.05,2.05,0,0,1-.55.69h0L4,15.78a8.48,8.48,0,0,0,8.09,1.09A3.13,3.13,0,0,1,11.44,16Z" fill="#0078d4" />
+    <path d="M5.18,1.87a2.09,2.09,0,1,1-3,0,2.09,2.09,0,0,1,3,0Z" fill="#32bedd" />
+    <path d="M4.42,4.07a1,1,0,0,0,0-1.45A1,1,0,0,0,3,2.62,1,1,0,0,0,3,4.07H3a1,1,0,0,0,1.44,0" fill="#fff" />
+    <path d="M13.18,1.87a2.09,2.09,0,1,1,0,3,2.09,2.09,0,0,1,0-2.95Z" fill="#32bedd" />
+    <path d="M15.38,2.62a1,1,0,1,0,0,1.45h0a1,1,0,0,0,0-1.45" fill="#fff" />
+    <path d="M12.82,16.13a2.09,2.09,0,1,1,3,0,2.09,2.09,0,0,1-3,0Z" fill="#32bedd" />
+    <path d="M13.58,13.93a1,1,0,0,0,0,1.45,1,1,0,0,0,1.44,0,1,1,0,0,0,0-1.45h0a1,1,0,0,0-1.44,0" fill="#fff" />
+    <path d="M4.82,16.13a2.09,2.09,0,1,1,0-2.95,2.09,2.09,0,0,1,0,2.95Z" fill="#32bedd" />
+    <path d="M2.62,15.38a1,1,0,1,0,0-1.45h0a1,1,0,0,0,0,1.45" fill="#fff" />
+    <path d="M12.51,12.92a.76.76,0,0,0,.76-.76v-.09C13,9.69,11.61,7.74,9,7.74S5,9.39,4.74,12.08a.76.76,0,0,0,.68.84h7.09Z" fill="url(#icon-entra-id-governance-1-f13c7428-fd1f-409a-aa83-518164fbbc0c)" />
+    <path d="M9,8.31a2.41,2.41,0,0,1-1.3-.38L9,11.28,10.27,8A2.37,2.37,0,0,1,9,8.31Z" fill="#fff" opacity="0.8" />
+    <circle cx="9.01" cy="5.92" r="2.39" fill="url(#icon-entra-id-governance-1-a6b01360-3b65-4cb5-8c1b-eed2f64af70c)" />
+  </g>
+</g>
+<text x="1073" y="578" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.33" font-weight="700" fill="#0b2a5b">Access packages</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="12.6"><tspan x="1073" y="596" font-weight="400" fill="#1f2a44">Time-bound, approvable</tspan><tspan x="1073" y="611.6" font-weight="400" fill="#1f2a44">access</tspan></text>
+<rect x="999" y="624" width="231" height="96" rx="6" fill="#f8fbff" stroke="#c5dcf5" stroke-width="1.2"/>
+<g id="icon-fluent-apps-list-detail-32-filled-1" data-fmw-icon="fluent/apps_list_detail_32_filled.svg" data-fmw-icon-sha256="b0914da96ca3575acb9f3ac438793cff5742db19952a43dc2c9f01d8aeb2cf10" transform="translate(1008.44 633.44) scale(1.59732)" fill="url(#ci-blue)"><path d="M2 8a3 3 0 0 1 3-3h3a3 3 0 0 1 3 3v3a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3zm13-2a1 1 0 1 0 0 2h14a1 1 0 1 0 0-2zm0 13a1 1 0 1 0 0 2h14a1 1 0 1 0 0-2zm-1-8a1 1 0 0 1 1-1h9a1 1 0 1 1 0 2h-9a1 1 0 0 1-1-1m1 12a1 1 0 1 0 0 2h9a1 1 0 1 0 0-2zM5 18a3 3 0 0 0-3 3v3a3 3 0 0 0 3 3h3a3 3 0 0 0 3-3v-3a3 3 0 0 0-3-3z"/></g>
+<text x="1073" y="650" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.33" font-weight="700" fill="#0b2a5b">Application roles</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="12.6"><tspan x="1073" y="668" font-weight="400" fill="#1f2a44">Entitlements for cloud and</tspan><tspan x="1073" y="683.6" font-weight="400" fill="#1f2a44">on-premises apps</tspan></text>
+</g>
+<g id="resources" data-name="resources">
+<rect x="1272" y="350" width="227" height="383" rx="8" fill="#eefaf4" stroke="#8fd6b8" stroke-width="1.4"/>
+<path d="M1272 407V360a10 10 0 0 1 10-10H1489a10 10 0 0 1 10 10V407Z" fill="url(#gR)"/>
+<text x="1385" y="375" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.53" font-weight="700" fill="#0b2a5b" text-anchor="middle">Resources</text>
+<text x="1387" y="397" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.12" font-weight="500" fill="#0b2a5b" text-anchor="middle">Access follows the user</text>
+<g id="cloud-1"><path d="M1300.33 447C1294.67 447 1291.67 443.33 1291.67 439.33C1291.67 435.33 1294.67 432.5 1298.67 432.33C1299.33 426.67 1304.33 423 1310 423C1314.67 423 1318.67 425.5 1320.5 429.67C1326.33 429.33 1330.33 433.33 1330.33 438.67C1330.33 443.67 1326.67 447 1321.67 447Z" fill="#0b2a5b" opacity=".1"/><path d="M1300.33 444C1294.67 444 1291.67 440.33 1291.67 436.33C1291.67 432.33 1294.67 429.5 1298.67 429.33C1299.33 423.67 1304.33 420 1310 420C1314.67 420 1318.67 422.5 1320.5 426.67C1326.33 426.33 1330.33 430.33 1330.33 435.67C1330.33 440.67 1326.67 444 1321.67 444Z" fill="url(#cl)" stroke="#7db7ee" stroke-width="2.4"/></g>
+<text x="1343" y="439" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="12.6" font-weight="600" fill="#0b2a5b">Microsoft 365</text>
+<g id="cloud-2"><path d="M1300.33 493C1294.67 493 1291.67 489.33 1291.67 485.33C1291.67 481.33 1294.67 478.5 1298.67 478.33C1299.33 472.67 1304.33 469 1310 469C1314.67 469 1318.67 471.5 1320.5 475.67C1326.33 475.33 1330.33 479.33 1330.33 484.67C1330.33 489.67 1326.67 493 1321.67 493Z" fill="#0b2a5b" opacity=".1"/><path d="M1300.33 490C1294.67 490 1291.67 486.33 1291.67 482.33C1291.67 478.33 1294.67 475.5 1298.67 475.33C1299.33 469.67 1304.33 466 1310 466C1314.67 466 1318.67 468.5 1320.5 472.67C1326.33 472.33 1330.33 476.33 1330.33 481.67C1330.33 486.67 1326.67 490 1321.67 490Z" fill="url(#cl)" stroke="#7db7ee" stroke-width="2.4"/></g>
+<text x="1343" y="485" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="12.6" font-weight="600" fill="#0b2a5b">Azure</text>
+<g id="icon-apps-1" data-fmw-original="fmw:color:apps" transform="translate(1291.2 510.2) scale(0.82)"><rect x="4" y="4" width="18.5" height="18.5" rx="3" fill="url(#ci-green)"/><rect x="25.5" y="4" width="18.5" height="18.5" rx="3" fill="url(#cl-green)"/><rect x="4" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#cl-green)"/><rect x="25.5" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#ci-green)"/></g>
+<text x="1343" y="535" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="12.6" font-weight="600" fill="#0b2a5b">SaaS applications</text>
+<g id="icon-unit-1" data-fmw-original="fmw:color:unit" transform="translate(1291.56 565.56) scale(0.81)"><rect x="10" y="3" width="28" height="42" rx="3.5" fill="url(#ci-green)"/><path d="M17 15H31M17 24H31" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="35.5" r="2.6" fill="#fff"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="12.6"><tspan x="1343" y="581" font-weight="600" fill="#0b2a5b">On-premises applications</tspan><tspan x="1343" y="599" font-weight="600" fill="#0b2a5b">(through secure access)</tspan></text>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(1291.2 620.2) scale(0.82)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-green)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-green)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#eefaf4" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#eefaf4" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#eefaf4" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="1343" y="645" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="12.6" font-weight="600" fill="#0b2a5b">Data platforms</text>
+<g id="icon-resource-group-1" data-icon-id="microsoft:azure:resource-groups" data-icon-sha256="4d2b2eacb37735849d2e556074ac8564f92fada70672b40985c77ea666e82977" transform="translate(1291 671) scale(2.22222)">
+<g><g><path d="M.5,15.08a.16.16,0,0,0,.08.14l1.16.65L3.7,17a.17.17,0,0,0,.23-.06l.66-1.12a.16.16,0,0,0-.06-.21l-2.3-1.3a.17.17,0,0,1-.08-.14V3.85a.16.16,0,0,1,.08-.14l2.3-1.3a.16.16,0,0,0,.06-.21L3.93,1.08A.17.17,0,0,0,3.7,1L1.78,2.11l-1.2.67a.16.16,0,0,0-.08.14V15.08Z" fill="#949494" /><path d="M2.14,3.77l.06-.06,2.3-1.3a.14.14,0,0,0,.06-.21L3.9,1.08A.15.15,0,0,0,3.68,1L1.75,2.11.56,2.78s-.05,0-.06.06l.9.51Z" fill="#a3a3a3" /><path d="M4.5,15.59l-2.3-1.3a.22.22,0,0,1-.07-.09l-1.62,1,.05,0,1.15.65,2,1.11a.15.15,0,0,0,.22-.06l.66-1.12A.14.14,0,0,0,4.5,15.59Z" fill="#a3a3a3" /></g><path d="M17.5,15.08a.16.16,0,0,1-.08.14l-1.16.65L14.3,17a.17.17,0,0,1-.23-.06l-.66-1.12a.16.16,0,0,1,.06-.21l2.3-1.3a.17.17,0,0,0,.08-.14V3.85a.16.16,0,0,0-.08-.14l-2.3-1.3a.16.16,0,0,1-.06-.21l.66-1.12A.17.17,0,0,1,14.3,1l1.92,1.09,1.2.67a.16.16,0,0,1,.08.14V15.08Z" fill="#949494" /><path d="M15.86,3.77l-.06-.06-2.3-1.3a.14.14,0,0,1-.06-.21l.66-1.12A.15.15,0,0,1,14.32,1l1.93,1.09,1.19.67s0,0,.06.06l-.9.51Z" fill="#a3a3a3" /><path d="M13.5,15.59l2.3-1.3a.22.22,0,0,0,.07-.09l1.62,1,0,0-1.15.65-2,1.11a.15.15,0,0,1-.22-.06l-.66-1.12A.14.14,0,0,1,13.5,15.59Z" fill="#a3a3a3" /><polygon points="14.31 5.93 14.31 12.07 8.99 15.16 8.99 9.01 14.31 5.93" fill="#32bedd" /><polygon points="14.31 5.93 9 9.02 3.68 5.93 9 2.84 14.31 5.93" fill="#9cebff" /><polygon points="8.99 9.02 8.99 15.16 3.68 12.07 3.68 5.93 8.99 9.02" fill="#50e6ff" /><polygon points="3.68 12.07 8.99 9.01 8.99 15.16 3.68 12.07" fill="#9cebff" /><polygon points="14.31 12.07 8.99 9.01 8.99 15.16 14.31 12.07" fill="#50e6ff" /></g>
+</g>
+<text x="1343" y="696" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="12.6" font-weight="600" fill="#0b2a5b">Infrastructure and tools</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M722 668.5H736V661L750 676L736 691V683.5H722Z" fill="#1c4b91"/>
+<path d="M963 550.5H977V543L991 558L977 573V565.5H963Z" fill="#1c4b91"/>
+<path d="M1240 550.5H1254V543L1268 558L1254 573V565.5H1240Z" fill="#1c4b91"/>
+</g>
+<g id="continuous-validation" data-name="continuous-validation">
+<rect x="51" y="773" width="1439" height="122" rx="8" fill="#e3effd"/>
+</g>
+<g id="return-lines" data-name="return-lines">
+<path d="M1500 513H1504Q1519 513 1519 530V862Q1519 895 1486 895H1437" stroke="#1c4b91" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M100 895H70Q23 895 23 850V545Q23 520 27 520" stroke="#1c4b91" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M23.5 509L40 520L23.5 531Z" fill="#1c4b91"/>
+<path d="M1266 948V962Q1266 987 1241 987H1066" stroke="#1c4b91" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1066.5 976L1050 987L1066.5 998Z" fill="#1c4b91"/>
+<path d="M490 987H300Q273 987 273 962" stroke="#1c4b91" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M262 964.5L273 948L284 964.5Z" fill="#1c4b91"/>
+</g>
+<g id="continuous-validation-title" data-name="continuous-validation-title">
+<text x="764" y="776" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.37" font-weight="700" fill="#0b2a5b" text-anchor="middle">Continuous Validation</text>
+<text x="764" y="797" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.33" font-weight="500" fill="#0b2a5b" text-anchor="middle">Ensure access remains appropriate</text>
+<rect x="100" y="808" width="313" height="139" rx="8" fill="#cbe3fc" stroke="#8dbdf0" stroke-width="1.5"/>
+<circle cx="139" cy="845" r="27" fill="#fff" stroke="#0b3fb8" stroke-width="2.4"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(121.18 827.18) scale(0.74)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-blue)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="178" y="842" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43" font-weight="700" fill="#0b2a5b" letter-spacing="-.1">Access reviews</text>
+<circle cx="183.5" cy="862.38" r="2.38" fill="#1f2a44"/>
+<text x="193.3" y="867" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.7" font-weight="400" fill="#1f2a44">Periodic recertification</text>
+<circle cx="183.5" cy="882.82" r="2.38" fill="#1f2a44"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.7"><tspan x="193.3" y="887.44" font-weight="400" fill="#1f2a44">Manager and application owner</tspan><tspan x="193.3" y="905.36" font-weight="400" fill="#1f2a44">review</tspan></text>
+<circle cx="183.5" cy="921.18" r="2.38" fill="#1f2a44"/>
+<text x="193.3" y="925.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.7" font-weight="400" fill="#1f2a44">Remove stale access</text>
+<rect x="440" y="808" width="310" height="139" rx="8" fill="#cdebdb" stroke="#8fd6b8" stroke-width="1.5"/>
+<circle cx="479" cy="845" r="27" fill="#fff" stroke="#0a7a4b" stroke-width="2.4"/>
+<g id="icon-tree-1" data-fmw-original="fmw:color:tree" transform="translate(461.18 827.18) scale(0.74)"><path d="M24 14V23M10.5 33V27A4 4 0 0 1 14.5 23H33.5A4 4 0 0 1 37.5 27V33" fill="none" stroke="#08734b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="16.5" y="2.5" width="15" height="14" rx="2.5" fill="url(#ci-green)"/><rect x="3" y="31" width="15" height="14" rx="2.5" fill="url(#ci-green)"/><rect x="30" y="31" width="15" height="14" rx="2.5" fill="url(#ci-green)"/></g>
+<text x="518" y="842" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43" font-weight="700" fill="#0b2a5b" letter-spacing="-.1">Lifecycle workflows</text>
+<circle cx="523.5" cy="862.38" r="2.38" fill="#1f2a44"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.7"><tspan x="533.3" y="867" font-weight="400" fill="#1f2a44">Automate joiner, mover, leaver,</tspan><tspan x="533.3" y="884.92" font-weight="400" fill="#1f2a44">rehire</tspan></text>
+<circle cx="523.5" cy="900.74" r="2.38" fill="#1f2a44"/>
+<text x="533.3" y="905.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.7" font-weight="400" fill="#1f2a44">Enforce policy and approvals</text>
+<circle cx="523.5" cy="921.18" r="2.38" fill="#1f2a44"/>
+<text x="533.3" y="925.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.7" font-weight="400" fill="#1f2a44">Execute deprovisioning</text>
+<rect x="768" y="808" width="335" height="139" rx="8" fill="#fee3a0" stroke="#f0c040" stroke-width="1.5"/>
+<circle cx="807" cy="845" r="27" fill="#fff" stroke="#c86f00" stroke-width="2.4"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(789.18 827.18) scale(0.74)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#cf5200" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#cf5200" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="846" y="842" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.17" font-weight="700" fill="#0b2a5b" letter-spacing="-.1">Monitoring and drift detection</text>
+<circle cx="851.4" cy="862.51" r="2.31" fill="#1f2a44"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28"><tspan x="860.92" y="867" font-weight="400" fill="#1f2a44">Compare current state to</tspan><tspan x="860.92" y="884.41" font-weight="400" fill="#1f2a44">authoritative data</tspan></text>
+<circle cx="851.4" cy="899.78" r="2.31" fill="#1f2a44"/>
+<text x="860.92" y="904.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28" font-weight="400" fill="#1f2a44">Detect orphaned or excessive access</text>
+<circle cx="851.4" cy="919.63" r="2.31" fill="#1f2a44"/>
+<text x="860.92" y="924.12" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28" font-weight="400" fill="#1f2a44">Alert and create remediation tasks</text>
+<rect x="1122" y="808" width="315" height="139" rx="8" fill="#dccffa" stroke="#b79df0" stroke-width="1.5"/>
+<circle cx="1161" cy="845" r="27" fill="#fff" stroke="#5a1fcf" stroke-width="2.4"/>
+<g id="icon-bars-1" data-fmw-original="fmw:color:bars" transform="translate(1143.18 827.18) scale(0.74)"><rect x="3" y="29" width="11.5" height="15" rx="2" fill="url(#ci-purple)"/><rect x="18.2" y="18" width="11.5" height="26" rx="2" fill="url(#ci-purple)"/><rect x="33.4" y="5" width="11.5" height="39" rx="2" fill="url(#ci-purple)"/></g>
+<text x="1200" y="842" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43" font-weight="700" fill="#0b2a5b" letter-spacing="-.1">Evidence and reporting</text>
+<circle cx="1205.5" cy="862.38" r="2.38" fill="#1f2a44"/>
+<text x="1215.3" y="867" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.7" font-weight="400" fill="#1f2a44">Logs and audit trail</text>
+<circle cx="1205.5" cy="882.82" r="2.38" fill="#1f2a44"/>
+<text x="1215.3" y="887.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.7" font-weight="400" fill="#1f2a44">Record review results</text>
+<circle cx="1205.5" cy="903.26" r="2.38" fill="#1f2a44"/>
+<text x="1215.3" y="907.88" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.7" font-weight="400" fill="#1f2a44">Support assessments</text>
+<circle cx="1205.5" cy="923.7" r="2.38" fill="#1f2a44"/>
+<text x="1215.3" y="928.32" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.7" font-weight="400" fill="#1f2a44">Close the governance loop</text>
+</g>
+<g id="takeaway" data-name="takeaway">
+<rect x="490" y="961" width="558" height="46" rx="23" fill="url(#hN)"/>
+<text x="768" y="990" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#fff" text-anchor="middle">Access that stays current, reviewed and recorded</text>
+</g>
+</svg>

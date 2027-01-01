@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="950" viewBox="0 0 1536 950" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Three ways a certificate reaches a device</title>
+<desc id="figure-desc">Deploy the trusted certificate profile first, with the root and issuing CA certificates, so the device can build the chain. Then a certificate arrives one of three ways. Cloud PKI with SCEP needs no on-premises servers: the device makes the key, Cloud PKI checks the Intune challenge and the cloud issuing CA signs; the key never leaves the device. AD CS with SCEP uses NDES and the connector: the device makes the key, NDES checks the challenge, the AD CS CA signs, and only NDES may enroll; the key never leaves the device. AD CS with PKCS: the connector makes the key, the AD CS CA signs, and Intune delivers the key and certificate together, so the key leaves the server it was made on.</desc>
+<metadata id="figure-record">
+  <fmw:id>b07-pki/ch06-delivery-paths</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b07-pki/06-device-and-user-certificates.md</fmw:used-in>
+  <fmw:source>docs/books/b07-pki/06-device-and-user-certificates.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b07-pki/svg/ch06-delivery-paths.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="950" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Three Ways a Certificate Reaches a Device</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">What differs is where the private key is made.</text>
+</g>
+<g id="trusted-certificate-profile-336-134" data-name="trusted-certificate-profile-336-134">
+<rect x="335" y="136" width="866" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="336" y="135.5" width="864" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="336" y="134" width="864" height="130" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(356 156) scale(1.67)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-orange)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="454" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Deploy first</text>
+<text x="454" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#a04a00">Trusted certificate profile</text>
+<text x="454" y="233.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Root and issuing CA certificates, so the device can build the chain</text>
+</g>
+<g id="bus" data-name="bus">
+<path d="M768 268V300M270 300H1266" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M270 300V326" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M259 323.5L270 340L281 323.5Z" fill="#d96a10"/>
+<path d="M768 300V326" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M757 323.5L768 340L779 323.5Z" fill="#d96a10"/>
+<path d="M1266 300V326" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1255 323.5L1266 340L1277 323.5Z" fill="#d96a10"/>
+</g>
+<g id="cloud-pki-scep" data-name="cloud-pki-scep">
+<rect x="35" y="346" width="450" height="423" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="345.5" width="448" height="421.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="344" width="448" height="420" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M36 410V354a10 10 0 0 1 10-10H474a10 10 0 0 1 10 10V410Z" fill="url(#hB)"/>
+<text x="260" y="386.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">Cloud PKI, SCEP</text>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(208 428) scale(2.17)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-blue)"/></g>
+<text x="260" y="562.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="600" fill="#0b3fb8" text-anchor="middle">No on-premises servers</text>
+<circle cx="63.62" cy="592.88" r="3.83" fill="#1158dc"/>
+<text x="79.38" y="600.3" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">The device makes the key</text>
+<circle cx="63.62" cy="632.48" r="3.83" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="79.38" y="639.9" font-weight="400" fill="#1f2a44">Cloud PKI checks the Intune</tspan><tspan x="79.38" y="669.15" font-weight="400" fill="#1f2a44">challenge</tspan></text>
+<circle cx="63.62" cy="701.33" r="3.83" fill="#1158dc"/>
+<text x="79.38" y="708.75" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">The cloud issuing CA signs</text>
+</g>
+<g id="ad-cs-scep" data-name="ad-cs-scep">
+<rect x="543" y="346" width="450" height="423" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="544" y="345.5" width="448" height="421.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="544" y="344" width="448" height="420" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M544 410V354a10 10 0 0 1 10-10H982a10 10 0 0 1 10 10V410Z" fill="url(#hSl)"/>
+<text x="768" y="386.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">AD CS, SCEP</text>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(706.47 418.47) scale(5.12720)" fill="url(#ci-slate)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="768" y="562.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="600" fill="#33475f" text-anchor="middle">NDES and the connector</text>
+<circle cx="571.62" cy="592.88" r="3.83" fill="#5b6f8c"/>
+<text x="587.38" y="600.3" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">The device makes the key</text>
+<circle cx="571.62" cy="632.48" r="3.83" fill="#5b6f8c"/>
+<text x="587.38" y="639.9" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">NDES checks the challenge</text>
+<circle cx="571.62" cy="672.08" r="3.83" fill="#5b6f8c"/>
+<text x="587.38" y="679.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">The AD CS CA signs</text>
+<circle cx="571.62" cy="711.68" r="3.83" fill="#5b6f8c"/>
+<text x="587.38" y="719.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Only NDES may enroll</text>
+</g>
+<g id="ad-cs-pkcs" data-name="ad-cs-pkcs">
+<rect x="1051" y="346" width="450" height="423" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1052" y="345.5" width="448" height="421.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1052" y="344" width="448" height="420" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M1052 410V354a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V410Z" fill="url(#hSl)"/>
+<text x="1276" y="386.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">AD CS, PKCS</text>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(1224 428) scale(2.17)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-slate)" fill-rule="evenodd"/></g>
+<text x="1276" y="562.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="600" fill="#33475f" text-anchor="middle">The connector does the work</text>
+<circle cx="1079.62" cy="592.88" r="3.83" fill="#5b6f8c"/>
+<text x="1095.38" y="600.3" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">The connector makes the key</text>
+<circle cx="1079.62" cy="632.48" r="3.83" fill="#5b6f8c"/>
+<text x="1095.38" y="639.9" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">The AD CS CA signs</text>
+<circle cx="1079.62" cy="672.08" r="3.83" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="1095.38" y="679.5" font-weight="400" fill="#1f2a44">Intune delivers the key and</tspan><tspan x="1095.38" y="708.75" font-weight="400" fill="#1f2a44">certificate together</tspan></text>
+</g>
+<g id="the-key-never-leaves-the-device-36-800" data-name="the-key-never-leaves-the-device-36-800">
+<rect x="35" y="802" width="450" height="123" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="801.5" width="448" height="121.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="800" width="448" height="120" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-lock-closed-48-filled-1" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(49.59 815.59) scale(1.72550)" fill="url(#ci-green)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="144" y="851.25" font-weight="700" fill="#076540">The key never leaves the</tspan><tspan x="144" y="880.75" font-weight="700" fill="#076540">device</tspan></text>
+</g>
+<g id="the-key-never-leaves-the-device-544-800" data-name="the-key-never-leaves-the-device-544-800">
+<rect x="543" y="802" width="450" height="123" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="544" y="801.5" width="448" height="121.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="544" y="800" width="448" height="120" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-lock-closed-48-filled-2" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(557.59 815.59) scale(1.72550)" fill="url(#ci-green)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="652" y="851.25" font-weight="700" fill="#076540">The key never leaves the</tspan><tspan x="652" y="880.75" font-weight="700" fill="#076540">device</tspan></text>
+</g>
+<g id="the-key-leaves-the-server-it-was-made-on-1052-800" data-name="the-key-leaves-the-server-it-was-made-on-1052-800">
+<rect x="1051" y="802" width="450" height="123" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1052" y="801.5" width="448" height="121.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1052" y="800" width="448" height="120" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-lock-open-48-filled-1" data-fmw-icon="fluent/lock_open_48_filled.svg" data-fmw-icon-sha256="b95bb54234c7f7a49e1a06ee425e46ab01a011fa8980471c2fedcb6169fbbddb" transform="translate(1065.59 815.59) scale(1.72550)" fill="url(#ci-red)"><path d="M37 4a9 9 0 0 1 9 9v1.75a1.25 1.25 0 1 1-2.5 0V13a6.5 6.5 0 1 0-13 0v5h2.25C36.2 18 39 20.8 39 24.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5C9 20.8 11.8 18 15.25 18H28v-5a9 9 0 0 1 9-9M24 28.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="1160" y="851.25" font-weight="700" fill="#b01616">The key leaves the server</tspan><tspan x="1160" y="880.75" font-weight="700" fill="#b01616">it was made on</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M260 768L260 781.7" stroke="#0a7a4b" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M249 779.5L260 796L271 779.5Z" fill="#0a7a4b"/>
+<path d="M768 768L768 781.7" stroke="#0a7a4b" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M757 779.5L768 796L779 779.5Z" fill="#0a7a4b"/>
+<path d="M1276 768L1276 781.7" stroke="#c81e1e" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1265 779.5L1276 796L1287 779.5Z" fill="#c81e1e"/>
+</g>
+</svg>

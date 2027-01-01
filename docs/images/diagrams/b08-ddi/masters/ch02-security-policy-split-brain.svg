@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="810" viewBox="0 0 1536 810" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">You are as safe as your weakest resolver</title>
+<desc id="figure-desc">A query for a known-bad site gets different answers from three resolvers. The agency resolver blocks it because it has the rule. The AWS resolver allows it because its rule was never created. The Azure resolver allows it because its rule has drifted. A block list protects only the queries that reach it, so every new cloud network has to be attached to the policy. You are as safe as your weakest resolver.</desc>
+<metadata id="figure-record">
+  <fmw:id>b08-ddi/ch02-security-policy-split-brain</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b08-ddi/02-split-brain-dns.md</fmw:used-in>
+  <fmw:source>docs/books/b08-ddi/02-split-brain-dns.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b08-ddi/svg/ch02-security-policy-split-brain.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="810" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">You Are as Safe as Your Weakest Resolver</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">One block list, three resolvers, two different answers.</text>
+</g>
+<g id="a-known-bad-site-36-310" data-name="a-known-bad-site-36-310">
+<rect x="35" y="312" width="342" height="193" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="311.5" width="340" height="191.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="310" width="340" height="190" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(47.94 323.94) scale(2.16920)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="162" y="344" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">A query for</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35"><tspan x="162" y="374" font-weight="700" fill="#b01616">A known-bad</tspan><tspan x="162" y="405.86" font-weight="700" fill="#b01616">site</tspan></text>
+</g>
+<g id="blocked-560-134" data-name="blocked-560-134">
+<rect x="559" y="136" width="942" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="560" y="135.5" width="940" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="560" y="134" width="940" height="150" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(580 156) scale(1.75)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-green)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="682" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Agency resolver</text>
+<text x="682" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#076540">Blocked</text>
+<text x="682" y="234" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">It has the rule</text>
+</g>
+<g id="allowed-560-304" data-name="allowed-560-304">
+<rect x="559" y="306" width="942" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="560" y="305.5" width="940" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="560" y="304" width="940" height="150" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-lock-open-48-filled-1" data-fmw-icon="fluent/lock_open_48_filled.svg" data-fmw-icon-sha256="b95bb54234c7f7a49e1a06ee425e46ab01a011fa8980471c2fedcb6169fbbddb" transform="translate(572.31 318.31) scale(2.07060)" fill="url(#ci-red)"><path d="M37 4a9 9 0 0 1 9 9v1.75a1.25 1.25 0 1 1-2.5 0V13a6.5 6.5 0 1 0-13 0v5h2.25C36.2 18 39 20.8 39 24.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5C9 20.8 11.8 18 15.25 18H28v-5a9 9 0 0 1 9-9M24 28.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
+<text x="682" y="338" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">AWS resolver</text>
+<text x="682" y="368" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#b01616">Allowed</text>
+<text x="682" y="404" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Its rule was never created</text>
+</g>
+<g id="allowed-560-474" data-name="allowed-560-474">
+<rect x="559" y="476" width="942" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="560" y="475.5" width="940" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="560" y="474" width="940" height="150" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-lock-open-48-filled-2" data-fmw-icon="fluent/lock_open_48_filled.svg" data-fmw-icon-sha256="b95bb54234c7f7a49e1a06ee425e46ab01a011fa8980471c2fedcb6169fbbddb" transform="translate(572.31 488.31) scale(2.07060)" fill="url(#ci-red)"><path d="M37 4a9 9 0 0 1 9 9v1.75a1.25 1.25 0 1 1-2.5 0V13a6.5 6.5 0 1 0-13 0v5h2.25C36.2 18 39 20.8 39 24.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5C9 20.8 11.8 18 15.25 18H28v-5a9 9 0 0 1 9-9M24 28.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
+<text x="682" y="508" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">Azure resolver</text>
+<text x="682" y="538" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#b01616">Allowed</text>
+<text x="682" y="574" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Its rule has drifted</text>
+</g>
+<g id="a-block-list-protects-only-the-queries-that-reach-it-36-654" data-name="a-block-list-protects-only-the-queries-that-reach-it-36-654">
+<rect x="35" y="656" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="655.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="654" width="1464" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-eye-48-filled-1" data-fmw-icon="fluent/eye_48_filled.svg" data-fmw-icon-sha256="d619fac91ab219c880d649d5ee251267cceb6662c4bf1f01f6b40814be35e174" transform="translate(48.86 668.86) scale(1.92270)" fill="url(#ci-orange)"><path d="M41.56 26.13a1.25 1.25 0 0 0 2.38-.76C43.85 25.1 38.84 10 24 10S4.15 25.1 4.06 25.37c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></g>
+<text x="152" y="724.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">A block list protects only the queries that reach it</text>
+<text x="152" y="761.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Every new cloud network has to be attached to the policy</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M380 405H470M470 209.0V549.0" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M470 209L539.1 209" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M536.5 196.0L556 209.0L536.5 222.0Z" fill="#0a7a4b"/>
+<path d="M470 379L539.1 379" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M536.5 366.0L556 379.0L536.5 392.0Z" fill="#c81e1e"/>
+<path d="M470 549L539.1 549" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M536.5 536.0L556 549.0L536.5 562.0Z" fill="#c81e1e"/>
+</g>
+</svg>

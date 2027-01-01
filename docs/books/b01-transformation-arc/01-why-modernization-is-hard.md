@@ -54,6 +54,8 @@ Then email, documents and meetings moved to Microsoft 365, and workloads spread 
 
 The result is the situation many agencies now recognize. The same person can appear as several records across the directory, the cloud tenant, a cloud provider's identity service and the HR system, and no one can say which record is authoritative. The infrastructure can *do* things across those boundaries but can't *verify* them. The fragmentation that once made regional systems agile has become the place where errors hide: duplicate records, accounts that should have been closed years ago, and reconciliations nobody can complete. Book 03 traces how this fragmentation produces orphaned accounts ([Book 03, Chapter 02](../b03-hr-identity/02-why-hr-is-the-source-of-authority.md)).
 
+![The same person can be several records, and nobody can say which one is right.](../../images/diagrams/b01-transformation-arc/art/ch01-four-eras--separate-records.png){#fig-ch01-separate-records width=70% fig-alt="Two clouds, Microsoft 365 (Outlook, Teams and OneDrive) and other clouds (AWS, Google Cloud and Azure), sit above an on-premises box of workloads and regional domains. Dashed red lines labeled separate identities join each cloud to the on-premises box: each place holds its own identity for the same person."}
+
 The workbook's position is that this is an architecture gap, not a technology gap. Commercial sectors made most of these transitions earlier and without the federal mandates that now govern them; the path is known, and the delay has a cost.
 
 ## The session problem
@@ -61,6 +63,8 @@ The workbook's position is that this is an architecture gap, not a technology ga
 **The old world ran on long-lived sessions. The new world decides each request against current policy.**
 
 In Active Directory a user proves who they are once, at sign-in, and receives a Kerberos ticket-granting ticket. By default that ticket lasts 10 hours and can be renewed for 7 days,[^c01-maxticket][^c01-maxrenew] and the service tickets it obtains last 600 minutes.[^c01-svcticket] A service ticket authenticates new connections only; a connection that is already open isn't interrupted when its ticket expires, and an account disabled during the day can keep reaching services with tickets issued before it was disabled.[^c01-svcticket] Much of traditional IT works this way, like a phone call: identity is established at the start and carried until someone hangs up.
+
+![A ticket can outlive the decision behind it: an account disabled today can keep using the tickets it already has.](../../images/diagrams/b01-transformation-arc/art/ch01-session-vs-token--ticket-outlives-decision.png){#fig-ch01-ticket-outlives-decision width=75% fig-alt="A ticket-granting ticket, 10 hours by default and renewable for 7 days, is used to request a service ticket. The service ticket lasts 600 minutes by default, open connections are not interrupted at expiry, and a disabled account can keep working tickets. It gives access to on-premises applications, file shares and legacy applications."}
 
 Zero Trust, the strategy OMB M-22-09 directs agencies to adopt, works differently.[^c01-m2209] NIST SP 800-207 grants no implicit trust based on network location, grants access to each resource per session, and decides it by dynamic policy.[^c01-sp800207] In Microsoft Entra ID that shows up as tokens checked against Conditional Access. An access token is valid for one hour by default. With continuous access evaluation, supporting services can instead hold longer-lived tokens of up to 28 hours, because they subscribe to critical events such as an account being disabled, a password reset or high user risk, and stop honoring the token in near real time; Microsoft notes that event propagation can take up to 15 minutes.[^c01-cae] The better analogy isn't a stream of text messages that each re-prove identity. It's a badge checked at every door against a central list that can revoke it.
 
@@ -99,6 +103,8 @@ Meanwhile Active Directory, the address book everything depends on, has accumula
 - **Consolidation stacked structures rather than rationalizing them.**
 - **Nobody owns it.** Everyone depends on it, nobody champions it, and symptoms get fixed while causes stay.
 - **Groups became hard to govern.** Nested groups created by people who left years ago grant access nobody remembers approving: a group whose owner left in 2018, nested in a group that also contains a group of unknown purpose, can be the path to a critical system.
+
+![The last two groups before a critical system have nobody to answer for them: one owner has left and the other is unknown.](../../images/diagrams/b01-transformation-arc/art/ch01-nested-groups--unowned-groups.png){#fig-ch01-unowned-groups width=62% fig-alt="The end of a chain of four nested groups. Group C, a project group approved by manual request, is owned by a contractor who is no longer active, and its last validation is not documented. It leads to Group D, privileged access with inherited approval, an unknown owner and overdue validation, which leads to a critical resource, the finance system."}
 
 Groups are only one example. Policies, service accounts and trusts built up the same way; [Chapter 02](02-the-problem.md) names all eleven categories.
 
@@ -139,6 +145,8 @@ The workbook reads federal Zero Trust guidance as requiring five things before t
 | 5 | **Governance that runs automatically** | Manual review alone can't keep up with a hybrid estate; checks need to run continuously | The ZTMM's Automation and Orchestration and Governance capabilities[^c01-ztmm] |
 
 The CISA model organizes Zero Trust into five pillars (Identity, Devices, Networks, Applications and Workloads, and Data) and three cross-cutting capabilities (Visibility and Analytics, Automation and Orchestration, and Governance), with four maturity stages from Traditional to Optimal.[^c01-ztmm] Prerequisites 4 and 5 are the cross-cutting capabilities in operational form.
+
+![One place holds the truth; other places decide and enforce with it.](../../images/diagrams/b01-transformation-arc/art/ch01-four-eras--truth-and-enforcement.png){#fig-ch01-truth-and-enforcement width=100% fig-alt="Left to right: an authoritative source of truth, holding normalized identity and resource data from HR, finance, asset and application systems, feeds the identity providers, with users, devices and workloads. Microsoft Entra ID provides cloud identity, federation and lifecycle management. A policy and control plane decides and authorizes, and enforcement points act: cloud resources, on-premises systems, applications, network and edge, and data platforms. A line joins the source of truth and the enforcement points, labeled governed, observable, and continuously verified."}
 
 ## What the book does about it
 

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="810" viewBox="0 0 1536 810" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Three lenses, one judgment</title>
+<desc id="figure-desc">Three rationalization lenses, utilization, version and end-of-life posture, and dependency mapping, combining into one judgment for each instance and database.</desc>
+<metadata id="figure-record">
+  <fmw:id>b06-data-platform/book-02-ch03-rationalization-lenses</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b06-data-platform/05-rationalization.md</fmw:used-in>
+  <fmw:source>docs/books/b06-data-platform/05-rationalization.md</fmw:source>
+  <fmw:source>docs/images/sql-server/diagrams/svg/book-02-ch03-rationalization-lenses.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient></defs>
+<rect id="background" width="1536" height="810" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Three Lenses, One Judgment</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">No single lens decides what happens to an instance.</text>
+</g>
+<g id="inventory-36-370" data-name="inventory-36-370">
+<rect x="35" y="372" width="272" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="371.5" width="270" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="370" width="270" height="170" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(56 392) scale(1.58)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-blue)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-blue)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="150" y="404" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">From Chapter 04</text>
+<text x="150" y="434" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Inventory</text>
+</g>
+<g id="utilization-and-zombies-430-134" data-name="utilization-and-zombies-430-134">
+<rect x="429" y="136" width="592" height="207" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="430" y="135.5" width="590" height="205.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="430" y="134" width="590" height="204" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-gauge-32-filled-1" data-fmw-icon="fluent/gauge_32_filled.svg" data-fmw-icon-sha256="044886688ca02910fd24041c99b2bae0419c929b03a4387307c97ece5d5592ab" transform="translate(443.04 149.04) scale(2.81010)" fill="url(#ci-orange)"><path d="M2 16a14 14 0 1 1 28 0 14 14 0 0 1-28 0m15.56-7.85a1 1 0 1 0 .39-1.96 10 10 0 0 0-7.1 1.24A10 10 0 0 0 7.7 21.59a1 1 0 1 0 1.66-1.12 8 8 0 0 1 8.2-12.32m5.68 2.4a1 1 0 0 0-.35 1.37 8 8 0 0 1-.24 8.54 1 1 0 1 0 1.66 1.11 10 10 0 0 0 .3-10.66 1 1 0 0 0-1.37-.36m-2.25-2.5-1.05.85a336 336 0 0 0-5.78 4.72q-.3.25-.56.54a2.46 2.46 0 0 0 3.75 3.2q.23-.3.44-.64.27-.43.63-1.04a205 205 0 0 0 3.13-5.4l.49-.86.18-.32a.82.82 0 0 0-1.23-1.05"/></g>
+<text x="544" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Lens 1</text>
+<text x="544" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Utilization and zombies</text>
+<circle cx="551.25" cy="225.07" r="3.57" fill="#d96a10"/>
+<text x="565.95" y="232" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">CPU, memory, connections, workload profile</text>
+<circle cx="551.25" cy="258.25" r="3.57" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="565.95" y="265.18" font-weight="400" fill="#1f2a44">Zombie: no connections in 400 or more</tspan><tspan x="565.95" y="292.06" font-weight="400" fill="#1f2a44">days, no restores, retired owner</tspan></text>
+</g>
+<g id="version-and-end-of-life-430-358" data-name="version-and-end-of-life-430-358">
+<rect x="429" y="360" width="592" height="207" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="430" y="359.5" width="590" height="205.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="430" y="358" width="590" height="204" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(443.04 373.04) scale(1.87340)" fill="url(#ci-orange)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="544" y="392" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Lens 2</text>
+<text x="544" y="422" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Version and end of life</text>
+<circle cx="551.25" cy="449.07" r="3.57" fill="#d96a10"/>
+<text x="565.95" y="456" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Entra logins need SQL Server 2022 or later</text>
+<circle cx="551.25" cy="482.25" r="3.57" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="565.95" y="489.18" font-weight="400" fill="#1f2a44">Old engines usually argue for consolidation,</tspan><tspan x="565.95" y="516.06" font-weight="400" fill="#1f2a44">not in-place upgrade</tspan></text>
+</g>
+<g id="dependencies-430-582" data-name="dependencies-430-582">
+<rect x="429" y="584" width="592" height="207" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="430" y="583.5" width="590" height="205.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="430" y="582" width="590" height="204" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-people2-1" data-fmw-original="fmw:color:people2" transform="translate(450 604) scale(1.58)"><circle cx="35.5" cy="17" r="6" fill="#ea6f0c"/><path d="M25.5 38.8V36.37C25.5 28.59 30.3 26 35.5 26S45.5 28.59 45.5 36.37V38.8Q45.5 41 43.3 41H27.7Q25.5 41 25.5 38.8Z" fill="#ea6f0c"/><circle cx="18" cy="13.5" r="8.4" fill="url(#ci-orange)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M3.5 40.8V37.44C3.5 28.11 10.46 25 18 25S32.5 28.11 32.5 37.44V40.8Q32.5 43 30.3 43H5.7Q3.5 43 3.5 40.8Z" fill="url(#ci-orange)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="544" y="616" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Lens 3</text>
+<text x="544" y="646" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Dependencies</text>
+<circle cx="551.25" cy="673.07" r="3.57" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="565.95" y="680" font-weight="400" fill="#1f2a44">Linked servers, replication, Agent jobs, SSIS,</tspan><tspan x="565.95" y="706.88" font-weight="400" fill="#1f2a44">SSRS, SSAS</tspan></text>
+<circle cx="551.25" cy="733.13" r="3.57" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="565.95" y="740.06" font-weight="400" fill="#1f2a44">Applications that depend on the instance</tspan><tspan x="565.95" y="766.94" font-weight="400" fill="#1f2a44">(Chapters 18 to 19)</tspan></text>
+</g>
+<g id="judgment" data-name="judgment">
+<rect x="1139" y="216" width="362" height="489" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1140" y="215.5" width="360" height="487.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1140" y="214" width="360" height="486" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1140 280V224a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V280Z" fill="url(#hG)"/>
+<text x="1320" y="256" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#fff" text-anchor="middle">Judgment</text>
+<g id="icon-fluent-signature-32-filled-1" data-fmw-icon="fluent/signature_32_filled.svg" data-fmw-icon-sha256="90315fe1985179d59b299339e3adbf09ef143ba56dbe47f0598f5e70ea27602a" transform="translate(1265.57 289.57) scale(3.40170)" fill="url(#ci-green)"><path d="M24.54 3.46a5 5 0 0 0-7.07 0L4.39 16.54a3 3 0 0 0-.8 1.45l-1.56 6.79a1 1 0 0 0 1.2 1.2L10 24.41a3 3 0 0 0 1.45-.8l10.87-10.88.2.2a1.5 1.5 0 0 1 0 2.12l-3.24 3.23a1 1 0 0 0 1.42 1.42l3.23-3.23a3.5 3.5 0 0 0 0-4.95l-.2-.2.8-.8a5 5 0 0 0 0-7.07M8.56 29.9a8.8 8.8 0 0 1-4.71-2.53l2.42-.55c.7.5 1.61.93 2.62 1.1 1.54.27 3.43-.07 5.4-2.03a33 33 0 0 1 2.85-2.57c.78-.6 1.5-1.05 2.19-1.23.76-.2 1.5-.08 2.09.44.5.45.8 1.12 1.03 1.78l.03.1c.41 1.22.62 1.84.83 2.22q.14.24.2.28t.3.14s.12.04.45-.13q.47-.26 1.18-.83l.27-.22c.38-.3.8-.65 1.23-.94a6 6 0 0 1 1.82-.9 1 1 0 0 1 .48 1.94q-.48.12-1.16.6-.53.38-1.08.83l-.31.25c-.47.37-1 .78-1.52 1.05a2.55 2.55 0 0 1-2.92-.25q-.44-.36-.69-.85c-.3-.55-.56-1.34-.92-2.38l-.09-.27c-.2-.59-.36-.83-.46-.92-.02-.02-.05-.06-.24 0-.3.07-.76.31-1.48.87q-1.04.81-2.67 2.41c-2.42 2.4-4.94 2.96-7.14 2.59"/></g>
+<text x="1320" y="419.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="600" fill="#076540" text-anchor="middle">Per instance and per database</text>
+<circle cx="1167.38" cy="448.92" r="3.66" fill="#0a7a4b"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="1182.42" y="456.02" font-weight="400" fill="#1f2a44">Idle but load-bearing once a</tspan><tspan x="1182.42" y="483.97" font-weight="400" fill="#1f2a44">quarter: not a retire</tspan></text>
+<circle cx="1167.38" cy="514.71" r="3.66" fill="#0a7a4b"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="1182.42" y="521.81" font-weight="400" fill="#1f2a44">Out of support and busy:</tspan><tspan x="1182.42" y="549.76" font-weight="400" fill="#1f2a44">urgent consolidation</tspan></text>
+<circle cx="1167.38" cy="580.5" r="3.66" fill="#0a7a4b"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="1182.42" y="587.6" font-weight="400" fill="#1f2a44">Zombie database on a</tspan><tspan x="1182.42" y="615.55" font-weight="400" fill="#1f2a44">healthy host: retire just the</tspan><tspan x="1182.42" y="643.5" font-weight="400" fill="#1f2a44">database</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M310 460H368M368 236V684" stroke="#1158dc" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M368 236L410.4 236" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M408.0 224L426 236L408.0 248Z" fill="#1158dc"/>
+<path d="M368 460L410.4 460" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M408.0 448L426 460L408.0 472Z" fill="#1158dc"/>
+<path d="M368 684L410.4 684" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M408.0 672L426 684L408.0 696Z" fill="#1158dc"/>
+<path d="M1024 236H1080V684H1024" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1024 460L1117.8 460" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1115.0 446L1136 460L1115.0 474Z" fill="#d96a10"/>
+</g>
+</svg>

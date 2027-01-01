@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1024" viewBox="0 0 1536 1024" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">SQL identity dependency migration</title>
+<desc id="figure-desc">Four panels from left to right. Current dependency: an application signs in to SQL Server with an AD group, a service account or an SPN, over Kerberos or NTLM. Assessment: driver and connection string, SQL Server version, where Entra authentication needs SQL Server 2022 or later and is not supported on a failover cluster, identity type, group dependencies and Kerberos requirements. Target path, one of three: Microsoft Entra authentication, a managed identity or workload federation, or a documented Kerberos and gMSA island as an exception, with one owner for each SPN. Migration gate: driver, connection string, authentication method, mapping and application are all tested. Below: validation, rollback kept ready, and evidence and closure.</desc>
+<metadata id="figure-record">
+  <fmw:id>b02-identity/ch11-sql-identity-migration</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>2</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b02-identity/11-reference-deployment.md</fmw:used-in>
+  <fmw:source>docs/books/b02-identity/11-reference-deployment.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b02-identity/art/ch11-sql-identity-migration.png</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="hN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f3f8c"/><stop offset="1" stop-color="#082a63"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="hT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#149a93"/><stop offset="1" stop-color="#0b5f5a"/></linearGradient><linearGradient id="tT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e6f8f6"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="cl-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#2c86f5"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-deep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#115a9e"/><stop offset="1" stop-color="#0a437f"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient><linearGradient id="br5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a7a4b"/><stop offset="0.5" stop-color="#1158dc"/><stop offset="1" stop-color="#d98a00"/></linearGradient></defs>
+<rect id="background" width="1536" height="1024" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="29" y="46" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="45.15" font-weight="700" fill="#0a1a78" letter-spacing="-.2">SQL Identity Dependency Migration</text>
+<text x="29" y="77" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f3f9a" letter-spacing="-.1">From AD-integrated authentication to modern, governable identity</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.38"><tspan x="971" y="33" font-weight="500" fill="#0b2a5b">Assess how applications authenticate to SQL Server, determine the</tspan><tspan x="971" y="59.83" font-weight="500" fill="#0b2a5b">best target for each workload, and validate before migration.</tspan></text>
+</g>
+<g id="current-application-and-sql-dependency" data-name="current-application-and-sql-dependency">
+<rect x="28" y="99" width="400" height="612" rx="9" fill="#0b2a5b" opacity=".05"/>
+<rect x="29" y="98.5" width="398" height="610.5" rx="8" fill="#0b2a5b" opacity=".08"/>
+<rect x="29" y="97" width="398" height="609" rx="8" fill="url(#tB)" stroke="#8dbdf0" stroke-width="1.6"/>
+<path d="M29 143V107a10 10 0 0 1 10-10H417a10 10 0 0 1 10 10V143Z" fill="url(#hB)"/>
+<text x="41" y="127" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.48" font-weight="700" fill="#fff" letter-spacing="-.1">Current Application and SQL Dependency</text>
+<rect x="43" y="160" width="367" height="114" rx="7" fill="#cbe3fc" stroke="#8dbdf0" stroke-width="1.4"/>
+<g id="icon-window-1" data-fmw-original="fmw:color:window" transform="translate(58.32 168.32) scale(1.32)"><rect x="3" y="5" width="42" height="38" rx="5" fill="url(#ci-blue)"/><rect x="7.5" y="15" width="33" height="23.5" rx="1.5" fill="#cbe3fc"/><circle cx="9.5" cy="10" r="1.7" fill="#cbe3fc"/><circle cx="15" cy="10" r="1.7" fill="#cbe3fc"/><circle cx="20.5" cy="10" r="1.7" fill="#cbe3fc"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.27"><tspan x="143" y="189" font-weight="700" fill="#0b2a5b">Application</tspan><tspan x="143" y="211.97" font-weight="700" fill="#0b2a5b">(Windows or custom)</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.96"><tspan x="143" y="240" font-weight="400" fill="#1f2a44">Uses database driver and</tspan><tspan x="143" y="260.06" font-weight="400" fill="#1f2a44">connection string</tspan></text>
+<rect x="43" y="304" width="356" height="257" rx="7" fill="#dff0e6" stroke="#dff0e6" stroke-width="1"/>
+<text x="60" y="331" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.48" font-weight="700" fill="#0b2a5b">Authentication method</text>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(60.27 345.27) scale(1.11)"><circle cx="10.5" cy="16" r="5.6" fill="#15945c"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#15945c"/><circle cx="37.5" cy="16" r="5.6" fill="#15945c"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#15945c"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-green)" stroke="#dff0e6" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-green)" stroke="#dff0e6" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="143" y="365" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.85" font-weight="700" fill="#0b2a5b">AD group</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75"><tspan x="143" y="388" font-weight="400" fill="#1f2a44">Windows Integrated</tspan><tspan x="143" y="407.5" font-weight="400" fill="#1f2a44">Authentication</tspan></text>
+<g id="icon-admin-1" data-fmw-original="fmw:color:admin" transform="translate(60.27 423.27) scale(1.11)"><circle cx="20" cy="13" r="8.8" fill="url(#ci-green)"/><path d="M5 40.8V37.44C5 28.11 12.2 25 20 25S35 28.11 35 37.44V40.8Q35 43 32.8 43H7.2Q5 43 5 40.8Z" fill="url(#ci-green)"/><path d="M34.07 27.24L34.28 24.14L37.72 24.14L37.93 27.24L40.13 28.15L42.47 26.1L44.9 28.53L42.85 30.87L43.76 33.07L46.86 33.28L46.86 36.72L43.76 36.93L42.85 39.13L44.9 41.47L42.47 43.9L40.13 41.85L37.93 42.76L37.72 45.86L34.28 45.86L34.07 42.76L31.87 41.85L29.53 43.9L27.1 41.47L29.15 39.13L28.24 36.93L25.14 36.72L25.14 33.28L28.24 33.07L29.15 30.87L27.1 28.53L29.53 26.1L31.87 28.15ZM39.4 35A3.4 3.4 0 1 0 32.6 35A3.4 3.4 0 1 0 39.4 35Z" fill="#08734b" stroke="#dff0e6" stroke-width="2.6" paint-order="stroke" fill-rule="evenodd"/></g>
+<text x="143" y="443" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.85" font-weight="700" fill="#0b2a5b">Service account</text>
+<text x="143" y="466" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75" font-weight="400" fill="#1f2a44">Domain account</text>
+<g id="icon-fluent-document-key-20-filled-1" data-fmw-icon="fluent/document_key_20_filled.svg" data-fmw-icon-sha256="5d25e1b1ab9a9ca918c98846e922d2e53bb41bd726edc7da570639a5eed8b36f" transform="translate(58.25 479.25) scale(2.87518)" fill="url(#ci-green)"><path d="M10 2v4.5c0 .83.67 1.5 1.5 1.5H16v1h-.03q-.78.01-1.5.3a4 4 0 0 0-2.14 2.08 4 4 0 0 0-.3 1.98l-2.59 2.58Q9.01 16.37 9 17v1H5.5A1.5 1.5 0 0 1 4 16.5v-13C4 2.67 4.67 2 5.5 2zm1 .25V6.5c0 .28.22.5.5.5h4.25zm-.85 16.6q.15.15.35.15h2q.16 0 .27-.07.1-.06.15-.17l.06-.24.02-.25V18l.56-.02a.5.5 0 0 0 .3-.12q.1-.1.12-.3L14 17h.5q.16 0 .27-.07a1 1 0 0 0 .15-.17 1 1 0 0 0 .07-.24 2 2 0 0 0 .01-.5v-.2q.26.1.52.14.27.04.54.04a2.9 2.9 0 0 0 2.08-.9A3 3 0 0 0 19 13a3 3 0 0 0-.87-2.12 3 3 0 0 0-5.04 2.83l-2.94 2.94q-.15.14-.15.35v1.5q0 .2.15.35m7.13-7.13q.22.21.22.53 0 .31-.22.53a.7.7 0 0 1-.53.22.7.7 0 0 1-.53-.22.7.7 0 0 1-.22-.53q0-.31.22-.53a.7.7 0 0 1 .53-.22q.31 0 .53.22"/></g>
+<text x="143" y="501" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.85" font-weight="700" fill="#0b2a5b">SPN</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75"><tspan x="143" y="524" font-weight="400" fill="#1f2a44">Kerberos (service principal</tspan><tspan x="143" y="543.5" font-weight="400" fill="#1f2a44">name)</tspan></text>
+<rect x="43" y="594" width="367" height="100" rx="7" fill="#dccffa" stroke="#a98cf0" stroke-width="1.4"/>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(57.34 606.34) scale(1.4)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-purple)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-purple)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#dccffa" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#dccffa" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#dccffa" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="143" y="619" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.27" font-weight="700" fill="#0b2a5b">SQL Server</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.33"><tspan x="143" y="644" font-weight="400" fill="#1f2a44">On-premises or IaaS</tspan><tspan x="143" y="663.86" font-weight="400" fill="#1f2a44">Authenticates with AD</tspan><tspan x="143" y="683.71" font-weight="400" fill="#1f2a44">(Kerberos or NTLM)</tspan></text>
+<g id="connector-1">
+<path d="M210 301L203.4 287.4L210 290.66L216.6 287.4Z" fill="#1c4b91"/>
+<path d="M210 276L210 291.48" stroke="#1c4b91" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-2">
+<path d="M210 591L203.4 577.4L210 580.66L216.6 577.4Z" fill="#1c4b91"/>
+<path d="M210 562L210 581.48" stroke="#1c4b91" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="assessment-and-analysis" data-name="assessment-and-analysis">
+<rect x="450" y="99" width="305" height="612" rx="9" fill="#0b2a5b" opacity=".05"/>
+<rect x="451" y="98.5" width="303" height="610.5" rx="8" fill="#0b2a5b" opacity=".08"/>
+<rect x="451" y="97" width="303" height="609" rx="8" fill="url(#tB)" stroke="#8dbdf0" stroke-width="1.6"/>
+<path d="M451 145V107a10 10 0 0 1 10-10H744a10 10 0 0 1 10 10V145Z" fill="url(#hB)"/>
+<text x="466" y="128" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="700" fill="#fff" letter-spacing="-.1">Assessment and Analysis</text>
+<rect x="461" y="156" width="283" height="116" rx="6" fill="#ffffff" stroke="#dcebfd" stroke-width="1.2"/>
+<g id="icon-doc-1" data-fmw-original="fmw:color:doc" transform="translate(468.25 158.25) scale(1.03)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-blue)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-blue)"/><path d="M15.5 21H32.5M15.5 28.5H32.5M15.5 36H26" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.22"><tspan x="526" y="176" font-weight="700" fill="#0b3fb8">Driver and connection</tspan><tspan x="526" y="197.65" font-weight="700" fill="#0b3fb8">string</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.33"><tspan x="526" y="222.2" font-weight="400" fill="#1f2a44">Driver type and version</tspan><tspan x="526" y="241.76" font-weight="400" fill="#1f2a44">Authentication mode</tspan><tspan x="526" y="261.33" font-weight="400" fill="#1f2a44">Connection string settings</tspan></text>
+<rect x="461" y="276" width="283" height="106" rx="6" fill="#ffffff" stroke="#dcebfd" stroke-width="1.2"/>
+<g id="icon-db-2" data-fmw-original="fmw:color:db" transform="translate(468.25 285.25) scale(1.03)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-blue)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-blue)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.22"><tspan x="526" y="303" font-weight="700" fill="#0b3fb8">SQL Server version</tspan><tspan x="526" y="324.65" font-weight="700" fill="#0b3fb8">and capability</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.33"><tspan x="526" y="349.2" font-weight="400" fill="#1f2a44">SQL Server 2022 or later,</tspan><tspan x="526" y="368.76" font-weight="400" fill="#1f2a44">not a failover cluster</tspan></text>
+<rect x="461" y="386" width="283" height="95" rx="6" fill="#ffffff" stroke="#dcebfd" stroke-width="1.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(468.25 395.25) scale(1.03)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-blue)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-blue)"/></g>
+<text x="526" y="413" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.22" font-weight="700" fill="#0b3fb8">Identity type</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.33"><tspan x="526" y="437.6" font-weight="400" fill="#1f2a44">Human user vs workload</tspan><tspan x="526" y="457.16" font-weight="400" fill="#1f2a44">Service account or SPN</tspan></text>
+<rect x="461" y="485" width="283" height="96" rx="6" fill="#ffffff" stroke="#dcebfd" stroke-width="1.2"/>
+<g id="icon-people-2" data-fmw-original="fmw:color:people" transform="translate(468.25 497.25) scale(1.03)"><circle cx="10.5" cy="16" r="5.6" fill="#2c86f5"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#2c86f5"/><circle cx="37.5" cy="16" r="5.6" fill="#4a14c6"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4a14c6"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-blue)" stroke="#ffffff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-blue)" stroke="#ffffff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="526" y="515" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.22" font-weight="700" fill="#0b3fb8">Group dependencies</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.33"><tspan x="526" y="539.6" font-weight="400" fill="#1f2a44">Nested groups</tspan><tspan x="526" y="559.16" font-weight="400" fill="#1f2a44">Group scope and ownership</tspan></text>
+<rect x="461" y="585" width="283" height="109" rx="6" fill="#ffffff" stroke="#dcebfd" stroke-width="1.2"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(466.38 594.38) scale(1.66387)" fill="url(#ci-blue)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="526" y="614" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.22" font-weight="700" fill="#0b3fb8">Kerberos requirements</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.33"><tspan x="526" y="638.6" font-weight="400" fill="#1f2a44">Constrained delegation</tspan><tspan x="526" y="658.16" font-weight="400" fill="#1f2a44">SPNs and ticket flow</tspan><tspan x="526" y="677.73" font-weight="400" fill="#1f2a44">Cross-domain dependencies</tspan></text>
+</g>
+<g id="target-identity-path" data-name="target-identity-path">
+<rect x="800" y="99" width="369" height="612" rx="9" fill="#0b2a5b" opacity=".05"/>
+<rect x="801" y="98.5" width="367" height="610.5" rx="8" fill="#0b2a5b" opacity=".08"/>
+<rect x="801" y="97" width="367" height="609" rx="8" fill="url(#tB)" stroke="#8dbdf0" stroke-width="1.6"/>
+<path d="M801 145V107a10 10 0 0 1 10-10H1158a10 10 0 0 1 10 10V145Z" fill="url(#hB)"/>
+<text x="819" y="128" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="700" fill="#fff" letter-spacing="-.1">Target Identity Path</text>
+<rect x="812" y="157" width="344" height="165" rx="7" fill="#e6f6ee" stroke="#22a86d" stroke-width="1.6"/>
+<g id="icon-entra-id-1" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(824 169) scale(3.66667)">
+<path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
+  <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
+  <polygon points="4.636 10.199 4.688 10.231 9 12.927 9.001 12.927 9.001 12.927 9.001 5.276 9 5.275 4.636 10.199" fill="#cbf8ff"/>
+  <path d="m17.324,12.078c.751-.469.902-1.457.323-2.111l-4.921-5.551c-.397-.185-.842-.291-1.313-.291-.925,0-1.752.399-2.302,1.026l-.109.123h0s4.364,4.924,4.364,4.924h0s0,0,0,0l-4.365,2.728v4.073c.287,0,.573-.078.823-.234l7.5-4.688Z" fill="#074793"/>
+  <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
+  <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
+</g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43"><tspan x="906" y="183" font-weight="700" fill="#076540">Microsoft Entra</tspan><tspan x="906" y="203.92" font-weight="700" fill="#076540">authentication</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28"><tspan x="906" y="225" font-weight="400" fill="#1f2a44">Use Entra user or group</tspan><tspan x="906" y="243.5" font-weight="400" fill="#1f2a44">authentication where supported</tspan></text>
+<circle cx="911.3" cy="263.64" r="2.24" fill="#1f2a44"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.86"><tspan x="920.54" y="268" font-weight="400" fill="#1f2a44">Microsoft Entra ID authentication for</tspan><tspan x="920.54" y="285.16" font-weight="400" fill="#1f2a44">SQL Server</tspan></text>
+<circle cx="911.3" cy="300.34" r="2.24" fill="#1f2a44"/>
+<text x="920.54" y="304.7" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.86" font-weight="400" fill="#1f2a44">Individual or group-based access</text>
+<rect x="812" y="334" width="344" height="167" rx="7" fill="#d3e8fd" stroke="#4d93e0" stroke-width="1.6"/>
+<g id="icon-admin-2" data-fmw-original="fmw:color:admin" transform="translate(824.33 346.33) scale(1.36)"><circle cx="20" cy="13" r="8.8" fill="url(#ci-blue)"/><path d="M5 40.8V37.44C5 28.11 12.2 25 20 25S35 28.11 35 37.44V40.8Q35 43 32.8 43H7.2Q5 43 5 40.8Z" fill="url(#ci-blue)"/><path d="M34.07 27.24L34.28 24.14L37.72 24.14L37.93 27.24L40.13 28.15L42.47 26.1L44.9 28.53L42.85 30.87L43.76 33.07L46.86 33.28L46.86 36.72L43.76 36.93L42.85 39.13L44.9 41.47L42.47 43.9L40.13 41.85L37.93 42.76L37.72 45.86L34.28 45.86L34.07 42.76L31.87 41.85L29.53 43.9L27.1 41.47L29.15 39.13L28.24 36.93L25.14 36.72L25.14 33.28L28.24 33.07L29.15 30.87L27.1 28.53L29.53 26.1L31.87 28.15ZM39.4 35A3.4 3.4 0 1 0 32.6 35A3.4 3.4 0 1 0 39.4 35Z" fill="#0d55d8" stroke="#d3e8fd" stroke-width="2.6" paint-order="stroke" fill-rule="evenodd"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43"><tspan x="906" y="360" font-weight="700" fill="#0b3fb8">Managed identity or</tspan><tspan x="906" y="380.92" font-weight="700" fill="#0b3fb8">workload federation</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.44"><tspan x="906" y="405" font-weight="400" fill="#1f2a44">Use managed identity or</tspan><tspan x="906" y="422.41" font-weight="400" fill="#1f2a44">workload identity federation</tspan><tspan x="906" y="439.82" font-weight="400" fill="#1f2a44">for cloud workloads where supported</tspan></text>
+<circle cx="911.3" cy="458.64" r="2.24" fill="#1f2a44"/>
+<text x="920.54" y="463" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.86" font-weight="400" fill="#1f2a44">No stored secrets</text>
+<circle cx="911.3" cy="478.18" r="2.24" fill="#1f2a44"/>
+<text x="920.54" y="482.54" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.86" font-weight="400" fill="#1f2a44">Entra token-based authentication</text>
+<rect x="812" y="513" width="344" height="181" rx="7" fill="#feeab8" stroke="#e8b45c" stroke-width="1.6"/>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="857.86" cy="587.96" rx="23.95" ry="1.73" fill="#0b1a33" opacity=".16"/>
+<path d="M835.62 533.29L855.29 529.27V588.89L835.62 584.25Z" fill="url(#tw-side)"/><path d="M835.62 533.29L854.43 527.11L878.38 529.27V530.36H855.29Z" fill="#5a667a"/>
+<path d="M855.29 529.27H878.38V587.03L855.29 588.89Z" fill="url(#tw-front)"/><path d="M855.29 529.27V588.89" stroke="#7b889d" stroke-width="0.51"/>
+<rect x="857.6" y="533.29" width="18.48" height="4.2" rx="0.34" fill="#0a0e15" stroke="#3d4859" stroke-width="0.21"/>
+<rect x="858.34" y="536.38" width="17" height="0.68" rx="0.25" fill="url(#tw-led)"/>
+<rect x="857.6" y="538.36" width="18.48" height="4.2" rx="0.34" fill="#0a0e15" stroke="#3d4859" stroke-width="0.21"/>
+<rect x="858.34" y="541.44" width="17" height="0.68" rx="0.25" fill="url(#tw-led)"/>
+<rect x="857.6" y="543.42" width="18.48" height="4.2" rx="0.34" fill="#0a0e15" stroke="#3d4859" stroke-width="0.21"/>
+<rect x="858.34" y="546.51" width="17" height="0.68" rx="0.25" fill="url(#tw-led)"/>
+<rect x="857.6" y="548.49" width="18.48" height="4.2" rx="0.34" fill="#0a0e15" stroke="#3d4859" stroke-width="0.21"/>
+<rect x="858.34" y="551.58" width="17" height="0.68" rx="0.25" fill="url(#tw-led)"/>
+<rect x="857.6" y="553.55" width="18.48" height="4.2" rx="0.34" fill="#0a0e15" stroke="#3d4859" stroke-width="0.21"/>
+<rect x="858.34" y="556.64" width="17" height="0.68" rx="0.25" fill="url(#tw-led)"/>
+<rect x="857.6" y="559.85" width="18.48" height="20.39" rx="0.34" fill="#0a0e15" stroke="#323c4b" stroke-width="0.21"/>
+<rect x="858.52" y="560.97" width="16.63" height="0.56" rx="0.12" fill="#2b3442"/>
+<rect x="858.52" y="562.66" width="16.63" height="0.56" rx="0.12" fill="#2b3442"/>
+<rect x="858.52" y="564.36" width="16.63" height="0.56" rx="0.12" fill="#2b3442"/>
+<rect x="858.52" y="566.06" width="16.63" height="0.56" rx="0.12" fill="#2b3442"/>
+<rect x="858.52" y="567.76" width="16.63" height="0.56" rx="0.12" fill="#2b3442"/>
+<rect x="858.52" y="569.46" width="16.63" height="0.56" rx="0.12" fill="#2b3442"/>
+<rect x="858.52" y="571.16" width="16.63" height="0.56" rx="0.12" fill="#2b3442"/>
+<rect x="858.52" y="572.86" width="16.63" height="0.56" rx="0.12" fill="#2b3442"/>
+<rect x="858.52" y="574.56" width="16.63" height="0.56" rx="0.12" fill="#2b3442"/>
+<rect x="858.52" y="576.25" width="16.63" height="0.56" rx="0.12" fill="#2b3442"/>
+<rect x="858.52" y="577.95" width="16.63" height="0.56" rx="0.12" fill="#2b3442"/>
+<circle cx="866.84" cy="583.95" r="1.11" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.47"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43"><tspan x="906" y="539" font-weight="700" fill="#7a3d00">Kerberos / gMSA island</tspan><tspan x="906" y="559.92" font-weight="700" fill="#7a3d00">(exceptions only)</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28"><tspan x="906" y="581" font-weight="400" fill="#1f2a44">Documented requirement during</tspan><tspan x="906" y="599.5" font-weight="400" fill="#1f2a44">coexistence</tspan></text>
+<circle cx="911.3" cy="625.64" r="2.24" fill="#1f2a44"/>
+<text x="920.54" y="630" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.86" font-weight="400" fill="#1f2a44">Use gMSA where possible</text>
+<circle cx="911.3" cy="647.56" r="2.24" fill="#1f2a44"/>
+<text x="920.54" y="651.91" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.86" font-weight="400" fill="#1f2a44">One owner for each SPN</text>
+<circle cx="911.3" cy="669.47" r="2.24" fill="#1f2a44"/>
+<text x="920.54" y="673.82" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.86" font-weight="400" fill="#1f2a44">Plan for retirement</text>
+</g>
+<g id="migration-gate" data-name="migration-gate">
+<rect x="1206" y="99" width="305" height="612" rx="9" fill="#0b2a5b" opacity=".05"/>
+<rect x="1207" y="98.5" width="303" height="610.5" rx="8" fill="#0b2a5b" opacity=".08"/>
+<rect x="1207" y="97" width="303" height="609" rx="8" fill="url(#tB)" stroke="#8dbdf0" stroke-width="1.6"/>
+<path d="M1207 152V107a10 10 0 0 1 10-10H1500a10 10 0 0 1 10 10V152Z" fill="url(#hN)"/>
+<text x="1277" y="131.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#fff" letter-spacing="-.1">Migration Gate</text>
+<rect x="1222" y="104" width="40" height="40" rx="8" fill="#fff"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(1226.95 108.95) scale(0.63)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-deep)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<rect x="1218" y="169" width="280" height="427" rx="8" fill="#dfecfb"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43"><tspan x="1235" y="201" font-weight="700" fill="#0b2a5b">Application and connection</tspan><tspan x="1235" y="223.24" font-weight="700" fill="#0b2a5b">readiness</tspan></text>
+<rect x="1235" y="253" width="19" height="19" rx="1.5" fill="#fff" stroke="#0b2a5b" stroke-width="2"/>
+<text x="1271" y="268" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.33" font-weight="500" fill="#0b2a5b">Driver supports target method</text>
+<rect x="1235" y="297" width="19" height="19" rx="1.5" fill="#fff" stroke="#0b2a5b" stroke-width="2"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.33"><tspan x="1271" y="312" font-weight="500" fill="#0b2a5b">Connection string updated</tspan><tspan x="1271" y="335.36" font-weight="500" fill="#0b2a5b">and tested</tspan></text>
+<rect x="1235" y="361" width="19" height="19" rx="1.5" fill="#fff" stroke="#0b2a5b" stroke-width="2"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.33"><tspan x="1271" y="376" font-weight="500" fill="#0b2a5b">Authentication method</tspan><tspan x="1271" y="399.36" font-weight="500" fill="#0b2a5b">validated in non-production</tspan></text>
+<rect x="1235" y="428" width="19" height="19" rx="1.5" fill="#fff" stroke="#0b2a5b" stroke-width="2"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.33"><tspan x="1271" y="443" font-weight="500" fill="#0b2a5b">Group or identity mapping</tspan><tspan x="1271" y="466.36" font-weight="500" fill="#0b2a5b">completed</tspan></text>
+<rect x="1235" y="495" width="19" height="19" rx="1.5" fill="#fff" stroke="#0b2a5b" stroke-width="2"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.33"><tspan x="1271" y="510" font-weight="500" fill="#0b2a5b">Application functionality</tspan><tspan x="1271" y="533.36" font-weight="500" fill="#0b2a5b">verified</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M414 373.5H432V362L450 385L432 408V396.5H414Z" fill="#9fb0c8"/>
+<path d="M1169 373.5H1187V362L1205 385L1187 408V396.5H1169Z" fill="#9fb0c8"/>
+<path d="M755 381H797" stroke="#1158dc" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<path d="M795.5 372L809 381L795.5 390Z" fill="#1158dc"/>
+<rect x="773" y="210" width="4" height="353" rx="0" fill="url(#br5)"/>
+<path d="M773 212H796" stroke="#0a7a4b" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<path d="M795.5 203L809 212L795.5 221Z" fill="#0a7a4b"/>
+<path d="M773 561H796" stroke="#d98a00" stroke-width="4" fill="none" stroke-linejoin="round"/>
+<path d="M795.5 552L809 561L795.5 570Z" fill="#d98a00"/>
+</g>
+<g id="validation" data-name="validation">
+<rect x="31" y="725" width="456" height="207" rx="8" fill="url(#tT)" stroke="#8dcfca" stroke-width="1.6"/>
+<path d="M31 773V735a10 10 0 0 1 10-10H477a10 10 0 0 1 10 10V773Z" fill="url(#hT)"/>
+<text x="103" y="757" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#fff" letter-spacing="-.1">Validation</text>
+<rect x="51" y="785" width="17" height="17" rx="1.5" fill="#fff" stroke="#0b5f5a" stroke-width="2"/>
+<text x="85" y="799" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.54" font-weight="500" fill="#0b2a5b">Successful application sign-in to SQL</text>
+<rect x="51" y="813" width="17" height="17" rx="1.5" fill="#fff" stroke="#0b5f5a" stroke-width="2"/>
+<text x="85" y="827" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.54" font-weight="500" fill="#0b2a5b">Correct identity (user, group or workload)</text>
+<rect x="51" y="841" width="17" height="17" rx="1.5" fill="#fff" stroke="#0b5f5a" stroke-width="2"/>
+<text x="85" y="855" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.54" font-weight="500" fill="#0b2a5b">Expected permissions</text>
+<rect x="51" y="869" width="17" height="17" rx="1.5" fill="#fff" stroke="#0b5f5a" stroke-width="2"/>
+<text x="85" y="883" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.54" font-weight="500" fill="#0b2a5b">No unintended access</text>
+<rect x="51" y="897" width="17" height="17" rx="1.5" fill="#fff" stroke="#0b5f5a" stroke-width="2"/>
+<text x="85" y="911" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.54" font-weight="500" fill="#0b2a5b">Monitoring and logging in place</text>
+<circle cx="67" cy="749" r="17" fill="#0b4744"/><path d="M59.18 749.68L64.62 755.46L74.82 743.56" stroke="#fff" stroke-width="3.91" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="rollback-ready" data-name="rollback-ready">
+<rect x="542" y="725" width="454" height="207" rx="8" fill="url(#tA)" stroke="#e8b45c" stroke-width="1.6"/>
+<path d="M542 773V735a10 10 0 0 1 10-10H986a10 10 0 0 1 10 10V773Z" fill="url(#hO)"/>
+<text x="616" y="757" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#fff" letter-spacing="-.1">Rollback ready</text>
+<rect x="572" y="785" width="17" height="17" rx="1.5" fill="#fff" stroke="#944f00" stroke-width="2"/>
+<text x="608" y="799" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.54" font-weight="500" fill="#0b2a5b">Document rollback steps before change</text>
+<rect x="572" y="814" width="17" height="17" rx="1.5" fill="#fff" stroke="#944f00" stroke-width="2"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.54"><tspan x="608" y="828" font-weight="500" fill="#0b2a5b">Retain previous authentication method</tspan><tspan x="608" y="847.24" font-weight="500" fill="#0b2a5b">until validation is complete</tspan></text>
+<rect x="572" y="861" width="17" height="17" rx="1.5" fill="#fff" stroke="#944f00" stroke-width="2"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.54"><tspan x="608" y="875" font-weight="500" fill="#0b2a5b">Be prepared to restore original connection</tspan><tspan x="608" y="894.24" font-weight="500" fill="#0b2a5b">string and identity</tspan></text>
+<rect x="572" y="906" width="17" height="17" rx="1.5" fill="#fff" stroke="#944f00" stroke-width="2"/>
+<text x="608" y="920" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.54" font-weight="500" fill="#0b2a5b">Test rollback in non-production</text>
+<g data-fmw-original="return-arrow" transform="translate(562 732) scale(0.85)"><path d="M14 6L4 16L14 26M4 16H24Q36 16 36 27Q36 36 26 36" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+<g id="evidence-and-closure" data-name="evidence-and-closure">
+<rect x="1051" y="725" width="455" height="207" rx="8" fill="url(#tP)" stroke="#b79df0" stroke-width="1.6"/>
+<path d="M1051 773V735a10 10 0 0 1 10-10H1496a10 10 0 0 1 10 10V773Z" fill="url(#hP)"/>
+<text x="1120" y="757" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#fff" letter-spacing="-.1">Evidence and Closure</text>
+<rect x="1081" y="785" width="17" height="17" rx="1.5" fill="#fff" stroke="#5a1fcf" stroke-width="2"/>
+<text x="1117" y="799" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.54" font-weight="500" fill="#0b2a5b">Record assessment results</text>
+<rect x="1081" y="813" width="17" height="17" rx="1.5" fill="#fff" stroke="#5a1fcf" stroke-width="2"/>
+<text x="1117" y="827" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.54" font-weight="500" fill="#0b2a5b">Capture configuration changes</text>
+<rect x="1081" y="841" width="17" height="17" rx="1.5" fill="#fff" stroke="#5a1fcf" stroke-width="2"/>
+<text x="1117" y="855" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.54" font-weight="500" fill="#0b2a5b">Validate in logs (application, SQL and Entra)</text>
+<rect x="1081" y="869" width="17" height="17" rx="1.5" fill="#fff" stroke="#5a1fcf" stroke-width="2"/>
+<text x="1117" y="883" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.54" font-weight="500" fill="#0b2a5b">Update the inventory and repository</text>
+<rect x="1081" y="897" width="17" height="17" rx="1.5" fill="#fff" stroke="#5a1fcf" stroke-width="2"/>
+<text x="1117" y="911" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.54" font-weight="500" fill="#0b2a5b">Close the migration item</text>
+<rect x="1068" y="731" width="37" height="37" rx="7.4" fill="#fff"/>
+<g id="icon-ribbon-1" data-fmw-original="fmw:color:ribbon" transform="translate(1072.58 735.58) scale(0.58)"><path d="M14 25L9 45L17.5 41L24 46L30.5 41L39 45L34 25Z" fill="#4a14c6"/><circle cx="24" cy="17.5" r="15" fill="url(#ci-purple)"/><path d="M24 8.5L26.8 14.2L33 15.1L28.5 19.5L29.6 25.7L24 22.8L18.4 25.7L19.5 19.5L15 15.1L21.2 14.2Z" fill="#fff"/></g>
+<path d="M495 811H515.5V798L536 824L515.5 850V837H495Z" fill="#9fb0c8"/>
+<path d="M1004 811H1024.5V798L1045 824L1024.5 850V837H1004Z" fill="#9fb0c8"/>
+</g>
+<g id="takeaway" data-name="takeaway">
+<rect x="30" y="944" width="1476" height="66" rx="8" fill="url(#hN)"/>
+<text x="753" y="970" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-.1">Application connection and driver readiness is a migration gate.</text>
+<text x="768" y="996" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.8" font-weight="500" fill="#fff" text-anchor="middle">Choose the strongest supported identity method, validate before production, and retain the ability to roll back.</text>
+</g>
+</svg>

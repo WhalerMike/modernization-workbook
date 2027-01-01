@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1024" viewBox="0 0 1536 1024" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">IPAM as the Authority for Address Space</title>
+<desc id="figure-desc">Legacy directory-bound services (AD-integrated DNS, AD-authorized DHCP and a spreadsheet IPAM) are replaced by governed IPAM, the single source of truth for address ranges, owners, and reservations. DNS and DHCP derive from it: DNS with the governed on-premises authority, Azure DNS Private Resolver as the bridge and Azure private DNS zones; DHCP with governed on-premises DHCP and Azure platform DHCP inside virtual networks. Any disagreement between IPAM and DNS or DHCP is hierarchy drift.</desc>
+<metadata id="figure-record">
+  <fmw:id>b01-transformation-arc/ch06-ipam-authority</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>3</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b01-transformation-arc/06-network-services.md</fmw:used-in>
+  <fmw:source>docs/books/b01-transformation-arc/06-network-services.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b01-transformation-arc/art/ch06-ipam-authority.png</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="cl-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#7436ee"/></linearGradient><linearGradient id="ci-deep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#115a9e"/><stop offset="1" stop-color="#0a437f"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="1024" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="46" y="52" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="44.1" font-weight="700" fill="#0a1a78" letter-spacing="-.2">IPAM as the Authority for Address Space</text>
+<text x="46" y="90.34" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#3b4f7d">DNS and DHCP derive their records from IPAM, across on-premises and Azure.</text>
+</g>
+<g id="directory-bound-services" data-name="directory-bound-services">
+<rect x="35" y="127" width="394" height="359" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="126.5" width="392" height="357.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="125" width="392" height="356" rx="10" fill="url(#tR)" stroke="#d6333f" stroke-width="2"/>
+<text x="51" y="150" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">LEGACY</text>
+<text x="50" y="187" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#c81e1e" letter-spacing="-.1">Directory-bound services</text>
+<text x="51" y="215" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="400" fill="#1f2a44">Infrastructure tied to Active Directory</text>
+<rect x="50" y="234" width="364" height="74" rx="7" fill="#fff" stroke="#f0b4b4" stroke-width="1.3"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(64.26 245.26) scale(1.07)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#b01616" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#b01616" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#b01616" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="139" y="267" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.53" font-weight="700" fill="#0b2a5b">AD-integrated DNS</text>
+<text x="139" y="291" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.8" font-weight="400" fill="#1f2a44">Zones in AD</text>
+<rect x="50" y="317" width="364" height="74" rx="7" fill="#fff" stroke="#f0b4b4" stroke-width="1.3"/>
+<g id="icon-fluent-text-number-list-ltr-28-filled-1" data-fmw-icon="fluent/text_number_list_ltr_28_filled.svg" data-fmw-icon-sha256="69300256c3a2b636a52a1def9cf89bddacea9dbf13ae3f0a1ce8a78f634d1019" transform="translate(62.31 326.31) scale(1.97763)" fill="url(#ci-red)"><path d="M5.5 19c1.2 0 2.5.8 2.5 2.12a2 2 0 0 1-.59 1.38c.36.35.59.81.59 1.37C8 25.21 6.7 26 5.5 26a3.8 3.8 0 0 1-2.36-.81l-.2-.2A.75.75 0 0 1 4.06 24c.05.05.52.5 1.44.5.73 0 1-.44 1-.63 0-.18-.27-.62-1-.62h-.25a.75.75 0 0 1 0-1.5h.25c.73 0 1-.44 1-.63 0-.18-.27-.62-1-.62-.92 0-1.39.44-1.44.5a.75.75 0 0 1-1.12-1q.08-.1.2-.19.16-.16.49-.34A4 4 0 0 1 5.5 19M23 21a1 1 0 0 1 0 2H12a1 1 0 0 1 0-2zM5.5 10.5c1.27 0 2.5.9 2.5 2.25 0 .75-.37 1.28-.8 1.67-.4.35-.93.63-1.34.85q-.73.39-1.06.73h2.45a.75.75 0 0 1 0 1.5h-3.5a.75.75 0 0 1-.75-.75c0-1.61 1.3-2.34 2.13-2.79.48-.26.83-.45 1.08-.67.22-.2.29-.35.29-.54 0-.31-.34-.75-1-.75-.44 0-.86.17-1.17.48a.75.75 0 1 1-1.16-.96l.18-.19q.16-.16.45-.34c.39-.24.96-.5 1.7-.5M23 13a1 1 0 0 1 0 2H12a1 1 0 0 1 0-2zM5.92 2.02c.34.08.58.38.58.73v5.5a.75.75 0 0 1-1.5 0V4.98q-.38.37-.86.66a.75.75 0 0 1-.78-1.28c.5-.3.94-.78 1.25-1.21q.27-.35.47-.74c.15-.3.5-.47.84-.39M23 5a1 1 0 0 1 0 2H12a1 1 0 0 1 0-2z"/></g>
+<text x="139" y="350" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.53" font-weight="700" fill="#0b2a5b">AD-authorized DHCP</text>
+<text x="139" y="374" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.8" font-weight="400" fill="#1f2a44">Scopes and reservations</text>
+<rect x="50" y="399" width="364" height="74" rx="7" fill="#fff" stroke="#f0b4b4" stroke-width="1.3"/>
+<g id="icon-fluent-document-bullet-list-24-filled-1" data-fmw-icon="fluent/document_bullet_list_24_filled.svg" data-fmw-icon-sha256="8ad6f5245ed95c69c4abad589df2affe2e6db202555c4332e862b20630f8d415" transform="translate(62.31 408.31) scale(2.30724)" fill="url(#ci-red)"><path d="M12 8V2H6a2 2 0 0 0-2 2v16c0 1.1.9 2 2 2h12a2 2 0 0 0 2-2V10h-6a2 2 0 0 1-2-2m-5 4.25a.75.75 0 1 1 1.5 0 .75.75 0 0 1-1.5 0m0 3a.75.75 0 1 1 1.5 0 .75.75 0 0 1-1.5 0m0 3a.75.75 0 1 1 1.5 0 .75.75 0 0 1-1.5 0m3-6c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75M13.5 8V2.5l6 6H14a.5.5 0 0 1-.5-.5"/></g>
+<text x="139" y="432" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.53" font-weight="700" fill="#0b2a5b">Spreadsheet IPAM</text>
+<text x="139" y="456" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.8" font-weight="400" fill="#1f2a44">Manual tracking, multiple sources</text>
+</g>
+<g id="replaced-by" data-name="replaced-by">
+<text x="507" y="273" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="600" fill="#c81e1e" text-anchor="middle">replaced by</text>
+<g id="connector-1">
+<path d="M589 287L580.16 291.29L582.28 287L580.16 282.71Z" fill="#c81e1e"/>
+<path d="M430 287L582.81 287" stroke="#c81e1e" stroke-width="2.6" fill="none" stroke-linecap="butt" stroke-dasharray="8 5"/></g>
+</g>
+<g id="governed-ipam" data-name="governed-ipam">
+<rect x="590" y="127" width="541" height="321" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="591" y="126.5" width="539" height="319.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="591" y="125" width="539" height="318" rx="10" fill="url(#tP)" stroke="#6a35e0" stroke-width="2.2"/>
+<text x="608" y="150" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5a1fcf">AUTHORITY</text>
+<text x="607" y="190" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#5a1fcf" letter-spacing="-.1">Governed IPAM</text>
+<text x="607" y="218" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Single source of truth for address space</text>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(606.55 262.55) scale(2.27)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-purple)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-purple)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<rect x="720" y="237" width="395" height="189" rx="7" fill="#fff" stroke="#ddd2f8" stroke-width="1.2"/>
+<g id="icon-tree-1" data-fmw-original="fmw:color:tree" transform="translate(738.17 240.17) scale(0.7)"><path d="M24 14V23M10.5 33V27A4 4 0 0 1 14.5 23H33.5A4 4 0 0 1 37.5 27V33" fill="none" stroke="#4a14c6" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="16.5" y="2.5" width="15" height="14" rx="2.5" fill="url(#ci-purple)"/><rect x="3" y="31" width="15" height="14" rx="2.5" fill="url(#ci-purple)"/><rect x="30" y="31" width="15" height="14" rx="2.5" fill="url(#ci-purple)"/></g>
+<text x="794" y="263" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.85" font-weight="400" fill="#1f2a44">IP address ranges (IPv4/IPv6)</text>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(738.17 276.77) scale(0.7)"><circle cx="10.5" cy="16" r="5.6" fill="#7436ee"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#7436ee"/><circle cx="37.5" cy="16" r="5.6" fill="#7436ee"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#7436ee"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-purple)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-purple)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="794" y="299.6" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.85" font-weight="400" fill="#1f2a44">Owners and custodians</text>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(736.90 312.10) scale(0.75429)" fill="url(#ci-purple)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="794" y="336.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.85" font-weight="400" fill="#1f2a44">Reservations and lifecycle</text>
+<g id="icon-fluent-tag-48-filled-1" data-fmw-icon="fluent/tag_48_filled.svg" data-fmw-icon-sha256="43fbfd7a3cca70318fb56c875cd62edc6012914d68bf9216661f27b8d12473f5" transform="translate(736.90 348.70) scale(0.75429)" fill="url(#ci-purple)"><path d="M23.49 7.24c.8-.8 1.88-1.24 3-1.24h11.26C40.1 6 42 7.9 42 10.25v11.26c0 1.12-.45 2.2-1.24 3L24.52 40.75a4.25 4.25 0 0 1-6.01 0L7.25 29.5a4.25 4.25 0 0 1 0-6.02zM33.5 17a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"/></g>
+<text x="794" y="372.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.85" font-weight="400" fill="#1f2a44">Consistent data model and governance</text>
+<g id="icon-office-1" data-fmw-original="fmw:color:office" transform="translate(738.17 386.57) scale(0.7)"><rect x="4" y="16" width="17" height="28" rx="1.5" fill="url(#cl-purple)"/><rect x="22.5" y="3" width="21" height="41" rx="1.5" fill="url(#ci-purple)"/><path d="M8.5 23H16.5M8.5 29.5H16.5M8.5 36H16.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="27" y="8.5" width="4" height="4" rx="0.5" fill="#fff"/><rect x="35" y="8.5" width="4" height="4" rx="0.5" fill="#fff"/><rect x="27" y="16" width="4" height="4" rx="0.5" fill="#fff"/><rect x="35" y="16" width="4" height="4" rx="0.5" fill="#fff"/><rect x="27" y="23.5" width="4" height="4" rx="0.5" fill="#fff"/><rect x="35" y="23.5" width="4" height="4" rx="0.5" fill="#fff"/><rect x="27" y="31" width="4" height="4" rx="0.5" fill="#fff"/><rect x="35" y="31" width="4" height="4" rx="0.5" fill="#fff"/><rect x="1.5" y="43" width="45" height="2.6" rx="1" fill="url(#ci-purple)"/></g>
+<text x="794" y="409.4" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.85" font-weight="400" fill="#1f2a44">On-premises and Azure</text>
+</g>
+<g id="key-principles" data-name="key-principles">
+<rect x="1167" y="136" width="336" height="296" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="1168" y="135.5" width="334" height="294.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="1168" y="134" width="334" height="293" rx="10" fill="#f3f6fb" stroke="#d3dce9" stroke-width="1.6"/>
+<text x="1195" y="180" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="700" fill="#0b2a5b">Key principles</text>
+<circle cx="1208" cy="210" r="13.5" fill="#5a1fcf"/><path d="M1201.79 210.54L1206.11 215.13L1214.21 205.68" stroke="#fff" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1235" y="216" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.64" font-weight="400" fill="#1f2a44">One authoritative source</text>
+<circle cx="1208" cy="246" r="13.5" fill="#5a1fcf"/><path d="M1201.79 246.54L1206.11 251.13L1214.21 241.68" stroke="#fff" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1235" y="252" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.64" font-weight="400" fill="#1f2a44">No manual spreadsheets</text>
+<circle cx="1208" cy="283" r="13.5" fill="#5a1fcf"/><path d="M1201.79 283.54L1206.11 288.13L1214.21 278.68" stroke="#fff" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1235" y="289" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.64" font-weight="400" fill="#1f2a44">Data-driven DNS and DHCP</text>
+<circle cx="1208" cy="320" r="13.5" fill="#5a1fcf"/><path d="M1201.79 320.54L1206.11 325.13L1214.21 315.68" stroke="#fff" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.64"><tspan x="1235" y="326" font-weight="400" fill="#1f2a44">Consistent across on-premises</tspan><tspan x="1235" y="349.52" font-weight="400" fill="#1f2a44">and Azure</tspan></text>
+<circle cx="1208" cy="380" r="13.5" fill="#5a1fcf"/><path d="M1201.79 380.54L1206.11 385.13L1214.21 375.68" stroke="#fff" stroke-width="3.1" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1235" y="386" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.64" font-weight="400" fill="#1f2a44">Auditable and governed</text>
+</g>
+<g id="derive-arrows" data-name="derive-arrows">
+<g id="connector-2">
+<path d="M638 507L641.96 496.38L643.61 501.65L648.8 503.54Z" fill="#1158dc"/>
+<path d="M703 445L643.17 502.07" stroke="#1158dc" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+<g id="connector-3">
+<path d="M1101 507L1090.1 503.86L1095.23 501.82L1096.72 496.5Z" fill="#1158dc"/>
+<path d="M1032 445L1095.69 502.23" stroke="#1158dc" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="dns" data-name="dns">
+<rect x="291" y="512" width="543" height="303" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="292" y="511.5" width="541" height="301.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="292" y="510" width="541" height="300" rx="10" fill="url(#tB)" stroke="#2176ea" stroke-width="2"/>
+<text x="310" y="535" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">DERIVES FROM IPAM</text>
+<g id="icon-dns-1" data-fmw-original="fmw:color:dns" transform="translate(308.46 556.46) scale(1.9)"><g transform="translate(1 1) scale(.78)"><rect x="10" y="3" width="28" height="42" rx="3.5" fill="url(#ci-blue)"/><path d="M17 15H31M17 24H31" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="35.5" r="2.6" fill="#fff"/></g><circle cx="34" cy="34" r="13.5" fill="#fff"/><g transform="translate(21.5 21.5) scale(.52)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#2c86f5" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#2c86f5" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#2c86f5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<text x="412" y="571" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">DNS</text>
+<text x="413" y="599" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">Authoritative name resolution</text>
+<circle cx="422.4" cy="631.19" r="2.99" fill="#1f2a44"/>
+<text x="434.72" y="637" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.48" font-weight="400" fill="#1f2a44">Zones and records derived from IPAM</text>
+<circle cx="422.4" cy="662.87" r="2.99" fill="#1f2a44"/>
+<text x="434.72" y="668.68" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.48" font-weight="400" fill="#1f2a44">Governed on-premises authority</text>
+<circle cx="422.4" cy="694.55" r="2.99" fill="#1f2a44"/>
+<text x="434.72" y="700.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.48" font-weight="400" fill="#1f2a44">Azure DNS Private Resolver as the bridge</text>
+<circle cx="422.4" cy="726.23" r="2.99" fill="#1f2a44"/>
+<text x="434.72" y="732.04" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.48" font-weight="400" fill="#1f2a44">Azure private DNS zones</text>
+<circle cx="422.4" cy="757.91" r="2.99" fill="#1f2a44"/>
+<text x="434.72" y="763.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.48" font-weight="400" fill="#1f2a44">Consistent naming and record lifecycle</text>
+</g>
+<g id="dhcp" data-name="dhcp">
+<rect x="891" y="512" width="595" height="303" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="892" y="511.5" width="593" height="301.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="892" y="510" width="593" height="300" rx="10" fill="url(#tB)" stroke="#2176ea" stroke-width="2"/>
+<text x="910" y="535" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">DERIVES FROM IPAM</text>
+<g id="icon-fluent-text-number-list-ltr-28-filled-2" data-fmw-icon="fluent/text_number_list_ltr_28_filled.svg" data-fmw-icon-sha256="69300256c3a2b636a52a1def9cf89bddacea9dbf13ae3f0a1ce8a78f634d1019" transform="translate(905.02 553.02) scale(3.49889)" fill="url(#ci-blue)"><path d="M5.5 19c1.2 0 2.5.8 2.5 2.12a2 2 0 0 1-.59 1.38c.36.35.59.81.59 1.37C8 25.21 6.7 26 5.5 26a3.8 3.8 0 0 1-2.36-.81l-.2-.2A.75.75 0 0 1 4.06 24c.05.05.52.5 1.44.5.73 0 1-.44 1-.63 0-.18-.27-.62-1-.62h-.25a.75.75 0 0 1 0-1.5h.25c.73 0 1-.44 1-.63 0-.18-.27-.62-1-.62-.92 0-1.39.44-1.44.5a.75.75 0 0 1-1.12-1q.08-.1.2-.19.16-.16.49-.34A4 4 0 0 1 5.5 19M23 21a1 1 0 0 1 0 2H12a1 1 0 0 1 0-2zM5.5 10.5c1.27 0 2.5.9 2.5 2.25 0 .75-.37 1.28-.8 1.67-.4.35-.93.63-1.34.85q-.73.39-1.06.73h2.45a.75.75 0 0 1 0 1.5h-3.5a.75.75 0 0 1-.75-.75c0-1.61 1.3-2.34 2.13-2.79.48-.26.83-.45 1.08-.67.22-.2.29-.35.29-.54 0-.31-.34-.75-1-.75-.44 0-.86.17-1.17.48a.75.75 0 1 1-1.16-.96l.18-.19q.16-.16.45-.34c.39-.24.96-.5 1.7-.5M23 13a1 1 0 0 1 0 2H12a1 1 0 0 1 0-2zM5.92 2.02c.34.08.58.38.58.73v5.5a.75.75 0 0 1-1.5 0V4.98q-.38.37-.86.66a.75.75 0 0 1-.78-1.28c.5-.3.94-.78 1.25-1.21q.27-.35.47-.74c.15-.3.5-.47.84-.39M23 5a1 1 0 0 1 0 2H12a1 1 0 0 1 0-2z"/></g>
+<text x="1012" y="571" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">DHCP</text>
+<text x="1013" y="599" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">Automated address assignment</text>
+<circle cx="1022.4" cy="631.19" r="2.99" fill="#1f2a44"/>
+<text x="1034.72" y="637" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.48" font-weight="400" fill="#1f2a44">Scopes derived from IPAM</text>
+<circle cx="1022.4" cy="660.23" r="2.99" fill="#1f2a44"/>
+<text x="1034.72" y="666.04" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.48" font-weight="400" fill="#1f2a44">Governed on-premises DHCP</text>
+<circle cx="1022.4" cy="689.27" r="2.99" fill="#1f2a44"/>
+<text x="1034.72" y="695.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.48" font-weight="400" fill="#1f2a44">Azure platform DHCP inside virtual networks</text>
+<circle cx="1022.4" cy="718.31" r="2.99" fill="#1f2a44"/>
+<text x="1034.72" y="724.12" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.48" font-weight="400" fill="#1f2a44">Reservations and options from IPAM</text>
+<circle cx="1022.4" cy="747.35" r="2.99" fill="#1f2a44"/>
+<text x="1034.72" y="753.16" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.48" font-weight="400" fill="#1f2a44">Consistent addressing policies</text>
+<circle cx="1022.4" cy="776.39" r="2.99" fill="#1f2a44"/>
+<text x="1034.72" y="782.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.48" font-weight="400" fill="#1f2a44">Full lifecycle and audit tracking</text>
+</g>
+<g id="hierarchy-drift" data-name="hierarchy-drift">
+<path d="M577 811V837H1165V811" stroke="#5a1fcf" stroke-width="2.4" stroke-dasharray="8 5" fill="none"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" text-anchor="middle"><tspan x="856" y="867" font-weight="600" fill="#5a1fcf">Any disagreement between IPAM and</tspan><tspan x="856" y="892.01" font-weight="600" fill="#5a1fcf">DNS or DHCP is hierarchy drift</tspan></text>
+</g>
+<g id="takeaway" data-name="takeaway">
+<rect x="34" y="908" width="1468" height="99" rx="9" fill="#dceefd"/>
+<g id="icon-db-2" data-fmw-original="fmw:color:db" transform="translate(242.4 916.4) scale(1.65)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-deep)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-deep)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#dceefd" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#dceefd" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#dceefd" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="820" y="952" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#0b3fb8" text-anchor="middle" letter-spacing="-.1">Authoritative address space. Consistent naming. Modern, hybrid-ready infrastructure.</text>
+<text x="791" y="985" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.53" font-weight="400" fill="#1f3f9a" text-anchor="middle">Plan once in IPAM → DNS and DHCP follow → On-premises and Azure stay aligned</text>
+</g>
+</svg>

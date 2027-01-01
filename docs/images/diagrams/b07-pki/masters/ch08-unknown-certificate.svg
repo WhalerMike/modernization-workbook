@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="610" viewBox="0 0 1536 610" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Three questions for every certificate found</title>
+<desc id="figure-desc">Three questions for every certificate found. What class is it: device, server, public TLS and so on? Who renews it, as one named owner? Who issued it, with a record that explains where it came from? If all three are answered, keep it in the inventory and bind it to a renewal engine. With no owner and no record, treat it as a finding: hidden equipment, or a certificate nobody approved.</desc>
+<metadata id="figure-record">
+  <fmw:id>b07-pki/ch08-unknown-certificate</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b07-pki/08-lifecycle-monitoring-and-decommissioning.md</fmw:used-in>
+  <fmw:source>docs/books/b07-pki/08-lifecycle-monitoring-and-decommissioning.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="cl-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#2c86f5"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="610" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Three Questions for Every Certificate Found</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">A certificate nobody can explain is a finding.</text>
+</g>
+<g id="what-class-is-it-36-134" data-name="what-class-is-it-36-134">
+<rect x="35" y="136" width="450" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="448" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="448" height="170" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(56 156) scale(1.67)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-blue)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="154" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Question 1</text>
+<text x="154" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">What class is it?</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="154" y="233.5" font-weight="400" fill="#1f2a44">Device, server, public TLS and</tspan><tspan x="154" y="262.75" font-weight="400" fill="#1f2a44">so on</tspan></text>
+</g>
+<g id="who-renews-it-544-134" data-name="who-renews-it-544-134">
+<rect x="543" y="136" width="450" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="544" y="135.5" width="448" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="544" y="134" width="448" height="170" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(564 156) scale(1.67)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-blue)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-blue)"/></g>
+<text x="662" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Question 2</text>
+<text x="662" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Who renews it?</text>
+<text x="662" y="233.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">One named owner</text>
+</g>
+<g id="who-issued-it-1052-134" data-name="who-issued-it-1052-134">
+<rect x="1051" y="136" width="450" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1052" y="135.5" width="448" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1052" y="134" width="448" height="170" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-doc-check-1" data-fmw-original="fmw:color:doc-check" transform="translate(1072 156) scale(1.67)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-blue)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-blue)"/><path d="M15.5 18.5H27M15.5 25H24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 34L24.6 38.4L33 29" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1170" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Question 3</text>
+<text x="1170" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Who issued it?</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="1170" y="233.5" font-weight="400" fill="#1f2a44">A record explains where it</tspan><tspan x="1170" y="262.75" font-weight="400" fill="#1f2a44">came from</tspan></text>
+</g>
+<g id="keep-it-in-the-inventory-36-420" data-name="keep-it-in-the-inventory-36-420">
+<rect x="35" y="422" width="710" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="421.5" width="708" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="420" width="708" height="160" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(48.12 434.12) scale(2.11990)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="160" y="454" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">All three answered</text>
+<text x="160" y="484" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#076540">Keep it in the inventory</text>
+<text x="160" y="520" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">And bind it to a renewal engine</text>
+</g>
+<g id="treat-it-as-a-finding-792-420" data-name="treat-it-as-a-finding-792-420">
+<rect x="791" y="422" width="710" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="792" y="421.5" width="708" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="792" y="420" width="708" height="160" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(804.12 434.12) scale(2.11990)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="916" y="454" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">No owner and no record</text>
+<text x="916" y="484" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#b01616">Treat it as a finding</text>
+<text x="916" y="520" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Hidden equipment, or a certificate nobody approved</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M260 308V344H1276V308M768 308V344" stroke="#1158dc" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M768 344V376" stroke="#1158dc" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M390 376H1146" stroke="#1158dc" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M390 376L390 399.1" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M377 396.5L390 416L403 396.5Z" fill="#0a7a4b"/>
+<path d="M1146 376L1146 399.1" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1133 396.5L1146 416L1159 396.5Z" fill="#c81e1e"/>
+</g>
+</svg>

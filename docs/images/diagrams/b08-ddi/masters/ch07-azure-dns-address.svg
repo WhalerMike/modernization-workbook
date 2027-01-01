@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="666" viewBox="0 0 1536 666" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">168.63.129.16 works only inside Azure</title>
+<desc id="figure-desc">The address 168.63.129.16 works only inside Azure. When an on-premises server forwards to it, nobody answers, the server asks the internet without telling anyone, and the result is a public address and the wrong path. When it forwards to the inbound endpoint, Azure answers over ExpressRoute or VPN, checks the private zone linked to the hub, and gives a private address and the right path.</desc>
+<metadata id="figure-record">
+  <fmw:id>b08-ddi/ch07-azure-dns-address</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b08-ddi/07-cloud-private-endpoints-and-ipam.md</fmw:used-in>
+  <fmw:source>docs/books/b08-ddi/07-cloud-private-endpoints-and-ipam.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="666" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">168.63.129.16 Works Only Inside Azure</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">From anywhere else, forward to the inbound endpoint.</text>
+</g>
+<g id="on-premises-server-forwards-to-168-63-129-16-30" data-name="on-premises-server-forwards-to-168-63-129-16-30">
+<rect x="30" y="134" width="1476" height="236" rx="13" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="54" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">On-premises server forwards to 168.63.129.16</text>
+</g>
+<g id="nobody-answers-54-198" data-name="nobody-answers-54-198">
+<rect x="53" y="200" width="446" height="149" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="199.5" width="444" height="147.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="198" width="444" height="146" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(67.04 213.04) scale(1.87340)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="168" y="267.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#b01616">Nobody answers</text>
+<text x="168" y="302.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Azure is not listening there</text>
+</g>
+<g id="it-asks-the-internet-546-198" data-name="it-asks-the-internet-546-198">
+<rect x="545" y="200" width="446" height="149" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="546" y="199.5" width="444" height="147.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="546" y="198" width="444" height="146" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(566 220) scale(1.58)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#b01616" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#b01616" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#b01616" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="660" y="267.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#b01616">It asks the internet</text>
+<text x="660" y="302.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Without telling anyone</text>
+</g>
+<g id="public-address-1038-198" data-name="public-address-1038-198">
+<rect x="1037" y="200" width="446" height="149" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1038" y="199.5" width="444" height="147.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1038" y="198" width="444" height="146" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-lock-open-48-filled-1" data-fmw-icon="fluent/lock_open_48_filled.svg" data-fmw-icon-sha256="b95bb54234c7f7a49e1a06ee425e46ab01a011fa8980471c2fedcb6169fbbddb" transform="translate(1051.04 213.04) scale(1.87340)" fill="url(#ci-red)"><path d="M37 4a9 9 0 0 1 9 9v1.75a1.25 1.25 0 1 1-2.5 0V13a6.5 6.5 0 1 0-13 0v5h2.25C36.2 18 39 20.8 39 24.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5C9 20.8 11.8 18 15.25 18H28v-5a9 9 0 0 1 9-9M24 28.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
+<text x="1152" y="267.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#b01616">Public address</text>
+<text x="1152" y="302.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">The wrong path</text>
+</g>
+<g id="on-premises-server-forwards-to-the-inbound-endpoint-30" data-name="on-premises-server-forwards-to-the-inbound-endpoint-30">
+<rect x="30" y="400" width="1476" height="236" rx="13" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="54" y="440" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">On-premises server forwards to the inbound endpoint</text>
+</g>
+<g id="azure-answers-54-464" data-name="azure-answers-54-464">
+<rect x="53" y="466" width="446" height="149" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="465.5" width="444" height="147.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="464" width="444" height="146" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(74 486) scale(1.58)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-green)"/></g>
+<text x="168" y="533.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#076540">Azure answers</text>
+<text x="168" y="568.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Over ExpressRoute or VPN</text>
+</g>
+<g id="it-checks-the-private-zone-546-464" data-name="it-checks-the-private-zone-546-464">
+<rect x="545" y="466" width="446" height="149" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="546" y="465.5" width="444" height="147.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="546" y="464" width="444" height="146" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(566 486) scale(1.58)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-green)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78"><tspan x="660" y="518.13" font-weight="700" fill="#076540">It checks the private</tspan><tspan x="660" y="548.23" font-weight="700" fill="#076540">zone</tspan></text>
+<text x="660" y="583.23" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Linked to the hub</text>
+</g>
+<g id="private-address-1038-464" data-name="private-address-1038-464">
+<rect x="1037" y="466" width="446" height="149" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1038" y="465.5" width="444" height="147.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1038" y="464" width="444" height="146" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-lock-closed-48-filled-1" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(1051.04 479.04) scale(1.87340)" fill="url(#ci-green)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text x="1152" y="533.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#076540">Private address</text>
+<text x="1152" y="568.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">The right path</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M502 271L525.1 271" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M522.5 258L542 271L522.5 284Z" fill="#c81e1e"/>
+<path d="M994 271L1017.1 271" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1014.5 258L1034 271L1014.5 284Z" fill="#c81e1e"/>
+<path d="M502 537L525.1 537" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M522.5 524L542 537L522.5 550Z" fill="#0a7a4b"/>
+<path d="M994 537L1017.1 537" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1014.5 524L1034 537L1014.5 550Z" fill="#0a7a4b"/>
+</g>
+</svg>

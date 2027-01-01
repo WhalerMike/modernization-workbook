@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1024" viewBox="0 0 1536 1024" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Mainframe transaction migration: from discrete to refactored stateful flows</title>
+<desc id="figure-desc">Six stages from the current to the target state: assess and classify; migrate discrete transactions through an API gateway or z/OS Connect; modernize integration patterns; refactor stateful flows, from a series of screens to one stateless request; stabilize and optimize; and complete the migration. Three bars show the order: discrete, read-mostly transactions migrate early, pseudo-conversational transactions are refactored in phases, and high-risk transactions migrate last.</desc>
+<metadata id="figure-record">
+  <fmw:id>b01-transformation-arc/ch08-mainframe-transaction-sequence</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>3</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b01-transformation-arc/08-access-plane.md</fmw:used-in>
+  <fmw:source>docs/books/b01-transformation-arc/08-access-plane.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b01-transformation-arc/art/ch08-mainframe-transaction-sequence.png</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="sv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4658"/><stop offset="1" stop-color="#1a2231"/></linearGradient><linearGradient id="ct" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c3cddc"/><stop offset=".45" stop-color="#cfe3fa"/><stop offset="1" stop-color="#7fd0a8"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-deep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#115a9e"/><stop offset="1" stop-color="#0a437f"/></linearGradient><linearGradient id="cl-deep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a73b6"/><stop offset="1" stop-color="#115a9e"/></linearGradient><linearGradient id="fade-1" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#b9dafa"/><stop offset="1" stop-color="#4d93e0"/></linearGradient><linearGradient id="fade-2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffdf8a"/><stop offset="1" stop-color="#d99a1a"/></linearGradient><linearGradient id="fade-3" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#dccffa"/><stop offset="1" stop-color="#b39cf0"/></linearGradient></defs>
+<rect id="background" width="1536" height="1024" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="39" y="43" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="37.27" font-weight="700" fill="#0a1a78" letter-spacing="-.2">Mainframe transaction migration: from discrete to refactored stateful flows</text>
+<text x="39" y="77" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f3f9a">Sequence transactions by type, starting with discrete, read-mostly workloads and culminating in refactored stateful flows.</text>
+</g>
+<g id="current-to-target" data-name="current-to-target">
+<path d="M22 100H1495V90L1518 119L1495 148V138H22Z" fill="url(#ct)"/>
+<text x="42" y="127" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="700" fill="#0b2a5b">Current state</text>
+<text x="1488" y="127" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="700" fill="#0b2a5b" text-anchor="end">Target state</text>
+</g>
+<g id="1-assess-and-classify" data-name="1-assess-and-classify">
+<rect x="19" y="163" width="225" height="563" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="20" y="162.5" width="223" height="561.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="20" y="161" width="223" height="560" rx="9" fill="#f1f4f9" stroke="#b9c4d4" stroke-width="1.7"/>
+<circle cx="43" cy="177" r="23" fill="#1158dc"/>
+<text x="43" y="185.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.48"><tspan x="78" y="194" font-weight="700" fill="#0b2a5b">Assess and</tspan><tspan x="78" y="217.58" font-weight="700" fill="#0b2a5b">classify</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.54"><tspan x="33" y="246" font-weight="400" fill="#1f2a44">Inventory transactions</tspan><tspan x="33" y="267.02" font-weight="400" fill="#1f2a44">and dependencies.</tspan></text>
+<circle cx="36.4" cy="575.51" r="2.31" fill="#1f2a44"/>
+<text x="45.92" y="580" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28" font-weight="400" fill="#1f2a44">Catalog all transactions</text>
+<circle cx="36.4" cy="596.46" r="2.31" fill="#1f2a44"/>
+<text x="45.92" y="600.94" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28" font-weight="400" fill="#1f2a44">Identify dependencies</text>
+<circle cx="36.4" cy="617.4" r="2.31" fill="#1f2a44"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28"><tspan x="45.92" y="621.89" font-weight="400" fill="#1f2a44">Classify by type, usage, and</tspan><tspan x="45.92" y="638.75" font-weight="400" fill="#1f2a44">risk</tspan></text>
+<circle cx="36.4" cy="655.21" r="2.31" fill="#1f2a44"/>
+<text x="45.92" y="659.7" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28" font-weight="400" fill="#1f2a44">Establish success criteria</text>
+<rect x="46" y="300" width="67" height="50" rx="5" fill="#0d1a3a"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.65"><tspan x="56" y="320" font-weight="600" fill="#8fe0b9">3270</tspan><tspan x="56" y="338.2" font-weight="600" fill="#8fe0b9">READY</tspan></text>
+<g id="icon-fluent-code-24-filled-1" data-fmw-icon="fluent/code_24_filled.svg" data-fmw-icon-sha256="99df95507dba8f1c4de8e32c96795c7020cdab2e5cdedd763ba6f70d6e1df82b" transform="translate(45.99 367.99) scale(2.75094)" fill="url(#ci-slate)"><path d="M14.04 1.71a1 1 0 0 1 1.92.58l-6 20a1 1 0 0 1-1.92-.58zM6.3 6.3a1 1 0 0 1 1.42 1.42L3.4 12l4.3 4.3a1 1 0 0 1-1.42 1.4l-5-5a1 1 0 0 1 0-1.4zm10 0a1 1 0 0 1 1.42 0l5 5a1 1 0 0 1 0 1.42l-5 5a1 1 0 0 1-1.42-1.42L20.6 12l-4.3-4.3a1 1 0 0 1 0-1.4"/></g>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(48.31 446.31) scale(1.28)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-slate)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-slate)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#f1f4f9" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#f1f4f9" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#f1f4f9" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="134" y="319" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.22" font-weight="700" fill="#0b2a5b">3270</text>
+<text x="134" y="339" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75" font-weight="400" fill="#1f2a44">(interactive)</text>
+<text x="134" y="391" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.22" font-weight="700" fill="#0b2a5b">CICS</text>
+<text x="134" y="411" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75" font-weight="400" fill="#1f2a44">(applications)</text>
+<text x="134" y="468" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.22" font-weight="700" fill="#0b2a5b">IMS</text>
+<text x="134" y="488" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75" font-weight="400" fill="#1f2a44">(transactions)</text>
+</g>
+<g id="2-migrate-discrete-transactions" data-name="2-migrate-discrete-transactions">
+<rect x="259" y="163" width="240" height="563" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="260" y="162.5" width="238" height="561.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="260" y="161" width="238" height="560" rx="9" fill="#eaf4fe" stroke="#a4cbf2" stroke-width="1.7"/>
+<circle cx="283" cy="177" r="23" fill="#1158dc"/>
+<text x="283" y="185.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.48"><tspan x="318" y="194" font-weight="700" fill="#0b2a5b">Migrate discrete</tspan><tspan x="318" y="217.58" font-weight="700" fill="#0b2a5b">transactions</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.54"><tspan x="273" y="246" font-weight="400" fill="#1f2a44">Move read-mostly and</tspan><tspan x="273" y="267.02" font-weight="400" fill="#1f2a44">stateless transactions first.</tspan></text>
+<circle cx="276.4" cy="575.51" r="2.31" fill="#1f2a44"/>
+<text x="285.92" y="580" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28" font-weight="400" fill="#1f2a44">API-enable with z/OS Connect</text>
+<circle cx="276.4" cy="596.46" r="2.31" fill="#1f2a44"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28"><tspan x="285.92" y="600.94" font-weight="400" fill="#1f2a44">Validate identity mapping to</tspan><tspan x="285.92" y="617.81" font-weight="400" fill="#1f2a44">RACF</tspan></text>
+<circle cx="276.4" cy="634.26" r="2.31" fill="#1f2a44"/>
+<text x="285.92" y="638.75" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28" font-weight="400" fill="#1f2a44">Monitor and stabilize</text>
+<circle cx="276.4" cy="655.21" r="2.31" fill="#1f2a44"/>
+<text x="285.92" y="659.7" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28" font-weight="400" fill="#1f2a44">Build operational runbooks</text>
+<g id="icon-entra-id-1" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(351 286) scale(3)">
+<path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
+  <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
+  <polygon points="4.636 10.199 4.688 10.231 9 12.927 9.001 12.927 9.001 12.927 9.001 5.276 9 5.275 4.636 10.199" fill="#cbf8ff"/>
+  <path d="m17.324,12.078c.751-.469.902-1.457.323-2.111l-4.921-5.551c-.397-.185-.842-.291-1.313-.291-.925,0-1.752.399-2.302,1.026l-.109.123h0s4.364,4.924,4.364,4.924h0s0,0,0,0l-4.365,2.728v4.073c.287,0,.573-.078.823-.234l7.5-4.688Z" fill="#074793"/>
+  <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
+  <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
+</g>
+<text x="377" y="358" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.38" font-weight="700" fill="#0b2a5b" text-anchor="middle">Entra ID</text>
+<g id="connector-1">
+<path d="M378 386L373.71 377.16L378 379.28L382.29 377.16Z" fill="#1158dc"/>
+<path d="M378 363L378 379.81" stroke="#1158dc" stroke-width="2.6" fill="none" stroke-linecap="round"/></g>
+<rect x="293" y="389" width="171" height="55" rx="6" fill="url(#hB)"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.22" text-anchor="middle"><tspan x="378" y="412" font-weight="600" fill="#fff">API gateway /</tspan><tspan x="378" y="432.34" font-weight="600" fill="#fff">z/OS Connect</tspan></text>
+<path d="M378 445V452M311 452H446" stroke="#1158dc" stroke-width="2.4" fill="none"/>
+<g id="connector-2">
+<path d="M313 473L309.04 464.84L313 466.8L316.96 464.84Z" fill="#1158dc"/>
+<path d="M313 452L313 467.29" stroke="#1158dc" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+<g id="icon-fluent-code-24-filled-2" data-fmw-icon="fluent/code_24_filled.svg" data-fmw-icon-sha256="99df95507dba8f1c4de8e32c96795c7020cdab2e5cdedd763ba6f70d6e1df82b" transform="translate(291.70 472.70) scale(1.77480)" fill="url(#ci-blue)"><path d="M14.04 1.71a1 1 0 0 1 1.92.58l-6 20a1 1 0 0 1-1.92-.58zM6.3 6.3a1 1 0 0 1 1.42 1.42L3.4 12l4.3 4.3a1 1 0 0 1-1.42 1.4l-5-5a1 1 0 0 1 0-1.4zm10 0a1 1 0 0 1 1.42 0l5 5a1 1 0 0 1 0 1.42l-5 5a1 1 0 0 1-1.42-1.42L20.6 12l-4.3-4.3a1 1 0 0 1 0-1.4"/></g>
+<g id="connector-3">
+<path d="M379 473L375.04 464.84L379 466.8L382.96 464.84Z" fill="#1158dc"/>
+<path d="M379 452L379 467.29" stroke="#1158dc" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+<g id="icon-fluent-code-24-filled-3" data-fmw-icon="fluent/code_24_filled.svg" data-fmw-icon-sha256="99df95507dba8f1c4de8e32c96795c7020cdab2e5cdedd763ba6f70d6e1df82b" transform="translate(357.70 472.70) scale(1.77480)" fill="url(#ci-blue)"><path d="M14.04 1.71a1 1 0 0 1 1.92.58l-6 20a1 1 0 0 1-1.92-.58zM6.3 6.3a1 1 0 0 1 1.42 1.42L3.4 12l4.3 4.3a1 1 0 0 1-1.42 1.4l-5-5a1 1 0 0 1 0-1.4zm10 0a1 1 0 0 1 1.42 0l5 5a1 1 0 0 1 0 1.42l-5 5a1 1 0 0 1-1.42-1.42L20.6 12l-4.3-4.3a1 1 0 0 1 0-1.4"/></g>
+<g id="connector-4">
+<path d="M445 473L441.04 464.84L445 466.8L448.96 464.84Z" fill="#1158dc"/>
+<path d="M445 452L445 467.29" stroke="#1158dc" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+<g id="icon-fluent-code-24-filled-4" data-fmw-icon="fluent/code_24_filled.svg" data-fmw-icon-sha256="99df95507dba8f1c4de8e32c96795c7020cdab2e5cdedd763ba6f70d6e1df82b" transform="translate(423.70 472.70) scale(1.77480)" fill="url(#ci-blue)"><path d="M14.04 1.71a1 1 0 0 1 1.92.58l-6 20a1 1 0 0 1-1.92-.58zM6.3 6.3a1 1 0 0 1 1.42 1.42L3.4 12l4.3 4.3a1 1 0 0 1-1.42 1.4l-5-5a1 1 0 0 1 0-1.4zm10 0a1 1 0 0 1 1.42 0l5 5a1 1 0 0 1 0 1.42l-5 5a1 1 0 0 1-1.42-1.42L20.6 12l-4.3-4.3a1 1 0 0 1 0-1.4"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75" text-anchor="middle"><tspan x="377" y="536" font-weight="600" fill="#0b2a5b">Discrete transactions</tspan><tspan x="377" y="554.6" font-weight="600" fill="#0b2a5b">(REST APIs)</tspan></text>
+</g>
+<g id="3-modernize-integration-patterns" data-name="3-modernize-integration-patterns">
+<rect x="514" y="163" width="246" height="563" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="515" y="162.5" width="244" height="561.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="515" y="161" width="244" height="560" rx="9" fill="#eaf4fe" stroke="#a4cbf2" stroke-width="1.7"/>
+<circle cx="538" cy="177" r="23" fill="#1158dc"/>
+<text x="538" y="185.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.48"><tspan x="573" y="194" font-weight="700" fill="#0b2a5b">Modernize</tspan><tspan x="573" y="217.58" font-weight="700" fill="#0b2a5b">integration patterns</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.54"><tspan x="528" y="246" font-weight="400" fill="#1f2a44">Consolidate interfaces</tspan><tspan x="528" y="267.02" font-weight="400" fill="#1f2a44">and reduce round trips.</tspan></text>
+<circle cx="531.4" cy="575.51" r="2.31" fill="#1f2a44"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28"><tspan x="540.92" y="580" font-weight="400" fill="#1f2a44">Replace point-to-point and</tspan><tspan x="540.92" y="596.86" font-weight="400" fill="#1f2a44">screen-scraping</tspan></text>
+<circle cx="531.4" cy="613.32" r="2.31" fill="#1f2a44"/>
+<text x="540.92" y="617.81" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28" font-weight="400" fill="#1f2a44">Reduce synchronous calls</text>
+<circle cx="531.4" cy="634.26" r="2.31" fill="#1f2a44"/>
+<text x="540.92" y="638.75" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28" font-weight="400" fill="#1f2a44">Standardize on REST interfaces</text>
+<circle cx="531.4" cy="655.21" r="2.31" fill="#1f2a44"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28"><tspan x="540.92" y="659.7" font-weight="400" fill="#1f2a44">Implement monitoring and error</tspan><tspan x="540.92" y="676.56" font-weight="400" fill="#1f2a44">handling</tspan></text>
+<g id="icon-entra-id-2" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(643 286) scale(3)">
+<path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
+  <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
+  <polygon points="4.636 10.199 4.688 10.231 9 12.927 9.001 12.927 9.001 12.927 9.001 5.276 9 5.275 4.636 10.199" fill="#cbf8ff"/>
+  <path d="m17.324,12.078c.751-.469.902-1.457.323-2.111l-4.921-5.551c-.397-.185-.842-.291-1.313-.291-.925,0-1.752.399-2.302,1.026l-.109.123h0s4.364,4.924,4.364,4.924h0s0,0,0,0l-4.365,2.728v4.073c.287,0,.573-.078.823-.234l7.5-4.688Z" fill="#074793"/>
+  <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
+  <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
+</g>
+<text x="670" y="358" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.38" font-weight="700" fill="#0b2a5b" text-anchor="middle">Entra ID</text>
+<g id="connector-5">
+<path d="M671 389L666.71 380.16L671 382.28L675.29 380.16Z" fill="#1158dc"/>
+<path d="M671 363L671 382.81" stroke="#1158dc" stroke-width="2.6" fill="none" stroke-linecap="round"/></g>
+<g id="icon-window-1" data-fmw-original="fmw:color:window" transform="translate(531.29 366.29) scale(1.2)"><rect x="3" y="5" width="42" height="38" rx="5" fill="url(#ci-blue)"/><rect x="7.5" y="15" width="33" height="23.5" rx="1.5" fill="#eaf4fe"/><circle cx="9.5" cy="10" r="1.7" fill="#eaf4fe"/><circle cx="15" cy="10" r="1.7" fill="#eaf4fe"/><circle cx="20.5" cy="10" r="1.7" fill="#eaf4fe"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.91" text-anchor="middle"><tspan x="564" y="439" font-weight="600" fill="#0b2a5b">Modern</tspan><tspan x="564" y="456.61" font-weight="600" fill="#0b2a5b">applications</tspan></text>
+<g id="connector-6">
+<path d="M622 405L613.16 409.29L615.28 405L613.16 400.71Z" fill="#1158dc"/>
+<path d="M596 405L615.81 405" stroke="#1158dc" stroke-width="2.6" fill="none" stroke-linecap="round"/></g>
+<rect x="624" y="391" width="114" height="46" rx="6" fill="#0b2a5b"/>
+<text x="681" y="420" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.38" font-weight="600" fill="#fff" text-anchor="middle">API gateway</text>
+<g id="connector-7">
+<path d="M671 439L674.96 447.16L671 445.2L667.04 447.16Z" fill="#1158dc"/>
+<path d="M671 452L671 444.71" stroke="#1158dc" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-8">
+<path d="M671 467L667.04 458.84L671 460.8L674.96 458.84Z" fill="#1158dc"/>
+<path d="M671 452L671 461.29" stroke="#1158dc" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+<g id="mainframe-1" data-fmw-original="fmw:hardware:mainframe">
+<rect x="650" y="469" width="21.12" height="48" rx="1.76" fill="url(#sv)" stroke="#0b111c" stroke-width="1"/>
+<rect x="652.64" y="472.84" width="15.84" height="2.16" rx="1" fill="#0d1420"/>
+<rect x="653.96" y="473.56" width="8.8" height="0.67" rx="0.5" fill="#3ea2ff"/>
+<rect x="652.64" y="476.68" width="15.84" height="2.16" rx="1" fill="#0d1420"/>
+<rect x="653.96" y="477.4" width="8.8" height="0.67" rx="0.5" fill="#3ea2ff"/>
+<rect x="652.64" y="480.52" width="15.84" height="2.16" rx="1" fill="#0d1420"/>
+<rect x="653.96" y="481.24" width="8.8" height="0.67" rx="0.5" fill="#3ea2ff"/>
+<rect x="652.64" y="484.36" width="15.84" height="2.16" rx="1" fill="#0d1420"/>
+<rect x="653.96" y="485.08" width="8.8" height="0.67" rx="0.5" fill="#3ea2ff"/>
+<rect x="652.64" y="488.2" width="15.84" height="2.16" rx="1" fill="#0d1420"/>
+<rect x="653.96" y="488.92" width="8.8" height="0.67" rx="0.5" fill="#3ea2ff"/>
+<rect x="652.64" y="492.04" width="15.84" height="2.16" rx="1" fill="#0d1420"/>
+<rect x="653.96" y="492.76" width="8.8" height="0.67" rx="0.5" fill="#3ea2ff"/>
+<rect x="652.64" y="498.76" width="15.84" height="14.4" rx="2" fill="#0d1420"/>
+<rect x="672.44" y="469" width="21.12" height="48" rx="1.76" fill="url(#sv)" stroke="#0b111c" stroke-width="1"/>
+<rect x="675.08" y="472.84" width="15.84" height="2.16" rx="1" fill="#0d1420"/>
+<rect x="676.4" y="473.56" width="8.8" height="0.67" rx="0.5" fill="#3ea2ff"/>
+<rect x="675.08" y="476.68" width="15.84" height="2.16" rx="1" fill="#0d1420"/>
+<rect x="676.4" y="477.4" width="8.8" height="0.67" rx="0.5" fill="#3ea2ff"/>
+<rect x="675.08" y="480.52" width="15.84" height="2.16" rx="1" fill="#0d1420"/>
+<rect x="676.4" y="481.24" width="8.8" height="0.67" rx="0.5" fill="#3ea2ff"/>
+<rect x="675.08" y="484.36" width="15.84" height="2.16" rx="1" fill="#0d1420"/>
+<rect x="676.4" y="485.08" width="8.8" height="0.67" rx="0.5" fill="#3ea2ff"/>
+<rect x="675.08" y="488.2" width="15.84" height="2.16" rx="1" fill="#0d1420"/>
+<rect x="676.4" y="488.92" width="8.8" height="0.67" rx="0.5" fill="#3ea2ff"/>
+<rect x="675.08" y="492.04" width="15.84" height="2.16" rx="1" fill="#0d1420"/>
+<rect x="676.4" y="492.76" width="8.8" height="0.67" rx="0.5" fill="#3ea2ff"/>
+<rect x="675.08" y="498.76" width="15.84" height="14.4" rx="2" fill="#0d1420"/>
+</g>
+<text x="672" y="536" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75" font-weight="700" fill="#0b2a5b" text-anchor="middle">z/OS</text>
+<text x="672" y="556" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.33" font-weight="500" fill="#1f2a44" text-anchor="middle">(CICS / IMS)</text>
+</g>
+<g id="4-refactor-stateful-flows" data-name="4-refactor-stateful-flows">
+<rect x="773" y="163" width="258" height="563" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="774" y="162.5" width="256" height="561.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="774" y="161" width="256" height="560" rx="9" fill="#fff6df" stroke="#ecc77e" stroke-width="1.7"/>
+<circle cx="797" cy="177" r="23" fill="#1158dc"/>
+<text x="797" y="185.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.48"><tspan x="832" y="194" font-weight="700" fill="#0b2a5b">Refactor</tspan><tspan x="832" y="217.58" font-weight="700" fill="#0b2a5b">stateful flows</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.54"><tspan x="787" y="246" font-weight="400" fill="#1f2a44">Convert pseudo-conversational</tspan><tspan x="787" y="267.02" font-weight="400" fill="#1f2a44">transactions to stateless or</tspan><tspan x="787" y="288.03" font-weight="400" fill="#1f2a44">managed state.</tspan></text>
+<circle cx="790.4" cy="575.51" r="2.31" fill="#1f2a44"/>
+<text x="799.92" y="580" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28" font-weight="400" fill="#1f2a44">Redesign multi-step transactions</text>
+<circle cx="790.4" cy="596.46" r="2.31" fill="#1f2a44"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28"><tspan x="799.92" y="600.94" font-weight="400" fill="#1f2a44">Move session state to application</tspan><tspan x="799.92" y="617.81" font-weight="400" fill="#1f2a44">or backend store</tspan></text>
+<circle cx="790.4" cy="634.26" r="2.31" fill="#1f2a44"/>
+<text x="799.92" y="638.75" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28" font-weight="400" fill="#1f2a44">Use tokens per request</text>
+<circle cx="790.4" cy="655.21" r="2.31" fill="#1f2a44"/>
+<text x="799.92" y="659.7" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28" font-weight="400" fill="#1f2a44">Validate functional equivalence</text>
+<circle cx="790.4" cy="676.15" r="2.31" fill="#1f2a44"/>
+<text x="799.92" y="680.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28" font-weight="400" fill="#1f2a44">Pilot with low-risk, high-value flows</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.33" text-anchor="middle"><tspan x="837" y="320" font-weight="700" fill="#0b2a5b">Before</tspan><tspan x="837" y="336.35" font-weight="700" fill="#0b2a5b">(stateful)</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.33" text-anchor="middle"><tspan x="964" y="320" font-weight="700" fill="#0b2a5b">After</tspan><tspan x="964" y="336.35" font-weight="700" fill="#0b2a5b">(stateless)</tspan></text>
+<rect x="792" y="347" width="87" height="31" rx="4" fill="#1158dc"/>
+<text x="835.5" y="368" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.49" font-weight="600" fill="#fff" text-anchor="middle">Screen 1</text>
+<rect x="905" y="347" width="115" height="31" rx="4" fill="#0a7a4b"/>
+<text x="962.5" y="368" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.07" font-weight="600" fill="#fff" text-anchor="middle">Start request</text>
+<g id="connector-9">
+<path d="M835 402L831.04 393.84L835 395.8L838.96 393.84Z" fill="#1158dc"/>
+<path d="M835 380L835 396.29" stroke="#1158dc" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-10">
+<path d="M962 402L958.04 393.84L962 395.8L965.96 393.84Z" fill="#0a7a4b"/>
+<path d="M962 380L962 396.29" stroke="#0a7a4b" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+<rect x="792" y="404" width="87" height="31" rx="4" fill="#1158dc"/>
+<text x="835.5" y="425" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.49" font-weight="600" fill="#fff" text-anchor="middle">Screen 2</text>
+<rect x="905" y="404" width="115" height="31" rx="4" fill="#0a7a4b"/>
+<text x="962.5" y="425" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.07" font-weight="600" fill="#fff" text-anchor="middle">Token validation</text>
+<g id="connector-11">
+<path d="M835 459L831.04 450.84L835 452.8L838.96 450.84Z" fill="#1158dc"/>
+<path d="M835 437L835 453.29" stroke="#1158dc" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-12">
+<path d="M962 459L958.04 450.84L962 452.8L965.96 450.84Z" fill="#0a7a4b"/>
+<path d="M962 437L962 453.29" stroke="#0a7a4b" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+<rect x="792" y="461" width="87" height="31" rx="4" fill="#1158dc"/>
+<text x="835.5" y="482" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.49" font-weight="600" fill="#fff" text-anchor="middle">Screen 3</text>
+<rect x="905" y="461" width="115" height="31" rx="4" fill="#0a7a4b"/>
+<text x="962.5" y="482" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.07" font-weight="600" fill="#fff" text-anchor="middle">Process request</text>
+<g id="connector-13">
+<path d="M835 516L831.04 507.84L835 509.8L838.96 507.84Z" fill="#1158dc"/>
+<path d="M835 494L835 510.29" stroke="#1158dc" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-14">
+<path d="M962 516L958.04 507.84L962 509.8L965.96 507.84Z" fill="#0a7a4b"/>
+<path d="M962 494L962 510.29" stroke="#0a7a4b" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+<rect x="792" y="518" width="87" height="31" rx="4" fill="#1158dc"/>
+<text x="835.5" y="539" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.49" font-weight="600" fill="#fff" text-anchor="middle">Screen n</text>
+<rect x="905" y="518" width="115" height="31" rx="4" fill="#0a7a4b"/>
+<text x="962.5" y="539" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.07" font-weight="600" fill="#fff" text-anchor="middle">Return response</text>
+<g id="connector-15">
+<path d="M903 421L894.84 424.96L896.8 421L894.84 417.04Z" fill="#0a7a4b"/>
+<path d="M881 421L897.29 421" stroke="#0a7a4b" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="5-stabilize-and-optimize" data-name="5-stabilize-and-optimize">
+<rect x="1044" y="163" width="234" height="563" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="1045" y="162.5" width="232" height="561.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="1045" y="161" width="232" height="560" rx="9" fill="#eaf4fe" stroke="#a4cbf2" stroke-width="1.7"/>
+<circle cx="1068" cy="177" r="23" fill="#1158dc"/>
+<text x="1068" y="185.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.48"><tspan x="1103" y="194" font-weight="700" fill="#0b2a5b">Stabilize and</tspan><tspan x="1103" y="217.58" font-weight="700" fill="#0b2a5b">optimize</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.54"><tspan x="1058" y="246" font-weight="400" fill="#1f2a44">Improve performance,</tspan><tspan x="1058" y="267.02" font-weight="400" fill="#1f2a44">resiliency and observability.</tspan></text>
+<circle cx="1061.4" cy="575.51" r="2.31" fill="#1f2a44"/>
+<text x="1070.92" y="580" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28" font-weight="400" fill="#1f2a44">Tune and right-size</text>
+<circle cx="1061.4" cy="596.46" r="2.31" fill="#1f2a44"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28"><tspan x="1070.92" y="600.94" font-weight="400" fill="#1f2a44">Validate RACF controls and</tspan><tspan x="1070.92" y="617.81" font-weight="400" fill="#1f2a44">audit records</tspan></text>
+<circle cx="1061.4" cy="634.26" r="2.31" fill="#1f2a44"/>
+<text x="1070.92" y="638.75" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28" font-weight="400" fill="#1f2a44">Confirm end-to-end telemetry</text>
+<circle cx="1061.4" cy="655.21" r="2.31" fill="#1f2a44"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28"><tspan x="1070.92" y="659.7" font-weight="400" fill="#1f2a44">Remove legacy connection</tspan><tspan x="1070.92" y="676.56" font-weight="400" fill="#1f2a44">dependencies</tspan></text>
+<circle cx="1061.4" cy="693.02" r="2.31" fill="#1f2a44"/>
+<text x="1070.92" y="697.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28" font-weight="400" fill="#1f2a44">Update documentation</text>
+<rect x="1066" y="294" width="70" height="74" rx="6" fill="#fff"/>
+<g id="icon-bars-1" data-fmw-original="fmw:color:bars" transform="translate(1076.25 306.25) scale(1.03)"><rect x="3" y="29" width="11.5" height="15" rx="2" fill="url(#ci-blue)"/><rect x="18.2" y="18" width="11.5" height="26" rx="2" fill="url(#ci-blue)"/><rect x="33.4" y="5" width="11.5" height="39" rx="2" fill="url(#ci-blue)"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.33"><tspan x="1148" y="326" font-weight="500" fill="#1f2a44">Monitor</tspan><tspan x="1148" y="345.27" font-weight="500" fill="#1f2a44">performance</tspan></text>
+<rect x="1066" y="382" width="70" height="74" rx="6" fill="#fff"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(1076.25 394.25) scale(1.03)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-blue)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.33"><tspan x="1148" y="414" font-weight="500" fill="#1f2a44">Validate</tspan><tspan x="1148" y="433.27" font-weight="500" fill="#1f2a44">security</tspan></text>
+<rect x="1066" y="470" width="70" height="74" rx="6" fill="#fff"/>
+<g id="icon-fluent-notebook-32-filled-1" data-fmw-icon="fluent/notebook_32_filled.svg" data-fmw-icon-sha256="7cc8adf2414438871fc23a253a36d4ea98e7a5fde912fc1fde49e93fc64ebb64" transform="translate(1074.38 480.38) scale(1.66387)" fill="url(#ci-blue)"><path d="M7.25 2A3.25 3.25 0 0 0 4 5.25v21.5C4 28.55 5.46 30 7.25 30h16.5c1.8 0 3.25-1.46 3.25-3.25V5.25C27 3.45 25.54 2 23.75 2zM10 7h11a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H10a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1m18 1h1.25c.41 0 .75.34.75.75v2.5c0 .41-.34.75-.75.75H28zm1.25 6H28v4h1.25c.41 0 .75-.34.75-.75v-2.5a.75.75 0 0 0-.75-.75M28 20h1.25c.41 0 .75.34.75.75v2.5c0 .41-.34.75-.75.75H28z"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.33"><tspan x="1148" y="502" font-weight="500" fill="#1f2a44">Track usage</tspan><tspan x="1148" y="521.27" font-weight="500" fill="#1f2a44">and adoption</tspan></text>
+</g>
+<g id="6-complete-migration" data-name="6-complete-migration">
+<rect x="1290" y="163" width="228" height="563" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="1291" y="162.5" width="226" height="561.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="1291" y="161" width="226" height="560" rx="9" fill="#e6f7ee" stroke="#8fd6b8" stroke-width="1.7"/>
+<circle cx="1314" cy="177" r="23" fill="#1158dc"/>
+<text x="1314" y="185.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.48"><tspan x="1349" y="194" font-weight="700" fill="#0b2a5b">Complete</tspan><tspan x="1349" y="217.58" font-weight="700" fill="#0b2a5b">migration</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.54"><tspan x="1304" y="246" font-weight="400" fill="#1f2a44">Retire legacy access</tspan><tspan x="1304" y="267.02" font-weight="400" fill="#1f2a44">and sustain operations.</tspan></text>
+<circle cx="1307.4" cy="575.51" r="2.31" fill="#1f2a44"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28"><tspan x="1316.92" y="580" font-weight="400" fill="#1f2a44">Decommission 3270 access</tspan><tspan x="1316.92" y="596.86" font-weight="400" fill="#1f2a44">where no longer required</tspan></text>
+<circle cx="1307.4" cy="613.32" r="2.31" fill="#1f2a44"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28"><tspan x="1316.92" y="617.81" font-weight="400" fill="#1f2a44">Retire screen-scraping and</tspan><tspan x="1316.92" y="634.67" font-weight="400" fill="#1f2a44">shared credentials</tspan></text>
+<circle cx="1307.4" cy="651.13" r="2.31" fill="#1f2a44"/>
+<text x="1316.92" y="655.62" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28" font-weight="400" fill="#1f2a44">Preserve audit history</text>
+<circle cx="1307.4" cy="672.07" r="2.31" fill="#1f2a44"/>
+<text x="1316.92" y="676.56" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28" font-weight="400" fill="#1f2a44">Maintain and evolve</text>
+<rect x="1312" y="294" width="70" height="74" rx="6" fill="#fff"/>
+<circle cx="1347" cy="331" r="24" fill="#0a7a4b"/><path d="M1335.96 331.96L1343.64 340.12L1358.04 323.32" stroke="#fff" stroke-width="5.52" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.33"><tspan x="1394" y="317" font-weight="500" fill="#1f2a44">All targeted</tspan><tspan x="1394" y="336.27" font-weight="500" fill="#1f2a44">transactions</tspan><tspan x="1394" y="355.54" font-weight="500" fill="#1f2a44">migrated</tspan></text>
+<rect x="1312" y="382" width="70" height="74" rx="6" fill="#fff"/>
+<g id="icon-fluent-archive-48-filled-1" data-fmw-icon="fluent/archive_48_filled.svg" data-fmw-icon-sha256="fc7bf5cb388bd6c247e787641ed08f9ac109e23b4023ac67b8e17b03b8dc6469" transform="translate(1320.38 392.38) scale(1.10925)" fill="url(#ci-green)"><path d="M8 17.4q.48.1 1 .1h30q.52 0 1-.1v18.35C40 39.2 37.2 42 33.75 42h-19.5A6.25 6.25 0 0 1 8 35.75zM20.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5zM39 6a3 3 0 0 1 3 3v3.5a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.33"><tspan x="1394" y="414" font-weight="500" fill="#1f2a44">Legacy interfaces</tspan><tspan x="1394" y="433.27" font-weight="500" fill="#1f2a44">retired</tspan></text>
+<rect x="1312" y="470" width="70" height="74" rx="6" fill="#fff"/>
+<g id="icon-fluent-data-trending-48-filled-1" data-fmw-icon="fluent/data_trending_48_filled.svg" data-fmw-icon-sha256="69b50baef13d7d04cc272047ab2bf350e2e0598ea485bd523cc3f508313db494" transform="translate(1320.38 480.38) scale(1.10925)" fill="url(#ci-green)"><path d="M7.5 6C8.33 6 9 6.67 9 7.5v28a3.5 3.5 0 0 0 3.5 3.5h28a1.5 1.5 0 0 1 0 3h-28A6.5 6.5 0 0 1 6 35.5v-28C6 6.67 6.67 6 7.5 6M38 17.12v6.38a1.5 1.5 0 0 0 3 0v-10a1.5 1.5 0 0 0-1.5-1.5h-10a1.5 1.5 0 0 0 0 3h6.38l-8.43 8.43-4.44-4.04a1.5 1.5 0 0 0-2.04.02l-8.5 8a1.5 1.5 0 1 0 2.06 2.18l7.49-7.05 4.47 4.07c.6.54 1.5.52 2.07-.05z"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.33"><tspan x="1394" y="493" font-weight="500" fill="#1f2a44">Continuous</tspan><tspan x="1394" y="512.27" font-weight="500" fill="#1f2a44">monitoring and</tspan><tspan x="1394" y="531.54" font-weight="500" fill="#1f2a44">drift detection</tspan></text>
+</g>
+<g id="stage-arrows" data-name="stage-arrows">
+<path d="M243 393H253V384L263 402L253 420V411H243Z" fill="#4d93e0"/>
+<path d="M498 393H508V384L518 402L508 420V411H498Z" fill="#4d93e0"/>
+<path d="M759 393H769V384L779 402L769 420V411H759Z" fill="#4d93e0"/>
+<path d="M1030 393H1040V384L1050 402L1040 420V411H1030Z" fill="#4d93e0"/>
+<path d="M1276 393H1286V384L1296 402L1286 420V411H1276Z" fill="#4d93e0"/>
+</g>
+<g id="discrete-order" data-name="discrete-order">
+<path d="M35 740H1486V739L1506 756L1486 773V772H35Z" fill="url(#fade-1)"/>
+<text x="49" y="762" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.22" font-weight="700" fill="#0b2a5b">Discrete / read-mostly transactions</text>
+<text x="648" y="762" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.8" font-weight="600" fill="#0b2a5b" text-anchor="middle">Migrate early</text>
+</g>
+<g id="pseudo-conversational-order" data-name="pseudo-conversational-order">
+<path d="M35 783H1486V782L1506 799L1486 816V815H35Z" fill="url(#fade-2)"/>
+<text x="49" y="805" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.22" font-weight="700" fill="#0b2a5b">Pseudo-conversational / stateful transactions</text>
+<text x="952" y="805" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.8" font-weight="600" fill="#0b2a5b" text-anchor="middle">Refactor in phases</text>
+</g>
+<g id="high-risk-order" data-name="high-risk-order">
+<path d="M35 826H1486V825L1506 842L1486 859V858H35Z" fill="url(#fade-3)"/>
+<text x="49" y="848" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.22" font-weight="700" fill="#0b2a5b">High-risk / critical transactions</text>
+<text x="1255" y="848" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.8" font-weight="600" fill="#0b2a5b" text-anchor="middle">Migrate last</text>
+</g>
+<g id="key-success-factors" data-name="key-success-factors">
+<rect x="20" y="881" width="1497" height="113" rx="8" fill="#f0f7fe" stroke="#8dbdf0" stroke-width="1.6"/>
+<text x="35" y="944" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.63" font-weight="700" fill="#0b2a5b" letter-spacing="-.1">Key success factors</text>
+<g id="connector-16">
+<path d="M254 898L254 976" stroke="#8dbdf0" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(278.27 910.27) scale(1.11)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-deep)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.12"><tspan x="342" y="932" font-weight="500" fill="#1f2a44">Sequence by risk</tspan><tspan x="342" y="951.58" font-weight="500" fill="#1f2a44">and business value</tspan></text>
+<g id="connector-17">
+<path d="M494 898L494 976" stroke="#8dbdf0" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<g id="icon-fluent-fingerprint-48-filled-1" data-fmw-icon="fluent/fingerprint_48_filled.svg" data-fmw-icon-sha256="cf60f9a0649b876222f2607b9ad9873f78dc914026dd40d502dfef41157a0b54" transform="translate(516.25 908.25) scale(1.19799)" fill="url(#ci-deep)"><path d="M15.25 9.9c2.32-1.34 5.6-2.02 9.02-1.88 3.43.14 6.83 1.08 9.4 2.8a1.5 1.5 0 1 0 1.66-2.5c-3.12-2.09-7.1-3.14-10.94-3.3s-7.7.59-10.64 2.28a1.5 1.5 0 0 0 1.5 2.6m10.46.9a1.5 1.5 0 0 0-.42 2.97c5.7.8 9.07 4.03 11.1 7.34a22 22 0 0 1 2.84 7.62 1.5 1.5 0 0 0 2.97-.46c-.17-1.05-.9-4.9-3.25-8.73a18 18 0 0 0-13.24-8.75m-6.88 10.5c-3.66 2.95-5.82 9.32-1.85 17.55a1.5 1.5 0 0 1-2.7 1.3c-4.45-9.21-2.3-17.2 2.67-21.19a11.3 11.3 0 0 1 8.7-2.47c3.17.45 6.23 2.3 8.64 5.63a1.5 1.5 0 0 1-2.43 1.76c-2-2.77-4.38-4.1-6.63-4.42a8.3 8.3 0 0 0-6.4 1.84m4.65 19.54c-2.48-5.08-3.2-9.33-2.72-12.1a4.7 4.7 0 0 1 1.32-2.8c.57-.51 1.38-.8 2.53-.7 1.55.15 2.24.65 2.66 1.2.5.67.78 1.63 1.1 3.08l.12.54c.59 2.71 1.38 6.37 5.1 9.2a1.5 1.5 0 0 0 1.82-2.4c-2.82-2.14-3.4-4.79-4-7.54l-.11-.46c-.3-1.38-.7-2.96-1.64-4.22-1.03-1.37-2.57-2.17-4.77-2.38a6.2 6.2 0 0 0-4.8 1.43 7.6 7.6 0 0 0-2.3 4.55c-.6 3.63.37 8.54 2.99 13.91a1.5 1.5 0 0 0 2.7-1.31M11.6 10.96a1.5 1.5 0 0 1-.1 2.12 18 18 0 0 0-3.32 4.16 1.5 1.5 0 0 1-2.6-1.48c.42-.76 1.74-2.92 3.9-4.9a1.5 1.5 0 0 1 2.12.1m24.86 17.51a1.5 1.5 0 1 0-2.94.56c.56 2.97 1.93 5.45 4.43 7a1.5 1.5 0 0 0 1.58-2.56c-1.6-.99-2.62-2.62-3.07-5m-12.33.03a1.5 1.5 0 0 1 1.62 1.37c.46 5.4 3.15 8.8 3.88 9.64a1.5 1.5 0 1 1-2.25 1.98 20 20 0 0 1-4.62-11.37 1.5 1.5 0 0 1 1.37-1.62M20.1 14.23a1.5 1.5 0 0 0-1.19-2.75c-6.86 2.98-10 8.05-11.37 12.62a24 24 0 0 0-.8 9.6 1.5 1.5 0 0 0 2.97-.4c-.12-.87-.46-4.41.7-8.35 1.16-3.88 3.79-8.16 9.7-10.72"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.12"><tspan x="582" y="932" font-weight="500" fill="#1f2a44">Preserve end-user</tspan><tspan x="582" y="951.58" font-weight="500" fill="#1f2a44">accountability (RACF)</tspan></text>
+<g id="connector-18">
+<path d="M736 898L736 976" stroke="#8dbdf0" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<g id="icon-fluent-arrow-swap-28-filled-1" data-fmw-icon="fluent/arrow_swap_28_filled.svg" data-fmw-icon-sha256="5b0a9eb882d79c2606a832dcd956b465aa69566a95001472a4f77282664d3820" transform="translate(758.25 908.25) scale(2.05370)" fill="url(#ci-deep)"><path d="M16.3 3.7a1 1 0 0 1 1.4-1.4l5 5a1 1 0 0 1 0 1.4l-5 5a1 1 0 0 1-1.4-1.4L19.58 9H6a1 1 0 0 1 0-2h13.59zm-4.6 12a1 1 0 0 0-1.4-1.4l-5 5a1 1 0 0 0 0 1.4l5 5a1 1 0 0 0 1.4-1.4L8.42 21H22a1 1 0 1 0 0-2H8.41z"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.12"><tspan x="824" y="932" font-weight="500" fill="#1f2a44">Validate functional</tspan><tspan x="824" y="951.58" font-weight="500" fill="#1f2a44">equivalence</tspan></text>
+<g id="connector-19">
+<path d="M970 898L970 976" stroke="#8dbdf0" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<g id="icon-bars-2" data-fmw-original="fmw:color:bars" transform="translate(994.27 910.27) scale(1.11)"><rect x="3" y="29" width="11.5" height="15" rx="2" fill="url(#ci-deep)"/><rect x="18.2" y="18" width="11.5" height="26" rx="2" fill="url(#ci-deep)"/><rect x="33.4" y="5" width="11.5" height="39" rx="2" fill="url(#ci-deep)"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.12"><tspan x="1058" y="932" font-weight="500" fill="#1f2a44">Maintain performance</tspan><tspan x="1058" y="951.58" font-weight="500" fill="#1f2a44">and reliability</tspan></text>
+<g id="connector-20">
+<path d="M1237 898L1237 976" stroke="#8dbdf0" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<g id="icon-doc-1" data-fmw-original="fmw:color:doc" transform="translate(1261.27 910.27) scale(1.11)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-deep)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-deep)"/><path d="M15.5 21H32.5M15.5 28.5H32.5M15.5 36H26" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.12"><tspan x="1325" y="932" font-weight="500" fill="#1f2a44">Update documentation</tspan><tspan x="1325" y="951.58" font-weight="500" fill="#1f2a44">and runbooks</tspan></text>
+</g>
+</svg>

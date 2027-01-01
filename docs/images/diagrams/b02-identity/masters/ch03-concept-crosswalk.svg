@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1024" viewBox="0 0 1536 1024" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Active Directory to Microsoft Entra ID: concept crosswalk</title>
+<desc id="figure-desc">A table with nine rows and three columns: Active Directory, transformation approach, and Microsoft Entra ID. The rows are trust root, structure, authentication protocols, authorization, delegation, device signal, workload identity, policy enforcement and evidence. A note says it is not a like-for-like replacement.</desc>
+<metadata id="figure-record">
+  <fmw:id>b02-identity/ch03-concept-crosswalk</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>2</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b02-identity/03-ad-and-entra-side-by-side.md</fmw:used-in>
+  <fmw:source>docs/books/b02-identity/03-ad-and-entra-side-by-side.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b02-identity/art/ch03-concept-crosswalk.png</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="tr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#18935a"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="cl-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#2c86f5"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient></defs>
+<rect id="background" width="1536" height="1024" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="27" y="46" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="48.3" font-weight="700" fill="#0a1a78" letter-spacing="-.2">Active Directory to Microsoft Entra ID</text>
+<text x="27" y="80" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="600" fill="#3b4f7d" letter-spacing="-.1">Concept crosswalk and transformation path</text>
+<text x="29" y="112" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.85" font-weight="400" fill="#1f2a44">The target is not a one-to-one replacement. Core concepts change from network-centric, domain-bound identity to cloud-native, attribute-driven identity.</text>
+</g>
+<g id="path" data-name="path">
+<rect x="28" y="129" width="527" height="62" rx="8" fill="url(#hB)"/>
+<text x="288" y="156" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.63" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-.1">Active Directory (Today)</text>
+<text x="289" y="181" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43" font-weight="500" fill="#fff" text-anchor="middle">Network-centric, domain-bound identity</text>
+<path d="M558 134H961V124L991 160L961 195V186H558Z" fill="url(#tr)"/>
+<text x="768" y="157" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">Transform</text>
+<text x="768" y="177" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.7" font-weight="500" fill="#fff" text-anchor="middle">Redesign, migrate, or replace</text>
+<rect x="1012" y="129" width="497" height="62" rx="8" fill="url(#hG)"/>
+<text x="1276" y="156" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.63" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-.1">Microsoft Entra ID (Target)</text>
+<text x="1274" y="181" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43" font-weight="500" fill="#fff" text-anchor="middle">Cloud-native, attribute-driven identity</text>
+</g>
+<g id="table" data-name="table">
+<rect x="29" y="200" width="259" height="637" rx="0" fill="#f1f5fa"/>
+<rect x="288" y="200" width="333" height="637" rx="0" fill="#e4f0fd"/>
+<rect x="625" y="200" width="460" height="637" rx="0" fill="#fdf4e8"/>
+<rect x="1088" y="200" width="421" height="637" rx="0" fill="#e6f6ee"/>
+<rect x="29" y="200" width="259" height="40" rx="0" fill="#33507d"/>
+<rect x="288" y="200" width="333" height="40" rx="0" fill="#a9cff5"/>
+<rect x="625" y="200" width="460" height="40" rx="0" fill="#f3cfa0"/>
+<rect x="1088" y="200" width="421" height="40" rx="0" fill="#b5dfc8"/>
+<text x="58" y="226" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43" font-weight="700" fill="#fff">Identity concept</text>
+<text x="439" y="227" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.85" font-weight="700" fill="#0b2a5b" text-anchor="middle">Active Directory</text>
+<text x="854" y="227" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.85" font-weight="700" fill="#0b2a5b" text-anchor="middle">Transformation approach</text>
+<text x="1295" y="227" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.85" font-weight="700" fill="#0b2a5b" text-anchor="middle">Microsoft Entra ID</text>
+</g>
+<g id="trust-root" data-name="trust-root">
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(49.2 246.7) scale(0.82)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-blue)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="113" y="271.89" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.17" font-weight="700" fill="#0b2a5b">Trust root</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75"><tspan x="317" y="262.25" font-weight="400" fill="#1f2a44">On-premises domain controllers</tspan><tspan x="317" y="281.25" font-weight="400" fill="#1f2a44">(AD DS)</tspan></text>
+<path d="M641 258H664.5V249.5L688 266.5L664.5 283.5V275H641Z" fill="#ef9f2e"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75"><tspan x="714" y="262.25" font-weight="400" fill="#1f2a44">Move trust to cloud identity</tspan><tspan x="714" y="281.25" font-weight="400" fill="#1f2a44">Eliminate domain dependency</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75"><tspan x="1115" y="262.25" font-weight="400" fill="#1f2a44">Microsoft Entra ID</tspan><tspan x="1115" y="281.25" font-weight="400" fill="#1f2a44">(issuer of tokens and primary trust root)</tspan></text>
+<g id="connector-1">
+<path d="M29 293L1509 293" stroke="#9fb8d4" stroke-width="1.1" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="namespace-structure" data-name="namespace-structure">
+<g id="icon-tree-1" data-fmw-original="fmw:color:tree" transform="translate(49.2 307.2) scale(0.82)"><path d="M24 14V23M10.5 33V27A4 4 0 0 1 14.5 23H33.5A4 4 0 0 1 37.5 27V33" fill="none" stroke="#0d55d8" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="16.5" y="2.5" width="15" height="14" rx="2.5" fill="url(#ci-blue)"/><rect x="3" y="31" width="15" height="14" rx="2.5" fill="url(#ci-blue)"/><rect x="30" y="31" width="15" height="14" rx="2.5" fill="url(#ci-blue)"/></g>
+<text x="113" y="332.19" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.58" font-weight="700" fill="#0b2a5b">Namespace / structure</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75"><tspan x="317" y="322.75" font-weight="400" fill="#1f2a44">Forests, domains, OUs</tspan><tspan x="317" y="341.75" font-weight="400" fill="#1f2a44">Hierarchical and location-based</tspan></text>
+<path d="M641 318.5H664.5V310L688 327L664.5 344V335.5H641Z" fill="#ef9f2e"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75"><tspan x="714" y="322.75" font-weight="400" fill="#1f2a44">Redesign to flat, attribute-driven model</tspan><tspan x="714" y="341.75" font-weight="400" fill="#1f2a44">Use Administrative Units where needed</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75"><tspan x="1115" y="313.25" font-weight="400" fill="#1f2a44">Flat tenant</tspan><tspan x="1115" y="332.25" font-weight="400" fill="#1f2a44">Objects organized by attributes, groups,</tspan><tspan x="1115" y="351.25" font-weight="400" fill="#1f2a44">and Administrative Units (AUs)</tspan></text>
+<g id="connector-2">
+<path d="M29 361L1509 361" stroke="#9fb8d4" stroke-width="1.1" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="authentication" data-name="authentication">
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(47.70 374.70) scale(1.33110)" fill="url(#ci-blue)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.17"><tspan x="113" y="391.89" font-weight="700" fill="#0b2a5b">Authentication</tspan><tspan x="113" y="410.89" font-weight="700" fill="#0b2a5b">protocols</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75"><tspan x="317" y="391.75" font-weight="400" fill="#1f2a44">Kerberos, NTLM</tspan><tspan x="317" y="410.75" font-weight="400" fill="#1f2a44">LDAP bind (simple and SASL)</tspan></text>
+<path d="M641 387.5H664.5V379L688 396L664.5 413V404.5H641Z" fill="#ef9f2e"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75"><tspan x="714" y="391.75" font-weight="400" fill="#1f2a44">Move from session-based to token-based</tspan><tspan x="714" y="410.75" font-weight="400" fill="#1f2a44">Retire legacy protocols where possible</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75"><tspan x="1115" y="382.25" font-weight="400" fill="#1f2a44">OAuth 2.0, OpenID Connect</tspan><tspan x="1115" y="401.25" font-weight="400" fill="#1f2a44">SAML (federation)</tspan><tspan x="1115" y="420.25" font-weight="400" fill="#1f2a44">Modern authentication only</tspan></text>
+<g id="connector-3">
+<path d="M29 431L1509 431" stroke="#9fb8d4" stroke-width="1.1" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="authorization-model" data-name="authorization-model">
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(49.2 440.2) scale(0.82)"><circle cx="10.5" cy="16" r="5.6" fill="#2c86f5"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#2c86f5"/><circle cx="37.5" cy="16" r="5.6" fill="#4a14c6"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4a14c6"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-blue)" stroke="#f1f5fa" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-blue)" stroke="#f1f5fa" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="113" y="465.39" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.17" font-weight="700" fill="#0b2a5b">Authorization model</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75"><tspan x="317" y="455.75" font-weight="400" fill="#1f2a44">Group membership and OU placement</tspan><tspan x="317" y="474.75" font-weight="400" fill="#1f2a44">ACLs and Group Policy</tspan></text>
+<path d="M641 451.5H664.5V443L688 460L664.5 477V468.5H641Z" fill="#ef9f2e"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75"><tspan x="714" y="455.75" font-weight="400" fill="#1f2a44">Rebuild using dynamic, attribute-based groups</tspan><tspan x="714" y="474.75" font-weight="400" fill="#1f2a44">Replace ACL-driven access with application roles</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75"><tspan x="1115" y="455.75" font-weight="400" fill="#1f2a44">Microsoft Entra groups (dynamic and assigned)</tspan><tspan x="1115" y="474.75" font-weight="400" fill="#1f2a44">Application roles and resource-based authorization</tspan></text>
+<g id="connector-4">
+<path d="M29 489L1509 489" stroke="#9fb8d4" stroke-width="1.1" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="delegation-and" data-name="delegation-and">
+<g id="icon-admin2-1" data-fmw-original="fmw:color:admin2" transform="translate(49.2 505.7) scale(0.82)"><circle cx="20" cy="13" r="8.8" fill="url(#ci-blue)"/><path d="M5 40.8V37.44C5 28.11 12.2 25 20 25S35 28.11 35 37.44V40.8Q35 43 32.8 43H7.2Q5 43 5 40.8Z" fill="url(#ci-blue)"/><path d="M36 23C39 25.4 42 26.2 45 26.4V33.4C45 39 41.6 43 36 45.4C30.4 43 27 39 27 33.4V26.4C30 26.2 33 25.4 36 23Z" fill="#0d55d8" stroke="#f1f5fa" stroke-width="2.6" paint-order="stroke"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.17"><tspan x="113" y="521.39" font-weight="700" fill="#0b2a5b">Delegation and</tspan><tspan x="113" y="540.39" font-weight="700" fill="#0b2a5b">administration</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75"><tspan x="317" y="511.75" font-weight="400" fill="#1f2a44">Domain and enterprise admin roles</tspan><tspan x="317" y="530.75" font-weight="400" fill="#1f2a44">Delegated OU administration</tspan><tspan x="317" y="549.75" font-weight="400" fill="#1f2a44">Group Policy linking</tspan></text>
+<path d="M641 517H664.5V508.5L688 525.5L664.5 542.5V534H641Z" fill="#ef9f2e"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75"><tspan x="714" y="511.75" font-weight="400" fill="#1f2a44">Move to role-based administration</tspan><tspan x="714" y="530.75" font-weight="400" fill="#1f2a44">Use Privileged Identity Management (PIM)</tspan><tspan x="714" y="549.75" font-weight="400" fill="#1f2a44">Eliminate standing privilege</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75"><tspan x="1115" y="511.75" font-weight="400" fill="#1f2a44">Microsoft Entra roles</tspan><tspan x="1115" y="530.75" font-weight="400" fill="#1f2a44">Administrative Units for scope</tspan><tspan x="1115" y="549.75" font-weight="400" fill="#1f2a44">Just-in-time, time-bound activation with PIM</tspan></text>
+<g id="connector-5">
+<path d="M29 562L1509 562" stroke="#9fb8d4" stroke-width="1.1" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="device-signal" data-name="device-signal">
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(49.2 571.7) scale(0.82)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-blue)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#0d55d8"/></g>
+<text x="113" y="596.89" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.17" font-weight="700" fill="#0b2a5b">Device signal</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75"><tspan x="317" y="587.25" font-weight="400" fill="#1f2a44">Domain-joined devices</tspan><tspan x="317" y="606.25" font-weight="400" fill="#1f2a44">Limited device context</tspan></text>
+<path d="M641 583H664.5V574.5L688 591.5L664.5 608.5V600H641Z" fill="#ef9f2e"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75"><tspan x="714" y="587.25" font-weight="400" fill="#1f2a44">Transition to cloud-managed devices</tspan><tspan x="714" y="606.25" font-weight="400" fill="#1f2a44">Use compliance and health as policy input</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75"><tspan x="1115" y="587.25" font-weight="400" fill="#1f2a44">Microsoft Intune device management</tspan><tspan x="1115" y="606.25" font-weight="400" fill="#1f2a44">Device compliance and device identity in tokens</tspan></text>
+<g id="connector-6">
+<path d="M29 621L1509 621" stroke="#9fb8d4" stroke-width="1.1" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="workload-identity" data-name="workload-identity">
+<g id="icon-admin-1" data-fmw-original="fmw:color:admin" transform="translate(49.2 638.7) scale(0.82)"><circle cx="20" cy="13" r="8.8" fill="url(#ci-blue)"/><path d="M5 40.8V37.44C5 28.11 12.2 25 20 25S35 28.11 35 37.44V40.8Q35 43 32.8 43H7.2Q5 43 5 40.8Z" fill="url(#ci-blue)"/><path d="M34.07 27.24L34.28 24.14L37.72 24.14L37.93 27.24L40.13 28.15L42.47 26.1L44.9 28.53L42.85 30.87L43.76 33.07L46.86 33.28L46.86 36.72L43.76 36.93L42.85 39.13L44.9 41.47L42.47 43.9L40.13 41.85L37.93 42.76L37.72 45.86L34.28 45.86L34.07 42.76L31.87 41.85L29.53 43.9L27.1 41.47L29.15 39.13L28.24 36.93L25.14 36.72L25.14 33.28L28.24 33.07L29.15 30.87L27.1 28.53L29.53 26.1L31.87 28.15ZM39.4 35A3.4 3.4 0 1 0 32.6 35A3.4 3.4 0 1 0 39.4 35Z" fill="#0d55d8" stroke="#f1f5fa" stroke-width="2.6" paint-order="stroke" fill-rule="evenodd"/></g>
+<text x="113" y="663.89" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.17" font-weight="700" fill="#0b2a5b">Workload identity</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75"><tspan x="317" y="654.25" font-weight="400" fill="#1f2a44">Domain service accounts</tspan><tspan x="317" y="673.25" font-weight="400" fill="#1f2a44">Managed service accounts (gMSA)</tspan></text>
+<path d="M641 650H664.5V641.5L688 658.5L664.5 675.5V667H641Z" fill="#ef9f2e"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75"><tspan x="714" y="654.25" font-weight="400" fill="#1f2a44">Migrate to managed identities and federation</tspan><tspan x="714" y="673.25" font-weight="400" fill="#1f2a44">Retire embedded and shared secrets</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.27"><tspan x="1115" y="644.59" font-weight="400" fill="#1f2a44">Managed identities (Azure)</tspan><tspan x="1115" y="663.59" font-weight="400" fill="#1f2a44">Workload identity federation</tspan><tspan x="1115" y="682.59" font-weight="400" fill="#1f2a44">Service principals with certificate or federated credentials</tspan></text>
+<g id="connector-7">
+<path d="M29 696L1509 696" stroke="#9fb8d4" stroke-width="1.1" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="policy-enforcement" data-name="policy-enforcement">
+<g id="icon-doc-check-1" data-fmw-original="fmw:color:doc-check" transform="translate(49.2 712.7) scale(0.82)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-blue)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-blue)"/><path d="M15.5 18.5H27M15.5 25H24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 34L24.6 38.4L33 29" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="113" y="737.89" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.17" font-weight="700" fill="#0b2a5b">Policy enforcement</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75"><tspan x="317" y="728.25" font-weight="400" fill="#1f2a44">Group Policy (GPO)</tspan><tspan x="317" y="747.25" font-weight="400" fill="#1f2a44">Applied by OU and security filtering</tspan></text>
+<path d="M641 724H664.5V715.5L688 732.5L664.5 749.5V741H641Z" fill="#ef9f2e"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75"><tspan x="714" y="728.25" font-weight="400" fill="#1f2a44">Rebuild policies in three modern surfaces</tspan><tspan x="714" y="747.25" font-weight="400" fill="#1f2a44">Assign by group and attributes, not OU position</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.06"><tspan x="1115" y="718.52" font-weight="400" fill="#1f2a44">Microsoft Intune (device and app configuration)</tspan><tspan x="1115" y="737.52" font-weight="400" fill="#1f2a44">Conditional Access (access policy)</tspan><tspan x="1115" y="756.52" font-weight="400" fill="#1f2a44">Entra ID Governance (identity lifecycle and access reviews)</tspan></text>
+<g id="connector-8">
+<path d="M29 769L1509 769" stroke="#9fb8d4" stroke-width="1.1" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="evidence-telemetry" data-name="evidence-telemetry">
+<g id="icon-bars-1" data-fmw-original="fmw:color:bars" transform="translate(49.2 783.2) scale(0.82)"><rect x="3" y="29" width="11.5" height="15" rx="2" fill="url(#ci-blue)"/><rect x="18.2" y="18" width="11.5" height="26" rx="2" fill="url(#ci-blue)"/><rect x="33.4" y="5" width="11.5" height="39" rx="2" fill="url(#ci-blue)"/></g>
+<text x="113" y="808.39" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.17" font-weight="700" fill="#0b2a5b">Evidence / telemetry</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75"><tspan x="317" y="798.75" font-weight="400" fill="#1f2a44">Event logs (domain controllers)</tspan><tspan x="317" y="817.75" font-weight="400" fill="#1f2a44">Limited identity context across services</tspan></text>
+<path d="M641 794.5H664.5V786L688 803L664.5 820V811.5H641Z" fill="#ef9f2e"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.2"><tspan x="714" y="798.57" font-weight="400" fill="#1f2a44">Centralize and correlate identity, device and access</tspan><tspan x="714" y="817.57" font-weight="400" fill="#1f2a44">Stream to SIEM and retain for audit and investigations</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75"><tspan x="1115" y="789.25" font-weight="400" fill="#1f2a44">Entra sign-in logs, audit logs, provisioning logs</tspan><tspan x="1115" y="808.25" font-weight="400" fill="#1f2a44">Intune and application logs</tspan><tspan x="1115" y="827.25" font-weight="400" fill="#1f2a44">Centralized telemetry and correlation in SIEM</tspan></text>
+</g>
+<g id="direction" data-name="direction">
+<rect x="29" y="847" width="1480" height="37" rx="7" fill="url(#hP)"/>
+<text x="403" y="872" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.59" font-weight="700" fill="#fff" text-anchor="middle">From implicit, network-based identity governance</text>
+<g id="connector-9">
+<path d="M934 866L925.16 870.29L927.28 866L925.16 861.71Z" fill="#ffffff"/>
+<path d="M622 866L927.81 866" stroke="#ffffff" stroke-width="2.6" fill="none" stroke-linecap="round"/></g>
+<text x="1123" y="872" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.59" font-weight="700" fill="#fff" text-anchor="middle">To explicit, policy-based identity governance</text>
+</g>
+<g id="notes" data-name="notes">
+<rect x="29" y="901" width="488" height="99" rx="9" fill="#eef6fe" stroke="#8dbdf0" stroke-width="1.5"/>
+<g id="target-1" data-fmw-original="fmw:marker:target">
+<circle cx="62.6" cy="938.4" r="20.4" fill="#0b3fb8"/>
+<circle cx="62.6" cy="938.4" r="15.6" fill="#fff"/>
+<circle cx="62.6" cy="938.4" r="11.1" fill="#0b3fb8"/>
+<circle cx="62.6" cy="938.4" r="6.6" fill="#fff"/>
+<circle cx="62.6" cy="938.4" r="3" fill="#0b3fb8"/>
+<path d="M62.6 938.4L80.6 920.4" stroke="#fff" stroke-width="4.8"/><path d="M62.6 938.4L81.8 919.2" stroke="#d95f02" stroke-width="2.64" stroke-linecap="round"/><path d="M78.2 922.8L78.2 916.8L84.2 910.8L84.8 916.2L90.2 916.8L84.2 922.8Z" fill="#d95f02"/></g>
+<text x="101" y="925" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.85" font-weight="700" fill="#0b3fb8" letter-spacing="-.1">Not a like-for-like replacement</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.07"><tspan x="101" y="948" font-weight="400" fill="#1f2a44">Entra ID does not replicate domains, OUs, Group Policy or</tspan><tspan x="101" y="967.3" font-weight="400" fill="#1f2a44">Kerberos. The transformation refactors identity, access, devices</tspan><tspan x="101" y="986.59" font-weight="400" fill="#1f2a44">and policy around cloud-native models.</tspan></text>
+<rect x="536" y="901" width="468" height="99" rx="9" fill="#fff8ec" stroke="#f0b93c" stroke-width="1.5"/>
+<g id="icon-fluent-cloud-arrow-up-48-filled-1" data-fmw-icon="fluent/cloud_arrow_up_48_filled.svg" data-fmw-icon-sha256="05e4ac37f7bbb764acaae7fb14af05782eacee03ac6eef6f5e720e376ba6a131" transform="translate(547.51 912.51) scale(1.02051)" fill="url(#ci-orange)"><path d="M24 6a12 12 0 0 0-11.96 11h-.54a8.5 8.5 0 0 0 0 17H21a13 13 0 0 1 23.89-7.1q.1-.7.11-1.4c0-4.7-3.8-8.5-8.5-8.5h-.54A12 12 0 0 0 24 6m21 28a11 11 0 1 1-22 0 11 11 0 0 1 22 0m-10.3-7.7a1 1 0 0 0-1.4 0l-5 5a1 1 0 0 0 1.4 1.4l3.3-3.29V41a1 1 0 1 0 2 0V29.41l3.3 3.3a1 1 0 0 0 1.4-1.42z"/></g>
+<text x="608" y="925" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.85" font-weight="700" fill="#a84300" letter-spacing="-.1">Plan, migrate, and retire</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.07"><tspan x="608" y="948" font-weight="400" fill="#1f2a44">Some dependencies migrate, some are replaced, and some</tspan><tspan x="608" y="967.3" font-weight="400" fill="#1f2a44">remain on a documented island until they can be retired.</tspan><tspan x="608" y="986.59" font-weight="400" fill="#1f2a44">The program governs the end state.</tspan></text>
+<rect x="1020" y="901" width="489" height="99" rx="9" fill="#eaf7f0" stroke="#8fd6b8" stroke-width="1.5"/>
+<g id="icon-bars-2" data-fmw-original="fmw:color:bars" transform="translate(1033.23 914.23) scale(0.95)"><rect x="3" y="29" width="11.5" height="15" rx="2" fill="url(#ci-green)"/><rect x="18.2" y="18" width="11.5" height="26" rx="2" fill="url(#ci-green)"/><rect x="33.4" y="5" width="11.5" height="39" rx="2" fill="url(#ci-green)"/></g>
+<text x="1092" y="925" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.85" font-weight="700" fill="#076540" letter-spacing="-.1">Outcome</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.07"><tspan x="1092" y="948" font-weight="400" fill="#1f2a44">Identity becomes the control plane. Access is granted per</tspan><tspan x="1092" y="967.3" font-weight="400" fill="#1f2a44">request, based on identity, device state and other attributes,</tspan><tspan x="1092" y="986.59" font-weight="400" fill="#1f2a44">with full evidence and continuous evaluation.</tspan></text>
+</g>
+</svg>

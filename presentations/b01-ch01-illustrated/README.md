@@ -5,7 +5,7 @@ A narrated picture tour of [Why Modernization Is Hard](../../docs/books/b01-tran
 | File | Use |
 |---|---|
 | `build.js` | Slide text, narration, alt text and the region each close-up shows; the layout is [`../_build/illustrated.js`](../_build/illustrated.js) |
-| `img/` | The chapter's figures at full resolution (3,072 pixels on the long side), so close-ups stay sharp. The chapter page uses half-size copies in `docs/images/diagrams/b01-transformation-arc/art/`; a figure changed there is replaced here too |
+| `img/` | The chapter's figures at full resolution (3,072 pixels on the long side), so close-ups stay sharp. The chapter page now shows figures built from the SVG masters in `docs/images/diagrams/b01-transformation-arc/masters/`, with the same wording and a slightly different layout. Before the deck is published, rebuild these from the masters and reset each close-up's `crop` |
 
 Build it on GitHub with **Actions > Illustrated deck > Run workflow**: the finished decks, with the voice and captions, come back as the `illustrated-deck` artifact. Or build it on any computer with Node, Python and access to the voice service, using the commands in [`../_build/README.md`](../_build/README.md#build-a-picture-tour).
 

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="534" viewBox="0 0 1536 534" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">What moves first, and what moves last</title>
+<desc id="figure-desc">The order of moving off AD DNS. One, list everything: zones, forwarders, records and owners. Two, forwarders: test each one and drop the dead ones. Three, zones: create them on the new platform. Four, registration: give each group of devices a way to register. Five, the domain controller locator records move last, with the last domain controller.</desc>
+<metadata id="figure-record">
+  <fmw:id>b08-ddi/ch04-move-order</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b08-ddi/04-active-directory-dns-departure.md</fmw:used-in>
+  <fmw:source>docs/books/b08-ddi/04-active-directory-dns-departure.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="534" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">What Moves First, and What Moves Last</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Domain controller records stay until the last domain controller goes.</text>
+</g>
+<g id="list-everything-134" data-name="list-everything-134">
+<rect x="35" y="136" width="266" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="264" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="264" height="370" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="74" cy="174" r="25" fill="#5b6f8c"/>
+<text x="74" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(122 186) scale(1.92)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-slate)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="168" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f" text-anchor="middle">List everything</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="168" y="369.05" font-weight="400" fill="#1f2a44">Zones, forwarders,</tspan><tspan x="168" y="397.85" font-weight="400" fill="#1f2a44">records and owners</tspan></text>
+</g>
+<g id="forwarders-134" data-name="forwarders-134">
+<rect x="335" y="136" width="266" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="336" y="135.5" width="264" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="336" y="134" width="264" height="370" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="374" cy="174" r="25" fill="#1158dc"/>
+<text x="374" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<g id="icon-fluent-arrow-up-48-filled-1" data-fmw-icon="fluent/arrow_up_48_filled.svg" data-fmw-icon-sha256="3fc5a91d61c9848b1f0aa62796ae29846e719692378afa41ce41f7a84cf47089" transform="translate(413.57 177.57) scale(2.26780)" fill="url(#ci-blue)"><path d="M24 44.25a1.5 1.5 0 0 1-1.5-1.5V10.91l-12.18 12.4a1.5 1.5 0 1 1-2.14-2.11l14.75-15 .02-.02a1.5 1.5 0 0 1 2.14.04L39.82 21.2a1.5 1.5 0 1 1-2.14 2.1L25.5 10.91v31.84c0 .83-.67 1.5-1.5 1.5"/></g>
+<text x="468" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8" text-anchor="middle">Forwarders</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="468" y="369.05" font-weight="400" fill="#1f2a44">Test each one; drop</tspan><tspan x="468" y="397.85" font-weight="400" fill="#1f2a44">the dead ones</tspan></text>
+</g>
+<g id="zones-134" data-name="zones-134">
+<rect x="635" y="136" width="266" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="636" y="135.5" width="264" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="636" y="134" width="264" height="370" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="674" cy="174" r="25" fill="#1158dc"/>
+<text x="674" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(722 186) scale(1.92)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#2c86f5" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#2c86f5" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#2c86f5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="768" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8" text-anchor="middle">Zones</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="768" y="369.05" font-weight="400" fill="#1f2a44">Create them on the</tspan><tspan x="768" y="397.85" font-weight="400" fill="#1f2a44">new platform</tspan></text>
+</g>
+<g id="registration-134" data-name="registration-134">
+<rect x="935" y="136" width="266" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="936" y="135.5" width="264" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="936" y="134" width="264" height="370" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<circle cx="974" cy="174" r="25" fill="#6a35e0"/>
+<text x="974" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(1022 186) scale(1.92)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-purple)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#4a14c6"/></g>
+<text x="1068" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf" text-anchor="middle">Registration</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="1068" y="369.05" font-weight="400" fill="#1f2a44">Give each group of</tspan><tspan x="1068" y="397.85" font-weight="400" fill="#1f2a44">devices a way to</tspan><tspan x="1068" y="426.65" font-weight="400" fill="#1f2a44">register</tspan></text>
+</g>
+<g id="locator-records-134" data-name="locator-records-134">
+<rect x="1235" y="136" width="266" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1236" y="135.5" width="264" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1236" y="134" width="264" height="370" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<circle cx="1274" cy="174" r="25" fill="#c81e1e"/>
+<text x="1274" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="1357.25" cy="272.91" rx="34" ry="2.63" fill="#0b1a33" opacity=".16"/>
+<path d="M1325.68 189.86L1353.61 183.76V274.32L1325.68 267.28Z" fill="url(#tw-side)"/><path d="M1325.68 189.86L1352.4 180.48L1386.4 183.76V185.41H1353.61Z" fill="#5a667a"/>
+<path d="M1353.61 183.76H1386.4V271.5L1353.61 274.32Z" fill="url(#tw-front)"/><path d="M1353.61 183.76V274.32" stroke="#7b889d" stroke-width="0.73"/>
+<rect x="1356.89" y="189.86" width="26.23" height="6.38" rx="0.49" fill="#0a0e15" stroke="#3d4859" stroke-width="0.3"/>
+<rect x="1357.94" y="194.56" width="24.13" height="1.03" rx="0.38" fill="url(#tw-led)"/>
+<rect x="1356.89" y="197.56" width="26.23" height="6.38" rx="0.49" fill="#0a0e15" stroke="#3d4859" stroke-width="0.3"/>
+<rect x="1357.94" y="202.25" width="24.13" height="1.03" rx="0.38" fill="url(#tw-led)"/>
+<rect x="1356.89" y="205.25" width="26.23" height="6.38" rx="0.49" fill="#0a0e15" stroke="#3d4859" stroke-width="0.3"/>
+<rect x="1357.94" y="209.95" width="24.13" height="1.03" rx="0.38" fill="url(#tw-led)"/>
+<rect x="1356.89" y="212.95" width="26.23" height="6.38" rx="0.49" fill="#0a0e15" stroke="#3d4859" stroke-width="0.3"/>
+<rect x="1357.94" y="217.64" width="24.13" height="1.03" rx="0.38" fill="url(#tw-led)"/>
+<rect x="1356.89" y="220.64" width="26.23" height="6.38" rx="0.49" fill="#0a0e15" stroke="#3d4859" stroke-width="0.3"/>
+<rect x="1357.94" y="225.34" width="24.13" height="1.03" rx="0.38" fill="url(#tw-led)"/>
+<rect x="1356.89" y="230.22" width="26.23" height="30.97" rx="0.49" fill="#0a0e15" stroke="#323c4b" stroke-width="0.3"/>
+<rect x="1358.2" y="231.9" width="23.61" height="0.84" rx="0.19" fill="#2b3442"/>
+<rect x="1358.2" y="234.48" width="23.61" height="0.84" rx="0.19" fill="#2b3442"/>
+<rect x="1358.2" y="237.07" width="23.61" height="0.84" rx="0.19" fill="#2b3442"/>
+<rect x="1358.2" y="239.65" width="23.61" height="0.84" rx="0.19" fill="#2b3442"/>
+<rect x="1358.2" y="242.23" width="23.61" height="0.84" rx="0.19" fill="#2b3442"/>
+<rect x="1358.2" y="244.81" width="23.61" height="0.84" rx="0.19" fill="#2b3442"/>
+<rect x="1358.2" y="247.39" width="23.61" height="0.84" rx="0.19" fill="#2b3442"/>
+<rect x="1358.2" y="249.97" width="23.61" height="0.84" rx="0.19" fill="#2b3442"/>
+<rect x="1358.2" y="252.55" width="23.61" height="0.84" rx="0.19" fill="#2b3442"/>
+<rect x="1358.2" y="255.13" width="23.61" height="0.84" rx="0.19" fill="#2b3442"/>
+<rect x="1358.2" y="257.71" width="23.61" height="0.84" rx="0.19" fill="#2b3442"/>
+<circle cx="1370.01" cy="266.81" r="1.58" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.67"/></g>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(1353.28 217.28) scale(1.38)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="1368" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616" text-anchor="middle">Locator records</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="1368" y="369.05" font-weight="400" fill="#1f2a44">Last, with the last</tspan><tspan x="1368" y="397.85" font-weight="400" fill="#1f2a44">domain controller</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M303 319L318.7 319" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M316.5 308.0L333.0 319.0L316.5 330.0Z" fill="#5b6f8c"/>
+<path d="M603 319L618.7 319" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M616.5 308.0L633.0 319.0L616.5 330.0Z" fill="#5b6f8c"/>
+<path d="M903 319L918.7 319" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M916.5 308.0L933.0 319.0L916.5 330.0Z" fill="#5b6f8c"/>
+<path d="M1203 319L1218.7 319" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1216.5 308.0L1233.0 319.0L1216.5 330.0Z" fill="#5b6f8c"/>
+</g>
+</svg>

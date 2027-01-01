@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="940" viewBox="0 0 1536 940" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Which Arc category is this instance?</title>
+<desc id="figure-desc">Decision flow: a failover cluster instance is not supported for Entra authentication; an instance older than SQL Server 2022 must be upgraded or excepted; an instance without the Arc agent, the SQL extension and Entra authentication configured is Arc-eligible but not enabled; otherwise it is Entra-auth ready.</desc>
+<metadata id="figure-record">
+  <fmw:id>b06-data-platform/book-03-ch01-arc-eligibility-classification</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b06-data-platform/07-the-authentication-audit.md</fmw:used-in>
+  <fmw:source>docs/books/b06-data-platform/07-the-authentication-audit.md</fmw:source>
+  <fmw:source>docs/images/sql-server/diagrams/svg/book-03-ch01-arc-eligibility-classification.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="940" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Which Arc Category Is This Instance?</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Three questions, in order.</text>
+</g>
+<g id="is-it-a-failover-cluster-instance" data-name="is-it-a-failover-cluster-instance">
+<rect x="35" y="136" width="622" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="620" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="620" height="160" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="88" cy="214" r="30" fill="#5b6f8c"/>
+<text x="88" y="224.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="33.08" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="144" y="224" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">Is it a failover cluster instance?</text>
+</g>
+<g id="no-entra-authentication-860-130" data-name="no-entra-authentication-860-130">
+<rect x="859" y="132" width="642" height="171" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="860" y="131.5" width="640" height="169.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="860" y="130" width="640" height="168" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(872.67 144.67) scale(1.97200)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="978" y="164" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">Handle with Category 3</text>
+<text x="978" y="194" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">No Entra authentication</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="978" y="228.5" font-weight="400" fill="#1f2a44">Re-platform as standalone or an availability</tspan><tspan x="978" y="256.45" font-weight="400" fill="#1f2a44">group, or file an exception.</tspan></text>
+</g>
+<g id="is-it-sql-server-2022-or-later" data-name="is-it-sql-server-2022-or-later">
+<rect x="35" y="350" width="622" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="349.5" width="620" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="348" width="620" height="160" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="88" cy="428" r="30" fill="#5b6f8c"/>
+<text x="88" y="438.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="33.08" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="144" y="438" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">Is it SQL Server 2022 or later?</text>
+</g>
+<g id="upgrade-or-except-860-344" data-name="upgrade-or-except-860-344">
+<rect x="859" y="346" width="642" height="171" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="860" y="345.5" width="640" height="169.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="860" y="344" width="640" height="168" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(872.67 358.67) scale(1.97200)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="978" y="378" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">Category 3</text>
+<text x="978" y="408" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Upgrade or except</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="978" y="442.5" font-weight="400" fill="#1f2a44">Can&#x27;t create Entra logins on any older version.</tspan><tspan x="978" y="470.45" font-weight="400" fill="#1f2a44">Usually a consolidate or retire candidate.</tspan></text>
+</g>
+<g id="are-the-arc-agent-and-sql-extension-installed-and-entra-authentication-configured" data-name="are-the-arc-agent-and-sql-extension-installed-and-entra-authentication-configured">
+<rect x="35" y="564" width="622" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="563.5" width="620" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="562" width="620" height="160" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="88" cy="642" r="30" fill="#5b6f8c"/>
+<text x="88" y="652.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="33.08" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3"><tspan x="144" y="622" font-weight="700" fill="#33475f">Are the Arc agent and SQL extension</tspan><tspan x="144" y="653.2" font-weight="700" fill="#33475f">installed, and Entra authentication</tspan><tspan x="144" y="684.4" font-weight="700" fill="#33475f">configured?</tspan></text>
+</g>
+<g id="arc-eligible-not-enabled-860-558" data-name="arc-eligible-not-enabled-860-558">
+<rect x="859" y="560" width="642" height="171" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="860" y="559.5" width="640" height="169.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="860" y="558" width="640" height="168" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-azure-arc-1" data-icon-id="microsoft:azure:arc" data-icon-sha256="00f4a57d6e0391bec619a9298d114f783dbb7dd4165d44242202ca37d00d9bfa" transform="translate(880 580) scale(4.44444)">
+<defs><linearGradient id="icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313" x1="-1194.321" y1="9.128" x2="-1190.755" y2="9.128" gradientTransform="matrix(-1, 0, 0, 1, -1179.887, 0)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#32bedd" /><stop offset="0.998" stop-color="#9cebff" stop-opacity="0.5" /></linearGradient><linearGradient id="icon-azure-arc-1-e690cc62-d1a2-4325-90ca-ac2fe51a5b58" x1="80.363" y1="9.135" x2="83.929" y2="9.135" gradientTransform="translate(-76.796)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#005ba1" /><stop offset="0.998" stop-color="#005ba1" stop-opacity="0" /></linearGradient><linearGradient id="icon-azure-arc-1-ff649864-6b4c-4fa8-bcca-c12b2b910f3c" x1="3.555" y1="9.326" x2="14.434" y2="9.326" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#005ba1" /><stop offset="0.974" stop-color="#32bedd" /></linearGradient></defs><g id="icon-azure-arc-1-a826c017-5e9e-4208-897f-2ade2eb58cd6"><polygon points="7.132 4.469 3.567 6.542 0 4.468 3.567 2.395 7.132 4.469" fill="#5ea0ef" /><polygon points="7.132 13.794 3.566 11.735 3.566 15.867 7.132 13.794" fill="#005ba1" /><polygon points="3.567 6.542 3.566 6.541 3.566 6.542 0 4.468 0 13.801 3.566 15.874 7.132 13.801 7.132 13.794 3.566 15.867 3.566 11.735 7.132 13.794 7.132 4.469 3.567 6.542" fill="#0078d4" /><polygon points="10.868 4.469 14.433 6.542 18 4.468 14.433 2.395 10.868 4.469" fill="#9cebff" /><polygon points="10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794" fill="#32bedd" /><polygon points="14.433 6.535 14.434 6.535 14.434 6.535 14.434 11.728 10.868 13.794 10.868 4.462 14.433 6.535" fill="url(#icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313)" /><polygon points="10.868 4.469 14.433 6.542 18 4.468 14.433 2.395 10.868 4.469" fill="#9cebff" /><polygon points="14.433 6.542 10.868 4.469 10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794 10.868 13.801 14.434 15.874 18 13.801 18 4.468 18 4.468 14.433 6.542" fill="#50e6ff" /><polygon points="10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794" fill="#32bedd" /><polygon points="14.433 6.535 14.434 6.535 14.434 6.535 14.434 11.728 10.868 13.794 10.868 4.462 14.433 6.535" fill="url(#icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313)" /><polygon points="3.567 6.541 3.566 6.541 3.566 6.541 3.566 11.734 7.132 13.801 7.132 4.469 3.567 6.541" fill="url(#icon-azure-arc-1-e690cc62-d1a2-4325-90ca-ac2fe51a5b58)" /><path d="M14.423,10.126c-.624,1.556-3.066,2.584-5.348,2.584l-.081,0-.08,0c-2.282,0-4.724-1.028-5.348-2.584,0,0-.025-1.561,0-1.713C4.02,10.15,6.4,11.435,8.859,11.435l.135,0,.136,0c2.455,0,4.839-1.285,5.293-3.022C14.448,8.565,14.423,10.126,14.423,10.126ZM13.4,5.942A6.653,6.653,0,0,1,9.13,7.416l-.136,0-.135,0a6.656,6.656,0,0,1-4.267-1.47l-.856.5C4.553,7.809,6.8,8.69,8.914,8.69h.161c2.115,0,4.366-.883,5.181-2.251Z" fill="url(#icon-azure-arc-1-ff649864-6b4c-4fa8-bcca-c12b2b910f3c)" /></g>
+</g>
+<text x="978" y="592" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Category 2</text>
+<text x="978" y="622" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Arc-eligible, not enabled</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="978" y="656.5" font-weight="400" fill="#1f2a44">Deploy Arc (Chapter 10). The next audit run</tspan><tspan x="978" y="684.45" font-weight="400" fill="#1f2a44">re-classifies it.</tspan></text>
+</g>
+<g id="entra-auth-ready-36-776" data-name="entra-auth-ready-36-776">
+<rect x="35" y="778" width="1466" height="139" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="777.5" width="1464" height="137.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="776" width="1464" height="136" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(48.31 790.31) scale(2.07060)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="158" y="810" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Category 1</text>
+<text x="158" y="840" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#076540">Entra-auth ready</text>
+<text x="158" y="876" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Start the login migration from the audit&#x27;s login inventory (Chapter 11).</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M660 214L837.8 214" stroke="#c81e1e" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M835.0 200L856 214L835.0 228Z" fill="#c81e1e"/>
+<text x="758" y="196" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#b01616" text-anchor="middle">yes</text>
+<path d="M346 296L346 327.1" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M333 324.5L346 344L359 324.5Z" fill="#5b6f8c"/>
+<rect x="359" y="306.54" width="47.36" height="33.35" rx="5" fill="#fff"/>
+<text x="368" y="330" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#33475f">no</text>
+<path d="M660 428L837.8 428" stroke="#c81e1e" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M835.0 414L856 428L835.0 442Z" fill="#c81e1e"/>
+<text x="758" y="410" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#b01616" text-anchor="middle">no</text>
+<path d="M346 510L346 541.1" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M333 538.5L346 558L359 538.5Z" fill="#5b6f8c"/>
+<rect x="359" y="520.54" width="56.1" height="33.35" rx="5" fill="#fff"/>
+<text x="368" y="544" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#33475f">yes</text>
+<path d="M660 642L837.8 642" stroke="#d96a10" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M835.0 628L856 642L835.0 656Z" fill="#d96a10"/>
+<text x="758" y="624" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#a04a00" text-anchor="middle">no</text>
+<path d="M346 724L346 755.1" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M333 752.5L346 772L359 752.5Z" fill="#0a7a4b"/>
+<rect x="359" y="734.54" width="56.1" height="33.35" rx="5" fill="#fff"/>
+<text x="368" y="758" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#076540">yes</text>
+<path d="M1400 732L1400 756.4" stroke="#0a7a4b" stroke-width="6" fill="none" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<path d="M1388 754.0L1400 772L1412 754.0Z" fill="#0a7a4b"/>
+<rect x="1276.65" y="740.07" width="112.35" height="31.18" rx="5" fill="#fff"/>
+<text x="1380" y="762" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="700" fill="#076540" text-anchor="end">after Arc</text>
+</g>
+</svg>

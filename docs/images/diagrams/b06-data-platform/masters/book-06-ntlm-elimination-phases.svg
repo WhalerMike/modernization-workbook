@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="634" viewBox="0 0 1536 634" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Three phases to remove NTLM</title>
+<desc id="figure-desc">Phase A discovers and measures every NTLM source, phase B blocks LM and NTLMv1 where safe and fixes SPNs and linked servers, and phase C blocks NTLM estate-wide by the program backstop of 2027-04-01.</desc>
+<metadata id="figure-record">
+  <fmw:id>b06-data-platform/book-06-ntlm-elimination-phases</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b06-data-platform/14-ntlm-and-the-patterns-that-generate-it.md</fmw:used-in>
+  <fmw:source>docs/books/b06-data-platform/14-ntlm-and-the-patterns-that-generate-it.md</fmw:source>
+  <fmw:source>docs/images/sql-server/diagrams/svg/book-06-ntlm-elimination-phases.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="634" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Three Phases to Remove NTLM</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Measure it, shrink it, then block it.</text>
+</g>
+<g id="phase-a-discover" data-name="phase-a-discover">
+<rect x="35" y="136" width="446" height="473" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="444" height="471.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="444" height="470" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H470a10 10 0 0 1 10 10V200Z" fill="url(#hSl)"/>
+<text x="258" y="176.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">Phase A: discover</text>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(198 218) scale(2.5)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#33486e" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#33486e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="258" y="369.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="600" fill="#33475f" text-anchor="middle">Measure every NTLM source</text>
+<circle cx="63.88" cy="400.82" r="4" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="80.33" y="408.58" font-weight="400" fill="#1f2a44">Authentication audit: SPNs, login</tspan><tspan x="80.33" y="439.13" font-weight="400" fill="#1f2a44">types, service accounts</tspan></text>
+<circle cx="63.88" cy="472.74" r="4" fill="#5b6f8c"/>
+<text x="80.33" y="480.49" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">NTLM events on SQL Server hosts</text>
+<circle cx="63.88" cy="514.1" r="4" fill="#5b6f8c"/>
+<text x="80.33" y="521.85" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Baseline in compliance monitoring</text>
+</g>
+<g id="phase-b-restrict" data-name="phase-b-restrict">
+<rect x="545" y="136" width="446" height="473" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="546" y="135.5" width="444" height="471.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="546" y="134" width="444" height="470" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M546 200V144a10 10 0 0 1 10-10H980a10 10 0 0 1 10 10V200Z" fill="url(#hO)"/>
+<text x="768" y="176.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">Phase B: restrict</text>
+<g id="icon-fluent-filter-32-filled-1" data-fmw-icon="fluent/filter_32_filled.svg" data-fmw-icon-sha256="a7d1ff6570cad8574a046441709c9e120e3218a26c02e1e58713af321e63ef3e" transform="translate(697.01 207.01) scale(4.43700)" fill="url(#ci-orange)"><path d="M3 9.25C3 8.56 3.56 8 4.25 8h23.5a1.25 1.25 0 1 1 0 2.5H4.25C3.56 10.5 3 9.94 3 9.25m4 7c0-.69.56-1.25 1.25-1.25h15.5a1.25 1.25 0 1 1 0 2.5H8.25c-.69 0-1.25-.56-1.25-1.25M12.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="768" y="369.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="600" fill="#a04a00" text-anchor="middle">Block where safe</text>
+<circle cx="573.88" cy="400.82" r="4" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="590.33" y="408.58" font-weight="400" fill="#1f2a44">Refuse LM and NTLMv1 (the</tspan><tspan x="590.33" y="439.13" font-weight="400" fill="#1f2a44">agency sets a target date)</tspan></text>
+<circle cx="573.88" cy="472.74" r="4" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="590.33" y="480.49" font-weight="400" fill="#1f2a44">Fix SPNs; give linked servers a</tspan><tspan x="590.33" y="511.04" font-weight="400" fill="#1f2a44">defined security context</tspan></text>
+<circle cx="573.88" cy="544.64" r="4" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="590.33" y="552.4" font-weight="400" fill="#1f2a44">NTLMv2 only for documented</tspan><tspan x="590.33" y="582.95" font-weight="400" fill="#1f2a44">exceptions</tspan></text>
+</g>
+<g id="phase-c-eliminate" data-name="phase-c-eliminate">
+<rect x="1055" y="136" width="446" height="473" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1056" y="135.5" width="444" height="471.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1056" y="134" width="444" height="470" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M1056 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hR)"/>
+<text x="1278" y="176.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">Phase C: eliminate</text>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(1207.01 207.01) scale(2.95800)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="1278" y="369.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="600" fill="#b01616" text-anchor="middle">NTLM blocked estate-wide</text>
+<circle cx="1083.88" cy="400.82" r="4" fill="#c81e1e"/>
+<text x="1100.33" y="408.58" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Program backstop: 2027-04-01</text>
+<circle cx="1083.88" cy="442.19" r="4" fill="#c81e1e"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="1100.33" y="449.94" font-weight="400" fill="#1f2a44">Anything still needing NTLM fails at</tspan><tspan x="1100.33" y="480.49" font-weight="400" fill="#1f2a44">the LSA, before SQL Server sees it</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M484 369L523.8 369" stroke="#5b6f8c" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M521.0 355L542 369L521.0 383Z" fill="#5b6f8c"/>
+<path d="M994 369L1033.8 369" stroke="#5b6f8c" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1031.0 355L1052 369L1031.0 383Z" fill="#5b6f8c"/>
+</g>
+</svg>

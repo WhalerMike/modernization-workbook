@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1024" viewBox="0 0 1536 1024" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Which certificates this book uses, and what renews them</title>
+<desc id="figure-desc">A table with four rows and three columns: the certificates, what renews them, and what the certificate platform does. Servers the platform looks after, meaning platform host TLS and the RADIUS and NPS server certificates, are renewed by CyberArk Certificate Manager, which also installs the platform host&#x27;s own. AD CS templates and certificate authorities are renewed by AD CS autoenrollment, built in to Windows; the platform watches and keeps the inventory current. Smart cards, for PIV sign-in through Entra certificate-based authentication, are renewed by the PIV card system under the Federal PKI; the platform does nothing. The service principal certificate used for Azure Arc onboarding is renewed by the app&#x27;s owner or Key Vault; the platform does nothing. A note says the assessment&#x27;s inventory is a snapshot that the certificate platform keeps current through CA import and network discovery.</desc>
+<metadata id="figure-record">
+  <fmw:id>b01-transformation-arc/ch10-certificate-renewal</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>2</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b01-transformation-arc/10-analyzing-the-estate.md</fmw:used-in>
+  <fmw:source>docs/books/b01-transformation-arc/10-analyzing-the-estate.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f3f8c"/><stop offset="1" stop-color="#082a63"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="cl-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fae78"/><stop offset="1" stop-color="#15945c"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient></defs>
+<rect id="background" width="1536" height="1024" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="56" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="44.1" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Which Certificates This Book Uses, and What Renews Them</text>
+<text x="768" y="97" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Four kinds, four owners. The platform renews only the first.</text>
+</g>
+<g id="column-headings" data-name="column-headings">
+<rect x="30" y="124" width="560" height="56" rx="8" fill="url(#hN)"/>
+<text x="310" y="160" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-.1">Certificates</text>
+<rect x="642" y="124" width="386" height="56" rx="8" fill="url(#hN)"/>
+<text x="835" y="160" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-.1">What renews them</text>
+<rect x="1080" y="124" width="426" height="56" rx="8" fill="url(#hN)"/>
+<text x="1293" y="160" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-.1">What the platform does</text>
+</g>
+<g id="servers-the-platform-looks-after" data-name="servers-the-platform-looks-after">
+<rect x="29" y="198" width="562" height="159" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="30" y="197.5" width="560" height="157.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="30" y="196" width="560" height="156" rx="10" fill="url(#tB)" stroke="#2176ea" stroke-width="2"/>
+<rect x="641" y="198" width="388" height="159" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="642" y="197.5" width="386" height="157.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="642" y="196" width="386" height="156" rx="10" fill="#fff" stroke="#2176ea" stroke-width="2"/>
+<rect x="1079" y="198" width="428" height="159" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="1080" y="197.5" width="426" height="157.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="1080" y="196" width="426" height="156" rx="10" fill="#fff" stroke="#2176ea" stroke-width="2"/>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="99.14" cy="313.95" rx="31.93" ry="2.31" fill="#0b1a33" opacity=".16"/>
+<path d="M69.49 241.05L95.72 235.7V315.18L69.49 309.01Z" fill="url(#tw-side)"/><path d="M69.49 241.05L94.58 232.82L126.51 235.7V237.14H95.72Z" fill="#5a667a"/>
+<path d="M95.72 235.7H126.51V312.71L95.72 315.18Z" fill="url(#tw-front)"/><path d="M95.72 235.7V315.18" stroke="#7b889d" stroke-width="0.68"/>
+<rect x="98.8" y="241.05" width="24.63" height="5.6" rx="0.46" fill="#0a0e15" stroke="#3d4859" stroke-width="0.29"/>
+<rect x="99.78" y="245.17" width="22.66" height="0.91" rx="0.33" fill="url(#tw-led)"/>
+<rect x="98.8" y="247.81" width="24.63" height="5.6" rx="0.46" fill="#0a0e15" stroke="#3d4859" stroke-width="0.29"/>
+<rect x="99.78" y="251.93" width="22.66" height="0.91" rx="0.33" fill="url(#tw-led)"/>
+<rect x="98.8" y="254.56" width="24.63" height="5.6" rx="0.46" fill="#0a0e15" stroke="#3d4859" stroke-width="0.29"/>
+<rect x="99.78" y="258.68" width="22.66" height="0.91" rx="0.33" fill="url(#tw-led)"/>
+<rect x="98.8" y="261.32" width="24.63" height="5.6" rx="0.46" fill="#0a0e15" stroke="#3d4859" stroke-width="0.29"/>
+<rect x="99.78" y="265.43" width="22.66" height="0.91" rx="0.33" fill="url(#tw-led)"/>
+<rect x="98.8" y="268.07" width="24.63" height="5.6" rx="0.46" fill="#0a0e15" stroke="#3d4859" stroke-width="0.29"/>
+<rect x="99.78" y="272.19" width="22.66" height="0.91" rx="0.33" fill="url(#tw-led)"/>
+<rect x="98.8" y="276.47" width="24.63" height="27.18" rx="0.46" fill="#0a0e15" stroke="#323c4b" stroke-width="0.29"/>
+<rect x="100.03" y="277.95" width="22.17" height="0.74" rx="0.16" fill="#2b3442"/>
+<rect x="100.03" y="280.22" width="22.17" height="0.74" rx="0.16" fill="#2b3442"/>
+<rect x="100.03" y="282.48" width="22.17" height="0.74" rx="0.16" fill="#2b3442"/>
+<rect x="100.03" y="284.75" width="22.17" height="0.74" rx="0.16" fill="#2b3442"/>
+<rect x="100.03" y="287.01" width="22.17" height="0.74" rx="0.16" fill="#2b3442"/>
+<rect x="100.03" y="289.28" width="22.17" height="0.74" rx="0.16" fill="#2b3442"/>
+<rect x="100.03" y="291.54" width="22.17" height="0.74" rx="0.16" fill="#2b3442"/>
+<rect x="100.03" y="293.81" width="22.17" height="0.74" rx="0.16" fill="#2b3442"/>
+<rect x="100.03" y="296.07" width="22.17" height="0.74" rx="0.16" fill="#2b3442"/>
+<rect x="100.03" y="298.34" width="22.17" height="0.74" rx="0.16" fill="#2b3442"/>
+<rect x="100.03" y="300.6" width="22.17" height="0.74" rx="0.16" fill="#2b3442"/>
+<circle cx="111.12" cy="308.59" r="1.48" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.63"/></g>
+<text x="166" y="246" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#0b3fb8" letter-spacing="-.1">Servers the platform looks after</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.58"><tspan x="166" y="280" font-weight="400" fill="#1f2a44">Platform host TLS, RADIUS and NPS server</tspan><tspan x="166" y="307.83" font-weight="400" fill="#1f2a44">certificates</tspan></text>
+<g id="connector-1">
+<path d="M636 274L605.4 288.85L612.74 274L605.4 259.15Z" fill="#2176ea"/>
+<path d="M594 274L614.58 274" stroke="#2176ea" stroke-width="9" fill="none" stroke-linecap="round"/></g>
+<g id="icon-fluent-arrow-sync-24-filled-1" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(661.92 239.92) scale(2.83968)" fill="url(#ci-blue)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.42"><tspan x="744" y="266.6" font-weight="700" fill="#0b2a5b">CyberArk Certificate</tspan><tspan x="744" y="295.16" font-weight="700" fill="#0b2a5b">Manager</tspan></text>
+<circle cx="1134" cy="274" r="30" fill="#2176ea"/>
+<path d="M1120 275L1130 286L1149 262" stroke="#fff" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="1182" y="266.4" font-weight="600" fill="#0b2a5b">Renews them. Installs the</tspan><tspan x="1182" y="295.8" font-weight="600" fill="#0b2a5b">platform host&#x27;s own.</tspan></text>
+</g>
+<g id="ad-cs-itself" data-name="ad-cs-itself">
+<rect x="29" y="370" width="562" height="159" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="30" y="369.5" width="560" height="157.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="30" y="368" width="560" height="156" rx="10" fill="url(#tP)" stroke="#8250f0" stroke-width="2"/>
+<rect x="641" y="370" width="388" height="159" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="642" y="369.5" width="386" height="157.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="642" y="368" width="386" height="156" rx="10" fill="#fff" stroke="#8250f0" stroke-width="2"/>
+<rect x="1079" y="370" width="428" height="159" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="1080" y="369.5" width="426" height="157.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="1080" y="368" width="426" height="156" rx="10" fill="#fff" stroke="#8250f0" stroke-width="2"/>
+<g id="icon-fluent-certificate-32-filled-1" data-fmw-icon="fluent/certificate_32_filled.svg" data-fmw-icon-sha256="559ebfa2beebc13a7077a8b590a60d27c191135b70baabb17acd16af3bf966c7" transform="translate(51.15 399.15) scale(2.92842)" fill="url(#ci-purple)"><path d="M5.25 4A3.25 3.25 0 0 0 2 7.25v7.92a6.99 6.99 0 0 1 11.5 7.94V25h13.25c1.8 0 3.25-1.46 3.25-3.25V7.25C30 5.45 28.54 4 26.75 4zM9 10h14a1 1 0 1 1 0 2H9a1 1 0 1 1 0-2m7 8a1 1 0 0 1 1-1h6a1 1 0 1 1 0 2h-6a1 1 0 0 1-1-1m-3 1.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0m-1 5.36a7 7 0 0 1-9 0V29a1 1 0 0 0 1.53.85L7.5 28l2.97 1.85A1 1 0 0 0 12 29z"/></g>
+<text x="166" y="418" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#5a1fcf" letter-spacing="-.1">AD CS itself</text>
+<text x="166" y="452" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.58" font-weight="400" fill="#1f2a44">Templates and certificate authorities</text>
+<g id="connector-2">
+<path d="M636 446L605.4 460.85L612.74 446L605.4 431.15Z" fill="#8250f0"/>
+<path d="M594 446L614.58 446" stroke="#8250f0" stroke-width="9" fill="none" stroke-linecap="round"/></g>
+<g id="icon-fluent-arrow-clockwise-48-filled-1" data-fmw-icon="fluent/arrow_clockwise_48_filled.svg" data-fmw-icon-sha256="3632fef1d34f0c7d412e15cfc73a7b3de5ff0f02e971e8bc257cade965d5120c" transform="translate(661.92 411.92) scale(1.41984)" fill="url(#ci-purple)"><path d="M9 24a15 15 0 0 1 25.2-11h-3.7a1.5 1.5 0 0 0 0 3h7c.83 0 1.5-.67 1.5-1.5v-7a1.5 1.5 0 0 0-3 0v3.08a18 18 0 1 0 5.8 10.7 1.5 1.5 0 1 0-2.97.45Q39 22.84 39 24a15 15 0 1 1-30 0"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.42"><tspan x="744" y="438.6" font-weight="700" fill="#0b2a5b">AD CS autoenrollment,</tspan><tspan x="744" y="467.16" font-weight="700" fill="#0b2a5b">built in to Windows</tspan></text>
+<circle cx="1134" cy="446" r="30" fill="#8250f0"/>
+<g data-fmw-original="eye" transform="translate(1134 446)"><path d="M-20 0Q0 -22 20 0Q0 22 -20 0Z" fill="none" stroke="#fff" stroke-width="4.4"/><circle r="6" fill="#fff"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="1182" y="438.4" font-weight="600" fill="#0b2a5b">Watches and keeps the</tspan><tspan x="1182" y="467.8" font-weight="600" fill="#0b2a5b">inventory current.</tspan></text>
+</g>
+<g id="smart-cards" data-name="smart-cards">
+<rect x="29" y="542" width="562" height="159" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="30" y="541.5" width="560" height="157.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="30" y="540" width="560" height="156" rx="10" fill="url(#tG)" stroke="#22a86d" stroke-width="2"/>
+<rect x="641" y="542" width="388" height="159" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="642" y="541.5" width="386" height="157.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="642" y="540" width="386" height="156" rx="10" fill="#fff" stroke="#22a86d" stroke-width="2"/>
+<rect x="1079" y="542" width="428" height="159" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="1080" y="541.5" width="426" height="157.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="1080" y="540" width="426" height="156" rx="10" fill="#fff" stroke="#22a86d" stroke-width="2"/>
+<g id="icon-card-1" data-fmw-original="fmw:color:card" transform="translate(54.44 574.44) scale(1.81)"><rect x="2" y="8" width="44" height="32" rx="4.5" fill="url(#ci-green)"/><rect x="7" y="15" width="11" height="9" rx="1.8" fill="#ffd35c"/><path d="M7 19.5H18M12.5 15V24" fill="none" stroke="#b98a12" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><rect x="7" y="30" width="18" height="3" rx="1.5" fill="#fff"/><circle cx="36" cy="18" r="4.4" fill="#fff"/><path d="M28.5 31.5C28.5 26.5 31.5 24.6 36 24.6S43.5 26.5 43.5 31.5Z" fill="#fff"/></g>
+<text x="166" y="590" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#076540" letter-spacing="-.1">Smart cards</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.58"><tspan x="166" y="624" font-weight="400" fill="#1f2a44">PIV sign-in through Entra certificate-based</tspan><tspan x="166" y="651.83" font-weight="400" fill="#1f2a44">authentication</tspan></text>
+<g id="connector-3">
+<path d="M636 618L605.4 632.85L612.74 618L605.4 603.15Z" fill="#22a86d"/>
+<path d="M594 618L614.58 618" stroke="#22a86d" stroke-width="9" fill="none" stroke-linecap="round"/></g>
+<g id="icon-office-1" data-fmw-original="fmw:color:office" transform="translate(664.32 586.32) scale(1.32)"><rect x="4" y="16" width="17" height="28" rx="1.5" fill="url(#cl-green)"/><rect x="22.5" y="3" width="21" height="41" rx="1.5" fill="url(#ci-green)"/><path d="M8.5 23H16.5M8.5 29.5H16.5M8.5 36H16.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="27" y="8.5" width="4" height="4" rx="0.5" fill="#fff"/><rect x="35" y="8.5" width="4" height="4" rx="0.5" fill="#fff"/><rect x="27" y="16" width="4" height="4" rx="0.5" fill="#fff"/><rect x="35" y="16" width="4" height="4" rx="0.5" fill="#fff"/><rect x="27" y="23.5" width="4" height="4" rx="0.5" fill="#fff"/><rect x="35" y="23.5" width="4" height="4" rx="0.5" fill="#fff"/><rect x="27" y="31" width="4" height="4" rx="0.5" fill="#fff"/><rect x="35" y="31" width="4" height="4" rx="0.5" fill="#fff"/><rect x="1.5" y="43" width="45" height="2.6" rx="1" fill="url(#ci-green)"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.42"><tspan x="744" y="610.6" font-weight="700" fill="#0b2a5b">PIV card system, under</tspan><tspan x="744" y="639.16" font-weight="700" fill="#0b2a5b">the Federal PKI</tspan></text>
+<circle cx="1134" cy="618" r="30" fill="#8fa3bd"/>
+<path d="M1120 618H1148" stroke="#fff" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<text x="1182" y="625" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="600" fill="#4b5b7a">Nothing.</text>
+</g>
+<g id="azure-arc-onboarding" data-name="azure-arc-onboarding">
+<rect x="29" y="714" width="562" height="159" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="30" y="713.5" width="560" height="157.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="30" y="712" width="560" height="156" rx="10" fill="url(#tA)" stroke="#d9813c" stroke-width="2"/>
+<rect x="641" y="714" width="388" height="159" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="642" y="713.5" width="386" height="157.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="642" y="712" width="386" height="156" rx="10" fill="#fff" stroke="#d9813c" stroke-width="2"/>
+<rect x="1079" y="714" width="428" height="159" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="1080" y="713.5" width="426" height="157.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="1080" y="712" width="426" height="156" rx="10" fill="#fff" stroke="#d9813c" stroke-width="2"/>
+<g id="icon-azure-arc-1" data-icon-id="microsoft:azure:arc" data-icon-sha256="00f4a57d6e0391bec619a9298d114f783dbb7dd4165d44242202ca37d00d9bfa" transform="translate(54 746) scale(4.88889)">
+<defs><linearGradient id="icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313" x1="-1194.321" y1="9.128" x2="-1190.755" y2="9.128" gradientTransform="matrix(-1, 0, 0, 1, -1179.887, 0)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#32bedd" /><stop offset="0.998" stop-color="#9cebff" stop-opacity="0.5" /></linearGradient><linearGradient id="icon-azure-arc-1-e690cc62-d1a2-4325-90ca-ac2fe51a5b58" x1="80.363" y1="9.135" x2="83.929" y2="9.135" gradientTransform="translate(-76.796)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#005ba1" /><stop offset="0.998" stop-color="#005ba1" stop-opacity="0" /></linearGradient><linearGradient id="icon-azure-arc-1-ff649864-6b4c-4fa8-bcca-c12b2b910f3c" x1="3.555" y1="9.326" x2="14.434" y2="9.326" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#005ba1" /><stop offset="0.974" stop-color="#32bedd" /></linearGradient></defs><g id="icon-azure-arc-1-a826c017-5e9e-4208-897f-2ade2eb58cd6"><polygon points="7.132 4.469 3.567 6.542 0 4.468 3.567 2.395 7.132 4.469" fill="#5ea0ef" /><polygon points="7.132 13.794 3.566 11.735 3.566 15.867 7.132 13.794" fill="#005ba1" /><polygon points="3.567 6.542 3.566 6.541 3.566 6.542 0 4.468 0 13.801 3.566 15.874 7.132 13.801 7.132 13.794 3.566 15.867 3.566 11.735 7.132 13.794 7.132 4.469 3.567 6.542" fill="#0078d4" /><polygon points="10.868 4.469 14.433 6.542 18 4.468 14.433 2.395 10.868 4.469" fill="#9cebff" /><polygon points="10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794" fill="#32bedd" /><polygon points="14.433 6.535 14.434 6.535 14.434 6.535 14.434 11.728 10.868 13.794 10.868 4.462 14.433 6.535" fill="url(#icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313)" /><polygon points="10.868 4.469 14.433 6.542 18 4.468 14.433 2.395 10.868 4.469" fill="#9cebff" /><polygon points="14.433 6.542 10.868 4.469 10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794 10.868 13.801 14.434 15.874 18 13.801 18 4.468 18 4.468 14.433 6.542" fill="#50e6ff" /><polygon points="10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794" fill="#32bedd" /><polygon points="14.433 6.535 14.434 6.535 14.434 6.535 14.434 11.728 10.868 13.794 10.868 4.462 14.433 6.535" fill="url(#icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313)" /><polygon points="3.567 6.541 3.566 6.541 3.566 6.541 3.566 11.734 7.132 13.801 7.132 4.469 3.567 6.541" fill="url(#icon-azure-arc-1-e690cc62-d1a2-4325-90ca-ac2fe51a5b58)" /><path d="M14.423,10.126c-.624,1.556-3.066,2.584-5.348,2.584l-.081,0-.08,0c-2.282,0-4.724-1.028-5.348-2.584,0,0-.025-1.561,0-1.713C4.02,10.15,6.4,11.435,8.859,11.435l.135,0,.136,0c2.455,0,4.839-1.285,5.293-3.022C14.448,8.565,14.423,10.126,14.423,10.126ZM13.4,5.942A6.653,6.653,0,0,1,9.13,7.416l-.136,0-.135,0a6.656,6.656,0,0,1-4.267-1.47l-.856.5C4.553,7.809,6.8,8.69,8.914,8.69h.161c2.115,0,4.366-.883,5.181-2.251Z" fill="url(#icon-azure-arc-1-ff649864-6b4c-4fa8-bcca-c12b2b910f3c)" /></g>
+</g>
+<text x="166" y="762" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#a84300" letter-spacing="-.1">Azure Arc onboarding</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.58"><tspan x="166" y="796" font-weight="400" fill="#1f2a44">The service principal certificate used to</tspan><tspan x="166" y="823.83" font-weight="400" fill="#1f2a44">connect servers</tspan></text>
+<g id="connector-4">
+<path d="M636 790L605.4 804.85L612.74 790L605.4 775.15Z" fill="#d9813c"/>
+<path d="M594 790L614.58 790" stroke="#d9813c" stroke-width="9" fill="none" stroke-linecap="round"/></g>
+<g id="icon-admin-1" data-fmw-original="fmw:color:admin" transform="translate(664.32 758.32) scale(1.32)"><circle cx="20" cy="13" r="8.8" fill="url(#ci-orange)"/><path d="M5 40.8V37.44C5 28.11 12.2 25 20 25S35 28.11 35 37.44V40.8Q35 43 32.8 43H7.2Q5 43 5 40.8Z" fill="url(#ci-orange)"/><path d="M34.07 27.24L34.28 24.14L37.72 24.14L37.93 27.24L40.13 28.15L42.47 26.1L44.9 28.53L42.85 30.87L43.76 33.07L46.86 33.28L46.86 36.72L43.76 36.93L42.85 39.13L44.9 41.47L42.47 43.9L40.13 41.85L37.93 42.76L37.72 45.86L34.28 45.86L34.07 42.76L31.87 41.85L29.53 43.9L27.1 41.47L29.15 39.13L28.24 36.93L25.14 36.72L25.14 33.28L28.24 33.07L29.15 30.87L27.1 28.53L29.53 26.1L31.87 28.15ZM39.4 35A3.4 3.4 0 1 0 32.6 35A3.4 3.4 0 1 0 39.4 35Z" fill="#cf5200" stroke="#fff" stroke-width="2.6" paint-order="stroke" fill-rule="evenodd"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.42"><tspan x="744" y="782.6" font-weight="700" fill="#0b2a5b">The app&#x27;s owner</tspan><tspan x="744" y="811.16" font-weight="700" fill="#0b2a5b">or Key Vault</tspan></text>
+<circle cx="1134" cy="790" r="30" fill="#8fa3bd"/>
+<path d="M1120 790H1148" stroke="#fff" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<text x="1182" y="797" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="600" fill="#4b5b7a">Nothing.</text>
+</g>
+<g id="takeaway" data-name="takeaway">
+<rect x="30" y="896" width="1476" height="102" rx="10" fill="url(#hN)"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" text-anchor="middle"><tspan x="768" y="938" font-weight="700" fill="#fff">The assessment&#x27;s inventory is a snapshot.</tspan><tspan x="768" y="971.58" font-weight="700" fill="#fff">The certificate platform keeps it current through CA import and network discovery.</tspan></text>
+</g>
+</svg>

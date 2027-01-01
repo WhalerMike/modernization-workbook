@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1030" viewBox="0 0 1536 1030" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Microsoft provides the instruments</title>
+<desc id="figure-desc">Four cards along the bottom. Three blue Consume cards: identity and sync (Entra Connect and Cloud Sync, Entra ID Governance, Entra ID Protection, Microsoft Graph); security posture (Defender for Identity, Secure Score, Zero Trust Assessment, CISA ScubaGear); and endpoints, servers and logs (Intune and Group Policy analytics, Azure Arc, Purview Audit and Sentinel). One orange Build card, program discovery, covers the OU tree and delegation, full GPO inventory, DNS, PKI health and trusts. All four send exported reports up to a purple governance pipeline card: file-based import adapters, cross-domain correlation, drift against desired state and remediation tracking. The pipeline feeds a green outcomes card: authorization evidence, drift reports, remediation status and owner accountability.</desc>
+<metadata id="figure-record">
+  <fmw:id>b02-identity/ch06-instruments-and-orchestra</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b02-identity/06-who-owns-the-migration.md</fmw:used-in>
+  <fmw:source>docs/books/b02-identity/06-who-owns-the-migration.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b02-identity/svg/ch06-instruments-and-orchestra.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient></defs>
+<rect id="background" width="1536" height="1030" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Microsoft Provides the Instruments</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The program provides the orchestra.</text>
+</g>
+<g id="what-governance-stakeholders-consume" data-name="what-governance-stakeholders-consume">
+<rect x="267" y="132" width="1002" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="268" y="131.5" width="1000" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="268" y="130" width="1000" height="128" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-ribbon-1" data-fmw-original="fmw:color:ribbon" transform="translate(288 151) scale(1.79)"><path d="M14 25L9 45L17.5 41L24 46L30.5 41L39 45L34 25Z" fill="#08734b"/><circle cx="24" cy="17.5" r="15" fill="url(#ci-green)"/><path d="M24 8.5L26.8 14.2L33 15.1L28.5 19.5L29.6 25.7L24 22.8L18.4 25.7L19.5 19.5L15 15.1L21.2 14.2Z" fill="#fff"/></g>
+<text x="394" y="183.68" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#076540">What governance stakeholders consume</text>
+<text x="394" y="220.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Authorization evidence, drift reports, remediation status, owner accountability</text>
+</g>
+<g id="governance-pipeline" data-name="governance-pipeline">
+<rect x="267" y="332" width="1002" height="199" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="268" y="331.5" width="1000" height="197.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="268" y="330" width="1000" height="196" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="3.2"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(286 376) scale(2.17)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-purple)" fill-rule="evenodd"/></g>
+<text x="416" y="382" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#5a1fcf">Governance pipeline</text>
+<text x="1244" y="380" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#6a35e0" text-anchor="end">Orchestrate</text>
+<rect x="416" y="402" width="404" height="48" rx="8" fill="#fff" stroke="#8250f0" stroke-width="1.6"/>
+<text x="618" y="434" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="600" fill="#0b2a5b" text-anchor="middle">File-based import adapters</text>
+<rect x="836" y="402" width="404" height="48" rx="8" fill="#fff" stroke="#8250f0" stroke-width="1.6"/>
+<text x="1038" y="434" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="600" fill="#0b2a5b" text-anchor="middle">Cross-domain correlation</text>
+<rect x="416" y="460" width="404" height="48" rx="8" fill="#fff" stroke="#8250f0" stroke-width="1.6"/>
+<text x="618" y="492" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="600" fill="#0b2a5b" text-anchor="middle">Drift against desired state</text>
+<rect x="836" y="460" width="404" height="48" rx="8" fill="#fff" stroke="#8250f0" stroke-width="1.6"/>
+<text x="1038" y="492" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="600" fill="#0b2a5b" text-anchor="middle">Remediation tracking</text>
+</g>
+<g id="identity-and-sync" data-name="identity-and-sync">
+<rect x="35" y="618" width="353" height="395" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="617.5" width="351" height="393.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="616" width="351" height="392" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M36 682V626a10 10 0 0 1 10-10H377a10 10 0 0 1 10 10V682Z" fill="url(#hB)"/>
+<text x="211.5" y="657.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff" text-anchor="middle">Identity and sync</text>
+<g id="icon-entra-id-1" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(173.5 700) scale(4.22222)">
+<path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
+  <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
+  <polygon points="4.636 10.199 4.688 10.231 9 12.927 9.001 12.927 9.001 12.927 9.001 5.276 9 5.275 4.636 10.199" fill="#cbf8ff"/>
+  <path d="m17.324,12.078c.751-.469.902-1.457.323-2.111l-4.921-5.551c-.397-.185-.842-.291-1.313-.291-.925,0-1.752.399-2.302,1.026l-.109.123h0s4.364,4.924,4.364,4.924h0s0,0,0,0l-4.365,2.728v4.073c.287,0,.573-.078.823-.234l7.5-4.688Z" fill="#074793"/>
+  <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
+  <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
+</g>
+<text x="211.5" y="804.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="600" fill="#0b3fb8" text-anchor="middle">Consume</text>
+<circle cx="63.12" cy="832.98" r="3.49" fill="#1158dc"/>
+<text x="77.47" y="839.74" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Entra Connect and Cloud Sync</text>
+<circle cx="63.12" cy="869.06" r="3.49" fill="#1158dc"/>
+<text x="77.47" y="875.82" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Entra ID Governance</text>
+<circle cx="63.12" cy="905.14" r="3.49" fill="#1158dc"/>
+<text x="77.47" y="911.9" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Entra ID Protection</text>
+<circle cx="63.12" cy="941.22" r="3.49" fill="#1158dc"/>
+<text x="77.47" y="947.98" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Microsoft Graph</text>
+</g>
+<g id="security-posture" data-name="security-posture">
+<rect x="406" y="618" width="353" height="395" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="407" y="617.5" width="351" height="393.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="407" y="616" width="351" height="392" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M407 682V626a10 10 0 0 1 10-10H748a10 10 0 0 1 10 10V682Z" fill="url(#hB)"/>
+<text x="582.5" y="657.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff" text-anchor="middle">Security posture</text>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(544.5 700) scale(1.58)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-blue)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="582.5" y="804.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="600" fill="#0b3fb8" text-anchor="middle">Consume</text>
+<circle cx="434.12" cy="832.98" r="3.49" fill="#1158dc"/>
+<text x="448.48" y="839.74" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Defender for Identity</text>
+<circle cx="434.12" cy="869.06" r="3.49" fill="#1158dc"/>
+<text x="448.48" y="875.82" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Secure Score</text>
+<circle cx="434.12" cy="905.14" r="3.49" fill="#1158dc"/>
+<text x="448.48" y="911.9" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Zero Trust Assessment</text>
+<circle cx="434.12" cy="941.22" r="3.49" fill="#1158dc"/>
+<text x="448.48" y="947.98" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">CISA ScubaGear</text>
+</g>
+<g id="endpoints-servers-logs" data-name="endpoints-servers-logs">
+<rect x="777" y="618" width="353" height="395" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="778" y="617.5" width="351" height="393.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="778" y="616" width="351" height="392" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M778 682V626a10 10 0 0 1 10-10H1119a10 10 0 0 1 10 10V682Z" fill="url(#hB)"/>
+<text x="953.5" y="657.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff" text-anchor="middle">Endpoints, servers, logs</text>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(915.5 700) scale(1.58)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-blue)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#0d55d8"/></g>
+<text x="953.5" y="804.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="600" fill="#0b3fb8" text-anchor="middle">Consume</text>
+<circle cx="805.12" cy="832.98" r="3.49" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53"><tspan x="819.48" y="839.74" font-weight="400" fill="#1f2a44">Intune and Group Policy</tspan><tspan x="819.48" y="866.39" font-weight="400" fill="#1f2a44">analytics</tspan></text>
+<circle cx="805.12" cy="895.71" r="3.49" fill="#1158dc"/>
+<text x="819.48" y="902.47" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Azure Arc</text>
+<circle cx="805.12" cy="931.79" r="3.49" fill="#1158dc"/>
+<text x="819.48" y="938.55" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Purview Audit, Sentinel</text>
+</g>
+<g id="program-discovery" data-name="program-discovery">
+<rect x="1148" y="618" width="353" height="395" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1149" y="617.5" width="351" height="393.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1149" y="616" width="351" height="392" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M1149 682V626a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V682Z" fill="url(#hO)"/>
+<text x="1324.5" y="657.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff" text-anchor="middle">Program discovery</text>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(1286.5 700) scale(1.58)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#cf5200" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#cf5200" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1324.5" y="804.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="600" fill="#a04a00" text-anchor="middle">Build</text>
+<circle cx="1176.12" cy="832.98" r="3.49" fill="#d96a10"/>
+<text x="1190.47" y="839.74" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">OU tree and delegation</text>
+<circle cx="1176.12" cy="869.06" r="3.49" fill="#d96a10"/>
+<text x="1190.47" y="875.82" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Full GPO inventory, DNS</text>
+<circle cx="1176.12" cy="905.14" r="3.49" fill="#d96a10"/>
+<text x="1190.47" y="911.9" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">PKI health, trusts</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M768 326L768 278.9" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M755 281.5L768 262L781 281.5Z" fill="#0a7a4b"/>
+<path d="M211 612L211 576L360 576L360 545.6" stroke="#1158dc" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M348 548.0L360 530L372 548.0Z" fill="#1158dc"/>
+<path d="M582 612L582 545.6" stroke="#1158dc" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M570 548.0L582 530L594 548.0Z" fill="#1158dc"/>
+<path d="M953 612L953 545.6" stroke="#1158dc" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M941 548.0L953 530L965 548.0Z" fill="#1158dc"/>
+<path d="M1324 612L1324 576L1180 576L1180 545.6" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1168 548.0L1180 530L1192 548.0Z" fill="#d96a10"/>
+<rect x="670.02" y="558.58" width="195.97" height="30.45" rx="5" fill="#fff"/>
+<text x="768" y="580" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="700" fill="#33475f" text-anchor="middle">exported reports</text>
+</g>
+</svg>

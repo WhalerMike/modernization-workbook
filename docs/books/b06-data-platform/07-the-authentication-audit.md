@@ -24,7 +24,7 @@ What the authentication-audit script enumerates across the surviving estate, how
 
 Chapters 03 through 06 measured the estate to decide what survives. This chapter and the next measure the **authentication posture** of what remains. The authentication-audit script is the instrument, the Arc-eligibility classification is its most consequential output, and the per-instance compliance record, not a spreadsheet, is its deliverable. In the program's dependency chain this is step 3: audit the survivors. The hands-on procedure is in [Runbook R03](r03-the-authentication-audit.md).
 
-![What the authentication audit reads on each instance, and where its output goes.](../../images/sql-server/diagrams/svg/book-03-audit-inputs-and-record.svg){fig-alt="On every retained instance the audit reads the version, edition and host OS, the authentication mode, every login by type, the engine service account and SPN, and linked servers; it produces a per-instance compliance record and an Arc-eligibility category, both sent to compliance monitoring."}
+![What the authentication audit reads on each instance, and where its output goes.](../../images/diagrams/b06-data-platform/art/book-03-audit-inputs-and-record.png){fig-alt="On every retained instance the audit reads the version, edition and build, the running authentication mode, every login by type including the state of sa, the engine service account and its SPN, and linked servers. These produce one compliance record per instance, per run, which goes to compliance monitoring; monitoring compares each run with the last and drift opens remediation. The record is also joined with host facts from the inventory and Arc, which are the host OS, domain-join state and Arc agent status, to assign an Arc-eligibility category: 1 ready, 2 enable Arc, 3 upgrade or except."}
 
 The audit runs only on the instances [Chapter 06](06-retain-consolidate-retire.md) classified as **retain** or **consolidation target**. The rationalization decision has already removed the zombies and retirees from scope before a single line of enumeration runs.
 
@@ -47,7 +47,7 @@ The D1.8 audit reads the running mode, with `SERVERPROPERTY('IsIntegratedSecurit
 
 ## Login type classification
 
-![The login types the audit classifies, by sys.server_principals type, and what happens to each.](../../images/sql-server/diagrams/svg/book-03-ch01-login-types.svg){fig-alt="Table of sys.server_principals types: U Windows user, G Windows group, S SQL login, C certificate-mapped, K asymmetric-key-mapped, E Entra user or application, X Entra group, with the migration outcome for each."}
+![The login types the audit classifies, by sys.server_principals type, and what happens to each.](../../images/diagrams/b06-data-platform/art/book-03-ch01-login-types.png){fig-alt="Table of sys.server_principals types: U Windows user, G Windows group, S SQL login, C certificate-mapped, K asymmetric-key-mapped, E Entra user or application, X Entra group, with the migration outcome for each."}
 
 The script connects to each instance and enumerates its logins, and its login output classifies them as SQL, Windows and Windows-group logins. The full classification below comes from the `sys.server_principals` system view,[^c07-principals] queried directly alongside the audit. Each login is classified by type: Windows logins for individual AD user accounts (type `U`, whose SID matches the Windows SID); Windows logins for AD security groups (type `G`); SQL Authentication logins with credentials stored in `master` (type `S`); certificate-mapped logins (type `C`); and asymmetric key-mapped logins (type `K`). Entra logins already present appear as type `E` (a user or application) or `X` (a group).
 
@@ -69,7 +69,7 @@ Microsoft's own table of outcomes makes the two failure modes distinct. If the S
 
 ## The Arc-eligibility output
 
-![How the audit assigns each instance an Arc-eligibility category.](../../images/sql-server/diagrams/svg/book-03-ch01-arc-eligibility-classification.svg){fig-alt="Decision flow: a failover cluster instance is not supported for Entra authentication; an instance older than SQL Server 2022 must be upgraded or excepted; an instance without the Arc agent, the SQL extension and Entra authentication configured is Arc-eligible but not enabled; otherwise it is Entra-auth ready."}
+![How the audit assigns each instance an Arc-eligibility category.](../../images/diagrams/b06-data-platform/art/book-03-ch01-arc-eligibility-classification.png){fig-alt="Decision flow: a failover cluster instance is not supported for Entra authentication; an instance older than SQL Server 2022 must be upgraded or excepted; an instance without the Arc agent, the SQL extension and Entra authentication configured is Arc-eligible but not enabled; otherwise it is Entra-auth ready."}
 
 The most consequential output of the audit process is the Arc-eligibility classification assigned to every instance. The D1.8 script doesn't emit it; [Runbook R03](r03-the-authentication-audit.md) shows how to derive it by joining the audit output to the host and Arc data. The program delivers Entra authentication through Azure Arc ([Chapter 09](09-what-arc-provides-to-sql-server.md) explains why, and the manual alternative Microsoft also documents), so the categories are framed around Arc. Every instance falls into one of three.
 

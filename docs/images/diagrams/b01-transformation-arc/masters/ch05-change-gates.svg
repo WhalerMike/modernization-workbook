@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1024" height="1536" viewBox="0 0 1024 1536" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Governed Policy Change Lifecycle</title>
+<desc id="figure-desc">Four stages from top to bottom with a check between each: plan and validate, simulated tenant (test), pilot, and production. A yes at each check leads to the next stage; a no at any of the three checks follows a red line back to the plan. Side panels list governance and controls, the flow and decision logic, and key outcomes. If production fails: a busy service is retried, any other failure halts by default, and a change rolls back only where that type of change is set to.</desc>
+<metadata id="figure-record">
+  <fmw:id>b01-transformation-arc/ch05-change-gates</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>3</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b01-transformation-arc/05-policy-transformation.md</fmw:used-in>
+  <fmw:source>docs/books/b01-transformation-arc/05-policy-transformation.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b01-transformation-arc/art/ch05-change-gates.png</fmw:source>
+</metadata>
+<defs><linearGradient id="hN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f3f8c"/><stop offset="1" stop-color="#082a63"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="cl-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f08a35"/><stop offset="1" stop-color="#ea6f0c"/></linearGradient></defs>
+<rect id="background" width="1024" height="1536" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="512" y="42" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="39.9" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Governed Policy Change Lifecycle</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" text-anchor="middle"><tspan x="512" y="75" font-weight="400" fill="#1f3f9a">A controlled, evidence-based process that plans, tests, pilots, and deploys changes,</tspan><tspan x="512" y="104.11" font-weight="400" fill="#1f3f9a">with defined decision gates, feedback, and rollback to a known state.</tspan></text>
+</g>
+<g id="stage-1-plan-and-validate" data-name="stage-1-plan-and-validate">
+<rect x="102" y="138" width="589" height="236" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="103" y="137.5" width="587" height="234.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="103" y="136" width="587" height="233" rx="10" fill="#fff3e8" stroke="#e8892b" stroke-width="1.8"/>
+<rect x="116" y="142" width="130" height="36" rx="7" fill="#b85400"/>
+<text x="181" y="167" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">STAGE 1</text>
+<text x="267" y="172" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#a84300" letter-spacing="-.1">Plan and validate</text>
+<text x="267" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.38" font-weight="400" fill="#1f2a44">Define the change, assess impact, and obtain approvals.</text>
+<g id="icon-doc-1" data-fmw-original="fmw:color:doc" transform="translate(155.37 235.87) scale(1.53)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-orange)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-orange)"/><path d="M15.5 21H32.5M15.5 28.5H32.5M15.5 36H26" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="192" y="335.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#0b2a5b" text-anchor="middle">Plan</text>
+<g id="connector-1">
+<path d="M277 216L277 355" stroke="#e8892b" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<rect x="306" y="208" width="20" height="20" rx="4" fill="#b85400"/>
+<path d="M311 218.4L314.8 222L321 214.6" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="342" y="224" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43" font-weight="400" fill="#1f2a44">Valid schema and configuration</text>
+<rect x="306" y="239.8" width="20" height="20" rx="4" fill="#b85400"/>
+<path d="M311 250.2L314.8 253.8L321 246.4" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="342" y="255.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43" font-weight="400" fill="#1f2a44">In scope and within boundaries</text>
+<rect x="306" y="271.6" width="20" height="20" rx="4" fill="#b85400"/>
+<path d="M311 282L314.8 285.6L321 278.2" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="342" y="287.6" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43" font-weight="400" fill="#1f2a44">One owning layer (no conflicts)</text>
+<rect x="306" y="303.4" width="20" height="20" rx="4" fill="#b85400"/>
+<path d="M311 313.8L314.8 317.4L321 310" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="342" y="319.4" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43" font-weight="400" fill="#1f2a44">Rollback plan and known-good state</text>
+<rect x="306" y="335.2" width="20" height="20" rx="4" fill="#b85400"/>
+<path d="M311 345.6L314.8 349.2L321 341.8" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="342" y="351.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43" font-weight="400" fill="#1f2a44">Required approvals identified</text>
+</g>
+<g id="stage-2-simulated-tenant-test" data-name="stage-2-simulated-tenant-test">
+<rect x="102" y="514" width="589" height="218" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="103" y="513.5" width="587" height="216.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="103" y="512" width="587" height="215" rx="10" fill="#e4f1fe" stroke="#4d93e0" stroke-width="1.8"/>
+<rect x="116" y="518" width="130" height="36" rx="7" fill="#1158dc"/>
+<text x="181" y="543" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">STAGE 2</text>
+<text x="267" y="548" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#1158dc" letter-spacing="-.1">Simulated tenant (test)</text>
+<text x="267" y="574" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.38" font-weight="400" fill="#1f2a44">Validate the change in a simulated tenant.</text>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(155.37 602.87) scale(1.53)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#0d55d8" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#0d55d8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="192" y="702.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#0b2a5b" text-anchor="middle">Test</text>
+<g id="connector-2">
+<path d="M277 592L277 713" stroke="#4d93e0" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<rect x="306" y="584" width="20" height="20" rx="4" fill="#1158dc"/>
+<path d="M311 594.4L314.8 598L321 590.6" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="342" y="600" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43" font-weight="400" fill="#1f2a44">Tests run in a simulated tenant</text>
+<rect x="306" y="612.2" width="20" height="20" rx="4" fill="#1158dc"/>
+<path d="M311 622.6L314.8 626.2L321 618.8" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="342" y="628.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43" font-weight="400" fill="#1f2a44">Expected effect verified</text>
+<rect x="306" y="640.4" width="20" height="20" rx="4" fill="#1158dc"/>
+<path d="M311 650.8L314.8 654.4L321 647" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="342" y="656.4" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43" font-weight="400" fill="#1f2a44">No unintended side effects</text>
+<rect x="306" y="668.6" width="20" height="20" rx="4" fill="#1158dc"/>
+<path d="M311 679L314.8 682.6L321 675.2" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="342" y="684.6" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43" font-weight="400" fill="#1f2a44">Emergency access accounts skipped</text>
+<rect x="306" y="696.8" width="20" height="20" rx="4" fill="#1158dc"/>
+<path d="M311 707.2L314.8 710.8L321 703.4" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="342" y="712.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43" font-weight="400" fill="#1f2a44">Test evidence captured</text>
+</g>
+<g id="stage-3-pilot" data-name="stage-3-pilot">
+<rect x="102" y="867" width="589" height="203" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="103" y="866.5" width="587" height="201.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="103" y="865" width="587" height="200" rx="10" fill="#efe8fd" stroke="#8250f0" stroke-width="1.8"/>
+<rect x="116" y="871" width="130" height="36" rx="7" fill="#5a1fcf"/>
+<text x="181" y="896" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">STAGE 3</text>
+<text x="267" y="901" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#5a1fcf" letter-spacing="-.1">Pilot</text>
+<text x="267" y="927" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.38" font-weight="400" fill="#1f2a44">Deploy to a limited group with monitoring.</text>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(155.37 948.37) scale(1.53)"><circle cx="10.5" cy="16" r="5.6" fill="#7436ee"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#7436ee"/><circle cx="37.5" cy="16" r="5.6" fill="#7436ee"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#7436ee"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-purple)" stroke="#efe8fd" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-purple)" stroke="#efe8fd" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="192" y="1048" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#0b2a5b" text-anchor="middle">Pilot</text>
+<g id="connector-3">
+<path d="M277 945L277 1051" stroke="#8250f0" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<rect x="306" y="937" width="20" height="20" rx="4" fill="#5a1fcf"/>
+<path d="M311 947.4L314.8 951L321 943.6" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="342" y="953" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43" font-weight="400" fill="#1f2a44">Pilot group defined and approved</text>
+<rect x="306" y="962.2" width="20" height="20" rx="4" fill="#5a1fcf"/>
+<path d="M311 972.6L314.8 976.2L321 968.8" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="342" y="978.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43" font-weight="400" fill="#1f2a44">Deployed with monitoring (drift engine)</text>
+<rect x="306" y="987.4" width="20" height="20" rx="4" fill="#5a1fcf"/>
+<path d="M311 997.8L314.8 1001.4L321 994" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="342" y="1003.4" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43" font-weight="400" fill="#1f2a44">Conditional Access: report-only first</text>
+<rect x="306" y="1012.6" width="20" height="20" rx="4" fill="#5a1fcf"/>
+<path d="M311 1023L314.8 1026.6L321 1019.2" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="342" y="1028.6" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43" font-weight="400" fill="#1f2a44">Then enforced for the pilot group</text>
+<rect x="306" y="1037.8" width="20" height="20" rx="4" fill="#5a1fcf"/>
+<path d="M311 1048.2L314.8 1051.8L321 1044.4" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="342" y="1053.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43" font-weight="400" fill="#1f2a44">Pilot evidence reviewed</text>
+</g>
+<g id="stage-4-production" data-name="stage-4-production">
+<rect x="102" y="1189" width="589" height="209" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="103" y="1188.5" width="587" height="207.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="103" y="1187" width="587" height="206" rx="10" fill="#e6f7ee" stroke="#22a86d" stroke-width="1.8"/>
+<rect x="116" y="1193" width="130" height="36" rx="7" fill="#0a7a4b"/>
+<text x="181" y="1218" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#fff" text-anchor="middle">STAGE 4</text>
+<text x="267" y="1223" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#076540" letter-spacing="-.1">Production</text>
+<text x="267" y="1249" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.38" font-weight="400" fill="#1f2a44">Deploy to the broader environment and verify outcomes.</text>
+<g id="icon-fluent-rocket-48-filled-1" data-fmw-icon="fluent/rocket_48_filled.svg" data-fmw-icon-sha256="0d2b53b75c16ca861dcbeedb3bacd8d2deb1846f1a8216d7abc76b5b14a13d31" transform="translate(152.60 1270.60) scale(1.64169)" fill="url(#ci-green)"><path d="M14.37 38.87a1.25 1.25 0 0 1 1.76 1.76l-2.5 2.5a1.25 1.25 0 1 1-1.76-1.76zm-3.5-3.5a1.25 1.25 0 0 1 1.76 1.76l-4.5 4.5a1.25 1.25 0 1 1-1.76-1.76zM36.75 5C40.2 5 43 7.8 43 11.25v1.54c0 4.3-1.71 8.44-4.76 11.49l-1.35 1.34a7.25 7.25 0 0 1-1 9l-3 3.01c-.5.5-1.29.5-1.77 0l-3.14-3.13c-1.27.98-3.11.89-4.28-.28l-.42-.43-2.21 3.61a1.25 1.25 0 0 1-1.95.23l-8.75-8.75a1.25 1.25 0 0 1 .23-1.95l3.6-2.2-.42-.43a3.25 3.25 0 0 1-.28-4.28l-3.13-3.14a1.25 1.25 0 0 1 0-1.76l3-3.01a7.25 7.25 0 0 1 9-1l1.35-1.35A16.3 16.3 0 0 1 35.22 5zM7.37 31.87a1.25 1.25 0 1 1 1.76 1.76l-2.5 2.5a1.25 1.25 0 1 1-1.76-1.76zM35.2 7.5c-3.64 0-7.14 1.45-9.72 4.03l-9.94 9.94c-.3.3-.3.77 0 1.06l9.92 9.92c.3.3.77.3 1.06 0l9.94-9.94a13.8 13.8 0 0 0 4.03-9.72v-1.54a3.75 3.75 0 0 0-3.75-3.75zm-5.71 6a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
+<text x="192" y="1373" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#0b2a5b" text-anchor="middle">Deploy</text>
+<g id="connector-4">
+<path d="M277 1267L277 1379" stroke="#22a86d" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<rect x="306" y="1259" width="20" height="20" rx="4" fill="#0a7a4b"/>
+<path d="M311 1269.4L314.8 1273L321 1265.6" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="342" y="1275" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43" font-weight="400" fill="#1f2a44">Approved for production</text>
+<rect x="306" y="1285.4" width="20" height="20" rx="4" fill="#0a7a4b"/>
+<path d="M311 1295.8L314.8 1299.4L321 1292" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="342" y="1301.4" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43" font-weight="400" fill="#1f2a44">Deployed in a controlled rollout</text>
+<rect x="306" y="1311.8" width="20" height="20" rx="4" fill="#0a7a4b"/>
+<path d="M311 1322.2L314.8 1325.8L321 1318.4" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="342" y="1327.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43" font-weight="400" fill="#1f2a44">Monitoring and alerting enabled</text>
+<rect x="306" y="1338.2" width="20" height="20" rx="4" fill="#0a7a4b"/>
+<path d="M311 1348.6L314.8 1352.2L321 1344.8" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="342" y="1354.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43" font-weight="400" fill="#1f2a44">Post-deployment validation complete</text>
+<rect x="306" y="1364.6" width="20" height="20" rx="4" fill="#0a7a4b"/>
+<path d="M311 1375L314.8 1378.6L321 1371.2" stroke="#fff" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="342" y="1380.6" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43" font-weight="400" fill="#1f2a44">Evidence archived</text>
+</g>
+<g id="check-1" data-name="check-1">
+<g id="connector-5">
+<path d="M380 402L374.39 390.44L380 393.21L385.61 390.44Z" fill="#0b2a5b"/>
+<path d="M380 370L380 393.91" stroke="#0b2a5b" stroke-width="3.4" fill="none" stroke-linecap="round"/></g>
+<rect x="232" y="402" width="402" height="58" rx="6" fill="#eaf4fe" stroke="#4d7fbf" stroke-width="1.6"/>
+<path d="M190 431L232 391L274 431L232 471Z" fill="#0f3f8c"/>
+<text x="232" y="441" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="306" y="426" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#0b2a5b">Check 1 – Plan approval</text>
+<text x="309" y="449" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.8" font-weight="400" fill="#1f2a44">Proceed to testing?</text>
+<g id="connector-6">
+<path d="M380 511L373.73 498.08L380 501.18L386.27 498.08Z" fill="#0a7a4b"/>
+<path d="M380 461L380 501.96" stroke="#0a7a4b" stroke-width="3.8" fill="none" stroke-linecap="round"/></g>
+<circle cx="406" cy="485.5" r="12" fill="#0a7a4b"/><path d="M400.48 485.98L404.32 490.06L411.52 481.66" stroke="#fff" stroke-width="2.76" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="427" y="492.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="700" fill="#076540">Yes</text>
+</g>
+<g id="return-to-plan" data-name="return-to-plan">
+<g id="connector-7">
+<path d="M45 431L57.24 425.06L54.3 431L57.24 436.94Z" fill="#c81e1e"/>
+<path d="M188 431L53.57 431" stroke="#c81e1e" stroke-width="3.6" fill="none" stroke-linecap="round"/></g>
+<text x="123" y="420" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="700" fill="#c81e1e" text-anchor="middle">No</text>
+<g id="connector-10">
+<path d="M45 791L57.24 785.06L54.3 791L57.24 796.94Z" fill="#c81e1e"/>
+<path d="M188 791L53.57 791" stroke="#c81e1e" stroke-width="3.6" fill="none" stroke-linecap="round"/></g>
+<text x="123" y="780" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="700" fill="#c81e1e" text-anchor="middle">No</text>
+<g id="connector-13">
+<path d="M45 1119L57.24 1113.06L54.3 1119L57.24 1124.94Z" fill="#c81e1e"/>
+<path d="M188 1119L53.57 1119" stroke="#c81e1e" stroke-width="3.6" fill="none" stroke-linecap="round"/></g>
+<text x="123" y="1108" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="700" fill="#c81e1e" text-anchor="middle">No</text>
+<path d="M43 1119V628M43 522V268Q43 256 55 256H88" stroke="#c81e1e" stroke-width="3.6" fill="none"/>
+<g id="connector-14">
+<path d="M102 256L89.76 261.94L92.7 256L89.76 250.06Z" fill="#c81e1e"/>
+<path d="M70 256L93.43 256" stroke="#c81e1e" stroke-width="3.6" fill="none" stroke-linecap="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" text-anchor="middle"><tspan x="50" y="548" font-weight="700" fill="#c81e1e">Return</tspan><tspan x="50" y="571.04" font-weight="700" fill="#c81e1e">to plan</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.12" text-anchor="middle"><tspan x="50" y="595" font-weight="600" fill="#c81e1e">(revise and</tspan><tspan x="50" y="614.3" font-weight="600" fill="#c81e1e">resubmit)</tspan></text>
+</g>
+<g id="check-2" data-name="check-2">
+<g id="connector-8">
+<path d="M380 762L374.39 750.44L380 753.21L385.61 750.44Z" fill="#0b2a5b"/>
+<path d="M380 728L380 753.91" stroke="#0b2a5b" stroke-width="3.4" fill="none" stroke-linecap="round"/></g>
+<rect x="232" y="762" width="402" height="58" rx="6" fill="#eaf4fe" stroke="#4d7fbf" stroke-width="1.6"/>
+<path d="M190 791L232 751L274 791L232 831Z" fill="#0f3f8c"/>
+<text x="232" y="801" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="306" y="786" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#0b2a5b">Check 2 – Test results</text>
+<text x="309" y="809" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.8" font-weight="400" fill="#1f2a44">Meets acceptance criteria?</text>
+<g id="connector-9">
+<path d="M380 864L373.73 851.08L380 854.18L386.27 851.08Z" fill="#0a7a4b"/>
+<path d="M380 821L380 854.96" stroke="#0a7a4b" stroke-width="3.8" fill="none" stroke-linecap="round"/></g>
+<circle cx="406" cy="842" r="12" fill="#0a7a4b"/><path d="M400.48 842.48L404.32 846.56L411.52 838.16" stroke="#fff" stroke-width="2.76" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="427" y="849" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="700" fill="#076540">Yes</text>
+</g>
+<g id="check-3" data-name="check-3">
+<g id="connector-11">
+<path d="M380 1090L374.39 1078.44L380 1081.21L385.61 1078.44Z" fill="#0b2a5b"/>
+<path d="M380 1066L380 1081.91" stroke="#0b2a5b" stroke-width="3.4" fill="none" stroke-linecap="round"/></g>
+<rect x="232" y="1090" width="402" height="58" rx="6" fill="#eaf4fe" stroke="#4d7fbf" stroke-width="1.6"/>
+<path d="M190 1119L232 1079L274 1119L232 1159Z" fill="#0f3f8c"/>
+<text x="232" y="1129" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="306" y="1114" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#0b2a5b">Check 3 – Pilot evaluation</text>
+<text x="309" y="1137" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.8" font-weight="400" fill="#1f2a44">Proceed to production?</text>
+<g id="connector-12">
+<path d="M380 1186L373.73 1173.08L380 1176.18L386.27 1173.08Z" fill="#0a7a4b"/>
+<path d="M380 1149L380 1176.96" stroke="#0a7a4b" stroke-width="3.8" fill="none" stroke-linecap="round"/></g>
+<circle cx="406" cy="1167" r="12" fill="#0a7a4b"/><path d="M400.48 1167.48L404.32 1171.56L411.52 1163.16" stroke="#fff" stroke-width="2.76" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="427" y="1174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="700" fill="#076540">Yes</text>
+</g>
+<g id="governance-and-controls" data-name="governance-and-controls">
+<rect x="708" y="139" width="310" height="468" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="709" y="138.5" width="308" height="466.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="709" y="137" width="308" height="465" rx="9" fill="#fff" stroke="#4d7fbf" stroke-width="1.6"/>
+<path d="M709 181V147a10 10 0 0 1 10-10H1007a10 10 0 0 1 10 10V181Z" fill="url(#hN)"/>
+<text x="728" y="167" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="700" fill="#fff">Governance and controls</text>
+<g id="icon-fluent-signature-32-filled-1" data-fmw-icon="fluent/signature_32_filled.svg" data-fmw-icon-sha256="90315fe1985179d59b299339e3adbf09ef143ba56dbe47f0598f5e70ea27602a" transform="translate(722.51 196.51) scale(1.53076)" fill="url(#ci-blue)"><path d="M24.54 3.46a5 5 0 0 0-7.07 0L4.39 16.54a3 3 0 0 0-.8 1.45l-1.56 6.79a1 1 0 0 0 1.2 1.2L10 24.41a3 3 0 0 0 1.45-.8l10.87-10.88.2.2a1.5 1.5 0 0 1 0 2.12l-3.24 3.23a1 1 0 0 0 1.42 1.42l3.23-3.23a3.5 3.5 0 0 0 0-4.95l-.2-.2.8-.8a5 5 0 0 0 0-7.07M8.56 29.9a8.8 8.8 0 0 1-4.71-2.53l2.42-.55c.7.5 1.61.93 2.62 1.1 1.54.27 3.43-.07 5.4-2.03a33 33 0 0 1 2.85-2.57c.78-.6 1.5-1.05 2.19-1.23.76-.2 1.5-.08 2.09.44.5.45.8 1.12 1.03 1.78l.03.1c.41 1.22.62 1.84.83 2.22q.14.24.2.28t.3.14s.12.04.45-.13q.47-.26 1.18-.83l.27-.22c.38-.3.8-.65 1.23-.94a6 6 0 0 1 1.82-.9 1 1 0 0 1 .48 1.94q-.48.12-1.16.6-.53.38-1.08.83l-.31.25c-.47.37-1 .78-1.52 1.05a2.55 2.55 0 0 1-2.92-.25q-.44-.36-.69-.85c-.3-.55-.56-1.34-.92-2.38l-.09-.27c-.2-.59-.36-.83-.46-.92-.02-.02-.05-.06-.24 0-.3.07-.76.31-1.48.87q-1.04.81-2.67 2.41c-2.42 2.4-4.94 2.96-7.14 2.59"/></g>
+<text x="788" y="213" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.32" font-weight="700" fill="#0b2a5b">Decision authority</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.33"><tspan x="788" y="234" font-weight="400" fill="#1f2a44">Named owner, approvals, and</tspan><tspan x="788" y="252.98" font-weight="400" fill="#1f2a44">separation of duties</tspan></text>
+<g id="icon-ribbon-1" data-fmw-original="fmw:color:ribbon" transform="translate(724.23 280.23) scale(0.95)"><path d="M14 25L9 45L17.5 41L24 46L30.5 41L39 45L34 25Z" fill="#0d55d8"/><circle cx="24" cy="17.5" r="15" fill="url(#ci-blue)"/><path d="M24 8.5L26.8 14.2L33 15.1L28.5 19.5L29.6 25.7L24 22.8L18.4 25.7L19.5 19.5L15 15.1L21.2 14.2Z" fill="#fff"/></g>
+<text x="788" y="295" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.32" font-weight="700" fill="#0b2a5b">Evidence</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.33"><tspan x="788" y="316" font-weight="400" fill="#1f2a44">Test, pilot, and deployment</tspan><tspan x="788" y="334.98" font-weight="400" fill="#1f2a44">records</tspan></text>
+<g id="connector-15">
+<path d="M722 269L1004 269" stroke="#c9dff5" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<g id="icon-fluent-document-multiple-24-filled-1" data-fmw-icon="fluent/document_multiple_24_filled.svg" data-fmw-icon-sha256="cb4dafca156529ff446499760079c3774a93e2cdd1e4b8bc4f6b4971c960caf7" transform="translate(722.51 360.51) scale(2.04102)" fill="url(#ci-blue)"><path d="M4 4.25C4 3.01 5 2 6.25 2h4.25v4.75C10.5 7.99 11.51 9 12.75 9h4.75v8.25c0 1.24-1 2.25-2.25 2.25h-9c-1.24 0-2.25-1-2.25-2.25z"/><path d="M12 6.75V2.47l.22.19 4.62 4.62.2.22h-4.29a.75.75 0 0 1-.75-.75"/><path d="M8.75 22c-.98 0-1.81-.63-2.12-1.5h8.62c1.8 0 3.25-1.46 3.25-3.25V8.94l.84.84c.42.42.66 1 .66 1.59v5.88A4.75 4.75 0 0 1 15.25 22z"/></g>
+<text x="788" y="377" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.32" font-weight="700" fill="#0b2a5b">Change control</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.33"><tspan x="788" y="398" font-weight="400" fill="#1f2a44">Tracked, versioned, and</tspan><tspan x="788" y="416.98" font-weight="400" fill="#1f2a44">reviewable</tspan></text>
+<g id="connector-16">
+<path d="M722 351L1004 351" stroke="#c9dff5" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<g id="icon-bars-1" data-fmw-original="fmw:color:bars" transform="translate(724.23 444.23) scale(0.95)"><rect x="3" y="29" width="11.5" height="15" rx="2" fill="url(#ci-blue)"/><rect x="18.2" y="18" width="11.5" height="26" rx="2" fill="url(#ci-blue)"/><rect x="33.4" y="5" width="11.5" height="39" rx="2" fill="url(#ci-blue)"/></g>
+<text x="788" y="459" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.32" font-weight="700" fill="#0b2a5b">Monitoring</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.33"><tspan x="788" y="480" font-weight="400" fill="#1f2a44">Validate outcomes and detect</tspan><tspan x="788" y="498.98" font-weight="400" fill="#1f2a44">drift</tspan></text>
+<g id="connector-17">
+<path d="M722 433L1004 433" stroke="#c9dff5" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<g id="icon-fluent-arrow-undo-48-filled-1" data-fmw-icon="fluent/arrow_undo_48_filled.svg" data-fmw-icon-sha256="a668e1b5d9413b2af7a3f4dc8d26c1aeec8d9b6db7a86c9f04f648d144868767" transform="translate(722.51 524.51) scale(1.02051)" fill="url(#ci-blue)"><path d="M7 5.5a1.5 1.5 0 1 1 3 0v11.48l7.9-8.06c5.57-6.3 14.95-6.16 19.93-.67 5 5.52 3.38 13.31.03 17.23h-.01l-2.26 2.55-2.54 2.54-4.24 4.16-8.25 8.33-.5.5a1.5 1.5 0 1 1-2.12-2.12l.5-.5 8.25-8.34 4.25-4.17 2.47-2.46 2.18-2.46c2.63-3.09 3.74-9.14.02-13.24-3.74-4.12-11.05-4.37-15.49.67l-.02.03L12.22 19H23.5a1.5 1.5 0 1 1 0 3h-15A1.5 1.5 0 0 1 7 20.5z"/></g>
+<text x="788" y="541" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.32" font-weight="700" fill="#0b2a5b">Rollback</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.33"><tspan x="788" y="562" font-weight="400" fill="#1f2a44">Only where that type of</tspan><tspan x="788" y="580.98" font-weight="400" fill="#1f2a44">change is set to roll back</tspan></text>
+<g id="connector-18">
+<path d="M722 515L1004 515" stroke="#c9dff5" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="flow-and-decision-logic" data-name="flow-and-decision-logic">
+<rect x="708" y="630" width="310" height="348" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="709" y="629.5" width="308" height="346.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="709" y="628" width="308" height="345" rx="9" fill="#fff" stroke="#4d7fbf" stroke-width="1.6"/>
+<path d="M709 672V638a10 10 0 0 1 10-10H1007a10 10 0 0 1 10 10V672Z" fill="url(#hN)"/>
+<text x="728" y="658" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="700" fill="#fff">Flow and decision logic</text>
+<g id="connector-19">
+<path d="M750 726L744.06 713.76L750 716.7L755.94 713.76Z" fill="#0b2a5b"/>
+<path d="M750 685L750 717.43" stroke="#0b2a5b" stroke-width="3.6" fill="none" stroke-linecap="round"/></g>
+<text x="797" y="700" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43" font-weight="700" fill="#0b2a5b">Normal flow</text>
+<text x="797" y="720" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.49" font-weight="400" fill="#1f2a44">(advance when check passes)</text>
+<g id="connector-20">
+<path d="M780 763L767.76 768.94L770.7 763L767.76 757.06Z" fill="#c81e1e"/>
+<path d="M722 763L771.43 763" stroke="#c81e1e" stroke-width="3.6" fill="none" stroke-linecap="round"/></g>
+<text x="797" y="758" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43" font-weight="700" fill="#0b2a5b">Return / revise</text>
+<text x="797" y="778" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.86" font-weight="400" fill="#1f2a44">(rework and resubmit to Stage 1)</text>
+<path d="M721 823L750 795L779 823L750 851Z" fill="#0f3f8c"/>
+<text x="750" y="829" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#fff" text-anchor="middle">n</text>
+<text x="799" y="819" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43" font-weight="700" fill="#0b2a5b">Decision check</text>
+<text x="799" y="841" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.49" font-weight="400" fill="#1f2a44">(evidence-based go / no-go)</text>
+<circle cx="748" cy="888" r="17" fill="#0a7a4b"/><path d="M740.18 888.68L745.62 894.46L755.82 882.56" stroke="#fff" stroke-width="3.91" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="792" y="893" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.17"><tspan font-weight="600" fill="#1f2a44">Yes</tspan><tspan dx="4" font-weight="400" fill="#1f2a44">– proceed to next stage</tspan></text>
+<circle cx="748" cy="943" r="17" fill="#c81e1e"/><path d="M741.54 936.54L754.46 949.46M754.46 936.54L741.54 949.46" stroke="#fff" stroke-width="3.91" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="792" y="948" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.17"><tspan font-weight="600" fill="#1f2a44">No</tspan><tspan dx="4" font-weight="400" fill="#1f2a44">– return to plan</tspan></text>
+<g id="connector-21">
+<path d="M722 734L1004 734" stroke="#c9dff5" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-22">
+<path d="M722 787L1004 787" stroke="#c9dff5" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-23">
+<path d="M722 861L1004 861" stroke="#c9dff5" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-24">
+<path d="M722 915L1004 915" stroke="#c9dff5" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="key-outcomes" data-name="key-outcomes">
+<rect x="708" y="999" width="310" height="238" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="709" y="998.5" width="308" height="236.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="709" y="997" width="308" height="235" rx="9" fill="#fff" stroke="#4d7fbf" stroke-width="1.6"/>
+<path d="M709 1041V1007a10 10 0 0 1 10-10H1007a10 10 0 0 1 10 10V1041Z" fill="url(#hN)"/>
+<text x="728" y="1027" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="700" fill="#fff">Key outcomes</text>
+<circle cx="735" cy="1064" r="11" fill="#0a7a4b"/><path d="M729.94 1064.44L733.46 1068.18L740.06 1060.48" stroke="#fff" stroke-width="2.53" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="757" y="1070" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.54" font-weight="400" fill="#1f2a44">Controlled and repeatable change</text>
+<circle cx="735" cy="1098.6" r="11" fill="#0a7a4b"/><path d="M729.94 1099.04L733.46 1102.78L740.06 1095.08" stroke="#fff" stroke-width="2.53" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="757" y="1104.6" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.54" font-weight="400" fill="#1f2a44">Verified before broad deployment</text>
+<circle cx="735" cy="1133.2" r="11" fill="#0a7a4b"/><path d="M729.94 1133.64L733.46 1137.38L740.06 1129.68" stroke="#fff" stroke-width="2.53" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="757" y="1139.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.54" font-weight="400" fill="#1f2a44">Clear decision points and evidence</text>
+<circle cx="735" cy="1167.8" r="11" fill="#0a7a4b"/><path d="M729.94 1168.24L733.46 1171.98L740.06 1164.28" stroke="#fff" stroke-width="2.53" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="757" y="1173.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.54" font-weight="400" fill="#1f2a44">Defined rollback and recovery</text>
+<circle cx="735" cy="1202.4" r="11" fill="#0a7a4b"/><path d="M729.94 1202.84L733.46 1206.58L740.06 1198.88" stroke="#fff" stroke-width="2.53" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="757" y="1208.4" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.54" font-weight="400" fill="#1f2a44">Continuous improvement</text>
+</g>
+<g id="if-production-fails" data-name="if-production-fails">
+<rect x="708" y="1252" width="310" height="148" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="709" y="1251.5" width="308" height="146.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="709" y="1250" width="308" height="145" rx="9" fill="#fff" stroke="#4d7fbf" stroke-width="1.6"/>
+<path d="M709 1290V1260a10 10 0 0 1 10-10H1007a10 10 0 0 1 10 10V1290Z" fill="url(#hN)"/>
+<text x="728" y="1277" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.53" font-weight="700" fill="#fff">If production fails</text>
+<circle cx="726" cy="1306.72" r="2.72" fill="#1f2a44"/>
+<text x="737.2" y="1312" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.8" font-weight="400" fill="#1f2a44">Busy service: wait and retry</text>
+<circle cx="726" cy="1334.56" r="2.72" fill="#1f2a44"/>
+<text x="737.2" y="1339.84" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.8" font-weight="400" fill="#1f2a44">Other failure: halt by default</text>
+<circle cx="726" cy="1362.4" r="2.72" fill="#1f2a44"/>
+<text x="737.2" y="1367.68" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.8" font-weight="400" fill="#1f2a44">Roll back only where it is set</text>
+<g id="connector-25">
+<path d="M708 1340L699.16 1344.29L701.28 1340L699.16 1335.71Z" fill="#c81e1e"/>
+<path d="M692 1340L701.81 1340" stroke="#c81e1e" stroke-width="2.6" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="takeaway" data-name="takeaway">
+<rect x="28" y="1427" width="969" height="88" rx="9" fill="#dceefd" stroke="#8dbdf0" stroke-width="1.6"/>
+<circle cx="135" cy="1470" r="30" fill="#0a7a4b"/><path d="M121.2 1471.2L130.8 1481.4L148.8 1460.4" stroke="#fff" stroke-width="6.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="192" y="1480" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b2a5b">Outcome</text>
+<g id="connector-26">
+<path d="M357 1442L357 1500" stroke="#7fa6d8" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<text x="390" y="1477" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="400" fill="#1f2a44">Change deployed, verified, and under ongoing monitoring.</text>
+</g>
+</svg>

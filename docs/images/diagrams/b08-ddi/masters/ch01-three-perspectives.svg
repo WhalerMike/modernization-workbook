@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="814" viewBox="0 0 1536 814" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">One policy for three kinds of DNS</title>
+<desc id="figure-desc">One control plane for DNS, DHCP and address policy, managed in one place and applied everywhere, covers three kinds of DNS. Inside: enterprise DNS, which is AD DNS or a DDI grid, for data centers, branches and private cloud. Cloud: cloud DNS services, which are AWS Route 53, Azure DNS and Private DNS, Google and Oracle Cloud DNS, and VMware NSX. Outside: public DNS, which is the zones the agency publishes and watching what attackers can see.</desc>
+<metadata id="figure-record">
+  <fmw:id>b08-ddi/ch01-three-perspectives</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b08-ddi/01-dns-is-the-control-plane.md</fmw:used-in>
+  <fmw:source>docs/books/b08-ddi/01-dns-is-the-control-plane.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b08-ddi/svg/ch01-three-perspectives.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="814" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">One Policy for Three Kinds of DNS</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The same rules and records, wherever a name is looked up.</text>
+</g>
+<g id="dns-dhcp-and-address-policy-336-134" data-name="dns-dhcp-and-address-policy-336-134">
+<rect x="335" y="136" width="866" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="336" y="135.5" width="864" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="336" y="134" width="864" height="140" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(356 156) scale(1.88)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-orange)" fill-rule="evenodd"/></g>
+<text x="464" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">One control plane</text>
+<text x="464" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#a04a00">DNS, DHCP and address policy</text>
+<text x="464" y="234" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Managed in one place, applied everywhere</text>
+</g>
+<g id="bus" data-name="bus">
+<path d="M768 278V314M270 314H1266" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M270 314V342" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M259 339.5L270 356L281 339.5Z" fill="#d96a10"/>
+<path d="M768 314V342" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M757 339.5L768 356L779 339.5Z" fill="#d96a10"/>
+<path d="M1266 314V342" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1255 339.5L1266 356L1277 339.5Z" fill="#d96a10"/>
+</g>
+<g id="inside" data-name="inside">
+<rect x="35" y="362" width="450" height="427" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="361.5" width="448" height="425.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="360" width="448" height="424" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M36 426V370a10 10 0 0 1 10-10H474a10 10 0 0 1 10 10V426Z" fill="url(#hSl)"/>
+<text x="260" y="403.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">Inside</text>
+<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(205 444) scale(2.29)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-slate)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
+<text x="260" y="585" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#33475f" text-anchor="middle">Enterprise DNS</text>
+<circle cx="63.75" cy="615.85" r="3.91" fill="#5b6f8c"/>
+<text x="79.85" y="623.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">AD DNS, or a DDI grid</text>
+<circle cx="63.75" cy="656.33" r="3.91" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="79.85" y="663.92" font-weight="400" fill="#1f2a44">Data centers, branches and private</tspan><tspan x="79.85" y="693.82" font-weight="400" fill="#1f2a44">cloud</tspan></text>
+</g>
+<g id="cloud" data-name="cloud">
+<rect x="543" y="362" width="450" height="427" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="544" y="361.5" width="448" height="425.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="544" y="360" width="448" height="424" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M544 426V370a10 10 0 0 1 10-10H982a10 10 0 0 1 10 10V426Z" fill="url(#hB)"/>
+<text x="768" y="403.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">Cloud</text>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(713 444) scale(2.29)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-blue)"/></g>
+<text x="768" y="585" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#0b3fb8" text-anchor="middle">Cloud DNS services</text>
+<circle cx="571.75" cy="615.85" r="3.91" fill="#1158dc"/>
+<text x="587.85" y="623.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">AWS Route 53</text>
+<circle cx="571.75" cy="656.33" r="3.91" fill="#1158dc"/>
+<text x="587.85" y="663.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Azure DNS and Private DNS</text>
+<circle cx="571.75" cy="696.81" r="3.91" fill="#1158dc"/>
+<text x="587.85" y="704.4" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Google and Oracle Cloud DNS</text>
+<circle cx="571.75" cy="737.29" r="3.91" fill="#1158dc"/>
+<text x="587.85" y="744.88" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">VMware NSX</text>
+</g>
+<g id="outside" data-name="outside">
+<rect x="1051" y="362" width="450" height="427" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1052" y="361.5" width="448" height="425.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1052" y="360" width="448" height="424" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M1052 426V370a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V426Z" fill="url(#hP)"/>
+<text x="1276" y="403.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">Outside</text>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(1221 444) scale(2.29)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#4a14c6" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#4a14c6" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#4a14c6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1276" y="585" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#5a1fcf" text-anchor="middle">Public DNS</text>
+<circle cx="1079.75" cy="615.85" r="3.91" fill="#6a35e0"/>
+<text x="1095.85" y="623.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">The zones the agency publishes</text>
+<circle cx="1079.75" cy="656.33" r="3.91" fill="#6a35e0"/>
+<text x="1095.85" y="663.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Watching what attackers can see</text>
+</g>
+</svg>

@@ -42,7 +42,7 @@ This book is part of Release 2.0, the workbook's baseline edition: it is complet
 
 Every SQL Server instance that was joined to the domain inherited Windows Authentication: Kerberos when the service principal name is right, NTLM silently when it isn't, and SQL logins wherever an application couldn't do either. That inheritance is why the database is where legacy authentication hides longest. Nothing in Entra ID sees a Kerberos or NTLM session, so Conditional Access, phishing-resistant authentication and the audit trail never reach it. This book moves the estate to cloud identity for SQL Server 2022 and later: an Entra identity for each instance through Azure Arc, Entra logins for people, groups and applications, NTLM eliminated, and a closure condition that proves it. It starts with the estate itself, because consolidating before migrating is cheaper than migrating what should have been retired.
 
-![The book's chapters in the order they depend on each other.](../../images/sql-server/diagrams/svg/series-00-reading-path.svg){fig-alt="The chapters in stages: why and what survives, migrating the engine, and extending outward then sustaining, with the certificate authority dependency alongside the whole sequence."}
+![The book's chapters in the order they depend on each other.](../../images/diagrams/b06-data-platform/art/series-00-reading-path.png){fig-alt="The chapters in stages: why and what survives, migrating the engine, and extending outward then sustaining, with the certificate authority dependency alongside the whole sequence."}
 
 ## Why, what, who, how
 
@@ -60,7 +60,7 @@ Appendices: [A — Requirements mapping](appendix-a-requirements-mapping.md) · 
 
 For SQL Server 2022 and later, no usable Windows-backed or SQL Authentication login remains, and Microsoft Entra authentication replaces them, as the evidenced Entra-exclusive operational posture rather than an engine mode: OAuth 2.0 tokens, an Entra identity for each instance (the Arc managed identity on SQL Server 2025, an app registration on SQL Server 2022), and multifactor authentication for every human principal. Versions that can't use Entra authentication reach the closed state only by upgrade or retirement.
 
-![How a connection authenticates before, during and after the transformation.](../../images/sql-server/diagrams/svg/series-01-before-during-after.svg){fig-alt="Before: a domain-joined client gets a Kerberos ticket or falls back to NTLM, invisible to Entra ID. During: legacy and migrated clients coexist, with two authorities and old logins disabled after validation. After: users, apps and managed identities authenticate with Entra tokens and no domain controller is in the path."}
+![How a connection authenticates before, during and after the transformation.](../../images/diagrams/b06-data-platform/art/series-01-before-during-after.png){fig-alt="Before: a domain-joined client gets a Kerberos ticket or falls back to NTLM, invisible to Entra ID. During: legacy and migrated clients coexist, with two authorities and old logins disabled after validation. After: users, apps and managed identities authenticate with Entra tokens and no domain controller is in the path."}
 
 ## Which tracks this book covers
 

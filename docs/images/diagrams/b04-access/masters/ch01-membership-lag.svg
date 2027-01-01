@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="638" viewBox="0 0 1536 638" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Group changes take time</title>
+<desc id="figure-desc">A normal move: HR records the move, an attribute changes, the dynamic group updates in hours and can take more than 24, and then access changes. An urgent removal, for a leaver or a compromised account, doesn&#x27;t wait for the group: disable the account and revoke the sessions.</desc>
+<metadata id="figure-record">
+  <fmw:id>b04-access/ch01-membership-lag</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b04-access/01-access-is-a-policy-decision.md</fmw:used-in>
+  <fmw:source>docs/books/b04-access/01-access-is-a-policy-decision.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="638" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Group Changes Take Time</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">So never wait for a group when someone must lose access now.</text>
+</g>
+<g id="band" data-name="band">
+<rect x="30" y="134" width="1476" height="230" rx="13" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="54" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">A normal move: access changes when the group catches up</text>
+</g>
+<g id="hr-records-the-move-54-196" data-name="hr-records-the-move-54-196">
+<rect x="53" y="198" width="326" height="147" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="197.5" width="324" height="145.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="196" width="324" height="144" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(74 218) scale(1.38)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-blue)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-blue)"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2"><tspan x="158" y="245.48" font-weight="700" fill="#0b3fb8">HR records the</tspan><tspan x="158" y="273.8" font-weight="700" fill="#0b3fb8">move</tspan></text>
+</g>
+<g id="attribute-changes-417-196" data-name="attribute-changes-417-196">
+<rect x="416" y="198" width="326" height="147" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="417" y="197.5" width="324" height="145.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="417" y="196" width="324" height="144" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(437 218) scale(1.38)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-blue)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2"><tspan x="521" y="245.48" font-weight="700" fill="#0b3fb8">Attribute</tspan><tspan x="521" y="273.8" font-weight="700" fill="#0b3fb8">changes</tspan></text>
+</g>
+<g id="dynamic-group-updates-780-196" data-name="dynamic-group-updates-780-196">
+<rect x="779" y="198" width="326" height="147" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="197.5" width="324" height="145.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="196" width="324" height="144" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(793.95 211.95) scale(1.62690)" fill="url(#ci-blue)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2"><tspan x="884" y="245.48" font-weight="700" fill="#0b3fb8">Dynamic group</tspan><tspan x="884" y="273.8" font-weight="700" fill="#0b3fb8">updates</tspan></text>
+<text x="802" y="313.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Hours; can exceed 24</text>
+</g>
+<g id="access-changes-1143-196" data-name="access-changes-1143-196">
+<rect x="1142" y="198" width="326" height="147" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1143" y="197.5" width="324" height="145.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1143" y="196" width="324" height="144" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(1156.95 211.95) scale(1.62690)" fill="url(#ci-blue)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="1247" y="259.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#0b3fb8">Access changes</text>
+</g>
+<g id="band2" data-name="band2">
+<rect x="30" y="394" width="1476" height="214" rx="13" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="54" y="434" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">An urgent removal: a leaver or a compromised account</text>
+</g>
+<g id="disable-the-account-54-456" data-name="disable-the-account-54-456">
+<rect x="53" y="458" width="692" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="457.5" width="690" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="456" width="690" height="128" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-person-warning-48-filled-1" data-fmw-icon="fluent/person_warning_48_filled.svg" data-fmw-icon-sha256="98d7bb7b2d83c50b47ad0e3e7f9a38f0803c5549a46588569864cce9153b62c9" transform="translate(66.86 470.86) scale(1.92270)" fill="url(#ci-red)"><path d="M24 4a10 10 0 1 0 0 20 10 10 0 0 0 0-20M12.25 28A4.25 4.25 0 0 0 8 32.25V33c0 3.76 1.94 6.57 4.92 8.38 2.47 1.5 5.64 2.33 9.1 2.56-.08-.8.06-1.66.46-2.46L29.22 28zm31.24 18h-17a2.5 2.5 0 0 1-2.23-3.62l8.5-17a2.5 2.5 0 0 1 4.47 0l8.5 17A2.5 2.5 0 0 1 43.49 46M36 31a1 1 0 1 0-2 0v6a1 1 0 1 0 2 0zm-1 11.25a1.25 1.25 0 1 0 0-2.5 1.25 1.25 0 0 0 0 2.5"/></g>
+<text x="170" y="527.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#b01616">Disable the account</text>
+</g>
+<g id="revoke-the-sessions-792-456" data-name="revoke-the-sessions-792-456">
+<rect x="791" y="458" width="692" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="792" y="457.5" width="690" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="792" y="456" width="690" height="128" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(804.86 470.86) scale(1.92270)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="908" y="527.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#b01616">Revoke the sessions</text>
+</g>
+<g id="p" data-name="p">
+<text x="768" y="532" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="42" font-weight="700" fill="#b01616" text-anchor="middle">+</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M380 268L398.4 268" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M396.0 256L414 268L396.0 280Z" fill="#1158dc"/>
+<path d="M743 268L761.4 268" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M759.0 256L777 268L759.0 280Z" fill="#1158dc"/>
+<path d="M1106 268L1124.4 268" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1122.0 256L1140 268L1122.0 280Z" fill="#1158dc"/>
+</g>
+</svg>

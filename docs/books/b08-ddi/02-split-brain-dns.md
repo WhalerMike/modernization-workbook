@@ -22,7 +22,7 @@ lifecycle_review: 2027-04-01
 What split-brain DNS is, and how it differs from legitimate split-horizon design. Three forms it takes in a hybrid multi-cloud agency: private-IP split-brain across clouds, public SaaS endpoint split-brain, and security policy split-brain. Why runbooks and audits can't fix a structural problem, and what fragmented DDI costs in outages and audit evidence.
 :::
 
-![The same query returns different answers depending on where it originates.](../../images/diagrams/b08-ddi/svg/ch02-split-brain.svg){#fig-ch02-split-brain fig-alt="A query for app.agency.example answers a private address from the on-premises resolver and a public address from a cloud resolver. Intentional split-horizon is designed and governed; unintentional split-brain is drift between systems with no shared state."}
+![The same query returns different answers depending on where it originates.](../../images/diagrams/b08-ddi/art/ch02-split-brain.png){#fig-ch02-split-brain fig-alt="Someone looks up app.agency.example. The on-premises resolver answers with a private address, so traffic stays inside. A cloud resolver answers with a public address, so traffic goes out. This is split-horizon when it is on purpose: designed, written down and governed. It is split-brain when it is by accident: two systems drifted apart."}
 
 ## What split-brain DNS is
 
@@ -34,7 +34,7 @@ When several independent DNS systems hold copies of the same names with no share
 
 ## Private-IP split-brain: the cross-cloud case
 
-![A missing or stale forwarding rule sends a cross-cloud client to the public address.](../../images/diagrams/b08-ddi/svg/ch02-private-ip-split-brain.svg){#fig-ch02-private-ip-split-brain fig-alt="An Azure VM inside the linked VNet resolves the privatelink record to 10.1.0.4. An EC2 instance in AWS reaches the private endpoint only if an outbound rule forwards to the Azure inbound endpoint; if the rule is missing or stale the name still resolves, to the public IP."}
+![A missing or stale forwarding rule sends a cross-cloud client to the public address.](../../images/diagrams/b08-ddi/art/ch02-private-ip-split-brain.png){#fig-ch02-private-ip-split-brain fig-alt="Three ways to look up the same Azure private endpoint. From Azure, a VM in the linked network asks the private DNS zone and gets 10.1.0.4, the private path. From AWS with the rule in place, an EC2 instance's query is forwarded by Route 53 to the Azure inbound endpoint and gets 10.1.0.4, the private path. From AWS with the rule missing or stale, Route 53 asks the internet, public DNS still gives an answer, and the traffic takes the wrong path or is refused. The name still resolves, so nothing looks broken."}
 
 The clearest example is an Azure private endpoint. When an Azure Storage account gets a private endpoint, the account's public name is given a CNAME into the matching `privatelink` subdomain, and an A record in the `privatelink.blob.core.windows.net` private DNS zone maps it to an address in the virtual network, for example 10.1.0.4.[^c02-azstoragepe] A client in a virtual network linked to that zone gets the private address, and traffic stays private. A client anywhere else follows the public CNAME chain to the public endpoint. Microsoft deliberately keeps the public chain resolvable from anywhere so that hybrid and gradual migrations don't break existing clients.[^c02-azpedns]
 
@@ -50,7 +50,7 @@ It is sometimes assumed that a GCC tenant must resolve names such as `outlook.of
 
 ## Security policy split-brain: the invisible gap
 
-![Security policy that is not synchronized is only as strong as the weakest resolver.](../../images/diagrams/b08-ddi/svg/ch02-security-policy-split-brain.svg){#fig-ch02-security-policy-split-brain fig-alt="A query for a known-malicious domain is blocked by the agency resolver but allowed by two cloud resolvers whose rules were not synchronized. The effective posture is the weakest resolver."}
+![Security policy that is not synchronized is only as strong as the weakest resolver.](../../images/diagrams/b08-ddi/art/ch02-security-policy-split-brain.png){#fig-ch02-security-policy-split-brain fig-alt="A query for a known-bad site gets different answers from three resolvers. The agency resolver blocks it because it has the rule. The AWS resolver allows it because its rule was never created. The Azure resolver allows it because its rule has drifted. A block list protects only the queries that reach it, so every new cloud network has to be attached to the policy. You are as safe as your weakest resolver."}
 
 DNS security policy (response policy zones, DNS firewall rules, Protective DNS block lists) is enforced only at the resolver that answers the query. A domain blocked at the agency resolver may still be answered by Route 53 VPC Resolver, Azure DNS or Google Cloud DNS if the equivalent rule there (Route 53 Resolver DNS Firewall, Azure DNS resolver policy, Cloud DNS response policies) was never created or has drifted.[^c02-r53fw][^c02-azrp][^c02-gcprp] Each of those controls is configured per VPC or per virtual network, so coverage also depends on every new network being attached to the right policy.
 
@@ -65,6 +65,8 @@ The usual response to split-brain is process: write a runbook, require engineers
 - **The failure is silent.** When a Route 53 forwarding rule isn't updated after an Azure private endpoint changes, no alarm fires. The divergence accumulates until a workload that happens to query from AWS fails, and the failure looks like a network problem, not a DNS one.
 - **The change surface is too large.** Every private endpoint, every address reassignment and every new workload has DNS consequences across every system. In a large estate with dozens of teams provisioning cloud resources, the change rate outruns any manual synchronization process.
 - **The systems behave differently.** Each has its own API, rate limits, propagation delay and consistency model. Even a fully scripted synchronization has to solve ordering and conflict resolution when the systems update at different speeds.
+
+![Why a runbook can't keep independent DNS systems in step.](../../images/diagrams/b08-ddi/art/ch02-why-runbooks-fail.png){#fig-ch02-why-runbooks-fail fig-alt="Three reasons a runbook cannot fix split-brain DNS. It is silent: no alarm goes off, and the fault looks like a network problem, and only later. It is too big: dozens of teams make changes, and every change touches every system. They all differ: each system has its own API, limits and delays. The fix is to keep the rules in one place and push them out, so the control plane can tell you whether AWS is up to date."}
 
 The only structural fix is a control plane that holds the authoritative policy objects and propagates them to every surface, so that "does Route 53 have the current forwarding rules?" is answered by the control plane, not by an audit. That is the workbook's recommended position, and Chapter 08 sets out the reference architecture.
 

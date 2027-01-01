@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="762" viewBox="0 0 1536 762" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">The agency resolver goes first</title>
+<desc id="figure-desc">The agency resolver goes first. Right order: device, agency resolver, SASE DNS if used, Protective DNS. Wrong order: device, SASE DNS, agency resolver, Protective DNS. In the wrong order, block lists, DNSSEC checks and logs no longer come first.</desc>
+<metadata id="figure-record">
+  <fmw:id>b08-ddi/ch08-forwarding-order</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b08-ddi/08-reference-architecture.md</fmw:used-in>
+  <fmw:source>docs/books/b08-ddi/08-reference-architecture.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="762" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">The Agency Resolver Goes First</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The same parts in the wrong order skip your rules.</text>
+</g>
+<g id="right-order-30" data-name="right-order-30">
+<rect x="30" y="134" width="1476" height="206" rx="13" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="54" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Right order</text>
+</g>
+<g id="device-54-196" data-name="device-54-196">
+<rect x="53" y="198" width="326" height="125" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="197.5" width="324" height="123.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="196" width="324" height="122" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(74 218) scale(1.46)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-green)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#08734b"/></g>
+<text x="162" y="262" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#076540">Device</text>
+</g>
+<g id="agency-resolver-417-196" data-name="agency-resolver-417-196">
+<rect x="416" y="198" width="326" height="125" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="417" y="197.5" width="324" height="123.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="417" y="196" width="324" height="122" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(437 218) scale(1.46)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-green)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="525" y="262" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#076540">Agency resolver</text>
+</g>
+<g id="sase-dns-if-used-780-196" data-name="sase-dns-if-used-780-196">
+<rect x="779" y="198" width="326" height="125" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="197.5" width="324" height="123.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="196" width="324" height="122" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(800 218) scale(1.46)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-green)"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="888" y="247.25" font-weight="700" fill="#076540">SASE DNS, if</tspan><tspan x="888" y="276.75" font-weight="700" fill="#076540">used</tspan></text>
+</g>
+<g id="protective-dns-1143-196" data-name="protective-dns-1143-196">
+<rect x="1142" y="198" width="326" height="125" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1143" y="197.5" width="324" height="123.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1143" y="196" width="324" height="122" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(1163 218) scale(1.46)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#08734b" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#08734b" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#08734b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1251" y="262" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#076540">Protective DNS</text>
+</g>
+<g id="wrong-order-30" data-name="wrong-order-30">
+<rect x="30" y="370" width="1476" height="206" rx="13" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="54" y="410" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Wrong order</text>
+</g>
+<g id="device-54-432" data-name="device-54-432">
+<rect x="53" y="434" width="326" height="125" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="433.5" width="324" height="123.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="432" width="324" height="122" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-laptop-2" data-fmw-original="fmw:color:laptop" transform="translate(74 454) scale(1.46)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-red)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#b01616"/></g>
+<text x="162" y="498" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#b01616">Device</text>
+</g>
+<g id="sase-dns-417-432" data-name="sase-dns-417-432">
+<rect x="416" y="434" width="326" height="125" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="417" y="433.5" width="324" height="123.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="417" y="432" width="324" height="122" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-cloud-2" data-fmw-original="fmw:color:cloud" transform="translate(437 454) scale(1.46)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-red)"/></g>
+<text x="525" y="498" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#b01616">SASE DNS</text>
+</g>
+<g id="agency-resolver-780-432" data-name="agency-resolver-780-432">
+<rect x="779" y="434" width="326" height="125" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="433.5" width="324" height="123.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="432" width="324" height="122" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-shield-check-2" data-fmw-original="fmw:color:shield-check" transform="translate(800 454) scale(1.46)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-red)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="888" y="498" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#b01616">Agency resolver</text>
+</g>
+<g id="protective-dns-1143-432" data-name="protective-dns-1143-432">
+<rect x="1142" y="434" width="326" height="125" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1143" y="433.5" width="324" height="123.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1143" y="432" width="324" height="122" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-globe-2" data-fmw-original="fmw:color:globe" transform="translate(1163 454) scale(1.46)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#b01616" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#b01616" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#b01616" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1251" y="498" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#b01616">Protective DNS</text>
+</g>
+<g id="what-you-lose-in-the-wrong-order-36-606" data-name="what-you-lose-in-the-wrong-order-36-606">
+<rect x="35" y="608" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="607.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="606" width="1464" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(48.86 620.86) scale(1.92270)" fill="url(#ci-orange)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="152" y="676.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">What you lose in the wrong order</text>
+<text x="152" y="713.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Block lists, DNSSEC checks and logs no longer come first</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M380 257L398.4 257" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M396.0 245L414 257L396.0 269Z" fill="#0a7a4b"/>
+<path d="M743 257L761.4 257" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M759.0 245L777 257L759.0 269Z" fill="#0a7a4b"/>
+<path d="M1106 257L1124.4 257" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1122.0 245L1140 257L1122.0 269Z" fill="#0a7a4b"/>
+<path d="M380 493L398.4 493" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M396.0 481L414 493L396.0 505Z" fill="#c81e1e"/>
+<path d="M743 493L761.4 493" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M759.0 481L777 493L759.0 505Z" fill="#c81e1e"/>
+<path d="M1106 493L1124.4 493" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1122.0 481L1140 493L1122.0 505Z" fill="#c81e1e"/>
+</g>
+</svg>

@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1024" viewBox="0 0 1536 1024" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">RACF identity mapping and audit-propagation path</title>
+<desc id="figure-desc">Left to right: a user or application signs in to Entra ID, an access token goes to an API gateway or z/OS Connect, the mapped identity goes to RACF, and the authorized request goes to CICS, IMS or batch. A second row shows the audit trail with the original identity: Entra ID sign-in logs, gateway logs, RACF security logs in SMF records, the SIEM and the repository.</desc>
+<metadata id="figure-record">
+  <fmw:id>b01-transformation-arc/ch08-racf-identity-path</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>3</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b01-transformation-arc/08-access-plane.md</fmw:used-in>
+  <fmw:source>docs/books/b01-transformation-arc/08-access-plane.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b01-transformation-arc/art/ch08-racf-identity-path.png</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="sv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a4658"/><stop offset="1" stop-color="#1a2231"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="cl-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#2c86f5"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-deep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#115a9e"/><stop offset="1" stop-color="#0a437f"/></linearGradient></defs>
+<rect id="background" width="1536" height="1024" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="26" y="43" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="39.9" font-weight="700" fill="#0a1a78" letter-spacing="-.2">RACF identity mapping and audit-propagation path</text>
+<text x="27" y="76" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f3f9a">From Entra ID token to RACF, with the original identity carried through to the audit trail.</text>
+</g>
+<g id="user-and-application" data-name="user-and-application">
+<rect x="15" y="100" width="210" height="418" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="16" y="99.5" width="208" height="416.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="16" y="98" width="208" height="415" rx="9" fill="url(#tB)" stroke="#4d93e0" stroke-width="1.7"/>
+<text x="120" y="132" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.32" font-weight="700" fill="#0b3fb8" text-anchor="middle" letter-spacing="-.1">User and application</text>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(42.36 154.36) scale(1.49)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-blue)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-blue)"/></g>
+<text x="45" y="250" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.48" font-weight="700" fill="#0b2a5b">User</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.54"><tspan x="45" y="270" font-weight="400" fill="#1f2a44">(employee, contractor,</tspan><tspan x="45" y="290.13" font-weight="400" fill="#1f2a44">partner)</tspan></text>
+<g id="connector-1">
+<path d="M34 310L208 310" stroke="#c9dff5" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<g id="icon-window-1" data-fmw-original="fmw:color:window" transform="translate(42.38 324.38) scale(1.57)"><rect x="3" y="5" width="42" height="38" rx="5" fill="url(#ci-blue)"/><rect x="7.5" y="15" width="33" height="23.5" rx="1.5" fill="#fff"/><circle cx="9.5" cy="10" r="1.7" fill="#fff"/><circle cx="15" cy="10" r="1.7" fill="#fff"/><circle cx="20.5" cy="10" r="1.7" fill="#fff"/></g>
+<text x="37" y="428" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.48" font-weight="700" fill="#0b2a5b">Application</text>
+<text x="37" y="452" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.12" font-weight="400" fill="#1f2a44">(web, service, API, batch)</text>
+</g>
+<g id="microsoft-entra-id" data-name="microsoft-entra-id">
+<rect x="332" y="100" width="216" height="418" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="333" y="99.5" width="214" height="416.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="333" y="98" width="214" height="415" rx="9" fill="url(#tB)" stroke="#4d93e0" stroke-width="1.7"/>
+<text x="440" y="132" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.37" font-weight="700" fill="#0b3fb8" text-anchor="middle">Microsoft Entra ID</text>
+<circle cx="349.45" cy="299.45" r="2.35" fill="#1f2a44"/>
+<text x="359.11" y="304" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.49" font-weight="400" fill="#1f2a44">Authenticates user</text>
+<circle cx="349.45" cy="323.18" r="2.35" fill="#1f2a44"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.49"><tspan x="359.11" y="327.74" font-weight="400" fill="#1f2a44">Issues signed token (OIDC /</tspan><tspan x="359.11" y="345.68" font-weight="400" fill="#1f2a44">OAuth 2.0)</tspan></text>
+<circle cx="349.45" cy="364.86" r="2.35" fill="#1f2a44"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.49"><tspan x="359.11" y="369.41" font-weight="400" fill="#1f2a44">Applies Conditional Access</tspan><tspan x="359.11" y="387.35" font-weight="400" fill="#1f2a44">(device, risk, location,</tspan><tspan x="359.11" y="405.29" font-weight="400" fill="#1f2a44">policy)</tspan></text>
+<circle cx="349.45" cy="424.47" r="2.35" fill="#1f2a44"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.49"><tspan x="359.11" y="429.03" font-weight="400" fill="#1f2a44">Includes user and group</tspan><tspan x="359.11" y="446.97" font-weight="400" fill="#1f2a44">claims (UPN, object ID,</tspan><tspan x="359.11" y="464.91" font-weight="400" fill="#1f2a44">roles, groups, device state)</tspan></text>
+<g id="icon-entra-id-1" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(385 160) scale(6.11111)">
+<path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
+  <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
+  <polygon points="4.636 10.199 4.688 10.231 9 12.927 9.001 12.927 9.001 12.927 9.001 5.276 9 5.275 4.636 10.199" fill="#cbf8ff"/>
+  <path d="m17.324,12.078c.751-.469.902-1.457.323-2.111l-4.921-5.551c-.397-.185-.842-.291-1.313-.291-.925,0-1.752.399-2.302,1.026l-.109.123h0s4.364,4.924,4.364,4.924h0s0,0,0,0l-4.365,2.728v4.073c.287,0,.573-.078.823-.234l7.5-4.688Z" fill="#074793"/>
+  <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
+  <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
+</g>
+</g>
+<g id="api-gateway-or-zos-connect" data-name="api-gateway-or-zos-connect">
+<rect x="650" y="100" width="216" height="418" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="651" y="99.5" width="214" height="416.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="651" y="98" width="214" height="415" rx="9" fill="url(#tP)" stroke="#a99bd8" stroke-width="1.7"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.37"><tspan x="667" y="129" font-weight="700" fill="#0b2a5b">API gateway or</tspan><tspan x="667" y="155" font-weight="700" fill="#0b2a5b">z/OS Connect</tspan></text>
+<circle cx="667.45" cy="283.45" r="2.35" fill="#1f2a44"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.49"><tspan x="677.11" y="288" font-weight="400" fill="#1f2a44">Validates token signature</tspan><tspan x="677.11" y="305.94" font-weight="400" fill="#1f2a44">and claims</tspan></text>
+<circle cx="667.45" cy="325.12" r="2.35" fill="#1f2a44"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.49"><tspan x="677.11" y="329.68" font-weight="400" fill="#1f2a44">Maps identity to RACF user</tspan><tspan x="677.11" y="347.62" font-weight="400" fill="#1f2a44">ID (registry or RACMAP)</tspan></text>
+<circle cx="667.45" cy="366.8" r="2.35" fill="#1f2a44"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.49"><tspan x="677.11" y="371.35" font-weight="400" fill="#1f2a44">Applies authorization policy</tspan><tspan x="677.11" y="389.29" font-weight="400" fill="#1f2a44">(scopes, roles, application)</tspan></text>
+<circle cx="667.45" cy="408.47" r="2.35" fill="#1f2a44"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.49"><tspan x="677.11" y="413.03" font-weight="400" fill="#1f2a44">Propagates original identity</tspan><tspan x="677.11" y="430.97" font-weight="400" fill="#1f2a44">to backend (pass identity in</tspan><tspan x="677.11" y="448.91" font-weight="400" fill="#1f2a44">SAF or headers)</tspan></text>
+<g id="icon-gateway-1" data-fmw-original="fmw:color:gateway" transform="translate(706.52 166.52) scale(2.15)"><rect x="3" y="3" width="42" height="42" rx="9" fill="url(#ci-purple)"/><path d="M24 20.5V10M20 14L24 10L28 14M24 27.5V38M20 34L24 38L28 34M20.5 24H10M14 20L10 24L14 28M27.5 24H38M34 20L38 24L34 28" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+<g id="racf" data-name="racf">
+<rect x="967" y="100" width="232" height="418" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="968" y="99.5" width="230" height="416.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="968" y="98" width="230" height="415" rx="9" fill="url(#tG)" stroke="#22a86d" stroke-width="1.7"/>
+<text x="984" y="132" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.37" font-weight="700" fill="#0b2a5b">RACF</text>
+<text x="1083" y="155" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.23" font-weight="400" fill="#1f2a44" text-anchor="middle">(Resource Access Control Facility)</text>
+<circle cx="984.45" cy="299.45" r="2.35" fill="#1f2a44"/>
+<text x="994.11" y="304" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.49" font-weight="400" fill="#1f2a44">Receives distributed identity</text>
+<circle cx="984.45" cy="323.18" r="2.35" fill="#1f2a44"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.49"><tspan x="994.11" y="327.74" font-weight="400" fill="#1f2a44">Maps to RACF user ID</tspan><tspan x="994.11" y="345.68" font-weight="400" fill="#1f2a44">(RACMAP rules)</tspan></text>
+<circle cx="984.45" cy="364.86" r="2.35" fill="#1f2a44"/>
+<text x="994.11" y="369.41" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.49" font-weight="400" fill="#1f2a44">Creates RACF security context</text>
+<circle cx="984.45" cy="388.59" r="2.35" fill="#1f2a44"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.49"><tspan x="994.11" y="393.15" font-weight="400" fill="#1f2a44">Uses PassTicket where a RACF</tspan><tspan x="994.11" y="411.09" font-weight="400" fill="#1f2a44">credential is required</tspan></text>
+<circle cx="984.45" cy="430.27" r="2.35" fill="#1f2a44"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.49"><tspan x="994.11" y="434.82" font-weight="400" fill="#1f2a44">Enforces resource</tspan><tspan x="994.11" y="452.76" font-weight="400" fill="#1f2a44">permissions for CICS, IMS,</tspan><tspan x="994.11" y="470.7" font-weight="400" fill="#1f2a44">batch, TSO, etc.</tspan></text>
+<g id="mainframe-1" data-fmw-original="fmw:hardware:mainframe">
+<rect x="1034" y="172" width="39.36" height="92" rx="3.28" fill="url(#sv)" stroke="#0b111c" stroke-width="1"/>
+<rect x="1038.92" y="179.36" width="29.52" height="4.14" rx="1" fill="#0d1420"/>
+<rect x="1041.38" y="180.74" width="16.4" height="1.29" rx="0.5" fill="#3ea2ff"/>
+<rect x="1038.92" y="186.72" width="29.52" height="4.14" rx="1" fill="#0d1420"/>
+<rect x="1041.38" y="188.1" width="16.4" height="1.29" rx="0.5" fill="#3ea2ff"/>
+<rect x="1038.92" y="194.08" width="29.52" height="4.14" rx="1" fill="#0d1420"/>
+<rect x="1041.38" y="195.46" width="16.4" height="1.29" rx="0.5" fill="#3ea2ff"/>
+<rect x="1038.92" y="201.44" width="29.52" height="4.14" rx="1" fill="#0d1420"/>
+<rect x="1041.38" y="202.82" width="16.4" height="1.29" rx="0.5" fill="#3ea2ff"/>
+<rect x="1038.92" y="208.8" width="29.52" height="4.14" rx="1" fill="#0d1420"/>
+<rect x="1041.38" y="210.18" width="16.4" height="1.29" rx="0.5" fill="#3ea2ff"/>
+<rect x="1038.92" y="216.16" width="29.52" height="4.14" rx="1" fill="#0d1420"/>
+<rect x="1041.38" y="217.54" width="16.4" height="1.29" rx="0.5" fill="#3ea2ff"/>
+<rect x="1038.92" y="229.04" width="29.52" height="27.6" rx="2" fill="#0d1420"/>
+<rect x="1075.82" y="172" width="39.36" height="92" rx="3.28" fill="url(#sv)" stroke="#0b111c" stroke-width="1"/>
+<rect x="1080.74" y="179.36" width="29.52" height="4.14" rx="1" fill="#0d1420"/>
+<rect x="1083.2" y="180.74" width="16.4" height="1.29" rx="0.5" fill="#3ea2ff"/>
+<rect x="1080.74" y="186.72" width="29.52" height="4.14" rx="1" fill="#0d1420"/>
+<rect x="1083.2" y="188.1" width="16.4" height="1.29" rx="0.5" fill="#3ea2ff"/>
+<rect x="1080.74" y="194.08" width="29.52" height="4.14" rx="1" fill="#0d1420"/>
+<rect x="1083.2" y="195.46" width="16.4" height="1.29" rx="0.5" fill="#3ea2ff"/>
+<rect x="1080.74" y="201.44" width="29.52" height="4.14" rx="1" fill="#0d1420"/>
+<rect x="1083.2" y="202.82" width="16.4" height="1.29" rx="0.5" fill="#3ea2ff"/>
+<rect x="1080.74" y="208.8" width="29.52" height="4.14" rx="1" fill="#0d1420"/>
+<rect x="1083.2" y="210.18" width="16.4" height="1.29" rx="0.5" fill="#3ea2ff"/>
+<rect x="1080.74" y="216.16" width="29.52" height="4.14" rx="1" fill="#0d1420"/>
+<rect x="1083.2" y="217.54" width="16.4" height="1.29" rx="0.5" fill="#3ea2ff"/>
+<rect x="1080.74" y="229.04" width="29.52" height="27.6" rx="2" fill="#0d1420"/>
+</g>
+<circle data-fmw-original="badge" cx="1119" cy="231" r="31" fill="#fff"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(1094.25 206.25) scale(1.03)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-green)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g>
+<g id="zos-workloads" data-name="zos-workloads">
+<rect x="1302" y="100" width="219" height="418" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="1303" y="99.5" width="217" height="416.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="1303" y="98" width="217" height="415" rx="9" fill="url(#tB)" stroke="#4d93e0" stroke-width="1.7"/>
+<text x="1317" y="132" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.63" font-weight="700" fill="#0b2a5b" letter-spacing="-.1">z/OS workloads</text>
+<rect x="1316" y="150" width="194" height="108" rx="7" fill="#dcecfd" stroke="#dcecfd" stroke-width="1"/>
+<g id="icon-fluent-code-24-filled-1" data-fmw-icon="fluent/code_24_filled.svg" data-fmw-icon-sha256="99df95507dba8f1c4de8e32c96795c7020cdab2e5cdedd763ba6f70d6e1df82b" transform="translate(1326.05 172.05) scale(2.66220)" fill="url(#ci-blue)"><path d="M14.04 1.71a1 1 0 0 1 1.92.58l-6 20a1 1 0 0 1-1.92-.58zM6.3 6.3a1 1 0 0 1 1.42 1.42L3.4 12l4.3 4.3a1 1 0 0 1-1.42 1.4l-5-5a1 1 0 0 1 0-1.4zm10 0a1 1 0 0 1 1.42 0l5 5a1 1 0 0 1 0 1.42l-5 5a1 1 0 0 1-1.42-1.42L20.6 12l-4.3-4.3a1 1 0 0 1 0-1.4"/></g>
+<text x="1400" y="201" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#0b2a5b">CICS</text>
+<text x="1400" y="224" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.12" font-weight="400" fill="#1f2a44">(REST APIs)</text>
+<rect x="1316" y="268" width="194" height="108" rx="7" fill="#dcecfd" stroke="#dcecfd" stroke-width="1"/>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(1328.3 292.3) scale(1.24)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-blue)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-blue)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#dcecfd" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#dcecfd" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#dcecfd" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="1400" y="319" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#0b2a5b">IMS</text>
+<text x="1400" y="342" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.12" font-weight="400" fill="#1f2a44">(transactions)</text>
+<rect x="1316" y="386" width="194" height="108" rx="7" fill="#dcecfd" stroke="#dcecfd" stroke-width="1"/>
+<g id="icon-doc-1" data-fmw-original="fmw:color:doc" transform="translate(1328.3 410.3) scale(1.24)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-blue)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-blue)"/><path d="M15.5 21H32.5M15.5 28.5H32.5M15.5 36H26" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1400" y="437" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#0b2a5b">Batch</text>
+<text x="1400" y="460" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.12" font-weight="400" fill="#1f2a44">(JCL, programs)</text>
+</g>
+<g id="identity-flow" data-name="identity-flow">
+<circle cx="278" cy="250" r="16" fill="#1158dc"/>
+<text x="278" y="255.76" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.64" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="278" y="288" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75" font-weight="700" fill="#0b3fb8" text-anchor="middle">Sign in</text>
+<g id="connector-2">
+<path d="M328 311L316.44 316.61L319.21 311L316.44 305.39Z" fill="#1158dc"/>
+<path d="M229 311L319.91 311" stroke="#1158dc" stroke-width="3.4" fill="none" stroke-linecap="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.65" text-anchor="middle"><tspan x="278" y="341" font-weight="400" fill="#1f2a44">User</tspan><tspan x="278" y="359.46" font-weight="400" fill="#1f2a44">authenticates</tspan><tspan x="278" y="377.92" font-weight="400" fill="#1f2a44">with phishing-</tspan><tspan x="278" y="396.38" font-weight="400" fill="#1f2a44">resistant MFA</tspan></text>
+<circle cx="598" cy="250" r="16" fill="#1158dc"/>
+<text x="598" y="255.76" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.64" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="598" y="288" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75" font-weight="700" fill="#0b3fb8" text-anchor="middle">Access token</text>
+<g id="connector-3">
+<path d="M646 311L634.44 316.61L637.21 311L634.44 305.39Z" fill="#1158dc"/>
+<path d="M551 311L637.91 311" stroke="#1158dc" stroke-width="3.4" fill="none" stroke-linecap="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.65" text-anchor="middle"><tspan x="598" y="341" font-weight="400" fill="#1f2a44">Bearer token</tspan><tspan x="598" y="359.46" font-weight="400" fill="#1f2a44">with claims</tspan></text>
+<circle cx="916" cy="232" r="16" fill="#1158dc"/>
+<text x="916" y="237.76" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.64" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75" text-anchor="middle"><tspan x="916" y="270" font-weight="700" fill="#0b3fb8">Mapped</tspan><tspan x="916" y="288" font-weight="700" fill="#0b3fb8">identity</tspan></text>
+<g id="connector-4">
+<path d="M964 311L952.44 316.61L955.21 311L952.44 305.39Z" fill="#1158dc"/>
+<path d="M869 311L955.91 311" stroke="#1158dc" stroke-width="3.4" fill="none" stroke-linecap="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.65" text-anchor="middle"><tspan x="916" y="341" font-weight="400" fill="#1f2a44">RACF user ID</tspan><tspan x="916" y="359.46" font-weight="400" fill="#1f2a44">with original</tspan><tspan x="916" y="377.92" font-weight="400" fill="#1f2a44">identity</tspan></text>
+<circle cx="1251" cy="232" r="16" fill="#1158dc"/>
+<text x="1251" y="237.76" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.64" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75" text-anchor="middle"><tspan x="1251" y="270" font-weight="700" fill="#0b3fb8">Authorized</tspan><tspan x="1251" y="288" font-weight="700" fill="#0b3fb8">request</tspan></text>
+<g id="connector-5">
+<path d="M1299 311L1287.44 316.61L1290.21 311L1287.44 305.39Z" fill="#1158dc"/>
+<path d="M1203 311L1290.91 311" stroke="#1158dc" stroke-width="3.4" fill="none" stroke-linecap="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.65" text-anchor="middle"><tspan x="1251" y="341" font-weight="400" fill="#1f2a44">Transaction</tspan><tspan x="1251" y="359.46" font-weight="400" fill="#1f2a44">executes under</tspan><tspan x="1251" y="377.92" font-weight="400" fill="#1f2a44">RACF identity</tspan></text>
+</g>
+<g id="audit-trail" data-name="audit-trail">
+<rect x="15" y="540" width="1506" height="275" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="16" y="539.5" width="1504" height="273.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="16" y="538" width="1504" height="272" rx="9" fill="#fff6df" stroke="#ecc77e" stroke-width="1.7"/>
+<text x="29" y="567" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b2a5b" letter-spacing="-.1">Audit trail with original identity</text>
+<text x="29" y="594" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.74" font-weight="400" fill="#1f2a44">End-to-end traceability from the user to the mainframe transaction.</text>
+<rect x="29" y="609" width="268" height="186" rx="7" fill="#fff" stroke="#ecc77e" stroke-width="1.4"/>
+<g id="icon-entra-id-2" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(45 622) scale(2.77778)">
+<path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
+  <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
+  <polygon points="4.636 10.199 4.688 10.231 9 12.927 9.001 12.927 9.001 12.927 9.001 5.276 9 5.275 4.636 10.199" fill="#cbf8ff"/>
+  <path d="m17.324,12.078c.751-.469.902-1.457.323-2.111l-4.921-5.551c-.397-.185-.842-.291-1.313-.291-.925,0-1.752.399-2.302,1.026l-.109.123h0s4.364,4.924,4.364,4.924h0s0,0,0,0l-4.365,2.728v4.073c.287,0,.573-.078.823-.234l7.5-4.688Z" fill="#074793"/>
+  <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
+  <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
+</g>
+<text x="105" y="652" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.85" font-weight="700" fill="#0b2a5b">Entra ID sign-in logs</text>
+<circle cx="66.75" cy="692.05" r="2.55" fill="#1f2a44"/>
+<text x="77.25" y="697" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75" font-weight="400" fill="#1f2a44">User identity (UPN, object ID)</text>
+<circle cx="66.75" cy="713.65" r="2.55" fill="#1f2a44"/>
+<text x="77.25" y="718.6" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75" font-weight="400" fill="#1f2a44">Authentication method</text>
+<circle cx="66.75" cy="735.25" r="2.55" fill="#1f2a44"/>
+<text x="77.25" y="740.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75" font-weight="400" fill="#1f2a44">Device, location, risk, policy</text>
+<g id="connector-6">
+<path d="M326 661L315.8 665.95L318.25 661L315.8 656.05Z" fill="#0b2a5b"/>
+<path d="M299 661L318.86 661" stroke="#0b2a5b" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+<rect x="328" y="609" width="298" height="186" rx="7" fill="#fff" stroke="#ecc77e" stroke-width="1.4"/>
+<g id="icon-fluent-notebook-32-filled-1" data-fmw-icon="fluent/notebook_32_filled.svg" data-fmw-icon-sha256="7cc8adf2414438871fc23a253a36d4ea98e7a5fde912fc1fde49e93fc64ebb64" transform="translate(342.38 620.38) scale(1.66387)" fill="url(#ci-orange)"><path d="M7.25 2A3.25 3.25 0 0 0 4 5.25v21.5C4 28.55 5.46 30 7.25 30h16.5c1.8 0 3.25-1.46 3.25-3.25V5.25C27 3.45 25.54 2 23.75 2zM10 7h11a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H10a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1m18 1h1.25c.41 0 .75.34.75.75v2.5c0 .41-.34.75-.75.75H28zm1.25 6H28v4h1.25c.41 0 .75-.34.75-.75v-2.5a.75.75 0 0 0-.75-.75M28 20h1.25c.41 0 .75.34.75.75v2.5c0 .41-.34.75-.75.75H28z"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.8"><tspan x="404" y="641" font-weight="700" fill="#0b2a5b">Gateway /</tspan><tspan x="404" y="662.12" font-weight="700" fill="#0b2a5b">z/OS Connect logs</tspan></text>
+<circle cx="365.75" cy="692.05" r="2.55" fill="#1f2a44"/>
+<text x="376.25" y="697" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75" font-weight="400" fill="#1f2a44">Token claims</text>
+<circle cx="365.75" cy="713.65" r="2.55" fill="#1f2a44"/>
+<text x="376.25" y="718.6" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75" font-weight="400" fill="#1f2a44">RACF user ID mapping</text>
+<circle cx="365.75" cy="735.25" r="2.55" fill="#1f2a44"/>
+<text x="376.25" y="740.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75" font-weight="400" fill="#1f2a44">Application and outcome</text>
+<g id="connector-7">
+<path d="M654 661L643.8 665.95L646.25 661L643.8 656.05Z" fill="#0b2a5b"/>
+<path d="M628 661L646.86 661" stroke="#0b2a5b" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+<rect x="656" y="609" width="292" height="186" rx="7" fill="#fff" stroke="#ecc77e" stroke-width="1.4"/>
+<g id="icon-fluent-notebook-32-filled-2" data-fmw-icon="fluent/notebook_32_filled.svg" data-fmw-icon-sha256="7cc8adf2414438871fc23a253a36d4ea98e7a5fde912fc1fde49e93fc64ebb64" transform="translate(670.38 620.38) scale(1.66387)" fill="url(#ci-orange)"><path d="M7.25 2A3.25 3.25 0 0 0 4 5.25v21.5C4 28.55 5.46 30 7.25 30h16.5c1.8 0 3.25-1.46 3.25-3.25V5.25C27 3.45 25.54 2 23.75 2zM10 7h11a1 1 0 0 1 1 1v2a1 1 0 0 1-1 1H10a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1m18 1h1.25c.41 0 .75.34.75.75v2.5c0 .41-.34.75-.75.75H28zm1.25 6H28v4h1.25c.41 0 .75-.34.75-.75v-2.5a.75.75 0 0 0-.75-.75M28 20h1.25c.41 0 .75.34.75.75v2.5c0 .41-.34.75-.75.75H28z"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.85"><tspan x="732" y="641" font-weight="700" fill="#0b2a5b">RACF security logs</tspan><tspan x="732" y="663.44" font-weight="700" fill="#0b2a5b">(SMF records)</tspan></text>
+<circle cx="693.75" cy="692.05" r="2.55" fill="#1f2a44"/>
+<text x="704.25" y="697" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75" font-weight="400" fill="#1f2a44">RACF user ID</text>
+<circle cx="693.75" cy="713.65" r="2.55" fill="#1f2a44"/>
+<text x="704.25" y="718.6" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75" font-weight="400" fill="#1f2a44">Original identity (from token)</text>
+<circle cx="693.75" cy="735.25" r="2.55" fill="#1f2a44"/>
+<text x="704.25" y="740.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75" font-weight="400" fill="#1f2a44">Resource accessed</text>
+<circle cx="693.75" cy="756.85" r="2.55" fill="#1f2a44"/>
+<text x="704.25" y="761.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75" font-weight="400" fill="#1f2a44">Success or failure</text>
+<circle cx="693.75" cy="778.45" r="2.55" fill="#1f2a44"/>
+<text x="704.25" y="783.4" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75" font-weight="400" fill="#1f2a44">Timestamp</text>
+<g id="connector-8">
+<path d="M976 661L965.8 665.95L968.25 661L965.8 656.05Z" fill="#0b2a5b"/>
+<path d="M950 661L968.86 661" stroke="#0b2a5b" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+<rect x="978" y="609" width="253" height="186" rx="7" fill="#fff" stroke="#ecc77e" stroke-width="1.4"/>
+<g id="icon-sentinel-1" data-icon-id="microsoft:azure:sentinel" data-icon-sha256="754537541da48fd4957180d452bd64dfc4a9bbe4de4cbfdfa833ef8af556d16f" transform="translate(994 622) scale(2.77778)">
+<defs><linearGradient id="icon-sentinel-1-aff60ddf-eec1-40bf-8bf5-f3e3b50e8818" x1="9" y1="16.21" x2="9" y2="0.62" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1b93eb" /><stop offset="0.21" stop-color="#2095eb" /><stop offset="0.44" stop-color="#2e9ced" /><stop offset="0.69" stop-color="#45a7ef" /><stop offset="0.95" stop-color="#64b6f1" /><stop offset="1" stop-color="#6bb9f2" /></linearGradient></defs><path d="M16,8.44c0,4.57-5.53,8.25-6.73,9a.43.43,0,0,1-.46,0C7.57,16.69,2,13,2,8.44V2.94a.44.44,0,0,1,.43-.44C6.77,2.39,5.78.5,9,.5s2.23,1.89,6.53,2a.44.44,0,0,1,.43.44Z" fill="#1b93eb" /><path d="M15.38,8.48c0,4.2-5.07,7.57-6.17,8.25a.4.4,0,0,1-.42,0c-1.1-.68-6.17-4.05-6.17-8.25v-5A.41.41,0,0,1,3,3c3.94-.11,3-1.83,6-1.83S11.05,2.93,15,3a.41.41,0,0,1,.39.4Z" fill="url(#icon-sentinel-1-aff60ddf-eec1-40bf-8bf5-f3e3b50e8818)" /><path d="M9,6.53A2.88,2.88,0,0,1,11.84,9a.49.49,0,0,0,.49.4h1.4a.49.49,0,0,0,.5-.53,5.26,5.26,0,0,0-10.46,0,.49.49,0,0,0,.5.53h1.4A.49.49,0,0,0,6.16,9,2.88,2.88,0,0,1,9,6.53Z" fill="#c3f1ff" /><circle cx="9" cy="9.4" r="1.91" fill="#fff" />
+</g>
+<text x="1054" y="652" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.85" font-weight="700" fill="#0b2a5b">SIEM</text>
+<circle cx="1015.75" cy="692.05" r="2.55" fill="#1f2a44"/>
+<text x="1026.25" y="697" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75" font-weight="400" fill="#1f2a44">Correlated records</text>
+<circle cx="1015.75" cy="713.65" r="2.55" fill="#1f2a44"/>
+<text x="1026.25" y="718.6" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75" font-weight="400" fill="#1f2a44">Monitoring and analytics</text>
+<circle cx="1015.75" cy="735.25" r="2.55" fill="#1f2a44"/>
+<text x="1026.25" y="740.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75" font-weight="400" fill="#1f2a44">Alerting and detection</text>
+<g id="connector-9">
+<path d="M1259 661L1248.8 665.95L1251.25 661L1248.8 656.05Z" fill="#0b2a5b"/>
+<path d="M1233 661L1251.86 661" stroke="#0b2a5b" stroke-width="3" fill="none" stroke-linecap="round"/></g>
+<rect x="1261" y="609" width="249" height="186" rx="7" fill="#fff" stroke="#ecc77e" stroke-width="1.4"/>
+<g id="icon-folder-1" data-fmw-original="fmw:color:folder" transform="translate(1277.25 622.25) scale(1.03)"><path d="M3 11A3.5 3.5 0 0 1 6.5 7.5H17.5L22 12H41.5A3.5 3.5 0 0 1 45 15.5V20H3Z" fill="url(#ci-blue)"/><path d="M3 17.5H45V37.5A3.5 3.5 0 0 1 41.5 41H6.5A3.5 3.5 0 0 1 3 37.5Z" fill="url(#cl-blue)"/></g>
+<text x="1337" y="652" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.85" font-weight="700" fill="#0b2a5b">Repository</text>
+<circle cx="1298.75" cy="692.05" r="2.55" fill="#1f2a44"/>
+<text x="1309.25" y="697" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75" font-weight="400" fill="#1f2a44">Evidence and reporting</text>
+<circle cx="1298.75" cy="713.65" r="2.55" fill="#1f2a44"/>
+<text x="1309.25" y="718.6" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75" font-weight="400" fill="#1f2a44">Audit retention</text>
+<circle cx="1298.75" cy="735.25" r="2.55" fill="#1f2a44"/>
+<text x="1309.25" y="740.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75" font-weight="400" fill="#1f2a44">Compliance and review</text>
+</g>
+<g id="key-outcomes" data-name="key-outcomes">
+<rect x="15" y="836" width="1506" height="164" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="16" y="835.5" width="1504" height="162.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="16" y="834" width="1504" height="161" rx="9" fill="#eaf4fe" stroke="#4d93e0" stroke-width="1.7"/>
+<text x="30" y="863" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#0b2a5b" letter-spacing="-.1">Key outcomes</text>
+<g id="icon-fluent-person-accounts-24-filled-1" data-fmw-icon="fluent/person_accounts_24_filled.svg" data-fmw-icon-sha256="58cdb8818aecff21c759a78a2fc35691564d11c575ba036b999aac72bd59e173" transform="translate(36.25 882.25) scale(2.39598)" fill="url(#ci-deep)"><path d="M13 14.05V14H4.25C3.01 14 2 15 2 16.25v.92q0 .88.51 1.6Q4.85 22 10 22q.53 0 1.04-.03-.04-.23-.04-.47v-5c0-1.2.86-2.22 2-2.45M10 2a5 5 0 1 1 0 10 5 5 0 0 1 0-10m4 13h-.5c-.83 0-1.5.67-1.5 1.5v5c0 .83.67 1.5 1.5 1.5h8c.83 0 1.5-.67 1.5-1.5v-5c0-.83-.67-1.5-1.5-1.5H21v-1.25c0-.97-.78-1.75-1.75-1.75h-3.5c-.97 0-1.75.78-1.75 1.75zm1.5-1.25q.02-.23.25-.25h3.5q.23.02.25.25V15h-4z"/></g>
+<text x="110" y="900" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.85" font-weight="700" fill="#0b3fb8">Accountable access</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.49"><tspan x="110" y="922" font-weight="400" fill="#1f2a44">RACF audit records show both the RACF</tspan><tspan x="110" y="940.22" font-weight="400" fill="#1f2a44">user ID and the original Entra identity.</tspan></text>
+<g id="connector-10">
+<path d="M403 873L403 980" stroke="#8dbdf0" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<g id="icon-fluent-key-reset-24-filled-1" data-fmw-icon="fluent/key_reset_24_filled.svg" data-fmw-icon-sha256="691180006db1fa6d469294b71f032c0ffe8050e8b36a38a92ea58651962cfbb3" transform="translate(423.25 882.25) scale(2.39598)" fill="url(#ci-deep)"><path d="M15.5 2.05A6.55 6.55 0 0 0 9.06 9.7q.02.16-.07.25l-6.24 6.23c-.51.52-.8 1.22-.8 1.95v2.17c0 .97.78 1.75 1.75 1.75h2.5c.97 0 1.75-.78 1.75-1.75v-1.25H9.7c.69 0 1.25-.56 1.25-1.25v-1.75h.33q.15-.24.38-.42L10 14a1.75 1.75 0 0 1 0-2.48l2-2A1.75 1.75 0 0 1 14.98 11H17a6 6 0 0 1 3.8 1.35 6.47 6.47 0 0 0-5.3-10.3m1.5 3.7a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5m-3.22 5.53a.75.75 0 1 0-1.06-1.06l-2 2c-.3.3-.3.77 0 1.06l2 2a.75.75 0 1 0 1.06-1.06l-.72-.72H17a3.5 3.5 0 1 1-3.5 3.5.75.75 0 0 0-1.5 0 5 5 0 1 0 5-5h-3.94z"/></g>
+<text x="497" y="900" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.85" font-weight="700" fill="#0b3fb8">No shared credentials</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.49"><tspan x="497" y="922" font-weight="400" fill="#1f2a44">PassTicket provides just-in-time</tspan><tspan x="497" y="940.22" font-weight="400" fill="#1f2a44">RACF credentials without stored</tspan><tspan x="497" y="958.43" font-weight="400" fill="#1f2a44">passwords.</tspan></text>
+<g id="connector-11">
+<path d="M766 873L766 980" stroke="#8dbdf0" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<g id="icon-fluent-link-48-filled-1" data-fmw-icon="fluent/link_48_filled.svg" data-fmw-icon-sha256="266ddd3ad17580700148cd962a4eb6abf05f56ec6b0a5e52f88c616435ed2cc8" transform="translate(786.25 882.25) scale(1.19799)" fill="url(#ci-deep)"><path d="M33.25 13c5.84 0 10.6 4.66 10.75 10.46v.79c0 5.84-4.66 10.6-10.46 10.75h-4.79a1.75 1.75 0 0 1-.14-3.5h4.64a7.25 7.25 0 0 0 7.25-7.01v-.74a7.25 7.25 0 0 0-7.01-7.25h-4.74a1.75 1.75 0 0 1-.14-3.5h4.64m-14 0a1.75 1.75 0 0 1 .14 3.5h-4.64a7.25 7.25 0 0 0-7.25 7.01v.74a7.25 7.25 0 0 0 7.01 7.25h4.74a1.75 1.75 0 0 1 .14 3.5h-4.64C8.91 35 4.15 30.34 4 24.54v-.79C4 17.91 8.66 13.15 14.46 13h4.79M14 22.25h20a1.75 1.75 0 0 1 .14 3.5H14a1.75 1.75 0 0 1-.14-3.5zh20z"/></g>
+<text x="860" y="900" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.85" font-weight="700" fill="#0b3fb8">End-to-end traceability</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.49"><tspan x="860" y="922" font-weight="400" fill="#1f2a44">Sign-in, gateway, RACF and resource</tspan><tspan x="860" y="940.22" font-weight="400" fill="#1f2a44">logs are correlated in the SIEM.</tspan></text>
+<g id="connector-12">
+<path d="M1140 873L1140 980" stroke="#8dbdf0" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<g id="icon-shield-check-2" data-fmw-original="fmw:color:shield-check" transform="translate(1162.27 884.27) scale(1.11)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-deep)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1234" y="900" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.85" font-weight="700" fill="#0b3fb8">Zero Trust integration</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.49"><tspan x="1234" y="922" font-weight="400" fill="#1f2a44">Modern authentication and</tspan><tspan x="1234" y="940.22" font-weight="400" fill="#1f2a44">authorization are enforced at the</tspan><tspan x="1234" y="958.43" font-weight="400" fill="#1f2a44">application layer, not the network</tspan><tspan x="1234" y="976.65" font-weight="400" fill="#1f2a44">perimeter.</tspan></text>
+</g>
+</svg>

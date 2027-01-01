@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="782" viewBox="0 0 1536 782" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">A server moves, the service name stays</title>
+<desc id="figure-desc">Two names for two different things. The host name follows where it runs: srv1.azure.int.agency.example before a move becomes srv1.aws.int.agency.example after it. The service name follows what it is: grants.agency.example stays the same before and after. Users, certificates and firewall rules follow the service name, so a move does not break them.</desc>
+<metadata id="figure-record">
+  <fmw:id>b08-ddi/ch08-host-and-service</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b08-ddi/08-reference-architecture.md</fmw:used-in>
+  <fmw:source>docs/books/b08-ddi/08-reference-architecture.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="cl-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fae78"/><stop offset="1" stop-color="#15945c"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="782" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">A Server Moves, the Service Name Stays</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Two names, for two different things.</text>
+</g>
+<g id="host-name-36-134" data-name="host-name-36-134">
+<rect x="35" y="136" width="422" height="213" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="420" height="211.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="420" height="210" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(47.57 147.57) scale(4.53560)" fill="url(#ci-slate)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="166" y="212.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#33475f">Host name</text>
+<text x="166" y="249.3" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Follows where it runs</text>
+</g>
+<g id="srv1-azure-int-agency-example-560-134" data-name="srv1-azure-int-agency-example-560-134">
+<rect x="559" y="136" width="432" height="213" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="560" y="135.5" width="430" height="211.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="560" y="134" width="430" height="210" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="582" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Before the move</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35"><tspan x="582" y="198" font-weight="700" fill="#33475f">srv1.azure.int.</tspan><tspan x="582" y="229.86" font-weight="700" fill="#33475f">agency.example</tspan></text>
+</g>
+<g id="srv1-aws-int-agency-example-1070-134" data-name="srv1-aws-int-agency-example-1070-134">
+<rect x="1069" y="136" width="432" height="213" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1070" y="135.5" width="430" height="211.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1070" y="134" width="430" height="210" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<text x="1092" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">After the move</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35"><tspan x="1092" y="198" font-weight="700" fill="#a04a00">srv1.aws.int.</tspan><tspan x="1092" y="229.86" font-weight="700" fill="#a04a00">agency.example</tspan></text>
+</g>
+<g id="service-name-36-380" data-name="service-name-36-380">
+<rect x="35" y="382" width="422" height="213" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="381.5" width="420" height="211.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="380" width="420" height="210" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-apps-1" data-fmw-original="fmw:color:apps" transform="translate(56 402) scale(1.92)"><rect x="4" y="4" width="18.5" height="18.5" rx="3" fill="url(#ci-green)"/><rect x="25.5" y="4" width="18.5" height="18.5" rx="3" fill="url(#cl-green)"/><rect x="4" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#cl-green)"/><rect x="25.5" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#ci-green)"/></g>
+<text x="166" y="458.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#076540">Service name</text>
+<text x="166" y="495.3" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Follows what it is</text>
+</g>
+<g id="grants-agency-example-560-380" data-name="grants-agency-example-560-380">
+<rect x="559" y="382" width="432" height="213" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="560" y="381.5" width="430" height="211.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="560" y="380" width="430" height="210" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="582" y="414" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Before the move</text>
+<text x="582" y="444" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">grants.agency.example</text>
+</g>
+<g id="grants-agency-example-1070-380" data-name="grants-agency-example-1070-380">
+<rect x="1069" y="382" width="432" height="213" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1070" y="381.5" width="430" height="211.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1070" y="380" width="430" height="210" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="1092" y="414" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">After the move</text>
+<text x="1092" y="444" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">grants.agency.example</text>
+</g>
+<g id="users-certificates-and-firewall-rules-follow-the-service-name-36-626" data-name="users-certificates-and-firewall-rules-follow-the-service-name-36-626">
+<rect x="35" y="628" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="627.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="626" width="1464" height="126" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(56 648) scale(1.62)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-blue)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="696.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Users, certificates and firewall rules follow the service name</text>
+<text x="152" y="733.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">So a move does not break them</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M994 239L1047.8 239" stroke="#5b6f8c" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1045.0 225L1066 239L1045.0 253Z" fill="#5b6f8c"/>
+<path d="M994 485L1047.8 485" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1045.0 471L1066 485L1045.0 499Z" fill="#0a7a4b"/>
+</g>
+</svg>

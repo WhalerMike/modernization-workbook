@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1024" viewBox="0 0 1536 1024" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">From containment to explicit predicates and roles</title>
+<desc id="figure-desc">Two panels joined by an arrow labeled rewrite each rule explicitly. Left, Active Directory, governed by placement: a tree with a forest, a domain, three OUs (Headquarters, Regional and Service accounts) and a user inside Headquarters, whose delegation and policy are inherited from position. Moving the user to another OU changes its administrators, policies and often its access. Right, Microsoft Entra ID, governed by attributes: a user&#x27;s department, location, employee type and extension attributes are evaluated by membership rules and policy conditions, which place the user in an administrative unit, a dynamic group and a Conditional Access policy. Notes: administrative units can&#x27;t nest; they hold users, groups and devices only; nothing translates one model into the other automatically.</desc>
+<metadata id="figure-record">
+  <fmw:id>b02-identity/ch02-placement-vs-attributes</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>2</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b02-identity/02-the-structural-problem.md</fmw:used-in>
+  <fmw:source>docs/books/b02-identity/02-the-structural-problem.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="cl-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#647ba2"/><stop offset="1" stop-color="#4c648c"/></linearGradient></defs>
+<rect id="background" width="1536" height="1024" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="53" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="45.15" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">From Containment to Explicit Predicates and Roles</text>
+<text x="768" y="93" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.57" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Active Directory governs an object by where it sits. Entra ID governs it by what the object says about itself.</text>
+</g>
+<g id="active-directory" data-name="active-directory">
+<rect x="29" y="124" width="622" height="769" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="30" y="123.5" width="620" height="767.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="30" y="122" width="620" height="766" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2"/>
+<path d="M30 184V132a10 10 0 0 1 10-10H640a10 10 0 0 1 10 10V184Z" fill="url(#hSl)"/>
+<text x="340" y="163" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-.1">Active Directory: governed by placement</text>
+<path d="M340 272V292M340 366V386M128 410V386H552V410M340 386V410M128 496V526" stroke="#5b6f8c" stroke-width="3" fill="none"/>
+<rect x="230" y="200" width="220" height="72" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.8"/>
+<g id="icon-tree-1" data-fmw-original="fmw:color:tree" transform="translate(240.23 213.23) scale(0.95)"><path d="M24 14V23M10.5 33V27A4 4 0 0 1 14.5 23H33.5A4 4 0 0 1 37.5 27V33" fill="none" stroke="#33486e" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="16.5" y="2.5" width="15" height="14" rx="2.5" fill="url(#ci-slate)"/><rect x="3" y="31" width="15" height="14" rx="2.5" fill="url(#ci-slate)"/><rect x="30" y="31" width="15" height="14" rx="2.5" fill="url(#ci-slate)"/></g>
+<text x="294" y="244" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#0b2a5b">Forest</text>
+<rect x="230" y="292" width="220" height="74" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.8"/>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(240.23 306.23) scale(0.95)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="294" y="337" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#0b2a5b">Domain</text>
+<rect x="44" y="410" width="184" height="86" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.8"/>
+<g id="icon-folder-1" data-fmw-original="fmw:color:folder" transform="translate(54.23 430.23) scale(0.95)"><path d="M3 11A3.5 3.5 0 0 1 6.5 7.5H17.5L22 12H41.5A3.5 3.5 0 0 1 45 15.5V20H3Z" fill="url(#ci-slate)"/><path d="M3 17.5H45V37.5A3.5 3.5 0 0 1 41.5 41H6.5A3.5 3.5 0 0 1 3 37.5Z" fill="url(#cl-slate)"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.8"><tspan x="108" y="449" font-weight="700" fill="#0b2a5b">OU:</tspan><tspan x="108" y="469.8" font-weight="700" fill="#0b2a5b">Headquarters</tspan></text>
+<rect x="242" y="410" width="196" height="86" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.8"/>
+<g id="icon-folder-2" data-fmw-original="fmw:color:folder" transform="translate(252.23 430.23) scale(0.95)"><path d="M3 11A3.5 3.5 0 0 1 6.5 7.5H17.5L22 12H41.5A3.5 3.5 0 0 1 45 15.5V20H3Z" fill="url(#ci-slate)"/><path d="M3 17.5H45V37.5A3.5 3.5 0 0 1 41.5 41H6.5A3.5 3.5 0 0 1 3 37.5Z" fill="url(#cl-slate)"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.8"><tspan x="306" y="449" font-weight="700" fill="#0b2a5b">OU:</tspan><tspan x="306" y="469.8" font-weight="700" fill="#0b2a5b">Regional</tspan></text>
+<rect x="452" y="410" width="184" height="86" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.8"/>
+<g id="icon-folder-3" data-fmw-original="fmw:color:folder" transform="translate(462.23 430.23) scale(0.95)"><path d="M3 11A3.5 3.5 0 0 1 6.5 7.5H17.5L22 12H41.5A3.5 3.5 0 0 1 45 15.5V20H3Z" fill="url(#ci-slate)"/><path d="M3 17.5H45V37.5A3.5 3.5 0 0 1 41.5 41H6.5A3.5 3.5 0 0 1 3 37.5Z" fill="url(#cl-slate)"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.8"><tspan x="516" y="449" font-weight="700" fill="#0b2a5b">OU: Service</tspan><tspan x="516" y="469.8" font-weight="700" fill="#0b2a5b">accounts</tspan></text>
+<rect x="44" y="526" width="184" height="96" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.8"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(54.23 551.23) scale(0.95)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-slate)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-slate)"/></g>
+<text x="108" y="582" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#0b2a5b">User</text>
+<path d="M252 536H624a8 8 0 0 1 8 8V604a8 8 0 0 1-8 8H252a8 8 0 0 1-8-8V586L230 574L244 562V544a8 8 0 0 1 8-8Z" fill="#fff8e8" stroke="#f0c766" stroke-width="1.8"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"><tspan x="264" y="568" font-weight="600" fill="#0b2a5b">Delegation and policy are</tspan><tspan x="264" y="596" font-weight="600" fill="#0b2a5b">inherited from position</tspan></text>
+<rect x="48" y="650" width="584" height="220" rx="9" fill="#e1e7f0"/>
+<g id="icon-fluent-folder-arrow-right-48-filled-1" data-fmw-icon="fluent/folder_arrow_right_48_filled.svg" data-fmw-icon-sha256="ffe7639b2ef62ab45b674a9a7544eec3d478be71c85b38ae25db280742ddee09" transform="translate(71.15 711.15) scale(1.95228)" fill="url(#ci-blue)"><path d="M4 12.25C4 8.8 6.8 6 10.25 6h6.46c1 0 1.95.4 2.66 1.1l3.38 3.38-5.15 5.15q-.37.37-.89.37H4zm0 6.25v16.25C4 38.2 6.8 41 10.25 41h13.8A13 13 0 0 1 44 24.62v-7.37C43.99 13.8 41.2 11 37.74 11H25.77l-6.4 6.4c-.7.7-1.66 1.1-2.66 1.1zM35 23a11 11 0 1 1 0 22 11 11 0 0 1 0-22m-8 11a1 1 0 0 0 1 1h11.59l-3.3 3.3a1 1 0 0 0 1.42 1.4l5-5a1 1 0 0 0 0-1.4l-5-5a1 1 0 0 0-1.42 1.4l3.3 3.3H28a1 1 0 0 0-1 1"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="190" y="732" font-weight="600" fill="#0b2a5b">Move the user to another OU and its</tspan><tspan x="190" y="765.58" font-weight="600" fill="#0b2a5b">administrators, policies and often its</tspan><tspan x="190" y="799.16" font-weight="600" fill="#0b2a5b">access change.</tspan></text>
+</g>
+<g id="rewrite" data-name="rewrite">
+<path d="M658 451H714V430L770 472L714 514V493H658Z" fill="#8fa3bd"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.37" text-anchor="middle"><tspan x="714" y="350" font-weight="700" fill="#0b2a5b">Rewrite</tspan><tspan x="714" y="375.22" font-weight="700" fill="#0b2a5b">each rule</tspan><tspan x="714" y="400.44" font-weight="700" fill="#0b2a5b">explicitly</tspan></text>
+</g>
+<g id="microsoft-entra-id" data-name="microsoft-entra-id">
+<rect x="777" y="124" width="730" height="769" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="778" y="123.5" width="728" height="767.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="778" y="122" width="728" height="766" rx="11" fill="url(#tB)" stroke="#2176ea" stroke-width="2"/>
+<path d="M778 184V132a10 10 0 0 1 10-10H1496a10 10 0 0 1 10 10V184Z" fill="url(#hB)"/>
+<text x="1142" y="163" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-.1">Microsoft Entra ID: governed by attributes</text>
+<rect x="872" y="204" width="540" height="112" rx="9" fill="#fff" stroke="#8dbdf0" stroke-width="1.8"/>
+<g id="icon-person-2" data-fmw-original="fmw:color:person" transform="translate(894.4 218.4) scale(1.65)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-blue)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-blue)"/></g>
+<text x="996" y="246" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#0b2a5b">User</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95"><tspan x="996" y="274" font-weight="400" fill="#1f2a44">Department, location, employee type,</tspan><tspan x="996" y="299.84" font-weight="400" fill="#1f2a44">extension attributes</tspan></text>
+<g id="connector-1">
+<path d="M1142 376L1130.45 352.2L1142 357.91L1153.55 352.2Z" fill="#1158dc"/>
+<path d="M1142 318L1142 359.34" stroke="#1158dc" stroke-width="7" fill="none" stroke-linecap="round"/></g>
+<text x="1162" y="354" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.37" font-weight="600" fill="#0b3fb8">evaluated by</text>
+<rect x="872" y="382" width="540" height="90" rx="9" fill="#dcebfd" stroke="#4d93e0" stroke-width="2"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(896.31 396.31) scale(1.28)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-blue)" fill-rule="evenodd"/></g>
+<text x="984" y="435" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.42" font-weight="700" fill="#0b2a5b">Membership rules and policy conditions</text>
+<path d="M1142 474V516M906 546V516H1378V546M1142 516V546" stroke="#1158dc" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M895 545.5L906 562L917 545.5Z" fill="#1158dc"/>
+<path d="M1131 545.5L1142 562L1153 545.5Z" fill="#1158dc"/>
+<path d="M1367 545.5L1378 562L1389 545.5Z" fill="#1158dc"/>
+<text x="1162" y="502" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.37" font-weight="600" fill="#0b3fb8">places it in</text>
+<rect x="794" y="564" width="224" height="232" rx="9" fill="#fff" stroke="#4d93e0" stroke-width="2"/>
+<g id="icon-fluent-building-people-24-filled-1" data-fmw-icon="fluent/building_people_24_filled.svg" data-fmw-icon-sha256="6b14921915f1ee606b0540866f0dfe681fec923df9f2709440c3232445dcfe0c" transform="translate(867.66 573.66) scale(3.19464)" fill="url(#ci-blue)"><path d="M4 4.25C4 3.01 5 2 6.25 2h7.5C14.99 2 16 3 16 4.25V9.5h1.75c1.24 0 2.25 1 2.25 2.25v1.3a2.5 2.5 0 0 0-1.62 1.12 3 3 0 1 0-5.05 2.9A3 3 0 0 0 11 20c0 .66.15 1.37.5 2H4.76a.75.75 0 0 1-.75-.75zM8 7.5a1 1 0 1 0 0-2 1 1 0 0 0 0 2m-1 6a1 1 0 1 0 2 0 1 1 0 0 0-2 0M7 10a1 1 0 1 0 2 0 1 1 0 0 0-2 0m4-3.5a1 1 0 1 0 2 0 1 1 0 0 0-2 0m0 3.5a1 1 0 1 0 2 0 1 1 0 0 0-2 0m4.5 7a2 2 0 1 0 0-4 2 2 0 0 0 0 4m0 6c2.57 0 3.5-1.52 3.5-3a2 2 0 0 0-2-2h-3a2 2 0 0 0-2 2c0 1.48.93 3 3.5 3m4-1.02.5.02c2.2 0 3-1.22 3-2.4 0-.88-.72-1.6-1.6-1.6h-2.16c.47.53.76 1.23.76 2 0 .66-.14 1.35-.5 1.98M22 15.5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" text-anchor="middle"><tspan x="906" y="680" font-weight="700" fill="#0b3fb8">Administrative</tspan><tspan x="906" y="705.2" font-weight="700" fill="#0b3fb8">unit</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.32" text-anchor="middle"><tspan x="906" y="744" font-weight="500" fill="#1f2a44">Scopes who may</tspan><tspan x="906" y="769.02" font-weight="500" fill="#1f2a44">manage the user</tspan></text>
+<rect x="1030" y="564" width="224" height="232" rx="9" fill="#fff" stroke="#4d93e0" stroke-width="2"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(1106.36 576.36) scale(1.49)"><circle cx="10.5" cy="16" r="5.6" fill="#2c86f5"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#2c86f5"/><circle cx="37.5" cy="16" r="5.6" fill="#4a14c6"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4a14c6"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" text-anchor="middle"><tspan x="1142" y="680" font-weight="700" fill="#0b3fb8">Dynamic</tspan><tspan x="1142" y="705.2" font-weight="700" fill="#0b3fb8">group</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.32" text-anchor="middle"><tspan x="1142" y="744" font-weight="500" fill="#1f2a44">Targets access</tspan><tspan x="1142" y="769.02" font-weight="500" fill="#1f2a44">and policy</tspan></text>
+<rect x="1266" y="564" width="224" height="232" rx="9" fill="#fff" stroke="#4d93e0" stroke-width="2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(1342.36 576.36) scale(1.49)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-blue)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" text-anchor="middle"><tspan x="1378" y="680" font-weight="700" fill="#0b3fb8">Conditional</tspan><tspan x="1378" y="705.2" font-weight="700" fill="#0b3fb8">Access policy</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.32" text-anchor="middle"><tspan x="1378" y="744" font-weight="500" fill="#1f2a44">Decides each</tspan><tspan x="1378" y="769.02" font-weight="500" fill="#1f2a44">sign-in</tspan></text>
+<rect x="796" y="812" width="692" height="60" rx="8" fill="#cfe4fc"/>
+<text x="1142" y="850" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="700" fill="#0b2a5b" text-anchor="middle" letter-spacing="-.1">Change an attribute and the rules place the user again.</text>
+</g>
+<g id="notes" data-name="notes">
+<rect x="30" y="906" width="430" height="92" rx="9" fill="#eef4fc" stroke="#bcd3ee" stroke-width="1.6"/>
+<circle cx="76" cy="952" r="23" stroke="#c81e1e" stroke-width="5.52" fill="none"/><path d="M60.36 936.36L91.64 967.64" stroke="#c81e1e" stroke-width="5.52"/>
+<text x="122" y="959" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.37" font-weight="700" fill="#0b2a5b">Administrative units can&#x27;t nest</text>
+<rect x="474" y="906" width="470" height="92" rx="9" fill="#eef4fc" stroke="#bcd3ee" stroke-width="1.6"/>
+<g id="icon-fluent-building-people-24-filled-2" data-fmw-icon="fluent/building_people_24_filled.svg" data-fmw-icon-sha256="6b14921915f1ee606b0540866f0dfe681fec923df9f2709440c3232445dcfe0c" transform="translate(492.18 922.18) scale(2.48472)" fill="url(#ci-blue)"><path d="M4 4.25C4 3.01 5 2 6.25 2h7.5C14.99 2 16 3 16 4.25V9.5h1.75c1.24 0 2.25 1 2.25 2.25v1.3a2.5 2.5 0 0 0-1.62 1.12 3 3 0 1 0-5.05 2.9A3 3 0 0 0 11 20c0 .66.15 1.37.5 2H4.76a.75.75 0 0 1-.75-.75zM8 7.5a1 1 0 1 0 0-2 1 1 0 0 0 0 2m-1 6a1 1 0 1 0 2 0 1 1 0 0 0-2 0M7 10a1 1 0 1 0 2 0 1 1 0 0 0-2 0m4-3.5a1 1 0 1 0 2 0 1 1 0 0 0-2 0m0 3.5a1 1 0 1 0 2 0 1 1 0 0 0-2 0m4.5 7a2 2 0 1 0 0-4 2 2 0 0 0 0 4m0 6c2.57 0 3.5-1.52 3.5-3a2 2 0 0 0-2-2h-3a2 2 0 0 0-2 2c0 1.48.93 3 3.5 3m4-1.02.5.02c2.2 0 3-1.22 3-2.4 0-.88-.72-1.6-1.6-1.6h-2.16c.47.53.76 1.23.76 2 0 .66-.14 1.35-.5 1.98M22 15.5a1.5 1.5 0 1 1-3 0 1.5 1.5 0 0 1 3 0"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"><tspan x="566" y="945" font-weight="700" fill="#0b2a5b">They hold users, groups</tspan><tspan x="566" y="971.8" font-weight="700" fill="#0b2a5b">and devices only</tspan></text>
+<rect x="958" y="906" width="548" height="92" rx="9" fill="#eef4fc" stroke="#bcd3ee" stroke-width="1.6"/>
+<path d="M1004 930L1027.52 972H980.48Z" fill="#e07a00" stroke="#e07a00" stroke-width="4.2" stroke-linejoin="round"/>
+<text x="1004" y="966.12" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.75" font-weight="700" fill="#fff" text-anchor="middle">!</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"><tspan x="1050" y="945" font-weight="700" fill="#0b2a5b">Nothing translates one model into</tspan><tspan x="1050" y="971.8" font-weight="700" fill="#0b2a5b">the other automatically</tspan></text>
+</g>
+</svg>

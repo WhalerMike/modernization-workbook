@@ -12,7 +12,77 @@ files. Don't edit `svg/` or `png/` by hand.
 | `<series>/src/` | One source per diagram (`*.flow.yaml`, `*.seq.yaml`, or `*.dot`) | `scripts/diagrams/render.py` |
 | `<series>/svg/` | Web rendering, text converted to outlines so it needs no web font | The site pages (`![caption](…/svg/NAME.svg){fig-alt="…"}`) |
 | `<series>/png/` | 2x rendering on white, tagged 192 dpi | The Word bundles: `scripts/build_bundles.py` embeds `png/NAME.png` in place of `svg/NAME.svg` |
-| `<series>/art/` | Corrected AI-generated images (PNG), where a series uses them | The site pages and the Word bundles, which embed the same file |
+| `<series>/masters/` | Governed editable SVG masters: the one source of each illustrated figure | `scripts/diagrams/build_art.py` |
+| `<series>/art/` | Illustrated figures (PNG): built from a master, or a corrected AI-generated image that has no master yet | The site pages and the Word bundles, which embed the same file |
+
+## Governed editable SVG masters
+
+An illustrated figure has one source, `<series>/masters/<name>.svg`. A person or an AI tool corrects the master, and
+every PNG is built from it: the page's copy, a larger one for print, or one panel for a slide.
+
+```bash
+python scripts/diagrams/build_art.py --check                        # do the masters keep the rules?
+python scripts/diagrams/build_art.py b09-network                    # approved masters -> art/
+python scripts/diagrams/build_art.py --drafts --out /tmp/preview    # look at drafts, 3,072 px wide
+python scripts/diagrams/build_art.py --layers docs/images/diagrams/b09-network/masters/sdwan-four-parts.svg
+python scripts/diagrams/build_art.py --drafts --layer protect-it-first --out /tmp/preview docs/images/diagrams/b09-network/masters/sdwan-four-parts.svg
+```
+
+**What makes it editable.** Lettering is live text in Inter Tight (Inter or Segoe UI where it isn't
+installed); masters drawn before 2027 may still use Open Sans. Each panel is a
+named layer, and each connector, path and icon is its own group. There are only plain shapes: no pictures, filters,
+styles or linked files, so it opens the same in Inkscape, Illustrator, Figma and a browser.
+
+**What makes it governed.** The master carries its own record, and `--check` (run by the unit tests) enforces it:
+
+| Field | Meaning |
+|---|---|
+| `fmw:id` | `<series>/<name>`, the same as its path |
+| `fmw:status` | `draft`, or `approved` once the editor has reviewed it |
+| `fmw:approved-by` | Who approved it. Only the editor adds this; an AI tool never does |
+| `fmw:version`, `fmw:updated` | Raised with each change to an approved master |
+| `fmw:used-in` | The page it belongs to |
+| `fmw:source` | One line for each source, assumption or illustrative value behind the figure |
+| `<title>`, `<desc>` | The figure's name, and the text for its `fig-alt` |
+
+- **Drafts are never built into `art/`**, so a page can't show a figure nobody approved.
+- **A PNG records its master's SHA-256.** Change an approved master without rebuilding, and the check fails. Never edit
+  the PNG.
+- **Changing an approved master's content makes it a draft again** until the editor approves it.
+- **Icons are vendors' own artwork, unaltered**, tagged with `data-icon-id` and `data-icon-sha256`. A product with no
+  icon that may be used gets a plain label. A drawing made for the workbook is tagged `data-fmw-original`.
+- **Ideas and on-premises servers use the workbook's color icons,** in the color of the panel they sit in: purple in a
+  purple panel, slate in a gray one. Active Directory is a blue triangle with three linked circles, and a server is a
+  dark tower. They are drawn in the master and tagged `data-fmw-original="fmw:color:..."`.
+- **Where no color icon fits, use a Fluent icon** from [`assets/figure-icons/`](../../../assets/figure-icons/README.md),
+  tagged with `data-fmw-icon` and `data-fmw-icon-sha256` and filled with the panel's color. `--check` compares its shapes
+  with the file.
+- **A product keeps its own logo, unaltered,** and the logo stands only for that product, never for an idea.
+
+### Overviews and point images
+
+A figure can be read at two sizes. The **overview** is the whole master, near the start of its section. A **point
+image** is a close-up of it that makes one point, beside the paragraph it explains. The master records each one, and
+`build_art.py` builds it beside the overview as `art/<name>--<point>.png`, so a correction reaches both:
+
+```xml
+<fmw:point id="ticket-outlives-decision" view="26 400 700 370" hide="connector-2">A ticket can outlive the decision behind it: ...</fmw:point>
+```
+
+`view` is the part to show (x, y, width, height in the master's units), `hide` lists ids to leave out, such as an arrow
+the edge would cut, and the text is the caption. `--check` fails when an edge cuts through a word, a picture is stale,
+or the page's caption differs from the master's.
+
+- **One image, one claim.** The caption is a full sentence that states the point. If you can't write it, leave the
+  image out.
+- **Use one where it helps:** a sequence, a comparison, a limit or number, a cause and its effect, or a common mistake.
+  Lists and definitions stay as text.
+- **Keep it apart from its overview,** or it only says the same thing twice.
+- **Keep it small:** about five elements, readable at half a page in Word. Set `width=` on the page so its lettering is
+  close to the size of the text around it.
+- **At most one in a section and about four in a chapter.**
+- **The editor approves each new point image** by reviewing the pull request that adds it. The drawing's own approval
+  doesn't cover it, so don't turn on auto-merge for that pull request.
 
 ## Corrected AI-generated images
 

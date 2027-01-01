@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1024" height="1470" viewBox="0 0 1024 1470" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Seven phases, six gates</title>
+<desc id="figure-desc">Seven stacked bars joined by arrows through six gates, each bar tagged with its phase in the master plan. Phase 0, Pre-flight: platform host, assessment and repository; master plan phases 0 and 1. Gate G0, Ready to Plan. Phase 1, Foundation: designs approved, identity and baseline built; master plan phase 2. Gate G1, Foundation Complete. Phase 2, Pilot division: the whole pattern on one representative scope; master plan phase 3. Gate G2, Pilot Clean. Phase 3, General rollout, wave by wave to every division; master plan phase 4. Gate G3, Rollout Complete. Phase 4, Legacy retirement: GPOs, AD FS, AD CS issuance, forwarders and trusts; master plan phase 5. Gate G4, Legacy Quiet. Phase 5, AD DS retirement, or a documented Kerberos island with an end date; not in the master plan. Gate G5, AD Retired. Phase 6, Steady state: assess, plan and check drift on a cadence; master plan phase 6.</desc>
+<metadata id="figure-record">
+  <fmw:id>b00-orientation/ch05-phase-mapping</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b00-orientation/05-the-program-plan.md</fmw:used-in>
+  <fmw:source>docs/books/b00-orientation/05-the-program-plan.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b00-orientation/svg/ch05-phase-mapping.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="cl-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#2c86f5"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1024" height="1470" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="512" y="58" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="48.3" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Seven Phases, Six Gates</text>
+<text x="512" y="98" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">With the master plan&#x27;s phases mapped onto them.</text>
+</g>
+<g id="phase-0-pre-flight" data-name="phase-0-pre-flight">
+<rect x="39" y="128" width="946" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="40" y="127.5" width="944" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="40" y="126" width="944" height="126" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(66 145) scale(1.83)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-slate)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="184" y="180" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#33475f">Phase 0: Pre-flight</text>
+<text x="184" y="220" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Platform host, assessment, repository</text>
+<rect x="763.62" y="140" width="202.38" height="34.2" rx="17.1" fill="#fff" stroke="#8fa3bd" stroke-width="1.6"/>
+<text x="864.81" y="163.4" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#33475f" text-anchor="middle">Master plan 0 and 1</text>
+</g>
+<g id="gates" data-name="gates">
+<path d="M512 255L512 306.1" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M499 303.5L512 323L525 303.5Z" fill="#5b6f8c"/>
+<rect x="394" y="265" width="236" height="0.1" rx="0" fill="none"/>
+<rect x="358.01" y="266" width="307.99" height="44" rx="22" fill="#fff" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M384.01 258L414.01 288L384.01 318L354.01 288Z" fill="url(#hP)" stroke="#fff" stroke-width="2"/>
+<text x="384.01" y="295.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.42" font-weight="700" fill="#fff" text-anchor="middle">G0</text>
+<text x="426.01" y="297" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#5a1fcf">Ready to Plan</text>
+<path d="M512 455L512 506.1" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M499 503.5L512 523L525 503.5Z" fill="#5b6f8c"/>
+<rect x="394" y="465" width="236" height="0.1" rx="0" fill="none"/>
+<rect x="308.47" y="466" width="407.05" height="44" rx="22" fill="#fff" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M334.47 458L364.47 488L334.47 518L304.47 488Z" fill="url(#hP)" stroke="#fff" stroke-width="2"/>
+<text x="334.47" y="495.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.42" font-weight="700" fill="#fff" text-anchor="middle">G1</text>
+<text x="376.47" y="497" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#5a1fcf">Foundation Complete</text>
+<path d="M512 655L512 706.1" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M499 703.5L512 723L525 703.5Z" fill="#5b6f8c"/>
+<rect x="394" y="665" width="236" height="0.1" rx="0" fill="none"/>
+<rect x="376.48" y="666" width="271.03" height="44" rx="22" fill="#fff" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M402.48 658L432.48 688L402.48 718L372.48 688Z" fill="url(#hP)" stroke="#fff" stroke-width="2"/>
+<text x="402.48" y="695.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.42" font-weight="700" fill="#fff" text-anchor="middle">G2</text>
+<text x="444.48" y="697" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#5a1fcf">Pilot Clean</text>
+<path d="M512 855L512 906.1" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M499 903.5L512 923L525 903.5Z" fill="#5b6f8c"/>
+<rect x="394" y="865" width="236" height="0.1" rx="0" fill="none"/>
+<rect x="335.16" y="866" width="353.68" height="44" rx="22" fill="#fff" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M361.16 858L391.16 888L361.16 918L331.16 888Z" fill="url(#hP)" stroke="#fff" stroke-width="2"/>
+<text x="361.16" y="895.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.42" font-weight="700" fill="#fff" text-anchor="middle">G3</text>
+<text x="403.16" y="897" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#5a1fcf">Rollout Complete</text>
+<path d="M512 1055L512 1106.1" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M499 1103.5L512 1123L525 1103.5Z" fill="#5b6f8c"/>
+<rect x="394" y="1065" width="236" height="0.1" rx="0" fill="none"/>
+<rect x="362.67" y="1066" width="298.66" height="44" rx="22" fill="#fff" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M388.67 1058L418.67 1088L388.67 1118L358.67 1088Z" fill="url(#hP)" stroke="#fff" stroke-width="2"/>
+<text x="388.67" y="1095.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.42" font-weight="700" fill="#fff" text-anchor="middle">G4</text>
+<text x="430.67" y="1097" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#5a1fcf">Legacy Quiet</text>
+<path d="M512 1255L512 1306.1" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M499 1303.5L512 1323L525 1303.5Z" fill="#5b6f8c"/>
+<rect x="394" y="1265" width="236" height="0.1" rx="0" fill="none"/>
+<rect x="376.33" y="1266" width="271.34" height="44" rx="22" fill="#fff" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M402.33 1258L432.33 1288L402.33 1318L372.33 1288Z" fill="url(#hP)" stroke="#fff" stroke-width="2"/>
+<text x="402.33" y="1295.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.42" font-weight="700" fill="#fff" text-anchor="middle">G5</text>
+<text x="444.33" y="1297" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#5a1fcf">AD Retired</text>
+</g>
+<g id="phase-1-foundation" data-name="phase-1-foundation">
+<rect x="39" y="328" width="946" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="40" y="327.5" width="944" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="40" y="326" width="944" height="126" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-office-1" data-fmw-original="fmw:color:office" transform="translate(66 345) scale(1.83)"><rect x="4" y="16" width="17" height="28" rx="1.5" fill="url(#cl-blue)"/><rect x="22.5" y="3" width="21" height="41" rx="1.5" fill="url(#ci-blue)"/><path d="M8.5 23H16.5M8.5 29.5H16.5M8.5 36H16.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="27" y="8.5" width="4" height="4" rx="0.5" fill="#fff"/><rect x="35" y="8.5" width="4" height="4" rx="0.5" fill="#fff"/><rect x="27" y="16" width="4" height="4" rx="0.5" fill="#fff"/><rect x="35" y="16" width="4" height="4" rx="0.5" fill="#fff"/><rect x="27" y="23.5" width="4" height="4" rx="0.5" fill="#fff"/><rect x="35" y="23.5" width="4" height="4" rx="0.5" fill="#fff"/><rect x="27" y="31" width="4" height="4" rx="0.5" fill="#fff"/><rect x="35" y="31" width="4" height="4" rx="0.5" fill="#fff"/><rect x="1.5" y="43" width="45" height="2.6" rx="1" fill="url(#ci-blue)"/></g>
+<text x="184" y="380" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#0b3fb8">Phase 1: Foundation</text>
+<text x="184" y="420" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Designs approved; identity and baseline built</text>
+<rect x="817.36" y="340" width="148.64" height="34.2" rx="17.1" fill="#fff" stroke="#2f7fe8" stroke-width="1.6"/>
+<text x="891.68" y="363.4" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#0b3fb8" text-anchor="middle">Master plan 2</text>
+</g>
+<g id="phase-2-pilot-division" data-name="phase-2-pilot-division">
+<rect x="39" y="528" width="946" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="40" y="527.5" width="944" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="40" y="526" width="944" height="126" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-rocket-48-filled-1" data-fmw-icon="fluent/rocket_48_filled.svg" data-fmw-icon-sha256="0d2b53b75c16ca861dcbeedb3bacd8d2deb1846f1a8216d7abc76b5b14a13d31" transform="translate(57.94 536.94) scale(2.16920)" fill="url(#ci-blue)"><path d="M14.37 38.87a1.25 1.25 0 0 1 1.76 1.76l-2.5 2.5a1.25 1.25 0 1 1-1.76-1.76zm-3.5-3.5a1.25 1.25 0 0 1 1.76 1.76l-4.5 4.5a1.25 1.25 0 1 1-1.76-1.76zM36.75 5C40.2 5 43 7.8 43 11.25v1.54c0 4.3-1.71 8.44-4.76 11.49l-1.35 1.34a7.25 7.25 0 0 1-1 9l-3 3.01c-.5.5-1.29.5-1.77 0l-3.14-3.13c-1.27.98-3.11.89-4.28-.28l-.42-.43-2.21 3.61a1.25 1.25 0 0 1-1.95.23l-8.75-8.75a1.25 1.25 0 0 1 .23-1.95l3.6-2.2-.42-.43a3.25 3.25 0 0 1-.28-4.28l-3.13-3.14a1.25 1.25 0 0 1 0-1.76l3-3.01a7.25 7.25 0 0 1 9-1l1.35-1.35A16.3 16.3 0 0 1 35.22 5zM7.37 31.87a1.25 1.25 0 1 1 1.76 1.76l-2.5 2.5a1.25 1.25 0 1 1-1.76-1.76zM35.2 7.5c-3.64 0-7.14 1.45-9.72 4.03l-9.94 9.94c-.3.3-.3.77 0 1.06l9.92 9.92c.3.3.77.3 1.06 0l9.94-9.94a13.8 13.8 0 0 0 4.03-9.72v-1.54a3.75 3.75 0 0 0-3.75-3.75zm-5.71 6a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
+<text x="184" y="580" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#0b3fb8">Phase 2: Pilot division</text>
+<text x="184" y="620" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">The whole pattern on one representative scope</text>
+<rect x="817.36" y="540" width="148.64" height="34.2" rx="17.1" fill="#fff" stroke="#2f7fe8" stroke-width="1.6"/>
+<text x="891.68" y="563.4" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#0b3fb8" text-anchor="middle">Master plan 3</text>
+</g>
+<g id="phase-3-general-rollout" data-name="phase-3-general-rollout">
+<rect x="39" y="728" width="946" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="40" y="727.5" width="944" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="40" y="726" width="944" height="126" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(66 745) scale(1.83)"><circle cx="10.5" cy="16" r="5.6" fill="#2c86f5"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#2c86f5"/><circle cx="37.5" cy="16" r="5.6" fill="#4a14c6"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4a14c6"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="184" y="780" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#0b3fb8">Phase 3: General rollout</text>
+<text x="184" y="820" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Wave by wave to every division</text>
+<rect x="817.36" y="740" width="148.64" height="34.2" rx="17.1" fill="#fff" stroke="#2f7fe8" stroke-width="1.6"/>
+<text x="891.68" y="763.4" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#0b3fb8" text-anchor="middle">Master plan 4</text>
+</g>
+<g id="phase-4-legacy-retirement" data-name="phase-4-legacy-retirement">
+<rect x="39" y="928" width="946" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="40" y="927.5" width="944" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="40" y="926" width="944" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-archive-48-filled-1" data-fmw-icon="fluent/archive_48_filled.svg" data-fmw-icon-sha256="fc7bf5cb388bd6c247e787641ed08f9ac109e23b4023ac67b8e17b03b8dc6469" transform="translate(57.94 936.94) scale(2.16920)" fill="url(#ci-orange)"><path d="M8 17.4q.48.1 1 .1h30q.52 0 1-.1v18.35C40 39.2 37.2 42 33.75 42h-19.5A6.25 6.25 0 0 1 8 35.75zM20.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5zM39 6a3 3 0 0 1 3 3v3.5a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/></g>
+<text x="184" y="980" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#a04a00">Phase 4: Legacy retirement</text>
+<text x="184" y="1020" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">GPOs, AD FS, AD CS issuance, forwarders, trusts</text>
+<rect x="817.36" y="940" width="148.64" height="34.2" rx="17.1" fill="#fff" stroke="#e08a35" stroke-width="1.6"/>
+<text x="891.68" y="963.4" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#a04a00" text-anchor="middle">Master plan 5</text>
+</g>
+<g id="phase-5-ad-ds-retirement" data-name="phase-5-ad-ds-retirement">
+<rect x="39" y="1128" width="946" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="40" y="1127.5" width="944" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="40" y="1126" width="944" height="126" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="99.72" cy="1228.13" rx="32.52" ry="2.51" fill="#0b1a33" opacity=".16"/>
+<path d="M69.52 1148.7L96.24 1142.86V1229.48L69.52 1222.75Z" fill="url(#tw-side)"/><path d="M69.52 1148.7L95.08 1139.72L127.6 1142.86V1144.43H96.24Z" fill="#5a667a"/>
+<path d="M96.24 1142.86H127.6V1226.79L96.24 1229.48Z" fill="url(#tw-front)"/><path d="M96.24 1142.86V1229.48" stroke="#7b889d" stroke-width="0.7"/>
+<rect x="99.37" y="1148.7" width="25.09" height="6.1" rx="0.46" fill="#0a0e15" stroke="#3d4859" stroke-width="0.29"/>
+<rect x="100.38" y="1153.18" width="23.08" height="0.99" rx="0.36" fill="url(#tw-led)"/>
+<rect x="99.37" y="1156.06" width="25.09" height="6.1" rx="0.46" fill="#0a0e15" stroke="#3d4859" stroke-width="0.29"/>
+<rect x="100.38" y="1160.54" width="23.08" height="0.99" rx="0.36" fill="url(#tw-led)"/>
+<rect x="99.37" y="1163.42" width="25.09" height="6.1" rx="0.46" fill="#0a0e15" stroke="#3d4859" stroke-width="0.29"/>
+<rect x="100.38" y="1167.9" width="23.08" height="0.99" rx="0.36" fill="url(#tw-led)"/>
+<rect x="99.37" y="1170.78" width="25.09" height="6.1" rx="0.46" fill="#0a0e15" stroke="#3d4859" stroke-width="0.29"/>
+<rect x="100.38" y="1175.26" width="23.08" height="0.99" rx="0.36" fill="url(#tw-led)"/>
+<rect x="99.37" y="1178.14" width="25.09" height="6.1" rx="0.46" fill="#0a0e15" stroke="#3d4859" stroke-width="0.29"/>
+<rect x="100.38" y="1182.63" width="23.08" height="0.99" rx="0.36" fill="url(#tw-led)"/>
+<rect x="99.37" y="1187.29" width="25.09" height="29.62" rx="0.46" fill="#0a0e15" stroke="#323c4b" stroke-width="0.29"/>
+<rect x="100.63" y="1188.91" width="22.58" height="0.81" rx="0.18" fill="#2b3442"/>
+<rect x="100.63" y="1191.38" width="22.58" height="0.81" rx="0.18" fill="#2b3442"/>
+<rect x="100.63" y="1193.85" width="22.58" height="0.81" rx="0.18" fill="#2b3442"/>
+<rect x="100.63" y="1196.31" width="22.58" height="0.81" rx="0.18" fill="#2b3442"/>
+<rect x="100.63" y="1198.78" width="22.58" height="0.81" rx="0.18" fill="#2b3442"/>
+<rect x="100.63" y="1201.25" width="22.58" height="0.81" rx="0.18" fill="#2b3442"/>
+<rect x="100.63" y="1203.72" width="22.58" height="0.81" rx="0.18" fill="#2b3442"/>
+<rect x="100.63" y="1206.19" width="22.58" height="0.81" rx="0.18" fill="#2b3442"/>
+<rect x="100.63" y="1208.66" width="22.58" height="0.81" rx="0.18" fill="#2b3442"/>
+<rect x="100.63" y="1211.12" width="22.58" height="0.81" rx="0.18" fill="#2b3442"/>
+<rect x="100.63" y="1213.59" width="22.58" height="0.81" rx="0.18" fill="#2b3442"/>
+<circle cx="111.92" cy="1222.3" r="1.51" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.64"/></g>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(95.92 1174.92) scale(1.32)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="184" y="1180" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#b01616">Phase 5: AD DS retirement</text>
+<text x="184" y="1220" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Or a documented Kerberos island with an end date</text>
+<rect x="736.4" y="1140" width="229.6" height="34.2" rx="17.1" fill="#fff" stroke="#e46a6a" stroke-width="1.6"/>
+<text x="851.2" y="1163.4" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#b01616" text-anchor="middle">Not in the master plan</text>
+</g>
+<g id="phase-6-steady-state" data-name="phase-6-steady-state">
+<rect x="39" y="1328" width="946" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="40" y="1327.5" width="944" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="40" y="1326" width="944" height="126" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-sync-24-filled-1" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(57.94 1336.94) scale(4.33840)" fill="url(#ci-green)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<text x="184" y="1380" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#076540">Phase 6: Steady state</text>
+<text x="184" y="1420" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Assess, plan and check drift on a cadence</text>
+<rect x="817.36" y="1340" width="148.64" height="34.2" rx="17.1" fill="#fff" stroke="#22a86d" stroke-width="1.6"/>
+<text x="891.68" y="1363.4" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#076540" text-anchor="middle">Master plan 6</text>
+</g>
+</svg>

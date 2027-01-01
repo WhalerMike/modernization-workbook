@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1024" viewBox="0 0 1536 1024" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Informed Network Routing: Who Gets It</title>
+<desc id="figure-desc">Side by side. In commercial Microsoft 365, Microsoft tells the SD-WAN how well each circuit serves Outlook, Teams and files, and the SD-WAN sends circuit details and usage back. In GCC Moderate neither feed exists, so the edge chooses a path with its own probes alone.</desc>
+<metadata id="figure-record">
+  <fmw:id>b09-network/ch12-informed-network-routing</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b09-network/12-microsoft-365-traffic.md</fmw:used-in>
+  <fmw:source>docs/books/b09-network/12-microsoft-365-traffic.md</fmw:source>
+  <fmw:source>Microsoft Learn, Microsoft 365 informed network routing</fmw:source>
+  <fmw:source>docs/books/guides/cisco-sdwan-implementation.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0a4a9c"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f3f8c"/><stop offset="1" stop-color="#082a63"/></linearGradient><linearGradient id="hA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d08a10"/><stop offset="1" stop-color="#b06a00"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="cl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d6eafd"/></linearGradient><linearGradient id="bd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1b5cb0"/><stop offset="1" stop-color="#0a2f6b"/></linearGradient><linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8ecef"/><stop offset="1" stop-color="#8b959e"/></linearGradient><linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#dfe4e8"/><stop offset="0.2" stop-color="#f7f9fa"/><stop offset="0.5" stop-color="#a9b2ba"/><stop offset="1" stop-color="#7c868f"/></linearGradient><linearGradient id="hole" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5b6670"/><stop offset="1" stop-color="#aab4bc"/></linearGradient><linearGradient id="pB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d63c4"/><stop offset="0.45" stop-color="#2f93ee"/><stop offset="1" stop-color="#0a55ad"/></linearGradient><linearGradient id="pS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#64748b"/><stop offset="0.45" stop-color="#9aa9bc"/><stop offset="1" stop-color="#526075"/></linearGradient></defs>
+<rect id="background" width="1536" height="1024" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="47" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="40" font-weight="700" fill="#0b2a5b" text-anchor="middle" letter-spacing="-0.6">Informed Network Routing: Who Gets It</text>
+<text x="768" y="80" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18" font-weight="400" fill="#33507d" text-anchor="middle">Microsoft can tell an SD-WAN how well each circuit serves Microsoft 365. GCC Moderate tenants don&#x27;t get that feed.</text>
+</g>
+<g id="commercial-microsoft-365" data-name="commercial-microsoft-365">
+<rect x="15" y="100" width="746" height="443" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="16" y="99.5" width="744" height="441.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="16" y="98" width="744" height="440" rx="10" fill="url(#tG)" stroke="#a5dcc0" stroke-width="1.8"/>
+<path d="M16 140V108a10 10 0 0 1 10-10H750a10 10 0 0 1 10 10V140Z" fill="url(#hG)"/>
+<text x="34" y="127" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#fff">Commercial Microsoft 365</text>
+<g id="field-office-1" data-fmw-original="fmw:place:field-office">
+<rect x="45.76" y="274.4" width="16.32" height="71.04" rx="2" fill="url(#bd)"/>
+<rect x="109.12" y="283.04" width="21.12" height="62.4" rx="2" fill="url(#bd)"/>
+<rect x="61.12" y="263.84" width="49.92" height="81.6" rx="1" fill="url(#bd)"/>
+<path d="M59.2 263.84L86.08 244.64L112.96 263.84Z" fill="#0a2f6b"/>
+<rect x="68.8" y="270.56" width="8.64" height="9.6" rx="1.5" fill="#dcecff"/>
+<rect x="81.28" y="270.56" width="8.64" height="9.6" rx="1.5" fill="#dcecff"/>
+<rect x="93.76" y="270.56" width="8.64" height="9.6" rx="1.5" fill="#dcecff"/>
+<rect x="68.8" y="286.88" width="8.64" height="9.6" rx="1.5" fill="#dcecff"/>
+<rect x="81.28" y="286.88" width="8.64" height="9.6" rx="1.5" fill="#dcecff"/>
+<rect x="93.76" y="286.88" width="8.64" height="9.6" rx="1.5" fill="#dcecff"/>
+<rect x="68.8" y="303.2" width="8.64" height="9.6" rx="1.5" fill="#dcecff"/>
+<rect x="81.28" y="303.2" width="8.64" height="9.6" rx="1.5" fill="#dcecff"/>
+<rect x="93.76" y="303.2" width="8.64" height="9.6" rx="1.5" fill="#dcecff"/>
+<rect x="115.84" y="290.72" width="8.64" height="9.6" rx="1.5" fill="#dcecff"/>
+<rect x="115.84" y="307.04" width="8.64" height="9.6" rx="1.5" fill="#dcecff"/>
+<rect x="115.84" y="323.36" width="8.64" height="9.6" rx="1.5" fill="#dcecff"/>
+<rect x="68.8" y="320.48" width="8.64" height="16.32" rx="1.5" fill="#dcecff"/>
+<rect x="94.72" y="320.48" width="8.64" height="16.32" rx="1.5" fill="#dcecff"/>
+<rect x="81.28" y="322.4" width="10.56" height="23.04" rx="1" fill="#061f4a"/>
+<rect x="40.96" y="344.48" width="94.08" height="5.76" rx="2" fill="#0a2f6b"/>
+</g>
+<text x="88" y="378" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#0b2a5b" text-anchor="middle">Field office</text>
+<g id="connector-1">
+<path d="M162 298L148.4 304.6L151.66 298L148.4 291.4Z" fill="#0b5cb8"/>
+<path d="M140 298L152.48 298" stroke="#0b5cb8" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<g id="sdwan-edge-1" data-fmw-original="fmw:network:sdwan-edge">
+<rect x="174" y="262" width="76" height="77" rx="13.68" fill="#0b2a5b" opacity=".16"/>
+<rect x="174" y="260" width="76" height="76" rx="13.68" fill="url(#hB)"/>
+<rect x="177" y="263" width="70" height="30.4" rx="10.64" fill="#fff" opacity=".1"/>
+<path d="M220.22 298L237.68 298M229.46 290.81L237.68 298L229.46 305.19M203.78 298L186.32 298M194.54 305.19L186.32 298L194.54 290.81M212 306.22L212 323.68M204.81 315.46L212 323.68L219.19 315.46M212 289.78L212 272.32M219.19 280.54L212 272.32L204.81 280.54" stroke="#fff" stroke-width="4.31" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="212" y="358" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#0b2a5b" text-anchor="middle">SD-WAN edge</text>
+<g id="path-1">
+<rect x="287.6" y="240" width="210.8" height="40" rx="0" fill="url(#steel)"/>
+<rect x="287.6" y="245.2" width="210.8" height="29.6" rx="0" fill="url(#pB)"/>
+<rect x="287.6" y="246.8" width="210.8" height="5.2" rx="0" fill="#fff" opacity=".28"/>
+<path d="M484.8 237H498.4A9.6 23 0 0 1 498.4 283H484.8A9.6 23 0 0 0 484.8 237Z" fill="url(#steel)" stroke="#7d8791" stroke-width=".8"/>
+<path d="M287.6 237H301.2A9.6 23 0 0 1 301.2 283H287.6Z" fill="url(#steel)" stroke="#7d8791" stroke-width=".8"/><ellipse cx="287.6" cy="260" rx="9.6" ry="23" fill="url(#rim)" stroke="#7d8791" stroke-width="1"/><ellipse cx="287.6" cy="260" rx="6.91" ry="15.6" fill="url(#hole)"/></g>
+<g id="path-2">
+<rect x="285.68" y="318" width="214.64" height="32" rx="0" fill="url(#steel)"/>
+<rect x="285.68" y="322.16" width="214.64" height="23.68" rx="0" fill="url(#pS)"/>
+<rect x="285.68" y="323.44" width="214.64" height="4.16" rx="0" fill="#fff" opacity=".28"/>
+<path d="M489.44 315H500.32A7.68 19 0 0 1 500.32 353H489.44A7.68 19 0 0 0 489.44 315Z" fill="url(#steel)" stroke="#7d8791" stroke-width=".8"/>
+<path d="M285.68 315H296.56A7.68 19 0 0 1 296.56 353H285.68Z" fill="url(#steel)" stroke="#7d8791" stroke-width=".8"/><ellipse cx="285.68" cy="334" rx="7.68" ry="19" fill="url(#rim)" stroke="#7d8791" stroke-width="1"/><ellipse cx="285.68" cy="334" rx="5.53" ry="12.48" fill="url(#hole)"/></g>
+<rect x="328" y="253.6" width="16" height="16" rx="2.72" fill="#04142e" opacity=".28"/>
+<rect x="328" y="252" width="16" height="16" rx="2.72" fill="#fff" stroke="#fff" stroke-width="1.6"/>
+<rect x="364" y="253.6" width="16" height="16" rx="2.72" fill="#04142e" opacity=".28"/>
+<rect x="364" y="252" width="16" height="16" rx="2.72" fill="#fff" stroke="#fff" stroke-width="1.6"/>
+<rect x="400" y="253.6" width="16" height="16" rx="2.72" fill="#04142e" opacity=".28"/>
+<rect x="400" y="252" width="16" height="16" rx="2.72" fill="#fff" stroke="#fff" stroke-width="1.6"/>
+<rect x="436" y="253.6" width="16" height="16" rx="2.72" fill="#04142e" opacity=".28"/>
+<rect x="436" y="252" width="16" height="16" rx="2.72" fill="#fff" stroke="#fff" stroke-width="1.6"/>
+<rect x="330" y="329.6" width="12" height="12" rx="2.04" fill="#04142e" opacity=".28"/>
+<rect x="330" y="328" width="12" height="12" rx="2.04" fill="#fff" stroke="#fff" stroke-width="1.6"/>
+<rect x="378" y="329.6" width="12" height="12" rx="2.04" fill="#04142e" opacity=".28"/>
+<rect x="378" y="328" width="12" height="12" rx="2.04" fill="#fff" stroke="#fff" stroke-width="1.6"/>
+<rect x="426" y="329.6" width="12" height="12" rx="2.04" fill="#04142e" opacity=".28"/>
+<rect x="426" y="328" width="12" height="12" rx="2.04" fill="#fff" stroke="#fff" stroke-width="1.6"/>
+<g id="connector-2">
+<path d="M254 290C268 286 264 260 276 260" stroke="#0b5cb8" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-3">
+<path d="M254 306C268 310 264 334 276 334" stroke="#64748b" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-4">
+<path d="M540 288L525.11 290.61L530.06 285.16L528.74 277.92Z" fill="#0b5cb8"/>
+<path d="M512 260C530 260 526 284 530.85 285.38" stroke="#0b5cb8" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-5">
+<path d="M540 302L528.74 312.08L530.06 304.84L525.11 299.39Z" fill="#64748b"/>
+<path d="M512 334C530 334 526 306 530.85 304.62" stroke="#64748b" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<g id="cloud-1"><path d="M594.67 332C566.33 332 551.33 313.67 551.33 293.67C551.33 273.67 566.33 259.5 586.33 258.67C589.67 230.33 614.67 212 643 212C666.33 212 686.33 224.5 695.5 245.33C724.67 243.67 744.67 263.67 744.67 290.33C744.67 315.33 726.33 332 701.33 332Z" fill="#0b2a5b" opacity=".1"/><path d="M594.67 329C566.33 329 551.33 310.67 551.33 290.67C551.33 270.67 566.33 256.5 586.33 255.67C589.67 227.33 614.67 209 643 209C666.33 209 686.33 221.5 695.5 242.33C724.67 240.67 744.67 260.67 744.67 287.33C744.67 312.33 726.33 329 701.33 329Z" fill="url(#cl)" stroke="#7db7ee" stroke-width="2.4"/></g>
+<text x="650" y="266" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#0b2a5b" text-anchor="middle">Microsoft 365</text>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.5" text-anchor="middle"><tspan x="650" y="288" font-weight="600" fill="#0b5cb8">Outlook, Teams</tspan><tspan x="650" y="305.55" font-weight="600" fill="#0b5cb8">and OneDrive</tspan></text>
+<text x="393" y="308" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#0b5cb8" text-anchor="middle">its own probes</text>
+<g id="connector-11">
+<path d="M214 246L215.95 227.2L220.81 235.02L229.97 235.9Z" fill="#0a7a4b"/>
+<path d="M616 196C560 146 276 146 220.27 235.89" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linecap="round"/></g>
+<rect x="285" y="152" width="264" height="49" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="286" y="151.5" width="262" height="47.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="286" y="150" width="262" height="46" rx="9" fill="#fff" stroke="#0a7a4b" stroke-width="1.8"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14.2" text-anchor="middle"><tspan x="417" y="169" font-weight="700" fill="#0a7a4b">How well each circuit serves</tspan><tspan x="417" y="186.75" font-weight="700" fill="#0a7a4b">Outlook, Teams and files</tspan></text>
+<g id="connector-12">
+<path d="M632 366L625.04 383.57L622.48 374.73L613.89 371.41Z" fill="#5b2fc0"/>
+<path d="M212 372C280 432 560 432 623.23 374.04" stroke="#5b2fc0" stroke-width="5" fill="none" stroke-linecap="round"/></g>
+<rect x="295" y="398" width="244" height="49" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="296" y="397.5" width="242" height="47.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="296" y="396" width="242" height="46" rx="9" fill="#fff" stroke="#5b2fc0" stroke-width="1.8"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14.2" text-anchor="middle"><tspan x="417" y="415" font-weight="700" fill="#5b2fc0">Circuit details and usage</tspan><tspan x="417" y="432.75" font-weight="700" fill="#5b2fc0">from the SD-WAN</tspan></text>
+<rect x="34" y="470" width="708" height="52" rx="9" fill="#fff" stroke="#a5dcc0" stroke-width="1.6"/>
+<circle cx="58" cy="496" r="12" fill="#0a7a4b"/><path d="M52.48 496.48L56.32 500.56L63.52 492.16" stroke="#fff" stroke-width="2.76" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="80" y="502" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#0a7a4b">The edge chooses with its own probes and Microsoft&#x27;s view of each circuit.</text>
+</g>
+<g id="gcc-moderate" data-name="gcc-moderate">
+<rect x="775" y="100" width="746" height="443" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="776" y="99.5" width="744" height="441.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="776" y="98" width="744" height="440" rx="10" fill="url(#tA)" stroke="#ecc77e" stroke-width="1.8"/>
+<path d="M776 140V108a10 10 0 0 1 10-10H1510a10 10 0 0 1 10 10V140Z" fill="url(#hA)"/>
+<text x="794" y="127" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#fff">GCC Moderate</text>
+<g id="field-office-2" data-fmw-original="fmw:place:field-office">
+<rect x="805.76" y="274.4" width="16.32" height="71.04" rx="2" fill="url(#bd)"/>
+<rect x="869.12" y="283.04" width="21.12" height="62.4" rx="2" fill="url(#bd)"/>
+<rect x="821.12" y="263.84" width="49.92" height="81.6" rx="1" fill="url(#bd)"/>
+<path d="M819.2 263.84L846.08 244.64L872.96 263.84Z" fill="#0a2f6b"/>
+<rect x="828.8" y="270.56" width="8.64" height="9.6" rx="1.5" fill="#dcecff"/>
+<rect x="841.28" y="270.56" width="8.64" height="9.6" rx="1.5" fill="#dcecff"/>
+<rect x="853.76" y="270.56" width="8.64" height="9.6" rx="1.5" fill="#dcecff"/>
+<rect x="828.8" y="286.88" width="8.64" height="9.6" rx="1.5" fill="#dcecff"/>
+<rect x="841.28" y="286.88" width="8.64" height="9.6" rx="1.5" fill="#dcecff"/>
+<rect x="853.76" y="286.88" width="8.64" height="9.6" rx="1.5" fill="#dcecff"/>
+<rect x="828.8" y="303.2" width="8.64" height="9.6" rx="1.5" fill="#dcecff"/>
+<rect x="841.28" y="303.2" width="8.64" height="9.6" rx="1.5" fill="#dcecff"/>
+<rect x="853.76" y="303.2" width="8.64" height="9.6" rx="1.5" fill="#dcecff"/>
+<rect x="875.84" y="290.72" width="8.64" height="9.6" rx="1.5" fill="#dcecff"/>
+<rect x="875.84" y="307.04" width="8.64" height="9.6" rx="1.5" fill="#dcecff"/>
+<rect x="875.84" y="323.36" width="8.64" height="9.6" rx="1.5" fill="#dcecff"/>
+<rect x="828.8" y="320.48" width="8.64" height="16.32" rx="1.5" fill="#dcecff"/>
+<rect x="854.72" y="320.48" width="8.64" height="16.32" rx="1.5" fill="#dcecff"/>
+<rect x="841.28" y="322.4" width="10.56" height="23.04" rx="1" fill="#061f4a"/>
+<rect x="800.96" y="344.48" width="94.08" height="5.76" rx="2" fill="#0a2f6b"/>
+</g>
+<text x="848" y="378" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#0b2a5b" text-anchor="middle">Field office</text>
+<g id="connector-6">
+<path d="M922 298L908.4 304.6L911.66 298L908.4 291.4Z" fill="#0b5cb8"/>
+<path d="M900 298L912.48 298" stroke="#0b5cb8" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<g id="sdwan-edge-2" data-fmw-original="fmw:network:sdwan-edge">
+<rect x="934" y="262" width="76" height="77" rx="13.68" fill="#0b2a5b" opacity=".16"/>
+<rect x="934" y="260" width="76" height="76" rx="13.68" fill="url(#hB)"/>
+<rect x="937" y="263" width="70" height="30.4" rx="10.64" fill="#fff" opacity=".1"/>
+<path d="M980.22 298L997.68 298M989.46 290.81L997.68 298L989.46 305.19M963.78 298L946.32 298M954.54 305.19L946.32 298L954.54 290.81M972 306.22L972 323.68M964.81 315.46L972 323.68L979.19 315.46M972 289.78L972 272.32M979.19 280.54L972 272.32L964.81 280.54" stroke="#fff" stroke-width="4.31" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="972" y="358" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#0b2a5b" text-anchor="middle">SD-WAN edge</text>
+<g id="path-3">
+<rect x="1047.6" y="240" width="210.8" height="40" rx="0" fill="url(#steel)"/>
+<rect x="1047.6" y="245.2" width="210.8" height="29.6" rx="0" fill="url(#pB)"/>
+<rect x="1047.6" y="246.8" width="210.8" height="5.2" rx="0" fill="#fff" opacity=".28"/>
+<path d="M1244.8 237H1258.4A9.6 23 0 0 1 1258.4 283H1244.8A9.6 23 0 0 0 1244.8 237Z" fill="url(#steel)" stroke="#7d8791" stroke-width=".8"/>
+<path d="M1047.6 237H1061.2A9.6 23 0 0 1 1061.2 283H1047.6Z" fill="url(#steel)" stroke="#7d8791" stroke-width=".8"/><ellipse cx="1047.6" cy="260" rx="9.6" ry="23" fill="url(#rim)" stroke="#7d8791" stroke-width="1"/><ellipse cx="1047.6" cy="260" rx="6.91" ry="15.6" fill="url(#hole)"/></g>
+<g id="path-4">
+<rect x="1045.68" y="318" width="214.64" height="32" rx="0" fill="url(#steel)"/>
+<rect x="1045.68" y="322.16" width="214.64" height="23.68" rx="0" fill="url(#pS)"/>
+<rect x="1045.68" y="323.44" width="214.64" height="4.16" rx="0" fill="#fff" opacity=".28"/>
+<path d="M1249.44 315H1260.32A7.68 19 0 0 1 1260.32 353H1249.44A7.68 19 0 0 0 1249.44 315Z" fill="url(#steel)" stroke="#7d8791" stroke-width=".8"/>
+<path d="M1045.68 315H1056.56A7.68 19 0 0 1 1056.56 353H1045.68Z" fill="url(#steel)" stroke="#7d8791" stroke-width=".8"/><ellipse cx="1045.68" cy="334" rx="7.68" ry="19" fill="url(#rim)" stroke="#7d8791" stroke-width="1"/><ellipse cx="1045.68" cy="334" rx="5.53" ry="12.48" fill="url(#hole)"/></g>
+<rect x="1088" y="253.6" width="16" height="16" rx="2.72" fill="#04142e" opacity=".28"/>
+<rect x="1088" y="252" width="16" height="16" rx="2.72" fill="#fff" stroke="#fff" stroke-width="1.6"/>
+<rect x="1124" y="253.6" width="16" height="16" rx="2.72" fill="#04142e" opacity=".28"/>
+<rect x="1124" y="252" width="16" height="16" rx="2.72" fill="#fff" stroke="#fff" stroke-width="1.6"/>
+<rect x="1160" y="253.6" width="16" height="16" rx="2.72" fill="#04142e" opacity=".28"/>
+<rect x="1160" y="252" width="16" height="16" rx="2.72" fill="#fff" stroke="#fff" stroke-width="1.6"/>
+<rect x="1196" y="253.6" width="16" height="16" rx="2.72" fill="#04142e" opacity=".28"/>
+<rect x="1196" y="252" width="16" height="16" rx="2.72" fill="#fff" stroke="#fff" stroke-width="1.6"/>
+<rect x="1090" y="329.6" width="12" height="12" rx="2.04" fill="#04142e" opacity=".28"/>
+<rect x="1090" y="328" width="12" height="12" rx="2.04" fill="#fff" stroke="#fff" stroke-width="1.6"/>
+<rect x="1138" y="329.6" width="12" height="12" rx="2.04" fill="#04142e" opacity=".28"/>
+<rect x="1138" y="328" width="12" height="12" rx="2.04" fill="#fff" stroke="#fff" stroke-width="1.6"/>
+<rect x="1186" y="329.6" width="12" height="12" rx="2.04" fill="#04142e" opacity=".28"/>
+<rect x="1186" y="328" width="12" height="12" rx="2.04" fill="#fff" stroke="#fff" stroke-width="1.6"/>
+<g id="connector-7">
+<path d="M1014 290C1028 286 1024 260 1036 260" stroke="#0b5cb8" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-8">
+<path d="M1014 306C1028 310 1024 334 1036 334" stroke="#64748b" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-9">
+<path d="M1300 288L1285.11 290.61L1290.06 285.16L1288.74 277.92Z" fill="#0b5cb8"/>
+<path d="M1272 260C1290 260 1286 284 1290.85 285.38" stroke="#0b5cb8" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-10">
+<path d="M1300 302L1288.74 312.08L1290.06 304.84L1285.11 299.39Z" fill="#64748b"/>
+<path d="M1272 334C1290 334 1286 306 1290.85 304.62" stroke="#64748b" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<g id="cloud-2"><path d="M1354.67 332C1326.33 332 1311.33 313.67 1311.33 293.67C1311.33 273.67 1326.33 259.5 1346.33 258.67C1349.67 230.33 1374.67 212 1403 212C1426.33 212 1446.33 224.5 1455.5 245.33C1484.67 243.67 1504.67 263.67 1504.67 290.33C1504.67 315.33 1486.33 332 1461.33 332Z" fill="#0b2a5b" opacity=".1"/><path d="M1354.67 329C1326.33 329 1311.33 310.67 1311.33 290.67C1311.33 270.67 1326.33 256.5 1346.33 255.67C1349.67 227.33 1374.67 209 1403 209C1426.33 209 1446.33 221.5 1455.5 242.33C1484.67 240.67 1504.67 260.67 1504.67 287.33C1504.67 312.33 1486.33 329 1461.33 329Z" fill="url(#cl)" stroke="#7db7ee" stroke-width="2.4"/></g>
+<text x="1410" y="266" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#0b2a5b" text-anchor="middle">Microsoft 365</text>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.5" text-anchor="middle"><tspan x="1410" y="288" font-weight="600" fill="#0b5cb8">Outlook, Teams</tspan><tspan x="1410" y="305.55" font-weight="600" fill="#0b5cb8">and OneDrive</tspan></text>
+<text x="1153" y="308" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#0b5cb8" text-anchor="middle">its own probes</text>
+<g id="connector-13">
+<path d="M1376 196C1320 146 1036 146 974 246" stroke="#64748b" stroke-width="3.4" fill="none" stroke-linecap="butt" stroke-dasharray="8 8"/></g>
+<g id="connector-14">
+<path d="M972 372C1040 432 1320 432 1392 366" stroke="#64748b" stroke-width="3.4" fill="none" stroke-linecap="butt" stroke-dasharray="8 8"/></g>
+<rect x="1049" y="152" width="258" height="49" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="1050" y="151.5" width="256" height="47.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="1050" y="150" width="256" height="46" rx="9" fill="#fff" stroke="#c81e1e" stroke-width="1.8"/>
+<circle cx="1072" cy="173" r="11" fill="#c81e1e"/><path d="M1067.82 168.82L1076.18 177.18M1076.18 168.82L1067.82 177.18" stroke="#fff" stroke-width="2.53" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1092" y="178" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14.2" font-weight="700" fill="#c81e1e">No feedback from Microsoft</text>
+<rect x="1049" y="398" width="258" height="49" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="1050" y="397.5" width="256" height="47.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="1050" y="396" width="256" height="46" rx="9" fill="#fff" stroke="#c81e1e" stroke-width="1.8"/>
+<circle cx="1072" cy="419" r="11" fill="#c81e1e"/><path d="M1067.82 414.82L1076.18 423.18M1076.18 414.82L1067.82 423.18" stroke="#fff" stroke-width="2.53" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1092" y="424" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14.2" font-weight="700" fill="#c81e1e">Nothing sent to Microsoft</text>
+<rect x="794" y="470" width="708" height="52" rx="9" fill="#fff" stroke="#ecc77e" stroke-width="1.6"/>
+<g id="icon-monitoring-1" data-icon-id="microsoft:azure:process-explorer" data-icon-sha256="d8c9dad437bff2bd72364aa216875923bbd00f9e50b1668def0320f3c6f40592" transform="translate(807.6 477.6) scale(2.04444)">
+<g id="icon-monitoring-1-f32485b0-f730-4ade-91ae-ae62edcf1e5e"><g><path d="M13.022,16.764c-2.09-.28-2.055-1.624-2.045-3.8H7.061c.01,2.179.045,3.523-2.046,3.8a1.066,1.066,0,0,0-.984.958h9.981A1.072,1.072,0,0,0,13.022,16.764Z" fill="#1f56a3" /><rect y="0.278" width="18" height="12.747" rx="0.61" fill="#1490df" /><rect x="1.037" y="1.265" width="15.901" height="10.576" rx="0.305" fill="#fff" /><path d="M12.079,4.654a.153.153,0,0,0-.13.074L11.019,6.3a.15.15,0,0,1-.262-.006L9.333,3.581a.151.151,0,0,0-.276.022L7.719,7.575a.151.151,0,0,1-.281.011L6.281,4.905a.15.15,0,0,0-.27-.013l-1.593,2.9a.15.15,0,0,1-.132.078H1.037v.958H4.852a.15.15,0,0,0,.132-.078l.923-1.678a.151.151,0,0,1,.27.013l1.371,3.178a.15.15,0,0,0,.28-.011L9.25,6.031a.15.15,0,0,1,.275-.022l1.182,2.25a.151.151,0,0,0,.263.007L12.5,5.686a.149.149,0,0,1,.129-.074h4.314V4.654Z" fill="#76bc2d" /></g></g>
+</g>
+<text x="860" y="502" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#8a5200">The edge chooses with its own probes alone.</text>
+</g>
+<g id="what-microsoft-shares" data-name="what-microsoft-shares">
+<rect x="15" y="556" width="494" height="323" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="16" y="555.5" width="492" height="321.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="16" y="554" width="492" height="320" rx="10" fill="url(#tB)" stroke="#a9cdf2" stroke-width="1.8"/>
+<path d="M16 596V564a10 10 0 0 1 10-10H498a10 10 0 0 1 10 10V596Z" fill="url(#hB)"/>
+<text x="34" y="583" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#fff">What Microsoft shares</text>
+<g id="icon-location-1" data-icon-id="microsoft:azure:location" data-icon-sha256="6ed17f8cca787599173f05b24a8c1e707e5aa53534fc9468ba3b08f49e3ddcce" transform="translate(35.92 613.92) scale(2.45333)">
+<defs><linearGradient id="icon-location-1-a40543c1-03b8-4190-8346-b855075b3f0d" x1="7.863" x2="7.863" y2="12.81" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#b77af4" /><stop offset="0.621" stop-color="#8c4fe4" /><stop offset="0.997" stop-color="#773adc" /></linearGradient></defs><g id="icon-location-1-e24f1216-e555-4a33-b1ed-d87b36f6ba1d"><g><circle id="icon-location-1-a5eab3d8-3bb2-4f0d-b199-b7e448427ca9" cx="7.83" cy="12.908" r="2.228" fill="#32bedd" /><path d="M7.83,16.491a3.584,3.584,0,1,1,3.583-3.583A3.587,3.587,0,0,1,7.83,16.491Zm0-6.558A2.975,2.975,0,1,0,10.8,12.908,2.978,2.978,0,0,0,7.83,9.933Z" fill="#50e6ff" /><path d="M7.83,18a5.093,5.093,0,1,1,5.092-5.092A5.1,5.1,0,0,1,7.83,18Zm0-9.576a4.484,4.484,0,1,0,4.483,4.484A4.489,4.489,0,0,0,7.83,8.424Z" fill="#9cebff" /><path d="M7.863,0A3.894,3.894,0,0,0,4.092,4.063c0,1.772,2.249,5.922,3.274,8.413a.535.535,0,0,0,.992,0c1.023-2.507,3.277-6.7,3.277-8.412A3.941,3.941,0,0,0,7.863,0Zm0,5.5A1.677,1.677,0,1,1,9.54,3.826,1.676,1.676,0,0,1,7.863,5.5Z" fill="url(#icon-location-1-a40543c1-03b8-4190-8346-b855075b3f0d)" /></g></g>
+</g>
+<text x="98" y="632" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#0b2a5b">By office and by circuit</text>
+<text x="98" y="654" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#1f2a44">Not by person: it&#x27;s grouped</text>
+<g id="icon-monitoring-2" data-icon-id="microsoft:azure:process-explorer" data-icon-sha256="d8c9dad437bff2bd72364aa216875923bbd00f9e50b1668def0320f3c6f40592" transform="translate(35.92 675.92) scale(2.45333)">
+<g id="icon-monitoring-2-f32485b0-f730-4ade-91ae-ae62edcf1e5e"><g><path d="M13.022,16.764c-2.09-.28-2.055-1.624-2.045-3.8H7.061c.01,2.179.045,3.523-2.046,3.8a1.066,1.066,0,0,0-.984.958h9.981A1.072,1.072,0,0,0,13.022,16.764Z" fill="#1f56a3" /><rect y="0.278" width="18" height="12.747" rx="0.61" fill="#1490df" /><rect x="1.037" y="1.265" width="15.901" height="10.576" rx="0.305" fill="#fff" /><path d="M12.079,4.654a.153.153,0,0,0-.13.074L11.019,6.3a.15.15,0,0,1-.262-.006L9.333,3.581a.151.151,0,0,0-.276.022L7.719,7.575a.151.151,0,0,1-.281.011L6.281,4.905a.15.15,0,0,0-.27-.013l-1.593,2.9a.15.15,0,0,1-.132.078H1.037v.958H4.852a.15.15,0,0,0,.132-.078l.923-1.678a.151.151,0,0,1,.27.013l1.371,3.178a.15.15,0,0,0,.28-.011L9.25,6.031a.15.15,0,0,1,.275-.022l1.182,2.25a.151.151,0,0,0,.263.007L12.5,5.686a.149.149,0,0,1,.129-.074h4.314V4.654Z" fill="#76bc2d" /></g></g>
+</g>
+<text x="98" y="694" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#0b2a5b">Outlook, Teams, SharePoint</text>
+<text x="98" y="716" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#1f2a44">OneDrive too; no other applications</text>
+<g id="icon-schedule-1" data-icon-id="microsoft:azure:scheduler" data-icon-sha256="1799c5e9dcc14b45d1ed4e8f880e94ac9e69f5861f05261b20bf5db5baf72125" transform="translate(35.92 737.92) scale(2.45333)">
+<defs><radialGradient id="icon-schedule-1-f571c5d6-de99-4bbc-a7d0-4fe2bcaab048" cx="16.858" cy="14.328" r="8.737" gradientTransform="translate(-6.212 -5.281) scale(0.944)" gradientUnits="userSpaceOnUse"><stop offset="0.183" stop-color="#5ea0ef" /><stop offset="0.555" stop-color="#5c9fee" /><stop offset="0.689" stop-color="#559ced" /><stop offset="0.785" stop-color="#4a97e9" /><stop offset="0.862" stop-color="#3990e4" /><stop offset="0.928" stop-color="#2387de" /><stop offset="0.985" stop-color="#087bd6" /><stop offset="1" stop-color="#0078d4" /></radialGradient><radialGradient id="icon-schedule-1-ff6ac4d5-bc3b-4adc-96b4-da47ceed5d8a" cx="17.97" cy="15.337" r="1.223" gradientTransform="translate(-7.203 -6.199) scale(0.943)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7f7f7f" /><stop offset="1" stop-color="#5e5e5e" /></radialGradient></defs><g id="icon-schedule-1-bf8d6c30-e204-4d69-aa93-0327d1ed40ea"><g><g><circle cx="9.71" cy="8.252" r="8.252" fill="url(#icon-schedule-1-f571c5d6-de99-4bbc-a7d0-4fe2bcaab048)" /><circle cx="9.742" cy="8.252" r="7.185" fill="#fff" /><rect id="icon-schedule-1-a1e94b4f-fc64-477e-9999-492f9f751b22" x="13.04" y="4.13" width="1.231" height="0.397" transform="translate(0.939 10.924) rotate(-45)" fill="#7a7a7a" /><rect id="icon-schedule-1-ad20dc92-0a86-4689-95f8-9ceccd536110" x="14.61" y="8.045" width="1.231" height="0.397" fill="#7a7a7a" /><rect id="icon-schedule-1-f9d98cb7-61e1-4075-967a-f8f3f5881df6" x="13.4" y="11.486" width="0.397" height="1.231" transform="translate(-4.574 13.16) rotate(-45)" fill="#7a7a7a" /><rect id="icon-schedule-1-faa47355-63bb-4aaf-ba9c-236acad2e22d" x="9.543" y="13.093" width="0.397" height="1.231" fill="#7a7a7a" /><rect id="icon-schedule-1-a968e841-f0cc-4609-b322-a2f83d5260fa" x="5.588" y="3.674" width="0.397" height="1.231" transform="translate(-1.338 5.348) rotate(-45)" fill="#7a7a7a" /><rect id="icon-schedule-1-bc5dee4f-3cab-4e15-9110-4099c8602ab1" x="5.231" y="11.939" width="1.231" height="0.397" transform="translate(-6.87 7.689) rotate(-45)" fill="#7a7a7a" /><rect id="icon-schedule-1-ba3377d0-1219-4aa8-a9b3-123b1a014012" x="3.565" y="8.045" width="1.231" height="0.397" fill="#7a7a7a" /><rect x="9.237" y="2.172" width="1.107" height="6.326" rx="0.505" fill="#7a7a7a" /><rect x="10.722" y="7.822" width="1.105" height="3.961" rx="0.504" transform="translate(26.177 8.761) rotate(135)" fill="#7a7a7a" /><circle cx="9.747" cy="8.238" r="1.169" fill="url(#icon-schedule-1-ff6ac4d5-bc3b-4adc-96b4-da47ceed5d8a)" /></g><path d="M8.078.146A8.294,8.294,0,0,0,5.4,15.353l.274-.726a.161.161,0,0,1,.275-.046L8.1,17.191a.161.161,0,0,1-.1.262L4.657,18a.162.162,0,0,1-.177-.216l.4-1.074A9.719,9.719,0,0,1,.373,10.953,8.462,8.462,0,0,1,8.078.146Z" fill="#86d633" /></g></g>
+</g>
+<text x="98" y="756" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#0b2a5b">Sent regularly</text>
+<text x="98" y="778" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#1f2a44">So the SD-WAN can change its choice</text>
+<rect x="34" y="808" width="456" height="48" rx="8" fill="url(#tA)" stroke="#ecc77e" stroke-width="1.6"/>
+<text x="262" y="837.58" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#7a4a00" text-anchor="middle">Cisco is the only SD-WAN Microsoft lists for it.</text>
+</g>
+<g id="what-gcc-moderate-still-has" data-name="what-gcc-moderate-still-has">
+<rect x="523" y="556" width="490" height="323" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="524" y="555.5" width="488" height="321.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="524" y="554" width="488" height="320" rx="10" fill="url(#tG)" stroke="#a5dcc0" stroke-width="1.8"/>
+<path d="M524 596V564a10 10 0 0 1 10-10H1002a10 10 0 0 1 10 10V596Z" fill="url(#hG)"/>
+<text x="542" y="583" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#fff">What GCC Moderate still has</text>
+<circle cx="552" cy="626" r="13" fill="#0a7a4b"/><path d="M546.02 626.52L550.18 630.94L557.98 621.84" stroke="#fff" stroke-width="2.99" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="578" y="627" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#0a7a4b">A direct path to Microsoft 365</text>
+<text x="578" y="649" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#1f2a44">for approved traffic at approved sites</text>
+<circle cx="552" cy="688" r="13" fill="#0a7a4b"/><path d="M546.02 688.52L550.18 692.94L557.98 683.84" stroke="#fff" stroke-width="2.99" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="578" y="689" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#0a7a4b">Path choice on measured results</text>
+<text x="578" y="711" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#1f2a44">delay, loss and jitter from the edge</text>
+<circle cx="552" cy="750" r="13" fill="#0a7a4b"/><path d="M546.02 750.52L550.18 754.94L557.98 745.84" stroke="#fff" stroke-width="2.99" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="578" y="751" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#0a7a4b">Priority for calls</text>
+<text x="578" y="773" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#1f2a44">over bulk traffic, on the agency&#x27;s overlay</text>
+<circle cx="552" cy="812" r="13" fill="#0a7a4b"/><path d="M546.02 812.52L550.18 816.94L557.98 807.84" stroke="#fff" stroke-width="2.99" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="578" y="813" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#0a7a4b">Its own monitoring</text>
+<text x="578" y="835" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#1f2a44">through services with their own authorization</text>
+</g>
+<g id="design-for-what-you-have" data-name="design-for-what-you-have">
+<rect x="1027" y="556" width="494" height="323" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="1028" y="555.5" width="492" height="321.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="1028" y="554" width="492" height="320" rx="10" fill="url(#tB)" stroke="#a9bfe0" stroke-width="1.8"/>
+<path d="M1028 596V564a10 10 0 0 1 10-10H1510a10 10 0 0 1 10 10V596Z" fill="url(#hN)"/>
+<text x="1046" y="583" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#fff">Design for what you have</text>
+<circle cx="1056" cy="626" r="13" fill="#0b5cb8"/>
+<text x="1056" y="632" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="1080" y="627" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#0b2a5b">Don&#x27;t draw INR into a GCC design</text>
+<text x="1080" y="649" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#1f2a44">An assessor will ask for evidence of it.</text>
+<circle cx="1056" cy="686" r="13" fill="#0b5cb8"/>
+<text x="1056" y="692" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="1080" y="687" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#0b2a5b">Set your own thresholds</text>
+<text x="1080" y="709" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#1f2a44">Take them from a pilot&#x27;s measurements.</text>
+<circle cx="1056" cy="746" r="13" fill="#0b5cb8"/>
+<text x="1056" y="752" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="1080" y="747" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#0b2a5b">Watch for security tunnels</text>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15"><tspan x="1080" y="769" font-weight="400" fill="#1f2a44">Cisco says its telemetry doesn&#x27;t run at sites</tspan><tspan x="1080" y="789.25" font-weight="400" fill="#1f2a44">that use secure internet gateway tunnels.</tspan></text>
+<circle cx="1056" cy="824" r="13" fill="#0b5cb8"/>
+<text x="1056" y="830" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="1080" y="825" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#0b2a5b">Check again at each review</text>
+<text x="1080" y="847" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" font-weight="400" fill="#1f2a44">Microsoft can change what it supports.</text>
+</g>
+<g id="scope-note" data-name="scope-note">
+<rect x="16" y="890" width="1504" height="68" rx="8" fill="url(#tA)" stroke="#ecc77e" stroke-width="1.6"/>
+<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16" text-anchor="middle"><tspan x="768" y="918" font-weight="700" fill="#7a4a00">Microsoft supports it for worldwide commercial tenants only.</tspan><tspan x="768" y="941.2" font-weight="600" fill="#7a4a00">Losing INR removes a second opinion. It does not remove the case for SD-WAN: the edge still measures every path itself.</tspan></text>
+</g>
+<g id="takeaway" data-name="takeaway">
+<rect x="16" y="974" width="1504" height="40" rx="9" fill="url(#hN)"/>
+<text x="768" y="1000" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#fff" text-anchor="middle">In GCC Moderate, the branch has to measure the path itself.</text>
+</g>
+</svg>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="614" viewBox="0 0 1536 614" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">One record of every address</title>
+<desc id="figure-desc">Enterprise IPAM is the one record of every address. On-premises DHCP servers, which know who got which address, and cloud address managers feed it. It holds the address plan, reservations and owners, and prevents overlaps. It keeps DNS records in step and supplies the address layer of the asset inventory.</desc>
+<metadata id="figure-record">
+  <fmw:id>b08-ddi/ch01-ipam-source-of-truth</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b08-ddi/01-dns-is-the-control-plane.md</fmw:used-in>
+  <fmw:source>docs/books/b08-ddi/01-dns-is-the-control-plane.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b08-ddi/svg/ch01-ipam-source-of-truth.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="614" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">One Record of Every Address</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">When an address changes, the name and the inventory change with it.</text>
+</g>
+<g id="dhcp-servers-36-160" data-name="dhcp-servers-36-160">
+<rect x="35" y="162" width="422" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="161.5" width="420" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="160" width="420" height="160" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(48.12 174.12) scale(4.23980)" fill="url(#ci-slate)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="160" y="194" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">On premises</text>
+<text x="160" y="224" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">DHCP servers</text>
+<text x="160" y="259.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Who got which address</text>
+</g>
+<g id="cloud-address-managers-36-400" data-name="cloud-address-managers-36-400">
+<rect x="35" y="402" width="422" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="401.5" width="420" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="400" width="420" height="160" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(56 422) scale(1.79)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-blue)"/></g>
+<text x="160" y="434" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">In the cloud</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4"><tspan x="160" y="464" font-weight="700" fill="#0b3fb8">Cloud address</tspan><tspan x="160" y="497.04" font-weight="700" fill="#0b3fb8">managers</tspan></text>
+<text x="160" y="532.54" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">AWS, Azure and others</text>
+</g>
+<g id="enterprise-ipam" data-name="enterprise-ipam">
+<rect x="599" y="136" width="342" height="453" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="600" y="135.5" width="340" height="451.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="600" y="134" width="340" height="450" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M600 200V144a10 10 0 0 1 10-10H930a10 10 0 0 1 10 10V200Z" fill="url(#hO)"/>
+<text x="770" y="177.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">Enterprise IPAM</text>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(710 218) scale(2.5)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-orange)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-orange)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="770" y="370" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#a04a00" text-anchor="middle">The record</text>
+<circle cx="628" cy="401.8" r="4.08" fill="#d96a10"/>
+<text x="644.8" y="409.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Address plan</text>
+<circle cx="628" cy="444.04" r="4.08" fill="#d96a10"/>
+<text x="644.8" y="451.96" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Reservations</text>
+<circle cx="628" cy="486.28" r="4.08" fill="#d96a10"/>
+<text x="644.8" y="494.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Owners</text>
+<circle cx="628" cy="528.52" r="4.08" fill="#d96a10"/>
+<text x="644.8" y="536.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">No overlaps</text>
+</g>
+<g id="dns-records-stay-in-step-1080-160" data-name="dns-records-stay-in-step-1080-160">
+<rect x="1079" y="162" width="422" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1080" y="161.5" width="420" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1080" y="160" width="420" height="160" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(1100 182) scale(1.79)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#08734b" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#08734b" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#08734b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1204" y="194" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Names</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4"><tspan x="1204" y="224" font-weight="700" fill="#076540">DNS records stay in</tspan><tspan x="1204" y="257.04" font-weight="700" fill="#076540">step</tspan></text>
+</g>
+<g id="the-asset-inventory-1080-400" data-name="the-asset-inventory-1080-400">
+<rect x="1079" y="402" width="422" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1080" y="401.5" width="420" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1080" y="400" width="420" height="160" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(1100 422) scale(1.79)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-purple)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1204" y="434" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Security</text>
+<text x="1204" y="464" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#5a1fcf">The asset inventory</text>
+<text x="1204" y="499.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Its address layer</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M460 240L577.8 240" stroke="#5b6f8c" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M575.0 226L596 240L575.0 254Z" fill="#5b6f8c"/>
+<path d="M460 480L577.8 480" stroke="#1158dc" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M575.0 466L596 480L575.0 494Z" fill="#1158dc"/>
+<path d="M944 240L1057.8 240" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1055.0 226L1076 240L1055.0 254Z" fill="#0a7a4b"/>
+<path d="M944 480L1057.8 480" stroke="#6a35e0" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1055.0 466L1076 480L1055.0 494Z" fill="#6a35e0"/>
+</g>
+</svg>

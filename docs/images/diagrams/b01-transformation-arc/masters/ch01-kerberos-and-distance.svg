@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="990" viewBox="0 0 1536 990" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Kerberos: What Distance Does NOT Break</title>
+<desc id="figure-desc">Three panels: a client, a key distribution center on a domain controller, and an application server. Six numbered messages: the client gets a ticket-granting ticket and then a service ticket from the KDC, presents the service ticket directly to the application server, and gets a reply. Four notes: NAT does not break Kerberos; the five-minute window is clock skew; the Windows client waits and retries; and the application server checks a client address where one is present.</desc>
+<metadata id="figure-record">
+  <fmw:id>b01-transformation-arc/ch01-kerberos-and-distance</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>3</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b01-transformation-arc/01-why-modernization-is-hard.md</fmw:used-in>
+  <fmw:source>docs/books/b01-transformation-arc/01-why-modernization-is-hard.md</fmw:source>
+  <fmw:source>RFC 4120</fmw:source>
+  <fmw:source>Microsoft Learn, Kerberos protocol registry entries and KDC configuration keys in Windows</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f3f8c"/><stop offset="1" stop-color="#082a63"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient></defs>
+<rect id="background" width="1536" height="990" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="47" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="42" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Kerberos: What Distance Does NOT Break</text>
+<text x="768" y="78" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="400" fill="#33507d" text-anchor="middle">Kerberos authentication uses tickets, not client IP addresses, so NAT and network hops do not inherently break it.</text>
+</g>
+<g id="client" data-name="client">
+<rect x="15" y="106" width="312" height="473" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="16" y="105.5" width="310" height="471.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="16" y="104" width="310" height="470" rx="10" fill="url(#tB)" stroke="#a9cdf2" stroke-width="1.8"/>
+<path d="M16 152V114a10 10 0 0 1 10-10H316a10 10 0 0 1 10 10V152Z" fill="url(#hN)"/>
+<text x="171" y="136" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="700" fill="#fff" text-anchor="middle">Client</text>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(136.35 164.35) scale(1.44)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-blue)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#0d55d8"/></g>
+<text x="34" y="264" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#0b2a5b">Domain-joined device</text>
+<circle cx="38.3" cy="292.32" r="2.92" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.06"><tspan x="50.34" y="298" font-weight="400" fill="#1f2a44">Requests a service ticket from a</tspan><tspan x="50.34" y="321.39" font-weight="400" fill="#1f2a44">KDC (TGS)</tspan></text>
+<circle cx="38.3" cy="347.71" r="2.92" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.06"><tspan x="50.34" y="353.38" font-weight="400" fill="#1f2a44">Presents the service ticket to the</tspan><tspan x="50.34" y="376.78" font-weight="400" fill="#1f2a44">application server</tspan></text>
+<circle cx="38.3" cy="403.09" r="2.92" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.06"><tspan x="50.34" y="408.77" font-weight="400" fill="#1f2a44">Works across NAT and different</tspan><tspan x="50.34" y="432.16" font-weight="400" fill="#1f2a44">networks</tspan></text>
+</g>
+<g id="kdc-domain-controller" data-name="kdc-domain-controller">
+<rect x="591" y="106" width="352" height="473" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="592" y="105.5" width="350" height="471.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="592" y="104" width="350" height="470" rx="10" fill="url(#tB)" stroke="#a9cdf2" stroke-width="1.8"/>
+<path d="M592 152V114a10 10 0 0 1 10-10H932a10 10 0 0 1 10 10V152Z" fill="url(#hB)"/>
+<text x="767" y="136" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="700" fill="#fff" text-anchor="middle">KDC / Domain Controller</text>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="759.64" cy="227.02" rx="23.28" ry="1.8" fill="#0b1a33" opacity=".16"/>
+<path d="M738.02 170.15L757.15 165.97V227.98L738.02 223.16Z" fill="url(#tw-side)"/><path d="M738.02 170.15L756.32 163.72L779.6 165.97V167.09H757.15Z" fill="#5a667a"/>
+<path d="M757.15 165.97H779.6V226.05L757.15 227.98Z" fill="url(#tw-front)"/><path d="M757.15 165.97V227.98" stroke="#7b889d" stroke-width="0.5"/>
+<rect x="759.39" y="170.15" width="17.96" height="4.37" rx="0.33" fill="#0a0e15" stroke="#3d4859" stroke-width="0.21"/>
+<rect x="760.11" y="173.36" width="16.53" height="0.71" rx="0.26" fill="url(#tw-led)"/>
+<rect x="759.39" y="175.42" width="17.96" height="4.37" rx="0.33" fill="#0a0e15" stroke="#3d4859" stroke-width="0.21"/>
+<rect x="760.11" y="178.63" width="16.53" height="0.71" rx="0.26" fill="url(#tw-led)"/>
+<rect x="759.39" y="180.68" width="17.96" height="4.37" rx="0.33" fill="#0a0e15" stroke="#3d4859" stroke-width="0.21"/>
+<rect x="760.11" y="183.9" width="16.53" height="0.71" rx="0.26" fill="url(#tw-led)"/>
+<rect x="759.39" y="185.95" width="17.96" height="4.37" rx="0.33" fill="#0a0e15" stroke="#3d4859" stroke-width="0.21"/>
+<rect x="760.11" y="189.17" width="16.53" height="0.71" rx="0.26" fill="url(#tw-led)"/>
+<rect x="759.39" y="191.22" width="17.96" height="4.37" rx="0.33" fill="#0a0e15" stroke="#3d4859" stroke-width="0.21"/>
+<rect x="760.11" y="194.44" width="16.53" height="0.71" rx="0.26" fill="url(#tw-led)"/>
+<rect x="759.39" y="197.78" width="17.96" height="21.21" rx="0.33" fill="#0a0e15" stroke="#323c4b" stroke-width="0.21"/>
+<rect x="760.29" y="198.93" width="16.17" height="0.58" rx="0.13" fill="#2b3442"/>
+<rect x="760.29" y="200.7" width="16.17" height="0.58" rx="0.13" fill="#2b3442"/>
+<rect x="760.29" y="202.47" width="16.17" height="0.58" rx="0.13" fill="#2b3442"/>
+<rect x="760.29" y="204.24" width="16.17" height="0.58" rx="0.13" fill="#2b3442"/>
+<rect x="760.29" y="206" width="16.17" height="0.58" rx="0.13" fill="#2b3442"/>
+<rect x="760.29" y="207.77" width="16.17" height="0.58" rx="0.13" fill="#2b3442"/>
+<rect x="760.29" y="209.54" width="16.17" height="0.58" rx="0.13" fill="#2b3442"/>
+<rect x="760.29" y="211.3" width="16.17" height="0.58" rx="0.13" fill="#2b3442"/>
+<rect x="760.29" y="213.07" width="16.17" height="0.58" rx="0.13" fill="#2b3442"/>
+<rect x="760.29" y="214.84" width="16.17" height="0.58" rx="0.13" fill="#2b3442"/>
+<rect x="760.29" y="216.61" width="16.17" height="0.58" rx="0.13" fill="#2b3442"/>
+<circle cx="768.37" cy="222.84" r="1.08" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.46"/></g>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(756.92 188.92) scale(0.94)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="610" y="264" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#0b2a5b">Key Distribution Center (KDC)</text>
+<circle cx="614.3" cy="292.32" r="2.92" fill="#1158dc"/>
+<text x="626.34" y="298" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.06" font-weight="400" fill="#1f2a44">Authenticates the client</text>
+<circle cx="614.3" cy="324.32" r="2.92" fill="#1158dc"/>
+<text x="626.34" y="329.99" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.06" font-weight="400" fill="#1f2a44">Issues a service ticket (TGS ticket)</text>
+<circle cx="614.3" cy="356.31" r="2.92" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.06"><tspan x="626.34" y="361.98" font-weight="400" fill="#1f2a44">Client address in the ticket is optional</tspan><tspan x="626.34" y="385.38" font-weight="400" fill="#1f2a44">and not included by default in</tspan><tspan x="626.34" y="408.77" font-weight="400" fill="#1f2a44">Windows</tspan></text>
+</g>
+<g id="application-server" data-name="application-server">
+<rect x="1203" y="106" width="318" height="473" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="1204" y="105.5" width="316" height="471.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="1204" y="104" width="316" height="470" rx="10" fill="url(#tG)" stroke="#a5dcc0" stroke-width="1.8"/>
+<path d="M1204 152V114a10 10 0 0 1 10-10H1510a10 10 0 0 1 10 10V152Z" fill="url(#hG)"/>
+<text x="1362" y="136" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="700" fill="#fff" text-anchor="middle">Application Server</text>
+<g id="server-tower-2" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="1362.91" cy="230.78" rx="25.4" ry="1.83" fill="#0b1a33" opacity=".16"/>
+<path d="M1339.32 172.79L1360.19 168.53V231.76L1339.32 226.85Z" fill="url(#tw-side)"/><path d="M1339.32 172.79L1359.28 166.24L1384.68 168.53V169.68H1360.19Z" fill="#5a667a"/>
+<path d="M1360.19 168.53H1384.68V229.79L1360.19 231.76Z" fill="url(#tw-front)"/><path d="M1360.19 168.53V231.76" stroke="#7b889d" stroke-width="0.54"/>
+<rect x="1362.64" y="172.79" width="19.6" height="4.46" rx="0.36" fill="#0a0e15" stroke="#3d4859" stroke-width="0.23"/>
+<rect x="1363.42" y="176.07" width="18.03" height="0.72" rx="0.26" fill="url(#tw-led)"/>
+<rect x="1362.64" y="178.16" width="19.6" height="4.46" rx="0.36" fill="#0a0e15" stroke="#3d4859" stroke-width="0.23"/>
+<rect x="1363.42" y="181.44" width="18.03" height="0.72" rx="0.26" fill="url(#tw-led)"/>
+<rect x="1362.64" y="183.54" width="19.6" height="4.46" rx="0.36" fill="#0a0e15" stroke="#3d4859" stroke-width="0.23"/>
+<rect x="1363.42" y="186.81" width="18.03" height="0.72" rx="0.26" fill="url(#tw-led)"/>
+<rect x="1362.64" y="188.91" width="19.6" height="4.46" rx="0.36" fill="#0a0e15" stroke="#3d4859" stroke-width="0.23"/>
+<rect x="1363.42" y="192.19" width="18.03" height="0.72" rx="0.26" fill="url(#tw-led)"/>
+<rect x="1362.64" y="194.28" width="19.6" height="4.46" rx="0.36" fill="#0a0e15" stroke="#3d4859" stroke-width="0.23"/>
+<rect x="1363.42" y="197.56" width="18.03" height="0.72" rx="0.26" fill="url(#tw-led)"/>
+<rect x="1362.64" y="200.97" width="19.6" height="21.62" rx="0.36" fill="#0a0e15" stroke="#323c4b" stroke-width="0.23"/>
+<rect x="1363.61" y="202.14" width="17.64" height="0.59" rx="0.13" fill="#2b3442"/>
+<rect x="1363.61" y="203.95" width="17.64" height="0.59" rx="0.13" fill="#2b3442"/>
+<rect x="1363.61" y="205.75" width="17.64" height="0.59" rx="0.13" fill="#2b3442"/>
+<rect x="1363.61" y="207.55" width="17.64" height="0.59" rx="0.13" fill="#2b3442"/>
+<rect x="1363.61" y="209.35" width="17.64" height="0.59" rx="0.13" fill="#2b3442"/>
+<rect x="1363.61" y="211.15" width="17.64" height="0.59" rx="0.13" fill="#2b3442"/>
+<rect x="1363.61" y="212.96" width="17.64" height="0.59" rx="0.13" fill="#2b3442"/>
+<rect x="1363.61" y="214.76" width="17.64" height="0.59" rx="0.13" fill="#2b3442"/>
+<rect x="1363.61" y="216.56" width="17.64" height="0.59" rx="0.13" fill="#2b3442"/>
+<rect x="1363.61" y="218.36" width="17.64" height="0.59" rx="0.13" fill="#2b3442"/>
+<rect x="1363.61" y="220.16" width="17.64" height="0.59" rx="0.13" fill="#2b3442"/>
+<circle cx="1372.43" cy="226.52" r="1.18" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.5"/></g>
+<text x="1222" y="264" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#0b2a5b">Service (e.g., IIS, SQL, etc.)</text>
+<circle cx="1226.3" cy="292.32" r="2.92" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.06"><tspan x="1238.34" y="298" font-weight="400" fill="#1f2a44">Accepts and validates the</tspan><tspan x="1238.34" y="321.39" font-weight="400" fill="#1f2a44">presented service ticket</tspan></text>
+<circle cx="1226.3" cy="347.71" r="2.92" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.06"><tspan x="1238.34" y="353.38" font-weight="400" fill="#1f2a44">If a client address is present in</tspan><tspan x="1238.34" y="376.78" font-weight="400" fill="#1f2a44">the ticket, the server checks it</tspan><tspan x="1238.34" y="400.17" font-weight="400" fill="#1f2a44">against the request and may</tspan><tspan x="1238.34" y="423.56" font-weight="400" fill="#1f2a44">return</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.06"><tspan x="1238.4" y="446.95" font-weight="700" fill="#1f2a44">KRB_AP_ERR_BADADDR</tspan><tspan x="1238.4" y="470.34" font-weight="400" fill="#1f2a44">if it does not match</tspan></text>
+</g>
+<g id="messages" data-name="messages">
+<circle cx="362" cy="178" r="19" fill="#1158dc"/>
+<text x="362" y="184.84" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.95" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="392" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.38" font-weight="700" fill="#1158dc">AS-REQ</text>
+<text x="392" y="194" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.12" font-weight="500" fill="#1158dc">(client auth request)</text>
+<g id="connector-1">
+<path d="M580 214L566.4 220.6L569.66 214L566.4 207.4Z" fill="#1158dc"/>
+<path d="M338 214L570.48 214" stroke="#1158dc" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<circle cx="362" cy="270" r="19" fill="#0a7a4b"/>
+<text x="362" y="276.84" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.95" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="392" y="266" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.38" font-weight="700" fill="#0a7a4b">AS-REP</text>
+<text x="392" y="286" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.12" font-weight="500" fill="#0a7a4b">(TGT issued)</text>
+<g id="connector-2">
+<path d="M338 306L351.6 299.4L348.34 306L351.6 312.6Z" fill="#0a7a4b"/>
+<path d="M580 306L347.52 306" stroke="#0a7a4b" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<circle cx="362" cy="362" r="19" fill="#1158dc"/>
+<text x="362" y="368.84" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.95" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="392" y="358" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.38" font-weight="700" fill="#1158dc">TGS-REQ</text>
+<text x="392" y="378" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.12" font-weight="500" fill="#1158dc">(request service ticket)</text>
+<g id="connector-3">
+<path d="M580 398L566.4 404.6L569.66 398L566.4 391.4Z" fill="#1158dc"/>
+<path d="M338 398L570.48 398" stroke="#1158dc" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<circle cx="362" cy="454" r="19" fill="#0a7a4b"/>
+<text x="362" y="460.84" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.95" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="392" y="450" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.38" font-weight="700" fill="#0a7a4b">TGS-REP</text>
+<text x="392" y="470" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.12" font-weight="500" fill="#0a7a4b">(service ticket issued)</text>
+<g id="connector-4">
+<path d="M338 490L351.6 483.4L348.34 490L351.6 496.6Z" fill="#0a7a4b"/>
+<path d="M580 490L347.52 490" stroke="#0a7a4b" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-5">
+<path d="M1194 352L1182.44 357.61L1185.21 352L1182.44 346.39Z" fill="#1158dc"/>
+<path d="M200 574L200 588L962 588L962 352L1185.91 352" stroke="#1158dc" stroke-width="3.4" fill="none" stroke-linejoin="round"/></g>
+<g id="connector-6">
+<path d="M110 580L115.61 591.56L110 588.79L104.39 591.56Z" fill="#0a7a4b"/>
+<path d="M1194 436L984 436L984 600L110 600L110 588.09" stroke="#0a7a4b" stroke-width="3.4" fill="none" stroke-linejoin="round"/></g>
+<circle cx="986" cy="312" r="19" fill="#1158dc"/>
+<text x="986" y="318.84" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.95" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="1014" y="308" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.38" font-weight="700" fill="#1158dc">AP-REQ</text>
+<text x="1014" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.07" font-weight="500" fill="#1158dc">(service ticket, from client)</text>
+<circle cx="1022" cy="404" r="19" fill="#0a7a4b"/>
+<text x="1022" y="410.84" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.95" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="1050" y="400" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.38" font-weight="700" fill="#0a7a4b">AP-REP</text>
+<text x="1050" y="420" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.7" font-weight="500" fill="#0a7a4b">(reply to client)</text>
+</g>
+<g id="nat-does-not-break-kerberos" data-name="nat-does-not-break-kerberos">
+<rect x="15" y="618" width="382" height="241" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="16" y="617.5" width="380" height="239.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="16" y="616" width="380" height="238" rx="10" fill="url(#tG)" stroke="#a5dcc0" stroke-width="1.8"/>
+<g id="icon-tree-1" data-fmw-original="fmw:color:tree" transform="translate(30.27 632.27) scale(1.11)"><path d="M24 14V23M10.5 33V27A4 4 0 0 1 14.5 23H33.5A4 4 0 0 1 37.5 27V33" fill="none" stroke="#08734b" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="16.5" y="2.5" width="15" height="14" rx="2.5" fill="url(#ci-green)"/><rect x="3" y="31" width="15" height="14" rx="2.5" fill="url(#ci-green)"/><rect x="30" y="31" width="15" height="14" rx="2.5" fill="url(#ci-green)"/></g>
+<text x="98" y="654" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.43" font-weight="700" fill="#0a7a4b">NAT does not break Kerberos</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.22"><tspan x="98" y="685.12" font-weight="400" fill="#1f2a44">Kerberos tickets do not inherently</tspan><tspan x="98" y="707.76" font-weight="400" fill="#1f2a44">fail because NAT changes a source</tspan><tspan x="98" y="730.39" font-weight="400" fill="#1f2a44">address. Client addresses in tickets</tspan><tspan x="98" y="753.02" font-weight="400" fill="#1f2a44">are optional, and Windows does not</tspan><tspan x="98" y="775.65" font-weight="400" fill="#1f2a44">include them by default.</tspan></text>
+</g>
+<g id="five-minutes-is-clock-skew" data-name="five-minutes-is-clock-skew">
+<rect x="409" y="618" width="360" height="241" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="410" y="617.5" width="358" height="239.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="410" y="616" width="358" height="238" rx="10" fill="url(#tB)" stroke="#a9cdf2" stroke-width="1.8"/>
+<g id="icon-fluent-clock-alarm-48-filled-1" data-fmw-icon="fluent/clock_alarm_48_filled.svg" data-fmw-icon-sha256="465a843e7e436fbf71b5caa94e23c9bf1824bdaa4c0ed80b993c344d2d48e0d6" transform="translate(422.25 630.25) scale(1.19799)" fill="url(#ci-blue)"><path d="M6.5 12c0 1.46.57 2.78 1.49 3.76A18 18 0 0 1 15.76 8 5.5 5.5 0 0 0 6.5 12M12 4c2.5 0 4.74 1.15 6.2 2.95a18 18 0 0 1 11.6 0A7.98 7.98 0 0 1 44 12c0 2.5-1.15 4.74-2.95 6.2a18 18 0 0 1-3.47 17.61l4.05 4.06a1.25 1.25 0 0 1-1.76 1.76l-4.06-4.05A18 18 0 0 1 24 42c-4.52 0-8.65-1.67-11.81-4.42l-4.06 4.05a1.25 1.25 0 0 1-1.76-1.76l4.05-4.06a17.9 17.9 0 0 1-3.47-17.6A7.98 7.98 0 0 1 12 4m20.24 3.99A18 18 0 0 1 40 15.76 5.5 5.5 0 0 0 32.24 8M24 14.25a1.25 1.25 0 1 0-2.5 0v11c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24z"/></g>
+<text x="492" y="654" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.43" font-weight="700" fill="#1158dc">Five minutes is clock skew</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.22"><tspan x="492" y="685.12" font-weight="400" fill="#1f2a44">The five-minute window is for</tspan><tspan x="492" y="707.76" font-weight="400" fill="#1f2a44">time synchronization between the</tspan><tspan x="492" y="730.39" font-weight="400" fill="#1f2a44">client and KDC, not a</tspan><tspan x="492" y="753.02" font-weight="400" fill="#1f2a44">network-latency budget.</tspan></text>
+</g>
+<g id="client-behavior-is-timeout-and-retry" data-name="client-behavior-is-timeout-and-retry">
+<rect x="781" y="618" width="342" height="241" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="782" y="617.5" width="340" height="239.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="782" y="616" width="340" height="238" rx="10" fill="url(#tA)" stroke="#ecc77e" stroke-width="1.8"/>
+<g id="icon-fluent-arrow-clockwise-48-filled-1" data-fmw-icon="fluent/arrow_clockwise_48_filled.svg" data-fmw-icon-sha256="3632fef1d34f0c7d412e15cfc73a7b3de5ff0f02e971e8bc257cade965d5120c" transform="translate(794.25 630.25) scale(1.19799)" fill="url(#ci-orange)"><path d="M9 24a15 15 0 0 1 25.2-11h-3.7a1.5 1.5 0 0 0 0 3h7c.83 0 1.5-.67 1.5-1.5v-7a1.5 1.5 0 0 0-3 0v3.08a18 18 0 1 0 5.8 10.7 1.5 1.5 0 1 0-2.97.45Q39 22.84 39 24a15 15 0 1 1-30 0"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.43"><tspan x="864" y="654" font-weight="700" fill="#a85a00">Client behavior is timeout</tspan><tspan x="864" y="677.12" font-weight="700" fill="#a85a00">and retry</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.22"><tspan x="864" y="708.25" font-weight="400" fill="#1f2a44">Windows client KDC reply</tspan><tspan x="864" y="730.88" font-weight="400" fill="#1f2a44">behavior is a timeout and retry</tspan><tspan x="864" y="753.51" font-weight="400" fill="#1f2a44">mechanism, not a millisecond</tspan><tspan x="864" y="776.15" font-weight="400" fill="#1f2a44">latency requirement.</tspan></text>
+</g>
+<g id="address-checking-happens-on-the-server" data-name="address-checking-happens-on-the-server">
+<rect x="1135" y="618" width="386" height="241" rx="11" fill="#0b2a5b" opacity=".05"/>
+<rect x="1136" y="617.5" width="384" height="239.5" rx="10" fill="#0b2a5b" opacity=".08"/>
+<rect x="1136" y="616" width="384" height="238" rx="10" fill="url(#tB)" stroke="#c3cfdd" stroke-width="1.8"/>
+<g id="server-tower-3" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="1177.7" cy="683.51" rx="19.6" ry="1.42" fill="#0b1a33" opacity=".16"/>
+<path d="M1159.5 638.78L1175.6 635.5V684.27L1159.5 680.48Z" fill="url(#tw-side)"/><path d="M1159.5 638.78L1174.9 633.73L1194.5 635.5V636.38H1175.6Z" fill="#5a667a"/>
+<path d="M1175.6 635.5H1194.5V682.76L1175.6 684.27Z" fill="url(#tw-front)"/><path d="M1175.6 635.5V684.27" stroke="#7b889d" stroke-width="0.42"/>
+<rect x="1177.49" y="638.78" width="15.12" height="3.44" rx="0.28" fill="#0a0e15" stroke="#3d4859" stroke-width="0.17"/>
+<rect x="1178.09" y="641.31" width="13.91" height="0.56" rx="0.2" fill="url(#tw-led)"/>
+<rect x="1177.49" y="642.93" width="15.12" height="3.44" rx="0.28" fill="#0a0e15" stroke="#3d4859" stroke-width="0.17"/>
+<rect x="1178.09" y="645.45" width="13.91" height="0.56" rx="0.2" fill="url(#tw-led)"/>
+<rect x="1177.49" y="647.07" width="15.12" height="3.44" rx="0.28" fill="#0a0e15" stroke="#3d4859" stroke-width="0.17"/>
+<rect x="1178.09" y="649.6" width="13.91" height="0.56" rx="0.2" fill="url(#tw-led)"/>
+<rect x="1177.49" y="651.22" width="15.12" height="3.44" rx="0.28" fill="#0a0e15" stroke="#3d4859" stroke-width="0.17"/>
+<rect x="1178.09" y="653.74" width="13.91" height="0.56" rx="0.2" fill="url(#tw-led)"/>
+<rect x="1177.49" y="655.36" width="15.12" height="3.44" rx="0.28" fill="#0a0e15" stroke="#3d4859" stroke-width="0.17"/>
+<rect x="1178.09" y="657.89" width="13.91" height="0.56" rx="0.2" fill="url(#tw-led)"/>
+<rect x="1177.49" y="660.52" width="15.12" height="16.68" rx="0.28" fill="#0a0e15" stroke="#323c4b" stroke-width="0.17"/>
+<rect x="1178.25" y="661.43" width="13.6" height="0.45" rx="0.1" fill="#2b3442"/>
+<rect x="1178.25" y="662.82" width="13.6" height="0.45" rx="0.1" fill="#2b3442"/>
+<rect x="1178.25" y="664.21" width="13.6" height="0.45" rx="0.1" fill="#2b3442"/>
+<rect x="1178.25" y="665.6" width="13.6" height="0.45" rx="0.1" fill="#2b3442"/>
+<rect x="1178.25" y="666.99" width="13.6" height="0.45" rx="0.1" fill="#2b3442"/>
+<rect x="1178.25" y="668.38" width="13.6" height="0.45" rx="0.1" fill="#2b3442"/>
+<rect x="1178.25" y="669.77" width="13.6" height="0.45" rx="0.1" fill="#2b3442"/>
+<rect x="1178.25" y="671.16" width="13.6" height="0.45" rx="0.1" fill="#2b3442"/>
+<rect x="1178.25" y="672.55" width="13.6" height="0.45" rx="0.1" fill="#2b3442"/>
+<rect x="1178.25" y="673.94" width="13.6" height="0.45" rx="0.1" fill="#2b3442"/>
+<rect x="1178.25" y="675.33" width="13.6" height="0.45" rx="0.1" fill="#2b3442"/>
+<circle cx="1185.05" cy="680.23" r="0.91" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.38"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.43"><tspan x="1218" y="654" font-weight="700" fill="#0b2a5b">Address checking happens on</tspan><tspan x="1218" y="677.12" font-weight="700" fill="#0b2a5b">the server</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.22"><tspan x="1218" y="708.25" font-weight="400" fill="#1f2a44">When a client address is present in</tspan><tspan x="1218" y="730.88" font-weight="400" fill="#1f2a44">the ticket, the application server</tspan><tspan x="1218" y="753.51" font-weight="400" fill="#1f2a44">performs the address check and may</tspan><tspan x="1218" y="776.15" font-weight="400" fill="#1f2a44">return KRB_AP_ERR_BADADDR if it</tspan><tspan x="1218" y="798.78" font-weight="400" fill="#1f2a44">does not match.</tspan></text>
+</g>
+<g id="takeaway" data-name="takeaway">
+<rect x="16" y="872" width="1504" height="100" rx="10" fill="url(#hN)"/>
+<text x="768" y="914" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#fff" text-anchor="middle">Kerberos is resilient to distance. Trust is based on tickets, time, and keys — not network location.</text>
+<text x="768" y="948" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="400" fill="#dbe9fb" text-anchor="middle">Design for time synchronization and reliable connectivity, not static IP addresses.</text>
+</g>
+</svg>

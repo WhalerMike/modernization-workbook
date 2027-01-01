@@ -1,0 +1,318 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1024" viewBox="0 0 1536 1024" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Transaction chattiness as a migration gate</title>
+<desc id="figure-desc">Three panels. Before: an application and its database on the same network make many short calls with low latency. During a naive separation: the same many calls now cross a WAN or the internet, and each round trip adds latency. After: fewer, coarse-grained, stateless calls cross the same distance. A readiness gate runs along the bottom in four steps: inventory, refactor, validate and proceed.</desc>
+<metadata id="figure-record">
+  <fmw:id>b01-transformation-arc/ch10-round-trips</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>3</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b01-transformation-arc/10-analyzing-the-estate.md</fmw:used-in>
+  <fmw:source>docs/books/b01-transformation-arc/10-analyzing-the-estate.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b01-transformation-arc/art/ch10-round-trips.png</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f3f8c"/><stop offset="1" stop-color="#082a63"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="cl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d6eafd"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-deep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#115a9e"/><stop offset="1" stop-color="#0a437f"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient></defs>
+<rect id="background" width="1536" height="1024" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="767" y="42" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="44.1" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Transaction chattiness as a migration gate</text>
+<text x="770" y="77" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Reduce round trips before separating application and data. Consolidate, modernize and use stateless interfaces.</text>
+</g>
+<g id="before" data-name="before">
+<rect x="9" y="101" width="491" height="604" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="10" y="100.5" width="489" height="602.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="10" y="99" width="489" height="601" rx="9" fill="#fff" stroke="#1670d2" stroke-width="1.7"/>
+<path d="M10 148V109a10 10 0 0 1 10-10H489a10 10 0 0 1 10 10V148Z" fill="url(#hB)"/>
+<text x="254.5" y="130.7" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-.1">Before: application and database together</text>
+<rect x="13" y="148" width="483" height="53" rx="0" fill="#e0effd"/>
+<text x="254.5" y="178" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="400" fill="#1f2a44" text-anchor="middle">Many short synchronous calls with low latency</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.85" text-anchor="middle"><tspan x="90" y="256" font-weight="700" fill="#0b2a5b">Application</tspan><tspan x="90" y="279.12" font-weight="400" fill="#1f2a44">(on-premises)</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75" text-anchor="middle"><tspan x="424" y="256" font-weight="700" fill="#0b2a5b">Database</tspan><tspan x="424" y="276.4" font-weight="400" fill="#1f2a44">(on-premises)</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.85" text-anchor="middle"><tspan x="257" y="250" font-weight="700" fill="#0b2a5b">Many fine-grained</tspan><tspan x="257" y="273.12" font-weight="700" fill="#0b2a5b">synchronous calls</tspan></text>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="88.61" cy="416.49" rx="45.16" ry="3.26" fill="#0b1a33" opacity=".16"/>
+<path d="M46.68 313.41L83.77 305.84V418.24L46.68 409.5Z" fill="url(#tw-side)"/><path d="M46.68 313.41L82.16 301.76L127.32 305.84V307.88H83.77Z" fill="#5a667a"/>
+<path d="M83.77 305.84H127.32V414.75L83.77 418.24Z" fill="url(#tw-front)"/><path d="M83.77 305.84V418.24" stroke="#7b889d" stroke-width="0.97"/>
+<rect x="88.13" y="313.41" width="34.84" height="7.92" rx="0.65" fill="#0a0e15" stroke="#3d4859" stroke-width="0.4"/>
+<rect x="89.52" y="319.23" width="32.05" height="1.28" rx="0.47" fill="url(#tw-led)"/>
+<rect x="88.13" y="322.96" width="34.84" height="7.92" rx="0.65" fill="#0a0e15" stroke="#3d4859" stroke-width="0.4"/>
+<rect x="89.52" y="328.78" width="32.05" height="1.28" rx="0.47" fill="url(#tw-led)"/>
+<rect x="88.13" y="332.51" width="34.84" height="7.92" rx="0.65" fill="#0a0e15" stroke="#3d4859" stroke-width="0.4"/>
+<rect x="89.52" y="338.33" width="32.05" height="1.28" rx="0.47" fill="url(#tw-led)"/>
+<rect x="88.13" y="342.06" width="34.84" height="7.92" rx="0.65" fill="#0a0e15" stroke="#3d4859" stroke-width="0.4"/>
+<rect x="89.52" y="347.89" width="32.05" height="1.28" rx="0.47" fill="url(#tw-led)"/>
+<rect x="88.13" y="351.61" width="34.84" height="7.92" rx="0.65" fill="#0a0e15" stroke="#3d4859" stroke-width="0.4"/>
+<rect x="89.52" y="357.44" width="32.05" height="1.28" rx="0.47" fill="url(#tw-led)"/>
+<rect x="88.13" y="363.49" width="34.84" height="38.44" rx="0.65" fill="#0a0e15" stroke="#323c4b" stroke-width="0.4"/>
+<rect x="89.87" y="365.59" width="31.35" height="1.05" rx="0.23" fill="#2b3442"/>
+<rect x="89.87" y="368.79" width="31.35" height="1.05" rx="0.23" fill="#2b3442"/>
+<rect x="89.87" y="372" width="31.35" height="1.05" rx="0.23" fill="#2b3442"/>
+<rect x="89.87" y="375.2" width="31.35" height="1.05" rx="0.23" fill="#2b3442"/>
+<rect x="89.87" y="378.4" width="31.35" height="1.05" rx="0.23" fill="#2b3442"/>
+<rect x="89.87" y="381.61" width="31.35" height="1.05" rx="0.23" fill="#2b3442"/>
+<rect x="89.87" y="384.81" width="31.35" height="1.05" rx="0.23" fill="#2b3442"/>
+<rect x="89.87" y="388.01" width="31.35" height="1.05" rx="0.23" fill="#2b3442"/>
+<rect x="89.87" y="391.22" width="31.35" height="1.05" rx="0.23" fill="#2b3442"/>
+<rect x="89.87" y="394.42" width="31.35" height="1.05" rx="0.23" fill="#2b3442"/>
+<rect x="89.87" y="397.62" width="31.35" height="1.05" rx="0.23" fill="#2b3442"/>
+<circle cx="105.55" cy="408.92" r="2.1" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.89"/></g>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(378.48 316.48) scale(1.98)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-blue)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-blue)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<g id="connector-1">
+<path d="M152 300L159.48 296.37L157.68 300L159.48 303.63Z" fill="#1158dc"/>
+<path d="M255 300L157.24 300" stroke="#1158dc" stroke-width="2.2" fill="none" stroke-linecap="round"/></g>
+<g id="connector-2">
+<path d="M359 300L351.52 303.63L353.32 300L351.52 296.37Z" fill="#1158dc"/>
+<path d="M255 300L353.76 300" stroke="#1158dc" stroke-width="2.2" fill="none" stroke-linecap="round"/></g>
+<g id="connector-3">
+<path d="M152 317L159.48 313.37L157.68 317L159.48 320.63Z" fill="#1158dc"/>
+<path d="M255 317L157.24 317" stroke="#1158dc" stroke-width="2.2" fill="none" stroke-linecap="round"/></g>
+<g id="connector-4">
+<path d="M359 317L351.52 320.63L353.32 317L351.52 313.37Z" fill="#1158dc"/>
+<path d="M255 317L353.76 317" stroke="#1158dc" stroke-width="2.2" fill="none" stroke-linecap="round"/></g>
+<g id="connector-5">
+<path d="M152 334L159.48 330.37L157.68 334L159.48 337.63Z" fill="#1158dc"/>
+<path d="M255 334L157.24 334" stroke="#1158dc" stroke-width="2.2" fill="none" stroke-linecap="round"/></g>
+<g id="connector-6">
+<path d="M359 334L351.52 337.63L353.32 334L351.52 330.37Z" fill="#1158dc"/>
+<path d="M255 334L353.76 334" stroke="#1158dc" stroke-width="2.2" fill="none" stroke-linecap="round"/></g>
+<g id="connector-7">
+<path d="M152 351L159.48 347.37L157.68 351L159.48 354.63Z" fill="#1158dc"/>
+<path d="M255 351L157.24 351" stroke="#1158dc" stroke-width="2.2" fill="none" stroke-linecap="round"/></g>
+<g id="connector-8">
+<path d="M359 351L351.52 354.63L353.32 351L351.52 347.37Z" fill="#1158dc"/>
+<path d="M255 351L353.76 351" stroke="#1158dc" stroke-width="2.2" fill="none" stroke-linecap="round"/></g>
+<g id="connector-9">
+<path d="M152 368L159.48 364.37L157.68 368L159.48 371.63Z" fill="#1158dc"/>
+<path d="M255 368L157.24 368" stroke="#1158dc" stroke-width="2.2" fill="none" stroke-linecap="round"/></g>
+<g id="connector-10">
+<path d="M359 368L351.52 371.63L353.32 368L351.52 364.37Z" fill="#1158dc"/>
+<path d="M255 368L353.76 368" stroke="#1158dc" stroke-width="2.2" fill="none" stroke-linecap="round"/></g>
+<g id="connector-11">
+<path d="M152 385L159.48 381.37L157.68 385L159.48 388.63Z" fill="#1158dc"/>
+<path d="M255 385L157.24 385" stroke="#1158dc" stroke-width="2.2" fill="none" stroke-linecap="round"/></g>
+<g id="connector-12">
+<path d="M359 385L351.52 388.63L353.32 385L351.52 381.37Z" fill="#1158dc"/>
+<path d="M255 385L353.76 385" stroke="#1158dc" stroke-width="2.2" fill="none" stroke-linecap="round"/></g>
+<g id="connector-13">
+<path d="M152 402L159.48 398.37L157.68 402L159.48 405.63Z" fill="#1158dc"/>
+<path d="M255 402L157.24 402" stroke="#1158dc" stroke-width="2.2" fill="none" stroke-linecap="round"/></g>
+<g id="connector-14">
+<path d="M359 402L351.52 405.63L353.32 402L351.52 398.37Z" fill="#1158dc"/>
+<path d="M255 402L353.76 402" stroke="#1158dc" stroke-width="2.2" fill="none" stroke-linecap="round"/></g>
+<g id="connector-15">
+<path d="M152 419L159.48 415.37L157.68 419L159.48 422.63Z" fill="#1158dc"/>
+<path d="M255 419L157.24 419" stroke="#1158dc" stroke-width="2.2" fill="none" stroke-linecap="round"/></g>
+<g id="connector-16">
+<path d="M359 419L351.52 422.63L353.32 419L351.52 415.37Z" fill="#1158dc"/>
+<path d="M255 419L353.76 419" stroke="#1158dc" stroke-width="2.2" fill="none" stroke-linecap="round"/></g>
+<text x="255" y="450" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.27" font-weight="700" fill="#0b2a5b" text-anchor="middle">Low latency</text>
+<text x="255" y="473" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.22" font-weight="400" fill="#1f2a44" text-anchor="middle">(same network)</text>
+<rect x="20" y="502" width="470" height="190" rx="7" fill="#e0effd"/>
+<circle cx="42.35" cy="529.26" r="2.96" fill="#1f2a44"/>
+<text x="54.53" y="535" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.27" font-weight="400" fill="#1f2a44">Application and database are close</text>
+<circle cx="42.35" cy="556.05" r="2.96" fill="#1f2a44"/>
+<text x="54.53" y="561.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.27" font-weight="400" fill="#1f2a44">Many short, chatty requests</text>
+<circle cx="42.35" cy="582.85" r="2.96" fill="#1f2a44"/>
+<text x="54.53" y="588.59" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.27" font-weight="400" fill="#1f2a44">Synchronous request/response pattern</text>
+<circle cx="42.35" cy="609.65" r="2.96" fill="#1f2a44"/>
+<text x="54.53" y="615.39" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.27" font-weight="400" fill="#1f2a44">Low latency on the internal network</text>
+<circle cx="42.35" cy="636.44" r="2.96" fill="#1f2a44"/>
+<text x="54.53" y="642.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.27" font-weight="400" fill="#1f2a44">Works today, but does not scale across distance</text>
+</g>
+<g id="during-migration" data-name="during-migration">
+<rect x="515" y="101" width="500" height="604" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="516" y="100.5" width="498" height="602.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="516" y="99" width="498" height="601" rx="9" fill="#fff" stroke="#c23030" stroke-width="1.7"/>
+<path d="M516 148V109a10 10 0 0 1 10-10H1004a10 10 0 0 1 10 10V148Z" fill="url(#hR)"/>
+<text x="765" y="130.7" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-.1">During migration (naive separation)</text>
+<rect x="519" y="148" width="492" height="59" rx="0" fill="#fbdcdc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" text-anchor="middle"><tspan x="765" y="172" font-weight="600" fill="#9d1313">Same chatty pattern over WAN or to the cloud</tspan><tspan x="765" y="196.48" font-weight="600" fill="#9d1313">amplifies latency</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.85" text-anchor="middle"><tspan x="588" y="258" font-weight="700" fill="#0b2a5b">Application</tspan><tspan x="588" y="281.12" font-weight="400" fill="#1f2a44">(on-premises)</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75" text-anchor="middle"><tspan x="949" y="258" font-weight="700" fill="#0b2a5b">Database</tspan><tspan x="949" y="278.4" font-weight="400" fill="#1f2a44">(cloud or remote)</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.22" text-anchor="middle"><tspan x="769" y="245" font-weight="700" fill="#b01616">Same many fine-grained</tspan><tspan x="769" y="268.29" font-weight="700" fill="#b01616">calls, now over distance</tspan></text>
+<g id="server-tower-2" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="584.58" cy="420.48" rx="44.35" ry="3.2" fill="#0b1a33" opacity=".16"/>
+<path d="M543.4 319.24L579.83 311.8V422.2L543.4 413.62Z" fill="url(#tw-side)"/><path d="M543.4 319.24L578.25 307.8L622.6 311.8V313.81H579.83Z" fill="#5a667a"/>
+<path d="M579.83 311.8H622.6V418.77L579.83 422.2Z" fill="url(#tw-front)"/><path d="M579.83 311.8V422.2" stroke="#7b889d" stroke-width="0.95"/>
+<rect x="584.11" y="319.24" width="34.21" height="7.78" rx="0.63" fill="#0a0e15" stroke="#3d4859" stroke-width="0.4"/>
+<rect x="585.48" y="324.96" width="31.48" height="1.26" rx="0.46" fill="url(#tw-led)"/>
+<rect x="584.11" y="328.62" width="34.21" height="7.78" rx="0.63" fill="#0a0e15" stroke="#3d4859" stroke-width="0.4"/>
+<rect x="585.48" y="334.34" width="31.48" height="1.26" rx="0.46" fill="url(#tw-led)"/>
+<rect x="584.11" y="338" width="34.21" height="7.78" rx="0.63" fill="#0a0e15" stroke="#3d4859" stroke-width="0.4"/>
+<rect x="585.48" y="343.72" width="31.48" height="1.26" rx="0.46" fill="url(#tw-led)"/>
+<rect x="584.11" y="347.38" width="34.21" height="7.78" rx="0.63" fill="#0a0e15" stroke="#3d4859" stroke-width="0.4"/>
+<rect x="585.48" y="353.1" width="31.48" height="1.26" rx="0.46" fill="url(#tw-led)"/>
+<rect x="584.11" y="356.76" width="34.21" height="7.78" rx="0.63" fill="#0a0e15" stroke="#3d4859" stroke-width="0.4"/>
+<rect x="585.48" y="362.48" width="31.48" height="1.26" rx="0.46" fill="url(#tw-led)"/>
+<rect x="584.11" y="368.43" width="34.21" height="37.75" rx="0.63" fill="#0a0e15" stroke="#323c4b" stroke-width="0.4"/>
+<rect x="585.82" y="370.49" width="30.79" height="1.03" rx="0.23" fill="#2b3442"/>
+<rect x="585.82" y="373.64" width="30.79" height="1.03" rx="0.23" fill="#2b3442"/>
+<rect x="585.82" y="376.78" width="30.79" height="1.03" rx="0.23" fill="#2b3442"/>
+<rect x="585.82" y="379.93" width="30.79" height="1.03" rx="0.23" fill="#2b3442"/>
+<rect x="585.82" y="383.08" width="30.79" height="1.03" rx="0.23" fill="#2b3442"/>
+<rect x="585.82" y="386.22" width="30.79" height="1.03" rx="0.23" fill="#2b3442"/>
+<rect x="585.82" y="389.37" width="30.79" height="1.03" rx="0.23" fill="#2b3442"/>
+<rect x="585.82" y="392.51" width="30.79" height="1.03" rx="0.23" fill="#2b3442"/>
+<rect x="585.82" y="395.66" width="30.79" height="1.03" rx="0.23" fill="#2b3442"/>
+<rect x="585.82" y="398.81" width="30.79" height="1.03" rx="0.23" fill="#2b3442"/>
+<rect x="585.82" y="401.95" width="30.79" height="1.03" rx="0.23" fill="#2b3442"/>
+<circle cx="601.22" cy="413.05" r="2.06" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.87"/></g>
+<g id="icon-db-2" data-fmw-original="fmw:color:db" transform="translate(910.47 316.47) scale(1.94)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-red)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-red)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<g id="connector-17">
+<path d="M687 314L678.84 317.96L680.8 314L678.84 310.04Z" fill="#c81e1e"/>
+<path d="M629 314L681.29 314" stroke="#c81e1e" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-18">
+<path d="M906 314L897.84 317.96L899.8 314L897.84 310.04Z" fill="#c81e1e"/>
+<path d="M850 314L900.29 314" stroke="#c81e1e" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-19">
+<path d="M629 328L637.16 324.04L635.2 328L637.16 331.96Z" fill="#c81e1e"/>
+<path d="M687 328L634.71 328" stroke="#c81e1e" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-20">
+<path d="M850 328L858.16 324.04L856.2 328L858.16 331.96Z" fill="#c81e1e"/>
+<path d="M906 328L855.71 328" stroke="#c81e1e" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-21">
+<path d="M687 342L678.84 345.96L680.8 342L678.84 338.04Z" fill="#c81e1e"/>
+<path d="M629 342L681.29 342" stroke="#c81e1e" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-22">
+<path d="M906 342L897.84 345.96L899.8 342L897.84 338.04Z" fill="#c81e1e"/>
+<path d="M850 342L900.29 342" stroke="#c81e1e" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-23">
+<path d="M629 356L637.16 352.04L635.2 356L637.16 359.96Z" fill="#c81e1e"/>
+<path d="M687 356L634.71 356" stroke="#c81e1e" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-24">
+<path d="M850 356L858.16 352.04L856.2 356L858.16 359.96Z" fill="#c81e1e"/>
+<path d="M906 356L855.71 356" stroke="#c81e1e" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-25">
+<path d="M687 370L678.84 373.96L680.8 370L678.84 366.04Z" fill="#c81e1e"/>
+<path d="M629 370L681.29 370" stroke="#c81e1e" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-26">
+<path d="M906 370L897.84 373.96L899.8 370L897.84 366.04Z" fill="#c81e1e"/>
+<path d="M850 370L900.29 370" stroke="#c81e1e" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-27">
+<path d="M629 384L637.16 380.04L635.2 384L637.16 387.96Z" fill="#c81e1e"/>
+<path d="M687 384L634.71 384" stroke="#c81e1e" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-28">
+<path d="M850 384L858.16 380.04L856.2 384L858.16 387.96Z" fill="#c81e1e"/>
+<path d="M906 384L855.71 384" stroke="#c81e1e" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-29">
+<path d="M687 398L678.84 401.96L680.8 398L678.84 394.04Z" fill="#c81e1e"/>
+<path d="M629 398L681.29 398" stroke="#c81e1e" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-30">
+<path d="M906 398L897.84 401.96L899.8 398L897.84 394.04Z" fill="#c81e1e"/>
+<path d="M850 398L900.29 398" stroke="#c81e1e" stroke-width="2.4" fill="none" stroke-linecap="round"/></g>
+<g id="cloud-1"><path d="M726.63 394.12C704.39 394.12 692.62 379.73 692.62 364.03C692.62 348.33 704.39 337.21 720.09 336.56C722.71 314.32 742.33 299.93 764.58 299.93C782.89 299.93 798.59 309.74 805.79 326.09C828.68 324.78 844.38 340.48 844.38 361.42C844.38 381.04 829.99 394.12 810.37 394.12Z" fill="#0b2a5b" opacity=".1"/><path d="M726.63 391.12C704.39 391.12 692.62 376.73 692.62 361.03C692.62 345.33 704.39 334.21 720.09 333.56C722.71 311.32 742.33 296.93 764.58 296.93C782.89 296.93 798.59 306.74 805.79 323.09C828.68 321.78 844.38 337.48 844.38 358.42C844.38 378.04 829.99 391.12 810.37 391.12Z" fill="url(#cl)" stroke="#7db7ee" stroke-width="2.4"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.85" text-anchor="middle"><tspan x="768" y="358" font-weight="600" fill="#0b2a5b">WAN /</tspan><tspan x="768" y="380.78" font-weight="600" fill="#0b2a5b">Internet</tspan></text>
+<text x="770" y="453" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.27" font-weight="700" fill="#0b2a5b" text-anchor="middle">Amplified latency</text>
+<text x="770" y="476" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.8" font-weight="400" fill="#1f2a44" text-anchor="middle">(each round trip crosses the network)</text>
+<rect x="526" y="502" width="478" height="190" rx="7" fill="#fbdcdc"/>
+<circle cx="548.35" cy="529.26" r="2.96" fill="#1f2a44"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.27"><tspan x="560.53" y="535" font-weight="400" fill="#1f2a44">Application and database are separated without</tspan><tspan x="560.53" y="558.66" font-weight="400" fill="#1f2a44">changing the access pattern</tspan></text>
+<circle cx="548.35" cy="579.72" r="2.96" fill="#1f2a44"/>
+<text x="560.53" y="585.46" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.27" font-weight="400" fill="#1f2a44">Same many short, synchronous calls</text>
+<circle cx="548.35" cy="606.51" r="2.96" fill="#1f2a44"/>
+<text x="560.53" y="612.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.27" font-weight="400" fill="#1f2a44">Each call crosses the WAN or internet</text>
+<circle cx="548.35" cy="633.31" r="2.96" fill="#1f2a44"/>
+<text x="560.53" y="639.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.27" font-weight="400" fill="#1f2a44">Latency is amplified, degrading performance</text>
+<circle cx="548.35" cy="660.11" r="2.96" fill="#1f2a44"/>
+<text x="560.53" y="665.85" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.27" font-weight="400" fill="#1f2a44">This is a common migration failure pattern</text>
+</g>
+<g id="after" data-name="after">
+<rect x="1029" y="101" width="498" height="604" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="1030" y="100.5" width="496" height="602.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="1030" y="99" width="496" height="601" rx="9" fill="#fff" stroke="#0f8d59" stroke-width="1.7"/>
+<path d="M1030 148V109a10 10 0 0 1 10-10H1516a10 10 0 0 1 10 10V148Z" fill="url(#hG)"/>
+<text x="1278" y="130.7" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#fff" text-anchor="middle" letter-spacing="-.1">After: modernized interface before separation</text>
+<rect x="1033" y="148" width="490" height="59" rx="0" fill="#dcf4e7"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" text-anchor="middle"><tspan x="1278" y="172" font-weight="600" fill="#076540">Consolidated, coarse-grained, stateless calls</tspan><tspan x="1278" y="196.48" font-weight="600" fill="#076540">reduce round trips</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.22" text-anchor="middle"><tspan x="1105" y="251" font-weight="700" fill="#0b2a5b">Application</tspan><tspan x="1105" y="273.3" font-weight="400" fill="#1f2a44">(on-premises</tspan><tspan x="1105" y="295.61" font-weight="400" fill="#1f2a44">or cloud)</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.8" text-anchor="middle"><tspan x="1449" y="258" font-weight="700" fill="#0b2a5b">Database</tspan><tspan x="1449" y="279.76" font-weight="400" fill="#1f2a44">(cloud or remote)</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.22" text-anchor="middle"><tspan x="1275" y="274" font-weight="700" fill="#076540">Fewer, coarse-grained,</tspan><tspan x="1275" y="297.29" font-weight="700" fill="#076540">stateless calls</tspan></text>
+<g id="server-tower-3" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="1101.56" cy="428.48" rx="43.55" ry="3.14" fill="#0b1a33" opacity=".16"/>
+<path d="M1061.12 329.07L1096.89 321.77V430.16L1061.12 421.74Z" fill="url(#tw-side)"/><path d="M1061.12 329.07L1095.33 317.84L1138.88 321.77V323.74H1096.89Z" fill="#5a667a"/>
+<path d="M1096.89 321.77H1138.88V426.79L1096.89 430.16Z" fill="url(#tw-front)"/><path d="M1096.89 321.77V430.16" stroke="#7b889d" stroke-width="0.93"/>
+<rect x="1101.09" y="329.07" width="33.59" height="7.64" rx="0.62" fill="#0a0e15" stroke="#3d4859" stroke-width="0.39"/>
+<rect x="1102.43" y="334.69" width="30.9" height="1.24" rx="0.45" fill="url(#tw-led)"/>
+<rect x="1101.09" y="338.28" width="33.59" height="7.64" rx="0.62" fill="#0a0e15" stroke="#3d4859" stroke-width="0.39"/>
+<rect x="1102.43" y="343.9" width="30.9" height="1.24" rx="0.45" fill="url(#tw-led)"/>
+<rect x="1101.09" y="347.49" width="33.59" height="7.64" rx="0.62" fill="#0a0e15" stroke="#3d4859" stroke-width="0.39"/>
+<rect x="1102.43" y="353.11" width="30.9" height="1.24" rx="0.45" fill="url(#tw-led)"/>
+<rect x="1101.09" y="356.7" width="33.59" height="7.64" rx="0.62" fill="#0a0e15" stroke="#3d4859" stroke-width="0.39"/>
+<rect x="1102.43" y="362.32" width="30.9" height="1.24" rx="0.45" fill="url(#tw-led)"/>
+<rect x="1101.09" y="365.91" width="33.59" height="7.64" rx="0.62" fill="#0a0e15" stroke="#3d4859" stroke-width="0.39"/>
+<rect x="1102.43" y="371.53" width="30.9" height="1.24" rx="0.45" fill="url(#tw-led)"/>
+<rect x="1101.09" y="377.37" width="33.59" height="37.07" rx="0.62" fill="#0a0e15" stroke="#323c4b" stroke-width="0.39"/>
+<rect x="1102.77" y="379.39" width="30.23" height="1.01" rx="0.22" fill="#2b3442"/>
+<rect x="1102.77" y="382.48" width="30.23" height="1.01" rx="0.22" fill="#2b3442"/>
+<rect x="1102.77" y="385.57" width="30.23" height="1.01" rx="0.22" fill="#2b3442"/>
+<rect x="1102.77" y="388.66" width="30.23" height="1.01" rx="0.22" fill="#2b3442"/>
+<rect x="1102.77" y="391.75" width="30.23" height="1.01" rx="0.22" fill="#2b3442"/>
+<rect x="1102.77" y="394.84" width="30.23" height="1.01" rx="0.22" fill="#2b3442"/>
+<rect x="1102.77" y="397.92" width="30.23" height="1.01" rx="0.22" fill="#2b3442"/>
+<rect x="1102.77" y="401.01" width="30.23" height="1.01" rx="0.22" fill="#2b3442"/>
+<rect x="1102.77" y="404.1" width="30.23" height="1.01" rx="0.22" fill="#2b3442"/>
+<rect x="1102.77" y="407.19" width="30.23" height="1.01" rx="0.22" fill="#2b3442"/>
+<rect x="1102.77" y="410.28" width="30.23" height="1.01" rx="0.22" fill="#2b3442"/>
+<circle cx="1117.88" cy="421.17" r="2.02" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.86"/></g>
+<g id="icon-db-3" data-fmw-original="fmw:color:db" transform="translate(1405.48 332.48) scale(1.98)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-green)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-green)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<g id="connector-31">
+<path d="M1197 358L1176.6 367.9L1181.5 358L1176.6 348.1Z" fill="#0a7a4b"/>
+<path d="M1144 358L1182.72 358" stroke="#0a7a4b" stroke-width="6" fill="none" stroke-linecap="round"/></g>
+<g id="connector-32">
+<path d="M1406 358L1385.6 367.9L1390.5 358L1385.6 348.1Z" fill="#0a7a4b"/>
+<path d="M1353 358L1391.72 358" stroke="#0a7a4b" stroke-width="6" fill="none" stroke-linecap="round"/></g>
+<g id="connector-33">
+<path d="M1197 390L1176.6 399.9L1181.5 390L1176.6 380.1Z" fill="#0a7a4b"/>
+<path d="M1144 390L1182.72 390" stroke="#0a7a4b" stroke-width="6" fill="none" stroke-linecap="round"/></g>
+<g id="connector-34">
+<path d="M1406 390L1385.6 399.9L1390.5 390L1385.6 380.1Z" fill="#0a7a4b"/>
+<path d="M1353 390L1391.72 390" stroke="#0a7a4b" stroke-width="6" fill="none" stroke-linecap="round"/></g>
+<g id="cloud-2"><path d="M1235 409.75C1213.75 409.75 1202.5 396 1202.5 381C1202.5 366 1213.75 355.38 1228.75 354.75C1231.25 333.5 1250 319.75 1271.25 319.75C1288.75 319.75 1303.75 329.12 1310.62 344.75C1332.5 343.5 1347.5 358.5 1347.5 378.5C1347.5 397.25 1333.75 409.75 1315 409.75Z" fill="#0b2a5b" opacity=".1"/><path d="M1235 406.75C1213.75 406.75 1202.5 393 1202.5 378C1202.5 363 1213.75 352.38 1228.75 351.75C1231.25 330.5 1250 316.75 1271.25 316.75C1288.75 316.75 1303.75 326.12 1310.62 341.75C1332.5 340.5 1347.5 355.5 1347.5 375.5C1347.5 394.25 1333.75 406.75 1315 406.75Z" fill="url(#cl)" stroke="#7db7ee" stroke-width="2.4"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43" text-anchor="middle"><tspan x="1275" y="371" font-weight="600" fill="#0b2a5b">WAN /</tspan><tspan x="1275" y="393.58" font-weight="600" fill="#0b2a5b">Internet</tspan></text>
+<text x="1275" y="453" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.27" font-weight="700" fill="#0b2a5b" text-anchor="middle">Reduced latency</text>
+<text x="1275" y="476" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.22" font-weight="400" fill="#1f2a44" text-anchor="middle">(fewer round trips)</text>
+<rect x="1038" y="502" width="479" height="190" rx="7" fill="#dcf4e7"/>
+<circle cx="1060.35" cy="529.26" r="2.96" fill="#1f2a44"/>
+<text x="1072.53" y="535" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.27" font-weight="400" fill="#1f2a44">Refactor to coarse-grained or API-based calls</text>
+<circle cx="1060.35" cy="556.05" r="2.96" fill="#1f2a44"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.27"><tspan x="1072.53" y="561.8" font-weight="400" fill="#1f2a44">Use stateless request/response designs (e.g.,</tspan><tspan x="1072.53" y="585.46" font-weight="400" fill="#1f2a44">REST/JSON, service interfaces)</tspan></text>
+<circle cx="1060.35" cy="606.51" r="2.96" fill="#1f2a44"/>
+<text x="1072.53" y="612.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.27" font-weight="400" fill="#1f2a44">Consolidate data access and business logic</text>
+<circle cx="1060.35" cy="633.31" r="2.96" fill="#1f2a44"/>
+<text x="1072.53" y="639.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.27" font-weight="400" fill="#1f2a44">Reduce the number of round trips</text>
+<circle cx="1060.35" cy="660.11" r="2.96" fill="#1f2a44"/>
+<text x="1072.53" y="665.85" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.27" font-weight="400" fill="#1f2a44">Ready for separation to cloud or remote data</text>
+</g>
+<g id="migration-gate" data-name="migration-gate">
+<rect x="12" y="718" width="1514" height="154" rx="9" fill="#fff" stroke="#2176ea" stroke-width="1.8"/>
+<path d="M12 863V727a9 9 0 0 1 9-9H332V872H21a9 9 0 0 1-9-9Z" fill="url(#hN)"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2"><tspan x="31" y="786" font-weight="700" fill="#fff">Migration gate:</tspan><tspan x="31" y="823.44" font-weight="700" fill="#fff">transaction readiness</tspan></text>
+<path d="M342 730H614L654 795.5L614 861H342Z" fill="#e3f0fe" stroke="#8dbdf0" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="372" cy="759" r="20" fill="#1158dc"/>
+<text x="372" y="766.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="408" y="769" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#0b3fb8" letter-spacing="-.1">Inventory</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.8"><tspan x="408" y="797" font-weight="400" fill="#1f2a44">Identify and measure</tspan><tspan x="408" y="821.32" font-weight="400" fill="#1f2a44">transaction patterns</tspan><tspan x="408" y="845.64" font-weight="400" fill="#1f2a44">and round trips</tspan></text>
+<path d="M631 730H900L940 795.5L900 861H631Z" fill="#e3f0fe" stroke="#8dbdf0" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="661" cy="759" r="20" fill="#1158dc"/>
+<text x="661" y="766.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="708" y="769" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#0b3fb8" letter-spacing="-.1">Refactor</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.8"><tspan x="708" y="797" font-weight="400" fill="#1f2a44">Consolidate, eliminate</tspan><tspan x="708" y="821.32" font-weight="400" fill="#1f2a44">chattiness, and design</tspan><tspan x="708" y="845.64" font-weight="400" fill="#1f2a44">stateless interfaces</tspan></text>
+<path d="M917 730H1185L1225 795.5L1185 861H917Z" fill="#e3f0fe" stroke="#8dbdf0" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="947" cy="759" r="20" fill="#1158dc"/>
+<text x="947" y="766.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="983" y="769" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#0b3fb8" letter-spacing="-.1">Validate</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.8"><tspan x="983" y="797" font-weight="400" fill="#1f2a44">Confirm reduced</tspan><tspan x="983" y="821.32" font-weight="400" fill="#1f2a44">round trips and</tspan><tspan x="983" y="845.64" font-weight="400" fill="#1f2a44">acceptable performance</tspan></text>
+<path d="M1226 730H1483L1523 795.5L1483 861H1226Z" fill="#d9f3e6" stroke="#8fd6b8" stroke-width="1.6" stroke-linejoin="round"/>
+<circle cx="1270" cy="764" r="24" fill="#0a7a4b"/><path d="M1258.96 764.96L1266.64 773.12L1281.04 756.32" stroke="#fff" stroke-width="5.52" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1313" y="769" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#076540" letter-spacing="-.1">Proceed</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.8"><tspan x="1313" y="797" font-weight="400" fill="#1f2a44">Separate application</tspan><tspan x="1313" y="821.32" font-weight="400" fill="#1f2a44">and data after meeting</tspan><tspan x="1313" y="845.64" font-weight="400" fill="#1f2a44">the gate criteria</tspan></text>
+</g>
+<g id="takeaway" data-name="takeaway">
+<rect x="12" y="890" width="1514" height="112" rx="9" fill="#e3effd"/>
+<g id="icon-bars-1" data-fmw-original="fmw:color:bars" transform="translate(44.33 912.33) scale(1.36)"><rect x="3" y="29" width="11.5" height="15" rx="2" fill="url(#ci-deep)"/><rect x="18.2" y="18" width="11.5" height="26" rx="2" fill="url(#ci-deep)"/><rect x="33.4" y="5" width="11.5" height="39" rx="2" fill="url(#ci-deep)"/></g>
+<text x="135" y="955" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b2a5b" letter-spacing="-.1">Key takeaway</text>
+<g id="connector-35">
+<path d="M361 916L361 974" stroke="#4d93e0" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.74"><tspan x="394" y="940" font-weight="400" fill="#1f2a44">Transaction chattiness is a migration blocker. Reduce and modernize round trips while the application and data</tspan><tspan x="394" y="967.45" font-weight="400" fill="#1f2a44">are still together, then separate with confidence.</tspan></text>
+</g>
+</svg>

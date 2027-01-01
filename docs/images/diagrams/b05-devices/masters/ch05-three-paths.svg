@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="950" viewBox="0 0 1536 950" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Three paths to the same end state</title>
+<desc id="figure-desc">A gray card on the left labeled Starting point, Hybrid AD estate: domain-joined PCs under Group Policy, servers managed in place, NTLM fallback unmeasured. Two arrows leave it. An orange arrow goes to an orange card, Manual path, operator-run: local change record, dry run then apply, operator owns approval and rollback. A purple arrow goes to a purple card, Governed path, program-orchestrated: scoped by organizational attributes, recorded approval on every write, continuous drift observation. Both cards send green arrows to a green card on the right, Same end state, target configuration: servers in Azure Arc, PCs enrolled in Intune, NTLM restricted and SPNs clean, Conditional Access enforced; the arrow from the governed path is labeled plus evidence. A dashed purple arrow labeled no re-enrollment runs from the manual path to a third purple card, Retrofit path, governance added later: inventory what manual produced, register current state as desired, route future changes through approval. A dashed purple arrow labeled plus evidence runs from the retrofit card to the end state.</desc>
+<metadata id="figure-record">
+  <fmw:id>b05-devices/ch05-three-paths</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b05-devices/05-the-governed-manual-and-retrofit-paths.md</fmw:used-in>
+  <fmw:source>docs/books/b05-devices/05-the-governed-manual-and-retrofit-paths.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b05-devices/svg/ch05-three-paths.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="950" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Three Paths to the Same End State</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The governed and retrofit paths add evidence.</text>
+</g>
+<g id="hybrid-ad-estate" data-name="hybrid-ad-estate">
+<rect x="35" y="302" width="332" height="403" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="301.5" width="330" height="401.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="300" width="330" height="400" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M36 366V310a10 10 0 0 1 10-10H356a10 10 0 0 1 10 10V366Z" fill="url(#hSl)"/>
+<text x="201" y="342.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#fff" text-anchor="middle">Hybrid AD estate</text>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="191.19" cy="463.35" rx="31.05" ry="2.4" fill="#0b1a33" opacity=".16"/>
+<path d="M162.36 387.53L187.86 381.96V464.64L162.36 458.21Z" fill="url(#tw-side)"/><path d="M162.36 387.53L186.75 378.96L217.8 381.96V383.46H187.86Z" fill="#5a667a"/>
+<path d="M187.86 381.96H217.8V462.07L187.86 464.64Z" fill="url(#tw-front)"/><path d="M187.86 381.96V464.64" stroke="#7b889d" stroke-width="0.67"/>
+<rect x="190.86" y="387.53" width="23.95" height="5.83" rx="0.44" fill="#0a0e15" stroke="#3d4859" stroke-width="0.28"/>
+<rect x="191.81" y="391.81" width="22.03" height="0.94" rx="0.34" fill="url(#tw-led)"/>
+<rect x="190.86" y="394.55" width="23.95" height="5.83" rx="0.44" fill="#0a0e15" stroke="#3d4859" stroke-width="0.28"/>
+<rect x="191.81" y="398.84" width="22.03" height="0.94" rx="0.34" fill="url(#tw-led)"/>
+<rect x="190.86" y="401.58" width="23.95" height="5.83" rx="0.44" fill="#0a0e15" stroke="#3d4859" stroke-width="0.28"/>
+<rect x="191.81" y="405.86" width="22.03" height="0.94" rx="0.34" fill="url(#tw-led)"/>
+<rect x="190.86" y="408.61" width="23.95" height="5.83" rx="0.44" fill="#0a0e15" stroke="#3d4859" stroke-width="0.28"/>
+<rect x="191.81" y="412.89" width="22.03" height="0.94" rx="0.34" fill="url(#tw-led)"/>
+<rect x="190.86" y="415.63" width="23.95" height="5.83" rx="0.44" fill="#0a0e15" stroke="#3d4859" stroke-width="0.28"/>
+<rect x="191.81" y="419.92" width="22.03" height="0.94" rx="0.34" fill="url(#tw-led)"/>
+<rect x="190.86" y="424.37" width="23.95" height="28.27" rx="0.44" fill="#0a0e15" stroke="#323c4b" stroke-width="0.28"/>
+<rect x="192.05" y="425.91" width="21.56" height="0.77" rx="0.17" fill="#2b3442"/>
+<rect x="192.05" y="428.27" width="21.56" height="0.77" rx="0.17" fill="#2b3442"/>
+<rect x="192.05" y="430.63" width="21.56" height="0.77" rx="0.17" fill="#2b3442"/>
+<rect x="192.05" y="432.98" width="21.56" height="0.77" rx="0.17" fill="#2b3442"/>
+<rect x="192.05" y="435.34" width="21.56" height="0.77" rx="0.17" fill="#2b3442"/>
+<rect x="192.05" y="437.69" width="21.56" height="0.77" rx="0.17" fill="#2b3442"/>
+<rect x="192.05" y="440.05" width="21.56" height="0.77" rx="0.17" fill="#2b3442"/>
+<rect x="192.05" y="442.41" width="21.56" height="0.77" rx="0.17" fill="#2b3442"/>
+<rect x="192.05" y="444.76" width="21.56" height="0.77" rx="0.17" fill="#2b3442"/>
+<rect x="192.05" y="447.12" width="21.56" height="0.77" rx="0.17" fill="#2b3442"/>
+<rect x="192.05" y="449.47" width="21.56" height="0.77" rx="0.17" fill="#2b3442"/>
+<circle cx="202.83" cy="457.79" r="1.44" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.61"/></g>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(187.56 412.56) scale(1.26)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="201" y="497.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="600" fill="#33475f" text-anchor="middle">Starting point</text>
+<circle cx="63.38" cy="526.92" r="3.66" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="78.42" y="534.02" font-weight="400" fill="#1f2a44">Domain-joined PCs under</tspan><tspan x="78.42" y="561.97" font-weight="400" fill="#1f2a44">Group Policy</tspan></text>
+<circle cx="63.38" cy="592.71" r="3.66" fill="#5b6f8c"/>
+<text x="78.42" y="599.81" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Servers managed in place</text>
+<circle cx="63.38" cy="630.55" r="3.66" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="78.42" y="637.65" font-weight="400" fill="#1f2a44">NTLM fallback</tspan><tspan x="78.42" y="665.6" font-weight="400" fill="#1f2a44">unmeasured</tspan></text>
+</g>
+<g id="program-orchestrated-484" data-name="program-orchestrated-484">
+<rect x="483" y="136" width="562" height="225" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="484" y="135.5" width="560" height="223.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="484" y="134" width="560" height="222" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(504 156) scale(1.58)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-purple)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="598" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Governed path</text>
+<text x="598" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Program-orchestrated</text>
+<circle cx="605.25" cy="225.07" r="3.57" fill="#6a35e0"/>
+<text x="619.95" y="232" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Scoped by organizational attributes</text>
+<circle cx="605.25" cy="258.25" r="3.57" fill="#6a35e0"/>
+<text x="619.95" y="265.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Recorded approval on every write</text>
+<circle cx="605.25" cy="291.43" r="3.57" fill="#6a35e0"/>
+<text x="619.95" y="298.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Continuous drift observation</text>
+</g>
+<g id="operator-run-484" data-name="operator-run-484">
+<rect x="483" y="402" width="562" height="225" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="484" y="401.5" width="560" height="223.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="484" y="400" width="560" height="222" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(504 422) scale(1.58)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-orange)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-orange)"/></g>
+<text x="598" y="434" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Manual path</text>
+<text x="598" y="464" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Operator-run</text>
+<circle cx="605.25" cy="491.07" r="3.57" fill="#d96a10"/>
+<text x="619.95" y="498" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Local change record</text>
+<circle cx="605.25" cy="524.25" r="3.57" fill="#d96a10"/>
+<text x="619.95" y="531.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Dry run, then apply</text>
+<circle cx="605.25" cy="557.43" r="3.57" fill="#d96a10"/>
+<text x="619.95" y="564.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Operator owns approval and rollback</text>
+</g>
+<g id="governance-added-later-484" data-name="governance-added-later-484">
+<rect x="483" y="708" width="562" height="225" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="484" y="707.5" width="560" height="223.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="484" y="706" width="560" height="222" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-sync-24-filled-1" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(497.04 721.04) scale(3.74680)" fill="url(#ci-purple)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<text x="598" y="740" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Retrofit path</text>
+<text x="598" y="770" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Governance added later</text>
+<circle cx="605.25" cy="797.07" r="3.57" fill="#6a35e0"/>
+<text x="619.95" y="804" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Inventory what manual produced</text>
+<circle cx="605.25" cy="830.25" r="3.57" fill="#6a35e0"/>
+<text x="619.95" y="837.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Register current state as desired</text>
+<circle cx="605.25" cy="863.43" r="3.57" fill="#6a35e0"/>
+<text x="619.95" y="870.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Route future changes through approval</text>
+</g>
+<g id="target-configuration" data-name="target-configuration">
+<rect x="1179" y="302" width="322" height="403" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1180" y="301.5" width="320" height="401.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1180" y="300" width="320" height="400" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1180 366V310a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V366Z" fill="url(#hG)"/>
+<text x="1340" y="342" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#fff" text-anchor="middle">Target configuration</text>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(1296.22 377.22) scale(1.82410)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="1340" y="486.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="600" fill="#076540" text-anchor="middle">Same end state</text>
+<circle cx="1207.12" cy="514.98" r="3.49" fill="#0a7a4b"/>
+<text x="1221.47" y="521.74" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Servers in Azure Arc</text>
+<circle cx="1207.12" cy="551.06" r="3.49" fill="#0a7a4b"/>
+<text x="1221.47" y="557.82" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">PCs enrolled in Intune</text>
+<circle cx="1207.12" cy="587.14" r="3.49" fill="#0a7a4b"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53"><tspan x="1221.47" y="593.9" font-weight="400" fill="#1f2a44">NTLM restricted, SPNs</tspan><tspan x="1221.47" y="620.55" font-weight="400" fill="#1f2a44">clean</tspan></text>
+<circle cx="1207.12" cy="649.87" r="3.49" fill="#0a7a4b"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53"><tspan x="1221.47" y="656.63" font-weight="400" fill="#1f2a44">Conditional Access</tspan><tspan x="1221.47" y="683.28" font-weight="400" fill="#1f2a44">enforced</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M370 420L424 420L424 245L463.1 245" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M460.5 232L480 245L460.5 258Z" fill="#6a35e0"/>
+<path d="M370 505L463.1 505" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M460.5 492L480 505L460.5 518Z" fill="#d96a10"/>
+<path d="M1048 245L1340 245L1340 279.1" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1327 276.5L1340 296L1353 276.5Z" fill="#0a7a4b"/>
+<text x="1190" y="227" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#076540" text-anchor="middle">plus evidence</text>
+<path d="M1048 505L1159.1 505" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1156.5 492L1176 505L1156.5 518Z" fill="#0a7a4b"/>
+<path d="M764 626L764 685.1" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round" stroke-dasharray="11 8"/>
+<path d="M751 682.5L764 702L777 682.5Z" fill="#6a35e0"/>
+<rect x="775" y="651.56" width="204.96" height="31.9" rx="5" fill="#fff"/>
+<text x="784" y="674" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#5a1fcf">no re-enrollment</text>
+<path d="M1048 817L1340 817L1340 720.9" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round" stroke-dasharray="11 8"/>
+<path d="M1327 723.5L1340 704L1353 723.5Z" fill="#6a35e0"/>
+<text x="1190" y="799" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#5a1fcf" text-anchor="middle">plus evidence</text>
+</g>
+</svg>

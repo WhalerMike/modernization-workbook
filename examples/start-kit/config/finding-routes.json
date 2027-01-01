@@ -60,7 +60,7 @@
       "ready": "The SPN owner records a Retire decision for the SPN whose host no longer exists. The SPN is removed with setspn -D (a RemoveSpn change for a managed account), and the next result assessment's delta shows the finding resolved.",
       "confidence": "low",
       "evidence": [
-        "docs/books/b01-transformation-arc/07-compute-transformation.md:85 — **Retire** it, often the cheapest option for end-of-life applications.",
+        "docs/books/b01-transformation-arc/07-compute-transformation.md:87 — **Retire** it, often the cheapest option for end-of-life applications.",
         "docs/books/guides/msa-request-pack.md:350 — `RemoveSpn` | The SPNs removed",
         "docs/books/guides/service-account-migration.md:91 — makes sure it's removed when the account retires"
       ],
@@ -199,9 +199,9 @@
       "ready": "The class's fix is made under a change record with a CA backup first. The Defender for Identity assessment shows no exposed entities after its 24-hour refresh, or ESC5 passes a manual re-check, and a legitimate request still succeeds.",
       "confidence": "high",
       "evidence": [
-        "docs/books/b07-pki/03-hardening-what-stays.md:254 — Every row is a migration blocker until it's verified closed.",
+        "docs/books/b07-pki/03-hardening-what-stays.md:260 — Every row is a migration blocker until it's verified closed.",
         "docs/books/b07-pki/03-hardening-what-stays.md:33 — remediated and verified before any certificate workload migrates",
-        "docs/books/b07-pki/03-hardening-what-stays.md:273 — ready for closure when every applicable state has evidence"
+        "docs/books/b07-pki/03-hardening-what-stays.md:281 — ready for closure when every applicable state has evidence"
       ],
       "note": "Book 02 Chapter 08 hands PKI remediation to the PKI owner; the per-class fixes are under the ESC taxonomy's subsections."
     },

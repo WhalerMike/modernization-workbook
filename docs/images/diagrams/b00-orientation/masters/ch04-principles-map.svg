@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1024" viewBox="0 0 1536 1024" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Fifteen principles in five groups</title>
+<desc id="figure-desc">Five bands of cards, each principle with its number and the books that carry it. Foundation: 1, single source of truth, Books 03 and 09; 2, change control and provenance, Book 01; 11, drift detection, Books 03, 02 and 01. Directory and structure: 3, attribute-driven structure, Books 02 and 01; 4, the hidden surface, Book 02; 5, eight core concepts, Book 02. Devices and policy: 6, hybrid join without governance, Book 05; 7, device and server modernization, Books 05 and 06; 9, Conditional Access, Book 04; 10, GPO sunset, Book 05. Identity and data: 8, HR-driven lifecycle, Book 03; 12, SQL Server identity, Book 06. Program: 13, education, training and test plans, Book 16; 14, Zero Trust governance, Book 11; 15, the modernization journey, Books 01 and 09.</desc>
+<metadata id="figure-record">
+  <fmw:id>b00-orientation/ch04-principles-map</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b00-orientation/04-the-principles.md</fmw:used-in>
+  <fmw:source>docs/books/b00-orientation/04-the-principles.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b00-orientation/svg/ch04-principles-map.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-white" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e3edfc"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="1024" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Fifteen Principles in Five Groups</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Each principle, and the book that carries it in depth.</text>
+</g>
+<g id="foundation" data-name="foundation">
+<rect x="36" y="130" width="1464" height="162" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2"/>
+<path d="M36 141a11 11 0 0 1 11-11H238V292H47a11 11 0 0 1-11-11Z" fill="url(#hB)"/>
+<g id="icon-fluent-building-bank-48-filled-1" data-fmw-icon="fluent/building_bank_48_filled.svg" data-fmw-icon-sha256="245462431d87c1b549c0bdafc62d4b29491c5935b1680634fc4a84784922b1ee" transform="translate(103.87 146.87) scale(1.38040)" fill="url(#ci-white)"><path d="M25.35 4.45c-.8-.6-1.9-.6-2.7 0L6.71 16.35a1.75 1.75 0 0 0 1.05 3.15h32.48c1.69 0 2.4-2.14 1.05-3.15zM24 14a2 2 0 1 1 0-4 2 2 0 0 1 0 4M6 38.25C6 35.35 8.35 33 11.25 33h25.5c2.9 0 5.25 2.35 5.25 5.25v1.5c0 .69-.56 1.25-1.25 1.25H7.25C6.56 41 6 40.44 6 39.75zM14 31h-4v-9.5h4zm4-9.5V31h4v-9.5zm8 0V31h4v-9.5zm8 0V31h4v-9.5z"/></g>
+<text x="137" y="248" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff" text-anchor="middle">Foundation</text>
+<rect x="249" y="146" width="406" height="137" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="250" y="145.5" width="404" height="135.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="250" y="144" width="404" height="134" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="2"/>
+<circle cx="286" cy="180" r="23" fill="#1158dc"/>
+<text x="286" y="188.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="320" y="188" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#0b2a5b">Single source of truth</text>
+<rect x="320" y="234" width="55.95" height="31.35" rx="15.67" fill="#fff" stroke="#2f7fe8" stroke-width="1.6"/>
+<text x="347.98" y="255.45" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.32" font-weight="700" fill="#0b3fb8" text-anchor="middle">B03</text>
+<rect x="383.95" y="234" width="55.95" height="31.35" rx="15.67" fill="#fff" stroke="#2f7fe8" stroke-width="1.6"/>
+<text x="411.93" y="255.45" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.32" font-weight="700" fill="#0b3fb8" text-anchor="middle">B09</text>
+<rect x="665" y="146" width="406" height="137" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="666" y="145.5" width="404" height="135.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="666" y="144" width="404" height="134" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="2"/>
+<circle cx="702" cy="180" r="23" fill="#1158dc"/>
+<text x="702" y="188.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="736" y="176" font-weight="700" fill="#0b2a5b">Change control and</tspan><tspan x="736" y="203.9" font-weight="700" fill="#0b2a5b">provenance</tspan></text>
+<rect x="736" y="234" width="55.95" height="31.35" rx="15.67" fill="#fff" stroke="#2f7fe8" stroke-width="1.6"/>
+<text x="763.98" y="255.45" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.32" font-weight="700" fill="#0b3fb8" text-anchor="middle">B01</text>
+<rect x="1081" y="146" width="406" height="137" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="1082" y="145.5" width="404" height="135.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="1082" y="144" width="404" height="134" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="2"/>
+<circle cx="1118" cy="180" r="23" fill="#1158dc"/>
+<text x="1118" y="188.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">11</text>
+<text x="1152" y="188" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#0b2a5b">Drift detection</text>
+<rect x="1152" y="234" width="55.95" height="31.35" rx="15.67" fill="#fff" stroke="#2f7fe8" stroke-width="1.6"/>
+<text x="1179.98" y="255.45" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.32" font-weight="700" fill="#0b3fb8" text-anchor="middle">B03</text>
+<rect x="1215.95" y="234" width="55.95" height="31.35" rx="15.67" fill="#fff" stroke="#2f7fe8" stroke-width="1.6"/>
+<text x="1243.93" y="255.45" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.32" font-weight="700" fill="#0b3fb8" text-anchor="middle">B02</text>
+<rect x="1279.91" y="234" width="55.95" height="31.35" rx="15.67" fill="#fff" stroke="#2f7fe8" stroke-width="1.6"/>
+<text x="1307.88" y="255.45" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.32" font-weight="700" fill="#0b3fb8" text-anchor="middle">B01</text>
+</g>
+<g id="directory-and-structure" data-name="directory-and-structure">
+<rect x="36" y="304" width="1464" height="162" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2"/>
+<path d="M36 315a11 11 0 0 1 11-11H238V466H47a11 11 0 0 1-11-11Z" fill="url(#hSl)"/>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(109 326) scale(1.17)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" text-anchor="middle"><tspan x="137" y="410" font-weight="700" fill="#fff">Directory</tspan><tspan x="137" y="440.24" font-weight="700" fill="#fff">and structure</tspan></text>
+<rect x="249" y="320" width="406" height="137" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="250" y="319.5" width="404" height="135.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="250" y="318" width="404" height="134" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="2"/>
+<circle cx="286" cy="354" r="23" fill="#5b6f8c"/>
+<text x="286" y="362.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="320" y="362" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#0b2a5b">Attribute-driven structure</text>
+<rect x="320" y="408" width="55.95" height="31.35" rx="15.67" fill="#fff" stroke="#8fa3bd" stroke-width="1.6"/>
+<text x="347.98" y="429.45" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.32" font-weight="700" fill="#33475f" text-anchor="middle">B02</text>
+<rect x="383.95" y="408" width="55.95" height="31.35" rx="15.67" fill="#fff" stroke="#8fa3bd" stroke-width="1.6"/>
+<text x="411.93" y="429.45" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.32" font-weight="700" fill="#33475f" text-anchor="middle">B01</text>
+<rect x="665" y="320" width="406" height="137" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="666" y="319.5" width="404" height="135.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="666" y="318" width="404" height="134" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="2"/>
+<circle cx="702" cy="354" r="23" fill="#5b6f8c"/>
+<text x="702" y="362.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="736" y="362" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#0b2a5b">The hidden surface</text>
+<rect x="736" y="408" width="55.95" height="31.35" rx="15.67" fill="#fff" stroke="#8fa3bd" stroke-width="1.6"/>
+<text x="763.98" y="429.45" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.32" font-weight="700" fill="#33475f" text-anchor="middle">B02</text>
+<rect x="1081" y="320" width="406" height="137" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="1082" y="319.5" width="404" height="135.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="1082" y="318" width="404" height="134" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="2"/>
+<circle cx="1118" cy="354" r="23" fill="#5b6f8c"/>
+<text x="1118" y="362.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="1152" y="362" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#0b2a5b">Eight core concepts</text>
+<rect x="1152" y="408" width="55.95" height="31.35" rx="15.67" fill="#fff" stroke="#8fa3bd" stroke-width="1.6"/>
+<text x="1179.98" y="429.45" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.32" font-weight="700" fill="#33475f" text-anchor="middle">B02</text>
+</g>
+<g id="devices-and-policy" data-name="devices-and-policy">
+<rect x="36" y="478" width="1464" height="162" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2"/>
+<path d="M36 489a11 11 0 0 1 11-11H238V640H47a11 11 0 0 1-11-11Z" fill="url(#hO)"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(109 500) scale(1.17)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-white)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#e3edfc"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" text-anchor="middle"><tspan x="137" y="584" font-weight="700" fill="#fff">Devices</tspan><tspan x="137" y="614.24" font-weight="700" fill="#fff">and policy</tspan></text>
+<rect x="249" y="494" width="302" height="137" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="250" y="493.5" width="300" height="135.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="250" y="492" width="300" height="134" rx="9" fill="#fff" stroke="#e08a35" stroke-width="2"/>
+<circle cx="286" cy="528" r="23" fill="#d96a10"/>
+<text x="286" y="536.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53"><tspan x="320" y="524" font-weight="700" fill="#0b2a5b">Hybrid join without</tspan><tspan x="320" y="549.42" font-weight="700" fill="#0b2a5b">governance</tspan></text>
+<rect x="320" y="582" width="55.95" height="31.35" rx="15.67" fill="#fff" stroke="#e08a35" stroke-width="1.6"/>
+<text x="347.98" y="603.45" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.32" font-weight="700" fill="#a04a00" text-anchor="middle">B05</text>
+<rect x="561" y="494" width="302" height="137" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="562" y="493.5" width="300" height="135.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="562" y="492" width="300" height="134" rx="9" fill="#fff" stroke="#e08a35" stroke-width="2"/>
+<circle cx="598" cy="528" r="23" fill="#d96a10"/>
+<text x="598" y="536.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53"><tspan x="632" y="524" font-weight="700" fill="#0b2a5b">Device and server</tspan><tspan x="632" y="549.42" font-weight="700" fill="#0b2a5b">modernization</tspan></text>
+<rect x="632" y="582" width="55.95" height="31.35" rx="15.67" fill="#fff" stroke="#e08a35" stroke-width="1.6"/>
+<text x="659.98" y="603.45" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.32" font-weight="700" fill="#a04a00" text-anchor="middle">B05</text>
+<rect x="695.95" y="582" width="55.95" height="31.35" rx="15.67" fill="#fff" stroke="#e08a35" stroke-width="1.6"/>
+<text x="723.93" y="603.45" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.32" font-weight="700" fill="#a04a00" text-anchor="middle">B06</text>
+<rect x="873" y="494" width="302" height="137" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="874" y="493.5" width="300" height="135.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="874" y="492" width="300" height="134" rx="9" fill="#fff" stroke="#e08a35" stroke-width="2"/>
+<circle cx="910" cy="528" r="23" fill="#d96a10"/>
+<text x="910" y="536.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">9</text>
+<text x="944" y="536" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="700" fill="#0b2a5b">Conditional Access</text>
+<rect x="944" y="582" width="55.95" height="31.35" rx="15.67" fill="#fff" stroke="#e08a35" stroke-width="1.6"/>
+<text x="971.98" y="603.45" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.32" font-weight="700" fill="#a04a00" text-anchor="middle">B04</text>
+<rect x="1185" y="494" width="302" height="137" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="1186" y="493.5" width="300" height="135.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="1186" y="492" width="300" height="134" rx="9" fill="#fff" stroke="#e08a35" stroke-width="2"/>
+<circle cx="1222" cy="528" r="23" fill="#d96a10"/>
+<text x="1222" y="536.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">10</text>
+<text x="1256" y="536" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="700" fill="#0b2a5b">GPO sunset</text>
+<rect x="1256" y="582" width="55.95" height="31.35" rx="15.67" fill="#fff" stroke="#e08a35" stroke-width="1.6"/>
+<text x="1283.98" y="603.45" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.32" font-weight="700" fill="#a04a00" text-anchor="middle">B05</text>
+</g>
+<g id="identity-and-data" data-name="identity-and-data">
+<rect x="36" y="652" width="1464" height="162" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2"/>
+<path d="M36 663a11 11 0 0 1 11-11H238V814H47a11 11 0 0 1-11-11Z" fill="url(#hG)"/>
+<g id="icon-fluent-person-accounts-24-filled-1" data-fmw-icon="fluent/person_accounts_24_filled.svg" data-fmw-icon-sha256="58cdb8818aecff21c759a78a2fc35691564d11c575ba036b999aac72bd59e173" transform="translate(103.87 668.87) scale(2.76080)" fill="url(#ci-white)"><path d="M13 14.05V14H4.25C3.01 14 2 15 2 16.25v.92q0 .88.51 1.6Q4.85 22 10 22q.53 0 1.04-.03-.04-.23-.04-.47v-5c0-1.2.86-2.22 2-2.45M10 2a5 5 0 1 1 0 10 5 5 0 0 1 0-10m4 13h-.5c-.83 0-1.5.67-1.5 1.5v5c0 .83.67 1.5 1.5 1.5h8c.83 0 1.5-.67 1.5-1.5v-5c0-.83-.67-1.5-1.5-1.5H21v-1.25c0-.97-.78-1.75-1.75-1.75h-3.5c-.97 0-1.75.78-1.75 1.75zm1.5-1.25q.02-.23.25-.25h3.5q.23.02.25.25V15h-4z"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" text-anchor="middle"><tspan x="137" y="758" font-weight="700" fill="#fff">Identity</tspan><tspan x="137" y="788.24" font-weight="700" fill="#fff">and data</tspan></text>
+<rect x="249" y="668" width="406" height="137" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="250" y="667.5" width="404" height="135.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="250" y="666" width="404" height="134" rx="9" fill="#fff" stroke="#22a86d" stroke-width="2"/>
+<circle cx="286" cy="702" r="23" fill="#0a7a4b"/>
+<text x="286" y="710.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">8</text>
+<text x="320" y="710" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#0b2a5b">HR-driven lifecycle</text>
+<rect x="320" y="756" width="55.95" height="31.35" rx="15.67" fill="#fff" stroke="#22a86d" stroke-width="1.6"/>
+<text x="347.98" y="777.45" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.32" font-weight="700" fill="#076540" text-anchor="middle">B03</text>
+<rect x="665" y="668" width="406" height="137" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="666" y="667.5" width="404" height="135.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="666" y="666" width="404" height="134" rx="9" fill="#fff" stroke="#22a86d" stroke-width="2"/>
+<circle cx="702" cy="702" r="23" fill="#0a7a4b"/>
+<text x="702" y="710.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">12</text>
+<text x="736" y="710" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#0b2a5b">SQL Server identity</text>
+<rect x="736" y="756" width="55.95" height="31.35" rx="15.67" fill="#fff" stroke="#22a86d" stroke-width="1.6"/>
+<text x="763.98" y="777.45" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.32" font-weight="700" fill="#076540" text-anchor="middle">B06</text>
+</g>
+<g id="program" data-name="program">
+<rect x="36" y="826" width="1464" height="162" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2"/>
+<path d="M36 837a11 11 0 0 1 11-11H238V988H47a11 11 0 0 1-11-11Z" fill="url(#hP)"/>
+<g id="icon-fluent-map-24-filled-1" data-fmw-icon="fluent/map_24_filled.svg" data-fmw-icon-sha256="43424810d4514c8017251cb40b8856878fdf9cc8463ad8f958afded2ab12165c" transform="translate(103.87 842.87) scale(2.76080)" fill="url(#ci-white)"><path d="M8.5 4.36v12.46l-4.32 3.04a.75.75 0 0 1-1.17-.5L3 19.24V8.62q0-.33.24-.55L3.32 8zm12.5.29v10.73q0 .33-.24.55l-.08.07-5.18 3.64V7.17l4.32-3.03a.75.75 0 0 1 1.17.5m-11-.3 4 2.82v12.47l-4-2.82z"/></g>
+<text x="137" y="944" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff" text-anchor="middle">Program</text>
+<rect x="249" y="842" width="406" height="137" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="250" y="841.5" width="404" height="135.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="250" y="840" width="404" height="134" rx="9" fill="#fff" stroke="#8250f0" stroke-width="2"/>
+<circle cx="286" cy="876" r="23" fill="#6a35e0"/>
+<text x="286" y="884.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">13</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="320" y="872" font-weight="700" fill="#0b2a5b">Education, training and test</tspan><tspan x="320" y="899.9" font-weight="700" fill="#0b2a5b">plans</tspan></text>
+<rect x="320" y="930" width="55.95" height="31.35" rx="15.67" fill="#fff" stroke="#8250f0" stroke-width="1.6"/>
+<text x="347.98" y="951.45" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.32" font-weight="700" fill="#5a1fcf" text-anchor="middle">B16</text>
+<rect x="665" y="842" width="406" height="137" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="666" y="841.5" width="404" height="135.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="666" y="840" width="404" height="134" rx="9" fill="#fff" stroke="#8250f0" stroke-width="2"/>
+<circle cx="702" cy="876" r="23" fill="#6a35e0"/>
+<text x="702" y="884.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">14</text>
+<text x="736" y="884" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#0b2a5b">Zero Trust governance</text>
+<rect x="736" y="930" width="55.95" height="31.35" rx="15.67" fill="#fff" stroke="#8250f0" stroke-width="1.6"/>
+<text x="763.98" y="951.45" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.32" font-weight="700" fill="#5a1fcf" text-anchor="middle">B11</text>
+<rect x="1081" y="842" width="406" height="137" rx="10" fill="#0b2a5b" opacity=".05"/>
+<rect x="1082" y="841.5" width="404" height="135.5" rx="9" fill="#0b2a5b" opacity=".08"/>
+<rect x="1082" y="840" width="404" height="134" rx="9" fill="#fff" stroke="#8250f0" stroke-width="2"/>
+<circle cx="1118" cy="876" r="23" fill="#6a35e0"/>
+<text x="1118" y="884.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">15</text>
+<text x="1152" y="884" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#0b2a5b">The modernization journey</text>
+<rect x="1152" y="930" width="55.95" height="31.35" rx="15.67" fill="#fff" stroke="#8250f0" stroke-width="1.6"/>
+<text x="1179.98" y="951.45" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.32" font-weight="700" fill="#5a1fcf" text-anchor="middle">B01</text>
+<rect x="1215.95" y="930" width="55.95" height="31.35" rx="15.67" fill="#fff" stroke="#8250f0" stroke-width="1.6"/>
+<text x="1243.93" y="951.45" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.32" font-weight="700" fill="#5a1fcf" text-anchor="middle">B09</text>
+</g>
+</svg>
