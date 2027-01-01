@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="808" viewBox="0 0 1536 808" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">A missing rule sends traffic the wrong way</title>
+<desc id="figure-desc">Three ways to look up the same Azure private endpoint. From Azure, a VM in the linked network asks the private DNS zone and gets 10.1.0.4, the private path. From AWS with the rule in place, an EC2 instance&#x27;s query is forwarded by Route 53 to the Azure inbound endpoint and gets 10.1.0.4, the private path. From AWS with the rule missing or stale, Route 53 asks the internet, public DNS still gives an answer, and the traffic takes the wrong path or is refused. The name still resolves, so nothing looks broken.</desc>
+<metadata id="figure-record">
+  <fmw:id>b08-ddi/ch02-private-ip-split-brain</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b08-ddi/02-split-brain-dns.md</fmw:used-in>
+  <fmw:source>docs/books/b08-ddi/02-split-brain-dns.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b08-ddi/svg/ch02-private-ip-split-brain.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="808" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">A Missing Rule Sends Traffic the Wrong Way</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The name still resolves, so nothing looks broken.</text>
+</g>
+<g id="from-azure-30" data-name="from-azure-30">
+<rect x="30" y="134" width="1476" height="200" rx="13" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="54" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">From Azure</text>
+</g>
+<g id="azure-vm-54-192" data-name="azure-vm-54-192">
+<rect x="53" y="194" width="446" height="127" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="193.5" width="444" height="125.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="192" width="444" height="124" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(67.59 207.59) scale(3.45100)" fill="url(#ci-green)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="162" y="258.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Azure VM</text>
+<text x="162" y="292.86" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">In the linked network</text>
+</g>
+<g id="private-dns-zone-546-192" data-name="private-dns-zone-546-192">
+<rect x="545" y="194" width="446" height="127" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="546" y="193.5" width="444" height="125.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="546" y="192" width="444" height="124" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(566 214) scale(1.46)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-green)"/></g>
+<text x="654" y="258.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Private DNS zone</text>
+<text x="654" y="292.86" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Answers directly</text>
+</g>
+<g id="10-1-0-4-1038-192" data-name="10-1-0-4-1038-192">
+<rect x="1037" y="194" width="446" height="127" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1038" y="193.5" width="444" height="125.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1038" y="192" width="444" height="124" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-lock-closed-48-filled-1" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(1051.59 207.59) scale(1.72550)" fill="url(#ci-green)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text x="1146" y="258.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">10.1.0.4</text>
+<text x="1146" y="292.86" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Private path</text>
+</g>
+<g id="from-aws-rule-in-place-30" data-name="from-aws-rule-in-place-30">
+<rect x="30" y="356" width="1476" height="200" rx="13" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="54" y="396" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">From AWS, rule in place</text>
+</g>
+<g id="ec2-instance-54-414" data-name="ec2-instance-54-414">
+<rect x="53" y="416" width="446" height="127" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="415.5" width="444" height="125.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="414" width="444" height="124" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-2" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(67.59 429.59) scale(3.45100)" fill="url(#ci-green)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="162" y="480.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">EC2 instance</text>
+<text x="162" y="514.86" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Route 53 forwards the name</text>
+</g>
+<g id="azure-inbound-endpoint-546-414" data-name="azure-inbound-endpoint-546-414">
+<rect x="545" y="416" width="446" height="127" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="546" y="415.5" width="444" height="125.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="546" y="414" width="444" height="124" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-cloud-2" data-fmw-original="fmw:color:cloud" transform="translate(566 436) scale(1.46)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-green)"/></g>
+<text x="654" y="480.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Azure inbound endpoint</text>
+<text x="654" y="514.86" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Answers for AWS too</text>
+</g>
+<g id="10-1-0-4-1038-414" data-name="10-1-0-4-1038-414">
+<rect x="1037" y="416" width="446" height="127" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1038" y="415.5" width="444" height="125.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1038" y="414" width="444" height="124" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-lock-closed-48-filled-2" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(1051.59 429.59) scale(1.72550)" fill="url(#ci-green)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text x="1146" y="480.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">10.1.0.4</text>
+<text x="1146" y="514.86" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Private path</text>
+</g>
+<g id="from-aws-rule-missing-or-stale-30" data-name="from-aws-rule-missing-or-stale-30">
+<rect x="30" y="578" width="1476" height="200" rx="13" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="54" y="618" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">From AWS, rule missing or stale</text>
+</g>
+<g id="ec2-instance-54-636" data-name="ec2-instance-54-636">
+<rect x="53" y="638" width="446" height="127" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="637.5" width="444" height="125.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="636" width="444" height="124" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-3" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(67.59 651.59) scale(3.45100)" fill="url(#ci-red)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="162" y="702.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">EC2 instance</text>
+<text x="162" y="736.86" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Route 53 asks the internet</text>
+</g>
+<g id="public-dns-546-636" data-name="public-dns-546-636">
+<rect x="545" y="638" width="446" height="127" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="546" y="637.5" width="444" height="125.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="546" y="636" width="444" height="124" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(566 658) scale(1.46)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#b01616" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#b01616" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#b01616" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="654" y="702.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Public DNS</text>
+<text x="654" y="736.86" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Still gives an answer</text>
+</g>
+<g id="public-address-1038-636" data-name="public-address-1038-636">
+<rect x="1037" y="638" width="446" height="127" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1038" y="637.5" width="444" height="125.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1038" y="636" width="444" height="124" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-lock-open-48-filled-1" data-fmw-icon="fluent/lock_open_48_filled.svg" data-fmw-icon-sha256="b95bb54234c7f7a49e1a06ee425e46ab01a011fa8980471c2fedcb6169fbbddb" transform="translate(1051.59 651.59) scale(1.72550)" fill="url(#ci-red)"><path d="M37 4a9 9 0 0 1 9 9v1.75a1.25 1.25 0 1 1-2.5 0V13a6.5 6.5 0 1 0-13 0v5h2.25C36.2 18 39 20.8 39 24.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5C9 20.8 11.8 18 15.25 18H28v-5a9 9 0 0 1 9-9M24 28.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
+<text x="1146" y="702.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Public address</text>
+<text x="1146" y="736.86" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Wrong path, or refused</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M502 254L525.1 254" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M522.5 241L542 254L522.5 267Z" fill="#0a7a4b"/>
+<path d="M994 254L1017.1 254" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1014.5 241L1034 254L1014.5 267Z" fill="#0a7a4b"/>
+<path d="M502 476L525.1 476" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M522.5 463L542 476L522.5 489Z" fill="#0a7a4b"/>
+<path d="M994 476L1017.1 476" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1014.5 463L1034 476L1014.5 489Z" fill="#0a7a4b"/>
+<path d="M502 698L525.1 698" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M522.5 685L542 698L522.5 711Z" fill="#c81e1e"/>
+<path d="M994 698L1017.1 698" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1014.5 685L1034 698L1014.5 711Z" fill="#c81e1e"/>
+</g>
+</svg>

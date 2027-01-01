@@ -28,7 +28,7 @@ The policy plane described in this book applies response policy zones, DNSSEC va
 
 SD-WAN edges can intercept DNS regardless of the resolver a client was configured with. In Cisco Catalyst SD-WAN this is the redirect-dns action of a centralized data policy: the edge router matches DNS traffic and sends it to a policy-designated resolver. Cisco documents two uses. Unconditional redirect sends every DNS request from a host (its example is legacy printers with hard-coded DNS servers) through the local edge to an enterprise DNS server reached over a service-side VPN. Conditional redirect lets hosts use a provider's DNS by default while queries for named applications go to the enterprise server.[^c05-cisco]
 
-![The redirect-dns destination decides whether agency policy applies at all.](../../images/diagrams/b08-ddi/svg/ch05-redirect-dns.svg){#fig-ch05-redirect-dns fig-alt="A branch client sends plain DNS on UDP 53 to the SD-WAN edge, whose redirect-dns data policy sends it either to an agency-controlled resolver, where RPZ, DNSSEC validation and logging apply before forwarding upstream to Protective DNS, or to an external resolver that the agency policy plane never sees."}
+![The redirect-dns destination decides whether agency policy applies at all.](../../images/diagrams/b08-ddi/art/ch05-redirect-dns.png){#fig-ch05-redirect-dns fig-alt="A device at a branch sends plain DNS on UDP 53, and the SD-WAN edge catches it with redirect-dns. Sent to an agency resolver, policy applies: block lists, DNSSEC checks and logging, then on to Protective DNS. Sent to an outside resolver, policy never sees it: no log, no block list, and no check under agency rules. Redirect catches less than you may think: only IPv4 over UDP, not TCP, not IPv6, and not encrypted DNS."}
 
 The feature has documented limits that bound what it can govern. Redirect DNS on service-side VPNs arrived in Cisco IOS XE Catalyst SD-WAN 17.8.1a and SD-WAN Manager 20.8.1 (then called vManage); before that it worked only on the NAT direct internet access path. It handles IPv4 only, UDP only (TCP DNS isn't redirected), doesn't redirect DNS arriving from the overlay tunnel, fragmented packets or the router's own queries, and isn't accepted without NAT configuration.[^c05-cisco] The destination decides whether agency policy applies:
 
@@ -51,7 +51,7 @@ Microsoft 365 informed network routing (INR) shares Microsoft's measurements of 
 
 ## Encrypted DNS and bypass controls
 
-![What an edge can and cannot do with each DNS transport.](../../images/diagrams/b08-ddi/svg/ch05-encrypted-dns-paths.svg){#fig-ch05-encrypted-dns-paths fig-alt="Table of four transports. Plain DNS on UDP 53 can be intercepted and redirected to the agency resolver. DNS over TLS on TCP 853 and DNS over QUIC on UDP 853 cannot be redirected without breaking the session, so block port 853 except to approved resolvers. DNS over HTTPS on TCP 443 cannot be seen or redirected, so it needs endpoint policy or TLS inspection."}
+![What an edge can and cannot do with each DNS transport.](../../images/diagrams/b08-ddi/art/ch05-encrypted-dns-paths.png){#fig-ch05-encrypted-dns-paths fig-alt="Four ways to send a DNS query and what the network can do about each. Plain DNS on port 53: catch it and redirect it, because the network can see and steer it. DNS over TLS on TCP 853: block the port, except to approved resolvers. DNS over QUIC on UDP 853: block the port, except to approved resolvers. DNS over HTTPS on TCP 443: control the device, because it looks like web traffic; use endpoint policy or TLS inspection."}
 
 Client-side encrypted DNS to a public resolver is the most common bypass, and it is the one the mandates themselves make more likely if they're applied carelessly. M-22-09 says agencies "must resolve DNS queries using encrypted DNS wherever it is technically supported"; that agency resolvers must support DoH or DoT and use them upstream; that endpoints must enable encrypted DNS in applications and the operating system; and that agencies "should explicitly configure endpoints to use agency-designated encrypted DNS servers, rather than relying on automatic network discovery." It also reminds agencies that DNS requests must already be routed through CISA-operated infrastructure.[^c05-m2209] CISA's implementation guidance turns that into a target state in which agency DNS infrastructure uses Protective DNS as its upstream provider and endpoints and applications can't talk directly to third-party DNS providers over any protocol.[^c05-cisaedns] The goal, then, isn't to prohibit encrypted DNS but to make sure it terminates at an agency-controlled resolver or Protective DNS rather than at an ungoverned public service. [Chapter 03](03-federal-requirements.md) sets out the mandates; this section is about making them true on the wire.
 
@@ -65,6 +65,8 @@ Each transport leaves a different handle (the protocol specifications are RFC 78
 
 Cisco's own Umbrella troubleshooting guide makes the same point about its product: browsers using DoH or DoT can bypass Umbrella entirely, which "can make Umbrella DNS security capability impossible to use if not carefully planned," and it suggests blocking TCP 853 and the proxy and anonymizer category.[^c05-umbrella] An edge-only design can't govern encrypted DNS; the endpoint has to be configured.
 
+![The three places where DNS bypass is closed.](../../images/diagrams/b08-ddi/art/ch05-three-places.png){#fig-ch05-three-places fig-alt="Close the DNS bypass in three places. In Windows, its DNS client: add the agency resolver, require encrypted DNS, and optionally use Zero Trust DNS. In the browser, Edge, Chrome or Firefox: use the Windows resolver or only agency resolvers, set by policy and not by users. On the network: block port 853, block known public resolvers, and turn off root hints. A browser can look up names without asking Windows."}
+
 ### Control the endpoint: Windows
 
 Windows gives three layers of control:
@@ -74,6 +76,8 @@ Windows gives three layers of control:
 - **Zero Trust DNS.** On Windows 11 Enterprise and Education, Zero Trust DNS blocks outbound IP traffic by default and permits it only to addresses resolved by configured Protective DNS servers over DoH or DoT, or to administrator-defined exceptions.[^c05-ztdns] It turns the resolver from a source of answers into the enforcement point on the device itself.
 
 The server-side limit has a design consequence. A Windows DNS server can now encrypt the client leg, but it can't meet the M-22-09 and CISA expectation that agency resolvers use encrypted DNS upstream to Protective DNS. CISA's guidance anticipates this: for DNS servers that can't encrypt upstream, it suggests a local proxy that forwards their queries to Protective DNS over an encrypted protocol, after confirming feasibility with the vendor. It also requires agencies to disable root hints, so a resolver can't fall back to iterative resolution and bypass Protective DNS, and allows public fallback resolvers only when Protective DNS is unavailable, with alerting when they're used.[^c05-cisaedns] Enterprise DDI platforms generally support encrypted upstream forwarding natively; confirm it for the release you deploy.
+
+![The client side of a Windows DNS server can be encrypted; the upstream side isn't.](../../images/diagrams/b08-ddi/art/ch05-half-encrypted.png){#fig-ch05-half-encrypted fig-alt="A Windows PC asks over HTTPS, and Windows DNS on an updated Server 2025 accepts it, so the first half is encrypted. From Windows DNS to Protective DNS, run by CISA, the second half still goes out in plain text. Two ways to fix the second half: a resolver that encrypts upstream, or a local proxy that does it for Windows."}
 
 ### Control the endpoint: browsers
 
@@ -108,6 +112,8 @@ In production, set the Edge and Chrome policies through Group Policy or Intune r
 ### Alert on resolution-path anomalies
 
 Prevention is never complete, so the program also watches for its failure: hosts that make outbound connections but whose queries never appear in the governed resolver logs, any use of a fallback public resolver, TCP 853 or UDP 853 attempts to unapproved destinations, and DoH connections to known public DoH endpoints. [Chapter 11](11-operating-the-control-plane.md#resolution-path-anomalies) turns these into monitored evidence.
+
+![Four signs that a device is going around the agency resolver.](../../images/diagrams/b08-ddi/art/ch05-bypass-signs.png){#fig-ch05-bypass-signs fig-alt="Four signs that someone is going around the agency resolver. Traffic without lookups: the device connects, but its queries are not in the log. A public resolver in use, because someone fell back to one. Attempts on port 853 to a resolver that is not approved. Visits to a known DNS over HTTPS service: web traffic that is really DNS."}
 
 ### Rolling out encrypted DNS enforcement {#rolling-out-encrypted-dns-enforcement}
 
@@ -175,6 +181,8 @@ A finding this page addresses is ready for closure when every applicable state h
 
 A rogue DHCP server that hands out a malicious resolver in option 6 can move an entire subnet onto an attacker-controlled resolver in one step, past every response policy zone and Protective DNS control. MITRE ATT&CK catalogs the technique as DHCP Spoofing (T1557.003), with malware acting as a DHCP server to "provide adversary-owned DNS servers" to victims.[^c05-mitre] The whitepaper's claim that the technique "has been observed in federal network incidents" couldn't be verified and has been removed. In IPv6 networks, rogue router advertisements carrying the RDNSS option (RFC 8106) can do the same and are often the larger attack surface, because many networks govern DHCPv4 carefully and router advertisements not at all.[^c05-rfc8106] RFC 9463 now also lets DHCP and router advertisements announce encrypted, network-designated resolvers;[^c05-rfc9463] M-22-09's instruction to configure agency-designated resolvers explicitly rather than rely on discovery is the federal answer to that channel.[^c05-m2209]
 
+![How a rogue DHCP server redirects a subnet, and what stops it.](../../images/diagrams/b08-ddi/art/ch05-rogue-dhcp.png){#fig-ch05-rogue-dhcp fig-alt="A rogue DHCP server hands out its own DNS server, and the devices follow. A device joins and asks for an address. A rogue server answers with its own DNS server in option 6. Every lookup then goes there, past every block list and log. What stops it: DHCP snooping on the access switches, and RA Guard, the same idea for IPv6. AD authorization does not stop it, because it only stops Windows servers."}
+
 Option 6 isn't the only option that moves traffic. The options that matter most for DNS governance:
 
 | Option | Name | What it sets | Why it's governed |
@@ -185,6 +193,8 @@ Option 6 isn't the only option that moves traffic. The options that matter most 
 | 81 | Client FQDN | Who registers the client's DNS records | Decides whether the client or the DHCP server owns the name ([Chapter 04](04-active-directory-dns-departure.md)) |
 | 82 | Relay Agent Information | Circuit and remote IDs added by the relay | Identifies the switch port for IPAM attribution and investigations |
 | 252 | WPAD | The proxy auto-configuration URL | A wrong value bypasses the web proxy; a security-relevant setting distributed by DHCP |
+
+![The DHCP options that need governing.](../../images/diagrams/b08-ddi/art/ch05-dhcp-options.png){#fig-ch05-dhcp-options fig-alt="Six DHCP options that shape how a device joins the network. Option 6, DNS servers: which resolver the device uses. Option 15, domain name: what a short name means. Option 119, search list: where short names are tried, in order. Option 81, client name: who writes the DNS record. Option 82, relay info: which switch port the device is on. Option 252, web proxy file: with the wrong value, the proxy is skipped."}
 
 Option numbers and names for 6, 15, 81, 82 and 119 follow the IANA DHCP and BOOTP parameter registry, which lists 224 to 254 as private use.[^c05-iana-dhcp] WPAD's use of 252 is a convention, not an assignment: Microsoft's own example defines option 252 as "WPAD" on a Windows DHCP server, and notes that the WPAD specification never progressed beyond an Internet-Draft.[^c05-wpad]
 

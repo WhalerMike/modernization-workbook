@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="586" viewBox="0 0 1536 586" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Two forwarders can chase each other forever</title>
+<desc id="figure-desc">Two forwarders can chase each other forever. In a loop, the cloud asks on premises and on premises asks the cloud. With one clear path, the cloud asks on premises, which has the answer. Give every name exactly one place that knows the answer. Write down every forwarding path and look for circles, and do it again each time a rule changes.</desc>
+<metadata id="figure-record">
+  <fmw:id>b08-ddi/ch10-forwarding-loop</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b08-ddi/10-migration-sequence.md</fmw:used-in>
+  <fmw:source>docs/books/b08-ddi/10-migration-sequence.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="586" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Two Forwarders Can Chase Each Other Forever</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Give every name exactly one place that knows the answer.</text>
+</g>
+<g id="a-loop-30" data-name="a-loop-30">
+<rect x="30" y="134" width="716" height="260" rx="13" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="54" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">A loop</text>
+</g>
+<g id="one-clear-path-790" data-name="one-clear-path-790">
+<rect x="790" y="134" width="716" height="260" rx="13" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="814" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">One clear path</text>
+</g>
+<g id="cloud-54-206" data-name="cloud-54-206">
+<rect x="53" y="208" width="292" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="207.5" width="290" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="206" width="290" height="160" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(74 228) scale(1.5)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-red)"/></g>
+<text x="164" y="273.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Cloud</text>
+<text x="76" y="329.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Ask on premises</text>
+</g>
+<g id="on-premises-434-206" data-name="on-premises-434-206">
+<rect x="433" y="208" width="292" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="434" y="207.5" width="290" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="434" y="206" width="290" height="160" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(454 228) scale(1.5)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-red)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
+<text x="544" y="273" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#b01616">On premises</text>
+<text x="456" y="329.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Ask the cloud</text>
+</g>
+<g id="cloud-814-206" data-name="cloud-814-206">
+<rect x="813" y="208" width="292" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="814" y="207.5" width="290" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="814" y="206" width="290" height="160" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-cloud-2" data-fmw-original="fmw:color:cloud" transform="translate(834 228) scale(1.5)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-green)"/></g>
+<text x="924" y="273.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">Cloud</text>
+<text x="836" y="329.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Ask on premises</text>
+</g>
+<g id="on-premises-1194-206" data-name="on-premises-1194-206">
+<rect x="1193" y="208" width="292" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1194" y="207.5" width="290" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1194" y="206" width="290" height="160" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-building-2" data-fmw-original="fmw:color:building" transform="translate(1214 228) scale(1.5)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-green)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
+<text x="1304" y="273" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#076540">On premises</text>
+<text x="1216" y="329.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">I have the answer</text>
+</g>
+<g id="write-down-every-forwarding-path-and-look-for-circles-36-430" data-name="write-down-every-forwarding-path-and-look-for-circles-36-430">
+<rect x="35" y="432" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="431.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="430" width="1464" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(56 452) scale(1.62)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#cf5200" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#cf5200" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="500.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Write down every forwarding path, and look for circles</text>
+<text x="152" y="537.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Do it again each time a rule changes</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M348 262L413.1 262" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M410.5 249L430 262L410.5 275Z" fill="#c81e1e"/>
+<path d="M430 318L364.9 318" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M367.5 305L348 318L367.5 331Z" fill="#c81e1e"/>
+<path d="M1108 286L1173.1 286" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1170.5 273L1190 286L1170.5 299Z" fill="#0a7a4b"/>
+</g>
+</svg>

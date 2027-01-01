@@ -24,7 +24,7 @@ The six phases that move an agency from AD-integrated DNS and DHCP, plus indepen
 
 This is the book's canonical sequence (Inventory → Coexist → Migrate authority → Federate clouds → Decommission AD DNS and DHCP → Harden and evidence), applied to the move from AD-integrated DNS and DHCP plus independent cloud DNS to a unified DDI plane while keeping services running. The people who approve and run each phase are set out in [Chapter 09](09-who-owns-dns.md); the architecture the sequence builds is [Chapter 08](08-reference-architecture.md).
 
-![Six-phase migration sequence.](../../images/diagrams/b08-ddi/svg/ch10-migration-phases.svg){#fig-ch10-migration-phases fig-alt="Six phases top to bottom: inventory and baseline; deploy coexistence; migrate authority; cloud federation; decommission AD DNS and DHCP, which is gated on reconciliation and failover tests and must preserve SRV and _msdcs records for remaining domain controllers; policy and compliance hardening."}
+![Six-phase migration sequence.](../../images/diagrams/b08-ddi/art/ch10-migration-phases.png){#fig-ch10-migration-phases fig-alt="Six phases from AD DNS to one policy plane. One, inventory every zone, record, forwarder and DHCP scope. Two, coexist: new resolvers run beside the old and forward both ways. Three, move authority zone by zone and scope by scope, then devices in waves. Four, connect the clouds, so private names work from every place. Five, retire AD DNS and DHCP only after the gates pass; SRV and _msdcs records stay until the last domain controller. Six, harden with encryption, DNSSEC, monitoring and evidence. A phase ends when its checks pass, not on a date. The old servers keep answering until the new ones are proven."}
 
 ## The six phases
 
@@ -61,7 +61,7 @@ Phase 6 (harden and evidence) has no playbook step of its own because its work r
 
 Every change that moves authority, whether one zone, one forwarder, one DHCP scope or one wave of clients, runs the same loop. The old authority keeps answering until the new one has been proven, so each step has a cheap way back.
 
-![The per-zone cutover loop and its rollback point.](../../images/diagrams/b08-ddi/svg/ch10-cutover-loop.svg){#fig-ch10-cutover-loop fig-alt="Six steps top to bottom: lower the TTL ahead of the change and record the original value; export, transform and import with a dry run first, excluding SOA, apex NS and AD locator records; validate from every origin, forward and reverse; switch authority through delegation, forwarders and client resolver settings; hold and observe with query logs, drift checks and SRV checks; restore the TTL and close the change. Dashed red arrows from the validate and observe steps lead to a rollback point where the change is reverted and the old authority still answers."}
+![The per-zone cutover loop and its rollback point.](../../images/diagrams/b08-ddi/art/ch10-cutover-loop.png){#fig-ch10-cutover-loop fig-alt="The same six steps for every move: one zone, one scope or one group of devices at a time. One, lower the TTL and write down the old value. Two, copy the records, as a dry run first. Three, check from everywhere, forward and reverse. Four, switch one thing at a time. Five, watch logs, drift and SRV checks. Six, restore the TTL and close the change. If step 3 or step 5 fails, go back to the old server: it was never changed, so it can still answer."}
 
 1. **Lower the TTL ahead of the change.** Cached answers outlive the change by up to the old TTL, so reduce TTLs on the records that will move (the workbook recommends 300 seconds, set at least 48 hours before cutover) and record the original values so they can be restored.
 2. **Export, transform and import, dry run first.** Never migrate the SOA or apex NS records; the target platform creates its own. Leave Active Directory locator records (SRV and `_msdcs`) where domain controllers can still register them (see Phase 5).
@@ -69,6 +69,8 @@ Every change that moves authority, whether one zone, one forwarder, one DHCP sco
 4. **Switch authority.** Change the delegation, the forwarders or the clients' resolver settings, one at a time.
 5. **Hold and observe.** Watch query logs, drift reports and SRV checks ([Chapter 11](11-operating-the-control-plane.md)) and confirm that no client still queries the old server directly.
 6. **Restore the TTL and close the change,** with its evidence filed. Retire the old copy only at decommissioning.
+
+![When to lower the TTL, and when to restore it.](../../images/diagrams/b08-ddi/art/ch10-ttl-timeline.png){#fig-ch10-ttl-timeline fig-alt="Until the old TTL runs out, devices keep the old answer. 48 hours before the change, set the TTL to 300 seconds and note the old value. In between, old answers run out, and every cache now checks often. At the switch, devices follow in 5 minutes instead of hours or days. After, put the old value back when nothing has gone wrong."}
 
 A failed check at step 3 or step 5 sends the change back to the rollback point: revert the switch and the old authority, still intact, answers again.
 
@@ -143,6 +145,8 @@ Coexistence puts the new resolvers in place and makes both systems able to answe
 - **Give every namespace exactly one authoritative path.** If the cloud forwards a namespace on-premises and on-premises forwards it back, queries loop and never resolve. Document every forwarding path and review it for loops at every step.
 - **Check the transport.** UDP and TCP port 53 must be open from the resolver subnets to the targets across ExpressRoute or VPN, and network security groups on the resolver subnets must allow it.[^c10-vnet-names]
 
+![Give every namespace one authoritative path.](../../images/diagrams/b08-ddi/art/ch10-forwarding-loop.png){#fig-ch10-forwarding-loop fig-alt="Two forwarders can chase each other forever. In a loop, the cloud asks on premises and on premises asks the cloud. With one clear path, the cloud asks on premises, which has the answer. Give every name exactly one place that knows the answer. Write down every forwarding path and look for circles, and do it again each time a rule changes."}
+
 On a Windows DNS server, an AD-integrated conditional forwarder to the cloud resolver's inbound endpoint, replicated forest-wide, looks like this:[^c10-cf-cmdlet]
 
 ```powershell
@@ -193,10 +197,14 @@ Three patterns cover almost every zone. Each has a defined rollback.
 | Subdomain delegation | A new namespace, such as a cloud subdomain, moves while the parent stays put | NS records (and glue where needed) for the child in the parent zone, pointing at the new authority; a private view of the child for internal resolution | Remove the delegation records from the parent and the child zone from the target |
 | Progressive migration with conditional forwarding | Whole zones move one at a time | Bidirectional forwarding from Phase 2; export, import and validate each zone, then remove the forwarder that pointed at its old home | Point the forwarders back at the old copy, which stays in place until Phase 5 |
 
+![Three cutover patterns and the way back from each.](../../images/diagrams/b08-ddi/art/ch10-three-patterns.png){#fig-ch10-three-patterns fig-alt="Three ways to move a name, chosen by what has to stay where it is. Split horizon: one name with two answers, private inside and public outside; the way back is to remove the private one. Delegate: a new branch of the tree, where the child moves and the parent stays; the way back is to remove the delegation. Forward and move: whole zones, one by one, forwarding first and then copying and switching; the way back is to point the forwarders back."}
+
 ::: {.callout-important}
 ## Rollback can delete records in Azure Private DNS
 Removing a VNet link from an Azure Private DNS zone removes the VM records autoregistered through it, and disabling autoregistration on an existing link deletes all of that link's autoregistered records immediately.[^c10-pdns-faq] Microsoft states that deleted autoregistered records cannot be restored.[^c10-dns-faq] Rolling back by unlinking is safe only for zones with no autoregistration; plan the rollback for the others before the change.
 :::
+
+![Removing a virtual network link deletes its autoregistered records.](../../images/diagrams/b08-ddi/art/ch10-unlink-warning.png){#fig-ch10-unlink-warning fig-alt="In Azure, undoing a link can erase records. While a network link is on with autoregistration, Azure writes a record for each VM. When you remove the link to undo a change, the records vanish, and Microsoft says they cannot be restored. Only undo it this way if Azure did not write the records. For the rest, decide before the change how you will bring them back."}
 
 ### GlobalNames and reverse zones
 
@@ -211,6 +219,8 @@ Three points decide whether a DHCP cutover is quiet:
 - **Option 6 moves with the scope.** The DNS-server option is what moves clients onto the governed resolvers, so it is set deliberately, per scope, and checked after import. A scope that keeps the old value keeps its clients on the old resolver. The governance of option 6 against rogue DHCP is in [Chapter 05](05-edge-interception-and-bypass.md).
 - **Keep failover through the move.** Windows Server DHCP failover runs two servers in hot standby (an active server with a standby that holds a reserve, 5% by default) or load balance (both servers answering, 50:50 by default).[^c10-dhcp-failover] Move both partners of a relationship together, or re-create the relationship on the target, so a scope never runs on one server by accident. For sites with an unreliable WAN, enterprise DDI platforms also offer split-scope designs in which each site serves part of the pool locally.
 - **Re-establish dynamic DNS registration.** Lease events must keep creating and removing A and PTR records on the new platform, or DNS becomes a map of where devices used to be.
+
+![DHCP option 6 decides which resolver the clients use.](../../images/diagrams/b08-ddi/art/ch10-option-six.png){#fig-ch10-option-six fig-alt="DHCP option 6 tells each device which DNS server to use. When it is updated, devices use the new resolver at their next lease, and their queries are filtered and logged as planned. When it is forgotten, the scope moved but the devices stay on the old resolver, and they fail when it is switched off, when the cause is hard to see. Check it on every scope after the import. Keep failover through the move by moving both partners together."}
 
 Three target states are common, and most agencies end with a mix: cloud-native DHCP with autoregistration for cloud VMs; on-premises DHCP for physical and legacy devices with forwarding for cross-environment resolution; and a centralized DDI platform that manages DHCP, DNS records and IPAM across both through one API.
 
@@ -247,6 +257,8 @@ The gates, all of which must pass:
 3. **Parallel operation has run its course.** The program's gate (Risk-based recommended, for the risk of losing records nobody inventoried) is 90 days of parallel operation with no critical alerts and no unresolved drift.
 4. **Failover has been tested** on the new resolvers and DHCP servers, not assumed.
 5. **The old servers are idle.** A final query-log review shows no direct queries reaching the legacy DNS servers that no longer host locator zones. Domain controllers keep the DNS role, and the locator zones on them keep receiving registrations, until the last domain controller is retired.
+
+![The five gates before AD DNS is decommissioned.](../../images/diagrams/b08-ddi/art/ch10-decommission-gates.png){#fig-ch10-decommission-gates fig-alt="Five gates must all pass before the old servers go. One, nothing is missing: old and new lists match, both ways. Two, SRV never fails: checked every 15 minutes for 30 days. Three, 90 days side by side with no critical alert and no open drift. Four, failover works: tested, not assumed. Five, nobody asks: the old servers are idle. Going too early means no sign-in and no domain join across the whole forest, and it is hard to trace under pressure."}
 
 Then decommission in this order: remove the legacy DNS addresses from DHCP options, Group Policy and VNet settings; remove the on-premises conditional forwarders for zones that have moved; archive the final zone and DHCP exports; de-authorize the old DHCP servers in Active Directory;[^c10-dhcp-indc] and only then remove the DNS and DHCP server roles from servers that no longer host locator zones (the DNS role stays on domain controllers until the last one is retired). The archived exports and the old servers' DNS and DHCP logs are federal records: cybersecurity event logs fall under NARA's General Records Schedule 3.2 item 036, kept 30 months (NARA is revising items 035 and 036, which still cite the rescinded M-21-31, so check the current transmittal), and configuration and change records under GRS 3.1 item 030, so the agency records officer confirms their disposition before anything is destroyed ([Book 00, Chapter 10](../b00-orientation/10-retirement-steady-state-and-success.md#records-before-hardware-the-decommissioning-checklist)).[^c10-grs] Allow a 7-day burn-in with no client impact before the phase closes. The rollback during burn-in is to reinstall the role from the archived exports and put the addresses back into DHCP and Group Policy, which is why the exports are archived before anything is removed.
 

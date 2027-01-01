@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="692" viewBox="0 0 1536 692" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Old records do not remove themselves</title>
+<desc id="figure-desc">Old records do not remove themselves, and each platform needs its own cleaner. Windows DNS uses aging and scavenging, set for each zone and each server. Azure Private DNS cleans up only VM records; remove everything else with the script that made it. The control plane removes records when the DHCP lease ends. A name that points at something deleted can be claimed by someone else, who then receives your visitors.</desc>
+<metadata id="figure-record">
+  <fmw:id>b08-ddi/ch11-record-cleanup</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b08-ddi/11-operating-the-control-plane.md</fmw:used-in>
+  <fmw:source>docs/books/b08-ddi/11-operating-the-control-plane.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="692" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Old Records Do Not Remove Themselves</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Each platform needs its own cleaner.</text>
+</g>
+<g id="windows-dns" data-name="windows-dns">
+<rect x="35" y="136" width="452.67" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="450.67" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="450.67" height="370" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H476.67a10 10 0 0 1 10 10V200Z" fill="url(#hSl)"/>
+<text x="261.33" y="177.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">Windows DNS</text>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="248.25" cy="323.81" rx="41.4" ry="3.2" fill="#0b1a33" opacity=".16"/>
+<path d="M209.81 222.7L243.82 215.28V325.52L209.81 316.95Z" fill="url(#tw-side)"/><path d="M209.81 222.7L242.34 211.28L283.73 215.28V217.28H243.82Z" fill="#5a667a"/>
+<path d="M243.82 215.28H283.73V322.09L243.82 325.52Z" fill="url(#tw-front)"/><path d="M243.82 215.28V325.52" stroke="#7b889d" stroke-width="0.89"/>
+<rect x="247.81" y="222.7" width="31.93" height="7.77" rx="0.59" fill="#0a0e15" stroke="#3d4859" stroke-width="0.37"/>
+<rect x="249.09" y="228.42" width="29.38" height="1.26" rx="0.46" fill="url(#tw-led)"/>
+<rect x="247.81" y="232.07" width="31.93" height="7.77" rx="0.59" fill="#0a0e15" stroke="#3d4859" stroke-width="0.37"/>
+<rect x="249.09" y="237.78" width="29.38" height="1.26" rx="0.46" fill="url(#tw-led)"/>
+<rect x="247.81" y="241.44" width="31.93" height="7.77" rx="0.59" fill="#0a0e15" stroke="#3d4859" stroke-width="0.37"/>
+<rect x="249.09" y="247.15" width="29.38" height="1.26" rx="0.46" fill="url(#tw-led)"/>
+<rect x="247.81" y="250.81" width="31.93" height="7.77" rx="0.59" fill="#0a0e15" stroke="#3d4859" stroke-width="0.37"/>
+<rect x="249.09" y="256.52" width="29.38" height="1.26" rx="0.46" fill="url(#tw-led)"/>
+<rect x="247.81" y="260.17" width="31.93" height="7.77" rx="0.59" fill="#0a0e15" stroke="#3d4859" stroke-width="0.37"/>
+<rect x="249.09" y="265.89" width="29.38" height="1.26" rx="0.46" fill="url(#tw-led)"/>
+<rect x="247.81" y="271.83" width="31.93" height="37.7" rx="0.59" fill="#0a0e15" stroke="#323c4b" stroke-width="0.37"/>
+<rect x="249.4" y="273.88" width="28.74" height="1.03" rx="0.23" fill="#2b3442"/>
+<rect x="249.4" y="277.03" width="28.74" height="1.03" rx="0.23" fill="#2b3442"/>
+<rect x="249.4" y="280.17" width="28.74" height="1.03" rx="0.23" fill="#2b3442"/>
+<rect x="249.4" y="283.31" width="28.74" height="1.03" rx="0.23" fill="#2b3442"/>
+<rect x="249.4" y="286.45" width="28.74" height="1.03" rx="0.23" fill="#2b3442"/>
+<rect x="249.4" y="289.59" width="28.74" height="1.03" rx="0.23" fill="#2b3442"/>
+<rect x="249.4" y="292.73" width="28.74" height="1.03" rx="0.23" fill="#2b3442"/>
+<rect x="249.4" y="295.87" width="28.74" height="1.03" rx="0.23" fill="#2b3442"/>
+<rect x="249.4" y="299.02" width="28.74" height="1.03" rx="0.23" fill="#2b3442"/>
+<rect x="249.4" y="302.16" width="28.74" height="1.03" rx="0.23" fill="#2b3442"/>
+<rect x="249.4" y="305.3" width="28.74" height="1.03" rx="0.23" fill="#2b3442"/>
+<circle cx="263.77" cy="316.38" r="1.92" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.81"/></g>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(243.41 256.08) scale(1.68)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="261.33" y="362" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#33475f" text-anchor="middle">Aging and scavenging</text>
+<text x="261.33" y="400.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="middle">Set it for each zone and each server</text>
+</g>
+<g id="azure-private-dns" data-name="azure-private-dns">
+<rect x="541.67" y="136" width="452.67" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="542.67" y="135.5" width="450.67" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="542.67" y="134" width="450.67" height="370" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M542.67 200V144a10 10 0 0 1 10-10H983.33a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="768" y="177.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">Azure Private DNS</text>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(712 218) scale(2.33)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-blue)"/></g>
+<text x="768" y="362" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#0b3fb8" text-anchor="middle">Only for VM records</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" text-anchor="middle"><tspan x="768" y="400.72" font-weight="400" fill="#1f2a44">Everything else: remove it with the</tspan><tspan x="768" y="433.36" font-weight="400" fill="#1f2a44">script that made it</tspan></text>
+</g>
+<g id="control-plane" data-name="control-plane">
+<rect x="1048.33" y="136" width="452.67" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1049.33" y="135.5" width="450.67" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1049.33" y="134" width="450.67" height="370" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M1049.33 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hO)"/>
+<text x="1274.67" y="177.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">Control plane</text>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(1218.67 218) scale(2.33)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-orange)" fill-rule="evenodd"/></g>
+<text x="1274.67" y="362" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#a04a00" text-anchor="middle">When the lease ends</text>
+<text x="1274.67" y="400.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="middle">DHCP takes its own records away</text>
+</g>
+<g id="a-name-that-points-at-something-deleted-can-be-claimed-36-536" data-name="a-name-that-points-at-something-deleted-can-be-claimed-36-536">
+<rect x="35" y="538" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="537.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="536" width="1464" height="126" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-person-warning-48-filled-1" data-fmw-icon="fluent/person_warning_48_filled.svg" data-fmw-icon-sha256="98d7bb7b2d83c50b47ad0e3e7f9a38f0803c5549a46588569864cce9153b62c9" transform="translate(48.86 550.86) scale(1.92270)" fill="url(#ci-red)"><path d="M24 4a10 10 0 1 0 0 20 10 10 0 0 0 0-20M12.25 28A4.25 4.25 0 0 0 8 32.25V33c0 3.76 1.94 6.57 4.92 8.38 2.47 1.5 5.64 2.33 9.1 2.56-.08-.8.06-1.66.46-2.46L29.22 28zm31.24 18h-17a2.5 2.5 0 0 1-2.23-3.62l8.5-17a2.5 2.5 0 0 1 4.47 0l8.5 17A2.5 2.5 0 0 1 43.49 46M36 31a1 1 0 1 0-2 0v6a1 1 0 1 0 2 0zm-1 11.25a1.25 1.25 0 1 0 0-2.5 1.25 1.25 0 0 0 0 2.5"/></g>
+<text x="152" y="606.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">A name that points at something deleted can be claimed</text>
+<text x="152" y="643.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">By someone else, who then receives your visitors</text>
+</g>
+</svg>

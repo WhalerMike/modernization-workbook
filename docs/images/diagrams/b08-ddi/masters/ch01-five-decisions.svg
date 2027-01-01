@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="534" viewBox="0 0 1536 534" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Five settings that carry most of the risk</title>
+<desc id="figure-desc">Five settings carry most of the risk, and Chapter 08 settles each one. One: where the edge sends DNS, to an agency resolver or past it. Two: the forwarding order, which resolver is asked first. Three: cloud rules, who owns forwarding in each cloud. Four: the Active Directory inventory, done before AD goes. Five: revocation addresses, which everyone must be able to reach.</desc>
+<metadata id="figure-record">
+  <fmw:id>b08-ddi/ch01-five-decisions</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b08-ddi/01-dns-is-the-control-plane.md</fmw:used-in>
+  <fmw:source>docs/books/b08-ddi/01-dns-is-the-control-plane.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="534" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Five Settings That Carry Most of the Risk</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Chapter 08 settles each one.</text>
+</g>
+<g id="where-the-edge-sends-dns-134" data-name="where-the-edge-sends-dns-134">
+<rect x="35" y="136" width="266" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="264" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="264" height="370" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="74" cy="174" r="25" fill="#1158dc"/>
+<text x="74" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<g id="icon-fluent-filter-32-filled-1" data-fmw-icon="fluent/filter_32_filled.svg" data-fmw-icon-sha256="a7d1ff6570cad8574a046441709c9e120e3218a26c02e1e58713af321e63ef3e" transform="translate(113.57 177.57) scale(3.40170)" fill="url(#ci-blue)"><path d="M3 9.25C3 8.56 3.56 8 4.25 8h23.5a1.25 1.25 0 1 1 0 2.5H4.25C3.56 10.5 3 9.94 3 9.25m4 7c0-.69.56-1.25 1.25-1.25h15.5a1.25 1.25 0 1 1 0 2.5H8.25c-.69 0-1.25-.56-1.25-1.25M12.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" text-anchor="middle"><tspan x="168" y="328" font-weight="700" fill="#0b3fb8">Where the edge</tspan><tspan x="168" y="359.05" font-weight="700" fill="#0b3fb8">sends DNS</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="168" y="400.1" font-weight="400" fill="#1f2a44">To an agency</tspan><tspan x="168" y="428.9" font-weight="400" fill="#1f2a44">resolver, or past it?</tspan></text>
+</g>
+<g id="forwarding-order-134" data-name="forwarding-order-134">
+<rect x="335" y="136" width="266" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="336" y="135.5" width="264" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="336" y="134" width="264" height="370" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="374" cy="174" r="25" fill="#1158dc"/>
+<text x="374" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(422 186) scale(1.92)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-blue)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="468" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8" text-anchor="middle">Forwarding order</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="468" y="369.05" font-weight="400" fill="#1f2a44">Which resolver is</tspan><tspan x="468" y="397.85" font-weight="400" fill="#1f2a44">asked first?</tspan></text>
+</g>
+<g id="cloud-rules-134" data-name="cloud-rules-134">
+<rect x="635" y="136" width="266" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="636" y="135.5" width="264" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="636" y="134" width="264" height="370" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<circle cx="674" cy="174" r="25" fill="#6a35e0"/>
+<text x="674" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(722 186) scale(1.92)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-purple)"/></g>
+<text x="768" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf" text-anchor="middle">Cloud rules</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="768" y="369.05" font-weight="400" fill="#1f2a44">Who owns</tspan><tspan x="768" y="397.85" font-weight="400" fill="#1f2a44">forwarding in each</tspan><tspan x="768" y="426.65" font-weight="400" fill="#1f2a44">cloud?</tspan></text>
+</g>
+<g id="the-ad-inventory-134" data-name="the-ad-inventory-134">
+<rect x="935" y="136" width="266" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="936" y="135.5" width="264" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="936" y="134" width="264" height="370" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<circle cx="974" cy="174" r="25" fill="#d96a10"/>
+<text x="974" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(1022 186) scale(1.92)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="1068" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00" text-anchor="middle">The AD inventory</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="1068" y="369.05" font-weight="400" fill="#1f2a44">Is it done before AD</tspan><tspan x="1068" y="397.85" font-weight="400" fill="#1f2a44">goes?</tspan></text>
+</g>
+<g id="revocation-addresses-134" data-name="revocation-addresses-134">
+<rect x="1235" y="136" width="266" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1236" y="135.5" width="264" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1236" y="134" width="264" height="370" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<circle cx="1274" cy="174" r="25" fill="#c81e1e"/>
+<text x="1274" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<g id="icon-ribbon-1" data-fmw-original="fmw:color:ribbon" transform="translate(1322 186) scale(1.92)"><path d="M14 25L9 45L17.5 41L24 46L30.5 41L39 45L34 25Z" fill="#b01616"/><circle cx="24" cy="17.5" r="15" fill="url(#ci-red)"/><path d="M24 8.5L26.8 14.2L33 15.1L28.5 19.5L29.6 25.7L24 22.8L18.4 25.7L19.5 19.5L15 15.1L21.2 14.2Z" fill="#fff"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" text-anchor="middle"><tspan x="1368" y="328" font-weight="700" fill="#b01616">Revocation</tspan><tspan x="1368" y="359.05" font-weight="700" fill="#b01616">addresses</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="1368" y="400.1" font-weight="400" fill="#1f2a44">Can everyone reach</tspan><tspan x="1368" y="428.9" font-weight="400" fill="#1f2a44">them?</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M303 319L318.7 319" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M316.5 308.0L333.0 319.0L316.5 330.0Z" fill="#5b6f8c"/>
+<path d="M603 319L618.7 319" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M616.5 308.0L633.0 319.0L616.5 330.0Z" fill="#5b6f8c"/>
+<path d="M903 319L918.7 319" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M916.5 308.0L933.0 319.0L916.5 330.0Z" fill="#5b6f8c"/>
+<path d="M1203 319L1218.7 319" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1216.5 308.0L1233.0 319.0L1216.5 330.0Z" fill="#5b6f8c"/>
+</g>
+</svg>

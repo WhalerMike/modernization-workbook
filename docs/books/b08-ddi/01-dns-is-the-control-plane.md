@@ -37,7 +37,7 @@ Most agencies still run it as a commodity utility, split across as many as six i
 **Ask.** Authorize the decision to operate a single authoritative DDI policy plane, and charge the DNS/DDI team, which holds the decision right on all five configuration decisions in Chapter 08 under Chapter 09's responsibility matrix (network engineering configures the edge for Decisions 1 and 2), to settle them within 90 days and report residual risk to the authorizing official.
 :::
 
-![One authoritative policy plane governs the enterprise, cloud and internet DNS perspectives.](../../images/diagrams/b08-ddi/svg/ch01-three-perspectives.svg){#fig-ch01-three-perspectives fig-alt="A policy plane at the top connects to three perspectives: enterprise internal DNS (AD-integrated DNS or a DDI grid for data centers, branches and private cloud), cloud DNS services (Route 53, Azure DNS and Private DNS, Google Cloud DNS, Oracle Cloud Infrastructure DNS, VMware NSX), and external authoritative DNS (public zones and attack surface monitoring)."}
+![One authoritative policy plane governs the enterprise, cloud and internet DNS perspectives.](../../images/diagrams/b08-ddi/art/ch01-three-perspectives.png){#fig-ch01-three-perspectives fig-alt="One control plane for DNS, DHCP and address policy, managed in one place and applied everywhere, covers three kinds of DNS. Inside: enterprise DNS, which is AD DNS or a DDI grid, for data centers, branches and private cloud. Cloud: cloud DNS services, which are AWS Route 53, Azure DNS and Private DNS, Google and Oracle Cloud DNS, and VMware NSX. Outside: public DNS, which is the zones the agency publishes and watching what attackers can see."}
 
 ## For decision makers
 
@@ -64,6 +64,8 @@ In a hybrid multi-cloud agency, DNS now does six jobs its designers didn't antic
 - **Service identity.** In a Zero Trust architecture the fully qualified domain name (FQDN) is the stable identity that policy, certificates and audit logs reference; the IP address behind it is ephemeral. A service mesh routes to `payments.int.agency.example`, not to `10.0.42.17`.
 - **Application surface definition.** A wildcard entry such as `*.api.agency.example` declares a namespace of applications, not a single host, and API gateways, WAF rules, certificate subject alternative names and Zero Trust policies are written against it. Managing DNS is managing the application surface.
 
+![Six jobs DNS now does in a hybrid agency.](../../images/diagrams/b08-ddi/art/ch01-six-jobs.png){#fig-ch01-six-jobs fig-alt="DNS was built for one job, turning names into addresses, and has six today. Private paths: it keeps cloud traffic on a private address. Cloud front doors: it picks the Microsoft 365 entry point a user reaches. Security filter: it blocks known-bad sites before a connection. Certificate checks: it finds the address that says if a certificate is revoked. Service identity: the name stays when the address changes. Application map: one wildcard name can stand for many applications."}
+
 Taken together, these jobs make DNS the identity substrate, the security enforcement plane and the application surface layer of the enterprise. Governing it is a security and architecture responsibility, not an IT operations chore.
 
 ## Three DNS perspectives under one control plane
@@ -89,13 +91,17 @@ Agencies don't choose to manage DNS in six places. The fragmentation emerges fro
 
 Two points in this table are often misstated. Azure is sometimes described as having no native equivalent of response policy zones; that is no longer true, because Azure DNS resolver policy now filters and logs queries at the virtual network level, including against a Microsoft-managed threat intelligence list.[^c01-azrp] And the NSX forwarder doesn't intercept workload queries: workloads reach it only if they are configured to use its listener address, so which resolver a workload uses depends on how its segment was set up, and that is invisible from the on-premises DNS console. [Chapter 07](07-cloud-private-endpoints-and-ipam.md#how-each-platform-implements-private-dns) compares the platforms' query logging, limits and failure behavior.
 
-![Enterprise IPAM is the address-layer source of truth for DHCP, cloud address managers, DNS records and the asset inventory.](../../images/diagrams/b08-ddi/svg/ch01-ipam-source-of-truth.svg){#fig-ch01-ipam-source-of-truth fig-alt="DHCP servers and cloud address managers feed an enterprise IPAM, which keeps DNS records in step and supplies the address layer of the asset inventory."}
+![Enterprise IPAM is the address-layer source of truth for DHCP, cloud address managers, DNS records and the asset inventory.](../../images/diagrams/b08-ddi/art/ch01-ipam-source-of-truth.png){#fig-ch01-ipam-source-of-truth fig-alt="Enterprise IPAM is the one record of every address. On-premises DHCP servers, which know who got which address, and cloud address managers feed it. It holds the address plan, reservations and owners, and prevents overlaps. It keeps DNS records in step and supplies the address layer of the asset inventory."}
 
 ## The management burden of independence
 
 Run separately, these platforms impose a combinatorial synchronization burden. When a new private endpoint is created in Azure, the engineer who creates it may also have to update the Azure Private DNS zone and its virtual network links, the Private Resolver forwarding ruleset, the Route 53 outbound forwarding rule (if AWS workloads need to reach the endpoint) and the on-premises conditional forwarders (if data-center workloads do). Provisioning is one action; the DNS synchronization it requires is up to four more, on four consoles, in four syntaxes.
 
+![One new private endpoint can need changes in several systems.](../../images/diagrams/b08-ddi/art/ch01-four-updates.png){#fig-ch01-four-updates fig-alt="Creating one private endpoint in Azure is one action, but it can need up to four more updates on separate consoles: the Azure Private DNS zone and its network links, the Azure Private Resolver forwarding rules, the AWS Route 53 outbound rule, and the on-premises conditional forwarders. Nothing warns you if you miss one."}
+
 Ownership fragments along the same lines. The cloud team owns the cloud DNS services, the network team owns the DDI grid, and the Windows team owns Active Directory DNS. The forwarding rules that connect those systems, the part that actually crosses the boundaries, usually belong to none of them. Chapter 09 sets out who should own each part of the name layer.
+
+![The five settings that Chapter 08 settles and Chapter 09 assigns.](../../images/diagrams/b08-ddi/art/ch01-five-decisions.png){#fig-ch01-five-decisions fig-alt="Five settings carry most of the risk, and Chapter 08 settles each one. One: where the edge sends DNS, to an agency resolver or past it. Two: the forwarding order, which resolver is asked first. Three: cloud rules, who owns forwarding in each cloud. Four: the Active Directory inventory, done before AD goes. Five: revocation addresses, which everyone must be able to reach."}
 
 ## Hybrid cloud IPAM and DHCP
 

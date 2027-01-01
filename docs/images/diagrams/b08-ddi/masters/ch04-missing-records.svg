@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="882" viewBox="0 0 1536 882" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">What breaks when a record is missing</title>
+<desc id="figure-desc">Each kind of locator record has its own symptom when it is missing. Without the domain controller record, _ldap, there is no domain join, sign-in or Group Policy. Without the Kerberos record there are no tickets, so Windows falls back to NTLM or sign-in fails. Without the global catalog record, group checks and forest searches fail. Without the site record, sign-in is slow because the computer uses a distant domain controller. Without the _kpasswd record, password changes fail.</desc>
+<metadata id="figure-record">
+  <fmw:id>b08-ddi/ch04-missing-records</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b08-ddi/04-active-directory-dns-departure.md</fmw:used-in>
+  <fmw:source>docs/books/b08-ddi/04-active-directory-dns-departure.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="882" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">What Breaks When a Record Is Missing</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Each kind of record has its own symptom.</text>
+</g>
+<g id="domain-controller-record-36-134" data-name="domain-controller-record-36-134">
+<rect x="35" y="136" width="562" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="560" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="560" height="128" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="83.59" cy="224.02" rx="26.61" ry="2.06" fill="#0b1a33" opacity=".16"/>
+<path d="M58.88 159.02L80.74 154.25V225.12L58.88 219.61Z" fill="url(#tw-side)"/><path d="M58.88 159.02L79.79 151.68L106.4 154.25V155.54H80.74Z" fill="#5a667a"/>
+<path d="M80.74 154.25H106.4V222.92L80.74 225.12Z" fill="url(#tw-front)"/><path d="M80.74 154.25V225.12" stroke="#7b889d" stroke-width="0.57"/>
+<rect x="83.31" y="159.02" width="20.53" height="4.99" rx="0.38" fill="#0a0e15" stroke="#3d4859" stroke-width="0.24"/>
+<rect x="84.13" y="162.7" width="18.89" height="0.81" rx="0.29" fill="url(#tw-led)"/>
+<rect x="83.31" y="165.05" width="20.53" height="4.99" rx="0.38" fill="#0a0e15" stroke="#3d4859" stroke-width="0.24"/>
+<rect x="84.13" y="168.72" width="18.89" height="0.81" rx="0.29" fill="url(#tw-led)"/>
+<rect x="83.31" y="171.07" width="20.53" height="4.99" rx="0.38" fill="#0a0e15" stroke="#3d4859" stroke-width="0.24"/>
+<rect x="84.13" y="174.74" width="18.89" height="0.81" rx="0.29" fill="url(#tw-led)"/>
+<rect x="83.31" y="177.09" width="20.53" height="4.99" rx="0.38" fill="#0a0e15" stroke="#3d4859" stroke-width="0.24"/>
+<rect x="84.13" y="180.76" width="18.89" height="0.81" rx="0.29" fill="url(#tw-led)"/>
+<rect x="83.31" y="183.11" width="20.53" height="4.99" rx="0.38" fill="#0a0e15" stroke="#3d4859" stroke-width="0.24"/>
+<rect x="84.13" y="186.78" width="18.89" height="0.81" rx="0.29" fill="url(#tw-led)"/>
+<rect x="83.31" y="190.6" width="20.53" height="24.24" rx="0.38" fill="#0a0e15" stroke="#323c4b" stroke-width="0.24"/>
+<rect x="84.33" y="191.93" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="84.33" y="193.94" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="84.33" y="195.96" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="84.33" y="197.98" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="84.33" y="200" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="84.33" y="202.02" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="84.33" y="204.04" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="84.33" y="206.06" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="84.33" y="208.08" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="84.33" y="210.1" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="84.33" y="212.12" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<circle cx="93.57" cy="219.24" r="1.24" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.52"/></g>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(80.48 180.48) scale(1.08)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="146" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">_ldap</text>
+<text x="146" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Domain controller record</text>
+</g>
+<g id="no-domain-join-sign-in-or-group-policy-720-134" data-name="no-domain-join-sign-in-or-group-policy-720-134">
+<rect x="719" y="136" width="782" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="720" y="135.5" width="780" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="720" y="134" width="780" height="128" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-person-warning-48-filled-1" data-fmw-icon="fluent/person_warning_48_filled.svg" data-fmw-icon-sha256="98d7bb7b2d83c50b47ad0e3e7f9a38f0803c5549a46588569864cce9153b62c9" transform="translate(733.40 149.40) scale(1.77480)" fill="url(#ci-red)"><path d="M24 4a10 10 0 1 0 0 20 10 10 0 0 0 0-20M12.25 28A4.25 4.25 0 0 0 8 32.25V33c0 3.76 1.94 6.57 4.92 8.38 2.47 1.5 5.64 2.33 9.1 2.56-.08-.8.06-1.66.46-2.46L29.22 28zm31.24 18h-17a2.5 2.5 0 0 1-2.23-3.62l8.5-17a2.5 2.5 0 0 1 4.47 0l8.5 17A2.5 2.5 0 0 1 43.49 46M36 31a1 1 0 1 0-2 0v6a1 1 0 1 0 2 0zm-1 11.25a1.25 1.25 0 1 0 0-2.5 1.25 1.25 0 0 0 0 2.5"/></g>
+<text x="830" y="201.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">No domain join, sign-in or Group Policy</text>
+</g>
+<g id="kerberos-record-36-280" data-name="kerberos-record-36-280">
+<rect x="35" y="282" width="562" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="281.5" width="560" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="280" width="560" height="128" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(49.40 295.40) scale(2.66220)" fill="url(#ci-slate)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="146" y="314" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">_kerberos</text>
+<text x="146" y="344" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Kerberos record</text>
+</g>
+<g id="no-tickets-720-280" data-name="no-tickets-720-280">
+<rect x="719" y="282" width="782" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="720" y="281.5" width="780" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="720" y="280" width="780" height="128" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-lock-closed-48-filled-1" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(733.40 295.40) scale(1.77480)" fill="url(#ci-red)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text x="830" y="347.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">No tickets</text>
+<text x="830" y="383.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Windows falls back to NTLM, or sign-in fails</text>
+</g>
+<g id="global-catalog-record-36-426" data-name="global-catalog-record-36-426">
+<rect x="35" y="428" width="562" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="427.5" width="560" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="426" width="560" height="128" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(56 448) scale(1.5)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#33486e" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#33486e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="146" y="460" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">_gc</text>
+<text x="146" y="490" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Global catalog record</text>
+</g>
+<g id="group-checks-and-forest-searches-fail-720-426" data-name="group-checks-and-forest-searches-fail-720-426">
+<rect x="719" y="428" width="782" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="720" y="427.5" width="780" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="720" y="426" width="780" height="128" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(740 448) scale(1.5)"><circle cx="10.5" cy="16" r="5.6" fill="#e03b3a"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#e03b3a"/><circle cx="37.5" cy="16" r="5.6" fill="#e03b3a"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#e03b3a"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-red)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-red)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="830" y="493.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Group checks and forest searches fail</text>
+</g>
+<g id="nearest-domain-controller-36-572" data-name="nearest-domain-controller-36-572">
+<rect x="35" y="574" width="562" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="573.5" width="560" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="572" width="560" height="128" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(56 594) scale(1.5)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-slate)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
+<text x="146" y="606" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Site record</text>
+<text x="146" y="636" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Nearest domain controller</text>
+</g>
+<g id="slow-sign-in-720-572" data-name="slow-sign-in-720-572">
+<rect x="719" y="574" width="782" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="720" y="573.5" width="780" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="720" y="572" width="780" height="128" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(733.40 587.40) scale(1.77480)" fill="url(#ci-orange)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="830" y="639.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Slow sign-in</text>
+<text x="830" y="675.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">The computer uses a distant one</text>
+</g>
+<g id="password-change-record-36-718" data-name="password-change-record-36-718">
+<rect x="35" y="720" width="562" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="719.5" width="560" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="718" width="560" height="128" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-sync-24-filled-1" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(49.40 733.40) scale(3.54960)" fill="url(#ci-slate)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<text x="146" y="752" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">_kpasswd</text>
+<text x="146" y="782" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Password change record</text>
+</g>
+<g id="password-changes-fail-720-718" data-name="password-changes-fail-720-718">
+<rect x="719" y="720" width="782" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="720" y="719.5" width="780" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="720" y="718" width="780" height="128" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(733.40 733.40) scale(1.77480)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="830" y="785.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Password changes fail</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M600 198L697.8 198" stroke="#c81e1e" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M695.0 184.0L716 198.0L695.0 212.0Z" fill="#c81e1e"/>
+<path d="M600 344L697.8 344" stroke="#c81e1e" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M695.0 330.0L716 344.0L695.0 358.0Z" fill="#c81e1e"/>
+<path d="M600 490L697.8 490" stroke="#c81e1e" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M695.0 476.0L716 490.0L695.0 504.0Z" fill="#c81e1e"/>
+<path d="M600 636L697.8 636" stroke="#d96a10" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M695.0 622.0L716 636.0L695.0 650.0Z" fill="#d96a10"/>
+<path d="M600 782L697.8 782" stroke="#c81e1e" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M695.0 768.0L716 782.0L695.0 796.0Z" fill="#c81e1e"/>
+</g>
+</svg>

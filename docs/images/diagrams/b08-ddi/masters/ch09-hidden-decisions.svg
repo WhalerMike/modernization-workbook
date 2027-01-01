@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="666" viewBox="0 0 1536 666" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Small DNS settings that are risk decisions</title>
+<desc id="figure-desc">Three small DNS settings that are really risk decisions. Pointing a branch at a public resolver means no Protective DNS there, for every device in that branch. Exempting some devices from encryption leaves a gap in what you can see. Naming a private zone like a public one gives two answers for one name: split-brain that nobody intended.</desc>
+<metadata id="figure-record">
+  <fmw:id>b08-ddi/ch09-hidden-decisions</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b08-ddi/09-who-owns-dns.md</fmw:used-in>
+  <fmw:source>docs/books/b08-ddi/09-who-owns-dns.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="666" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Small DNS Settings That Are Risk Decisions</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Each one is a few clicks, and each one leaves a gap.</text>
+</g>
+<g id="point-a-branch-at-a-public-resolver-36-134" data-name="point-a-branch-at-a-public-resolver-36-134">
+<rect x="35" y="136" width="682" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="680" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="680" height="150" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-filter-32-filled-1" data-fmw-icon="fluent/filter_32_filled.svg" data-fmw-icon-sha256="a7d1ff6570cad8574a046441709c9e120e3218a26c02e1e58713af321e63ef3e" transform="translate(49.40 149.40) scale(2.66220)" fill="url(#ci-slate)"><path d="M3 9.25C3 8.56 3.56 8 4.25 8h23.5a1.25 1.25 0 1 1 0 2.5H4.25C3.56 10.5 3 9.94 3 9.25m4 7c0-.69.56-1.25 1.25-1.25h15.5a1.25 1.25 0 1 1 0 2.5H8.25c-.69 0-1.25-.56-1.25-1.25M12.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="146" y="201.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">Point a branch at a public resolver</text>
+</g>
+<g id="no-protective-dns-there-840-134" data-name="no-protective-dns-there-840-134">
+<rect x="839" y="136" width="662" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="840" y="135.5" width="660" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="840" y="134" width="660" height="150" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-lock-open-48-filled-1" data-fmw-icon="fluent/lock_open_48_filled.svg" data-fmw-icon-sha256="b95bb54234c7f7a49e1a06ee425e46ab01a011fa8980471c2fedcb6169fbbddb" transform="translate(853.40 149.40) scale(1.77480)" fill="url(#ci-red)"><path d="M37 4a9 9 0 0 1 9 9v1.75a1.25 1.25 0 1 1-2.5 0V13a6.5 6.5 0 1 0-13 0v5h2.25C36.2 18 39 20.8 39 24.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5C9 20.8 11.8 18 15.25 18H28v-5a9 9 0 0 1 9-9M24 28.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
+<text x="950" y="201.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">No Protective DNS there</text>
+<text x="950" y="236.86" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">For every device in that branch</text>
+</g>
+<g id="exempt-some-devices-from-encryption-36-310" data-name="exempt-some-devices-from-encryption-36-310">
+<rect x="35" y="312" width="682" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="311.5" width="680" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="310" width="680" height="150" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(56 332) scale(1.5)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-slate)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#33486e"/></g>
+<text x="146" y="377.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">Exempt some devices from encryption</text>
+</g>
+<g id="a-gap-in-what-you-can-see-840-310" data-name="a-gap-in-what-you-can-see-840-310">
+<rect x="839" y="312" width="662" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="840" y="311.5" width="660" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="840" y="310" width="660" height="150" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-eye-48-filled-1" data-fmw-icon="fluent/eye_48_filled.svg" data-fmw-icon-sha256="d619fac91ab219c880d649d5ee251267cceb6662c4bf1f01f6b40814be35e174" transform="translate(853.40 325.40) scale(1.77480)" fill="url(#ci-red)"><path d="M41.56 26.13a1.25 1.25 0 0 0 2.38-.76C43.85 25.1 38.84 10 24 10S4.15 25.1 4.06 25.37c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></g>
+<text x="950" y="377.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">A gap in what you can see</text>
+<text x="950" y="412.86" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Those queries can go unseen</text>
+</g>
+<g id="name-a-private-zone-like-a-public-one-36-486" data-name="name-a-private-zone-like-a-public-one-36-486">
+<rect x="35" y="488" width="682" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="487.5" width="680" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="486" width="680" height="150" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(56 508) scale(1.5)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#33486e" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#33486e" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#33486e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="146" y="553.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">Name a private zone like a public one</text>
+</g>
+<g id="two-answers-for-one-name-840-486" data-name="two-answers-for-one-name-840-486">
+<rect x="839" y="488" width="662" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="840" y="487.5" width="660" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="840" y="486" width="660" height="150" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(853.40 501.40) scale(1.77480)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="950" y="553.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Two answers for one name</text>
+<text x="950" y="588.86" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Split-brain that nobody planned</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M720 209L817.8 209" stroke="#c81e1e" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M815.0 195.0L836 209.0L815.0 223.0Z" fill="#c81e1e"/>
+<path d="M720 385L817.8 385" stroke="#c81e1e" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M815.0 371.0L836 385.0L815.0 399.0Z" fill="#c81e1e"/>
+<path d="M720 561L817.8 561" stroke="#c81e1e" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M815.0 547.0L836 561.0L815.0 575.0Z" fill="#c81e1e"/>
+</g>
+</svg>

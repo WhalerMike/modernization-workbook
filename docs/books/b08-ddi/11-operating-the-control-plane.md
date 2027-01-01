@@ -26,7 +26,7 @@ A single policy plane only works if the divisions that own their own networks ca
 
 ## Delegated administration across divisions
 
-![Delegated administration: divisional autonomy, corporate visibility, one audit trail.](../../images/diagrams/b08-ddi/svg/ch11-delegated-administration.svg){#fig-ch11-delegated-administration fig-alt="Corporate administrators have full visibility and policy over the whole estate. Division A and Division B each have a scope covering their own zones, IP spaces and DHCP scopes, with human roles (manager, operator, auditor) and scoped automation accounts. Everything feeds one audit trail."}
+![Delegated administration: divisional autonomy, corporate visibility, one audit trail.](../../images/diagrams/b08-ddi/art/ch11-delegated-administration.png){#fig-ch11-delegated-administration fig-alt="Corporate administrators see and manage everything and set policy for the whole estate. Division A and Division B each run their own part, with people in manager, operator and auditor roles, and automation limited to its own zones and its own addresses. Everything goes into one audit trail: who changed what, from every division and every script."}
 
 The policy plane should let corporate administrators keep full visibility while giving divisional teams scoped autonomy:
 
@@ -82,6 +82,8 @@ DDI platforms generally do not provide full certificate lifecycle management. Wh
 - DNSSEC, CAA records and consistent private endpoint resolution ([Chapter 06](06-dns-identity-and-dnssec.md) and [Chapter 07](07-cloud-private-endpoints-and-ipam.md)) remain prerequisites for trustworthy certificate validation after issuance.
 - Certificate inventory, multi-CA orchestration and post-issuance deployment still need a dedicated certificate lifecycle platform that uses the DDI policy plane: in this program, CyberArk Certificate Manager ([Book 07](../b07-pki/index.md); see [Certificates in this book and the CLM platform](#certificates-and-the-clm-platform)).
 
+![How an ACME DNS-01 challenge proves control of a name.](../../images/diagrams/b08-ddi/art/ch11-acme-dns.png){#fig-ch11-acme-dns fig-alt="How DNS proves you own a name, without opening a web server to the internet. One, ask for a certificate. Two, prove it by writing a secret TXT record in DNS. Three, the CA checks by reading it back. Four, receive the certificate. Five, clean up by removing the record. Give the script one small permission: it may write TXT records for its own names, and nothing else."}
+
 ## Identity governance integration
 
 Identity governance platforms such as SailPoint typically reach DDI through APIs rather than packaged connectors: a custom connector or workflow calls the DDI API directly, or the identity platform opens ITSM requests that in turn call DDI workflow actions. This supports joiner, mover and leaver automation for network resources (IP allocation, DNS registration), but expect custom development. Confirm whether a supported connector exists for the platforms in use.
@@ -96,7 +98,7 @@ M-26-14 rescinded M-21-31, whose event-logging tiers made passive DNS a basic re
 
 ### Sources of query, lease and change logs
 
-![Three evidence streams from the policy plane and the systems that consume them.](../../images/diagrams/b08-ddi/svg/ch11-evidence-flow.svg){#fig-ch11-evidence-flow fig-alt="Left, the DDI policy plane and resolvers. Three violet streams leave it: query and lease logs (source, name, response, policy action, DHCP lease history); change and role audit (who changed what, when, through which interface); and inventory and drift (IPAM discovery, record drift, SRV and consistency checks). On the right, three green consumers: the SIEM and SOC for detection and M-26-14 retention, fed by query logs and the change audit; the CMDB and ITSM for CM-8 inventory and change records, fed by inventory and drift; and the authorization package for continuous monitoring evidence, fed by the change audit and inventory."}
+![Three evidence streams from the policy plane and the systems that consume them.](../../images/diagrams/b08-ddi/art/ch11-evidence-flow.png){#fig-ch11-evidence-flow fig-alt="The DDI control plane and its resolvers produce three streams of evidence. Queries and leases show who asked, for what, and which device; they go to security operations and its SIEM, kept as M-26-14 requires. Changes show who changed what, when and how; they go to security operations and to the authorization package as continuous monitoring evidence. Inventory and drift show what exists and what no longer matches; they go to the authorization package and to the CMDB and ITSM as asset and change records."}
 
 | Source | What it logs | How to collect it |
 |---|---|---|
@@ -111,6 +113,8 @@ M-26-14 rescinded M-21-31, whose event-logging tiers made passive DNS a basic re
 | Azure control plane | Every change to zones, record sets, links and resolvers | The Azure activity log, routed by diagnostic setting[^c11-monitor-ref] |
 
 The DHCP lease history matters as much as the query log: it is what turns "this address queried a command-and-control domain" into "this device, at this time", the attribution that M-26-14's network-address and attack-vector requirements depend on.
+
+![Query and lease logs together turn an address into a device.](../../images/diagrams/b08-ddi/art/ch11-address-to-device.png){#fig-ch11-address-to-device fig-alt="Security operations needs two logs to answer one question. The alert, from the query log, says that 10.2.3.4 asked for a bad site. The lease, from the DHCP log, says who had that address then. The answer is this device at this time, and now someone can act. Keep both logs for the same length of time: without the lease, an address from last month names nobody."}
 
 ### Platform metrics and alert thresholds
 
@@ -176,6 +180,8 @@ Stale records are how DNS becomes a map of where things used to be, and dangling
 - **The policy plane:** DHCP-driven DDNS removes records when leases expire. Report stale-record and dangling-CNAME rates monthly as hygiene metrics.
 - **Names that applications send tokens to:** a record behind an application's redirect URI is the costliest one to leave dangling, because the name receives sign-in tokens; [Chapter 06](06-dns-identity-and-dnssec.md#redirect-uris-and-dns-ownership) gives the owner-and-DNS-proof check for every redirect domain.
 
+![How each platform clears stale records.](../../images/diagrams/b08-ddi/art/ch11-record-cleanup.png){#fig-ch11-record-cleanup fig-alt="Old records do not remove themselves, and each platform needs its own cleaner. Windows DNS uses aging and scavenging, set for each zone and each server. Azure Private DNS cleans up only VM records; remove everything else with the script that made it. The control plane removes records when the DHCP lease ends. A name that points at something deleted can be claimed by someone else, who then receives your visitors."}
+
 ## Troubleshooting reference
 
 The failures below are the common ones during the hybrid period. The resolution column is where to look first; the prevention column is the control that stops it recurring.
@@ -194,6 +200,8 @@ The failures below are the common ones during the hybrid period. The resolution 
 | Cross-forest names fail | The partner forest's forwarding rule is missing or its target addresses changed | Check the rule and the partner's current DNS addresses | Keep a register of partner DNS addresses in the forwarder inventory |
 | Resolver endpoint not answering | Platform issue, subnet problem or NSG blocking port 53 | Check resolver health and NSGs; confirm the endpoint's subnet is dedicated to it | Alert on inbound QPS at zero |
 | DNSSEC validation fails after a zone moves | The chain of trust is broken (DS record at the parent not updated) | Validate the chain with `Resolve-DnsName -DnssecOk`;[^c11-resolve] fix the DS record | Follow the signed-zone sequence in [Chapter 06](06-dns-identity-and-dnssec.md) |
+
+![Three causes of a private endpoint name returning a public address.](../../images/diagrams/b08-ddi/art/ch11-public-address-causes.png){#fig-ch11-public-address-causes fig-alt="Three usual causes when a private name gives a public address, and the fix for each. Cause 1: the zone is not linked to the network that is asking; link the zone. Cause 2: the server forwards to 168.63.129.16 from outside Azure; forward to the inbound endpoint. Cause 3: a Windows forwarder gives up too soon because of a short timeout; set it above four seconds."}
 
 ## Compliance evidence
 
@@ -250,7 +258,7 @@ The same items, sorted into the five kinds of evidence [Book 00, Appendix D](../
 | MTA-STS policy host and TLSA-pinned services | Internal server TLS | Retained AD CS or public CA | CyberArk Certificate Manager | Renews the leaf; TLSA records must change with it (inference) |
 | DNSSEC KSK and ZSK | Not a Book 07 class | The DNS platform | Platform-managed, or not X.509 | Nothing: DNSSEC keys aren't X.509 certificates |
 
-![This book's certificates and the engine that renews each.](../../images/diagrams/b08-ddi/svg/certs-clm.svg){fig-alt="DoH and DoT resolver certificates, Public names issued through ACME dns-01, MTA-STS policy host and TLSA-pinned services go to CyberArk Certificate Manager (renews and installs); CRL and OCSP names resolvable from every origin go to Key ceremony and CRL schedule (renews; the platform only watches); DNSSEC KSK and ZSK go to Platform-managed, or not X.509 (no clm lifecycle)."}
+![This book's certificates and the engine that renews each.](../../images/diagrams/b08-ddi/art/certs-clm.png){fig-alt="This book's certificates and the engine that renews each. DoH and DoT resolver certificates, public names issued through ACME dns-01, and the MTA-STS policy host and TLSA-pinned services are renewed and installed by CyberArk Certificate Manager. CRL and OCSP names, resolvable from every origin, follow the key ceremony and CRL schedule, and the platform only watches them. DNSSEC KSK and ZSK keys are platform-managed or not X.509, so there is no certificate lifecycle to manage."}
 
 The program's ACME server is CyberArk Certificate Manager's ACME service. CyberArk tested it with certbot, win-acme and acme.sh, and it must run on servers that aren't in FIPS mode; validate any other client, such as Posh-ACME or lego, before relying on it.[^clm-acme]
 

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="696" viewBox="0 0 1536 696" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">How to read a well-built name</title>
+<desc id="figure-desc">How to read the name test.grants.agency.example. The label test is the environment: production or not. The label grants is the system: one owner, one boundary and one set of rules. The label agency.example is the agency&#x27;s registered domain. Add cloud and region labels only where something depends on them. Leave the org chart out of DNS, because departments change and names should not.</desc>
+<metadata id="figure-record">
+  <fmw:id>b08-ddi/ch08-name-anatomy</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b08-ddi/08-reference-architecture.md</fmw:used-in>
+  <fmw:source>docs/books/b08-ddi/08-reference-architecture.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="696" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">How to Read a Well-Built Name</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Each label answers one question about the system.</text>
+</g>
+<g id="test" data-name="test">
+<rect x="35" y="142" width="342" height="123" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="141.5" width="340" height="121.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="140" width="340" height="120" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<text x="206" y="216" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="44.1" font-weight="700" fill="#a04a00" text-anchor="middle">test</text>
+</g>
+<g id="dot0" data-name="dot0">
+<text x="396" y="224" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="56.7" font-weight="700" fill="#1f2a44" text-anchor="middle">.</text>
+</g>
+<g id="linetest" data-name="linetest">
+<path d="M206.0 264V322" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+</g>
+<g id="environment-36-326" data-name="environment-36-326">
+<rect x="35" y="328" width="342" height="183" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="327.5" width="340" height="181.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="326" width="340" height="180" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<text x="58" y="372" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#a04a00">Environment</text>
+<text x="58" y="408.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Production or not?</text>
+</g>
+<g id="grants" data-name="grants">
+<rect x="419" y="142" width="402" height="123" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="420" y="141.5" width="400" height="121.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="420" y="140" width="400" height="120" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="620" y="216" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="44.1" font-weight="700" fill="#0b3fb8" text-anchor="middle">grants</text>
+</g>
+<g id="dot1" data-name="dot1">
+<text x="840" y="224" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="56.7" font-weight="700" fill="#1f2a44" text-anchor="middle">.</text>
+</g>
+<g id="linegrants" data-name="linegrants">
+<path d="M620.0 264V322" stroke="#1158dc" stroke-width="6" fill="none" stroke-linejoin="round"/>
+</g>
+<g id="system-420-326" data-name="system-420-326">
+<rect x="419" y="328" width="402" height="183" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="420" y="327.5" width="400" height="181.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="420" y="326" width="400" height="180" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="442" y="372" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#0b3fb8">System</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="442" y="408.5" font-weight="400" fill="#1f2a44">One owner, one boundary, one</tspan><tspan x="442" y="439.05" font-weight="400" fill="#1f2a44">set of rules</tspan></text>
+</g>
+<g id="agency-example" data-name="agency-example">
+<rect x="859" y="142" width="642" height="123" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="860" y="141.5" width="640" height="121.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="860" y="140" width="640" height="120" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="1180" y="216" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="44.1" font-weight="700" fill="#33475f" text-anchor="middle">agency.example</text>
+</g>
+<g id="lineagency-example" data-name="lineagency-example">
+<path d="M1180.0 264V322" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+</g>
+<g id="agency-860-326" data-name="agency-860-326">
+<rect x="859" y="328" width="642" height="183" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="860" y="327.5" width="640" height="181.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="860" y="326" width="640" height="180" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="882" y="372" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#33475f">Agency</text>
+<text x="882" y="408.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">The registered domain</text>
+</g>
+<g id="cloud-and-region-labels-only-where-something-depends-on-them-36-540" data-name="cloud-and-region-labels-only-where-something-depends-on-them-36-540">
+<rect x="35" y="542" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="541.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="540" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(56 562) scale(1.62)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-purple)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
+<text x="152" y="610.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Cloud and region labels, only where something depends on them</text>
+<text x="152" y="647.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Leave the org chart out of DNS: departments change, and names should not</text>
+</g>
+</svg>
