@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="648" viewBox="0 0 1536 648" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">She Left. Nobody Told the Apps. An example. HR knew two weeks early.</title>
+<desc id="figure-desc">She Left. Nobody Told the Apps. An example. HR knew two weeks early. 14 days before: HR knows. No one else does. Last day: Every login still works. 3 days after: One account is off. Nine are on. 45 days after: A review finds two. Seven are left. 180 days after: A tester gets in with one. Nobody was lazy. Nothing was connected. HR had the fact, and no way to send it. The days and counts are an example.</desc>
+<metadata id="figure-record">
+  <fmw:id>b03-hr-identity/ch02-orphan-timeline</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b03-hr-identity/02-why-hr-is-the-source-of-authority.md</fmw:used-in>
+  <fmw:source>docs/books/b03-hr-identity/02-why-hr-is-the-source-of-authority.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b03-hr-identity/svg/ch02-orphan-timeline.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="648" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">She Left. Nobody Told the Apps.</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">An example. HR knew two weeks early.</text>
+</g>
+<g id="14-days-before-134" data-name="14-days-before-134">
+<rect x="35" y="136" width="266" height="333" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="264" height="331.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="264" height="330" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(122 186) scale(1.92)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-green)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
+<text x="168" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#076540" text-anchor="middle">14 days before</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" text-anchor="middle"><tspan x="168" y="370.2" font-weight="400" fill="#1f2a44">HR knows. No one</tspan><tspan x="168" y="400.92" font-weight="400" fill="#1f2a44">else does.</tspan></text>
+</g>
+<g id="last-day-134" data-name="last-day-134">
+<rect x="335" y="136" width="266" height="333" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="336" y="135.5" width="264" height="331.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="336" y="134" width="264" height="330" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(422 186) scale(1.92)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-orange)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-orange)"/></g>
+<text x="468" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#a04a00" text-anchor="middle">Last day</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" text-anchor="middle"><tspan x="468" y="370.2" font-weight="400" fill="#1f2a44">Every login still</tspan><tspan x="468" y="400.92" font-weight="400" fill="#1f2a44">works</tspan></text>
+</g>
+<g id="3-days-after-134" data-name="3-days-after-134">
+<rect x="635" y="136" width="266" height="333" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="636" y="135.5" width="264" height="331.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="636" y="134" width="264" height="330" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-mail-48-filled-1" data-fmw-icon="fluent/mail_48_filled.svg" data-fmw-icon-sha256="2f903b425345300e8b2a7f2b2aad8ab093e3f059699892e31e5498d2bece44b8" transform="translate(713.57 177.57) scale(2.26780)" fill="url(#ci-orange)"><path d="M4.02 13.75A6.25 6.25 0 0 1 10.25 8h27.5a6.25 6.25 0 0 1 6.24 5.83L24 24.35zM4 16.57v17.18C4 37.2 6.8 40 10.25 40h27.5C41.2 40 44 37.2 44 33.75v-17.1L24.58 26.87c-.36.2-.8.2-1.17 0z"/></g>
+<text x="768" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#a04a00" text-anchor="middle">3 days after</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" text-anchor="middle"><tspan x="768" y="370.2" font-weight="400" fill="#1f2a44">One account is off.</tspan><tspan x="768" y="400.92" font-weight="400" fill="#1f2a44">Nine are on.</tspan></text>
+</g>
+<g id="45-days-after-134" data-name="45-days-after-134">
+<rect x="935" y="136" width="266" height="333" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="936" y="135.5" width="264" height="331.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="936" y="134" width="264" height="330" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(1022 186) scale(1.92)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#b01616" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#b01616" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1068" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#b01616" text-anchor="middle">45 days after</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" text-anchor="middle"><tspan x="1068" y="370.2" font-weight="400" fill="#1f2a44">A review finds two.</tspan><tspan x="1068" y="400.92" font-weight="400" fill="#1f2a44">Seven are left.</tspan></text>
+</g>
+<g id="180-days-after-134" data-name="180-days-after-134">
+<rect x="1235" y="136" width="266" height="333" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1236" y="135.5" width="264" height="331.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1236" y="134" width="264" height="330" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(1313.57 177.57) scale(2.26780)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="1368" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#b01616" text-anchor="middle">180 days after</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" text-anchor="middle"><tspan x="1368" y="370.2" font-weight="400" fill="#1f2a44">A tester gets in with</tspan><tspan x="1368" y="400.92" font-weight="400" fill="#1f2a44">one</tspan></text>
+</g>
+<g id="nobody-was-lazy-nothing-was-connected-36-500" data-name="nobody-was-lazy-nothing-was-connected-36-500">
+<rect x="35" y="502" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="501.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="500" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-link-48-filled-1" data-fmw-icon="fluent/link_48_filled.svg" data-fmw-icon-sha256="266ddd3ad17580700148cd962a4eb6abf05f56ec6b0a5e52f88c616435ed2cc8" transform="translate(48.86 514.86) scale(1.92270)" fill="url(#ci-purple)"><path d="M33.25 13c5.84 0 10.6 4.66 10.75 10.46v.79c0 5.84-4.66 10.6-10.46 10.75h-4.79a1.75 1.75 0 0 1-.14-3.5h4.64a7.25 7.25 0 0 0 7.25-7.01v-.74a7.25 7.25 0 0 0-7.01-7.25h-4.74a1.75 1.75 0 0 1-.14-3.5h4.64m-14 0a1.75 1.75 0 0 1 .14 3.5h-4.64a7.25 7.25 0 0 0-7.25 7.01v.74a7.25 7.25 0 0 0 7.01 7.25h4.74a1.75 1.75 0 0 1 .14 3.5h-4.64C8.91 35 4.15 30.34 4 24.54v-.79C4 17.91 8.66 13.15 14.46 13h4.79M14 22.25h20a1.75 1.75 0 0 1 .14 3.5H14a1.75 1.75 0 0 1-.14-3.5zh20z"/></g>
+<text x="152" y="570.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Nobody was lazy. Nothing was connected.</text>
+<text x="152" y="607.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">HR had the fact, and no way to send it</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M303 299L318.7 299" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M316.5 288.0L333.0 299.0L316.5 310.0Z" fill="#5b6f8c"/>
+<path d="M603 299L618.7 299" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M616.5 288.0L633.0 299.0L616.5 310.0Z" fill="#5b6f8c"/>
+<path d="M903 299L918.7 299" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M916.5 288.0L933.0 299.0L916.5 310.0Z" fill="#5b6f8c"/>
+<path d="M1203 299L1218.7 299" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1216.5 288.0L1233.0 299.0L1216.5 310.0Z" fill="#5b6f8c"/>
+</g>
+</svg>

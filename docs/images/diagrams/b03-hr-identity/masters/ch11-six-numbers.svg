@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="910" viewBox="0 0 1536 910" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Six Numbers to Watch</title>
+<desc id="figure-desc">Six Numbers to Watch: Count them every month. How fast did we block? From the last day to &quot;off&quot; How fast did we finish? Badge, laptop, all of it. How fast did we review? After someone moved. Were new hires ready? On day one. Do we know who it is? Each account matches a person. Did a rule do it? Not a person, by hand. With tickets, no one could count these: Now each event has a time on it.</desc>
+<metadata id="figure-record">
+  <fmw:id>b03-hr-identity/ch11-six-numbers</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b03-hr-identity/11-drift-metrics-and-evidence.md</fmw:used-in>
+  <fmw:source>docs/books/b03-hr-identity/11-drift-metrics-and-evidence.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="910" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Six Numbers to Watch</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Count them every month.</text>
+</g>
+<g id="how-fast-did-we-block-134" data-name="how-fast-did-we-block-134">
+<rect x="35" y="136" width="1466" height="91" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="1464" height="89.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="1464" height="88" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(56.60 142.60) scale(1.47506)" fill="url(#ci-red)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="148" y="187" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#b01616">How fast did we block?</text>
+<text x="640" y="187" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">From the last day to &quot;off&quot;</text>
+</g>
+<g id="how-fast-did-we-finish-236" data-name="how-fast-did-we-finish-236">
+<rect x="35" y="238" width="1466" height="91" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="237.5" width="1464" height="89.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="236" width="1464" height="88" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-ribbon-1" data-fmw-original="fmw:color:ribbon" transform="translate(62.08 250.08) scale(1.25)"><path d="M14 25L9 45L17.5 41L24 46L30.5 41L39 45L34 25Z" fill="#b01616"/><circle cx="24" cy="17.5" r="15" fill="url(#ci-red)"/><path d="M24 8.5L26.8 14.2L33 15.1L28.5 19.5L29.6 25.7L24 22.8L18.4 25.7L19.5 19.5L15 15.1L21.2 14.2Z" fill="#fff"/></g>
+<text x="148" y="289" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#b01616">How fast did we finish?</text>
+<text x="640" y="289" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">Badge, laptop, all of it</text>
+</g>
+<g id="how-fast-did-we-review-338" data-name="how-fast-did-we-review-338">
+<rect x="35" y="340" width="1466" height="91" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="339.5" width="1464" height="89.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="338" width="1464" height="88" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(62.08 352.08) scale(1.25)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#cf5200" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#cf5200" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="148" y="391" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#a04a00">How fast did we review?</text>
+<text x="640" y="391" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">After someone moved</text>
+</g>
+<g id="were-new-hires-ready-440" data-name="were-new-hires-ready-440">
+<rect x="35" y="442" width="1466" height="91" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="441.5" width="1464" height="89.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="440" width="1464" height="88" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(62.08 454.08) scale(1.25)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-green)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-green)"/></g>
+<text x="148" y="493" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#076540">Were new hires ready?</text>
+<text x="640" y="493" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">On day one</text>
+</g>
+<g id="do-we-know-who-it-is-542" data-name="do-we-know-who-it-is-542">
+<rect x="35" y="544" width="1466" height="91" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="543.5" width="1464" height="89.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="542" width="1464" height="88" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-tag-48-filled-1" data-fmw-icon="fluent/tag_48_filled.svg" data-fmw-icon-sha256="43fbfd7a3cca70318fb56c875cd62edc6012914d68bf9216661f27b8d12473f5" transform="translate(56.60 550.60) scale(1.47506)" fill="url(#ci-blue)"><path d="M23.49 7.24c.8-.8 1.88-1.24 3-1.24h11.26C40.1 6 42 7.9 42 10.25v11.26c0 1.12-.45 2.2-1.24 3L24.52 40.75a4.25 4.25 0 0 1-6.01 0L7.25 29.5a4.25 4.25 0 0 1 0-6.02zM33.5 17a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"/></g>
+<text x="148" y="595" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#0b3fb8">Do we know who it is?</text>
+<text x="640" y="595" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">Each account matches a person</text>
+</g>
+<g id="did-a-rule-do-it-644" data-name="did-a-rule-do-it-644">
+<rect x="35" y="646" width="1466" height="91" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="645.5" width="1464" height="89.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="644" width="1464" height="88" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-code-24-filled-1" data-fmw-icon="fluent/code_24_filled.svg" data-fmw-icon-sha256="99df95507dba8f1c4de8e32c96795c7020cdab2e5cdedd763ba6f70d6e1df82b" transform="translate(56.60 652.60) scale(2.95011)" fill="url(#ci-blue)"><path d="M14.04 1.71a1 1 0 0 1 1.92.58l-6 20a1 1 0 0 1-1.92-.58zM6.3 6.3a1 1 0 0 1 1.42 1.42L3.4 12l4.3 4.3a1 1 0 0 1-1.42 1.4l-5-5a1 1 0 0 1 0-1.4zm10 0a1 1 0 0 1 1.42 0l5 5a1 1 0 0 1 0 1.42l-5 5a1 1 0 0 1-1.42-1.42L20.6 12l-4.3-4.3a1 1 0 0 1 0-1.4"/></g>
+<text x="148" y="697" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#0b3fb8">Did a rule do it?</text>
+<text x="640" y="697" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">Not a person, by hand</text>
+</g>
+<g id="with-tickets-no-one-could-count-these-36-762" data-name="with-tickets-no-one-could-count-these-36-762">
+<rect x="35" y="764" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="763.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="762" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-bars-1" data-fmw-original="fmw:color:bars" transform="translate(56 784) scale(1.62)"><rect x="3" y="29" width="11.5" height="15" rx="2" fill="url(#ci-purple)"/><rect x="18.2" y="18" width="11.5" height="26" rx="2" fill="url(#ci-purple)"/><rect x="33.4" y="5" width="11.5" height="39" rx="2" fill="url(#ci-purple)"/></g>
+<text x="152" y="832.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">With tickets, no one could count these</text>
+<text x="152" y="869.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Now each event has a time on it</text>
+</g>
+</svg>
