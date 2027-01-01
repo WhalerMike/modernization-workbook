@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="744" viewBox="0 0 1536 744" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">The dashboard is green, is that proof?</title>
+<desc id="figure-desc">The dashboard is green; is that proof? A console shows how things are, and an assessor asks four more questions. The console says everything is OK now. Who owned it: a name. What was the clock, and did you make it? Who said yes, and not the one who asked? How do you know: a second look. Keep the tool and add the record: let the tool make the change, and let the ticket hold the four answers.</desc>
+<metadata id="figure-record">
+  <fmw:id>b13-governance/ch10-four-more-questions</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b13-governance/10-ticket-to-machine.md</fmw:used-in>
+  <fmw:source>docs/books/b13-governance/10-ticket-to-machine.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="cl-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fae78"/><stop offset="1" stop-color="#15945c"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-deep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#115a9e"/><stop offset="1" stop-color="#0a437f"/></linearGradient><linearGradient id="ci-screen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7cc8fb"/><stop offset="1" stop-color="#3aa0f0"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="744" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">The Dashboard Is Green. Is That Proof?</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">A console shows how things are. An assessor asks four more questions.</text>
+</g>
+<g id="everything-is-ok-now-336-134" data-name="everything-is-ok-now-336-134">
+<rect x="335" y="136" width="866" height="123" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="336" y="135.5" width="864" height="121.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="336" y="134" width="864" height="120" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-monitor-1" data-fmw-original="fmw:color:monitor" transform="translate(356 156) scale(1.71)"><rect x="2.5" y="5" width="43" height="30" rx="3.5" fill="url(#ci-deep)"/><rect x="6.5" y="9" width="35" height="22" rx="1" fill="url(#ci-screen)"/><path d="M20 35H28L29.5 41H34A2 2 0 0 1 36 43V44H12V43A2 2 0 0 1 14 41H18.5Z" fill="#0a437f"/></g>
+<text x="456" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">The console says</text>
+<text x="456" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#33475f">&quot;Everything is OK now.&quot;</text>
+</g>
+<g id="who-owned-it" data-name="who-owned-it">
+<rect x="35" y="324" width="350" height="233" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="323.5" width="348" height="231.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="322" width="348" height="230" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(168 344) scale(1.75)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-orange)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-orange)"/></g>
+<text x="210" y="472" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#a04a00" text-anchor="middle">Who owned it?</text>
+<text x="210" y="512" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="middle">A name</text>
+</g>
+<g id="what-was-the-clock" data-name="what-was-the-clock">
+<rect x="407" y="324" width="350" height="233" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="408" y="323.5" width="348" height="231.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="408" y="322" width="348" height="230" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(532.31 336.31) scale(2.07060)" fill="url(#ci-orange)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="582" y="472" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#a04a00" text-anchor="middle">What was the clock?</text>
+<text x="582" y="512" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="middle">And did you make it?</text>
+</g>
+<g id="who-said-yes" data-name="who-said-yes">
+<rect x="779" y="324" width="350" height="233" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="323.5" width="348" height="231.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="322" width="348" height="230" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-signature-32-filled-1" data-fmw-icon="fluent/signature_32_filled.svg" data-fmw-icon-sha256="90315fe1985179d59b299339e3adbf09ef143ba56dbe47f0598f5e70ea27602a" transform="translate(904.31 336.31) scale(3.10590)" fill="url(#ci-orange)"><path d="M24.54 3.46a5 5 0 0 0-7.07 0L4.39 16.54a3 3 0 0 0-.8 1.45l-1.56 6.79a1 1 0 0 0 1.2 1.2L10 24.41a3 3 0 0 0 1.45-.8l10.87-10.88.2.2a1.5 1.5 0 0 1 0 2.12l-3.24 3.23a1 1 0 0 0 1.42 1.42l3.23-3.23a3.5 3.5 0 0 0 0-4.95l-.2-.2.8-.8a5 5 0 0 0 0-7.07M8.56 29.9a8.8 8.8 0 0 1-4.71-2.53l2.42-.55c.7.5 1.61.93 2.62 1.1 1.54.27 3.43-.07 5.4-2.03a33 33 0 0 1 2.85-2.57c.78-.6 1.5-1.05 2.19-1.23.76-.2 1.5-.08 2.09.44.5.45.8 1.12 1.03 1.78l.03.1c.41 1.22.62 1.84.83 2.22q.14.24.2.28t.3.14s.12.04.45-.13q.47-.26 1.18-.83l.27-.22c.38-.3.8-.65 1.23-.94a6 6 0 0 1 1.82-.9 1 1 0 0 1 .48 1.94q-.48.12-1.16.6-.53.38-1.08.83l-.31.25c-.47.37-1 .78-1.52 1.05a2.55 2.55 0 0 1-2.92-.25q-.44-.36-.69-.85c-.3-.55-.56-1.34-.92-2.38l-.09-.27c-.2-.59-.36-.83-.46-.92-.02-.02-.05-.06-.24 0-.3.07-.76.31-1.48.87q-1.04.81-2.67 2.41c-2.42 2.4-4.94 2.96-7.14 2.59"/></g>
+<text x="954" y="472" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#a04a00" text-anchor="middle">Who said yes?</text>
+<text x="954" y="512" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="middle">Not the one who asked</text>
+</g>
+<g id="how-do-you-know" data-name="how-do-you-know">
+<rect x="1151" y="324" width="350" height="233" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1152" y="323.5" width="348" height="231.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1152" y="322" width="348" height="230" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(1284 344) scale(1.75)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#cf5200" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#cf5200" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1326" y="472" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#a04a00" text-anchor="middle">How do you know?</text>
+<text x="1326" y="512" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="middle">A second look</text>
+</g>
+<g id="keep-the-tool-add-the-record-36-588" data-name="keep-the-tool-add-the-record-36-588">
+<rect x="35" y="590" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="589.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="588" width="1464" height="126" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-doc-check-1" data-fmw-original="fmw:color:doc-check" transform="translate(56 610) scale(1.62)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-green)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-green)"/><path d="M15.5 18.5H27M15.5 25H24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 34L24.6 38.4L33 29" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="658.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">Keep the tool. Add the record.</text>
+<text x="152" y="695.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Let the tool make the change, and let the ticket hold the four answers</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M768 258V284M210 284H1326" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M210 284V304" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M199 301.5L210 318L221 301.5Z" fill="#d96a10"/>
+<path d="M582 284V304" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M571 301.5L582 318L593 301.5Z" fill="#d96a10"/>
+<path d="M954 284V304" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M943 301.5L954 318L965 301.5Z" fill="#d96a10"/>
+<path d="M1326 284V304" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1315 301.5L1326 318L1337 301.5Z" fill="#d96a10"/>
+</g>
+</svg>

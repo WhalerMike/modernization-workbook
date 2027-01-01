@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Every connection starts with a name, and the answer decides much more than an address. Part 1, someone asks: people on laptops and phones, servers in the data center, cloud systems and field offices ask where a name is, for example payments.int.agency.example. Part 2, one set of rules answers, written once and used everywhere: DNS for names, DHCP to hand out addresses and IPAM for the list of addresses. The same rules reach all six systems: on-premises DNS, Amazon Route 53, Azure DNS, Google Cloud DNS, Oracle Cloud DNS and VMware NSX. Part 3, the answer decides six things: if traffic stays on a private path, which Microsoft 365 front door is used, if a known-bad site is blocked, if a certificate is still good, which service a policy is looking at, and which applications a name covers. When six systems do not share, the same name gets two answers, certificate checks fail, access is denied for no clear reason, and traffic takes the wrong road. Settle five decisions first, within 90 days: where the office edge sends lookups, the order of the forwarders, who owns forwarding in each cloud, what DNS Active Directory still runs, and if everyone can reach the certificate check. Whoever governs the name layer governs the enterprise, and DNS problems rarely look like DNS problems.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch01-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b08-ddi/01-dns-is-the-control-plane.md</fmw:used-in>

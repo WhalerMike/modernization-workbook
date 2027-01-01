@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="730" viewBox="0 0 1536 730" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Eight facts about every app</title>
+<desc id="figure-desc">Eight facts about every app: if you cannot fill these in, you do not control it. One, who answers for it: a business owner. Two, who runs it: two people by name. Three, how sensitive its data is, at the highest level. Four, why it needs its rights, one reason for each. Five, how it signs in and when that ends. Six, when it was last used, from the sign-in logs. Seven, when to review it. Eight, what happens next: keep, change or retire. Blue facts your tenant can tell you; orange facts only your agency knows. No app with high impact may go without an owner.</desc>
+<metadata id="figure-record">
+  <fmw:id>b13-governance/ch14-eight-facts</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b13-governance/14-application-secret-and-configuration-governance.md</fmw:used-in>
+  <fmw:source>docs/books/b13-governance/14-application-secret-and-configuration-governance.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient></defs>
+<rect id="background" width="1536" height="730" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Eight Facts About Every App</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">If you cannot fill these in, you do not control it.</text>
+</g>
+<g id="who-answers-for-it-36-134" data-name="who-answers-for-it-36-134">
+<rect x="35" y="136" width="350" height="203" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="348" height="201.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="348" height="200" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(56 156) scale(1.38)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-orange)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-orange)"/></g>
+<text x="140" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">1</text>
+<text x="140" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#a04a00">Who answers for it</text>
+<text x="58" y="252" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">A business owner</text>
+</g>
+<g id="who-runs-it-408-134" data-name="who-runs-it-408-134">
+<rect x="407" y="136" width="350" height="203" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="408" y="135.5" width="348" height="201.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="408" y="134" width="348" height="200" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(428 156) scale(1.38)"><circle cx="10.5" cy="16" r="5.6" fill="#ea6f0c"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#ea6f0c"/><circle cx="37.5" cy="16" r="5.6" fill="#ea6f0c"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#ea6f0c"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-orange)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-orange)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="512" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">2</text>
+<text x="512" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#a04a00">Who runs it</text>
+<text x="430" y="252" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Two people, by name</text>
+</g>
+<g id="how-sensitive-is-its-data-780-134" data-name="how-sensitive-is-its-data-780-134">
+<rect x="779" y="136" width="350" height="203" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="135.5" width="348" height="201.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="134" width="348" height="200" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(800 156) scale(1.38)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-orange)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="884" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">3</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2"><tspan x="884" y="198" font-weight="700" fill="#a04a00">How sensitive is its</tspan><tspan x="884" y="226.32" font-weight="700" fill="#a04a00">data</tspan></text>
+<text x="802" y="261.32" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">The highest level</text>
+</g>
+<g id="why-it-needs-its-rights-1152-134" data-name="why-it-needs-its-rights-1152-134">
+<rect x="1151" y="136" width="350" height="203" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1152" y="135.5" width="348" height="201.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1152" y="134" width="348" height="200" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(1165.95 149.95) scale(2.44035)" fill="url(#ci-orange)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="1256" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">4</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2"><tspan x="1256" y="198" font-weight="700" fill="#a04a00">Why it needs its</tspan><tspan x="1256" y="226.32" font-weight="700" fill="#a04a00">rights</tspan></text>
+<text x="1174" y="261.32" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">One reason for each</text>
+</g>
+<g id="how-it-signs-in-36-354" data-name="how-it-signs-in-36-354">
+<rect x="35" y="356" width="350" height="203" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="355.5" width="348" height="201.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="354" width="348" height="200" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-ribbon-1" data-fmw-original="fmw:color:ribbon" transform="translate(56 376) scale(1.38)"><path d="M14 25L9 45L17.5 41L24 46L30.5 41L39 45L34 25Z" fill="#0d55d8"/><circle cx="24" cy="17.5" r="15" fill="url(#ci-blue)"/><path d="M24 8.5L26.8 14.2L33 15.1L28.5 19.5L29.6 25.7L24 22.8L18.4 25.7L19.5 19.5L15 15.1L21.2 14.2Z" fill="#fff"/></g>
+<text x="140" y="388" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">5</text>
+<text x="140" y="418" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#0b3fb8">How it signs in</text>
+<text x="58" y="472" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">And when that ends</text>
+</g>
+<g id="when-it-was-last-used-408-354" data-name="when-it-was-last-used-408-354">
+<rect x="407" y="356" width="350" height="203" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="408" y="355.5" width="348" height="201.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="408" y="354" width="348" height="200" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(421.95 369.95) scale(1.62690)" fill="url(#ci-blue)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="512" y="388" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">6</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2"><tspan x="512" y="418" font-weight="700" fill="#0b3fb8">When it was last</tspan><tspan x="512" y="446.32" font-weight="700" fill="#0b3fb8">used</tspan></text>
+<text x="430" y="481.32" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">From the sign-in logs</text>
+</g>
+<g id="when-to-review-it-780-354" data-name="when-to-review-it-780-354">
+<rect x="779" y="356" width="350" height="203" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="355.5" width="348" height="201.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="354" width="348" height="200" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-calendar-ltr-48-filled-1" data-fmw-icon="fluent/calendar_ltr_48_filled.svg" data-fmw-icon-sha256="bd50b4aacec7025e03addee40cfbae64062cc109a9719b76b61f80c25eaf55e0" transform="translate(793.95 369.95) scale(1.62690)" fill="url(#ci-orange)"><path d="M6 12.25C6 8.8 8.8 6 12.25 6h23.5C39.2 6 42 8.8 42 12.25V14H6zm0 4.25v19.25C6 39.2 8.8 42 12.25 42h23.5C39.2 42 42 39.2 42 35.75V16.5zm12 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m6 2.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M15.5 34a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0"/></g>
+<text x="884" y="388" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">7</text>
+<text x="884" y="418" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#a04a00">When to review it</text>
+<text x="802" y="472" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">The next date</text>
+</g>
+<g id="what-happens-next-1152-354" data-name="what-happens-next-1152-354">
+<rect x="1151" y="356" width="350" height="203" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1152" y="355.5" width="348" height="201.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1152" y="354" width="348" height="200" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-archive-48-filled-1" data-fmw-icon="fluent/archive_48_filled.svg" data-fmw-icon-sha256="fc7bf5cb388bd6c247e787641ed08f9ac109e23b4023ac67b8e17b03b8dc6469" transform="translate(1165.95 369.95) scale(1.62690)" fill="url(#ci-orange)"><path d="M8 17.4q.48.1 1 .1h30q.52 0 1-.1v18.35C40 39.2 37.2 42 33.75 42h-19.5A6.25 6.25 0 0 1 8 35.75zM20.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5zM39 6a3 3 0 0 1 3 3v3.5a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/></g>
+<text x="1256" y="388" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">8</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2"><tspan x="1256" y="418" font-weight="700" fill="#a04a00">What happens</tspan><tspan x="1256" y="446.32" font-weight="700" fill="#a04a00">next</tspan></text>
+<text x="1174" y="481.32" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Keep, change or retire</text>
+</g>
+<g id="blue-your-tenant-can-tell-you-orange-only-your-agency-knows-36-574" data-name="blue-your-tenant-can-tell-you-orange-only-your-agency-knows-36-574">
+<rect x="35" y="576" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="575.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="574" width="1464" height="126" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(48.86 588.86) scale(1.92270)" fill="url(#ci-blue)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="152" y="644.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Blue: your tenant can tell you. Orange: only your agency knows.</text>
+<text x="152" y="681.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">No app with high impact may go without an owner</text>
+</g>
+</svg>

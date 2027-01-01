@@ -31,7 +31,7 @@
 <rect x="880" y="134" width="620" height="126" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
 <g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(892.67 148.67) scale(3.94400)" fill="url(#ci-slate)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
 <text x="998" y="206.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">How it is</text>
-<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="998" y="242.08" font-weight="400" fill="#1f2a44">Read from the systems, without touching</tspan><tspan x="998" y="271.98" font-weight="400" fill="#1f2a44">them</tspan></text>
+<text x="998" y="242.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Read from the systems, and nothing else</text>
 </g>
 <g id="compare-and-sort-what-is-different-236-322" data-name="compare-and-sort-what-is-different-236-322">
 <rect x="235" y="324" width="1066" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
