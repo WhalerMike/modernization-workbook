@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="974" viewBox="0 0 1536 974" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Retain, consolidate or retire</title>
+<desc id="figure-desc">Decision flow: if no current workload needs the instance, retire it; if it can stay roughly as it is, retain it; otherwise consolidate it into a shared target, or give it a dedicated target or retain it if a constraint blocks shared hosting.</desc>
+<metadata id="figure-record">
+  <fmw:id>b06-data-platform/book-02-ch04-retain-consolidate-retire</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b06-data-platform/06-retain-consolidate-retire.md</fmw:used-in>
+  <fmw:source>docs/books/b06-data-platform/06-retain-consolidate-retire.md</fmw:source>
+  <fmw:source>docs/images/sql-server/diagrams/svg/book-02-ch04-retain-consolidate-retire.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="974" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Retain, Consolidate or Retire</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Three questions decide whether an instance enters the migration.</text>
+</g>
+<g id="does-any-current-workload-need-this-instance-or-its-databases" data-name="does-any-current-workload-need-this-instance-or-its-databases">
+<rect x="35" y="136" width="642" height="169" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="640" height="167.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="640" height="166" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="88" cy="217" r="30" fill="#5b6f8c"/>
+<text x="88" y="227.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="33.08" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35"><tspan x="144" y="210" font-weight="700" fill="#33475f">Does any current workload need this</tspan><tspan x="144" y="242.4" font-weight="700" fill="#33475f">instance or its databases?</tspan></text>
+</g>
+<g id="retire-860-128" data-name="retire-860-128">
+<rect x="859" y="130" width="642" height="181" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="860" y="129.5" width="640" height="179.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="860" y="128" width="640" height="178" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-archive-48-filled-1" data-fmw-icon="fluent/archive_48_filled.svg" data-fmw-icon-sha256="fc7bf5cb388bd6c247e787641ed08f9ac109e23b4023ac67b8e17b03b8dc6469" transform="translate(872.31 142.31) scale(2.07060)" fill="url(#ci-red)"><path d="M8 17.4q.48.1 1 .1h30q.52 0 1-.1v18.35C40 39.2 37.2 42 33.75 42h-19.5A6.25 6.25 0 0 1 8 35.75zM20.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5zM39 6a3 3 0 0 1 3 3v3.5a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/></g>
+<text x="982" y="202.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#b01616">Retire</text>
+<text x="982" y="237.94" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Instance and workload go. No login is migrated.</text>
+</g>
+<g id="can-it-stay-roughly-as-it-is" data-name="can-it-stay-roughly-as-it-is">
+<rect x="35" y="360" width="642" height="169" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="359.5" width="640" height="167.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="358" width="640" height="166" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="88" cy="441" r="30" fill="#5b6f8c"/>
+<text x="88" y="451.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="33.08" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="144" y="430" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Can it stay roughly as it is?</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53"><tspan x="144" y="466" font-weight="400" fill="#1f2a44">Supported or upgradeable to 2022 or later, and</tspan><tspan x="144" y="492.24" font-weight="400" fill="#1f2a44">dependencies don&#x27;t argue for merging</tspan></text>
+</g>
+<g id="retain-860-352" data-name="retain-860-352">
+<rect x="859" y="354" width="642" height="181" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="860" y="353.5" width="640" height="179.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="860" y="352" width="640" height="178" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(872.31 366.31) scale(2.07060)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="982" y="426.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#076540">Retain</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="982" y="461.94" font-weight="400" fill="#1f2a44">Migrated in place: the Chapters 07 and 08</tspan><tspan x="982" y="491.19" font-weight="400" fill="#1f2a44">audit, then Chapters 09 to 15.</tspan></text>
+</g>
+<g id="does-any-constraint-block-shared-hosting" data-name="does-any-constraint-block-shared-hosting">
+<rect x="35" y="584" width="642" height="169" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="583.5" width="640" height="167.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="582" width="640" height="166" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="88" cy="665" r="30" fill="#5b6f8c"/>
+<text x="88" y="675.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="33.08" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35"><tspan x="144" y="658" font-weight="700" fill="#33475f">Does any constraint block shared</tspan><tspan x="144" y="690.4" font-weight="700" fill="#33475f">hosting?</tspan></text>
+</g>
+<g id="dedicated-target-or-retain-860-576" data-name="dedicated-target-or-retain-860-576">
+<rect x="859" y="578" width="642" height="181" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="860" y="577.5" width="640" height="179.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="860" y="576" width="640" height="178" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(872.31 590.31) scale(2.07060)" fill="url(#ci-orange)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="982" y="650.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#a04a00">Dedicated target, or retain</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="982" y="685.94" font-weight="400" fill="#1f2a44">Collation conflicts, vendor version locks,</tspan><tspan x="982" y="715.19" font-weight="400" fill="#1f2a44">compliance isolation, indivisible dependencies.</tspan></text>
+</g>
+<g id="consolidate-into-a-shared-target-36-806" data-name="consolidate-into-a-shared-target-36-806">
+<rect x="35" y="808" width="1466" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="807.5" width="1464" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="806" width="1464" height="140" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(56 828) scale(1.75)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-blue)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-blue)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="158" y="880.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#0b3fb8">Consolidate into a shared target</text>
+<text x="158" y="916.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">The workload moves and the source is retired. Authentication is migrated once, on the target.</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M680 217L837.8 217" stroke="#c81e1e" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M835.0 203L856 217L835.0 231Z" fill="#c81e1e"/>
+<text x="768" y="199" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#b01616" text-anchor="middle">no</text>
+<path d="M356 302L356 337.1" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M343 334.5L356 354L369 334.5Z" fill="#5b6f8c"/>
+<rect x="369" y="314.54" width="56.1" height="33.35" rx="5" fill="#fff"/>
+<text x="378" y="338" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#33475f">yes</text>
+<path d="M680 441L837.8 441" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M835.0 427L856 441L835.0 455Z" fill="#0a7a4b"/>
+<text x="768" y="423" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#076540" text-anchor="middle">yes</text>
+<path d="M356 526L356 561.1" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M343 558.5L356 578L369 558.5Z" fill="#5b6f8c"/>
+<rect x="369" y="538.54" width="47.36" height="33.35" rx="5" fill="#fff"/>
+<text x="378" y="562" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#33475f">no</text>
+<path d="M680 665L837.8 665" stroke="#d96a10" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M835.0 651L856 665L835.0 679Z" fill="#d96a10"/>
+<text x="768" y="647" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#a04a00" text-anchor="middle">yes</text>
+<path d="M356 750L356 785.1" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M343 782.5L356 802L369 782.5Z" fill="#1158dc"/>
+<rect x="369" y="762.54" width="47.36" height="33.35" rx="5" fill="#fff"/>
+<text x="378" y="786" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#0b3fb8">no</text>
+</g>
+</svg>

@@ -26,7 +26,7 @@ The assessment now resolves to a decision. Every instance the inventory surfaced
 
 ## The three classifications
 
-![Retain, consolidate or retire: the classification that gates the authentication work.](../../images/sql-server/diagrams/svg/book-02-ch04-retain-consolidate-retire.svg){#fig-c06-retain-consolidate-retire fig-alt="Decision flow: if no current workload needs the instance, retire it; if it can stay roughly as it is, retain it; otherwise consolidate it into a shared target, or give it a dedicated target or retain it if a constraint blocks shared hosting."}
+![Retain, consolidate or retire: the classification that gates the authentication work.](../../images/diagrams/b06-data-platform/art/book-02-ch04-retain-consolidate-retire.png){#fig-c06-retain-consolidate-retire fig-alt="Decision flow: if no current workload needs the instance, retire it; if it can stay roughly as it is, retain it; otherwise consolidate it into a shared target, or give it a dedicated target or retain it if a constraint blocks shared hosting."}
 
 A **retain** instance survives the transformation roughly in place. It carries current, load-bearing workload; it's on a supported version or has a clear in-place upgrade path to SQL Server 2022 or later; and its dependencies don't argue for collapsing it into something larger. A retain instance goes straight into the authentication audit and Arc-eligibility classification of [Chapters 07–08](07-the-authentication-audit.md).
 
@@ -36,7 +36,7 @@ A **retire** instance doesn't survive at all, and neither does its workload. Zom
 
 ## Target-state options
 
-![Consolidation targets, and what each one means for authentication.](../../images/sql-server/diagrams/svg/book-02-ch04-target-state-options.svg){#fig-c06-target-state-options fig-alt="Three target-state options, SQL Server 2022 or 2025 on an Arc-enabled host, Azure SQL Managed Instance, and Azure SQL Database or elastic pools, compared for the authentication story."}
+![Consolidation targets, and what each one means for authentication.](../../images/diagrams/b06-data-platform/art/book-02-ch04-target-state-options.png){#fig-c06-target-state-options fig-alt="Three target-state options, SQL Server 2022 or 2025 on an Arc-enabled host, Azure SQL Managed Instance, and Azure SQL Database or elastic pools, compared for the authentication story."}
 
 A consolidation target is the platform that absorbs consolidated workloads, and the assessment chooses among a small set of options based on the workload profile and the program's boundary posture.
 

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="826" viewBox="0 0 1536 826" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Two separate Entra programs on one server</title>
+<desc id="figure-desc">Layer 1, the SQL Server engine accepting Entra tokens, can start now and doesn&#x27;t depend on Layer 2, administrators signing in to Windows with Entra ID, which is a separate program sequenced on its own.</desc>
+<metadata id="figure-record">
+  <fmw:id>b06-data-platform/book-03-ch02-engine-vs-os-sign-in</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b06-data-platform/08-reading-the-audit.md</fmw:used-in>
+  <fmw:source>docs/books/b06-data-platform/08-reading-the-audit.md</fmw:source>
+  <fmw:source>docs/images/sql-server/diagrams/svg/book-03-ch02-engine-vs-os-sign-in.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="826" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Two Separate Entra Programs on One Server</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Start the engine now. Don&#x27;t wait for the operating system.</text>
+</g>
+<g id="layer-1-the-sql-server-engine-accepts-entra-tokens-this-book" data-name="layer-1-the-sql-server-engine-accepts-entra-tokens-this-book">
+<rect x="30" y="130" width="1476" height="316" rx="13" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="54" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b3fb8">Layer 1: the SQL Server engine accepts Entra tokens (this book)</text>
+</g>
+<g id="needs-54-192" data-name="needs-54-192">
+<rect x="53" y="194" width="472" height="235" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="193.5" width="470" height="233.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="192" width="470" height="232" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(74 214) scale(1.54)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-slate)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="166" y="261.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">Needs</text>
+<circle cx="173.62" cy="289.15" r="3.83" fill="#5b6f8c"/>
+<text x="189.38" y="296.58" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">SQL Server 2022 or later</text>
+<circle cx="173.62" cy="324.7" r="3.83" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="189.38" y="332.13" font-weight="400" fill="#1f2a44">Arc agent and Azure</tspan><tspan x="189.38" y="360.93" font-weight="400" fill="#1f2a44">extension for SQL Server</tspan></text>
+</g>
+<g id="doesnt-need-550-192" data-name="doesnt-need-550-192">
+<rect x="549" y="194" width="452" height="235" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="550" y="193.5" width="450" height="233.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="550" y="192" width="450" height="232" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(563.22 207.22) scale(1.82410)" fill="url(#ci-slate)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="662" y="261.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">Doesn&#x27;t need</text>
+<circle cx="669.62" cy="289.15" r="3.83" fill="#5b6f8c"/>
+<text x="685.38" y="296.58" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Domain unjoin</text>
+<circle cx="669.62" cy="324.7" r="3.83" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="685.38" y="332.13" font-weight="400" fill="#1f2a44">A new Windows Server</tspan><tspan x="685.38" y="360.93" font-weight="400" fill="#1f2a44">version</tspan></text>
+</g>
+<g id="can-start-now-1026-192" data-name="can-start-now-1026-192">
+<rect x="1025" y="194" width="458" height="235" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1026" y="193.5" width="456" height="233.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1026" y="192" width="456" height="232" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(1038.67 206.67) scale(1.97200)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="1144" y="264.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#076540">Can start now</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="1144" y="300.08" font-weight="400" fill="#1f2a44">On a host that is still</tspan><tspan x="1144" y="329.98" font-weight="400" fill="#1f2a44">domain-joined</tspan></text>
+</g>
+<g id="layer-2-administrators-sign-in-to-windows-with-entra-id-a-separate-program" data-name="layer-2-administrators-sign-in-to-windows-with-entra-id-a-separate-program">
+<rect x="30" y="482" width="1476" height="316" rx="13" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="54" y="520" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#33475f">Layer 2: administrators sign in to Windows with Entra ID (a separate program)</text>
+</g>
+<g id="needs-54-544" data-name="needs-54-544">
+<rect x="53" y="546" width="472" height="235" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="545.5" width="470" height="233.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="544" width="470" height="232" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-list-2" data-fmw-original="fmw:color:list" transform="translate(74 566) scale(1.54)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-slate)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="166" y="613.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">Needs</text>
+<circle cx="173.62" cy="641.16" r="3.83" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="189.38" y="648.58" font-weight="400" fill="#1f2a44">Its own OS and join-state</tspan><tspan x="189.38" y="677.38" font-weight="400" fill="#1f2a44">prerequisites</tspan></text>
+<circle cx="173.62" cy="705.51" r="3.83" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="189.38" y="712.93" font-weight="400" fill="#1f2a44">Coordination with every team</tspan><tspan x="189.38" y="741.73" font-weight="400" fill="#1f2a44">on the host</tspan></text>
+</g>
+<g id="affects-550-544" data-name="affects-550-544">
+<rect x="549" y="546" width="452" height="235" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="550" y="545.5" width="450" height="233.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="550" y="544" width="450" height="232" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-people2-1" data-fmw-original="fmw:color:people2" transform="translate(570 566) scale(1.54)"><circle cx="35.5" cy="17" r="6" fill="#4c648c"/><path d="M25.5 38.8V36.37C25.5 28.59 30.3 26 35.5 26S45.5 28.59 45.5 36.37V38.8Q45.5 41 43.3 41H27.7Q25.5 41 25.5 38.8Z" fill="#4c648c"/><circle cx="18" cy="13.5" r="8.4" fill="url(#ci-slate)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M3.5 40.8V37.44C3.5 28.11 10.46 25 18 25S32.5 28.11 32.5 37.44V40.8Q32.5 43 30.3 43H5.7Q3.5 43 3.5 40.8Z" fill="url(#ci-slate)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="662" y="613.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">Affects</text>
+<circle cx="669.62" cy="641.16" r="3.83" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="685.38" y="648.58" font-weight="400" fill="#1f2a44">Group Policy, DNS,</tspan><tspan x="685.38" y="677.38" font-weight="400" fill="#1f2a44">certificate enrollment</tspan></text>
+</g>
+<g id="sequenced-separately-1026-544" data-name="sequenced-separately-1026-544">
+<rect x="1025" y="546" width="458" height="235" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1026" y="545.5" width="456" height="233.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1026" y="544" width="456" height="232" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(1038.67 558.67) scale(1.97200)" fill="url(#ci-orange)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="1144" y="616.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#a04a00">Sequenced separately</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="1144" y="652.08" font-weight="400" fill="#1f2a44">Never a prerequisite for</tspan><tspan x="1144" y="681.98" font-weight="400" fill="#1f2a44">Layer 1</tspan></text>
+</g>
+</svg>

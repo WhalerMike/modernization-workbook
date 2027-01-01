@@ -52,7 +52,7 @@ The dependency map is also the bridge to [Chapters 18–19](18-the-four-class-pa
 
 ## The combined picture
 
-![Utilization, version posture and dependencies, applied together, produce a defensible judgment per instance and per database.](../../images/sql-server/diagrams/svg/book-02-ch03-rationalization-lenses.svg){#fig-c05-rationalization-lenses fig-alt="Three rationalization lenses, utilization, version and end-of-life posture, and dependency mapping, combining into one judgment for each instance and database."}
+![Utilization, version posture and dependencies, applied together, produce a defensible judgment per instance and per database.](../../images/diagrams/b06-data-platform/art/book-02-ch03-rationalization-lenses.png){#fig-c05-rationalization-lenses fig-alt="Three rationalization lenses, utilization, version and end-of-life posture, and dependency mapping, combining into one judgment for each instance and database."}
 
 No single lens produces the rationalization decision. An instance that's lightly used but load-bearing for a quarterly process isn't a retirement candidate. An out-of-support instance with heavy utilization is an urgent consolidation target, not one to leave alone. A zombie database on an otherwise healthy instance is a local retirement that shrinks the migration surface without touching the host. Together, the three lenses produce a defensible judgment for each instance and each database, and that judgment is the input to the decision [Chapter 06](06-retain-consolidate-retire.md) records.
 

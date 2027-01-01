@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="874" viewBox="0 0 1536 874" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Three kinds of sprawl</title>
+<desc id="figure-desc">More instances than anyone thinks, databases nobody can account for, and dependencies across domains: together they mean the real migration scope is unknown until it is measured.</desc>
+<metadata id="figure-record">
+  <fmw:id>b06-data-platform/book-02-ch01-three-forms-of-sprawl</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b06-data-platform/03-the-shape-of-twenty-years.md</fmw:used-in>
+  <fmw:source>docs/books/b06-data-platform/03-the-shape-of-twenty-years.md</fmw:source>
+  <fmw:source>docs/images/sql-server/diagrams/svg/book-02-ch01-three-forms-of-sprawl.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient></defs>
+<rect id="background" width="1536" height="874" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Three Kinds of Sprawl</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">They overlap, and together they hide the real size of the migration.</text>
+</g>
+<g id="instance-sprawl" data-name="instance-sprawl">
+<rect x="35" y="136" width="472" height="493" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="470" height="491.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="470" height="490" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H496a10 10 0 0 1 10 10V200Z" fill="url(#hO)"/>
+<text x="271" y="176.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">Instance sprawl</text>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(209.47 208.47) scale(5.12720)" fill="url(#ci-orange)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="271" y="352" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#a04a00" text-anchor="middle">More instances than anyone thinks</text>
+<circle cx="63.5" cy="381.9" r="3.74" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="78.9" y="389.16" font-weight="400" fill="#1f2a44">Dev and test instances that became</tspan><tspan x="78.9" y="417.76" font-weight="400" fill="#1f2a44">production</tspan></text>
+<circle cx="63.5" cy="449.22" r="3.74" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="78.9" y="456.48" font-weight="400" fill="#1f2a44">Express instances installed silently by</tspan><tspan x="78.9" y="485.08" font-weight="400" fill="#1f2a44">applications</tspan></text>
+<circle cx="63.5" cy="516.54" r="3.74" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="78.9" y="523.8" font-weight="400" fill="#1f2a44">Versions from 2008 to 2022, several out</tspan><tspan x="78.9" y="552.4" font-weight="400" fill="#1f2a44">of support</tspan></text>
+<circle cx="63.5" cy="583.86" r="3.74" fill="#d96a10"/>
+<text x="78.9" y="591.12" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Mixed editions and licensing</text>
+</g>
+<g id="database-sprawl" data-name="database-sprawl">
+<rect x="532" y="136" width="472" height="493" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="533" y="135.5" width="470" height="491.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="533" y="134" width="470" height="490" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M533 200V144a10 10 0 0 1 10-10H993a10 10 0 0 1 10 10V200Z" fill="url(#hO)"/>
+<text x="768" y="176.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">Database sprawl</text>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(716 218) scale(2.17)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-orange)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-orange)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="768" y="352" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#a04a00" text-anchor="middle">Databases nobody can account for</text>
+<circle cx="560.5" cy="381.9" r="3.74" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="575.9" y="389.16" font-weight="400" fill="#1f2a44">Orphaned: the owning application is</tspan><tspan x="575.9" y="417.76" font-weight="400" fill="#1f2a44">gone</tspan></text>
+<circle cx="560.5" cy="449.22" r="3.74" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="575.9" y="456.48" font-weight="400" fill="#1f2a44">Zombie: no connections in 400 or more</tspan><tspan x="575.9" y="485.08" font-weight="400" fill="#1f2a44">days</tspan></text>
+<circle cx="560.5" cy="516.54" r="3.74" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="575.9" y="523.8" font-weight="400" fill="#1f2a44">Near-duplicates left behind by old</tspan><tspan x="575.9" y="552.4" font-weight="400" fill="#1f2a44">migrations</tspan></text>
+<circle cx="560.5" cy="583.86" r="3.74" fill="#d96a10"/>
+<text x="575.9" y="591.12" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Each may still hold valid SQL logins</text>
+</g>
+<g id="forest-entanglement" data-name="forest-entanglement">
+<rect x="1029" y="136" width="472" height="493" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1030" y="135.5" width="470" height="491.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1030" y="134" width="470" height="490" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M1030 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hO)"/>
+<text x="1265" y="176.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">Forest entanglement</text>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="1252.85" cy="316.25" rx="38.44" ry="2.97" fill="#0b1a33" opacity=".16"/>
+<path d="M1217.16 222.37L1248.73 215.47V317.84L1217.16 309.88Z" fill="url(#tw-side)"/><path d="M1217.16 222.37L1247.36 211.76L1285.8 215.47V217.33H1248.73Z" fill="#5a667a"/>
+<path d="M1248.73 215.47H1285.8V314.66L1248.73 317.84Z" fill="url(#tw-front)"/><path d="M1248.73 215.47V317.84" stroke="#7b889d" stroke-width="0.82"/>
+<rect x="1252.44" y="222.37" width="29.65" height="7.21" rx="0.55" fill="#0a0e15" stroke="#3d4859" stroke-width="0.34"/>
+<rect x="1253.63" y="227.67" width="27.28" height="1.17" rx="0.42" fill="url(#tw-led)"/>
+<rect x="1252.44" y="231.07" width="29.65" height="7.21" rx="0.55" fill="#0a0e15" stroke="#3d4859" stroke-width="0.34"/>
+<rect x="1253.63" y="236.37" width="27.28" height="1.17" rx="0.42" fill="url(#tw-led)"/>
+<rect x="1252.44" y="239.77" width="29.65" height="7.21" rx="0.55" fill="#0a0e15" stroke="#3d4859" stroke-width="0.34"/>
+<rect x="1253.63" y="245.07" width="27.28" height="1.17" rx="0.42" fill="url(#tw-led)"/>
+<rect x="1252.44" y="248.46" width="29.65" height="7.21" rx="0.55" fill="#0a0e15" stroke="#3d4859" stroke-width="0.34"/>
+<rect x="1253.63" y="253.77" width="27.28" height="1.17" rx="0.42" fill="url(#tw-led)"/>
+<rect x="1252.44" y="257.16" width="29.65" height="7.21" rx="0.55" fill="#0a0e15" stroke="#3d4859" stroke-width="0.34"/>
+<rect x="1253.63" y="262.47" width="27.28" height="1.17" rx="0.42" fill="url(#tw-led)"/>
+<rect x="1252.44" y="267.98" width="29.65" height="35.01" rx="0.55" fill="#0a0e15" stroke="#323c4b" stroke-width="0.34"/>
+<rect x="1253.92" y="269.89" width="26.69" height="0.95" rx="0.21" fill="#2b3442"/>
+<rect x="1253.92" y="272.81" width="26.69" height="0.95" rx="0.21" fill="#2b3442"/>
+<rect x="1253.92" y="275.73" width="26.69" height="0.95" rx="0.21" fill="#2b3442"/>
+<rect x="1253.92" y="278.64" width="26.69" height="0.95" rx="0.21" fill="#2b3442"/>
+<rect x="1253.92" y="281.56" width="26.69" height="0.95" rx="0.21" fill="#2b3442"/>
+<rect x="1253.92" y="284.48" width="26.69" height="0.95" rx="0.21" fill="#2b3442"/>
+<rect x="1253.92" y="287.4" width="26.69" height="0.95" rx="0.21" fill="#2b3442"/>
+<rect x="1253.92" y="290.31" width="26.69" height="0.95" rx="0.21" fill="#2b3442"/>
+<rect x="1253.92" y="293.23" width="26.69" height="0.95" rx="0.21" fill="#2b3442"/>
+<rect x="1253.92" y="296.15" width="26.69" height="0.95" rx="0.21" fill="#2b3442"/>
+<rect x="1253.92" y="299.06" width="26.69" height="0.95" rx="0.21" fill="#2b3442"/>
+<circle cx="1267.27" cy="309.35" r="1.78" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.76"/></g>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(1248.36 253.36) scale(1.56)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="1265" y="352" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#a04a00" text-anchor="middle">Dependencies across domains</text>
+<circle cx="1057.5" cy="381.9" r="3.74" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="1072.9" y="389.16" font-weight="400" fill="#1f2a44">Logins that resolve to principals in</tspan><tspan x="1072.9" y="417.76" font-weight="400" fill="#1f2a44">other domains</tspan></text>
+<circle cx="1057.5" cy="449.22" r="3.74" fill="#d96a10"/>
+<text x="1072.9" y="456.48" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Linked servers that cross trusts</text>
+<circle cx="1057.5" cy="487.94" r="3.74" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="1072.9" y="495.2" font-weight="400" fill="#1f2a44">Service accounts drawn from several</tspan><tspan x="1072.9" y="523.8" font-weight="400" fill="#1f2a44">domains</tspan></text>
+<circle cx="1057.5" cy="555.26" r="3.74" fill="#d96a10"/>
+<text x="1072.9" y="562.52" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">SPNs in domains being collapsed</text>
+</g>
+<g id="the-real-migration-scope-is-unknown-until-its-measured-36-684" data-name="the-real-migration-scope-is-unknown-until-its-measured-36-684">
+<rect x="35" y="686" width="1466" height="165" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="685.5" width="1464" height="163.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="684" width="1464" height="162" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(48.31 698.31) scale(2.07060)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="158" y="758.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#b01616">The real migration scope is unknown until it&#x27;s measured</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="158" y="793.58" font-weight="400" fill="#1f2a44">Example: a team that believes it runs 40 instances finds 110 in a discovery sweep. Its plan is wrong by nearly a factor of three,</tspan><tspan x="158" y="822.83" font-weight="400" fill="#1f2a44">and part of what it found should be retired, not migrated.</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M271 628L271 663.1" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M258 660.5L271 680L284 660.5Z" fill="#c81e1e"/>
+<path d="M768 628L768 663.1" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M755 660.5L768 680L781 660.5Z" fill="#c81e1e"/>
+<path d="M1265 628L1265 663.1" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1252 660.5L1265 680L1278 660.5Z" fill="#c81e1e"/>
+</g>
+</svg>

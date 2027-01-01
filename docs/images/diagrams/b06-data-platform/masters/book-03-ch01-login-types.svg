@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="880" viewBox="0 0 1536 880" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">What happens to each type of login</title>
+<desc id="figure-desc">Table of sys.server_principals types: U Windows user, G Windows group, S SQL login, C certificate-mapped, K asymmetric-key-mapped, E Entra user or application, X Entra group, with the migration outcome for each.</desc>
+<metadata id="figure-record">
+  <fmw:id>b06-data-platform/book-03-ch01-login-types</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b06-data-platform/07-the-authentication-audit.md</fmw:used-in>
+  <fmw:source>docs/books/b06-data-platform/07-the-authentication-audit.md</fmw:source>
+  <fmw:source>docs/images/sql-server/diagrams/svg/book-03-ch01-login-types.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f3f8c"/><stop offset="1" stop-color="#082a63"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient></defs>
+<rect id="background" width="1536" height="880" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">What Happens to Each Type of Login</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The type column comes from sys.server_principals.</text>
+</g>
+<g id="table" data-name="table">
+<path d="M36 190V142a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V190Z" fill="url(#hN)"/>
+<text x="120" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff">Type</text>
+<text x="286" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff">What it is</text>
+<text x="686" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff">Authenticates against</text>
+<text x="1096" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff">What to do</text>
+</g>
+<g id="u" data-name="u">
+<rect x="36" y="190" width="1464" height="92" rx="0" fill="#fff"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(54 212) scale(1)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-blue)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-blue)"/></g>
+<text x="120" y="244.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#0b2a5b">U</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="286" y="229.77" font-weight="500" fill="#1f2a44">Windows login for an AD user</tspan><tspan x="286" y="257.72" font-weight="500" fill="#1f2a44">(DOMAIN\user)</tspan></text>
+<text x="686" y="243.74" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Active Directory (Kerberos or NTLM)</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="1096" y="229.77" font-weight="400" fill="#1f2a44">Migrate to an Entra user login (E), then</tspan><tspan x="1096" y="257.72" font-weight="400" fill="#1f2a44">disable and drop</tspan></text>
+<g id="connector-1">
+<path d="M36 282L1500 282" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="g" data-name="g">
+<rect x="36" y="282" width="1464" height="82" rx="0" fill="#f6f9fe"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(54 299) scale(1)"><circle cx="10.5" cy="16" r="5.6" fill="#2c86f5"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#2c86f5"/><circle cx="37.5" cy="16" r="5.6" fill="#4a14c6"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4a14c6"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="120" y="331.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#0b2a5b">G</text>
+<text x="286" y="330.74" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="500" fill="#1f2a44">Windows login for an AD group</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="686" y="316.76" font-weight="400" fill="#1f2a44">Active Directory group SIDs in the</tspan><tspan x="686" y="344.71" font-weight="400" fill="#1f2a44">ticket</tspan></text>
+<text x="1096" y="330.74" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Migrate to an Entra group login (X)</text>
+<g id="connector-2">
+<path d="M36 364L1500 364" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="s" data-name="s">
+<rect x="36" y="364" width="1464" height="122" rx="0" fill="#fff"/>
+<g id="icon-fluent-lock-open-48-filled-1" data-fmw-icon="fluent/lock_open_48_filled.svg" data-fmw-icon-sha256="b95bb54234c7f7a49e1a06ee425e46ab01a011fa8980471c2fedcb6169fbbddb" transform="translate(49.60 396.60) scale(1.18320)" fill="url(#ci-blue)"><path d="M37 4a9 9 0 0 1 9 9v1.75a1.25 1.25 0 1 1-2.5 0V13a6.5 6.5 0 1 0-13 0v5h2.25C36.2 18 39 20.8 39 24.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5C9 20.8 11.8 18 15.25 18H28v-5a9 9 0 0 1 9-9M24 28.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
+<text x="120" y="433.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#0b2a5b">S</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="286" y="418.76" font-weight="500" fill="#1f2a44">SQL login, password stored in</tspan><tspan x="286" y="446.71" font-weight="500" fill="#1f2a44">master (includes sa)</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="686" y="418.76" font-weight="400" fill="#1f2a44">The instance itself: invisible to Entra</tspan><tspan x="686" y="446.71" font-weight="400" fill="#1f2a44">ID</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="1096" y="404.79" font-weight="400" fill="#1f2a44">Critical finding: migrate to a service</tspan><tspan x="1096" y="432.74" font-weight="400" fill="#1f2a44">principal or managed identity, or</tspan><tspan x="1096" y="460.69" font-weight="400" fill="#1f2a44">except; disable and rename sa</tspan></text>
+<g id="connector-3">
+<path d="M36 486L1500 486" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="c" data-name="c">
+<rect x="36" y="486" width="1464" height="92" rx="0" fill="#f6f9fe"/>
+<g id="icon-ribbon-1" data-fmw-original="fmw:color:ribbon" transform="translate(54 508) scale(1)"><path d="M14 25L9 45L17.5 41L24 46L30.5 41L39 45L34 25Z" fill="#0d55d8"/><circle cx="24" cy="17.5" r="15" fill="url(#ci-blue)"/><path d="M24 8.5L26.8 14.2L33 15.1L28.5 19.5L29.6 25.7L24 22.8L18.4 25.7L19.5 19.5L15 15.1L21.2 14.2Z" fill="#fff"/></g>
+<text x="120" y="540.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#0b2a5b">C</text>
+<text x="286" y="539.74" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="500" fill="#1f2a44">Login mapped to a certificate</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="686" y="525.76" font-weight="400" fill="#1f2a44">Can&#x27;t connect; used for code signing</tspan><tspan x="686" y="553.72" font-weight="400" fill="#1f2a44">and endpoints</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="1096" y="525.76" font-weight="400" fill="#1f2a44">Inventory with the issuing CA (Chapter</tspan><tspan x="1096" y="553.72" font-weight="400" fill="#1f2a44">22)</tspan></text>
+<g id="connector-4">
+<path d="M36 578L1500 578" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="k" data-name="k">
+<rect x="36" y="578" width="1464" height="82" rx="0" fill="#fff"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(49.60 590.60) scale(1.77480)" fill="url(#ci-blue)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="120" y="627.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#0b2a5b">K</text>
+<text x="286" y="626.74" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="500" fill="#1f2a44">Login mapped to an asymmetric key</text>
+<text x="686" y="626.74" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Can&#x27;t connect; used for code signing</text>
+<text x="1096" y="626.74" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Inventory; usually internal signing</text>
+<g id="connector-5">
+<path d="M36 660L1500 660" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="e" data-name="e">
+<rect x="36" y="660" width="1464" height="92" rx="0" fill="#f6f9fe"/>
+<g id="icon-entra-id-1" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(54 682) scale(2.66667)">
+<path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
+  <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
+  <polygon points="4.636 10.199 4.688 10.231 9 12.927 9.001 12.927 9.001 12.927 9.001 5.276 9 5.275 4.636 10.199" fill="#cbf8ff"/>
+  <path d="m17.324,12.078c.751-.469.902-1.457.323-2.111l-4.921-5.551c-.397-.185-.842-.291-1.313-.291-.925,0-1.752.399-2.302,1.026l-.109.123h0s4.364,4.924,4.364,4.924h0s0,0,0,0l-4.365,2.728v4.073c.287,0,.573-.078.823-.234l7.5-4.688Z" fill="#074793"/>
+  <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
+  <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
+</g>
+<text x="120" y="714.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#0b2a5b">E</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="286" y="699.76" font-weight="500" fill="#1f2a44">Entra user or application (FROM</tspan><tspan x="286" y="727.72" font-weight="500" fill="#1f2a44">EXTERNAL PROVIDER)</tspan></text>
+<text x="686" y="713.74" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Microsoft Entra access token</text>
+<text x="1096" y="713.74" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Target state</text>
+<g id="connector-6">
+<path d="M36 752L1500 752" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="x" data-name="x">
+<rect x="36" y="752" width="1464" height="92" rx="0" fill="#fff"/>
+<g id="icon-entra-id-2" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(54 774) scale(2.66667)">
+<path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
+  <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
+  <polygon points="4.636 10.199 4.688 10.231 9 12.927 9.001 12.927 9.001 12.927 9.001 5.276 9 5.275 4.636 10.199" fill="#cbf8ff"/>
+  <path d="m17.324,12.078c.751-.469.902-1.457.323-2.111l-4.921-5.551c-.397-.185-.842-.291-1.313-.291-.925,0-1.752.399-2.302,1.026l-.109.123h0s4.364,4.924,4.364,4.924h0s0,0,0,0l-4.365,2.728v4.073c.287,0,.573-.078.823-.234l7.5-4.688Z" fill="#074793"/>
+  <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
+  <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
+</g>
+<text x="120" y="806.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#0b2a5b">X</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="286" y="791.76" font-weight="500" fill="#1f2a44">Entra group (FROM EXTERNAL</tspan><tspan x="286" y="819.72" font-weight="500" fill="#1f2a44">PROVIDER)</tspan></text>
+<text x="686" y="805.74" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Group membership from Entra ID</text>
+<text x="1096" y="805.74" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Target state</text>
+<g id="connector-7">
+<path d="M36 844L1500 844" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="grid" data-name="grid">
+<g id="connector-8">
+<path d="M266 190L266 844" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-9">
+<path d="M666 190L666 844" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-10">
+<path d="M1076 190L1076 844" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<rect x="36" y="132" width="1464" height="712" rx="10" fill="none" stroke="#8fb2e6" stroke-width="1.8"/>
+</g>
+</svg>
