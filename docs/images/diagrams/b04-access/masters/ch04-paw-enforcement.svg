@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="724" viewBox="0 0 1536 724" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">The role works only from the right device</title>
+<desc id="figure-desc">An administrator on a privileged access workstation passes three checks and gets access: CA004 requires a compliant device, PIM activation requires a compliant device again, and CA025 blocks the admin portals and Azure management from any device not labeled as a PAW. A device that is not a PAW is blocked by CA025 even if it is compliant.</desc>
+<metadata id="figure-record">
+  <fmw:id>b04-access/ch04-paw-enforcement</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b04-access/04-privileged-roles-and-tiers.md</fmw:used-in>
+  <fmw:source>docs/books/b04-access/04-privileged-roles-and-tiers.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="724" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">The Role Works Only From the Right Device</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Three checks, and no single one is enough.</text>
+</g>
+<g id="administrator-on-a-paw-36-150" data-name="administrator-on-a-paw-36-150">
+<rect x="35" y="152" width="422" height="183" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="151.5" width="420" height="181.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="150" width="420" height="180" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(56 172) scale(1.75)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-green)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#08734b"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35"><tspan x="158" y="207.79" font-weight="700" fill="#076540">Administrator on a</tspan><tspan x="158" y="239.65" font-weight="700" fill="#076540">PAW</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="158" y="275.15" font-weight="400" fill="#1f2a44">Compliant, and labeled as</tspan><tspan x="158" y="304.4" font-weight="400" fill="#1f2a44">a PAW</tspan></text>
+</g>
+<g id="not-a-paw-36-480" data-name="not-a-paw-36-480">
+<rect x="35" y="482" width="422" height="183" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="481.5" width="420" height="181.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="480" width="420" height="180" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-laptop-2" data-fmw-original="fmw:color:laptop" transform="translate(56 502) scale(1.75)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-red)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#b01616"/></g>
+<text x="158" y="553.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Not a PAW</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="158" y="589.22" font-weight="400" fill="#1f2a44">Blocked even if the device</tspan><tspan x="158" y="618.47" font-weight="400" fill="#1f2a44">is compliant</tspan></text>
+</g>
+<g id="compliant-device-600-134" data-name="compliant-device-600-134">
+<rect x="599" y="136" width="502" height="177" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="600" y="135.5" width="500" height="175.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="600" y="134" width="500" height="174" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(620 156) scale(1.58)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-blue)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="714" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">CA004</text>
+<text x="714" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Compliant device</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="714" y="232.5" font-weight="400" fill="#1f2a44">Required for the administrator</tspan><tspan x="714" y="260.45" font-weight="400" fill="#1f2a44">persona</tspan></text>
+</g>
+<g id="compliant-device-again-600-328" data-name="compliant-device-again-600-328">
+<rect x="599" y="330" width="502" height="177" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="600" y="329.5" width="500" height="175.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="600" y="328" width="500" height="174" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-privileged-identity-management-1" data-icon-id="microsoft:azure:pim" data-icon-sha256="dc24256babf9e22aaa67c539e71fb88c0bc67d075826455ed191446c7a924f2c" transform="translate(620 350) scale(4.22222)">
+<defs><linearGradient id="icon-privileged-identity-management-1-uuid-a95f546c-1bab-45e3-a992-32e1ccdf3207" x1="-85" y1="777.516" x2="-85" y2="795.516" gradientTransform="translate(94 795.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#773adc" /><stop offset=".82" stop-color="#a67af4" /></linearGradient><linearGradient id="icon-privileged-identity-management-1-uuid-d4ff18b4-5d19-4aff-aed3-936108a6fc93" x1="7.996" y1="779.969" x2="12.911" y2="785.714" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#225086" /><stop offset="1" stop-color="#0055c5" /></linearGradient><linearGradient id="icon-privileged-identity-management-1-uuid-fd3c4ed0-a5ff-43c4-b07e-a43aa771cccb" x1="9" y1="777.497" x2="9" y2="792.036" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#44dbf9" /><stop offset="1" stop-color="#cbf8ff" /></linearGradient><linearGradient id="icon-privileged-identity-management-1-uuid-1b86b618-fe52-4a1e-ba50-a1aad60142c3" x1="6.97" y1="779.196" x2="6.97" y2="791.703" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6df" /><stop offset="1" stop-color="#0294e4" /></linearGradient><linearGradient id="icon-privileged-identity-management-1-uuid-b51ef80d-2cfc-478a-a38f-46c743bfb91d" x1="12.463" y1="776.546" x2="12.463" y2="788.909" gradientTransform="translate(0 791.516) scale(1 -1)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#041642" /><stop offset="1" stop-color="#041642" stop-opacity=".25" /></linearGradient></defs><circle cx="9" cy="9" r="9" fill="url(#icon-privileged-identity-management-1-uuid-a95f546c-1bab-45e3-a992-32e1ccdf3207)" stroke-width="0" /><g><path d="m15.655,9.667l-5.773-6.512c-.461-.52-1.304-.52-1.766,0l-5.773,6.512c-.446.503-.329,1.263.249,1.625l5.773,3.609c.385.241.884.241,1.269,0l5.773-3.609c.578-.361.694-1.122.249-1.625h0Z" fill="url(#icon-privileged-identity-management-1-uuid-d4ff18b4-5d19-4aff-aed3-936108a6fc93)" stroke-width="0" /><polygon points="5.64 9.845 5.68 9.87 9 11.945 9 11.945 12.359 9.845 12.36 9.845 12.359 9.845 9 6.055 5.64 9.845" fill="url(#icon-privileged-identity-management-1-uuid-fd3c4ed0-a5ff-43c4-b07e-a43aa771cccb)" stroke-width="0" /><g><path d="m9.883,3.154c-.461-.52-1.304-.52-1.766,0l-5.773,6.512c-.446.503-.329,1.263.249,1.625,0,0,2.137,1.336,2.406,1.504.299.186.795.393,1.32.393.478,0,.921-.139,1.29-.375,0,0,0,0,.002,0l1.389-.868-3.359-2.1,3.444-3.885c.423-.483,1.06-.79,1.772-.79.363,0,.706.082,1.012.225l-1.985-2.239v-.002Z" fill="url(#icon-privileged-identity-management-1-uuid-1b86b618-fe52-4a1e-ba50-a1aad60142c3)" stroke-width="0" /><path d="m9,15.081c.221,0,.442-.06.634-.18l5.773-3.609c.578-.361.694-1.122.249-1.625l-5.773-6.512c-.231-.26-.557-.39-.883-.39v12.317Z" fill="url(#icon-privileged-identity-management-1-uuid-b51ef80d-2cfc-478a-a38f-46c743bfb91d)" fill-opacity=".5" isolation="isolate" opacity=".5" stroke-width="0" /></g></g>
+</g>
+<text x="714" y="362" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">PIM activation</text>
+<text x="714" y="392" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Compliant device again</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="714" y="426.5" font-weight="400" fill="#1f2a44">So the role is not activated off a</tspan><tspan x="714" y="454.45" font-weight="400" fill="#1f2a44">managed device</tspan></text>
+</g>
+<g id="paw-label-600-522" data-name="paw-label-600-522">
+<rect x="599" y="524" width="502" height="177" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="600" y="523.5" width="500" height="175.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="600" y="522" width="500" height="174" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(613.04 537.04) scale(1.87340)" fill="url(#ci-blue)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="714" y="556" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">CA025</text>
+<text x="714" y="586" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">PAW label</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="714" y="620.5" font-weight="400" fill="#1f2a44">Blocks the admin portals and Azure</tspan><tspan x="714" y="648.45" font-weight="400" fill="#1f2a44">management from any other device</tspan></text>
+</g>
+<g id="access-1240-150" data-name="access-1240-150">
+<rect x="1239" y="152" width="262" height="183" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1240" y="151.5" width="260" height="181.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1240" y="150" width="260" height="180" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(1252.31 164.31) scale(2.07060)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="1362" y="223.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">Access</text>
+</g>
+<g id="blocked-1240-480" data-name="blocked-1240-480">
+<rect x="1239" y="482" width="262" height="183" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1240" y="481.5" width="260" height="181.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1240" y="480" width="260" height="180" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-shield-error-48-filled-1" data-fmw-icon="fluent/shield_error_48_filled.svg" data-fmw-icon-sha256="972d3ccb2ced99ed91f0c270497ded9a63b122ddbcb94b1fd5d6439242951a67" transform="translate(1252.31 494.31) scale(2.07060)" fill="url(#ci-red)"><path d="M23.35 4.18c.4-.25.9-.24 1.3 0C33.4 9.53 40.82 10.5 40.9 10.5c.63.08 1.1.61 1.1 1.24V24c0 6.03-3.08 11.4-8.9 15.54a33 33 0 0 1-8.74 4.41q-.18.05-.36.05a2 2 0 0 1-.36-.05 33 33 0 0 1-8.74-4.42C9.08 35.4 6 30.03 6 24V11.74c0-.63.47-1.16 1.1-1.24.09 0 7.5-.97 16.25-6.32M24 31.25a1.75 1.75 0 1 0 0 3.5 1.75 1.75 0 0 0 0-3.5M24 13c-.69 0-1.25.56-1.25 1.25v12.5a1.25 1.25 0 0 0 2.5 0v-12.5c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="1362" y="553.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Blocked</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M460 240L576.5 240" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M573.5 225L596 240L573.5 255Z" fill="#0a7a4b"/>
+<path d="M1104 240L1216.5 240" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1213.5 225L1236 240L1213.5 255Z" fill="#0a7a4b"/>
+<path d="M460 570L576.5 570" stroke="#c81e1e" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M573.5 555L596 570L573.5 585Z" fill="#c81e1e"/>
+<path d="M1104 570L1216.5 570" stroke="#c81e1e" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1213.5 555L1236 570L1213.5 585Z" fill="#c81e1e"/>
+</g>
+</svg>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="678" viewBox="0 0 1536 678" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">A move is not an extra grant</title>
+<desc id="figure-desc">When a person changes department, three things happen: the old department package is removed, with a 15-day handover by default and none for R1 or privileged access; the new department package is requested through its own policy; and everything else they still hold outside packages goes to a review.</desc>
+<metadata id="figure-record">
+  <fmw:id>b04-access/ch09-mover</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b04-access/09-access-governance.md</fmw:used-in>
+  <fmw:source>docs/books/b04-access/09-access-governance.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="678" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">A Move Is Not an Extra Grant</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Old access goes, new access comes, and leftovers get a review.</text>
+</g>
+<g id="person-changes-department-36-300" data-name="person-changes-department-36-300">
+<rect x="35" y="302" width="302" height="203" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="301.5" width="300" height="201.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="300" width="300" height="200" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(56 322) scale(1.75)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-slate)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-slate)"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="158" y="343.5" font-weight="700" fill="#33475f">Person</tspan><tspan x="158" y="373" font-weight="700" fill="#33475f">changes</tspan><tspan x="158" y="402.5" font-weight="700" fill="#33475f">department</tspan></text>
+</g>
+<g id="old-department-package-560-134" data-name="old-department-package-560-134">
+<rect x="559" y="136" width="942" height="159" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="560" y="135.5" width="940" height="157.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="560" y="134" width="940" height="156" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-archive-48-filled-1" data-fmw-icon="fluent/archive_48_filled.svg" data-fmw-icon-sha256="fc7bf5cb388bd6c247e787641ed08f9ac109e23b4023ac67b8e17b03b8dc6469" transform="translate(572.31 148.31) scale(2.07060)" fill="url(#ci-red)"><path d="M8 17.4q.48.1 1 .1h30q.52 0 1-.1v18.35C40 39.2 37.2 42 33.75 42h-19.5A6.25 6.25 0 0 1 8 35.75zM20.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5zM39 6a3 3 0 0 1 3 3v3.5a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/></g>
+<text x="682" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">Remove</text>
+<text x="682" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#b01616">Old department package</text>
+<text x="682" y="234.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">15-day handover by default; none for R1 or privileged access</text>
+</g>
+<g id="new-department-package-560-312" data-name="new-department-package-560-312">
+<rect x="559" y="314" width="942" height="159" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="560" y="313.5" width="940" height="157.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="560" y="312" width="940" height="156" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-person-add-48-filled-1" data-fmw-icon="fluent/person_add_48_filled.svg" data-fmw-icon-sha256="2427998c857fa7c390fc29ee550139b84f4eee5772ff5842e1683558a5c36909" transform="translate(572.31 326.31) scale(2.07060)" fill="url(#ci-green)"><path d="M22 4a10 10 0 1 0 0 20 10 10 0 0 0 0-20M10.25 28A4.25 4.25 0 0 0 6 32.25V33c0 3.76 1.94 6.57 4.92 8.38C13.85 43.16 17.79 44 22 44q1.76 0 3.43-.2A12.95 12.95 0 0 1 24.04 28zM46 35a11 11 0 1 1-22 0 11 11 0 0 1 22 0m-10-7a1 1 0 1 0-2 0v6h-6a1 1 0 1 0 0 2h6v6a1 1 0 1 0 2 0v-6h6a1 1 0 1 0 0-2h-6z"/></g>
+<text x="682" y="346" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Request</text>
+<text x="682" y="376" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#076540">New department package</text>
+<text x="682" y="412.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Through its own policy</text>
+</g>
+<g id="everything-else-they-still-hold-560-490" data-name="everything-else-they-still-hold-560-490">
+<rect x="559" y="492" width="942" height="159" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="560" y="491.5" width="940" height="157.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="560" y="490" width="940" height="156" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(580 512) scale(1.75)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-purple)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="682" y="524" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Review</text>
+<text x="682" y="554" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#5a1fcf">Everything else they still hold</text>
+<text x="682" y="590.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Access outside packages goes to a review</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M340 400H470M470 212V568" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M470 212L539.1 212" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M536.5 199L556 212L536.5 225Z" fill="#c81e1e"/>
+<path d="M470 390L539.1 390" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M536.5 377L556 390L536.5 403Z" fill="#0a7a4b"/>
+<path d="M470 568L539.1 568" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M536.5 555L556 568L536.5 581Z" fill="#6a35e0"/>
+</g>
+</svg>
