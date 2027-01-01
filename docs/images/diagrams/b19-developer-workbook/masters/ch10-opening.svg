@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Deploying to Test and Production: Everything from Chapters 01 to 09, in one careful plan. Part 1, Get ready: One file of settings. One for test, one for real; No passwords in it. Part 2, Test for real: In a test tenant. Check before you start; Do each step; Practice going back. Part 3, Go, or no go? Look at the proof. Every test passed; Someone says yes. Part 4, Then production: The same steps. A little at a time; Save the proof. What can go wrong: You use the wrong file (Separate tenants, and a check); A rule matches the wrong people (Start with it paused); You delete the old policy too soon (Turn it off. Do not delete it.). Nobody has run this on a live tenant yet. The scripts are tested, but only with made-up data.</desc>
 <metadata id="figure-record">
   <fmw:id>b19-developer-workbook/ch10-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b19-developer-workbook/10-deploying-to-test-and-production.md</fmw:used-in>

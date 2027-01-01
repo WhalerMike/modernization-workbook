@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Moving Group Policy as Code: Turn old Group Policy settings into Intune settings, one at a time. Part 1, Read the old: What do we have?. Intune studies your policies; One line for each setting. Part 2, Decide: For each one. Move it; Drop it; Write down who chose. Part 3, Write the new: In Git. One file for each policy; Someone reviews it. Part 4, Make it: Only what is missing. Compare with the tenant; Add the new ones. What can go wrong: Two policies, one setting (They fight); You move everything (Old junk comes, too); Someone edits it by hand (Git and Intune disagree). Do not copy the old rules. Choose the ones you still need.</desc>
 <metadata id="figure-record">
   <fmw:id>b19-developer-workbook/ch06-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b19-developer-workbook/06-group-policy-as-code.md</fmw:used-in>

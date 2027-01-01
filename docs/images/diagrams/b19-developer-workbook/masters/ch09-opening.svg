@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Drift Pipelines and Evidence to the ISSO: Let a robot look every day, and give the security officer proof. Part 1, Look: On a schedule. It runs by itself; No saved password. Part 2, Compare: With last time. What is new?; What is fixed?; What could I not see? Part 3, Tell someone: Open and close tickets. One ticket for each finding; No names in it. Part 4, Save the proof: If it changes, it shows. A package for the ISSO; Each one tied to the last. What can go wrong: It could not look, so it says &quot;fixed&quot;; It compares two different tenants; A password in the pipeline. If you did not look, you do not know. That is not the same as fixed.</desc>
 <metadata id="figure-record">
   <fmw:id>b19-developer-workbook/ch09-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b19-developer-workbook/09-drift-pipelines-and-evidence.md</fmw:used-in>

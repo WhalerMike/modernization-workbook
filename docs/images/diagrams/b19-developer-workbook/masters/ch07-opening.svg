@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Machine Configuration Packages: Pack a server setting in a box, seal it, and let Azure check every server. Part 1, Write it: What should be true?. A setting, as code (DSC); Turn it into a file (MOF). Part 2, Pack it: Then seal it. Put it in a package; Test it; Sign it. Part 3, Make a policy: Who gets it?. Only servers we own; Count the Arc servers, too (They are left out by default). Part 4, Watch: Azure checks each one. It matches; Or it gets fixed. What can go wrong: Two tools, one setting (They flip it back and forth); A password in the package (Everyone can read it); It is not the one we checked (Do not build it again). Ship the box you tested. Not a new one that looks like it.</desc>
 <metadata id="figure-record">
   <fmw:id>b19-developer-workbook/ch07-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b19-developer-workbook/07-machine-configuration-packages.md</fmw:used-in>

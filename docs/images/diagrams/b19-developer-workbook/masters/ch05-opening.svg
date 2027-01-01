@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Lifecycle Workflows Custom Extensions: Someone leaves. Entra calls your code. Your code must call back. Part 1, Entra calls: A task in a workflow. Here is who left; I will wait for you. Part 2, Your code checks: Then works. Is it really Entra?; Did I do this already?; Do the job. Part 3, It calls back: Every time. It worked; Or it did not; Entra writes it down. What can go wrong: It never calls back (The workflow just waits); It says &quot;done,&quot; and it is not (The old key still works); It runs twice (Use a number to stop that); It tries too long (The wait is over). A failure you hear about can be fixed. Always call back, even with bad news.</desc>
 <metadata id="figure-record">
   <fmw:id>b19-developer-workbook/ch05-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b19-developer-workbook/05-lifecycle-workflows-custom-extensions.md</fmw:used-in>

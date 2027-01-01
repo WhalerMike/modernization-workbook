@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Writing a Validation Kit Check: Build one small test that looks, and never touches. Part 1, Name it: And put it on the list. Give it an ID (Like VK-SYNC-02); Write down the access it needs. Part 2, Read: One way in. It only looks; It reads through the kit. Part 3, Decide: Be honest. Pass; Finding; Could not read it (Never call that a pass). Part 4, Prove it: Both ways. A good example passes; A bad one fails. What can go wrong: It failed to read, and said &quot;pass&quot;; It needs a top admin role (Make it optional); A warning that never ends (Give it a date). &quot;I do not know&quot; is a good answer. &quot;Pass&quot; is not, if you did not look.</desc>
 <metadata id="figure-record">
   <fmw:id>b19-developer-workbook/ch03-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b19-developer-workbook/03-writing-a-validation-kit-check.md</fmw:used-in>

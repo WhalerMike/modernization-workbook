@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Dynamic Rules as Code: One small rule can move hundreds of people. Treat it like code. Part 1, Write it down: In Git. One file for each group; Every rule has an owner. Part 2, Check it: Before anyone sees it. A robot reads the rule; Try it on made-up people. Part 3, Show the change: Who gets in? Who gets out?. Added; Removed; A person says yes. Part 4, Know how to stop: In an emergency. Pause; Write down what you paused; Turn on only those. What can go wrong: Hundreds of people move; A blank lets someone in; FIN-LED and fin-led are the same. See who moves before they move.</desc>
 <metadata id="figure-record">
   <fmw:id>b19-developer-workbook/ch04-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b19-developer-workbook/04-dynamic-rules-as-code.md</fmw:used-in>

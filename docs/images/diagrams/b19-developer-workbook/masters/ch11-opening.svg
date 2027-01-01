@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Proving AD Is Retired: &quot;It is off&quot; is not proof. Here is how to show it. Part 1, Look: The kit only reads. Any servers left?; Any old DNS names?; Any trusts?; Anyone still signing in? Part 2, Compare: With what you said. What did we say would stay?; When does it end? Part 3, Save the proof: For the last gate (G5). One packet; Anyone can check it. Do not be fooled: Switched off is not removed (DNS still points to it); No sign-ins? Check the log (It may be broken); &quot;Just one server&quot; with no end (Then AD is not retired). If one server must stay, write down why, and when it goes.</desc>
 <metadata id="figure-record">
   <fmw:id>b19-developer-workbook/ch11-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b19-developer-workbook/11-proving-ad-is-retired.md</fmw:used-in>
