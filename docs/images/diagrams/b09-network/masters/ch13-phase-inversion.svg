@@ -4,7 +4,8 @@
 <desc id="figure-desc">How the cloud gets the blame when nobody measured the road to it. One, you move to the cloud before the branches are governed or measured. Two, it is slow and costs more than the plan said. Three, you look at the numbers, and there are only cloud numbers, so the cloud is blamed. Four, you buy more cloud: more servers, more caches and more copies. The bill goes up again and the loop repeats, until people want to leave the cloud. To stop it, measure some branches first, before the next move, so the road shows up in the numbers too. This chain is the workbook&#x27;s own inference.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch13-phase-inversion</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/13-sequencing-cost-and-evidence.md</fmw:used-in>

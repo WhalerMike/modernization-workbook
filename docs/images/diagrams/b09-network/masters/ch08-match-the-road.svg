@@ -4,7 +4,8 @@
 <desc id="figure-desc">Match the data to the road, because a mismatch costs you either way. Urgent data on the wide road: every save waits for the slowest moment of that road. Slow copies on the quick road: the best road is wasted, and urgent data has to share it. Each one on its own road gives the best physics allows, without paying for more.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch08-match-the-road</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/08-reference-architecture.md</fmw:used-in>

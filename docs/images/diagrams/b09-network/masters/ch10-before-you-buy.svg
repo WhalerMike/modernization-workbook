@@ -4,7 +4,8 @@
 <desc id="figure-desc">Six functions and how much of each you can get from the equipment you have. Measure each path: yes, with test traffic, flow records and device data. A steady exit address: usually, with a NAT setting. Steer by application: partly, with policy routing for a few kinds of traffic. Put urgent traffic first: partly, because most branch routers can do it. Know which application was slow: partly, by matching logs by hand. Use two links at once: rarely, because this one needs the product. Start measuring now, because you cannot go back later and record how things were.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch10-before-you-buy</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/10-the-long-interim.md</fmw:used-in>

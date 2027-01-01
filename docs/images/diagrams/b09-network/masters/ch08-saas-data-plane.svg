@@ -4,7 +4,8 @@
 <desc id="figure-desc">One service for many customers with one store. Customer A and Customer B each send a Microsoft Entra token. The service checks every request: is the signature real (RS256, against that tenant&#x27;s keys), which customer is it (the tid claim), and if it is not active the request is refused with 403. The main database, a single-region PostgreSQL flexible server with one writer, holds the saas_tenants registry and the state of each customer. Copies are kept by customer: evidence files in Blob Storage, secrets in Key Vault, and a far-away copy that catches up later. A planned exception gives a customer who must be separate its own schema, Blob prefix and Key Vault scope, tried as a dry run first. There is no stored password: the service signs in to the database with a new token each time. The part to test hardest is matching a token to its customer, because a mistake could show one customer another&#x27;s data.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch08-saas-data-plane</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/08-reference-architecture.md</fmw:used-in>

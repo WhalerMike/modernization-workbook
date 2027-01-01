@@ -4,7 +4,8 @@
 <desc id="figure-desc">Who owns the network. Deciding: the sponsor and CIO, for money, order and platforms; the authorizing official, for the boundary change, the SC-7(4) exception and interim risk; and the CISO and ISSO, for controls, logs and evidence. Building and buying: security architecture decides where each check happens under TIC 3.0; network engineering runs circuits, SD-WAN and SASE edges, switches and the NAC platform; telecom acquisition handles EIS contracts and cancellations through the contracting officer. Running and supporting: security operations handles alerts, governor logs and CISA&#x27;s view; office facilities handle closets, power and hands on site; device and identity teams handle profiles and device health. Only a contracting officer can cancel a circuit; no engineer can, whatever the plan says.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch09-network-owners</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/09-who-owns-the-network.md</fmw:used-in>

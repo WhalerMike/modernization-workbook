@@ -4,7 +4,8 @@
 <desc id="figure-desc">Prove it with two branches, because your own numbers survive a budget review. Step 1, pick two branches that are alike: same size and same applications. Step 2, measure both for 30 days. Step 3, add the branch edge at one and change nothing at the other. Step 4, measure both for 30 more days. Step 5, the difference is your answer, after you take away the difference that was there at the start. Measure path problems, server load, new connections, sign-ins, cache hits and help desk tickets.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch13-paired-branch</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/13-sequencing-cost-and-evidence.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">How many servers do 70,000 devices need? Count the devices, not the offices. 70,000 devices, an assumption to check, divided by the 4,000 clients that Microsoft says each distribution point can handle, is at least 18, rounded up. With room to spare it is 24, two at each of 12 hubs. The request was for 1,500, one for every office; the other 1,476 make up for slow circuits, so fix the circuits instead.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch11-why-24</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/11-field-office-wan-transformation.md</fmw:used-in>

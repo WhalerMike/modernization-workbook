@@ -4,7 +4,8 @@
 <desc id="figure-desc">What has to come before what. This is a technical order, and no federal memo requires it. Phase 0, know what you have. Phases 1 and 2 can run together: identity, or who is asking, and the network, or the road, governed and measured. Phase 3, the cloud move, needs the network first so you can explain its costs. Phase 4, checking every request, needs all three. The one people skip is network before cloud: the move still works, but nobody can say why it cost what it did.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch13-what-comes-first</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/13-sequencing-cost-and-evidence.md</fmw:used-in>

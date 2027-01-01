@@ -4,7 +4,8 @@
 <desc id="figure-desc">Name what you give up before an assessor asks. Malware scanning in the path, SI-3: nobody opens the files on the way. Seeing inside encrypted traffic, SI-4(10): only if your system selected this control. Blocking by application or action, AC-4: no cloud app gateway on this path. Detailed network records, AU-3: you see addresses, not the user or the file, which come from the service&#x27;s own logs. Encryption is not on the list, because the traffic is still protected with TLS and SRTP (SC-8).</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch12-what-you-give-up</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/12-microsoft-365-traffic.md</fmw:used-in>

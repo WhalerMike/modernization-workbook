@@ -4,7 +4,8 @@
 <desc id="figure-desc">Why this design is what is left: five other roads and why each closed. The old contracts, such as Networx, ended by May 31, 2026, so this is now an EIS task-order question. The detour through a TIC access point is still allowed but slower and more costly; M-19-26 replaced physical routing with capabilities. Building your own access point takes money, space, refresh and staff around the clock. VPN to the data center is the same detour with another name. A private line to one cloud covers that cloud and nothing else, and Microsoft no longer recommends it for Microsoft 365. What is left is local exit with control: leave near the office, a cloud checkpoint nearby, and an edge that decides what goes where. Products are scarce but the functions are not: you can have five of the six at least partly today.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch10-alternatives-closed</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/10-the-long-interim.md</fmw:used-in>

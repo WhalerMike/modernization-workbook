@@ -4,7 +4,8 @@
 <desc id="figure-desc">The question an assessor will ask is if someone could carry agency files to another tenant. At sign-in, the campus proxy blocks it, because sign-in still goes through there; that covers signing in to another tenant. After sign-in, the proxy never sees a copied token or a shared link, which leaves moving the data itself open. On the PC, Windows blocks it with tenant restrictions v2 set on the device, which covers SharePoint and Exchange too. This works on managed Windows PCs only; Chrome and Firefox are not covered, so block unapproved applications too.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch12-other-tenant</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/12-microsoft-365-traffic.md</fmw:used-in>

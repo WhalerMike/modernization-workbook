@@ -4,7 +4,8 @@
 <desc id="figure-desc">Start with the approval and not the order: circuits take about ninety days, and the approval takes far longer. Months 0 to 6, get approved: design, a ten-office pilot and the coordination for CISA&#x27;s logs. Months 6 to 18, build 12 hubs, far fewer places to approve than 1,500 offices. Months 18 to 48, move the offices, each one when its old contract ends. From month 36, let go: retire servers as the gates close. No old circuit ends until its new logs are confirmed, office by office.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch11-roadmap</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/11-field-office-wan-transformation.md</fmw:used-in>

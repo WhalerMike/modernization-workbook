@@ -4,7 +4,8 @@
 <desc id="figure-desc">Four ways a branch can reach the internet. A, the detour, goes through the campus or an access point and is checked at the central point; it is assessed, but every trip is longer. B, bare local exit, goes straight to the internet and is checked nowhere the agency controls; it is a step backward. C, governed local exit, uses an SD-WAN edge and then a nearby checkpoint, checked at the branch and in the cloud; it is assessed after the boundary change. D, an agent on the device, goes to the nearest cloud checkpoint and is checked in the cloud, with an edge firewall for devices that cannot run the agent; it is assessed once the distance to the checkpoint and the logs are verified. C is the reference design. D suits small offices and people who travel. Never choose B.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch08-branch-architectures</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/08-reference-architecture.md</fmw:used-in>
