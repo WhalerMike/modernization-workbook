@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="832" viewBox="0 0 1536 832" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Who Does What on the Way</title>
+<desc id="figure-desc">Who Does What on the Way: Four parts, each with its own job. Your PC or office: It sends the traffic: Through the client, or a tunnel from the office. Microsoft&#x27;s edge: It enforces: It lets you through, or it stops you. Where you are going: The app or website: Microsoft 365, the web, or your own apps. Entra ID: It decides: Who, on which PC, for what. Your own apps do not open a door to the internet: A small connector inside calls out to the edge. It all goes in the log: Who went where, and when. The client carries Microsoft, internet and private traffic. An office tunnel does not carry private traffic.</desc>
+<metadata id="figure-record">
+  <fmw:id>guides/gsa-reference-architecture</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/guides/global-secure-access-implementation.md</fmw:used-in>
+  <fmw:source>docs/books/guides/global-secure-access-implementation.md</fmw:source>
+  <fmw:source>docs/images/diagrams/guides/svg/gsa-reference-architecture.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="cl-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fae78"/><stop offset="1" stop-color="#15945c"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="832" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Who Does What on the Way</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Four parts, each with its own job.</text>
+</g>
+<g id="it-sends-the-traffic-36-134" data-name="it-sends-the-traffic-36-134">
+<rect x="35" y="136" width="466" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="464" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="464" height="170" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(56 156) scale(1.83)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-slate)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#33486e"/></g>
+<text x="162" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Your PC or office</text>
+<text x="162" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">It sends the traffic</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="162" y="234" font-weight="400" fill="#1f2a44">Through the client, or a</tspan><tspan x="162" y="263.9" font-weight="400" fill="#1f2a44">tunnel from the office</tspan></text>
+</g>
+<g id="it-enforces-536-134" data-name="it-enforces-536-134">
+<rect x="535" y="136" width="466" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="536" y="135.5" width="464" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="536" y="134" width="464" height="170" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(556 156) scale(1.83)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-purple)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="662" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Microsoft&#x27;s edge</text>
+<text x="662" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">It enforces</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="662" y="234" font-weight="400" fill="#1f2a44">It lets you through, or it stops</tspan><tspan x="662" y="263.9" font-weight="400" fill="#1f2a44">you</tspan></text>
+</g>
+<g id="the-app-or-website-1036-134" data-name="the-app-or-website-1036-134">
+<rect x="1035" y="136" width="466" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036" y="135.5" width="464" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036" y="134" width="464" height="170" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-apps-1" data-fmw-original="fmw:color:apps" transform="translate(1056 156) scale(1.83)"><rect x="4" y="4" width="18.5" height="18.5" rx="3" fill="url(#ci-green)"/><rect x="25.5" y="4" width="18.5" height="18.5" rx="3" fill="url(#cl-green)"/><rect x="4" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#cl-green)"/><rect x="25.5" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#ci-green)"/></g>
+<text x="1162" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Where you are going</text>
+<text x="1162" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">The app or website</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="1162" y="234" font-weight="400" fill="#1f2a44">Microsoft 365, the web, or</tspan><tspan x="1162" y="263.9" font-weight="400" fill="#1f2a44">your own apps</tspan></text>
+</g>
+<g id="it-decides-536-354" data-name="it-decides-536-354">
+<rect x="535" y="356" width="466" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="536" y="355.5" width="464" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="536" y="354" width="464" height="150" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(556 376) scale(1.83)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-blue)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-blue)"/></g>
+<text x="662" y="388" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Entra ID</text>
+<text x="662" y="418" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">It decides</text>
+<text x="662" y="454" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Who, on which PC, for what</text>
+</g>
+<g id="f" data-name="f">
+<path d="M502 219L516.4 219" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M514.0 207L532 219L514.0 231Z" fill="#5b6f8c"/>
+<path d="M1002 219L1016.4 219" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1014.0 207L1032 219L1014.0 231Z" fill="#6a35e0"/>
+<path d="M768 350L768 326.9" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M755 329.5L768 310L781 329.5Z" fill="#1158dc"/>
+</g>
+<g id="your-own-apps-do-not-open-a-door-to-the-internet-36-540" data-name="your-own-apps-do-not-open-a-door-to-the-internet-36-540">
+<rect x="35" y="542" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="541.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="540" width="1464" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-link-48-filled-1" data-fmw-icon="fluent/link_48_filled.svg" data-fmw-icon-sha256="266ddd3ad17580700148cd962a4eb6abf05f56ec6b0a5e52f88c616435ed2cc8" transform="translate(48.86 554.86) scale(1.92270)" fill="url(#ci-orange)"><path d="M33.25 13c5.84 0 10.6 4.66 10.75 10.46v.79c0 5.84-4.66 10.6-10.46 10.75h-4.79a1.75 1.75 0 0 1-.14-3.5h4.64a7.25 7.25 0 0 0 7.25-7.01v-.74a7.25 7.25 0 0 0-7.01-7.25h-4.74a1.75 1.75 0 0 1-.14-3.5h4.64m-14 0a1.75 1.75 0 0 1 .14 3.5h-4.64a7.25 7.25 0 0 0-7.25 7.01v.74a7.25 7.25 0 0 0 7.01 7.25h4.74a1.75 1.75 0 0 1 .14 3.5h-4.64C8.91 35 4.15 30.34 4 24.54v-.79C4 17.91 8.66 13.15 14.46 13h4.79M14 22.25h20a1.75 1.75 0 0 1 .14 3.5H14a1.75 1.75 0 0 1-.14-3.5zh20z"/></g>
+<text x="152" y="610.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Your own apps do not open a door to the internet</text>
+<text x="152" y="647.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">A small connector inside calls out to the edge</text>
+</g>
+<g id="it-all-goes-in-the-log-36-684" data-name="it-all-goes-in-the-log-36-684">
+<rect x="35" y="686" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="685.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="684" width="1464" height="126" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-eye-48-filled-1" data-fmw-icon="fluent/eye_48_filled.svg" data-fmw-icon-sha256="d619fac91ab219c880d649d5ee251267cceb6662c4bf1f01f6b40814be35e174" transform="translate(48.86 698.86) scale(1.92270)" fill="url(#ci-slate)"><path d="M41.56 26.13a1.25 1.25 0 0 0 2.38-.76C43.85 25.1 38.84 10 24 10S4.15 25.1 4.06 25.37c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></g>
+<text x="152" y="754.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">It all goes in the log</text>
+<text x="152" y="791.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Who went where, and when</text>
+</g>
+</svg>

@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="786" viewBox="0 0 1536 786" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Where Everything Sits</title>
+<desc id="figure-desc">Where Everything Sits: Some of it is yours. Some of it is Microsoft&#x27;s. Yours: PCs and servers (Each one has a sensor); Your security team (With Sentinel and tickets). Microsoft&#x27;s: Intune, Entra ID (They set the rules, and who may change them); Defender XDR (It puts alerts together into one case). What goes back and forth? Rules go to your PCs. What the PCs see goes to Defender. In GCC, use the GCC addresses: The wrong one returns nothing, and it looks like good news. Defender keeps 30 days of detail for hunting.</desc>
+<metadata id="figure-record">
+  <fmw:id>guides/defender-xdr-architecture</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/guides/defender-xdr-implementation.md</fmw:used-in>
+  <fmw:source>docs/books/guides/defender-xdr-implementation.md</fmw:source>
+  <fmw:source>docs/images/diagrams/guides/svg/defender-xdr-architecture.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="786" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Where Everything Sits</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Some of it is yours. Some of it is Microsoft&#x27;s.</text>
+</g>
+<g id="yours-30" data-name="yours-30">
+<rect x="30" y="134" width="728" height="330" rx="13" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="54" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">Yours</text>
+</g>
+<g id="microsofts-778" data-name="microsofts-778">
+<rect x="778" y="134" width="728" height="330" rx="13" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="802" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">Microsoft&#x27;s</text>
+</g>
+<g id="pcs-and-servers" data-name="pcs-and-servers">
+<rect x="54" y="196" width="680" height="112" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.6"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(77 221) scale(1.29)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-slate)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#33486e"/></g>
+<text x="158" y="246" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">PCs and servers</text>
+<text x="158" y="282" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Each one has a sensor</text>
+</g>
+<g id="your-security-team" data-name="your-security-team">
+<rect x="54" y="322" width="680" height="112" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.6"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(77 347) scale(1.29)"><circle cx="10.5" cy="16" r="5.6" fill="#4c648c"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#4c648c"/><circle cx="37.5" cy="16" r="5.6" fill="#4c648c"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4c648c"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-slate)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-slate)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="158" y="372" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Your security team</text>
+<text x="158" y="408" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">With Sentinel and tickets</text>
+</g>
+<g id="intune-entra-id" data-name="intune-entra-id">
+<rect x="802" y="196" width="680" height="112" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="1.6"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(825 221) scale(1.29)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-blue)" fill-rule="evenodd"/></g>
+<text x="906" y="246" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Intune, Entra ID</text>
+<text x="906" y="282" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">They set the rules, and who may change them</text>
+</g>
+<g id="defender-xdr" data-name="defender-xdr">
+<rect x="802" y="322" width="680" height="112" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="1.6"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(825 347) scale(1.29)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-blue)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="906" y="372" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Defender XDR</text>
+<text x="906" y="408" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">It puts alerts together into one case</text>
+</g>
+<g id="what-goes-back-and-forth-36-494" data-name="what-goes-back-and-forth-36-494">
+<rect x="35" y="496" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="495.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="494" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-sync-24-filled-1" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(48.86 508.86) scale(3.84540)" fill="url(#ci-purple)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<text x="152" y="564.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">What goes back and forth?</text>
+<text x="152" y="601.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Rules go to your PCs. What the PCs see goes to Defender.</text>
+</g>
+<g id="in-gcc-use-the-gcc-addresses-36-638" data-name="in-gcc-use-the-gcc-addresses-36-638">
+<rect x="35" y="640" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="639.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="638" width="1464" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(56 660) scale(1.62)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-orange)"/></g>
+<text x="152" y="708.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">In GCC, use the GCC addresses</text>
+<text x="152" y="745.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">The wrong one returns nothing, and it looks like good news</text>
+</g>
+</svg>
