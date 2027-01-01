@@ -49,8 +49,8 @@ Some SCuBA deviations are one-line configuration changes an administrator can ma
 The same shape appears at the authorization level. In the program's reading of the Federal Compliance series, part of its control set reduces to Microsoft 365 tenant configuration, the surface ScubaGear measures, while the rest exists as evaluable rules only because architecture was built under it: supply-chain evidence, privacy data-flow mapping, training records, incident response and continuity ([The series as a map](../b14-compliance/12-the-series-as-a-map.md)). That split is the program's reading, not a count the series publishes and not a FedRAMP figure. FedRAMP's 2026 Key Security Indicators, which apply to cloud service providers, run to 46 indicators across ten themes, and the pattern holds there too: an indicator such as automated configuration management reviewed for drift can be evidenced by conformance tooling, while supply-chain monitoring or recovery planning can't.[^c08-ksi] No amount of running ScubaGear more often produces evidence for work that hasn't been built.
 
 ::: {.callout-warning}
-## ILLUSTRATIVE — replace before external release
-For example, an `MS.AAD.1.1v1` ("Legacy authentication SHALL be blocked") finding flagged in month `[N]` remained open for `[X]` months under scan-only operation, with repeated re-scans and no remediation owner, before being closed in `[Y]` weeks once routed through the sequence below.
+## A hypothetical example, not a real finding
+An assessment flags `MS.AAD.1.1v1` ("Legacy authentication SHALL be blocked"). The agency scans again every month, and the finding is still there every month, because it has no owner and nobody has a plan for the applications that still use legacy authentication. Then the agency routes it through the sequence below. The finding gets an owner, the applications are inventoried and moved, the blocking policy is enforced, and the next scan confirms the change.
 :::
 
 ## The sequence: architecture before assessment
