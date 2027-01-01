@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="848" viewBox="0 0 1536 848" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Follow One Rule to Its Proof</title>
+<desc id="figure-desc">Follow One Rule to Its Proof: This is the one skill the whole track teaches. Step 1, The rule: &quot;Use only the access you need&quot; Step 2, What does it: Admin roles turn on only when asked. Step 3, What it leaves: A record: who, when, and why. Step 4, Test it: Does the record show it worked? It passed: Put it in the package. It failed: Give it an owner and a date. Then do it again next time: Proof gets old. The example is least privilege, AC-6, supported by approval-gated role activation.</desc>
+<metadata id="figure-record">
+  <fmw:id>b16-people/ch03-trace-one-control</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b16-people/03-the-compliance-track.md</fmw:used-in>
+  <fmw:source>docs/books/b16-people/03-the-compliance-track.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b16-people/svg/ch03-trace-one-control.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="cl-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fae78"/><stop offset="1" stop-color="#15945c"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="cl-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#647ba2"/><stop offset="1" stop-color="#4c648c"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="848" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Follow One Rule to Its Proof</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">This is the one skill the whole track teaches.</text>
+</g>
+<g id="the-rule-134" data-name="the-rule-134">
+<rect x="35" y="136" width="341" height="333" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="339" height="331.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="339" height="330" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="74" cy="174" r="25" fill="#5b6f8c"/>
+<text x="74" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<g id="icon-doc-1" data-fmw-original="fmw:color:doc" transform="translate(159.5 186) scale(1.92)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-slate)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-slate)"/><path d="M15.5 21H32.5M15.5 28.5H32.5M15.5 36H26" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="205.5" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#33475f" text-anchor="middle">The rule</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" text-anchor="middle"><tspan x="205.5" y="372.5" font-weight="400" fill="#1f2a44">&quot;Use only the access you</tspan><tspan x="205.5" y="403.86" font-weight="400" fill="#1f2a44">need&quot;</tspan></text>
+</g>
+<g id="what-does-it-134" data-name="what-does-it-134">
+<rect x="410" y="136" width="341" height="333" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="411" y="135.5" width="339" height="331.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="411" y="134" width="339" height="330" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="449" cy="174" r="25" fill="#1158dc"/>
+<text x="449" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(534.5 186) scale(1.92)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-blue)" fill-rule="evenodd"/></g>
+<text x="580.5" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#0b3fb8" text-anchor="middle">What does it</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" text-anchor="middle"><tspan x="580.5" y="372.5" font-weight="400" fill="#1f2a44">Admin roles turn on only</tspan><tspan x="580.5" y="403.86" font-weight="400" fill="#1f2a44">when asked</tspan></text>
+</g>
+<g id="what-it-leaves-134" data-name="what-it-leaves-134">
+<rect x="785" y="136" width="341" height="333" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="786" y="135.5" width="339" height="331.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="786" y="134" width="339" height="330" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="824" cy="174" r="25" fill="#1158dc"/>
+<text x="824" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(909.5 186) scale(1.92)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-blue)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="955.5" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#0b3fb8" text-anchor="middle">What it leaves</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" text-anchor="middle"><tspan x="955.5" y="372.5" font-weight="400" fill="#1f2a44">A record: who, when, and</tspan><tspan x="955.5" y="403.86" font-weight="400" fill="#1f2a44">why</tspan></text>
+</g>
+<g id="test-it-134" data-name="test-it-134">
+<rect x="1160" y="136" width="341" height="333" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1161" y="135.5" width="339" height="331.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1161" y="134" width="339" height="330" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<circle cx="1199" cy="174" r="25" fill="#6a35e0"/>
+<text x="1199" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(1284.5 186) scale(1.92)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#4a14c6" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#4a14c6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1330.5" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#5a1fcf" text-anchor="middle">Test it</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" text-anchor="middle"><tspan x="1330.5" y="372.5" font-weight="400" fill="#1f2a44">Does the record show it</tspan><tspan x="1330.5" y="403.86" font-weight="400" fill="#1f2a44">worked?</tspan></text>
+</g>
+<g id="f" data-name="f">
+<path d="M1314 468V488M396 488H1140" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M396 488V506" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M385 503.5L396 520L407 503.5Z" fill="#6a35e0"/>
+<path d="M1140 488V506" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1129 503.5L1140 520L1151 503.5Z" fill="#6a35e0"/>
+<path d="M1140 488H1317" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+</g>
+<g id="put-it-in-the-package-36-524" data-name="put-it-in-the-package-36-524">
+<rect x="35" y="526" width="722" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="525.5" width="720" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="524" width="720" height="140" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-folder-1" data-fmw-original="fmw:color:folder" transform="translate(56 546) scale(1.88)"><path d="M3 11A3.5 3.5 0 0 1 6.5 7.5H17.5L22 12H41.5A3.5 3.5 0 0 1 45 15.5V20H3Z" fill="url(#ci-green)"/><path d="M3 17.5H45V37.5A3.5 3.5 0 0 1 41.5 41H6.5A3.5 3.5 0 0 1 3 37.5Z" fill="url(#cl-green)"/></g>
+<text x="164" y="558" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">It passed</text>
+<text x="164" y="588" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#076540">Put it in the package</text>
+</g>
+<g id="give-it-an-owner-and-a-date-780-524" data-name="give-it-an-owner-and-a-date-780-524">
+<rect x="779" y="526" width="722" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="525.5" width="720" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="524" width="720" height="140" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(791.76 537.76) scale(2.21850)" fill="url(#ci-orange)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="908" y="558" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">It failed</text>
+<text x="908" y="588" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#a04a00">Give it an owner and a date</text>
+</g>
+<g id="then-do-it-again-next-time-36-700" data-name="then-do-it-again-next-time-36-700">
+<rect x="35" y="702" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="701.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="700" width="1464" height="126" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-sync-24-filled-1" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(48.86 714.86) scale(3.84540)" fill="url(#ci-slate)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<text x="152" y="770.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Then do it again next time</text>
+<text x="152" y="807.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Proof gets old</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M378 299L393.7 299" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M391.5 288.0L408.0 299.0L391.5 310.0Z" fill="#5b6f8c"/>
+<path d="M753 299L768.7 299" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M766.5 288.0L783.0 299.0L766.5 310.0Z" fill="#5b6f8c"/>
+<path d="M1128 299L1143.7 299" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1141.5 288.0L1158.0 299.0L1141.5 310.0Z" fill="#5b6f8c"/>
+</g>
+</svg>

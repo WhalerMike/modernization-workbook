@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="936" viewBox="0 0 1536 936" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Where Should This Lab Run? Three quick questions.</title>
+<desc id="figure-desc">Where Should This Lab Run? Three quick questions. Question 1: Do you need a live system? Use saved data: Nothing to set up. Answer: No. Question 2: Do you need a special product? Use the vendor&#x27;s trial: DNS, network or SQL tools. Answer: Yes. Question 3: Does it work differently for government? Use a free trial: Regular Microsoft cloud. Answer: No. If yes: Use your own practice tenant in the government cloud. Never the real system. Never real data. No matter which one you pick.</desc>
+<metadata id="figure-record">
+  <fmw:id>b16-people/ch06-where-labs-run</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b16-people/06-vendor-training-and-labs.md</fmw:used-in>
+  <fmw:source>docs/books/b16-people/06-vendor-training-and-labs.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b16-people/svg/ch06-where-labs-run.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="cl-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#2c86f5"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="936" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Where Should This Lab Run?</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Three quick questions.</text>
+</g>
+<g id="do-you-need-a-live-system-36-134" data-name="do-you-need-a-live-system-36-134">
+<rect x="35" y="136" width="722" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="720" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="720" height="128" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-question-circle-48-filled-1" data-fmw-icon="fluent/question_circle_48_filled.svg" data-fmw-icon-sha256="9c618d0b6fa59c45781639146d1cb1ac03cc94fe1765c6768c63b7ffd3d646ca" transform="translate(48.67 148.67) scale(1.97200)" fill="url(#ci-orange)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m.25 28a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3m0-19A6.37 6.37 0 0 0 18 19.25a1.25 1.25 0 0 0 2.47.25l.02-.12.02-.32a3.9 3.9 0 0 1 3.74-3.56A3.87 3.87 0 0 1 28 19.25c0 1.19-.42 2.04-1.62 3.4l-.2.23-1.03 1.1c-1.64 1.77-2.32 2.99-2.31 4.78a1.25 1.25 0 0 0 2.44.35l.03-.12.02-.12v-.13l.01-.16c.04-.8.4-1.49 1.28-2.5l.19-.22 1.01-1.08c1.91-2.06 2.68-3.41 2.68-5.53A6.36 6.36 0 0 0 24.25 13"/></g>
+<text x="154" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Question 1</text>
+<text x="154" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Do you need a live system?</text>
+</g>
+<g id="use-saved-data-900-134" data-name="use-saved-data-900-134">
+<rect x="899" y="136" width="602" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="900" y="135.5" width="600" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="900" y="134" width="600" height="128" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(920 156) scale(1.62)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-green)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-green)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="1016" y="205.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#076540">Use saved data</text>
+<text x="1016" y="241.58" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Nothing to set up</text>
+</g>
+<g id="f0" data-name="f0">
+<path d="M760 198L877.8 198" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M875.0 184L896 198L875.0 212Z" fill="#0a7a4b"/>
+<rect x="799.81" y="153.52" width="52.37" height="34.8" rx="5" fill="#fff"/>
+<text x="826" y="178" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#076540" text-anchor="middle">No</text>
+<path d="M396 266L396 279.1" stroke="#d96a10" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M383 276.5L396 296L409 276.5Z" fill="#d96a10"/>
+</g>
+<g id="do-you-need-a-special-product-36-300" data-name="do-you-need-a-special-product-36-300">
+<rect x="35" y="302" width="722" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="301.5" width="720" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="300" width="720" height="128" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-question-circle-48-filled-2" data-fmw-icon="fluent/question_circle_48_filled.svg" data-fmw-icon-sha256="9c618d0b6fa59c45781639146d1cb1ac03cc94fe1765c6768c63b7ffd3d646ca" transform="translate(48.67 314.67) scale(1.97200)" fill="url(#ci-orange)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m.25 28a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3m0-19A6.37 6.37 0 0 0 18 19.25a1.25 1.25 0 0 0 2.47.25l.02-.12.02-.32a3.9 3.9 0 0 1 3.74-3.56A3.87 3.87 0 0 1 28 19.25c0 1.19-.42 2.04-1.62 3.4l-.2.23-1.03 1.1c-1.64 1.77-2.32 2.99-2.31 4.78a1.25 1.25 0 0 0 2.44.35l.03-.12.02-.12v-.13l.01-.16c.04-.8.4-1.49 1.28-2.5l.19-.22 1.01-1.08c1.91-2.06 2.68-3.41 2.68-5.53A6.36 6.36 0 0 0 24.25 13"/></g>
+<text x="154" y="334" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Question 2</text>
+<text x="154" y="364" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Do you need a special product?</text>
+</g>
+<g id="use-the-vendors-trial-900-300" data-name="use-the-vendors-trial-900-300">
+<rect x="899" y="302" width="602" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="900" y="301.5" width="600" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="900" y="300" width="600" height="128" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-apps-1" data-fmw-original="fmw:color:apps" transform="translate(920 322) scale(1.62)"><rect x="4" y="4" width="18.5" height="18.5" rx="3" fill="url(#ci-blue)"/><rect x="25.5" y="4" width="18.5" height="18.5" rx="3" fill="url(#cl-blue)"/><rect x="4" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#cl-blue)"/><rect x="25.5" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#ci-blue)"/></g>
+<text x="1016" y="371.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8">Use the vendor&#x27;s trial</text>
+<text x="1016" y="407.58" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">DNS, network or SQL tools</text>
+</g>
+<g id="f1" data-name="f1">
+<path d="M760 364L877.8 364" stroke="#1158dc" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M875.0 350L896 364L875.0 378Z" fill="#1158dc"/>
+<rect x="796.46" y="319.52" width="59.09" height="34.8" rx="5" fill="#fff"/>
+<text x="826" y="344" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#0b3fb8" text-anchor="middle">Yes</text>
+<path d="M396 432L396 445.1" stroke="#d96a10" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M383 442.5L396 462L409 442.5Z" fill="#d96a10"/>
+</g>
+<g id="does-it-work-differently-for-government-36-466" data-name="does-it-work-differently-for-government-36-466">
+<rect x="35" y="468" width="722" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="467.5" width="720" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="466" width="720" height="128" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-question-circle-48-filled-3" data-fmw-icon="fluent/question_circle_48_filled.svg" data-fmw-icon-sha256="9c618d0b6fa59c45781639146d1cb1ac03cc94fe1765c6768c63b7ffd3d646ca" transform="translate(48.67 480.67) scale(1.97200)" fill="url(#ci-orange)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m.25 28a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3m0-19A6.37 6.37 0 0 0 18 19.25a1.25 1.25 0 0 0 2.47.25l.02-.12.02-.32a3.9 3.9 0 0 1 3.74-3.56A3.87 3.87 0 0 1 28 19.25c0 1.19-.42 2.04-1.62 3.4l-.2.23-1.03 1.1c-1.64 1.77-2.32 2.99-2.31 4.78a1.25 1.25 0 0 0 2.44.35l.03-.12.02-.12v-.13l.01-.16c.04-.8.4-1.49 1.28-2.5l.19-.22 1.01-1.08c1.91-2.06 2.68-3.41 2.68-5.53A6.36 6.36 0 0 0 24.25 13"/></g>
+<text x="154" y="500" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Question 3</text>
+<text x="154" y="530" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Does it work differently for government?</text>
+</g>
+<g id="use-a-free-trial-900-466" data-name="use-a-free-trial-900-466">
+<rect x="899" y="468" width="602" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="900" y="467.5" width="600" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="900" y="466" width="600" height="128" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(920 488) scale(1.62)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-blue)"/></g>
+<text x="1016" y="537.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8">Use a free trial</text>
+<text x="1016" y="573.58" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Regular Microsoft cloud</text>
+</g>
+<g id="f2" data-name="f2">
+<path d="M760 530L877.8 530" stroke="#1158dc" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M875.0 516L896 530L875.0 544Z" fill="#1158dc"/>
+<rect x="799.81" y="485.52" width="52.37" height="34.8" rx="5" fill="#fff"/>
+<text x="826" y="510" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#0b3fb8" text-anchor="middle">No</text>
+<path d="M396 598L396 611.1" stroke="#d96a10" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M383 608.5L396 628L409 608.5Z" fill="#d96a10"/>
+</g>
+<g id="no1" data-name="no1">
+<rect x="431.31" y="262.54" width="57.37" height="33.35" rx="5" fill="#fff"/>
+<text x="460" y="286" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#a04a00" text-anchor="middle">Yes</text>
+<rect x="434.53" y="428.54" width="50.94" height="33.35" rx="5" fill="#fff"/>
+<text x="460" y="452" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#a04a00" text-anchor="middle">No</text>
+<rect x="431.31" y="594.54" width="57.37" height="33.35" rx="5" fill="#fff"/>
+<text x="460" y="618" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#a04a00" text-anchor="middle">Yes</text>
+</g>
+<g id="use-your-own-practice-tenant-in-the-government-cloud-36-632" data-name="use-your-own-practice-tenant-in-the-government-cloud-36-632">
+<rect x="35" y="634" width="1466" height="123" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="633.5" width="1464" height="121.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="632" width="1464" height="120" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(56 654) scale(1.71)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-purple)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
+<text x="156" y="666" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">If yes</text>
+<text x="156" y="696" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#5a1fcf">Use your own practice tenant in the government cloud</text>
+</g>
+<g id="never-the-real-system-never-real-data-36-788" data-name="never-the-real-system-never-real-data-36-788">
+<rect x="35" y="790" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="789.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="788" width="1464" height="126" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(48.86 802.86) scale(1.92270)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="152" y="858.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Never the real system. Never real data.</text>
+<text x="152" y="895.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">No matter which one you pick</text>
+</g>
+</svg>

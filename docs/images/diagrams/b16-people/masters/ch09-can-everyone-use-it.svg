@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="618" viewBox="0 0 1536 618" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Can Everyone Use It? Every class, every time. It is the law (Section 508).</title>
+<desc id="figure-desc">Can Everyone Use It? Every class, every time. It is the law (Section 508). Captions: For every video. A person checks them. Keyboard only: Can you do it all with no mouse? Screen reader: Does it read the pictures, too? Extra time: Can they turn off the timer? Check before the first group, not after: Ask the Section 508 manager to look.</desc>
+<metadata id="figure-record">
+  <fmw:id>b16-people/ch09-can-everyone-use-it</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b16-people/09-building-and-running-the-curriculum.md</fmw:used-in>
+  <fmw:source>docs/books/b16-people/09-building-and-running-the-curriculum.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="618" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Can Everyone Use It?</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Every class, every time. It is the law (Section 508).</text>
+</g>
+<g id="captions-134" data-name="captions-134">
+<rect x="35" y="136" width="350" height="303" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="348" height="301.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="348" height="300" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-chat-48-filled-1" data-fmw-icon="fluent/chat_48_filled.svg" data-fmw-icon-sha256="41738bebf545e5ae0d5d0d3c6efab1a57eb69cebf4276cba7128afaf8b862d39" transform="translate(157.94 149.94) scale(2.16920)" fill="url(#ci-blue)"><path d="M4 24a20 20 0 1 1 10.47 17.59l-8.24 2.34a1.75 1.75 0 0 1-2.16-2.16l2.34-8.24A20 20 0 0 1 4 24m12-3.75c0 .69.56 1.25 1.25 1.25h13.5a1.25 1.25 0 1 0 0-2.5h-13.5c-.69 0-1.25.56-1.25 1.25m1.25 6.25a1.25 1.25 0 1 0 0 2.5h9.5a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="210" y="286" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#0b3fb8" text-anchor="middle">Captions</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" text-anchor="middle"><tspan x="210" y="328.5" font-weight="400" fill="#1f2a44">For every video. A person</tspan><tspan x="210" y="360.25" font-weight="400" fill="#1f2a44">checks them.</tspan></text>
+</g>
+<g id="keyboard-only-134" data-name="keyboard-only-134">
+<rect x="407" y="136" width="350" height="303" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="408" y="135.5" width="348" height="301.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="408" y="134" width="348" height="300" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(538 158) scale(1.83)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-blue)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#0d55d8"/></g>
+<text x="582" y="286" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#0b3fb8" text-anchor="middle">Keyboard only</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" text-anchor="middle"><tspan x="582" y="328.5" font-weight="400" fill="#1f2a44">Can you do it all with no</tspan><tspan x="582" y="360.25" font-weight="400" fill="#1f2a44">mouse?</tspan></text>
+</g>
+<g id="screen-reader-134" data-name="screen-reader-134">
+<rect x="779" y="136" width="350" height="303" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="135.5" width="348" height="301.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="134" width="348" height="300" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-eye-48-filled-1" data-fmw-icon="fluent/eye_48_filled.svg" data-fmw-icon-sha256="d619fac91ab219c880d649d5ee251267cceb6662c4bf1f01f6b40814be35e174" transform="translate(901.94 149.94) scale(2.16920)" fill="url(#ci-purple)"><path d="M41.56 26.13a1.25 1.25 0 0 0 2.38-.76C43.85 25.1 38.84 10 24 10S4.15 25.1 4.06 25.37c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></g>
+<text x="954" y="286" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#5a1fcf" text-anchor="middle">Screen reader</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" text-anchor="middle"><tspan x="954" y="328.5" font-weight="400" fill="#1f2a44">Does it read the pictures,</tspan><tspan x="954" y="360.25" font-weight="400" fill="#1f2a44">too?</tspan></text>
+</g>
+<g id="extra-time-134" data-name="extra-time-134">
+<rect x="1151" y="136" width="350" height="303" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1152" y="135.5" width="348" height="301.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1152" y="134" width="348" height="300" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(1273.94 149.94) scale(2.16920)" fill="url(#ci-orange)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="1326" y="286" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#a04a00" text-anchor="middle">Extra time</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" text-anchor="middle"><tspan x="1326" y="328.5" font-weight="400" fill="#1f2a44">Can they turn off the</tspan><tspan x="1326" y="360.25" font-weight="400" fill="#1f2a44">timer?</tspan></text>
+</g>
+<g id="check-before-the-first-group-not-after-36-470" data-name="check-before-the-first-group-not-after-36-470">
+<rect x="35" y="472" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="471.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="470" width="1464" height="126" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(56 492) scale(1.62)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-red)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="540.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Check before the first group, not after</text>
+<text x="152" y="577.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Ask the Section 508 manager to look</text>
+</g>
+</svg>

@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="930" viewBox="0 0 1536 930" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Who Gets People Ready? Many offices help. Each one has its own part.</title>
+<desc id="figure-desc">Who Gets People Ready? Many offices help. Each one has its own part. They decide. CIO: Pays for it. CISO: Sets the security rules. HR: Job codes, lists and unions. They make it happen. Training lead: Builds the classes. Program office: Adds it to each gate. Security officer: Checks the record (ISSO). They support it. Managers: Give people time to learn. Help desk: Learns first. Communications: Gets the word out. And every user has a part, too: Learn it, use it, and speak up.</desc>
+<metadata id="figure-record">
+  <fmw:id>b16-people/ch08-who-owns-readiness</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b16-people/08-who-owns-workforce-readiness.md</fmw:used-in>
+  <fmw:source>docs/books/b16-people/08-who-owns-workforce-readiness.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b16-people/svg/ch08-who-owns-readiness.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="cl-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#2c86f5"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="930" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Who Gets People Ready?</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Many offices help. Each one has its own part.</text>
+</g>
+<g id="they-decide-30" data-name="they-decide-30">
+<rect x="30" y="134" width="1476" height="200" rx="13" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<text x="54" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">They decide</text>
+</g>
+<g id="cio-54-190" data-name="cio-54-190">
+<rect x="53" y="192" width="466" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="191.5" width="464" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="190" width="464" height="128" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(74 212) scale(1.58)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-orange)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
+<text x="168" y="259.54" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.83" font-weight="700" fill="#a04a00">CIO</text>
+<text x="168" y="295.04" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Pays for it</text>
+</g>
+<g id="ciso-536-190" data-name="ciso-536-190">
+<rect x="535" y="192" width="466" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="536" y="191.5" width="464" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="536" y="190" width="464" height="128" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(556 212) scale(1.58)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-orange)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="650" y="259.54" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.83" font-weight="700" fill="#a04a00">CISO</text>
+<text x="650" y="295.04" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Sets the security rules</text>
+</g>
+<g id="hr-1018-190" data-name="hr-1018-190">
+<rect x="1017" y="192" width="466" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1018" y="191.5" width="464" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1018" y="190" width="464" height="128" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(1038 212) scale(1.58)"><circle cx="10.5" cy="16" r="5.6" fill="#ea6f0c"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#ea6f0c"/><circle cx="37.5" cy="16" r="5.6" fill="#ea6f0c"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#ea6f0c"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-orange)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-orange)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="1132" y="259.54" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.83" font-weight="700" fill="#a04a00">HR</text>
+<text x="1132" y="295.04" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Job codes, lists and unions</text>
+</g>
+<g id="they-make-it-happen-30" data-name="they-make-it-happen-30">
+<rect x="30" y="350" width="1476" height="200" rx="13" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="54" y="390" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">They make it happen</text>
+</g>
+<g id="training-lead-54-406" data-name="training-lead-54-406">
+<rect x="53" y="408" width="466" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="407.5" width="464" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="406" width="464" height="128" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-book-open-48-filled-1" data-fmw-icon="fluent/book_open_48_filled.svg" data-fmw-icon-sha256="c980c776efbfdfc32b61c3a5cb656990d9aa1710aad0af5dc0295a0fc357d3cf" transform="translate(67.04 421.04) scale(1.87340)" fill="url(#ci-blue)"><path d="M20 8c1.58 0 3 .66 4 1.73A5.5 5.5 0 0 1 28 8h13a3 3 0 0 1 3 3v26a3 3 0 0 1-3 3H28c-1.58 0-3-.66-4-1.73A5.5 5.5 0 0 1 20 40H7a3 3 0 0 1-3-3V11a3 3 0 0 1 3-3zm2.5 26.5v-21A2.5 2.5 0 0 0 20 11H7v26h13a2.5 2.5 0 0 0 2.5-2.5m3-21v21A2.5 2.5 0 0 0 28 37h13V11H28a2.5 2.5 0 0 0-2.5 2.5"/></g>
+<text x="168" y="475.54" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.83" font-weight="700" fill="#0b3fb8">Training lead</text>
+<text x="168" y="511.04" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Builds the classes</text>
+</g>
+<g id="program-office-536-406" data-name="program-office-536-406">
+<rect x="535" y="408" width="466" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="536" y="407.5" width="464" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="536" y="406" width="464" height="128" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-map-24-filled-1" data-fmw-icon="fluent/map_24_filled.svg" data-fmw-icon-sha256="43424810d4514c8017251cb40b8856878fdf9cc8463ad8f958afded2ab12165c" transform="translate(549.04 421.04) scale(3.74680)" fill="url(#ci-blue)"><path d="M8.5 4.36v12.46l-4.32 3.04a.75.75 0 0 1-1.17-.5L3 19.24V8.62q0-.33.24-.55L3.32 8zm12.5.29v10.73q0 .33-.24.55l-.08.07-5.18 3.64V7.17l4.32-3.03a.75.75 0 0 1 1.17.5m-11-.3 4 2.82v12.47l-4-2.82z"/></g>
+<text x="650" y="475.54" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.83" font-weight="700" fill="#0b3fb8">Program office</text>
+<text x="650" y="511.04" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Adds it to each gate</text>
+</g>
+<g id="security-officer-1018-406" data-name="security-officer-1018-406">
+<rect x="1017" y="408" width="466" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1018" y="407.5" width="464" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1018" y="406" width="464" height="128" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-doc-check-1" data-fmw-original="fmw:color:doc-check" transform="translate(1038 428) scale(1.58)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-blue)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-blue)"/><path d="M15.5 18.5H27M15.5 25H24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 34L24.6 38.4L33 29" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1132" y="475.54" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.83" font-weight="700" fill="#0b3fb8">Security officer</text>
+<text x="1132" y="511.04" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Checks the record (ISSO)</text>
+</g>
+<g id="they-support-it-30" data-name="they-support-it-30">
+<rect x="30" y="566" width="1476" height="200" rx="13" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="54" y="606" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">They support it</text>
+</g>
+<g id="managers-54-622" data-name="managers-54-622">
+<rect x="53" y="624" width="466" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="623.5" width="464" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="622" width="464" height="128" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(74 644) scale(1.58)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-slate)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-slate)"/></g>
+<text x="168" y="691.54" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.83" font-weight="700" fill="#33475f">Managers</text>
+<text x="168" y="727.04" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Give people time to learn</text>
+</g>
+<g id="help-desk-536-622" data-name="help-desk-536-622">
+<rect x="535" y="624" width="466" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="536" y="623.5" width="464" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="536" y="622" width="464" height="128" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-headset-48-filled-1" data-fmw-icon="fluent/headset_48_filled.svg" data-fmw-icon-sha256="5b9768263ed35b01eece8266e5e5d57bd9476d22f52932c2401018fb2ce1b8f3" transform="translate(549.04 637.04) scale(1.87340)" fill="url(#ci-slate)"><path d="M12.5 18a11.5 11.5 0 1 1 23 0v2h-5.25C29.01 20 28 21 28 22.25v7.5c0 1.24 1 2.25 2.25 2.25h3.5C36.1 32 38 30.1 38 27.75V18a14 14 0 1 0-28 0v14c0 4.56 3.7 8.25 8.25 8.25h.9a5 5 0 1 0 0-2.5h-.9A5.75 5.75 0 0 1 12.5 32v-.38q.8.38 1.75.38h3.5c1.24 0 2.25-1 2.25-2.25v-7.5c0-1.24-1-2.25-2.25-2.25H12.5z"/></g>
+<text x="650" y="691.54" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.83" font-weight="700" fill="#33475f">Help desk</text>
+<text x="650" y="727.04" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Learns first</text>
+</g>
+<g id="communications-1018-622" data-name="communications-1018-622">
+<rect x="1017" y="624" width="466" height="131" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1018" y="623.5" width="464" height="129.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1018" y="622" width="464" height="128" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-megaphone-loud-48-filled-1" data-fmw-icon="fluent/megaphone_loud_48_filled.svg" data-fmw-icon-sha256="51fbf9f1552a1adcc77253b6a42be1792dab3b75e330bbee1195061b61476c94" transform="translate(1031.04 637.04) scale(1.87340)" fill="url(#ci-slate)"><path d="M18.62 8.44a4.25 4.25 0 0 1 6.7-.81l14.6 14.96.19.2a4.25 4.25 0 0 1-1.2 6.5l-.24.13-7.2 3.31q.52 1.3.53 2.77a7.5 7.5 0 0 1-14.13 3.51l-3.46 1.6c-1.5.7-3.27.44-4.52-.62l-.25-.22-2.37-2.35a4.25 4.25 0 0 1-.8-4.93l12.02-23.8zm1.53 29.52a5 5 0 0 0 9.05-4.18zM45.25 15a1.25 1.25 0 0 1 0 2.5h-5a1.25 1.25 0 0 1 0-2.5zm-4.38-9.63a1.25 1.25 0 0 1 1.76 1.76l-4.5 4.5a1.25 1.25 0 1 1-1.76-1.76zM31.6 2.74a1.25 1.25 0 0 1 2.36.78l-.03.13-1.5 4.5a1.25 1.25 0 0 1-2.38-.8l1.5-4.5z"/></g>
+<text x="1132" y="691.54" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.83" font-weight="700" fill="#33475f">Communications</text>
+<text x="1132" y="727.04" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Gets the word out</text>
+</g>
+<g id="and-every-user-has-a-part-too-36-782" data-name="and-every-user-has-a-part-too-36-782">
+<rect x="35" y="784" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="783.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="782" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-person-2" data-fmw-original="fmw:color:person" transform="translate(56 804) scale(1.62)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-purple)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-purple)"/></g>
+<text x="152" y="852.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">And every user has a part, too</text>
+<text x="152" y="889.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Learn it, use it, and speak up</text>
+</g>
+</svg>
