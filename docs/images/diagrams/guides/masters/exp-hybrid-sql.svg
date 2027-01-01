@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="822" viewBox="0 0 1536 822" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">One Database, Three Things to Keep Fresh</title>
+<desc id="figure-desc">One Database, Three Things to Keep Fresh: Which ones you have depends on the version. 1. The server&#x27;s certificate: Every version. The certificate tool renews it. (Always). 2. The app certificate: SQL Server 2022 only. It lives in Key Vault. (2022). 3. The server&#x27;s own identity: SQL Server 2025. Nothing for you to renew. (2025). How a person gets in: They show a token from Entra ID. The server&#x27;s certificate keeps the line private. Where to head: Version 2025, with its own identity. Then number 2 goes away. The server runs the Azure Arc agent. For SQL Server 2022, the app-registration certificate is uploaded to Entra by the extension only when it is service-managed; otherwise its owner has to. AD CS issues the TLS certificate and CyberArk Certificate Manager installs and renews it. The 2025 managed identity is managed by the Arc agent and needs Windows Server.</desc>
+<metadata id="figure-record">
+  <fmw:id>guides/exp-hybrid-sql</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/explainers/hybrid-credentials.md</fmw:used-in>
+  <fmw:source>docs/books/explainers/hybrid-credentials.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient></defs>
+<rect id="background" width="1536" height="822" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">One Database, Three Things to Keep Fresh</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Which ones you have depends on the version.</text>
+</g>
+<g id="1-the-servers-certificate-134" data-name="1-the-servers-certificate-134">
+<rect x="35" y="136" width="1466" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="1464" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="1464" height="110" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-ribbon-1" data-fmw-original="fmw:color:ribbon" transform="translate(58 155) scale(1.42)"><path d="M14 25L9 45L17.5 41L24 46L30.5 41L39 45L34 25Z" fill="#08734b"/><circle cx="24" cy="17.5" r="15" fill="url(#ci-green)"/><path d="M24 8.5L26.8 14.2L33 15.1L28.5 19.5L29.6 25.7L24 22.8L18.4 25.7L19.5 19.5L15 15.1L21.2 14.2Z" fill="#fff"/></g>
+<text x="148" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#076540">1. The server&#x27;s certificate</text>
+<text x="600" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="400" fill="#1f2a44">Every version. The certificate tool renews it.</text>
+<text x="1476" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#0a7a4b" text-anchor="end">Always</text>
+</g>
+<g id="2-the-app-certificate-262" data-name="2-the-app-certificate-262">
+<rect x="35" y="264" width="1466" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="263.5" width="1464" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="262" width="1464" height="110" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(51.77 276.77) scale(2.51430)" fill="url(#ci-orange)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="148" y="326" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#a04a00">2. The app certificate</text>
+<text x="600" y="326" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="400" fill="#1f2a44">SQL Server 2022 only. It lives in Key Vault.</text>
+<text x="1476" y="326" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#d96a10" text-anchor="end">2022</text>
+</g>
+<g id="3-the-servers-own-identity-390" data-name="3-the-servers-own-identity-390">
+<rect x="35" y="392" width="1466" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="391.5" width="1464" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="390" width="1464" height="110" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(51.77 404.77) scale(3.35240)" fill="url(#ci-blue)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="148" y="454" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8">3. The server&#x27;s own identity</text>
+<text x="600" y="454" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="400" fill="#1f2a44">SQL Server 2025. Nothing for you to renew.</text>
+<text x="1476" y="454" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#1158dc" text-anchor="end">2025</text>
+</g>
+<g id="how-a-person-gets-in-36-530" data-name="how-a-person-gets-in-36-530">
+<rect x="35" y="532" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="531.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="530" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(56 552) scale(1.62)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-purple)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-purple)"/></g>
+<text x="152" y="600.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">How a person gets in</text>
+<text x="152" y="637.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">They show a token from Entra ID. The server&#x27;s certificate keeps the line private.</text>
+</g>
+<g id="where-to-head-36-674" data-name="where-to-head-36-674">
+<rect x="35" y="676" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="675.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="674" width="1464" height="126" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-sync-24-filled-1" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(48.86 688.86) scale(3.84540)" fill="url(#ci-green)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<text x="152" y="744.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">Where to head</text>
+<text x="152" y="781.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Version 2025, with its own identity. Then number 2 goes away.</text>
+</g>
+</svg>
