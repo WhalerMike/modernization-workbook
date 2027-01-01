@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="692" viewBox="0 0 1536 692" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Staged rollout is a test, not a home</title>
+<desc id="figure-desc">Staged rollout lets some users try certificate sign-in while the rest stay on AD FS. Five steps. Prepare the trust store, CRLs and matches. Pilot with 10 to 20 users on mixed cards and devices. Grow, with at most 10 groups and 200 users when a group is new. Convert the whole domain to managed sign-in. Clean up by removing the rollout groups. Plan for people without a working card: give them a Temporary Access Pass or another method before you start.</desc>
+<metadata id="figure-record">
+  <fmw:id>b07-pki/ch06-staged-rollout</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b07-pki/06-device-and-user-certificates.md</fmw:used-in>
+  <fmw:source>docs/books/b07-pki/06-device-and-user-certificates.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="692" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Staged Rollout Is a Test, Not a Home</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">It lets some users try certificate sign-in while the rest stay on AD FS.</text>
+</g>
+<g id="prepare-134" data-name="prepare-134">
+<rect x="35" y="136" width="266" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="264" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="264" height="370" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="74" cy="174" r="25" fill="#5b6f8c"/>
+<text x="74" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(122 186) scale(1.92)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-slate)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="168" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f" text-anchor="middle">Prepare</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="168" y="369.05" font-weight="400" fill="#1f2a44">Trust store, CRLs and</tspan><tspan x="168" y="397.85" font-weight="400" fill="#1f2a44">matches</tspan></text>
+</g>
+<g id="pilot-134" data-name="pilot-134">
+<rect x="335" y="136" width="266" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="336" y="135.5" width="264" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="336" y="134" width="264" height="370" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="374" cy="174" r="25" fill="#1158dc"/>
+<text x="374" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(422 186) scale(1.92)"><circle cx="10.5" cy="16" r="5.6" fill="#2c86f5"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#2c86f5"/><circle cx="37.5" cy="16" r="5.6" fill="#4a14c6"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4a14c6"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="468" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8" text-anchor="middle">Pilot</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="468" y="369.05" font-weight="400" fill="#1f2a44">10 to 20 users, mixed</tspan><tspan x="468" y="397.85" font-weight="400" fill="#1f2a44">cards and devices</tspan></text>
+</g>
+<g id="grow-134" data-name="grow-134">
+<rect x="635" y="136" width="266" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="636" y="135.5" width="264" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="636" y="134" width="264" height="370" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="674" cy="174" r="25" fill="#1158dc"/>
+<text x="674" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<g id="icon-fluent-arrow-up-48-filled-1" data-fmw-icon="fluent/arrow_up_48_filled.svg" data-fmw-icon-sha256="3fc5a91d61c9848b1f0aa62796ae29846e719692378afa41ce41f7a84cf47089" transform="translate(713.57 177.57) scale(2.26780)" fill="url(#ci-blue)"><path d="M24 44.25a1.5 1.5 0 0 1-1.5-1.5V10.91l-12.18 12.4a1.5 1.5 0 1 1-2.14-2.11l14.75-15 .02-.02a1.5 1.5 0 0 1 2.14.04L39.82 21.2a1.5 1.5 0 1 1-2.14 2.1L25.5 10.91v31.84c0 .83-.67 1.5-1.5 1.5"/></g>
+<text x="768" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8" text-anchor="middle">Grow</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="768" y="369.05" font-weight="400" fill="#1f2a44">At most 10 groups;</tspan><tspan x="768" y="397.85" font-weight="400" fill="#1f2a44">200 users when a</tspan><tspan x="768" y="426.65" font-weight="400" fill="#1f2a44">group is new</tspan></text>
+</g>
+<g id="convert-134" data-name="convert-134">
+<rect x="935" y="136" width="266" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="936" y="135.5" width="264" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="936" y="134" width="264" height="370" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<circle cx="974" cy="174" r="25" fill="#0a7a4b"/>
+<text x="974" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<g id="icon-fluent-rocket-48-filled-1" data-fmw-icon="fluent/rocket_48_filled.svg" data-fmw-icon-sha256="0d2b53b75c16ca861dcbeedb3bacd8d2deb1846f1a8216d7abc76b5b14a13d31" transform="translate(1013.57 177.57) scale(2.26780)" fill="url(#ci-green)"><path d="M14.37 38.87a1.25 1.25 0 0 1 1.76 1.76l-2.5 2.5a1.25 1.25 0 1 1-1.76-1.76zm-3.5-3.5a1.25 1.25 0 0 1 1.76 1.76l-4.5 4.5a1.25 1.25 0 1 1-1.76-1.76zM36.75 5C40.2 5 43 7.8 43 11.25v1.54c0 4.3-1.71 8.44-4.76 11.49l-1.35 1.34a7.25 7.25 0 0 1-1 9l-3 3.01c-.5.5-1.29.5-1.77 0l-3.14-3.13c-1.27.98-3.11.89-4.28-.28l-.42-.43-2.21 3.61a1.25 1.25 0 0 1-1.95.23l-8.75-8.75a1.25 1.25 0 0 1 .23-1.95l3.6-2.2-.42-.43a3.25 3.25 0 0 1-.28-4.28l-3.13-3.14a1.25 1.25 0 0 1 0-1.76l3-3.01a7.25 7.25 0 0 1 9-1l1.35-1.35A16.3 16.3 0 0 1 35.22 5zM7.37 31.87a1.25 1.25 0 1 1 1.76 1.76l-2.5 2.5a1.25 1.25 0 1 1-1.76-1.76zM35.2 7.5c-3.64 0-7.14 1.45-9.72 4.03l-9.94 9.94c-.3.3-.3.77 0 1.06l9.92 9.92c.3.3.77.3 1.06 0l9.94-9.94a13.8 13.8 0 0 0 4.03-9.72v-1.54a3.75 3.75 0 0 0-3.75-3.75zm-5.71 6a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
+<text x="1068" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540" text-anchor="middle">Convert</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="1068" y="369.05" font-weight="400" fill="#1f2a44">Move the whole</tspan><tspan x="1068" y="397.85" font-weight="400" fill="#1f2a44">domain to managed</tspan><tspan x="1068" y="426.65" font-weight="400" fill="#1f2a44">sign-in</tspan></text>
+</g>
+<g id="clean-up-134" data-name="clean-up-134">
+<rect x="1235" y="136" width="266" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1236" y="135.5" width="264" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1236" y="134" width="264" height="370" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="1274" cy="174" r="25" fill="#5b6f8c"/>
+<text x="1274" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<g id="icon-fluent-archive-48-filled-1" data-fmw-icon="fluent/archive_48_filled.svg" data-fmw-icon-sha256="fc7bf5cb388bd6c247e787641ed08f9ac109e23b4023ac67b8e17b03b8dc6469" transform="translate(1313.57 177.57) scale(2.26780)" fill="url(#ci-slate)"><path d="M8 17.4q.48.1 1 .1h30q.52 0 1-.1v18.35C40 39.2 37.2 42 33.75 42h-19.5A6.25 6.25 0 0 1 8 35.75zM20.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5zM39 6a3 3 0 0 1 3 3v3.5a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/></g>
+<text x="1368" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f" text-anchor="middle">Clean up</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="1368" y="369.05" font-weight="400" fill="#1f2a44">Remove the rollout</tspan><tspan x="1368" y="397.85" font-weight="400" fill="#1f2a44">groups</tspan></text>
+</g>
+<g id="plan-for-people-without-a-working-card-36-536" data-name="plan-for-people-without-a-working-card-36-536">
+<rect x="35" y="538" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="537.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="536" width="1464" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-person-warning-48-filled-1" data-fmw-icon="fluent/person_warning_48_filled.svg" data-fmw-icon-sha256="98d7bb7b2d83c50b47ad0e3e7f9a38f0803c5549a46588569864cce9153b62c9" transform="translate(48.86 550.86) scale(1.92270)" fill="url(#ci-orange)"><path d="M24 4a10 10 0 1 0 0 20 10 10 0 0 0 0-20M12.25 28A4.25 4.25 0 0 0 8 32.25V33c0 3.76 1.94 6.57 4.92 8.38 2.47 1.5 5.64 2.33 9.1 2.56-.08-.8.06-1.66.46-2.46L29.22 28zm31.24 18h-17a2.5 2.5 0 0 1-2.23-3.62l8.5-17a2.5 2.5 0 0 1 4.47 0l8.5 17A2.5 2.5 0 0 1 43.49 46M36 31a1 1 0 1 0-2 0v6a1 1 0 1 0 2 0zm-1 11.25a1.25 1.25 0 1 0 0-2.5 1.25 1.25 0 0 0 0 2.5"/></g>
+<text x="152" y="606.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Plan for people without a working card</text>
+<text x="152" y="643.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Give them a Temporary Access Pass or another method before you start</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M303 319L318.7 319" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M316.5 308.0L333.0 319.0L316.5 330.0Z" fill="#5b6f8c"/>
+<path d="M603 319L618.7 319" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M616.5 308.0L633.0 319.0L616.5 330.0Z" fill="#5b6f8c"/>
+<path d="M903 319L918.7 319" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M916.5 308.0L933.0 319.0L916.5 330.0Z" fill="#5b6f8c"/>
+<path d="M1203 319L1218.7 319" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1216.5 308.0L1233.0 319.0L1216.5 330.0Z" fill="#5b6f8c"/>
+</g>
+</svg>

@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1094" viewBox="0 0 1536 1094" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">What the lifecycle platform connects to</title>
+<desc id="figure-desc">What CyberArk Certificate Manager connects to. In the center, the platform holds inventory, owners and policy, and requests, renews, installs and revokes. Issuers: AD CS, enterprise or standalone; public CAs such as DigiCert and Sectigo; and AWS Private CA and ACM. Where certificates are installed: Windows and IIS without an agent; appliances such as F5, NetScaler and Palo Alto; key stores in PEM, Java and PKCS 12; and cloud and Kubernetes, through Key Vault, AWS and cert-manager. Also connected: Microsoft Entra ID for console sign-in with SAML or OIDC and SCIM; the CyberArk vault for target passwords; self-service requests through ACME, EST, SCEP and REST; the SIEM, by syslog over TLS on port 6514; optionally ServiceNow, through a third-party app and a MID Server; and Kubernetes discovery, which needs the SaaS and so leaves the agency boundary.</desc>
+<metadata id="figure-record">
+  <fmw:id>b07-pki/appC-integrations</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b07-pki/appendix-c-anatomy-of-the-clm-platform.md</fmw:used-in>
+  <fmw:source>docs/books/b07-pki/appendix-c-anatomy-of-the-clm-platform.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b07-pki/svg/appC-integrations.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="cl-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fae78"/><stop offset="1" stop-color="#15945c"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="1094" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">What the Lifecycle Platform Connects To</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Issuers on one side, the places certificates are installed on the other.</text>
+</g>
+<g id="cyberark-certificate-manager" data-name="cyberark-certificate-manager">
+<rect x="547" y="136" width="442" height="583" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="548" y="135.5" width="440" height="581.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="548" y="134" width="440" height="580" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M548 200V144a10 10 0 0 1 10-10H978a10 10 0 0 1 10 10V200Z" fill="url(#hO)"/>
+<text x="768" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">CyberArk Certificate Manager</text>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(703 218) scale(2.71)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-orange)" fill-rule="evenodd"/></g>
+<text x="768" y="380" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#a04a00" text-anchor="middle">The platform</text>
+<circle cx="576" cy="411.8" r="4.08" fill="#d96a10"/>
+<text x="592.8" y="419.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Inventory, owners and policy</text>
+<circle cx="576" cy="454.04" r="4.08" fill="#d96a10"/>
+<text x="592.8" y="461.96" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Request and renew</text>
+<circle cx="576" cy="496.28" r="4.08" fill="#d96a10"/>
+<text x="592.8" y="504.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Install</text>
+<circle cx="576" cy="538.52" r="4.08" fill="#d96a10"/>
+<text x="592.8" y="546.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Revoke</text>
+</g>
+<g id="issuers-30" data-name="issuers-30">
+<rect x="30" y="134" width="440" height="580" rx="13" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="54" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">Issuers</text>
+</g>
+<g id="where-they-are-installed-1066" data-name="where-they-are-installed-1066">
+<rect x="1066" y="134" width="440" height="580" rx="13" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="1090" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Where they are installed</text>
+</g>
+<g id="ad-cs-50-200" data-name="ad-cs-50-200">
+<rect x="49" y="202" width="402" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="50" y="201.5" width="400" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="50" y="200" width="400" height="150" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(63.95 215.95) scale(3.25380)" fill="url(#ci-blue)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="154" y="264" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b3fb8">AD CS</text>
+<text x="72" y="316.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Enterprise or standalone</text>
+</g>
+<g id="public-cas-50-368" data-name="public-cas-50-368">
+<rect x="49" y="370" width="402" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="50" y="369.5" width="400" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="50" y="368" width="400" height="150" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(70 390) scale(1.38)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#2c86f5" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#2c86f5" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#2c86f5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="154" y="432" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b3fb8">Public CAs</text>
+<text x="72" y="484.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">DigiCert, Sectigo and others</text>
+</g>
+<g id="aws-50-536" data-name="aws-50-536">
+<rect x="49" y="538" width="402" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="50" y="537.5" width="400" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="50" y="536" width="400" height="150" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(70 558) scale(1.38)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-blue)"/></g>
+<text x="154" y="600" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b3fb8">AWS</text>
+<text x="72" y="652.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Private CA and ACM</text>
+</g>
+<g id="windows-and-iis-1086-190" data-name="windows-and-iis-1086-190">
+<rect x="1085" y="192" width="402" height="123" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1086" y="191.5" width="400" height="121.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1086" y="190" width="400" height="120" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-window-1" data-fmw-original="fmw:color:window" transform="translate(1106 212) scale(1.08)"><rect x="3" y="5" width="42" height="38" rx="5" fill="url(#ci-green)"/><rect x="7.5" y="15" width="33" height="23.5" rx="1.5" fill="#fff"/><circle cx="9.5" cy="10" r="1.7" fill="#fff"/><circle cx="15" cy="10" r="1.7" fill="#fff"/><circle cx="20.5" cy="10" r="1.7" fill="#fff"/></g>
+<text x="1176" y="246.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#076540">Windows and IIS</text>
+<text x="1108" y="292" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">Without an agent</text>
+</g>
+<g id="appliances-1086-319" data-name="appliances-1086-319">
+<rect x="1085" y="321" width="402" height="123" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1086" y="320.5" width="400" height="121.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1086" y="319" width="400" height="120" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-box-48-filled-1" data-fmw-icon="fluent/box_48_filled.svg" data-fmw-icon-sha256="45ccd66377ea6d4fcfd4fb1c157fa835a8319cf381e31ef488904b6198acbac1" transform="translate(1101.24 336.24) scale(1.28180)" fill="url(#ci-green)"><path d="M26.32 4.83a6.3 6.3 0 0 0-4.64 0l-5.3 2.12 18.75 7.5 7.34-2.93a4 4 0 0 0-1.14-.69zm5.44 10.97L13.02 8.3l-6.35 2.53q-.63.26-1.14.69L24 18.9zM4 14.78q0-.58.15-1.12l18.6 7.44v22.39a6 6 0 0 1-1.07-.32l-15-6A4.25 4.25 0 0 1 4 33.21zm22.32 28.39q-.52.2-1.07.32v-22.4l18.6-7.43q.15.54.15 1.12v18.44c0 1.74-1.06 3.3-2.67 3.94z"/></g>
+<text x="1176" y="375.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#076540">Appliances</text>
+<text x="1108" y="421" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">F5, NetScaler, Palo Alto</text>
+</g>
+<g id="key-stores-1086-448" data-name="key-stores-1086-448">
+<rect x="1085" y="450" width="402" height="123" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1086" y="449.5" width="400" height="121.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1086" y="448" width="400" height="120" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-folder-1" data-fmw-original="fmw:color:folder" transform="translate(1106 470) scale(1.08)"><path d="M3 11A3.5 3.5 0 0 1 6.5 7.5H17.5L22 12H41.5A3.5 3.5 0 0 1 45 15.5V20H3Z" fill="url(#ci-green)"/><path d="M3 17.5H45V37.5A3.5 3.5 0 0 1 41.5 41H6.5A3.5 3.5 0 0 1 3 37.5Z" fill="url(#cl-green)"/></g>
+<text x="1176" y="504.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#076540">Key stores</text>
+<text x="1108" y="550" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">PEM, Java, PKCS 12</text>
+</g>
+<g id="cloud-and-kubernetes-1086-577" data-name="cloud-and-kubernetes-1086-577">
+<rect x="1085" y="579" width="402" height="123" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1086" y="578.5" width="400" height="121.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1086" y="577" width="400" height="120" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-cloud-2" data-fmw-original="fmw:color:cloud" transform="translate(1106 599) scale(1.08)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-green)"/></g>
+<text x="1176" y="633.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#076540">Cloud and Kubernetes</text>
+<text x="1108" y="679" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">Key Vault, AWS, cert-manager</text>
+</g>
+<g id="microsoft-entra-id-36-752" data-name="microsoft-entra-id-36-752">
+<rect x="35" y="754" width="466" height="149" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="753.5" width="464" height="147.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="752" width="464" height="146" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-entra-id-1" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(56 774) scale(3.88889)">
+<path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
+  <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
+  <polygon points="4.636 10.199 4.688 10.231 9 12.927 9.001 12.927 9.001 12.927 9.001 5.276 9 5.275 4.636 10.199" fill="#cbf8ff"/>
+  <path d="m17.324,12.078c.751-.469.902-1.457.323-2.111l-4.921-5.551c-.397-.185-.842-.291-1.313-.291-.925,0-1.752.399-2.302,1.026l-.109.123h0s4.364,4.924,4.364,4.924h0s0,0,0,0l-4.365,2.728v4.073c.287,0,.573-.078.823-.234l7.5-4.688Z" fill="#074793"/>
+  <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
+  <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
+</g>
+<text x="144" y="786" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Console sign-in</text>
+<text x="144" y="816" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#33475f">Microsoft Entra ID</text>
+<text x="144" y="850" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">SAML or OIDC, and SCIM</text>
+</g>
+<g id="cyberark-vault-536-752" data-name="cyberark-vault-536-752">
+<rect x="535" y="754" width="466" height="149" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="536" y="753.5" width="464" height="147.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="536" y="752" width="464" height="146" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-lock-closed-48-filled-1" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(549.59 767.59) scale(1.72550)" fill="url(#ci-slate)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text x="644" y="786" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Target passwords</text>
+<text x="644" y="816" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#33475f">CyberArk vault</text>
+<text x="644" y="850" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Through the Credential Provider</text>
+</g>
+<g id="acme-est-scep-rest-1036-752" data-name="acme-est-scep-rest-1036-752">
+<rect x="1035" y="754" width="466" height="149" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036" y="753.5" width="464" height="147.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036" y="752" width="464" height="146" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-up-48-filled-1" data-fmw-icon="fluent/arrow_up_48_filled.svg" data-fmw-icon-sha256="3fc5a91d61c9848b1f0aa62796ae29846e719692378afa41ce41f7a84cf47089" transform="translate(1049.59 767.59) scale(1.72550)" fill="url(#ci-slate)"><path d="M24 44.25a1.5 1.5 0 0 1-1.5-1.5V10.91l-12.18 12.4a1.5 1.5 0 1 1-2.14-2.11l14.75-15 .02-.02a1.5 1.5 0 0 1 2.14.04L39.82 21.2a1.5 1.5 0 1 1-2.14 2.1L25.5 10.91v31.84c0 .83-.67 1.5-1.5 1.5"/></g>
+<text x="1144" y="786" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Self-service requests</text>
+<text x="1144" y="816" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#33475f">ACME, EST, SCEP, REST</text>
+<text x="1144" y="850" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">certbot, win-acme, devices</text>
+</g>
+<g id="siem-36-918" data-name="siem-36-918">
+<rect x="35" y="920" width="466" height="149" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="919.5" width="464" height="147.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="918" width="464" height="146" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(49.59 933.59) scale(1.72550)" fill="url(#ci-purple)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="144" y="952" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Events</text>
+<text x="144" y="982" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#5a1fcf">SIEM</text>
+<text x="144" y="1016" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Syslog over TLS, port 6514</text>
+</g>
+<g id="servicenow-536-918" data-name="servicenow-536-918">
+<rect x="535" y="920" width="466" height="149" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="536" y="919.5" width="464" height="147.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="536" y="918" width="464" height="146" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-headset-48-filled-1" data-fmw-icon="fluent/headset_48_filled.svg" data-fmw-icon-sha256="5b9768263ed35b01eece8266e5e5d57bd9476d22f52932c2401018fb2ce1b8f3" transform="translate(549.59 933.59) scale(1.72550)" fill="url(#ci-slate)"><path d="M12.5 18a11.5 11.5 0 1 1 23 0v2h-5.25C29.01 20 28 21 28 22.25v7.5c0 1.24 1 2.25 2.25 2.25h3.5C36.1 32 38 30.1 38 27.75V18a14 14 0 1 0-28 0v14c0 4.56 3.7 8.25 8.25 8.25h.9a5 5 0 1 0 0-2.5h-.9A5.75 5.75 0 0 1 12.5 32v-.38q.8.38 1.75.38h3.5c1.24 0 2.25-1 2.25-2.25v-7.5c0-1.24-1-2.25-2.25-2.25H12.5z"/></g>
+<text x="644" y="952" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Optional</text>
+<text x="644" y="982" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#33475f">ServiceNow</text>
+<text x="644" y="1016" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Third-party app, MID Server</text>
+</g>
+<g id="needs-the-saas-1036-918" data-name="needs-the-saas-1036-918">
+<rect x="1035" y="920" width="466" height="149" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036" y="919.5" width="464" height="147.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036" y="918" width="464" height="146" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(1056 940) scale(1.46)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#33486e" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#33486e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1144" y="952" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Discovery in Kubernetes</text>
+<text x="1144" y="982" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#33475f">Needs the SaaS</text>
+<text x="1144" y="1016" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Leaves the agency boundary</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M490.9 424L527.1 424" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M524.5 411L544 424L524.5 437Z" fill="#1158dc"/>
+<path d="M493.5 411L474 424L493.5 437Z" fill="#1158dc"/>
+<path d="M992 424L1045.1 424" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1042.5 411L1062 424L1042.5 437Z" fill="#0a7a4b"/>
+</g>
+</svg>

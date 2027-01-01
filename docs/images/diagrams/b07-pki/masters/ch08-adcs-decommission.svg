@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1022" viewBox="0 0 1536 1022" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Retiring an AD CS CA in nine steps</title>
+<desc id="figure-desc">The gate to start: cutover is complete, 30 days have passed without incident, and what stays is documented. Nine steps. One, confirm nothing still depends on the CA. Two, stop issuing: remove templates, unlink autoenrollment and deny requests. Three, back up the database and key and archive them. Four, revoke and publish a last CRL, valid past the last revoked certificate. Five, uninstall NDES and web services before the CA. Six, remove trust from Entra, Intune, NTAuth and the lifecycle platform. Seven, keep the CRL and AIA addresses answering until the last expiry. Eight, clean up domain controllers once they hold new certificates. Nine, record it in the evidence repository. With bring your own CA, the root stays, and so does any CA that signed the cloud issuing CA; both keep publishing CRLs.</desc>
+<metadata id="figure-record">
+  <fmw:id>b07-pki/ch08-adcs-decommission</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b07-pki/08-lifecycle-monitoring-and-decommissioning.md</fmw:used-in>
+  <fmw:source>docs/books/b07-pki/08-lifecycle-monitoring-and-decommissioning.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b07-pki/svg/ch08-adcs-decommission.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="cl-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fae78"/><stop offset="1" stop-color="#15945c"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="1022" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Retiring an AD CS CA in Nine Steps</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Slowly, because certificates it issued may still be in use.</text>
+</g>
+<g id="ready-to-start-36-134" data-name="ready-to-start-36-134">
+<rect x="35" y="136" width="1466" height="123" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="1464" height="121.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="1464" height="120" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-lock-open-48-filled-1" data-fmw-icon="fluent/lock_open_48_filled.svg" data-fmw-icon-sha256="b95bb54234c7f7a49e1a06ee425e46ab01a011fa8980471c2fedcb6169fbbddb" transform="translate(49.04 149.04) scale(1.87340)" fill="url(#ci-orange)"><path d="M37 4a9 9 0 0 1 9 9v1.75a1.25 1.25 0 1 1-2.5 0V13a6.5 6.5 0 1 0-13 0v5h2.25C36.2 18 39 20.8 39 24.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5C9 20.8 11.8 18 15.25 18H28v-5a9 9 0 0 1 9-9M24 28.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
+<text x="150" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Gate</text>
+<text x="150" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Ready to start?</text>
+<text x="150" y="234" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Cutover is complete, 30 days have passed without incident, and what stays is documented</text>
+</g>
+<g id="confirm-36-290" data-name="confirm-36-290">
+<rect x="35" y="292" width="466" height="161" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="291.5" width="464" height="159.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="290" width="464" height="158" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(56 312) scale(1.5)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#33486e" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#33486e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="146" y="324" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Step 1</text>
+<text x="146" y="354" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#33475f">Confirm</text>
+<text x="146" y="388" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Nothing still depends on it</text>
+</g>
+<g id="stop-issuing-536-290" data-name="stop-issuing-536-290">
+<rect x="535" y="292" width="466" height="161" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="536" y="291.5" width="464" height="159.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="536" y="290" width="464" height="158" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(549.40 305.40) scale(1.77480)" fill="url(#ci-slate)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="646" y="324" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Step 2</text>
+<text x="646" y="354" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#33475f">Stop issuing</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="646" y="388" font-weight="400" fill="#1f2a44">Remove templates, unlink</tspan><tspan x="646" y="415.3" font-weight="400" fill="#1f2a44">autoenrollment, deny requests</tspan></text>
+</g>
+<g id="back-up-1036-290" data-name="back-up-1036-290">
+<rect x="1035" y="292" width="466" height="161" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036" y="291.5" width="464" height="159.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036" y="290" width="464" height="158" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-archive-48-filled-1" data-fmw-icon="fluent/archive_48_filled.svg" data-fmw-icon-sha256="fc7bf5cb388bd6c247e787641ed08f9ac109e23b4023ac67b8e17b03b8dc6469" transform="translate(1049.40 305.40) scale(1.77480)" fill="url(#ci-purple)"><path d="M8 17.4q.48.1 1 .1h30q.52 0 1-.1v18.35C40 39.2 37.2 42 33.75 42h-19.5A6.25 6.25 0 0 1 8 35.75zM20.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5zM39 6a3 3 0 0 1 3 3v3.5a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/></g>
+<text x="1146" y="324" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Step 3</text>
+<text x="1146" y="354" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#5a1fcf">Back up</text>
+<text x="1146" y="388" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Database and key, archived</text>
+</g>
+<g id="revoke-last-crl-36-480" data-name="revoke-last-crl-36-480">
+<rect x="35" y="482" width="466" height="161" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="481.5" width="464" height="159.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="480" width="464" height="158" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-calendar-ltr-48-filled-1" data-fmw-icon="fluent/calendar_ltr_48_filled.svg" data-fmw-icon-sha256="bd50b4aacec7025e03addee40cfbae64062cc109a9719b76b61f80c25eaf55e0" transform="translate(49.40 495.40) scale(1.77480)" fill="url(#ci-orange)"><path d="M6 12.25C6 8.8 8.8 6 12.25 6h23.5C39.2 6 42 8.8 42 12.25V14H6zm0 4.25v19.25C6 39.2 8.8 42 12.25 42h23.5C39.2 42 42 39.2 42 35.75V16.5zm12 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m6 2.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M15.5 34a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0"/></g>
+<text x="146" y="514" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Step 4</text>
+<text x="146" y="544" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#a04a00">Revoke, last CRL</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="146" y="578" font-weight="400" fill="#1f2a44">Valid past the last revoked</tspan><tspan x="146" y="605.3" font-weight="400" fill="#1f2a44">certificate</tspan></text>
+</g>
+<g id="uninstall-536-480" data-name="uninstall-536-480">
+<rect x="535" y="482" width="466" height="161" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="536" y="481.5" width="464" height="159.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="536" y="480" width="464" height="158" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(549.40 495.40) scale(3.54960)" fill="url(#ci-slate)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="646" y="514" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Step 5</text>
+<text x="646" y="544" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#33475f">Uninstall</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="646" y="578" font-weight="400" fill="#1f2a44">NDES and web services before the</tspan><tspan x="646" y="605.3" font-weight="400" fill="#1f2a44">CA</tspan></text>
+</g>
+<g id="remove-trust-1036-480" data-name="remove-trust-1036-480">
+<rect x="1035" y="482" width="466" height="161" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036" y="481.5" width="464" height="159.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036" y="480" width="464" height="158" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-shield-error-48-filled-1" data-fmw-icon="fluent/shield_error_48_filled.svg" data-fmw-icon-sha256="972d3ccb2ced99ed91f0c270497ded9a63b122ddbcb94b1fd5d6439242951a67" transform="translate(1049.40 495.40) scale(1.77480)" fill="url(#ci-red)"><path d="M23.35 4.18c.4-.25.9-.24 1.3 0C33.4 9.53 40.82 10.5 40.9 10.5c.63.08 1.1.61 1.1 1.24V24c0 6.03-3.08 11.4-8.9 15.54a33 33 0 0 1-8.74 4.41q-.18.05-.36.05a2 2 0 0 1-.36-.05 33 33 0 0 1-8.74-4.42C9.08 35.4 6 30.03 6 24V11.74c0-.63.47-1.16 1.1-1.24.09 0 7.5-.97 16.25-6.32M24 31.25a1.75 1.75 0 1 0 0 3.5 1.75 1.75 0 0 0 0-3.5M24 13c-.69 0-1.25.56-1.25 1.25v12.5a1.25 1.25 0 0 0 2.5 0v-12.5c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="1146" y="514" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">Step 6</text>
+<text x="1146" y="544" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#b01616">Remove trust</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="1146" y="578" font-weight="400" fill="#1f2a44">Entra, Intune, NTAuth and the</tspan><tspan x="1146" y="605.3" font-weight="400" fill="#1f2a44">lifecycle platform</tspan></text>
+</g>
+<g id="keep-answering-36-670" data-name="keep-answering-36-670">
+<rect x="35" y="672" width="466" height="161" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="671.5" width="464" height="159.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="670" width="464" height="158" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(56 692) scale(1.5)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#08734b" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#08734b" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#08734b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="146" y="704" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Step 7</text>
+<text x="146" y="734" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#076540">Keep answering</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="146" y="768" font-weight="400" fill="#1f2a44">CRL and AIA addresses stay until</tspan><tspan x="146" y="795.3" font-weight="400" fill="#1f2a44">the last expiry</tspan></text>
+</g>
+<g id="domain-controllers-536-670" data-name="domain-controllers-536-670">
+<rect x="535" y="672" width="466" height="161" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="536" y="671.5" width="464" height="159.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="536" y="670" width="464" height="158" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="583.59" cy="760.02" rx="26.61" ry="2.06" fill="#0b1a33" opacity=".16"/>
+<path d="M558.88 695.02L580.74 690.25V761.12L558.88 755.61Z" fill="url(#tw-side)"/><path d="M558.88 695.02L579.79 687.68L606.4 690.25V691.54H580.74Z" fill="#5a667a"/>
+<path d="M580.74 690.25H606.4V758.92L580.74 761.12Z" fill="url(#tw-front)"/><path d="M580.74 690.25V761.12" stroke="#7b889d" stroke-width="0.57"/>
+<rect x="583.31" y="695.02" width="20.53" height="4.99" rx="0.38" fill="#0a0e15" stroke="#3d4859" stroke-width="0.24"/>
+<rect x="584.13" y="698.7" width="18.89" height="0.81" rx="0.29" fill="url(#tw-led)"/>
+<rect x="583.31" y="701.05" width="20.53" height="4.99" rx="0.38" fill="#0a0e15" stroke="#3d4859" stroke-width="0.24"/>
+<rect x="584.13" y="704.72" width="18.89" height="0.81" rx="0.29" fill="url(#tw-led)"/>
+<rect x="583.31" y="707.07" width="20.53" height="4.99" rx="0.38" fill="#0a0e15" stroke="#3d4859" stroke-width="0.24"/>
+<rect x="584.13" y="710.74" width="18.89" height="0.81" rx="0.29" fill="url(#tw-led)"/>
+<rect x="583.31" y="713.09" width="20.53" height="4.99" rx="0.38" fill="#0a0e15" stroke="#3d4859" stroke-width="0.24"/>
+<rect x="584.13" y="716.76" width="18.89" height="0.81" rx="0.29" fill="url(#tw-led)"/>
+<rect x="583.31" y="719.11" width="20.53" height="4.99" rx="0.38" fill="#0a0e15" stroke="#3d4859" stroke-width="0.24"/>
+<rect x="584.13" y="722.78" width="18.89" height="0.81" rx="0.29" fill="url(#tw-led)"/>
+<rect x="583.31" y="726.6" width="20.53" height="24.24" rx="0.38" fill="#0a0e15" stroke="#323c4b" stroke-width="0.24"/>
+<rect x="584.33" y="727.93" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="584.33" y="729.94" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="584.33" y="731.96" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="584.33" y="733.98" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="584.33" y="736" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="584.33" y="738.02" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="584.33" y="740.04" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="584.33" y="742.06" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="584.33" y="744.08" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="584.33" y="746.1" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<rect x="584.33" y="748.12" width="18.48" height="0.66" rx="0.15" fill="#2b3442"/>
+<circle cx="593.57" cy="755.24" r="1.24" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.52"/></g>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(580.48 716.48) scale(1.08)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="646" y="704" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Step 8</text>
+<text x="646" y="734" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#33475f">Domain controllers</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="646" y="768" font-weight="400" fill="#1f2a44">Clean up once they hold new</tspan><tspan x="646" y="795.3" font-weight="400" fill="#1f2a44">certificates</tspan></text>
+</g>
+<g id="record-it-1036-670" data-name="record-it-1036-670">
+<rect x="1035" y="672" width="466" height="161" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036" y="671.5" width="464" height="159.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036" y="670" width="464" height="158" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-doc-check-1" data-fmw-original="fmw:color:doc-check" transform="translate(1056 692) scale(1.5)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-green)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-green)"/><path d="M15.5 18.5H27M15.5 25H24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 34L24.6 38.4L33 29" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1146" y="704" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Step 9</text>
+<text x="1146" y="734" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#076540">Record it</text>
+<text x="1146" y="768" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">In the evidence repository</text>
+</g>
+<g id="with-bring-your-own-ca-the-root-stays-36-866" data-name="with-bring-your-own-ca-the-root-stays-36-866">
+<rect x="35" y="868" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="867.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="866" width="1464" height="126" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-lock-closed-48-filled-1" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(48.86 880.86) scale(1.92270)" fill="url(#ci-blue)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text x="152" y="936.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">With bring your own CA, the root stays</text>
+<text x="152" y="973.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">So does any CA that signed the cloud issuing CA. Both keep publishing CRLs.</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M502 369L518.7 369" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M516.5 358L533 369L516.5 380Z" fill="#5b6f8c"/>
+<path d="M1002 369L1018.7 369" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1016.5 358L1033 369L1016.5 380Z" fill="#5b6f8c"/>
+<path d="M1268 450L1268 464L268 464L268 466.3" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M259 464.5L268 478L277 464.5Z" fill="#5b6f8c"/>
+<path d="M502 559L518.7 559" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M516.5 548L533 559L516.5 570Z" fill="#5b6f8c"/>
+<path d="M1002 559L1018.7 559" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1016.5 548L1033 559L1016.5 570Z" fill="#5b6f8c"/>
+<path d="M1268 640L1268 654L268 654L268 656.3" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M259 654.5L268 668L277 654.5Z" fill="#5b6f8c"/>
+<path d="M502 749L518.7 749" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M516.5 738L533 749L516.5 760Z" fill="#5b6f8c"/>
+<path d="M1002 749L1018.7 749" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1016.5 738L1033 749L1016.5 760Z" fill="#5b6f8c"/>
+</g>
+</svg>

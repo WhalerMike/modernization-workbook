@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="534" viewBox="0 0 1536 534" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Trust first, then move, then let go</title>
+<desc id="figure-desc">Four steps in an order where no device loses its connection. First, the server trusts both: add the new chain next to the old one. Then devices get the new certificate while the old one stays in place. Later the old certificate expires; nobody revokes it to force the move. Last, remove the old trust, after the last old certificate is gone.</desc>
+<metadata id="figure-record">
+  <fmw:id>b07-pki/ch07-trust-first</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b07-pki/07-coexistence-and-migration.md</fmw:used-in>
+  <fmw:source>docs/books/b07-pki/07-coexistence-and-migration.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="534" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Trust First, Then Move, Then Let Go</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">In this order, no device loses its connection.</text>
+</g>
+<g id="first" data-name="first">
+<rect x="35" y="136" width="332" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="330" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="330" height="370" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H356a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="201" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">First</text>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(149 218) scale(2.17)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-blue)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="201" y="353.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="600" fill="#0b3fb8" text-anchor="middle">The server trusts both</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" text-anchor="middle"><tspan x="201" y="391.58" font-weight="400" fill="#1f2a44">Add the new chain next to</tspan><tspan x="201" y="423.54" font-weight="400" fill="#1f2a44">the old one</tspan></text>
+</g>
+<g id="then" data-name="then">
+<rect x="413" y="136" width="332" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="414" y="135.5" width="330" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="414" y="134" width="330" height="370" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M414 200V144a10 10 0 0 1 10-10H734a10 10 0 0 1 10 10V200Z" fill="url(#hG)"/>
+<text x="579" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">Then</text>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(527 218) scale(2.17)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-green)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#08734b"/></g>
+<text x="579" y="353.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="600" fill="#076540" text-anchor="middle">Devices get the new one</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" text-anchor="middle"><tspan x="579" y="391.58" font-weight="400" fill="#1f2a44">The old certificate stays in</tspan><tspan x="579" y="423.54" font-weight="400" fill="#1f2a44">place</tspan></text>
+</g>
+<g id="later" data-name="later">
+<rect x="791" y="136" width="332" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="792" y="135.5" width="330" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="792" y="134" width="330" height="370" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M792 200V144a10 10 0 0 1 10-10H1112a10 10 0 0 1 10 10V200Z" fill="url(#hO)"/>
+<text x="957" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">Later</text>
+<g id="icon-fluent-calendar-ltr-48-filled-1" data-fmw-icon="fluent/calendar_ltr_48_filled.svg" data-fmw-icon-sha256="bd50b4aacec7025e03addee40cfbae64062cc109a9719b76b61f80c25eaf55e0" transform="translate(895.47 208.47) scale(2.56360)" fill="url(#ci-orange)"><path d="M6 12.25C6 8.8 8.8 6 12.25 6h23.5C39.2 6 42 8.8 42 12.25V14H6zm0 4.25v19.25C6 39.2 8.8 42 12.25 42h23.5C39.2 42 42 39.2 42 35.75V16.5zm12 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m6 2.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M15.5 34a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0"/></g>
+<text x="957" y="353.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="600" fill="#a04a00" text-anchor="middle">The old one expires</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" text-anchor="middle"><tspan x="957" y="391.58" font-weight="400" fill="#1f2a44">Nobody revokes it to force</tspan><tspan x="957" y="423.54" font-weight="400" fill="#1f2a44">the move</tspan></text>
+</g>
+<g id="last" data-name="last">
+<rect x="1169" y="136" width="332" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1170" y="135.5" width="330" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1170" y="134" width="330" height="370" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M1170 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hSl)"/>
+<text x="1335" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">Last</text>
+<g id="icon-fluent-archive-48-filled-1" data-fmw-icon="fluent/archive_48_filled.svg" data-fmw-icon-sha256="fc7bf5cb388bd6c247e787641ed08f9ac109e23b4023ac67b8e17b03b8dc6469" transform="translate(1273.47 208.47) scale(2.56360)" fill="url(#ci-slate)"><path d="M8 17.4q.48.1 1 .1h30q.52 0 1-.1v18.35C40 39.2 37.2 42 33.75 42h-19.5A6.25 6.25 0 0 1 8 35.75zM20.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5zM39 6a3 3 0 0 1 3 3v3.5a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/></g>
+<text x="1335" y="353.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="600" fill="#33475f" text-anchor="middle">Remove the old trust</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" text-anchor="middle"><tspan x="1335" y="391.58" font-weight="400" fill="#1f2a44">After the last old</tspan><tspan x="1335" y="423.54" font-weight="400" fill="#1f2a44">certificate is gone</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M370 319L391.8 319" stroke="#5b6f8c" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M389.0 305.0L410.0 319.0L389.0 333.0Z" fill="#5b6f8c"/>
+<path d="M748 319L769.8 319" stroke="#5b6f8c" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M767.0 305.0L788.0 319.0L767.0 333.0Z" fill="#5b6f8c"/>
+<path d="M1126 319L1147.8 319" stroke="#5b6f8c" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1145.0 305.0L1166.0 319.0L1145.0 333.0Z" fill="#5b6f8c"/>
+</g>
+</svg>

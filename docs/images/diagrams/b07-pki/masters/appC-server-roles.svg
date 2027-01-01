@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1052" viewBox="0 0 1536 1052" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">The servers behind the lifecycle platform</title>
+<desc id="figure-desc">The server roles of CyberArk Certificate Manager, Self-Hosted: the same software, switched on for different jobs. A load balancer gives one name for the web console, the API, agents and SCEP. Two or more web services servers run the console, API, sign-in, agents and EST, and SCEP if used. Separate ACME servers, not in FIPS mode, have their own load balancer name, because ACME cannot run on a server in FIPS mode. Two or more back-end servers issue, renew, install, revoke, discover and validate. Log and event servers, two at larger sizes, are the only ones that send to the SIEM, email and SNMP. The Message Bus links every server to every other, across sites, over TLS on port 8883. All servers use one active SQL Server Always On database. An HSM pair or a software key protects the database&#x27;s secrets; if the HSM cannot be reached, the platform stops.</desc>
+<metadata id="figure-record">
+  <fmw:id>b07-pki/appC-server-roles</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b07-pki/appendix-c-anatomy-of-the-clm-platform.md</fmw:used-in>
+  <fmw:source>docs/books/b07-pki/appendix-c-anatomy-of-the-clm-platform.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b07-pki/svg/appC-server-roles.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="1052" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">The Servers Behind the Lifecycle Platform</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">CyberArk Certificate Manager, Self-Hosted: the same software, switched on for different jobs.</text>
+</g>
+<g id="load-balancer-36-134" data-name="load-balancer-36-134">
+<rect x="35" y="136" width="1466" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="1464" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="1464" height="110" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-filter-32-filled-1" data-fmw-icon="fluent/filter_32_filled.svg" data-fmw-icon-sha256="a7d1ff6570cad8574a046441709c9e120e3218a26c02e1e58713af321e63ef3e" transform="translate(49.59 149.59) scale(2.58825)" fill="url(#ci-slate)"><path d="M3 9.25C3 8.56 3.56 8 4.25 8h23.5a1.25 1.25 0 1 1 0 2.5H4.25C3.56 10.5 3 9.94 3 9.25m4 7c0-.69.56-1.25 1.25-1.25h15.5a1.25 1.25 0 1 1 0 2.5H8.25c-.69 0-1.25-.56-1.25-1.25M12.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="144" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">In front</text>
+<text x="144" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Load balancer</text>
+<text x="144" y="233.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">One name for the web console, the API, agents and SCEP</text>
+</g>
+<g id="web-services-36-290" data-name="web-services-36-290">
+<rect x="35" y="292" width="722" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="291.5" width="720" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="290" width="720" height="170" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-window-1" data-fmw-original="fmw:color:window" transform="translate(56 312) scale(1.79)"><rect x="3" y="5" width="42" height="38" rx="5" fill="url(#ci-blue)"/><rect x="7.5" y="15" width="33" height="23.5" rx="1.5" fill="#fff"/><circle cx="9.5" cy="10" r="1.7" fill="#fff"/><circle cx="15" cy="10" r="1.7" fill="#fff"/><circle cx="20.5" cy="10" r="1.7" fill="#fff"/></g>
+<text x="160" y="324" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Two or more</text>
+<text x="160" y="354" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8">Web services</text>
+<text x="160" y="389.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Console, API, sign-in, agents, EST; SCEP if used</text>
+</g>
+<g id="acme-780-290" data-name="acme-780-290">
+<rect x="779" y="292" width="722" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="291.5" width="720" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="290" width="720" height="170" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-sync-24-filled-1" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(792.12 304.12) scale(4.23980)" fill="url(#ci-orange)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<text x="904" y="324" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Separate, not in FIPS mode</text>
+<text x="904" y="354" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#a04a00">ACME</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="904" y="389.5" font-weight="400" fill="#1f2a44">Its own load balancer name. ACME cannot run on a</tspan><tspan x="904" y="418.75" font-weight="400" fill="#1f2a44">server in FIPS mode.</tspan></text>
+</g>
+<g id="back-end-processing-36-490" data-name="back-end-processing-36-490">
+<rect x="35" y="492" width="722" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="491.5" width="720" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="490" width="720" height="170" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(56 512) scale(1.79)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-blue)" fill-rule="evenodd"/></g>
+<text x="160" y="524" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Two or more</text>
+<text x="160" y="554" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8">Back-end processing</text>
+<text x="160" y="589.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Issue, renew, install, revoke, discover and validate</text>
+</g>
+<g id="log-and-event-780-490" data-name="log-and-event-780-490">
+<rect x="779" y="492" width="722" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="491.5" width="720" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="490" width="720" height="170" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(792.12 504.12) scale(2.11990)" fill="url(#ci-purple)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="904" y="524" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Two at larger sizes</text>
+<text x="904" y="554" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#5a1fcf">Log and event</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="904" y="589.5" font-weight="400" fill="#1f2a44">The only servers that send to the SIEM, email and</tspan><tspan x="904" y="618.75" font-weight="400" fill="#1f2a44">SNMP</tspan></text>
+</g>
+<g id="message-bus-36-706" data-name="message-bus-36-706">
+<rect x="35" y="708" width="1466" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="707.5" width="1464" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="706" width="1464" height="110" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-chat-48-filled-1" data-fmw-icon="fluent/chat_48_filled.svg" data-fmw-icon-sha256="41738bebf545e5ae0d5d0d3c6efab1a57eb69cebf4276cba7128afaf8b862d39" transform="translate(49.59 721.59) scale(1.72550)" fill="url(#ci-slate)"><path d="M4 24a20 20 0 1 1 10.47 17.59l-8.24 2.34a1.75 1.75 0 0 1-2.16-2.16l2.34-8.24A20 20 0 0 1 4 24m12-3.75c0 .69.56 1.25 1.25 1.25h13.5a1.25 1.25 0 1 0 0-2.5h-13.5c-.69 0-1.25.56-1.25 1.25m1.25 6.25a1.25 1.25 0 1 0 0 2.5h9.5a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="144" y="740" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Between all servers</text>
+<text x="144" y="770" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Message Bus</text>
+<text x="144" y="805.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Every server to every other, across sites, over TLS on port 8883</text>
+</g>
+<g id="sql-server-always-on-36-862" data-name="sql-server-always-on-36-862">
+<rect x="35" y="864" width="722" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="863.5" width="720" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="862" width="720" height="160" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(56 884) scale(1.79)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-slate)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-slate)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="160" y="896" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">One active database</text>
+<text x="160" y="926" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">SQL Server Always On</text>
+<text x="160" y="961.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Every server uses it</text>
+</g>
+<g id="hsm-pair-or-a-software-key-780-862" data-name="hsm-pair-or-a-software-key-780-862">
+<rect x="779" y="864" width="722" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="863.5" width="720" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="862" width="720" height="160" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(792.12 876.12) scale(3.17985)" fill="url(#ci-slate)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="904" y="896" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Protects the database&#x27;s secrets</text>
+<text x="904" y="926" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">HSM pair, or a software key</text>
+<text x="904" y="961.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">If the HSM cannot be reached, the platform stops</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M396 248L396 271.7" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M385 269.5L396 286L407 269.5Z" fill="#5b6f8c"/>
+<path d="M396 678.3L396 687.7" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M385 685.5L396 702L407 685.5Z" fill="#5b6f8c"/>
+<path d="M385 680.5L396 664L407 680.5Z" fill="#5b6f8c"/>
+<path d="M396 834.3L396 843.7" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M385 841.5L396 858L407 841.5Z" fill="#5b6f8c"/>
+<path d="M385 836.5L396 820L407 836.5Z" fill="#5b6f8c"/>
+<path d="M1140 248L1140 271.7" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1129 269.5L1140 286L1151 269.5Z" fill="#5b6f8c"/>
+<path d="M1140 678.3L1140 687.7" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1129 685.5L1140 702L1151 685.5Z" fill="#5b6f8c"/>
+<path d="M1129 680.5L1140 664L1151 680.5Z" fill="#5b6f8c"/>
+<path d="M1140 834.3L1140 843.7" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1129 841.5L1140 858L1151 841.5Z" fill="#5b6f8c"/>
+<path d="M1129 836.5L1140 820L1151 836.5Z" fill="#5b6f8c"/>
+</g>
+</svg>

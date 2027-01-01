@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1040" viewBox="0 0 1536 1040" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Six waves, each with a gate</title>
+<desc id="figure-desc">Six migration waves and the gate that ends each, as planning figures for a single forest. Wave 1, Assess, weeks 1 to 4: every template classified and Critical and High findings closed. Wave 2, Foundation, weeks 5 to 8: issuing CA live, trust on 99 percent of devices, and a test certificate validates. Wave 3, Pilot, weeks 9 to 16: 95 percent issuance success and every pilot relying party accepts the new chain. Wave 4, Scale, weeks 17 to 28: every managed device holds its cloud certificates. Wave 5, Cutover, weeks 29 to 36: domains managed and AD FS certificate sign-in off. Wave 6, Decommission, weeks 37 to 44: the AD CS parts that served only moved workloads are retired. Every wave has a way back, rehearsed before it starts, except the first, which only reads.</desc>
+<metadata id="figure-record">
+  <fmw:id>b07-pki/ch07-migration-waves</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b07-pki/07-coexistence-and-migration.md</fmw:used-in>
+  <fmw:source>docs/books/b07-pki/07-coexistence-and-migration.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b07-pki/svg/ch07-migration-waves.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="1040" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Six Waves, Each With a Gate</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Planning figures for a single forest: 44 weeks.</text>
+</g>
+<g id="assess" data-name="assess">
+<rect x="35" y="136" width="1466" height="109" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="1464" height="107.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="1464" height="106" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="84" cy="187" r="28" fill="#5b6f8c"/>
+<text x="84" y="197.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.87" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(130 153) scale(1.42)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#33486e" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#33486e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="222" y="182" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">Assess</text>
+<text x="222" y="214" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Weeks 1 to 4</text>
+<text x="520" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="600" fill="#5b6f8c">Gate</text>
+<text x="520" y="208" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Every template classified; Critical and High findings closed</text>
+</g>
+<g id="foundation" data-name="foundation">
+<rect x="35" y="260" width="1466" height="109" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="259.5" width="1464" height="107.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="258" width="1464" height="106" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<circle cx="84" cy="311" r="28" fill="#d96a10"/>
+<text x="84" y="321.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.87" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(130 277) scale(1.42)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-orange)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="222" y="306" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#a04a00">Foundation</text>
+<text x="222" y="338" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Weeks 5 to 8</text>
+<text x="520" y="298" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="600" fill="#d96a10">Gate</text>
+<text x="520" y="332" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Issuing CA live; trust on 99% of devices; test certificate validates</text>
+</g>
+<g id="pilot" data-name="pilot">
+<rect x="35" y="384" width="1466" height="109" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="383.5" width="1464" height="107.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="382" width="1464" height="106" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="84" cy="435" r="28" fill="#1158dc"/>
+<text x="84" y="445.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.87" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(130 401) scale(1.42)"><circle cx="10.5" cy="16" r="5.6" fill="#2c86f5"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#2c86f5"/><circle cx="37.5" cy="16" r="5.6" fill="#4a14c6"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4a14c6"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="222" y="430" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8">Pilot</text>
+<text x="222" y="462" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Weeks 9 to 16</text>
+<text x="520" y="422" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="600" fill="#1158dc">Gate</text>
+<text x="520" y="456" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">95% issuance success; every pilot relying party accepts the new chain</text>
+</g>
+<g id="scale" data-name="scale">
+<rect x="35" y="508" width="1466" height="109" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="507.5" width="1464" height="107.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="506" width="1464" height="106" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="84" cy="559" r="28" fill="#1158dc"/>
+<text x="84" y="569.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.87" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<g id="icon-fluent-arrow-up-48-filled-1" data-fmw-icon="fluent/arrow_up_48_filled.svg" data-fmw-icon-sha256="3fc5a91d61c9848b1f0aa62796ae29846e719692378afa41ce41f7a84cf47089" transform="translate(123.77 518.77) scale(1.67620)" fill="url(#ci-blue)"><path d="M24 44.25a1.5 1.5 0 0 1-1.5-1.5V10.91l-12.18 12.4a1.5 1.5 0 1 1-2.14-2.11l14.75-15 .02-.02a1.5 1.5 0 0 1 2.14.04L39.82 21.2a1.5 1.5 0 1 1-2.14 2.1L25.5 10.91v31.84c0 .83-.67 1.5-1.5 1.5"/></g>
+<text x="222" y="554" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8">Scale</text>
+<text x="222" y="586" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Weeks 17 to 28</text>
+<text x="520" y="546" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="600" fill="#1158dc">Gate</text>
+<text x="520" y="580" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Every managed device holds its cloud certificates</text>
+</g>
+<g id="cutover" data-name="cutover">
+<rect x="35" y="632" width="1466" height="109" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="631.5" width="1464" height="107.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="630" width="1464" height="106" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<circle cx="84" cy="683" r="28" fill="#0a7a4b"/>
+<text x="84" y="693.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.87" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<g id="icon-fluent-rocket-48-filled-1" data-fmw-icon="fluent/rocket_48_filled.svg" data-fmw-icon-sha256="0d2b53b75c16ca861dcbeedb3bacd8d2deb1846f1a8216d7abc76b5b14a13d31" transform="translate(123.77 642.77) scale(1.67620)" fill="url(#ci-green)"><path d="M14.37 38.87a1.25 1.25 0 0 1 1.76 1.76l-2.5 2.5a1.25 1.25 0 1 1-1.76-1.76zm-3.5-3.5a1.25 1.25 0 0 1 1.76 1.76l-4.5 4.5a1.25 1.25 0 1 1-1.76-1.76zM36.75 5C40.2 5 43 7.8 43 11.25v1.54c0 4.3-1.71 8.44-4.76 11.49l-1.35 1.34a7.25 7.25 0 0 1-1 9l-3 3.01c-.5.5-1.29.5-1.77 0l-3.14-3.13c-1.27.98-3.11.89-4.28-.28l-.42-.43-2.21 3.61a1.25 1.25 0 0 1-1.95.23l-8.75-8.75a1.25 1.25 0 0 1 .23-1.95l3.6-2.2-.42-.43a3.25 3.25 0 0 1-.28-4.28l-3.13-3.14a1.25 1.25 0 0 1 0-1.76l3-3.01a7.25 7.25 0 0 1 9-1l1.35-1.35A16.3 16.3 0 0 1 35.22 5zM7.37 31.87a1.25 1.25 0 1 1 1.76 1.76l-2.5 2.5a1.25 1.25 0 1 1-1.76-1.76zM35.2 7.5c-3.64 0-7.14 1.45-9.72 4.03l-9.94 9.94c-.3.3-.3.77 0 1.06l9.92 9.92c.3.3.77.3 1.06 0l9.94-9.94a13.8 13.8 0 0 0 4.03-9.72v-1.54a3.75 3.75 0 0 0-3.75-3.75zm-5.71 6a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
+<text x="222" y="678" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#076540">Cutover</text>
+<text x="222" y="710" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Weeks 29 to 36</text>
+<text x="520" y="670" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="600" fill="#0a7a4b">Gate</text>
+<text x="520" y="704" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Domains managed; AD FS certificate sign-in off</text>
+</g>
+<g id="decommission" data-name="decommission">
+<rect x="35" y="756" width="1466" height="109" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="755.5" width="1464" height="107.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="754" width="1464" height="106" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<circle cx="84" cy="807" r="28" fill="#6a35e0"/>
+<text x="84" y="817.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.87" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<g id="icon-fluent-archive-48-filled-1" data-fmw-icon="fluent/archive_48_filled.svg" data-fmw-icon-sha256="fc7bf5cb388bd6c247e787641ed08f9ac109e23b4023ac67b8e17b03b8dc6469" transform="translate(123.77 766.77) scale(1.67620)" fill="url(#ci-purple)"><path d="M8 17.4q.48.1 1 .1h30q.52 0 1-.1v18.35C40 39.2 37.2 42 33.75 42h-19.5A6.25 6.25 0 0 1 8 35.75zM20.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5zM39 6a3 3 0 0 1 3 3v3.5a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/></g>
+<text x="222" y="802" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#5a1fcf">Decommission</text>
+<text x="222" y="834" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Weeks 37 to 44</text>
+<text x="520" y="794" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="600" fill="#6a35e0">Gate</text>
+<text x="520" y="828" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">AD CS parts that served only moved workloads are retired</text>
+</g>
+<g id="every-wave-has-a-way-back-rehearsed-before-it-starts-36-884" data-name="every-wave-has-a-way-back-rehearsed-before-it-starts-36-884">
+<rect x="35" y="886" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="885.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="884" width="1464" height="126" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-undo-48-filled-1" data-fmw-icon="fluent/arrow_undo_48_filled.svg" data-fmw-icon-sha256="a668e1b5d9413b2af7a3f4dc8d26c1aeec8d9b6db7a86c9f04f648d144868767" transform="translate(48.86 898.86) scale(1.92270)" fill="url(#ci-red)"><path d="M7 5.5a1.5 1.5 0 1 1 3 0v11.48l7.9-8.06c5.57-6.3 14.95-6.16 19.93-.67 5 5.52 3.38 13.31.03 17.23h-.01l-2.26 2.55-2.54 2.54-4.24 4.16-8.25 8.33-.5.5a1.5 1.5 0 1 1-2.12-2.12l.5-.5 8.25-8.34 4.25-4.17 2.47-2.46 2.18-2.46c2.63-3.09 3.74-9.14.02-13.24-3.74-4.12-11.05-4.37-15.49.67l-.02.03L12.22 19H23.5a1.5 1.5 0 1 1 0 3h-15A1.5 1.5 0 0 1 7 20.5z"/></g>
+<text x="152" y="954.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Every wave has a way back, rehearsed before it starts</text>
+<text x="152" y="991.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Except the first, which only reads</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M84 241L84 245.3" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M75 243.5L84 257L93 243.5Z" fill="#5b6f8c"/>
+<path d="M84 365L84 369.3" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M75 367.5L84 381L93 367.5Z" fill="#5b6f8c"/>
+<path d="M84 489L84 493.3" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M75 491.5L84 505L93 491.5Z" fill="#5b6f8c"/>
+<path d="M84 613L84 617.3" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M75 615.5L84 629L93 615.5Z" fill="#5b6f8c"/>
+<path d="M84 737L84 741.3" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M75 739.5L84 753L93 739.5Z" fill="#5b6f8c"/>
+</g>
+</svg>

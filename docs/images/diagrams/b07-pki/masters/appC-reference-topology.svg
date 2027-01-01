@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1202" viewBox="0 0 1536 1202" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">One platform across two sites</title>
+<desc id="figure-desc">A two-site reference layout for the lifecycle platform. Two load balancer names, one for the web console and API and one for ACME, lead to both sites. Site A, where the database is active, and site B each have four servers: web services, ACME only with FIPS mode off, a back end for that site, and a log server that sends events to the SIEM. The Message Bus needs port 8883 open between all eight servers. SQL Server Always On has one listener for every server, active in site A and standby in site B. HSM-A and HSM-B are in the vendor&#x27;s high-availability group, with the same partition label on every server. Keep the sites close: a renewal takes about 15 seconds when the database is 30 ms away and about 2 seconds with no delay.</desc>
+<metadata id="figure-record">
+  <fmw:id>b07-pki/appC-reference-topology</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b07-pki/appendix-c-anatomy-of-the-clm-platform.md</fmw:used-in>
+  <fmw:source>docs/books/b07-pki/appendix-c-anatomy-of-the-clm-platform.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b07-pki/svg/appC-reference-topology.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="1202" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">One Platform Across Two Sites</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">A reference layout. Confirm it with the vendor before you build.</text>
+</g>
+<g id="two-load-balancer-names-36-134" data-name="two-load-balancer-names-36-134">
+<rect x="35" y="136" width="1466" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="1464" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="1464" height="110" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-filter-32-filled-1" data-fmw-icon="fluent/filter_32_filled.svg" data-fmw-icon-sha256="a7d1ff6570cad8574a046441709c9e120e3218a26c02e1e58713af321e63ef3e" transform="translate(49.59 149.59) scale(2.58825)" fill="url(#ci-slate)"><path d="M3 9.25C3 8.56 3.56 8 4.25 8h23.5a1.25 1.25 0 1 1 0 2.5H4.25C3.56 10.5 3 9.94 3 9.25m4 7c0-.69.56-1.25 1.25-1.25h15.5a1.25 1.25 0 1 1 0 2.5H8.25c-.69 0-1.25-.56-1.25-1.25M12.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="144" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">In front</text>
+<text x="144" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Two load balancer names</text>
+<text x="144" y="233.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">One for the web console and API, one for ACME</text>
+</g>
+<g id="site-a-where-the-database-is-active-30" data-name="site-a-where-the-database-is-active-30">
+<rect x="30" y="290" width="726" height="360" rx="13" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="54" y="330" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">Site A, where the database is active</text>
+</g>
+<g id="web-a1-50-350" data-name="web-a1-50-350">
+<rect x="49" y="352" width="336" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="50" y="351.5" width="334" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="50" y="350" width="334" height="130" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-window-1" data-fmw-original="fmw:color:window" transform="translate(70 372) scale(1.25)"><rect x="3" y="5" width="42" height="38" rx="5" fill="url(#ci-blue)"/><rect x="7.5" y="15" width="33" height="23.5" rx="1.5" fill="#fff"/><circle cx="9.5" cy="10" r="1.7" fill="#fff"/><circle cx="15" cy="10" r="1.7" fill="#fff"/><circle cx="20.5" cy="10" r="1.7" fill="#fff"/></g>
+<text x="148" y="410.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#0b3fb8">WEB-A1</text>
+<text x="72" y="460" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">Web services</text>
+</g>
+<g id="acme-a1-398-350" data-name="acme-a1-398-350">
+<rect x="397" y="352" width="336" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="398" y="351.5" width="334" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="398" y="350" width="334" height="130" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-sync-24-filled-1" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(412.50 366.50) scale(2.95800)" fill="url(#ci-blue)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<text x="496" y="410.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#0b3fb8">ACME-A1</text>
+<text x="420" y="460" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">ACME only, FIPS mode off</text>
+</g>
+<g id="be-a1-50-496" data-name="be-a1-50-496">
+<rect x="49" y="498" width="336" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="50" y="497.5" width="334" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="50" y="496" width="334" height="130" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(70 518) scale(1.25)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-blue)" fill-rule="evenodd"/></g>
+<text x="148" y="556.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#0b3fb8">BE-A1</text>
+<text x="72" y="606" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">Back end for site A</text>
+</g>
+<g id="log-a1-398-496" data-name="log-a1-398-496">
+<rect x="397" y="498" width="336" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="398" y="497.5" width="334" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="398" y="496" width="334" height="130" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(412.50 512.50) scale(1.47900)" fill="url(#ci-blue)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="496" y="556.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#0b3fb8">LOG-A1</text>
+<text x="420" y="606" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">Events to the SIEM</text>
+</g>
+<g id="site-b-780" data-name="site-b-780">
+<rect x="780" y="290" width="726" height="360" rx="13" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<text x="804" y="330" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#5a1fcf">Site B</text>
+</g>
+<g id="web-b1-800-350" data-name="web-b1-800-350">
+<rect x="799" y="352" width="336" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="800" y="351.5" width="334" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="800" y="350" width="334" height="130" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-window-2" data-fmw-original="fmw:color:window" transform="translate(820 372) scale(1.25)"><rect x="3" y="5" width="42" height="38" rx="5" fill="url(#ci-purple)"/><rect x="7.5" y="15" width="33" height="23.5" rx="1.5" fill="#fff"/><circle cx="9.5" cy="10" r="1.7" fill="#fff"/><circle cx="15" cy="10" r="1.7" fill="#fff"/><circle cx="20.5" cy="10" r="1.7" fill="#fff"/></g>
+<text x="898" y="410.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#5a1fcf">WEB-B1</text>
+<text x="822" y="460" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">Web services</text>
+</g>
+<g id="acme-b1-1148-350" data-name="acme-b1-1148-350">
+<rect x="1147" y="352" width="336" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1148" y="351.5" width="334" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1148" y="350" width="334" height="130" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-sync-24-filled-2" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(1162.50 366.50) scale(2.95800)" fill="url(#ci-purple)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<text x="1246" y="410.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#5a1fcf">ACME-B1</text>
+<text x="1170" y="460" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">ACME only, FIPS mode off</text>
+</g>
+<g id="be-b1-800-496" data-name="be-b1-800-496">
+<rect x="799" y="498" width="336" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="800" y="497.5" width="334" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="800" y="496" width="334" height="130" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-gear-2" data-fmw-original="fmw:color:gear" transform="translate(820 518) scale(1.25)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-purple)" fill-rule="evenodd"/></g>
+<text x="898" y="556.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#5a1fcf">BE-B1</text>
+<text x="822" y="606" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">Back end for site B</text>
+</g>
+<g id="log-b1-1148-496" data-name="log-b1-1148-496">
+<rect x="1147" y="498" width="336" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1148" y="497.5" width="334" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1148" y="496" width="334" height="130" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-2" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(1162.50 512.50) scale(1.47900)" fill="url(#ci-purple)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="1246" y="556.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#5a1fcf">LOG-B1</text>
+<text x="1170" y="606" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">Events to the SIEM</text>
+</g>
+<g id="message-bus-36-690" data-name="message-bus-36-690">
+<rect x="35" y="692" width="1466" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="691.5" width="1464" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="690" width="1464" height="110" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-chat-48-filled-1" data-fmw-icon="fluent/chat_48_filled.svg" data-fmw-icon-sha256="41738bebf545e5ae0d5d0d3c6efab1a57eb69cebf4276cba7128afaf8b862d39" transform="translate(49.59 705.59) scale(1.72550)" fill="url(#ci-slate)"><path d="M4 24a20 20 0 1 1 10.47 17.59l-8.24 2.34a1.75 1.75 0 0 1-2.16-2.16l2.34-8.24A20 20 0 0 1 4 24m12-3.75c0 .69.56 1.25 1.25 1.25h13.5a1.25 1.25 0 1 0 0-2.5h-13.5c-.69 0-1.25.56-1.25 1.25m1.25 6.25a1.25 1.25 0 1 0 0 2.5h9.5a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="144" y="724" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Between all servers</text>
+<text x="144" y="754" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Message Bus</text>
+<text x="144" y="789.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Port 8883 open between all eight servers</text>
+</g>
+<g id="sql-server-always-on-36-846" data-name="sql-server-always-on-36-846">
+<rect x="35" y="848" width="722" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="847.5" width="720" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="846" width="720" height="170" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(56 868) scale(1.79)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-slate)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-slate)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="160" y="880" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">One listener for every server</text>
+<text x="160" y="910" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">SQL Server Always On</text>
+<text x="160" y="945.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Active in site A, standby in site B</text>
+</g>
+<g id="hsm-a-and-hsm-b-780-846" data-name="hsm-a-and-hsm-b-780-846">
+<rect x="779" y="848" width="722" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="847.5" width="720" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="846" width="720" height="170" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(792.12 860.12) scale(3.17985)" fill="url(#ci-slate)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="904" y="880" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Same partition label on every server</text>
+<text x="904" y="910" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">HSM-A and HSM-B</text>
+<text x="904" y="945.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">In the vendor&#x27;s high-availability group</text>
+</g>
+<g id="keep-the-sites-close-36-1046" data-name="keep-the-sites-close-36-1046">
+<rect x="35" y="1048" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="1047.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="1046" width="1464" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(48.86 1060.86) scale(1.92270)" fill="url(#ci-orange)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="152" y="1116.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Keep the sites close</text>
+<text x="152" y="1153.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">About 15 seconds per renewal when the database is 30 ms away, and about 2 seconds with no delay</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M393 248L393 271.7" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M382 269.5L393 286L404 269.5Z" fill="#5b6f8c"/>
+<path d="M393 668.3L393 671.7" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M382 669.5L393 686L404 669.5Z" fill="#5b6f8c"/>
+<path d="M382 670.5L393 654L404 670.5Z" fill="#5b6f8c"/>
+<path d="M393 818.3L393 827.7" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M382 825.5L393 842L404 825.5Z" fill="#5b6f8c"/>
+<path d="M382 820.5L393 804L404 820.5Z" fill="#5b6f8c"/>
+<path d="M1143 248L1143 271.7" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1132 269.5L1143 286L1154 269.5Z" fill="#5b6f8c"/>
+<path d="M1143 668.3L1143 671.7" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1132 669.5L1143 686L1154 669.5Z" fill="#5b6f8c"/>
+<path d="M1132 670.5L1143 654L1154 670.5Z" fill="#5b6f8c"/>
+<path d="M1143 818.3L1143 827.7" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1132 825.5L1143 842L1154 825.5Z" fill="#5b6f8c"/>
+<path d="M1132 820.5L1143 804L1154 820.5Z" fill="#5b6f8c"/>
+</g>
+</svg>

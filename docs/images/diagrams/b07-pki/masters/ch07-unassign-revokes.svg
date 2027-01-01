@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="820" viewBox="0 0 1536 820" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Removing a profile is not an undo</title>
+<desc id="figure-desc">On Windows, iPhone, iPad and Mac, when you unassign a SCEP profile or a device leaves the group, Intune revokes and removes the certificate it issued. If the AD CS certificate is still there, the device falls back and stays connected. If it is gone, the device is cut off with no certificate at all. So keep AD CS autoenrollment on until the wave&#x27;s exit gate, because it is what makes the way back work.</desc>
+<metadata id="figure-record">
+  <fmw:id>b07-pki/ch07-unassign-revokes</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b07-pki/07-coexistence-and-migration.md</fmw:used-in>
+  <fmw:source>docs/books/b07-pki/07-coexistence-and-migration.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="820" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Removing a Profile Is Not an Undo</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">On Windows, iPhone, iPad and Mac, Intune also revokes what the profile issued.</text>
+</g>
+<g id="you-unassign-the-scep-profile-36-300" data-name="you-unassign-the-scep-profile-36-300">
+<rect x="35" y="302" width="382" height="193" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="301.5" width="380" height="191.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="300" width="380" height="190" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(56 322) scale(1.75)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-orange)" fill-rule="evenodd"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3"><tspan x="158" y="358.02" font-weight="700" fill="#a04a00">You unassign the</tspan><tspan x="158" y="388.7" font-weight="700" fill="#a04a00">SCEP profile</tspan></text>
+<text x="58" y="436" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Or the device leaves the group</text>
+</g>
+<g id="the-certificate-is-revoked-and-removed-540-300" data-name="the-certificate-is-revoked-and-removed-540-300">
+<rect x="539" y="302" width="382" height="193" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="540" y="301.5" width="380" height="191.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="540" y="300" width="380" height="190" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(552.31 314.31) scale(2.07060)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3"><tspan x="662" y="342.68" font-weight="700" fill="#b01616">The certificate is</tspan><tspan x="662" y="373.36" font-weight="700" fill="#b01616">revoked and</tspan><tspan x="662" y="404.04" font-weight="700" fill="#b01616">removed</tspan></text>
+</g>
+<g id="the-device-falls-back-1060-160" data-name="the-device-falls-back-1060-160">
+<rect x="1059" y="162" width="442" height="193" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1060" y="161.5" width="440" height="191.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1060" y="160" width="440" height="190" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(1072.31 174.31) scale(2.07060)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="1182" y="194" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">AD CS certificate still there</text>
+<text x="1182" y="224" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">The device falls back</text>
+<text x="1182" y="259.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">It stays connected</text>
+</g>
+<g id="the-device-is-cut-off-1060-440" data-name="the-device-is-cut-off-1060-440">
+<rect x="1059" y="442" width="442" height="193" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1060" y="441.5" width="440" height="191.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1060" y="440" width="440" height="190" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-person-warning-48-filled-1" data-fmw-icon="fluent/person_warning_48_filled.svg" data-fmw-icon-sha256="98d7bb7b2d83c50b47ad0e3e7f9a38f0803c5549a46588569864cce9153b62c9" transform="translate(1072.31 454.31) scale(2.07060)" fill="url(#ci-red)"><path d="M24 4a10 10 0 1 0 0 20 10 10 0 0 0 0-20M12.25 28A4.25 4.25 0 0 0 8 32.25V33c0 3.76 1.94 6.57 4.92 8.38 2.47 1.5 5.64 2.33 9.1 2.56-.08-.8.06-1.66.46-2.46L29.22 28zm31.24 18h-17a2.5 2.5 0 0 1-2.23-3.62l8.5-17a2.5 2.5 0 0 1 4.47 0l8.5 17A2.5 2.5 0 0 1 43.49 46M36 31a1 1 0 1 0-2 0v6a1 1 0 1 0 2 0zm-1 11.25a1.25 1.25 0 1 0 0-2.5 1.25 1.25 0 0 0 0 2.5"/></g>
+<text x="1182" y="474" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">AD CS certificate gone</text>
+<text x="1182" y="504" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">The device is cut off</text>
+<text x="1182" y="539.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">No certificate at all</text>
+</g>
+<g id="so-keep-ad-cs-autoenrollment-on-until-the-waves-exit-gate-36-664" data-name="so-keep-ad-cs-autoenrollment-on-until-the-waves-exit-gate-36-664">
+<rect x="35" y="666" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="665.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="664" width="1464" height="126" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-undo-48-filled-1" data-fmw-icon="fluent/arrow_undo_48_filled.svg" data-fmw-icon-sha256="a668e1b5d9413b2af7a3f4dc8d26c1aeec8d9b6db7a86c9f04f648d144868767" transform="translate(48.86 678.86) scale(1.92270)" fill="url(#ci-blue)"><path d="M7 5.5a1.5 1.5 0 1 1 3 0v11.48l7.9-8.06c5.57-6.3 14.95-6.16 19.93-.67 5 5.52 3.38 13.31.03 17.23h-.01l-2.26 2.55-2.54 2.54-4.24 4.16-8.25 8.33-.5.5a1.5 1.5 0 1 1-2.12-2.12l.5-.5 8.25-8.34 4.25-4.17 2.47-2.46 2.18-2.46c2.63-3.09 3.74-9.14.02-13.24-3.74-4.12-11.05-4.37-15.49.67l-.02.03L12.22 19H23.5a1.5 1.5 0 1 1 0 3h-15A1.5 1.5 0 0 1 7 20.5z"/></g>
+<text x="152" y="734.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">So keep AD CS autoenrollment on until the wave&#x27;s exit gate</text>
+<text x="152" y="771.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">It is what makes the way back work</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M420 395L516.5 395" stroke="#d96a10" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M513.5 380L536 395L513.5 410Z" fill="#d96a10"/>
+<path d="M924 395H990M990 255V535" stroke="#c81e1e" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M990 255L1039.1 255" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1036.5 242L1056 255L1036.5 268Z" fill="#0a7a4b"/>
+<path d="M990 535L1039.1 535" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1036.5 522L1056 535L1036.5 548Z" fill="#c81e1e"/>
+</g>
+</svg>
