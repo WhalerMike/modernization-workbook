@@ -76,8 +76,8 @@
       "ready": "Staleness is confirmed against domain controller and Entra sign-in logs. The account is then either kept with an owner, or disabled and deleted 90 days later with no sign-in seen, after its SPN dependencies are checked, through the decommission ticket.",
       "confidence": "high",
       "evidence": [
-        "docs/books/guides/non-person-identity-implementation.md:607 — Delete 90 days after it's disabled, with no sign-in seen in that time, through the decommission ticket",
-        "docs/books/guides/non-person-identity-implementation.md:153 — Confirm it against domain controller and Entra sign-in logs",
+        "docs/books/guides/non-person-identity-implementation.md:629 — Delete 90 days after it's disabled, with no sign-in seen in that time, through the decommission ticket",
+        "docs/books/guides/non-person-identity-implementation.md:159 — Confirm it against domain controller and Entra sign-in logs",
         "docs/books/guides/service-account-migration.md:115 — Is the account disabled, unused, or without an owner after inventory? | Retire it"
       ]
     },
@@ -154,7 +154,7 @@
       "confidence": "high",
       "evidence": [
         "docs/books/guides/service-account-migration.md:115 — Is the account disabled, unused, or without an owner after inventory? | Retire it",
-        "docs/books/guides/non-person-identity-implementation.md:153 — as a lead, not a verdict.",
+        "docs/books/guides/non-person-identity-implementation.md:159 — as a lead, not a verdict.",
         "docs/books/guides/service-account-migration.md:218 — Record every host, every service, application pool and task that uses the account"
       ],
       "note": "Rule out SVC-SERVER-UNREACHABLE first: an account can show no host only because its server couldn't be read. The Non-Person Identity kit's matching rule is NPI-INV-10."
@@ -168,9 +168,9 @@
       "ready": "VK-NPI-06 shows the account joined to a record with two named human owners and an HR-mastered federal sponsor. If nobody claims it, it is disabled under the orphan rule and retired.",
       "confidence": "high",
       "evidence": [
-        "docs/books/guides/non-person-identity-implementation.md:183 — Name two human technical owners for every non-person identity, AD service accounts, gMSAs and dMSAs included",
-        "docs/books/guides/non-person-identity-implementation.md:251 — Every row is joined to a record or listed as unowned.",
-        "docs/books/guides/non-person-identity-implementation.md:556 — For AD service accounts, an account with no owner after Step 1 is a retirement candidate"
+        "docs/books/guides/non-person-identity-implementation.md:191 — Name two human technical owners for every non-person identity, AD service accounts, gMSAs and dMSAs included",
+        "docs/books/guides/non-person-identity-implementation.md:261 — Every row is joined to a record or listed as unowned.",
+        "docs/books/guides/non-person-identity-implementation.md:576 — For AD service accounts, an account with no owner after Step 1 is a retirement candidate"
       ]
     },
     "SVC-SERVER-UNREACHABLE": {
@@ -246,8 +246,8 @@
       "ready": "G2: the identity has a target and a decide-by date, and VK-NPI-06 shows the high-risk account scheduled in the first conversion wave or retired.",
       "confidence": "high",
       "evidence": [
-        "docs/books/guides/non-person-identity-implementation.md:307 — High-risk accounts go first: password never expires, or over-privileged",
-        "docs/books/guides/non-person-identity-implementation.md:314 — is scheduled in the first conversion wave or retired",
+        "docs/books/guides/non-person-identity-implementation.md:317 — High-risk accounts go first: password never expires, or over-privileged",
+        "docs/books/guides/non-person-identity-implementation.md:324 — is scheduled in the first conversion wave or retired",
         "docs/project-plans/developer-workbooks/non-person-identity/01-non-person-identity-inventory-as-code.md:157 — A HIGH-risk identity, with its reasons and candidate target"
       ],
       "note": "The inventory's only Finding-severity rule is NPI-INV-01. Findings from the kit's other chapters keep their own rule ID in the title."
@@ -262,9 +262,9 @@
       "ready": "Depends on the kit's own rule, shown in the finding's title: a stale lead is confirmed against sign-in logs; a single-owner app gets a second owner (VK-NPI-01); a secret or expired credential gets a credential target or a dated exception (VK-NPI-03); an unclassified object is joined to a record.",
       "confidence": "low",
       "evidence": [
-        "docs/books/guides/non-person-identity-implementation.md:153 — Confirm it against domain controller and Entra sign-in logs before anything is retired",
-        "docs/books/guides/non-person-identity-implementation.md:183 — Name two human technical owners for every non-person identity",
-        "docs/books/guides/non-person-identity-implementation.md:336 — managed identities first, then federated credentials, then certificates, with client secrets only by documented exception"
+        "docs/books/guides/non-person-identity-implementation.md:159 — Confirm it against domain controller and Entra sign-in logs before anything is retired",
+        "docs/books/guides/non-person-identity-implementation.md:191 — Name two human technical owners for every non-person identity",
+        "docs/books/guides/non-person-identity-implementation.md:346 — managed identities first, then federated credentials, then certificates, with client secrets only by documented exception"
       ],
       "note": "NPI-WARN carries several of the kit's rules (NPI-INV-02 to 06 and 08 to 10), each fixed at a different step; routing on the kit's own rule ID would be finer."
     },
@@ -277,7 +277,7 @@
       "ready": "The SQL Server or LDAP-bind account is handed to the Data Platform plan, joined to its record in Step 1, and run through VK-NPI-02 and VK-NPI-05 like any other principal.",
       "confidence": "low",
       "evidence": [
-        "docs/books/guides/non-person-identity-implementation.md:655 — Join every SQL application principal to its record in Step 1, and run VK-NPI-02 and VK-NPI-05",
+        "docs/books/guides/non-person-identity-implementation.md:679 — Join every SQL application principal to its record in Step 1, and run VK-NPI-02 and VK-NPI-05",
         "docs/project-plans/developer-workbooks/non-person-identity/01-non-person-identity-inventory-as-code.md:163 — A SQL Server or LDAP-bind account handed to the Data Platform plan"
       ],
       "note": "NPI-INV-07 is a hand-off note, not a defect. LDAP-bind accounts have no matching section in the guide."

@@ -4,7 +4,8 @@
 <desc id="figure-desc">The Same Seven Tags, Everywhere: So it keeps its name and its people when it moves. SystemId: Which system? Owner1: Who runs it? Owner2: And who else? Sponsor: Who says why? Environment: prod, test or dev. Tier: How risky? R1, R2, R3. EntraTarget: Where is it going? In AD: In the description. In Entra ID: In its tags and notes. In AWS and Oracle: In their own tags. A managed identity in Azure uses Azure resource tags. Custom security attributes can take over once your own tenant test shows that they work in GCC.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/npi-impl-seven-tags</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/non-person-identity-implementation.md</fmw:used-in>

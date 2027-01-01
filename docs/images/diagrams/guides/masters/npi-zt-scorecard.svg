@@ -4,7 +4,8 @@
 <desc id="figure-desc">How Does Each Kind Score? Four questions from the CISA Zero Trust model. The answers are our reading. Columns: a user account used as a service; a gMSA or dMSA; an Entra workload identity. Can it be stolen? User account: Yes. It is a password that often never changes. gMSA or dMSA: Hard. Windows changes it. Entra workload identity: A managed identity has nothing to steal. Where does it live? User account: Only in AD. gMSA or dMSA: Only in AD. Entra workload identity: In Entra ID, with the rest. Can we see risk? User account: On domain controllers only. gMSA or dMSA: On domain controllers only. Entra workload identity: Yes, in Entra ID, for apps we own. How long does access last? User account: Always on. gMSA or dMSA: Always on, but to fewer things. Entra workload identity: Always on, but easy to see and review. The model is the CISA Zero Trust Maturity Model, Identity pillar. Risk checks in Entra ID cover single-tenant service principals only, not managed identities.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/npi-zt-scorecard</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/non-person-identity-zero-trust-sase.md</fmw:used-in>

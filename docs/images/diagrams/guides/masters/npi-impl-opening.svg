@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Non-Person Identity, Step by Step: Service accounts, apps and AI agents. None of them is a person, and each needs someone who answers for it. Part 1, Find them: Gates 1 and 2. List each one; Name two owners and a sponsor; Decide where it goes. Part 2, Set the rules: Gates 3 and 4. No new passwords for apps; Short-lived certificates; Take away extra access. Part 3, Move them: Gate 5. Run old and new together (For 30 days); Then turn off the old one. Part 4, Keep it clean: Gate 6. An owner leaves? Name a new one; No owner? Turn it off; Check each week. At each gate: A check that only looks (It changes nothing); Proof goes in the file (For the assessor); A way back (Turn off first. Delete much later.). If nobody owns it, nobody will notice when it breaks, or when it is stolen.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/npi-impl-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/non-person-identity-implementation.md</fmw:used-in>

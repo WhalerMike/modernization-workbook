@@ -4,7 +4,8 @@
 <desc id="figure-desc">Turn Off First. Delete Later. How long can you still get it back? An AD account: Turn it off. Keep it 90 days. Then delete it. An app: Turn it off. No new tokens. Deleted by mistake? 30 days to restore. A managed identity: Take away its access first. Once deleted, you cannot get it back. An AI agent: A sponsor can turn it off, but not on. Deleted by mistake? 30 days to restore. Tokens it already has still work for a while: Turning it off stops only the new ones. An account that a dMSA replaced is different: it stays off and is never deleted.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/npi-impl-off-then-delete</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/non-person-identity-implementation.md</fmw:used-in>

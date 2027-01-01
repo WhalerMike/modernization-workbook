@@ -4,7 +4,8 @@
 <desc id="figure-desc">One Record for Each Identity: Seven things to write down before you start. Which system is it for? This ties everything together. Two technical owners: If one leaves, there is still one. A sponsor: A federal employee who says why it exists. What kind, and its ID number: A service account? An app? An agent? Where it is going, and by when: You decide this at Gate 2. What key it uses, and when that ends: And where the key is kept. How risky it is: This sets who approves it. HR does not own this record. The system inventory or CMDB does. An AI agent may have one named technical owner.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/npi-impl-the-record</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/non-person-identity-implementation.md</fmw:used-in>

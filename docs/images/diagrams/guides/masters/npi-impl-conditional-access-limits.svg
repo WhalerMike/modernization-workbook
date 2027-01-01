@@ -4,7 +4,8 @@
 <desc id="figure-desc">What Conditional Access Can Do for an App: Less than it can do for a person. It can: Block it from unknown places (By IP address); Block it when it looks risky (Entra ID watches for that); Just watch first (Report-only). It cannot: Ask it for a second factor (It is not a person); Cover managed identities (Or apps from other companies); Work through a group (Pick each app by itself). You need Workload ID Premium: We start with the riskiest apps. It covers single-tenant service principals that are registered in your own tenant.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/npi-impl-conditional-access-limits</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/non-person-identity-implementation.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Where Should This Identity Go? Ask in order. Stop at the first yes. 1. Is it unused, or does nobody own it? Retire it. 2. Is it in Azure, or moving there? A managed identity. 3. Is it on a platform that can vouch for it? A federated credential (no key). 4. Is it on premises, but calls Microsoft cloud services? Azure Arc&#x27;s identity, or an app with a certificate. 5. Is it a gMSA or dMSA that stays? Keep it, with an end date. 6. Can it only be an old-style account? Keep it, if the official agrees, with an end date. 7. Is every server on Windows Server 2025? A dMSA. 8. None of these? A gMSA. Does it also need Kerberos for something with no cloud version? Then it goes on the &quot;island&quot; list too, with an end date. The eight questions follow the service account guide&#x27;s decision path. A workload that calls the cloud and also needs Kerberos takes question 4&#x27;s answer and then goes on from question 5 for its second identity. A dMSA also needs a Windows Server 2025 domain controller. An old-style single-server managed account (sMSA) is replaced by a gMSA. An account with unconstrained delegation is moved to constrained delegation first.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/service-identity-decision-path</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/non-person-identity-implementation.md</fmw:used-in>

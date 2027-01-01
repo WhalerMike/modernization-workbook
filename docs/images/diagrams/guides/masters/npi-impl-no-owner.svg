@@ -4,7 +4,8 @@
 <desc id="figure-desc">Nobody Owns It. Now What? Turn it off first. Then ask. Step 1, Call it high risk: Tier 1. Step 2, One office takes it: For now. Open a ticket. Step 3, Turn it off: Do not delete it. Step 4, Wait 30 days: Does anyone claim it? Yes: Name two owners. Turn it back on. No: Retire it. Not used for 90 days? That is a clue, too. Look into it. The office is the identity governance office. 90 days is the workbook&#x27;s recommendation.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/npi-impl-no-owner</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/non-person-identity-implementation.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Which Key Should It Use? Start at the top. Go down only if you must. No key at all: A managed identity. The platform takes care of it. A promise from another platform: A federated credential. Still no key to store. A certificate: In a vault, 180 days at most, with a date to renew it. A password (client secret): Only with a yes from two offices. Six months at most. In AWS and Oracle Cloud, it is the same idea: Use the platform&#x27;s own ID. Saved keys are the exception. The two offices are the identity governance office and the CISO. 180 days is the workbook&#x27;s recommended cap for new certificates.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/npi-impl-key-order</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/non-person-identity-implementation.md</fmw:used-in>

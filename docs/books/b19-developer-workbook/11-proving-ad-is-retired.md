@@ -12,8 +12,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 48a680c9490e3562b8775e7071cd07ddb42e5ac89e1d4c907ca4bbd2539ef3d2
-last-reviewed: 2026-12-02
+reviewed-sha256: 0e6a26974476e2f5b81ea6f6440d9ec8f52ad06f45c68e2dd8c41e2437d7e124
+last-reviewed: 2027-01-01
 ---
 # Chapter 11 — Proving AD Is Retired
 

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Same Name, Very Different Power: &quot;Mail.Send&quot; can mean two things. With a person: Delegated permission. You are signed in; It can do only what you can do; It sends mail as you. By itself: Application permission. Nobody is signed in; It can reach the whole agency; It can send mail as anyone. Look at the type, not the name: And limit mail apps to the mailboxes they need. An Exchange application access policy limits a mail app to named mailboxes.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/npi-impl-same-name-two-powers</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/guides/non-person-identity-implementation.md</fmw:used-in>
