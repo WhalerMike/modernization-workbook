@@ -8,6 +8,10 @@
   .navbar .navbar-nav .nav-link { padding-left: .35rem; padding-right: .35rem; font-size: .95rem; }
   .navbar .navbar-brand { margin-right: .5rem; }
 }
+/* Just above that width, tighter still, so the site's name isn't cut short. */
+@media (min-width: 1200px) and (max-width: 1299.98px) {
+  .navbar .navbar-nav .nav-link { padding-left: .25rem; padding-right: .25rem; font-size: .9rem; }
+}
 
 .nl-sidebar-filter { padding: .5rem .5rem .25rem; }
 .nl-sidebar-filter input {

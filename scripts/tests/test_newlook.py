@@ -56,7 +56,7 @@ class Compose(unittest.TestCase):
         for index in REPO.glob("docs/training/*/index.md"):
             if not index.parent.name.startswith("_"):
                 self.assertIn(index.relative_to(REPO).as_posix(), paths)
-        workbooks = {m.get("href") for m in menus["Workbooks"]}
+        workbooks = {m.get("href") for m in menus["Build with code"]}
         for index in REPO.glob("docs/project-plans/developer-workbooks/*/index.md"):
             self.assertIn(index.relative_to(REPO).as_posix(), workbooks)
 
