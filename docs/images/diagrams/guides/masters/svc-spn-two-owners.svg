@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="668" viewBox="0 0 1536 668" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">&quot;Who Owns This SPN?&quot; Has Two Answers</title>
+<desc id="figure-desc">&quot;Who Owns This SPN?&quot; Has Two Answers: Ask for both. The account that holds it: In AD. Only one account can; It is the one the service runs as; Windows uses this. The person who answers for it: In your records. A real person, by name; Knows which service uses it; You call this person. Is it kept on Kerberos? It must have both. A check looks for an owner who still works here.</desc>
+<metadata id="figure-record">
+  <fmw:id>guides/svc-spn-two-owners</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/guides/service-account-migration.md</fmw:used-in>
+  <fmw:source>docs/books/guides/service-account-migration.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="668" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">&quot;Who Owns This SPN?&quot; Has Two Answers</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Ask for both.</text>
+</g>
+<g id="the-account-that-holds-it" data-name="the-account-that-holds-it">
+<rect x="35" y="136" width="718" height="353" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="716" height="351.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="716" height="350" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M36 198V144a10 10 0 0 1 10-10H742a10 10 0 0 1 10 10V198Z" fill="url(#hSl)"/>
+<text x="56" y="175.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff">The account that holds it</text>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(66 281) scale(2.5)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="220" y="240" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#33475f">In AD</text>
+<circle cx="226.5" cy="273.42" r="4.42" fill="#5b6f8c"/>
+<text x="244.7" y="282" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">Only one account can</text>
+<circle cx="226.5" cy="316.58" r="4.42" fill="#5b6f8c"/>
+<text x="244.7" y="325.16" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">It is the one the service runs as</text>
+<circle cx="226.5" cy="359.74" r="4.42" fill="#5b6f8c"/>
+<text x="244.7" y="368.32" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">Windows uses this</text>
+</g>
+<g id="the-person-who-answers-for-it" data-name="the-person-who-answers-for-it">
+<rect x="783" y="136" width="718" height="353" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="784" y="135.5" width="716" height="351.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="784" y="134" width="716" height="350" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M784 198V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V198Z" fill="url(#hB)"/>
+<text x="804" y="175.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff">The person who answers for it</text>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(814 281) scale(2.5)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-blue)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-blue)"/></g>
+<text x="968" y="240" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#0b3fb8">In your records</text>
+<circle cx="974.5" cy="273.42" r="4.42" fill="#1158dc"/>
+<text x="992.7" y="282" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">A real person, by name</text>
+<circle cx="974.5" cy="316.58" r="4.42" fill="#1158dc"/>
+<text x="992.7" y="325.16" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">Knows which service uses it</text>
+<circle cx="974.5" cy="359.74" r="4.42" fill="#1158dc"/>
+<text x="992.7" y="368.32" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">You call this person</text>
+</g>
+<g id="is-it-kept-on-kerberos-it-must-have-both-36-520" data-name="is-it-kept-on-kerberos-it-must-have-both-36-520">
+<rect x="35" y="522" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="521.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="520" width="1464" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(56 542) scale(1.62)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#cf5200" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#cf5200" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="590.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Is it kept on Kerberos? It must have both.</text>
+<text x="152" y="627.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">A check looks for an owner who still works here</text>
+</g>
+</svg>
