@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1024" viewBox="0 0 1536 1024" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Foundation, pilot, rollout</title>
+<desc id="figure-desc">Three phases from left to right, each closed by a gate below it. From gate G0, with a committed assessment and no open priority-one findings, an arrow leads to Phase 1, Foundation: eight plans generated and approved; designs approved from the plans; groups, administrative units, the Conditional Access baseline and the HR feed. Gate G1, Foundation Complete: drift-clean, baseline enforced and High findings closed, decided by the steward. That leads up to Phase 2, Pilot division: the whole pattern on one division, measured. Gate G2, Pilot Clean: a zero-drift hold, cut dates set and criteria met, signed by the steward and the sponsor. That leads up to Phase 3, General rollout: waves by attribute value, two or three divisions at a time. Gate G3, Rollout Complete, in green: every division through its exit gate, decided by the sponsor with the steering committee.</desc>
+<metadata id="figure-record">
+  <fmw:id>b00-orientation/ch09-phases-and-gates</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b00-orientation/09-design-pilot-and-rollout.md</fmw:used-in>
+  <fmw:source>docs/books/b00-orientation/09-design-pilot-and-rollout.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b00-orientation/svg/ch09-phases-and-gates.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="cl-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#2c86f5"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="cl-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#7436ee"/></linearGradient></defs>
+<rect id="background" width="1536" height="1024" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Foundation, Pilot, Rollout</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Three phases, each closed by a gate.</text>
+</g>
+<g id="from-gate-g0" data-name="from-gate-g0">
+<rect x="29" y="192" width="234" height="333" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="30" y="191.5" width="232" height="331.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="30" y="190" width="232" height="330" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-doc-check-1" data-fmw-original="fmw:color:doc-check" transform="translate(100 208) scale(1.92)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-purple)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-purple)"/><path d="M15.5 18.5H27M15.5 25H24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 34L24.6 38.4L33 29" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="146" y="335.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#5a1fcf" text-anchor="middle">From gate G0</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" text-anchor="middle"><tspan x="146" y="368.93" font-weight="400" fill="#1f2a44">Committed</tspan><tspan x="146" y="396.81" font-weight="400" fill="#1f2a44">assessment;</tspan><tspan x="146" y="424.69" font-weight="400" fill="#1f2a44">no open priority-one</tspan><tspan x="146" y="452.56" font-weight="400" fill="#1f2a44">findings</tspan></text>
+</g>
+<g id="phase-1-foundation" data-name="phase-1-foundation">
+<rect x="319" y="142" width="342" height="433" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="320" y="141.5" width="340" height="431.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="320" y="140" width="340" height="430" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M320 208V150a10 10 0 0 1 10-10H650a10 10 0 0 1 10 10V208Z" fill="url(#hB)"/>
+<text x="490" y="183.54" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.83" font-weight="700" fill="#fff" text-anchor="middle">Phase 1: Foundation</text>
+<g id="icon-office-1" data-fmw-original="fmw:color:office" transform="translate(438 224) scale(2.17)"><rect x="4" y="16" width="17" height="28" rx="1.5" fill="url(#cl-blue)"/><rect x="22.5" y="3" width="21" height="41" rx="1.5" fill="url(#ci-blue)"/><path d="M8.5 23H16.5M8.5 29.5H16.5M8.5 36H16.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><rect x="27" y="8.5" width="4" height="4" rx="0.5" fill="#fff"/><rect x="35" y="8.5" width="4" height="4" rx="0.5" fill="#fff"/><rect x="27" y="16" width="4" height="4" rx="0.5" fill="#fff"/><rect x="35" y="16" width="4" height="4" rx="0.5" fill="#fff"/><rect x="27" y="23.5" width="4" height="4" rx="0.5" fill="#fff"/><rect x="35" y="23.5" width="4" height="4" rx="0.5" fill="#fff"/><rect x="27" y="31" width="4" height="4" rx="0.5" fill="#fff"/><rect x="35" y="31" width="4" height="4" rx="0.5" fill="#fff"/><rect x="1.5" y="43" width="45" height="2.6" rx="1" fill="url(#ci-blue)"/></g>
+<circle cx="347.25" cy="361.07" r="3.57" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="361.95" y="368" font-weight="400" fill="#1f2a44">Eight plans generated and</tspan><tspan x="361.95" y="395.72" font-weight="400" fill="#1f2a44">approved</tspan></text>
+<circle cx="347.25" cy="425.33" r="3.57" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="361.95" y="432.26" font-weight="400" fill="#1f2a44">Designs approved from the</tspan><tspan x="361.95" y="459.98" font-weight="400" fill="#1f2a44">plans</tspan></text>
+<circle cx="347.25" cy="489.59" r="3.57" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="361.95" y="496.52" font-weight="400" fill="#1f2a44">Groups, administrative</tspan><tspan x="361.95" y="524.24" font-weight="400" fill="#1f2a44">units, Conditional Access</tspan><tspan x="361.95" y="551.96" font-weight="400" fill="#1f2a44">baseline, HR feed</tspan></text>
+</g>
+<g id="phase-2-pilot-division" data-name="phase-2-pilot-division">
+<rect x="727" y="142" width="342" height="433" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="728" y="141.5" width="340" height="431.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="728" y="140" width="340" height="430" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M728 208V150a10 10 0 0 1 10-10H1058a10 10 0 0 1 10 10V208Z" fill="url(#hB)"/>
+<text x="898" y="183.54" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.83" font-weight="700" fill="#fff" text-anchor="middle">Phase 2: Pilot division</text>
+<g id="icon-fluent-rocket-48-filled-1" data-fmw-icon="fluent/rocket_48_filled.svg" data-fmw-icon-sha256="0d2b53b75c16ca861dcbeedb3bacd8d2deb1846f1a8216d7abc76b5b14a13d31" transform="translate(836.47 214.47) scale(2.56360)" fill="url(#ci-blue)"><path d="M14.37 38.87a1.25 1.25 0 0 1 1.76 1.76l-2.5 2.5a1.25 1.25 0 1 1-1.76-1.76zm-3.5-3.5a1.25 1.25 0 0 1 1.76 1.76l-4.5 4.5a1.25 1.25 0 1 1-1.76-1.76zM36.75 5C40.2 5 43 7.8 43 11.25v1.54c0 4.3-1.71 8.44-4.76 11.49l-1.35 1.34a7.25 7.25 0 0 1-1 9l-3 3.01c-.5.5-1.29.5-1.77 0l-3.14-3.13c-1.27.98-3.11.89-4.28-.28l-.42-.43-2.21 3.61a1.25 1.25 0 0 1-1.95.23l-8.75-8.75a1.25 1.25 0 0 1 .23-1.95l3.6-2.2-.42-.43a3.25 3.25 0 0 1-.28-4.28l-3.13-3.14a1.25 1.25 0 0 1 0-1.76l3-3.01a7.25 7.25 0 0 1 9-1l1.35-1.35A16.3 16.3 0 0 1 35.22 5zM7.37 31.87a1.25 1.25 0 1 1 1.76 1.76l-2.5 2.5a1.25 1.25 0 1 1-1.76-1.76zM35.2 7.5c-3.64 0-7.14 1.45-9.72 4.03l-9.94 9.94c-.3.3-.3.77 0 1.06l9.92 9.92c.3.3.77.3 1.06 0l9.94-9.94a13.8 13.8 0 0 0 4.03-9.72v-1.54a3.75 3.75 0 0 0-3.75-3.75zm-5.71 6a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" text-anchor="middle"><tspan x="898" y="384" font-weight="400" fill="#1f2a44">The whole pattern on one</tspan><tspan x="898" y="416.2" font-weight="400" fill="#1f2a44">division, measured</tspan></text>
+</g>
+<g id="phase-3-general-rollout" data-name="phase-3-general-rollout">
+<rect x="1135" y="142" width="342" height="433" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1136" y="141.5" width="340" height="431.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1136" y="140" width="340" height="430" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M1136 208V150a10 10 0 0 1 10-10H1466a10 10 0 0 1 10 10V208Z" fill="url(#hB)"/>
+<text x="1306" y="183.54" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.83" font-weight="700" fill="#fff" text-anchor="middle">Phase 3: General rollout</text>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(1254 224) scale(2.17)"><circle cx="10.5" cy="16" r="5.6" fill="#2c86f5"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#2c86f5"/><circle cx="37.5" cy="16" r="5.6" fill="#4a14c6"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4a14c6"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" text-anchor="middle"><tspan x="1306" y="384" font-weight="400" fill="#1f2a44">Waves by attribute value,</tspan><tspan x="1306" y="416.2" font-weight="400" fill="#1f2a44">two or three divisions at a</tspan><tspan x="1306" y="448.4" font-weight="400" fill="#1f2a44">time</tspan></text>
+</g>
+<g id="g1-foundation-complete" data-name="g1-foundation-complete">
+<rect x="319" y="670" width="342" height="313" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="320" y="669.5" width="340" height="311.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="320" y="668" width="340" height="310" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M490 628L536 674L490 720L444 674Z" fill="url(#hO)" stroke="#fff" stroke-width="2"/>
+<text x="490" y="685.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.84" font-weight="700" fill="#fff" text-anchor="middle">G1</text>
+<text x="490" y="760" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.83" font-weight="700" fill="#a04a00" text-anchor="middle">Foundation Complete</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" text-anchor="middle"><tspan x="490" y="798" font-weight="400" fill="#1f2a44">Drift-clean; baseline enforced;</tspan><tspan x="490" y="826.14" font-weight="400" fill="#1f2a44">High findings closed</tspan></text>
+<rect x="336" y="886" width="308" height="76" rx="8" fill="#fff" stroke="#e08a35" stroke-width="1.6"/>
+<text x="490" y="931" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="700" fill="#a04a00" text-anchor="middle">Decided by the steward</text>
+</g>
+<g id="g2-pilot-clean" data-name="g2-pilot-clean">
+<rect x="727" y="670" width="342" height="313" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="728" y="669.5" width="340" height="311.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="728" y="668" width="340" height="310" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M898 628L944 674L898 720L852 674Z" fill="url(#hO)" stroke="#fff" stroke-width="2"/>
+<text x="898" y="685.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.84" font-weight="700" fill="#fff" text-anchor="middle">G2</text>
+<text x="898" y="760" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.83" font-weight="700" fill="#a04a00" text-anchor="middle">Pilot Clean</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" text-anchor="middle"><tspan x="898" y="798" font-weight="400" fill="#1f2a44">Zero-drift hold; cut dates set;</tspan><tspan x="898" y="826.14" font-weight="400" fill="#1f2a44">criteria met</tspan></text>
+<rect x="744" y="886" width="308" height="76" rx="8" fill="#fff" stroke="#e08a35" stroke-width="1.6"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" text-anchor="middle"><tspan x="898" y="918" font-weight="700" fill="#a04a00">Signed by the steward and</tspan><tspan x="898" y="944.24" font-weight="700" fill="#a04a00">the sponsor</tspan></text>
+</g>
+<g id="g3-rollout-complete" data-name="g3-rollout-complete">
+<rect x="1135" y="670" width="342" height="313" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1136" y="669.5" width="340" height="311.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1136" y="668" width="340" height="310" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1306 628L1352 674L1306 720L1260 674Z" fill="url(#hG)" stroke="#fff" stroke-width="2"/>
+<text x="1306" y="685.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.84" font-weight="700" fill="#fff" text-anchor="middle">G3</text>
+<text x="1306" y="760" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.83" font-weight="700" fill="#076540" text-anchor="middle">Rollout Complete</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" text-anchor="middle"><tspan x="1306" y="798" font-weight="400" fill="#1f2a44">Every division through its exit</tspan><tspan x="1306" y="826.14" font-weight="400" fill="#1f2a44">gate</tspan></text>
+<rect x="1152" y="886" width="308" height="76" rx="8" fill="#fff" stroke="#22a86d" stroke-width="1.6"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" text-anchor="middle"><tspan x="1306" y="918" font-weight="700" fill="#076540">Decided by the sponsor with</tspan><tspan x="1306" y="944.24" font-weight="700" fill="#076540">the steering committee</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M266 355L300.4 355" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M298.0 343L316 355L298.0 367Z" fill="#6a35e0"/>
+<path d="M490 574L490 608.4" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M478.0 606.0L490.0 624L502.0 606.0Z" fill="#1158dc"/>
+<path d="M898 574L898 608.4" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M886.0 606.0L898.0 624L910.0 606.0Z" fill="#1158dc"/>
+<path d="M1306 574L1306 608.4" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1294.0 606.0L1306.0 624L1318.0 606.0Z" fill="#1158dc"/>
+<path d="M664 820L694 820L694 355L708.4 355" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M706.0 343L724 355L706.0 367Z" fill="#d96a10"/>
+<path d="M1072 820L1102 820L1102 355L1116.4 355" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1114.0 343L1132 355L1114.0 367Z" fill="#d96a10"/>
+</g>
+</svg>

@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1024" viewBox="0 0 1536 1024" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">From twelve domains to eight plans</title>
+<desc id="figure-desc">A flow from left to right. Twelve AD domains are assessed: topology, OUs and GPOs; DNS, PKI and computers; users, groups and trusts; service accounts; delegation and schema. An arrow leads to fifteen assessment artifacts, deliverables 1 to 15: inventories and GPO reports, the certificate escalation list and a manifest with provenance. A dashed arrow leads to an orange panel, added by Book 01: DHCP scopes, LDAP bindings and the SPN map, transaction profiles, and the RADIUS and NPS inventory. Both feed eight plans, deliverables 16 to 23: computer, identity and GPO; DNS, PKI and attribute design; trust and security remediation. The plans lead to Phases 1 to 5, which are driven by plans, not raw inventory.</desc>
+<metadata id="figure-record">
+  <fmw:id>b00-orientation/ch08-deliverables-to-plans</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b00-orientation/08-pre-flight-and-assessment.md</fmw:used-in>
+  <fmw:source>docs/books/b00-orientation/08-pre-flight-and-assessment.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b00-orientation/svg/ch08-deliverables-to-plans.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="1024" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">From Twelve Domains to Eight Plans</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The plans drive the later phases, not the raw inventory.</text>
+</g>
+<g id="twelve-ad-domains" data-name="twelve-ad-domains">
+<rect x="29" y="252" width="320" height="523" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="30" y="251.5" width="318" height="521.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="30" y="250" width="318" height="520" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M30 320V260a10 10 0 0 1 10-10H338a10 10 0 0 1 10 10V320Z" fill="url(#hSl)"/>
+<text x="189" y="294.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">Twelve AD domains</text>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="176.39" cy="442.03" rx="39.92" ry="3.08" fill="#0b1a33" opacity=".16"/>
+<path d="M139.32 344.54L172.11 337.38V443.68L139.32 435.42Z" fill="url(#tw-side)"/><path d="M139.32 344.54L170.68 333.52L210.6 337.38V339.3H172.11Z" fill="#5a667a"/>
+<path d="M172.11 337.38H210.6V440.38L172.11 443.68Z" fill="url(#tw-front)"/><path d="M172.11 337.38V443.68" stroke="#7b889d" stroke-width="0.86"/>
+<rect x="175.96" y="344.54" width="30.79" height="7.49" rx="0.57" fill="#0a0e15" stroke="#3d4859" stroke-width="0.36"/>
+<rect x="177.19" y="350.04" width="28.33" height="1.21" rx="0.44" fill="url(#tw-led)"/>
+<rect x="175.96" y="353.57" width="30.79" height="7.49" rx="0.57" fill="#0a0e15" stroke="#3d4859" stroke-width="0.36"/>
+<rect x="177.19" y="359.08" width="28.33" height="1.21" rx="0.44" fill="url(#tw-led)"/>
+<rect x="175.96" y="362.6" width="30.79" height="7.49" rx="0.57" fill="#0a0e15" stroke="#3d4859" stroke-width="0.36"/>
+<rect x="177.19" y="368.11" width="28.33" height="1.21" rx="0.44" fill="url(#tw-led)"/>
+<rect x="175.96" y="371.64" width="30.79" height="7.49" rx="0.57" fill="#0a0e15" stroke="#3d4859" stroke-width="0.36"/>
+<rect x="177.19" y="377.14" width="28.33" height="1.21" rx="0.44" fill="url(#tw-led)"/>
+<rect x="175.96" y="380.67" width="30.79" height="7.49" rx="0.57" fill="#0a0e15" stroke="#3d4859" stroke-width="0.36"/>
+<rect x="177.19" y="386.18" width="28.33" height="1.21" rx="0.44" fill="url(#tw-led)"/>
+<rect x="175.96" y="391.9" width="30.79" height="36.35" rx="0.57" fill="#0a0e15" stroke="#323c4b" stroke-width="0.36"/>
+<rect x="177.5" y="393.89" width="27.71" height="0.99" rx="0.22" fill="#2b3442"/>
+<rect x="177.5" y="396.92" width="27.71" height="0.99" rx="0.22" fill="#2b3442"/>
+<rect x="177.5" y="399.95" width="27.71" height="0.99" rx="0.22" fill="#2b3442"/>
+<rect x="177.5" y="402.98" width="27.71" height="0.99" rx="0.22" fill="#2b3442"/>
+<rect x="177.5" y="406.01" width="27.71" height="0.99" rx="0.22" fill="#2b3442"/>
+<rect x="177.5" y="409.03" width="27.71" height="0.99" rx="0.22" fill="#2b3442"/>
+<rect x="177.5" y="412.06" width="27.71" height="0.99" rx="0.22" fill="#2b3442"/>
+<rect x="177.5" y="415.09" width="27.71" height="0.99" rx="0.22" fill="#2b3442"/>
+<rect x="177.5" y="418.12" width="27.71" height="0.99" rx="0.22" fill="#2b3442"/>
+<rect x="177.5" y="421.15" width="27.71" height="0.99" rx="0.22" fill="#2b3442"/>
+<rect x="177.5" y="424.18" width="27.71" height="0.99" rx="0.22" fill="#2b3442"/>
+<circle cx="191.35" cy="434.87" r="1.85" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.78"/></g>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(171.72 376.72) scale(1.62)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="189" y="478" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="600" fill="#33475f" text-anchor="middle">Assessed</text>
+<circle cx="57.38" cy="521.9" r="3.66" fill="#5b6f8c"/>
+<text x="72.42" y="529" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Topology, OUs, GPOs</text>
+<circle cx="57.38" cy="561.03" r="3.66" fill="#5b6f8c"/>
+<text x="72.42" y="568.13" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">DNS, PKI, computers</text>
+<circle cx="57.38" cy="600.16" r="3.66" fill="#5b6f8c"/>
+<text x="72.42" y="607.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Users, groups, trusts</text>
+<circle cx="57.38" cy="639.29" r="3.66" fill="#5b6f8c"/>
+<text x="72.42" y="646.39" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Service accounts</text>
+<circle cx="57.38" cy="678.42" r="3.66" fill="#5b6f8c"/>
+<text x="72.42" y="685.52" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Delegation, schema</text>
+</g>
+<g id="fifteen-artifacts" data-name="fifteen-artifacts">
+<rect x="429" y="142" width="362" height="403" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="430" y="141.5" width="360" height="401.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="430" y="140" width="360" height="400" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M430 210V150a10 10 0 0 1 10-10H780a10 10 0 0 1 10 10V210Z" fill="url(#hSl)"/>
+<text x="610" y="184.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">Fifteen artifacts</text>
+<g id="icon-fluent-document-multiple-24-filled-1" data-fmw-icon="fluent/document_multiple_24_filled.svg" data-fmw-icon-sha256="cb4dafca156529ff446499760079c3774a93e2cdd1e4b8bc4f6b4971c960caf7" transform="translate(562.67 222.67) scale(3.94400)" fill="url(#ci-slate)"><path d="M4 4.25C4 3.01 5 2 6.25 2h4.25v4.75C10.5 7.99 11.51 9 12.75 9h4.75v8.25c0 1.24-1 2.25-2.25 2.25h-9c-1.24 0-2.25-1-2.25-2.25z"/><path d="M12 6.75V2.47l.22.19 4.62 4.62.2.22h-4.29a.75.75 0 0 1-.75-.75"/><path d="M8.75 22c-.98 0-1.81-.63-2.12-1.5h8.62c1.8 0 3.25-1.46 3.25-3.25V8.94l.84.84c.42.42.66 1 .66 1.59v5.88A4.75 4.75 0 0 1 15.25 22z"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" text-anchor="middle"><tspan x="610" y="340" font-weight="600" fill="#33475f">Assessment deliverables</tspan><tspan x="610" y="367.52" font-weight="600" fill="#33475f">1 to 15</tspan></text>
+<circle cx="457.38" cy="410.9" r="3.66" fill="#5b6f8c"/>
+<text x="472.43" y="418" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Inventories and GPO reports</text>
+<circle cx="457.38" cy="450.03" r="3.66" fill="#5b6f8c"/>
+<text x="472.43" y="457.13" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Certificate escalation list</text>
+<circle cx="457.38" cy="489.16" r="3.66" fill="#5b6f8c"/>
+<text x="472.43" y="496.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Manifest with provenance</text>
+</g>
+<g id="added-by-book-01" data-name="added-by-book-01">
+<rect x="429" y="602" width="362" height="391" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="430" y="601.5" width="360" height="389.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="430" y="600" width="360" height="388" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M430 670V610a10 10 0 0 1 10-10H780a10 10 0 0 1 10 10V670Z" fill="url(#hO)"/>
+<text x="610" y="644.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">Added by Book 01</text>
+<g id="icon-fluent-add-circle-48-filled-1" data-fmw-icon="fluent/add_circle_48_filled.svg" data-fmw-icon-sha256="482fd2509118c2822fd8aedddbc3e435fba27b9802c0ea55081fdb634f68a95b" transform="translate(562.67 682.67) scale(1.97200)" fill="url(#ci-orange)"><path d="M44 24a20 20 0 1 1-40 0 20 20 0 0 1 40 0M24 14c-.69 0-1.25.56-1.25 1.25v7.5h-7.5a1.25 1.25 0 1 0 0 2.5h7.5v7.5a1.25 1.25 0 1 0 2.5 0v-7.5h7.5a1.25 1.25 0 1 0 0-2.5h-7.5v-7.5c0-.69-.56-1.25-1.25-1.25"/></g>
+<circle cx="457.38" cy="794.9" r="3.66" fill="#d96a10"/>
+<text x="472.43" y="802" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">DHCP scopes</text>
+<circle cx="457.38" cy="834.03" r="3.66" fill="#d96a10"/>
+<text x="472.43" y="841.13" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">LDAP bindings, SPN map</text>
+<circle cx="457.38" cy="873.16" r="3.66" fill="#d96a10"/>
+<text x="472.43" y="880.26" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Transaction profiles</text>
+<circle cx="457.38" cy="912.29" r="3.66" fill="#d96a10"/>
+<text x="472.43" y="919.39" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">RADIUS and NPS inventory</text>
+</g>
+<g id="eight-plans" data-name="eight-plans">
+<rect x="871" y="292" width="320" height="443" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="872" y="291.5" width="318" height="441.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="872" y="290" width="318" height="440" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M872 360V300a10 10 0 0 1 10-10H1180a10 10 0 0 1 10 10V360Z" fill="url(#hP)"/>
+<text x="1031" y="334.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">Eight plans</text>
+<g id="icon-fluent-map-24-filled-1" data-fmw-icon="fluent/map_24_filled.svg" data-fmw-icon-sha256="43424810d4514c8017251cb40b8856878fdf9cc8463ad8f958afded2ab12165c" transform="translate(971.84 370.84) scale(4.93000)" fill="url(#ci-purple)"><path d="M8.5 4.36v12.46l-4.32 3.04a.75.75 0 0 1-1.17-.5L3 19.24V8.62q0-.33.24-.55L3.32 8zm12.5.29v10.73q0 .33-.24.55l-.08.07-5.18 3.64V7.17l4.32-3.03a.75.75 0 0 1 1.17.5m-11-.3 4 2.82v12.47l-4-2.82z"/></g>
+<text x="1031" y="510" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="600" fill="#5a1fcf" text-anchor="middle">Deliverables 16 to 23</text>
+<circle cx="899.38" cy="553.9" r="3.66" fill="#6a35e0"/>
+<text x="914.42" y="561" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Computer, identity, GPO</text>
+<circle cx="899.38" cy="593.03" r="3.66" fill="#6a35e0"/>
+<text x="914.42" y="600.13" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">DNS, PKI, attribute design</text>
+<circle cx="899.38" cy="632.16" r="3.66" fill="#6a35e0"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="914.42" y="639.26" font-weight="400" fill="#1f2a44">Trust, security</tspan><tspan x="914.42" y="667.64" font-weight="400" fill="#1f2a44">remediation</tspan></text>
+</g>
+<g id="phases-1-to-5" data-name="phases-1-to-5">
+<rect x="1271" y="342" width="236" height="343" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1272" y="341.5" width="234" height="341.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1272" y="340" width="234" height="340" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-rocket-48-filled-1" data-fmw-icon="fluent/rocket_48_filled.svg" data-fmw-icon-sha256="0d2b53b75c16ca861dcbeedb3bacd8d2deb1846f1a8216d7abc76b5b14a13d31" transform="translate(1323.92 360.92) scale(2.71150)" fill="url(#ci-green)"><path d="M14.37 38.87a1.25 1.25 0 0 1 1.76 1.76l-2.5 2.5a1.25 1.25 0 1 1-1.76-1.76zm-3.5-3.5a1.25 1.25 0 0 1 1.76 1.76l-4.5 4.5a1.25 1.25 0 1 1-1.76-1.76zM36.75 5C40.2 5 43 7.8 43 11.25v1.54c0 4.3-1.71 8.44-4.76 11.49l-1.35 1.34a7.25 7.25 0 0 1-1 9l-3 3.01c-.5.5-1.29.5-1.77 0l-3.14-3.13c-1.27.98-3.11.89-4.28-.28l-.42-.43-2.21 3.61a1.25 1.25 0 0 1-1.95.23l-8.75-8.75a1.25 1.25 0 0 1 .23-1.95l3.6-2.2-.42-.43a3.25 3.25 0 0 1-.28-4.28l-3.13-3.14a1.25 1.25 0 0 1 0-1.76l3-3.01a7.25 7.25 0 0 1 9-1l1.35-1.35A16.3 16.3 0 0 1 35.22 5zM7.37 31.87a1.25 1.25 0 1 1 1.76 1.76l-2.5 2.5a1.25 1.25 0 1 1-1.76-1.76zM35.2 7.5c-3.64 0-7.14 1.45-9.72 4.03l-9.94 9.94c-.3.3-.3.77 0 1.06l9.92 9.92c.3.3.77.3 1.06 0l9.94-9.94a13.8 13.8 0 0 0 4.03-9.72v-1.54a3.75 3.75 0 0 0-3.75-3.75zm-5.71 6a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
+<text x="1389" y="540" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#076540" text-anchor="middle">Phases 1 to 5</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" text-anchor="middle"><tspan x="1389" y="582" font-weight="400" fill="#1f2a44">Driven by plans,</tspan><tspan x="1389" y="611.24" font-weight="400" fill="#1f2a44">not raw inventory</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M352 410L411.7 410" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M409.5 399L426 410L409.5 421Z" fill="#5b6f8c"/>
+<path d="M352 690L411.7 690" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round" stroke-dasharray="11 8"/>
+<path d="M409.5 679L426 690L409.5 701Z" fill="#5b6f8c"/>
+<path d="M794 340H831V480" stroke="#6a35e0" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M794 790H831V540" stroke="#6a35e0" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M831 480V540" stroke="#6a35e0" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M831 510L853.7 510" stroke="#6a35e0" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M851.5 499L868 510L851.5 521Z" fill="#6a35e0"/>
+<path d="M1194 510L1253.7 510" stroke="#0a7a4b" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1251.5 499L1268 510L1251.5 521Z" fill="#0a7a4b"/>
+</g>
+</svg>

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1024" viewBox="0 0 1536 1024" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Governance the directory supplied for free</title>
+<desc id="figure-desc">At the top, a gray panel: an object&#x27;s place in the directory, which is its domain, its OU, its groups and its site. Arrows lead to five gray cards, in a frame labeled governance the directory supplied without anyone writing it down: delegation, from permissions on the OU; policy, from GPOs linked to site, domain and OU; access, from group membership; names, from DNS zones stored in the directory; and trust, from certificates enrolled through Group Policy. All five lead to a blue panel: the cloud estate has no placement to inherit from, so each function becomes an explicit decision with an owner, a record and evidence.</desc>
+<metadata id="figure-record">
+  <fmw:id>b00-orientation/ch01-implicit-governance</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b00-orientation/01-why-modernize-now.md</fmw:used-in>
+  <fmw:source>docs/books/b00-orientation/01-why-modernize-now.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b00-orientation/svg/ch01-implicit-governance.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="cl-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#647ba2"/><stop offset="1" stop-color="#4c648c"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="1024" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Governance the Directory Supplied for Free</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">In the cloud, each function has to become an explicit, owned decision.</text>
+</g>
+<g id="an-objects-place-in-the-directory" data-name="an-objects-place-in-the-directory">
+<rect x="317" y="130" width="902" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="318" y="129.5" width="900" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="318" y="128" width="900" height="140" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="377.85" cy="244.25" rx="38.44" ry="2.97" fill="#0b1a33" opacity=".16"/>
+<path d="M342.16 150.37L373.73 143.47V245.84L342.16 237.88Z" fill="url(#tw-side)"/><path d="M342.16 150.37L372.36 139.76L410.8 143.47V145.33H373.73Z" fill="#5a667a"/>
+<path d="M373.73 143.47H410.8V242.66L373.73 245.84Z" fill="url(#tw-front)"/><path d="M373.73 143.47V245.84" stroke="#7b889d" stroke-width="0.82"/>
+<rect x="377.44" y="150.37" width="29.65" height="7.21" rx="0.55" fill="#0a0e15" stroke="#3d4859" stroke-width="0.34"/>
+<rect x="378.63" y="155.67" width="27.28" height="1.17" rx="0.42" fill="url(#tw-led)"/>
+<rect x="377.44" y="159.07" width="29.65" height="7.21" rx="0.55" fill="#0a0e15" stroke="#3d4859" stroke-width="0.34"/>
+<rect x="378.63" y="164.37" width="27.28" height="1.17" rx="0.42" fill="url(#tw-led)"/>
+<rect x="377.44" y="167.77" width="29.65" height="7.21" rx="0.55" fill="#0a0e15" stroke="#3d4859" stroke-width="0.34"/>
+<rect x="378.63" y="173.07" width="27.28" height="1.17" rx="0.42" fill="url(#tw-led)"/>
+<rect x="377.44" y="176.46" width="29.65" height="7.21" rx="0.55" fill="#0a0e15" stroke="#3d4859" stroke-width="0.34"/>
+<rect x="378.63" y="181.77" width="27.28" height="1.17" rx="0.42" fill="url(#tw-led)"/>
+<rect x="377.44" y="185.16" width="29.65" height="7.21" rx="0.55" fill="#0a0e15" stroke="#3d4859" stroke-width="0.34"/>
+<rect x="378.63" y="190.47" width="27.28" height="1.17" rx="0.42" fill="url(#tw-led)"/>
+<rect x="377.44" y="195.98" width="29.65" height="35.01" rx="0.55" fill="#0a0e15" stroke="#323c4b" stroke-width="0.34"/>
+<rect x="378.92" y="197.89" width="26.69" height="0.95" rx="0.21" fill="#2b3442"/>
+<rect x="378.92" y="200.81" width="26.69" height="0.95" rx="0.21" fill="#2b3442"/>
+<rect x="378.92" y="203.73" width="26.69" height="0.95" rx="0.21" fill="#2b3442"/>
+<rect x="378.92" y="206.64" width="26.69" height="0.95" rx="0.21" fill="#2b3442"/>
+<rect x="378.92" y="209.56" width="26.69" height="0.95" rx="0.21" fill="#2b3442"/>
+<rect x="378.92" y="212.48" width="26.69" height="0.95" rx="0.21" fill="#2b3442"/>
+<rect x="378.92" y="215.4" width="26.69" height="0.95" rx="0.21" fill="#2b3442"/>
+<rect x="378.92" y="218.31" width="26.69" height="0.95" rx="0.21" fill="#2b3442"/>
+<rect x="378.92" y="221.23" width="26.69" height="0.95" rx="0.21" fill="#2b3442"/>
+<rect x="378.92" y="224.15" width="26.69" height="0.95" rx="0.21" fill="#2b3442"/>
+<rect x="378.92" y="227.06" width="26.69" height="0.95" rx="0.21" fill="#2b3442"/>
+<circle cx="392.27" cy="237.35" r="1.78" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.76"/></g>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(373.36 181.36) scale(1.56)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="462" y="186.75" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="33.6" font-weight="700" fill="#33475f">An object&#x27;s place in the directory</text>
+<text x="462" y="227.04" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">Its domain, its OU, its groups and its site</text>
+</g>
+<g id="supplied-by-the-directory" data-name="supplied-by-the-directory">
+<rect x="36" y="312" width="1464" height="410" rx="12" fill="#f6f8fb" stroke="#b6c3d6" stroke-width="2" stroke-dasharray="7 6"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="62" y="350" font-weight="700" fill="#33475f">Governance the directory supplied</tspan><tspan x="62" y="378.98" font-weight="700" fill="#33475f">without anyone writing it down</tspan></text>
+</g>
+<g id="delegation" data-name="delegation">
+<rect x="57" y="444" width="276" height="265" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="58" y="443.5" width="274" height="263.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="58" y="442" width="274" height="262" rx="11" fill="#fff" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-admin2-1" data-fmw-original="fmw:color:admin2" transform="translate(152 460) scale(1.79)"><circle cx="20" cy="13" r="8.8" fill="url(#ci-slate)"/><path d="M5 40.8V37.44C5 28.11 12.2 25 20 25S35 28.11 35 37.44V40.8Q35 43 32.8 43H7.2Q5 43 5 40.8Z" fill="url(#ci-slate)"/><path d="M36 23C39 25.4 42 26.2 45 26.4V33.4C45 39 41.6 43 36 45.4C30.4 43 27 39 27 33.4V26.4C30 26.2 33 25.4 36 23Z" fill="#33486e" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="195" y="582.45" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f" text-anchor="middle">Delegation</text>
+<text x="195" y="617.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44" text-anchor="middle">Permissions on the OU</text>
+</g>
+<g id="policy" data-name="policy">
+<rect x="342" y="444" width="276" height="265" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="343" y="443.5" width="274" height="263.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="343" y="442" width="274" height="262" rx="11" fill="#fff" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-doc-check-1" data-fmw-original="fmw:color:doc-check" transform="translate(437 460) scale(1.79)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-slate)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-slate)"/><path d="M15.5 18.5H27M15.5 25H24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 34L24.6 38.4L33 29" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="480" y="582.45" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f" text-anchor="middle">Policy</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" text-anchor="middle"><tspan x="480" y="617.1" font-weight="400" fill="#1f2a44">GPOs linked to site,</tspan><tspan x="480" y="645.66" font-weight="400" fill="#1f2a44">domain and OU</tspan></text>
+</g>
+<g id="access" data-name="access">
+<rect x="627" y="444" width="276" height="265" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="628" y="443.5" width="274" height="263.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="628" y="442" width="274" height="262" rx="11" fill="#fff" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-people2-1" data-fmw-original="fmw:color:people2" transform="translate(722 460) scale(1.79)"><circle cx="35.5" cy="17" r="6" fill="#4c648c"/><path d="M25.5 38.8V36.37C25.5 28.59 30.3 26 35.5 26S45.5 28.59 45.5 36.37V38.8Q45.5 41 43.3 41H27.7Q25.5 41 25.5 38.8Z" fill="#4c648c"/><circle cx="18" cy="13.5" r="8.4" fill="url(#ci-slate)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M3.5 40.8V37.44C3.5 28.11 10.46 25 18 25S32.5 28.11 32.5 37.44V40.8Q32.5 43 30.3 43H5.7Q3.5 43 3.5 40.8Z" fill="url(#ci-slate)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="765" y="582.45" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f" text-anchor="middle">Access</text>
+<text x="765" y="617.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44" text-anchor="middle">Group membership</text>
+</g>
+<g id="names" data-name="names">
+<rect x="912" y="444" width="276" height="265" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="913" y="443.5" width="274" height="263.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="913" y="442" width="274" height="262" rx="11" fill="#fff" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-dns-1" data-fmw-original="fmw:color:dns" transform="translate(1007 460) scale(1.79)"><g transform="translate(1 1) scale(.78)"><rect x="10" y="3" width="28" height="42" rx="3.5" fill="url(#ci-slate)"/><path d="M17 15H31M17 24H31" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="35.5" r="2.6" fill="#fff"/></g><circle cx="34" cy="34" r="13.5" fill="#fff"/><g transform="translate(21.5 21.5) scale(.52)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#33486e" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#33486e" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#33486e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g></g>
+<text x="1050" y="582.45" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f" text-anchor="middle">Names</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" text-anchor="middle"><tspan x="1050" y="617.1" font-weight="400" fill="#1f2a44">DNS zones stored in the</tspan><tspan x="1050" y="645.66" font-weight="400" fill="#1f2a44">directory</tspan></text>
+</g>
+<g id="trust" data-name="trust">
+<rect x="1197" y="444" width="276" height="265" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1198" y="443.5" width="274" height="263.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1198" y="442" width="274" height="262" rx="11" fill="#fff" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-certificate-32-filled-1" data-fmw-icon="fluent/certificate_32_filled.svg" data-fmw-icon-sha256="559ebfa2beebc13a7077a8b590a60d27c191135b70baabb17acd16af3bf966c7" transform="translate(1284.12 452.12) scale(3.17985)" fill="url(#ci-slate)"><path d="M5.25 4A3.25 3.25 0 0 0 2 7.25v7.92a6.99 6.99 0 0 1 11.5 7.94V25h13.25c1.8 0 3.25-1.46 3.25-3.25V7.25C30 5.45 28.54 4 26.75 4zM9 10h14a1 1 0 1 1 0 2H9a1 1 0 1 1 0-2m7 8a1 1 0 0 1 1-1h6a1 1 0 1 1 0 2h-6a1 1 0 0 1-1-1m-3 1.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0m-1 5.36a7 7 0 0 1-9 0V29a1 1 0 0 0 1.53.85L7.5 28l2.97 1.85A1 1 0 0 0 12 29z"/></g>
+<text x="1335" y="582.45" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f" text-anchor="middle">Trust</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" text-anchor="middle"><tspan x="1335" y="617.1" font-weight="400" fill="#1f2a44">Certificates enrolled</tspan><tspan x="1335" y="645.66" font-weight="400" fill="#1f2a44">through Group Policy</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M768 272V408M195 408H1335" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M195 408V426" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M184 423.5L195 440L206 423.5Z" fill="#5b6f8c"/>
+<path d="M480 408V426" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M469 423.5L480 440L491 423.5Z" fill="#5b6f8c"/>
+<path d="M765 408V426" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M754 423.5L765 440L776 423.5Z" fill="#5b6f8c"/>
+<path d="M1050 408V426" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M1039 423.5L1050 440L1061 423.5Z" fill="#5b6f8c"/>
+<path d="M1335 408V426" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M1324 423.5L1335 440L1346 423.5Z" fill="#5b6f8c"/>
+<path d="M195 706V752M480 706V752M765 706V752M1050 706V752M1335 706V752M195 752H1335M768 752V790" stroke="#1158dc" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M757 787.5L768 804L779 787.5Z" fill="#1158dc"/>
+</g>
+<g id="cloud-estate-no-placement-to-inherit-from" data-name="cloud-estate-no-placement-to-inherit-from">
+<rect x="217" y="808" width="1102" height="179" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="218" y="807.5" width="1100" height="177.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="218" y="806" width="1100" height="176" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(238 839) scale(2.29)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-blue)"/></g>
+<text x="368" y="866" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="33.6" font-weight="700" fill="#0b3fb8">Cloud estate: no placement to inherit from</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="368" y="906.29" font-weight="400" fill="#1f2a44">Each function becomes an explicit decision with an owner, a record and</tspan><tspan x="368" y="939.79" font-weight="400" fill="#1f2a44">evidence</tspan></text>
+</g>
+</svg>

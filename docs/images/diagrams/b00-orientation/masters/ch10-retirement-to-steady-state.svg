@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1024" viewBox="0 0 1536 1024" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Retirement to steady state</title>
+<desc id="figure-desc">A flow from left to right. With gate G3 cleared, Phase 4, Legacy retirement, in orange: AD FS out of the sign-in path; AD CS issuance stopped for users and devices; forwarders, GPO links, OU groups and DHCP; non-essential trusts, SPNs and legacy servers. Gate G4, Legacy Quiet, decided by the steward, leads to Phase 5, AD DS retirement, in red: a freeze, a final assessment and an evidence packet; the records officer consulted and logs retained; domain controllers demoted or islanded; hosts sanitized and decommissioned. Gate G5, AD Retired, decided by the sponsor and CIO, leads to Phase 6, Steady state, in green: daily drift and weekly reassessment, monthly compliance and quarterly access review, annual architecture review, and ownership held by operations. Below, a gray panel lists what stays until Active Directory retires: the domain&#x27;s own DNS zones, domain controller and LDAPS certificates on AD CS, default domain account policies, and any Kerberos island with an end date. A dashed arrow from it to Phase 5 is labeled retires with the domain.</desc>
+<metadata id="figure-record">
+  <fmw:id>b00-orientation/ch10-retirement-to-steady-state</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b00-orientation/10-retirement-steady-state-and-success.md</fmw:used-in>
+  <fmw:source>docs/books/b00-orientation/10-retirement-steady-state-and-success.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b00-orientation/svg/ch10-retirement-to-steady-state.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="1024" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Retirement to Steady State</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">What retires, what stays until the end, and what runs after.</text>
+</g>
+<g id="gate-g3-cleared" data-name="gate-g3-cleared">
+<rect x="23" y="302" width="128" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="24" y="301.5" width="126" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="24" y="300" width="126" height="150" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M87 312L121 346L87 380L53 346Z" fill="url(#hP)" stroke="#fff" stroke-width="2"/>
+<text x="87" y="354.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.28" font-weight="700" fill="#fff" text-anchor="middle">G3</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" text-anchor="middle"><tspan x="87" y="408" font-weight="700" fill="#33475f">Gate G3</tspan><tspan x="87" y="432" font-weight="700" fill="#33475f">cleared</tspan></text>
+</g>
+<g id="phase-4-legacy-retirement" data-name="phase-4-legacy-retirement">
+<rect x="195" y="138" width="346" height="523" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="196" y="137.5" width="344" height="521.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="196" y="136" width="344" height="520" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M196 204V146a10 10 0 0 1 10-10H530a10 10 0 0 1 10 10V204Z" fill="url(#hO)"/>
+<text x="368" y="178.46" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#fff" text-anchor="middle">Phase 4: Legacy retirement</text>
+<g id="icon-fluent-archive-48-filled-1" data-fmw-icon="fluent/archive_48_filled.svg" data-fmw-icon-sha256="fc7bf5cb388bd6c247e787641ed08f9ac109e23b4023ac67b8e17b03b8dc6469" transform="translate(313.57 209.57) scale(2.26780)" fill="url(#ci-orange)"><path d="M8 17.4q.48.1 1 .1h30q.52 0 1-.1v18.35C40 39.2 37.2 42 33.75 42h-19.5A6.25 6.25 0 0 1 8 35.75zM20.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5zM39 6a3 3 0 0 1 3 3v3.5a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/></g>
+<circle cx="221.25" cy="343.07" r="3.57" fill="#d96a10"/>
+<text x="235.95" y="350" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">AD FS out of the sign-in path</text>
+<circle cx="221.25" cy="380.45" r="3.57" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="235.95" y="387.38" font-weight="400" fill="#1f2a44">AD CS issuance stopped for</tspan><tspan x="235.95" y="415.1" font-weight="400" fill="#1f2a44">users and devices</tspan></text>
+<circle cx="221.25" cy="445.55" r="3.57" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="235.95" y="452.48" font-weight="400" fill="#1f2a44">Forwarders, GPO links, OU</tspan><tspan x="235.95" y="480.2" font-weight="400" fill="#1f2a44">groups, DHCP</tspan></text>
+<circle cx="221.25" cy="510.65" r="3.57" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="235.95" y="517.58" font-weight="400" fill="#1f2a44">Non-essential trusts, SPNs,</tspan><tspan x="235.95" y="545.3" font-weight="400" fill="#1f2a44">legacy servers</tspan></text>
+</g>
+<g id="phase-5-ad-ds-retirement" data-name="phase-5-ad-ds-retirement">
+<rect x="679" y="138" width="346" height="523" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="680" y="137.5" width="344" height="521.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="680" y="136" width="344" height="520" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M680 204V146a10 10 0 0 1 10-10H1014a10 10 0 0 1 10 10V204Z" fill="url(#hR)"/>
+<text x="852" y="178.46" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#fff" text-anchor="middle">Phase 5: AD DS retirement</text>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="841.25" cy="304.91" rx="34" ry="2.63" fill="#0b1a33" opacity=".16"/>
+<path d="M809.68 221.86L837.61 215.76V306.32L809.68 299.28Z" fill="url(#tw-side)"/><path d="M809.68 221.86L836.4 212.48L870.4 215.76V217.41H837.61Z" fill="#5a667a"/>
+<path d="M837.61 215.76H870.4V303.5L837.61 306.32Z" fill="url(#tw-front)"/><path d="M837.61 215.76V306.32" stroke="#7b889d" stroke-width="0.73"/>
+<rect x="840.89" y="221.86" width="26.23" height="6.38" rx="0.49" fill="#0a0e15" stroke="#3d4859" stroke-width="0.3"/>
+<rect x="841.94" y="226.56" width="24.13" height="1.03" rx="0.38" fill="url(#tw-led)"/>
+<rect x="840.89" y="229.56" width="26.23" height="6.38" rx="0.49" fill="#0a0e15" stroke="#3d4859" stroke-width="0.3"/>
+<rect x="841.94" y="234.25" width="24.13" height="1.03" rx="0.38" fill="url(#tw-led)"/>
+<rect x="840.89" y="237.25" width="26.23" height="6.38" rx="0.49" fill="#0a0e15" stroke="#3d4859" stroke-width="0.3"/>
+<rect x="841.94" y="241.95" width="24.13" height="1.03" rx="0.38" fill="url(#tw-led)"/>
+<rect x="840.89" y="244.95" width="26.23" height="6.38" rx="0.49" fill="#0a0e15" stroke="#3d4859" stroke-width="0.3"/>
+<rect x="841.94" y="249.64" width="24.13" height="1.03" rx="0.38" fill="url(#tw-led)"/>
+<rect x="840.89" y="252.64" width="26.23" height="6.38" rx="0.49" fill="#0a0e15" stroke="#3d4859" stroke-width="0.3"/>
+<rect x="841.94" y="257.34" width="24.13" height="1.03" rx="0.38" fill="url(#tw-led)"/>
+<rect x="840.89" y="262.22" width="26.23" height="30.97" rx="0.49" fill="#0a0e15" stroke="#323c4b" stroke-width="0.3"/>
+<rect x="842.2" y="263.9" width="23.61" height="0.84" rx="0.19" fill="#2b3442"/>
+<rect x="842.2" y="266.48" width="23.61" height="0.84" rx="0.19" fill="#2b3442"/>
+<rect x="842.2" y="269.07" width="23.61" height="0.84" rx="0.19" fill="#2b3442"/>
+<rect x="842.2" y="271.65" width="23.61" height="0.84" rx="0.19" fill="#2b3442"/>
+<rect x="842.2" y="274.23" width="23.61" height="0.84" rx="0.19" fill="#2b3442"/>
+<rect x="842.2" y="276.81" width="23.61" height="0.84" rx="0.19" fill="#2b3442"/>
+<rect x="842.2" y="279.39" width="23.61" height="0.84" rx="0.19" fill="#2b3442"/>
+<rect x="842.2" y="281.97" width="23.61" height="0.84" rx="0.19" fill="#2b3442"/>
+<rect x="842.2" y="284.55" width="23.61" height="0.84" rx="0.19" fill="#2b3442"/>
+<rect x="842.2" y="287.13" width="23.61" height="0.84" rx="0.19" fill="#2b3442"/>
+<rect x="842.2" y="289.71" width="23.61" height="0.84" rx="0.19" fill="#2b3442"/>
+<circle cx="854.01" cy="298.81" r="1.58" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.67"/></g>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(837.28 249.28) scale(1.38)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<circle cx="705.25" cy="343.07" r="3.57" fill="#c81e1e"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="719.95" y="350" font-weight="400" fill="#1f2a44">Freeze, final assessment,</tspan><tspan x="719.95" y="377.72" font-weight="400" fill="#1f2a44">evidence packet</tspan></text>
+<circle cx="705.25" cy="408.17" r="3.57" fill="#c81e1e"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="719.95" y="415.1" font-weight="400" fill="#1f2a44">Records officer consulted;</tspan><tspan x="719.95" y="442.82" font-weight="400" fill="#1f2a44">logs retained</tspan></text>
+<circle cx="705.25" cy="473.27" r="3.57" fill="#c81e1e"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="719.95" y="480.2" font-weight="400" fill="#1f2a44">Demote or island the domain</tspan><tspan x="719.95" y="507.92" font-weight="400" fill="#1f2a44">controllers</tspan></text>
+<circle cx="705.25" cy="538.37" r="3.57" fill="#c81e1e"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="719.95" y="545.3" font-weight="400" fill="#1f2a44">Sanitize and decommission</tspan><tspan x="719.95" y="573.02" font-weight="400" fill="#1f2a44">the hosts</tspan></text>
+</g>
+<g id="phase-6-steady-state" data-name="phase-6-steady-state">
+<rect x="1163" y="138" width="346" height="523" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1164" y="137.5" width="344" height="521.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1164" y="136" width="344" height="520" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1164 204V146a10 10 0 0 1 10-10H1498a10 10 0 0 1 10 10V204Z" fill="url(#hG)"/>
+<text x="1336" y="178.46" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#fff" text-anchor="middle">Phase 6: Steady state</text>
+<g id="icon-fluent-arrow-sync-24-filled-1" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(1281.57 209.57) scale(4.53560)" fill="url(#ci-green)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<circle cx="1189.25" cy="343.07" r="3.57" fill="#0a7a4b"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="1203.95" y="350" font-weight="400" fill="#1f2a44">Daily drift, weekly</tspan><tspan x="1203.95" y="377.72" font-weight="400" fill="#1f2a44">reassessment</tspan></text>
+<circle cx="1189.25" cy="408.17" r="3.57" fill="#0a7a4b"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="1203.95" y="415.1" font-weight="400" fill="#1f2a44">Monthly compliance,</tspan><tspan x="1203.95" y="442.82" font-weight="400" fill="#1f2a44">quarterly access review</tspan></text>
+<circle cx="1189.25" cy="473.27" r="3.57" fill="#0a7a4b"/>
+<text x="1203.95" y="480.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Annual architecture review</text>
+<circle cx="1189.25" cy="510.65" r="3.57" fill="#0a7a4b"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="1203.95" y="517.58" font-weight="400" fill="#1f2a44">Ownership held by</tspan><tspan x="1203.95" y="545.3" font-weight="400" fill="#1f2a44">operations</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M153 375L177.7 375" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M175.5 364L192 375L175.5 386Z" fill="#5b6f8c"/>
+<path d="M543 375L662.7 375" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M660.5 364L677 375L660.5 386Z" fill="#5b6f8c"/>
+<path d="M1027 375L1146.7 375" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1144.5 364L1161 375L1144.5 386Z" fill="#5b6f8c"/>
+<path d="M852 756L852 675.6" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round" stroke-dasharray="11 8"/>
+<path d="M840 678.0L852 660L864 678.0Z" fill="#5b6f8c"/>
+<rect x="861" y="694.58" width="266.64" height="30.45" rx="5" fill="#fff"/>
+<text x="870" y="716" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="700" fill="#33475f">retires with the domain</text>
+</g>
+<g id="g4" data-name="g4">
+<path d="M607 335L647 375L607 415L567 375Z" fill="url(#hP)" stroke="#fff" stroke-width="2"/>
+<text x="607" y="385" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.56" font-weight="700" fill="#fff" text-anchor="middle">G4</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" text-anchor="middle"><tspan x="607" y="442" font-weight="700" fill="#5a1fcf">Legacy</tspan><tspan x="607" y="466.78" font-weight="700" fill="#5a1fcf">Quiet</tspan></text>
+<text x="607" y="496" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.43" font-weight="500" fill="#1f2a44" text-anchor="middle">Steward</text>
+</g>
+<g id="g5" data-name="g5">
+<path d="M1091 335L1131 375L1091 415L1051 375Z" fill="url(#hP)" stroke="#fff" stroke-width="2"/>
+<text x="1091" y="385" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.56" font-weight="700" fill="#fff" text-anchor="middle">G5</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" text-anchor="middle"><tspan x="1091" y="442" font-weight="700" fill="#5a1fcf">AD</tspan><tspan x="1091" y="466.78" font-weight="700" fill="#5a1fcf">Retired</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.43" text-anchor="middle"><tspan x="1091" y="496" font-weight="500" fill="#1f2a44">Sponsor</tspan><tspan x="1091" y="518.2" font-weight="500" fill="#1f2a44">and CIO</tspan></text>
+</g>
+<g id="stays-until-active-directory-retires" data-name="stays-until-active-directory-retires">
+<rect x="195" y="762" width="830" height="231" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="196" y="761.5" width="828" height="229.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="196" y="760" width="828" height="228" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-ad-2" data-fmw-original="fmw:color:ad" transform="translate(226 824) scale(2.08)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="352" y="806" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.88" font-weight="700" fill="#33475f">Stays until Active Directory retires</text>
+<circle cx="359.5" cy="838.74" r="3.74" fill="#5b6f8c"/>
+<text x="374.9" y="846" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">The domain&#x27;s own DNS zones</text>
+<circle cx="359.5" cy="872.62" r="3.74" fill="#5b6f8c"/>
+<text x="374.9" y="879.88" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Domain controller and LDAPS certificates on AD CS</text>
+<circle cx="359.5" cy="906.5" r="3.74" fill="#5b6f8c"/>
+<text x="374.9" y="913.76" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Default domain account policies</text>
+<circle cx="359.5" cy="940.38" r="3.74" fill="#5b6f8c"/>
+<text x="374.9" y="947.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Any Kerberos island, with an end date</text>
+</g>
+</svg>

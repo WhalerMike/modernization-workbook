@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1024" viewBox="0 0 1536 1024" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Steady state is a loop</title>
+<desc id="figure-desc">Five panels in a clockwise loop around a center panel. Drift detection, daily by default, compares the observed state with the repository. When drift is found, it becomes a finding with a deadline: Critical, fix within 4 hours; High, 24 hours; Medium, 7 days; Low, 30 days. That leads to a reviewed, authorized plan, a pull request with an approver of record. Once authorized, governed delivery uses least-privilege execution with a paired rollback. That produces a signed evidence packet for the repository, the SIEM and continuous monitoring. A dashed arrow back to drift detection is labeled next run: zero actions if clean. In the center, periodic reviews, which are the weekly reassessment, monthly compliance report, quarterly access review and annual architecture review, send findings and decisions to the plan.</desc>
+<metadata id="figure-record">
+  <fmw:id>b00-orientation/ch10-steady-state-loop</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b00-orientation/10-retirement-steady-state-and-success.md</fmw:used-in>
+  <fmw:source>docs/books/b00-orientation/10-retirement-steady-state-and-success.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b00-orientation/svg/ch10-steady-state-loop.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="1024" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Steady State Is a Loop</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Drift becomes a finding, a plan, a delivery and evidence.</text>
+</g>
+<g id="drift-detection" data-name="drift-detection">
+<rect x="497" y="132" width="542" height="169" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="498" y="131.5" width="540" height="167.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="498" y="130" width="540" height="166" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-radar-20-filled-1" data-fmw-icon="fluent/radar_20_filled.svg" data-fmw-icon-sha256="d4e02bf5a2057e74bacaa2faafafad8e7d4d7ffe6e5ca38add8e88f6e50d34a9" transform="translate(509.21 156.21) scale(5.67936)" fill="url(#ci-purple)"><path d="m14.28 3.24-1.09 1.1a6.5 6.5 0 1 0 1.4 10.26.75.75 0 0 1 1.07 1.06 8 8 0 1 1-1.38-12.42m-3.3 3.3 1.17-1.17a5.1 5.1 0 1 0 1.46 8.24.75.75 0 1 0-1.06-1.06 3.6 3.6 0 1 1-1.56-6.01m4.8-2.32c.3.3.3.77 0 1.06l-4.33 4.33a1.5 1.5 0 1 1-1.06-1.06l4.33-4.33c.3-.3.77-.3 1.06 0m1.47 9.03a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0M16.5 7.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5m1.5 3.75a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0m-.75-1.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5M15 11.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0m-.75-1.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5"/></g>
+<text x="634" y="174.53" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#5a1fcf">Drift detection</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="634" y="210.99" font-weight="400" fill="#1f2a44">Daily by default</tspan><tspan x="634" y="239.8" font-weight="400" fill="#1f2a44">Observed state compared with the</tspan><tspan x="634" y="268.61" font-weight="400" fill="#1f2a44">repository</tspan></text>
+</g>
+<g id="finding-with-a-deadline" data-name="finding-with-a-deadline">
+<rect x="1075" y="328" width="426" height="267" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1076" y="327.5" width="424" height="265.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1076" y="326" width="424" height="264" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-clock-alarm-48-filled-1" data-fmw-icon="fluent/clock_alarm_48_filled.svg" data-fmw-icon-sha256="465a843e7e436fbf71b5caa94e23c9bf1824bdaa4c0ed80b993c344d2d48e0d6" transform="translate(1097.49 343.49) scale(2.02130)" fill="url(#ci-orange)"><path d="M6.5 12c0 1.46.57 2.78 1.49 3.76A18 18 0 0 1 15.76 8 5.5 5.5 0 0 0 6.5 12M12 4c2.5 0 4.74 1.15 6.2 2.95a18 18 0 0 1 11.6 0A7.98 7.98 0 0 1 44 12c0 2.5-1.15 4.74-2.95 6.2a18 18 0 0 1-3.47 17.61l4.05 4.06a1.25 1.25 0 0 1-1.76 1.76l-4.06-4.05A18 18 0 0 1 24 42c-4.52 0-8.65-1.67-11.81-4.42l-4.06 4.05a1.25 1.25 0 0 1-1.76-1.76l4.05-4.06a17.9 17.9 0 0 1-3.47-17.6A7.98 7.98 0 0 1 12 4m20.24 3.99A18 18 0 0 1 40 15.76 5.5 5.5 0 0 0 32.24 8M24 14.25a1.25 1.25 0 1 0-2.5 0v11c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24z"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4"><tspan x="1204" y="384" font-weight="700" fill="#a04a00">Finding with</tspan><tspan x="1204" y="417.04" font-weight="700" fill="#a04a00">a deadline</tspan></text>
+<text x="1112" y="474" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="700" fill="#a04a00">Critical</text>
+<text x="1222" y="474" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Fix within 4 hours</text>
+<text x="1112" y="504" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="700" fill="#a04a00">High</text>
+<text x="1222" y="504" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">24 hours</text>
+<text x="1112" y="534" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="700" fill="#a04a00">Medium</text>
+<text x="1222" y="534" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">7 days</text>
+<text x="1112" y="564" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="700" fill="#a04a00">Low</text>
+<text x="1222" y="564" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">30 days</text>
+</g>
+<g id="reviewed-authorized-plan" data-name="reviewed-authorized-plan">
+<rect x="995" y="802" width="506" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="996" y="801.5" width="504" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="996" y="800" width="504" height="170" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-signature-32-filled-1" data-fmw-icon="fluent/signature_32_filled.svg" data-fmw-icon-sha256="90315fe1985179d59b299339e3adbf09ef143ba56dbe47f0598f5e70ea27602a" transform="translate(1007.76 831.76) scale(3.32775)" fill="url(#ci-purple)"><path d="M24.54 3.46a5 5 0 0 0-7.07 0L4.39 16.54a3 3 0 0 0-.8 1.45l-1.56 6.79a1 1 0 0 0 1.2 1.2L10 24.41a3 3 0 0 0 1.45-.8l10.87-10.88.2.2a1.5 1.5 0 0 1 0 2.12l-3.24 3.23a1 1 0 0 0 1.42 1.42l3.23-3.23a3.5 3.5 0 0 0 0-4.95l-.2-.2.8-.8a5 5 0 0 0 0-7.07M8.56 29.9a8.8 8.8 0 0 1-4.71-2.53l2.42-.55c.7.5 1.61.93 2.62 1.1 1.54.27 3.43-.07 5.4-2.03a33 33 0 0 1 2.85-2.57c.78-.6 1.5-1.05 2.19-1.23.76-.2 1.5-.08 2.09.44.5.45.8 1.12 1.03 1.78l.03.1c.41 1.22.62 1.84.83 2.22q.14.24.2.28t.3.14s.12.04.45-.13q.47-.26 1.18-.83l.27-.22c.38-.3.8-.65 1.23-.94a6 6 0 0 1 1.82-.9 1 1 0 0 1 .48 1.94q-.48.12-1.16.6-.53.38-1.08.83l-.31.25c-.47.37-1 .78-1.52 1.05a2.55 2.55 0 0 1-2.92-.25q-.44-.36-.69-.85c-.3-.55-.56-1.34-.92-2.38l-.09-.27c-.2-.59-.36-.83-.46-.92-.02-.02-.05-.06-.24 0-.3.07-.76.31-1.48.87q-1.04.81-2.67 2.41c-2.42 2.4-4.94 2.96-7.14 2.59"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4"><tspan x="1126" y="842.94" font-weight="700" fill="#5a1fcf">Reviewed, authorized</tspan><tspan x="1126" y="877.1" font-weight="700" fill="#5a1fcf">plan</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="1126" y="912.36" font-weight="400" fill="#1f2a44">Pull request with an approver of</tspan><tspan x="1126" y="941.84" font-weight="400" fill="#1f2a44">record</tspan></text>
+</g>
+<g id="governed-delivery" data-name="governed-delivery">
+<rect x="35" y="802" width="506" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="801.5" width="504" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="800" width="504" height="170" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(56 839) scale(1.92)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-blue)" fill-rule="evenodd"/></g>
+<text x="168" y="860.02" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8">Governed delivery</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="168" y="895.28" font-weight="400" fill="#1f2a44">Least-privilege execution, rollback</tspan><tspan x="168" y="924.76" font-weight="400" fill="#1f2a44">paired</tspan></text>
+</g>
+<g id="signed-evidence-packet" data-name="signed-evidence-packet">
+<rect x="35" y="346" width="426" height="225" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="345.5" width="424" height="223.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="344" width="424" height="222" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-ribbon-1" data-fmw-original="fmw:color:ribbon" transform="translate(56 409) scale(1.92)"><path d="M14 25L9 45L17.5 41L24 46L30.5 41L39 45L34 25Z" fill="#08734b"/><circle cx="24" cy="17.5" r="15" fill="url(#ci-green)"/><path d="M24 8.5L26.8 14.2L33 15.1L28.5 19.5L29.6 25.7L24 22.8L18.4 25.7L19.5 19.5L15 15.1L21.2 14.2Z" fill="#fff"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35"><tspan x="168" y="413.97" font-weight="700" fill="#076540">Signed evidence</tspan><tspan x="168" y="446.91" font-weight="700" fill="#076540">packet</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="168" y="480.93" font-weight="400" fill="#1f2a44">To the repository, the SIEM</tspan><tspan x="168" y="509.74" font-weight="400" fill="#1f2a44">and continuous monitoring</tspan></text>
+</g>
+<g id="periodic-reviews" data-name="periodic-reviews">
+<rect x="575" y="410" width="386" height="265" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="576" y="409.5" width="384" height="263.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="576" y="408" width="384" height="262" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-calendar-ltr-48-filled-1" data-fmw-icon="fluent/calendar_ltr_48_filled.svg" data-fmw-icon-sha256="bd50b4aacec7025e03addee40cfbae64062cc109a9719b76b61f80c25eaf55e0" transform="translate(596.14 424.14) scale(1.57760)" fill="url(#ci-slate)"><path d="M6 12.25C6 8.8 8.8 6 12.25 6h23.5C39.2 6 42 8.8 42 12.25V14H6zm0 4.25v19.25C6 39.2 8.8 42 12.25 42h23.5C39.2 42 42 39.2 42 35.75V16.5zm12 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m6 2.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M15.5 34a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0"/></g>
+<text x="680" y="472" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">Periodic reviews</text>
+<circle cx="609.5" cy="522.74" r="3.74" fill="#5b6f8c"/>
+<text x="624.9" y="530" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Weekly reassessment</text>
+<circle cx="609.5" cy="558.82" r="3.74" fill="#5b6f8c"/>
+<text x="624.9" y="566.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Monthly compliance report</text>
+<circle cx="609.5" cy="594.9" r="3.74" fill="#5b6f8c"/>
+<text x="624.9" y="602.16" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Quarterly access review</text>
+<circle cx="609.5" cy="630.98" r="3.74" fill="#5b6f8c"/>
+<text x="624.9" y="638.24" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Annual architecture review</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M1042 213L1288 213L1288 305.1" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1275 302.5L1288 322L1301 302.5Z" fill="#6a35e0"/>
+<rect x="1297" y="250.58" width="131.96" height="30.45" rx="5" fill="#fff"/>
+<text x="1306" y="272" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="700" fill="#a04a00">drift found</text>
+<path d="M1288 594L1288 779.1" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1275 776.5L1288 796L1301 776.5Z" fill="#d96a10"/>
+<path d="M992 885L560.9 885" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M563.5 872L544 885L563.5 898Z" fill="#6a35e0"/>
+<text x="768" y="864" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="700" fill="#5a1fcf" text-anchor="middle">authorized</text>
+<path d="M248 796L248 586.9" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M235 589.5L248 570L261 589.5Z" fill="#1158dc"/>
+<path d="M248 340L248 213L477.1 213" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round" stroke-dasharray="13 9"/>
+<path d="M474.5 200L494 213L474.5 226Z" fill="#0a7a4b"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" text-anchor="end"><tspan x="230" y="262" font-weight="700" fill="#076540">next run: zero</tspan><tspan x="230" y="288.04" font-weight="700" fill="#076540">actions if clean</tspan></text>
+<path d="M768 674L768 744L1120 744L1120 781.7" stroke="#5b6f8c" stroke-width="5" fill="none" stroke-linejoin="round" stroke-dasharray="11 8"/>
+<path d="M1109 779.5L1120 796L1131 779.5Z" fill="#5b6f8c"/>
+<text x="944" y="730" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="700" fill="#33475f" text-anchor="middle">findings and decisions</text>
+</g>
+</svg>
