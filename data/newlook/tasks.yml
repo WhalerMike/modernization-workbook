@@ -149,3 +149,83 @@ tasks:
         links:
           - {link: "docs/books/guides/charter-sign-off-sheet.md"}
           - {link: "docs/books/b00-orientation/03-the-charter.md"}
+
+  - id: ad-fs-applications
+    title: "Move applications off AD FS"
+    for: "Identity engineers and application owners"
+    steps:
+      - text: "Inventory the relying parties and classify them"
+        links:
+          - {link: "docs/books/b02-identity/appendix-d-migrating-ad-fs-applications.md"}
+      - text: "Set the access policies that replace AD FS rules"
+        links:
+          - {link: "docs/books/b04-access/07-the-conditional-access-policy-library.md"}
+      - text: "Keep AD FS secure until the last application leaves"
+        links:
+          - {link: "docs/books/b02-identity/appendix-d-migrating-ad-fs-applications.md#keeping-ad-fs-and-web-application-proxy-secure-until-they-retire", label: "Appendix D: keeping AD FS secure until it retires"}
+
+  - id: admin-access
+    title: "Make administrator access just-in-time"
+    for: "Identity engineers and the CISO's team"
+    steps:
+      - text: "Inventory every privileged assignment, and test emergency access first"
+        links:
+          - {link: "docs/books/guides/privileged-access-implementation.md"}
+      - text: "Set the tiers"
+        links:
+          - {link: "docs/books/b04-access/04-privileged-roles-and-tiers.md"}
+      - text: "Turn on self-request with approval"
+        links:
+          - {link: "docs/books/b04-access/08-pim-self-request-with-approval.md"}
+      - text: "Practice it first"
+        links:
+          - {link: "docs/training/privileged-access/index.md"}
+
+  - id: joiner-mover-leaver
+    title: "Automate joiners, movers and leavers"
+    for: "HR and governance analysts, and identity engineers"
+    steps:
+      - text: "Decide which system owns each attribute"
+        links:
+          - {link: "docs/books/b03-hr-identity/04-attribute-authority.md"}
+      - text: "Design the three events"
+        links:
+          - {link: "docs/books/b03-hr-identity/08-joiner-mover-leaver.md"}
+          - {link: "docs/books/b03-hr-identity/09-credentials-and-certificates.md"}
+      - text: "Build it, gate by gate"
+        links:
+          - {link: "docs/books/guides/hr-driven-identity-implementation.md"}
+      - text: "Practice it first"
+        links:
+          - {link: "docs/training/hr-driven-identity/index.md"}
+
+  - id: zero-trust-findings
+    title: "Run a Zero Trust assessment and close its findings"
+    for: "Assessors, ISSOs and security engineers"
+    steps:
+      - text: "Close the known gaps before you assess"
+        links:
+          - {link: "docs/books/b11-zero-trust/08-close-before-you-assess.md"}
+      - text: "Run it safely"
+        links:
+          - {link: "docs/books/guides/zero-trust-assessment-implementation.md"}
+      - text: "Send each finding to the page and owner that fix it"
+        links:
+          - {link: "docs/new-look/findings.md#zero-trust", label: "From findings to action: the Zero Trust Assessment families"}
+      - text: "Turn the results into a program"
+        links:
+          - {link: "docs/books/b11-zero-trust/10-evidence-not-verdicts.md"}
+
+  - id: retire-application
+    title: "Retire an application"
+    for: "Application owners and ISSOs"
+    steps:
+      - text: "Decide whether to keep, change or retire it"
+        links:
+          - {link: "docs/books/b18-application-modernization/02-triaging-the-portfolio.md"}
+      - text: "Shut it down through the six gates"
+        links:
+          - {link: "docs/books/b18-application-modernization/appendix-b-shutting-down-a-retired-application.md"}
+      - text: "Close its authorization"
+        links:
+          - {link: "docs/books/b14-compliance/appendix-i-closing-a-systems-authorization.md"}
