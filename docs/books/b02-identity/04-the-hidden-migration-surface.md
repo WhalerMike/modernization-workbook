@@ -26,7 +26,7 @@ When an organization plans its move from Active Directory to Microsoft Entra ID,
 
 When that assumption breaks, most of them don't fail loudly. There's no error and no alert. Certificates stop renewing and nobody notices until they expire. RADIUS authentications start failing at the network edge. DNS records go stale. Applications that bind to a domain controller over LDAP stop letting people in. Each of these looks like a local outage with a local cause, and the connection to the identity migration is made late, if at all.
 
-![Active Directory anchors eleven types of object; most migration plans count only users and groups.](../../images/diagrams/b02-identity/svg/ch04-dependency-surface.svg){#fig-ch04-dependency-surface fig-alt="An Active Directory domain at the top connects to three groups of dependent objects. Identity and policy, types 1 to 5, holds users, computers, service accounts, security groups and Group Policy Objects. Network services, types 6 to 9, shown in red, holds DNS and DHCP, PKI and certificate services, RADIUS and NPS, and LDAP-bound applications, and is marked as failing silently when AD goes away. Trust fabric, types 10 and 11, shown in amber, holds SPNs and service identities and trust relationships, and is marked as breaking authentication between systems. A dashed line from identity and policy points to a blue label reading what most migration plans count: users and groups."}
+![Active Directory anchors eleven types of object; most migration plans count only users and groups.](../../images/diagrams/b02-identity/art/ch04-dependency-surface.png){#fig-ch04-dependency-surface fig-alt="Active Directory in the center, joined by a line to each of eleven numbered cards in three color groups. Blue, identity and policy, what most plans cover: 1, users; 2, computers; 3, service accounts; 4, security groups; 5, Group Policy Objects. Red, network services, which fail silently when AD goes away: 6, DNS and DHCP; 7, PKI and certificate services; 8, RADIUS and NPS; 9, LDAP. Orange, trust fabric, with no direct counterpart in Entra ID: 10, SPNs and service identities; 11, trust relationships."}
 
 ## The eleven AD dependency object types
 
@@ -326,6 +326,8 @@ Every adapter above shrinks the set of resources that still need an AD Kerberos 
 ## The six migration phases
 
 Every adapter follows the same six-phase, governance-gated migration.
+
+![The six phases every adapter goes through, the gate that ends each one, and the six parts every adapter defines.](../../images/diagrams/b02-identity/art/ch04-adapter-lifecycle.png){#fig-ch04-adapter-lifecycle fig-alt="Six phases from left to right, each ending at a governance gate. 1, Discover: inventory everything AD encodes for the service; the gate is an inventory signed off by the service owner. 2, Normalize: turn years of growth into a clean model; the gate is a review against the canonical model. 3, Map: translate AD constructs to modern equivalents; the gate is no governance gaps and no orphaned objects. 4, Migrate: move in steps with continuous validation; each step is validated before the next. 5, Validate: confirm governance survived the move; the drift scan, telemetry and user check pass. 6, Decommission: retire the legacy service after a stability window; the rollback window is closed and records are archived. Below, the six parts every adapter defines: discovery, risk assessment, target architecture, migration path, validation and rollback."}
 
 | Phase | What happens | Governance gate |
 |---|---|---|

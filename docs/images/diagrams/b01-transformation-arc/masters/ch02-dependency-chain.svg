@@ -4,7 +4,8 @@
 <desc id="figure-desc">Nine numbered cards in three rows, joined by one arrow in order. 1, Inventory: all eleven kinds of dependency found and listed, read-only. 2, Plan: changes written as reviewed, authorized plans, each action with a rollback. 3, Identity: Entra ID is authoritative for people and delegation, and HR drives the lifecycle. 4, Policy: Group Policy regenerated into Intune, Conditional Access and machine configuration. 5, Network services: DNS, DHCP and IPAM governed outside Active Directory. 6, Devices and servers: PCs Entra joined, servers connected to Azure Arc, service principal names resolved. 7, Access plane: phishing-resistant MFA, Conditional Access and ZTNA, with certificate issuance off Active Directory. 8, Retire AD DS: no live dependency on AD sign-in, or documented Kerberos islands. 9, Prove steady state: zero drift and zero-action plans, with evidence produced continuously. A note says the arrows are dependencies, not a calendar.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch02-dependency-chain</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/02-the-problem.md</fmw:used-in>
