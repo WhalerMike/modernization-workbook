@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="710" viewBox="0 0 1536 710" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">What the policy plane is made of</title>
+<desc id="figure-desc">The policy plane is not one box and does not replace cloud DNS. On premises, DNS and DHCP servers hold internal zones, answer clients and apply the block lists. Management is the system of record: rules, zones and addresses, pushed out from one place. At the edges, local resolvers and agents keep answering if management is down. Azure still serves Azure names and AWS still serves AWS names; the policy plane keeps one set of rules across all of them.</desc>
+<metadata id="figure-record">
+  <fmw:id>b08-ddi/ch08-policy-plane-parts</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b08-ddi/08-reference-architecture.md</fmw:used-in>
+  <fmw:source>docs/books/b08-ddi/08-reference-architecture.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="710" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">What the Policy Plane Is Made Of</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">It is not one box, and it does not replace cloud DNS.</text>
+</g>
+<g id="on-premises" data-name="on-premises">
+<rect x="35" y="136" width="452.67" height="393" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="450.67" height="391.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="450.67" height="390" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H476.67a10 10 0 0 1 10 10V200Z" fill="url(#hSl)"/>
+<text x="261.33" y="177.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">On premises</text>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(195.07 207.74) scale(5.52160)" fill="url(#ci-slate)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="261.33" y="362" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#33475f" text-anchor="middle">DNS and DHCP servers</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" text-anchor="middle"><tspan x="261.33" y="400.72" font-weight="400" fill="#1f2a44">They hold internal zones, answer</tspan><tspan x="261.33" y="433.36" font-weight="400" fill="#1f2a44">clients and apply the block lists</tspan></text>
+</g>
+<g id="management" data-name="management">
+<rect x="541.67" y="136" width="452.67" height="393" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="542.67" y="135.5" width="450.67" height="391.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="542.67" y="134" width="450.67" height="390" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M542.67 200V144a10 10 0 0 1 10-10H983.33a10 10 0 0 1 10 10V200Z" fill="url(#hO)"/>
+<text x="768" y="177.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">Management</text>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(712 218) scale(2.33)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-orange)" fill-rule="evenodd"/></g>
+<text x="768" y="362" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#a04a00" text-anchor="middle">The system of record</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" text-anchor="middle"><tspan x="768" y="400.72" font-weight="400" fill="#1f2a44">Rules, zones and addresses, pushed</tspan><tspan x="768" y="433.36" font-weight="400" fill="#1f2a44">out from one place</tspan></text>
+</g>
+<g id="at-the-edges" data-name="at-the-edges">
+<rect x="1048.33" y="136" width="452.67" height="393" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1049.33" y="135.5" width="450.67" height="391.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1049.33" y="134" width="450.67" height="390" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M1049.33 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="1274.67" y="177.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">At the edges</text>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(1218.67 218) scale(2.33)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-blue)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#0d55d8"/></g>
+<text x="1274.67" y="362" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#0b3fb8" text-anchor="middle">Local resolvers and agents</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" text-anchor="middle"><tspan x="1274.67" y="400.72" font-weight="400" fill="#1f2a44">They keep answering if</tspan><tspan x="1274.67" y="433.36" font-weight="400" fill="#1f2a44">management is down</tspan></text>
+</g>
+<g id="azure-still-serves-azure-names-and-aws-still-serves-aws-names-36-554" data-name="azure-still-serves-azure-names-and-aws-still-serves-aws-names-36-554">
+<rect x="35" y="556" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="555.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="554" width="1464" height="126" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(56 576) scale(1.62)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-blue)"/></g>
+<text x="152" y="624.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Azure still serves Azure names, and AWS still serves AWS names</text>
+<text x="152" y="661.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">The policy plane keeps one set of rules across all of them</text>
+</g>
+</svg>

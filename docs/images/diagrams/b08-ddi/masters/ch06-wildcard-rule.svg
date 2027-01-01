@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="746" viewBox="0 0 1536 746" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">One star covers one label</title>
+<desc id="figure-desc">A DNS wildcard reaches further than a certificate wildcard. For *.api.agency.example, the name payments.api.agency.example is answered by the DNS record and covered by the certificate. The name v2.payments.api.agency.example is answered by the DNS record but not covered by the certificate. The star goes first and only once: application.*.agency.example is not valid in a certificate.</desc>
+<metadata id="figure-record">
+  <fmw:id>b08-ddi/ch06-wildcard-rule</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b08-ddi/06-dns-identity-and-dnssec.md</fmw:used-in>
+  <fmw:source>docs/books/b08-ddi/06-dns-identity-and-dnssec.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="746" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">One Star Covers One Label</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">A DNS wildcard reaches further than a certificate wildcard.</text>
+</g>
+<g id="top" data-name="top">
+<rect x="30" y="134" width="1476" height="96" rx="13" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="768" y="196" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="39.9" font-weight="700" fill="#0b3fb8" text-anchor="middle">*.api.agency.example</text>
+</g>
+<g id="hname-asked-for" data-name="hname-asked-for">
+<text x="56" y="276" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#33475f">Name asked for</text>
+</g>
+<g id="hdns-record" data-name="hdns-record">
+<text x="895" y="276" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#33475f" text-anchor="middle">DNS record</text>
+</g>
+<g id="hcertificate" data-name="hcertificate">
+<text x="1305" y="276" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#33475f" text-anchor="middle">Certificate</text>
+</g>
+<g id="payments-api-agency-example-36-298" data-name="payments-api-agency-example-36-298">
+<rect x="35" y="300" width="622" height="119" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="299.5" width="620" height="117.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="298" width="620" height="116" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(56 320) scale(1.38)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#33486e" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#33486e" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#33486e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="140" y="362.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">payments.api.agency.example</text>
+</g>
+<g id="answers-700-298" data-name="answers-700-298">
+<rect x="699" y="300" width="392" height="119" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="700" y="299.5" width="390" height="117.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="700" y="298" width="390" height="116" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(713.59 313.59) scale(1.72550)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="808" y="365.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#076540">Answers</text>
+</g>
+<g id="covered-1110-298" data-name="covered-1110-298">
+<rect x="1109" y="300" width="392" height="119" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1110" y="299.5" width="390" height="117.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1110" y="298" width="390" height="116" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-2" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(1123.59 313.59) scale(1.72550)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="1218" y="365.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#076540">Covered</text>
+</g>
+<g id="v2-payments-api-agency-example-36-434" data-name="v2-payments-api-agency-example-36-434">
+<rect x="35" y="436" width="622" height="119" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="435.5" width="620" height="117.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="434" width="620" height="116" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-globe-2" data-fmw-original="fmw:color:globe" transform="translate(56 456) scale(1.38)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#33486e" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#33486e" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#33486e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="140" y="498.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">v2.payments.api.agency.example</text>
+</g>
+<g id="answers-700-434" data-name="answers-700-434">
+<rect x="699" y="436" width="392" height="119" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="700" y="435.5" width="390" height="117.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="700" y="434" width="390" height="116" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-3" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(713.59 449.59) scale(1.72550)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="808" y="501.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#076540">Answers</text>
+</g>
+<g id="not-covered-1110-434" data-name="not-covered-1110-434">
+<rect x="1109" y="436" width="392" height="119" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1110" y="435.5" width="390" height="117.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1110" y="434" width="390" height="116" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(1123.59 449.59) scale(1.72550)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="1218" y="501.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#b01616">Not covered</text>
+</g>
+<g id="the-star-goes-first-and-only-once-36-590" data-name="the-star-goes-first-and-only-once-36-590">
+<rect x="35" y="592" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="591.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="590" width="1464" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(48.86 604.86) scale(1.92270)" fill="url(#ci-orange)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="152" y="660.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">The star goes first, and only once</text>
+<text x="152" y="697.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">application.*.agency.example is not valid in a certificate</text>
+</g>
+</svg>

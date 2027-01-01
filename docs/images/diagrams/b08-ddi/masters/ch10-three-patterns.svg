@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="584" viewBox="0 0 1536 584" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Three ways to move a name</title>
+<desc id="figure-desc">Three ways to move a name, chosen by what has to stay where it is. Split horizon: one name with two answers, private inside and public outside; the way back is to remove the private one. Delegate: a new branch of the tree, where the child moves and the parent stays; the way back is to remove the delegation. Forward and move: whole zones, one by one, forwarding first and then copying and switching; the way back is to point the forwarders back.</desc>
+<metadata id="figure-record">
+  <fmw:id>b08-ddi/ch10-three-patterns</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b08-ddi/10-migration-sequence.md</fmw:used-in>
+  <fmw:source>docs/books/b08-ddi/10-migration-sequence.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient></defs>
+<rect id="background" width="1536" height="584" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Three Ways to Move a Name</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Pick by what has to stay where it is.</text>
+</g>
+<g id="split-horizon" data-name="split-horizon">
+<rect x="35" y="136" width="452.67" height="423" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="450.67" height="421.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="450.67" height="420" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H476.67a10 10 0 0 1 10 10V200Z" fill="url(#hP)"/>
+<text x="261.33" y="177.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">Split horizon</text>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(205.33 218) scale(2.33)"><circle cx="10.5" cy="16" r="5.6" fill="#7436ee"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#7436ee"/><circle cx="37.5" cy="16" r="5.6" fill="#7436ee"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#7436ee"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-purple)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-purple)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="261.33" y="361.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="600" fill="#5a1fcf" text-anchor="middle">One name, two answers</text>
+<circle cx="63.88" cy="392.82" r="4" fill="#6a35e0"/>
+<text x="80.33" y="400.58" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Private inside, public outside</text>
+<circle cx="63.88" cy="434.19" r="4" fill="#6a35e0"/>
+<text x="80.33" y="441.94" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Way back: remove the private one</text>
+</g>
+<g id="delegate" data-name="delegate">
+<rect x="541.67" y="136" width="452.67" height="423" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="542.67" y="135.5" width="450.67" height="421.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="542.67" y="134" width="450.67" height="420" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M542.67 200V144a10 10 0 0 1 10-10H983.33a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="768" y="177.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">Delegate</text>
+<g id="icon-fluent-arrow-up-48-filled-1" data-fmw-icon="fluent/arrow_up_48_filled.svg" data-fmw-icon-sha256="3fc5a91d61c9848b1f0aa62796ae29846e719692378afa41ce41f7a84cf47089" transform="translate(701.74 207.74) scale(2.76080)" fill="url(#ci-blue)"><path d="M24 44.25a1.5 1.5 0 0 1-1.5-1.5V10.91l-12.18 12.4a1.5 1.5 0 1 1-2.14-2.11l14.75-15 .02-.02a1.5 1.5 0 0 1 2.14.04L39.82 21.2a1.5 1.5 0 1 1-2.14 2.1L25.5 10.91v31.84c0 .83-.67 1.5-1.5 1.5"/></g>
+<text x="768" y="361.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="600" fill="#0b3fb8" text-anchor="middle">A new branch of the tree</text>
+<circle cx="570.54" cy="392.82" r="4" fill="#1158dc"/>
+<text x="586.99" y="400.58" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">The child moves, the parent stays</text>
+<circle cx="570.54" cy="434.19" r="4" fill="#1158dc"/>
+<text x="586.99" y="441.94" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Way back: remove the delegation</text>
+</g>
+<g id="forward-and-move" data-name="forward-and-move">
+<rect x="1048.33" y="136" width="452.67" height="423" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1049.33" y="135.5" width="450.67" height="421.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1049.33" y="134" width="450.67" height="420" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1049.33 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hG)"/>
+<text x="1274.67" y="177.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">Forward and move</text>
+<g id="icon-fluent-arrow-sync-24-filled-1" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(1208.41 207.74) scale(5.52160)" fill="url(#ci-green)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<text x="1274.67" y="361.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="600" fill="#076540" text-anchor="middle">Whole zones, one by one</text>
+<circle cx="1077.21" cy="392.82" r="4" fill="#0a7a4b"/>
+<text x="1093.66" y="400.58" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Forward first, then copy and switch</text>
+<circle cx="1077.21" cy="434.19" r="4" fill="#0a7a4b"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="1093.66" y="441.94" font-weight="400" fill="#1f2a44">Way back: point the forwarders</tspan><tspan x="1093.66" y="472.49" font-weight="400" fill="#1f2a44">back</tspan></text>
+</g>
+</svg>

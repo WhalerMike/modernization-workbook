@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="724" viewBox="0 0 1536 724" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">What the control plane tells you</title>
+<desc id="figure-desc">The DDI control plane and its resolvers produce three streams of evidence. Queries and leases show who asked, for what, and which device; they go to security operations and its SIEM, kept as M-26-14 requires. Changes show who changed what, when and how; they go to security operations and to the authorization package as continuous monitoring evidence. Inventory and drift show what exists and what no longer matches; they go to the authorization package and to the CMDB and ITSM as asset and change records.</desc>
+<metadata id="figure-record">
+  <fmw:id>b08-ddi/ch11-evidence-flow</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b08-ddi/11-operating-the-control-plane.md</fmw:used-in>
+  <fmw:source>docs/books/b08-ddi/11-operating-the-control-plane.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b08-ddi/svg/ch11-evidence-flow.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="cl-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fae78"/><stop offset="1" stop-color="#15945c"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient></defs>
+<rect id="background" width="1536" height="724" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">What the Control Plane Tells You</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Three streams of evidence, for three readers.</text>
+</g>
+<g id="ddi-control-plane" data-name="ddi-control-plane">
+<rect x="35" y="136" width="342" height="563" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="340" height="561.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="340" height="560" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H366a10 10 0 0 1 10 10V200Z" fill="url(#hO)"/>
+<text x="206" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">DDI control plane</text>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(141 218) scale(2.71)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-orange)" fill-rule="evenodd"/></g>
+<text x="206" y="380" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#a04a00" text-anchor="middle">And its resolvers</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" text-anchor="middle"><tspan x="206" y="418.72" font-weight="400" fill="#1f2a44">Every query, change and</tspan><tspan x="206" y="451.36" font-weight="400" fill="#1f2a44">address</tspan></text>
+</g>
+<g id="queries-and-leases-500-134" data-name="queries-and-leases-500-134">
+<rect x="499" y="136" width="442" height="179" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="500" y="135.5" width="440" height="177.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="500" y="134" width="440" height="176" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(520 156) scale(1.62)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#4a14c6" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#4a14c6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="616" y="204.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#5a1fcf">Queries and leases</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="616" y="239.36" font-weight="400" fill="#1f2a44">Who asked, for what, and</tspan><tspan x="616" y="267.96" font-weight="400" fill="#1f2a44">which device</tspan></text>
+</g>
+<g id="changes-500-326" data-name="changes-500-326">
+<rect x="499" y="328" width="442" height="179" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="500" y="327.5" width="440" height="177.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="500" y="326" width="440" height="176" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(520 348) scale(1.62)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-purple)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="616" y="396.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#5a1fcf">Changes</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="616" y="431.36" font-weight="400" fill="#1f2a44">Who changed what, when,</tspan><tspan x="616" y="459.96" font-weight="400" fill="#1f2a44">and how</tspan></text>
+</g>
+<g id="inventory-and-drift-500-518" data-name="inventory-and-drift-500-518">
+<rect x="499" y="520" width="442" height="179" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="500" y="519.5" width="440" height="177.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="500" y="518" width="440" height="176" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-eye-48-filled-1" data-fmw-icon="fluent/eye_48_filled.svg" data-fmw-icon-sha256="d619fac91ab219c880d649d5ee251267cceb6662c4bf1f01f6b40814be35e174" transform="translate(512.86 532.86) scale(1.92270)" fill="url(#ci-purple)"><path d="M41.56 26.13a1.25 1.25 0 0 0 2.38-.76C43.85 25.1 38.84 10 24 10S4.15 25.1 4.06 25.37c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></g>
+<text x="616" y="588.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#5a1fcf">Inventory and drift</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="616" y="623.36" font-weight="400" fill="#1f2a44">What exists, and what no</tspan><tspan x="616" y="651.96" font-weight="400" fill="#1f2a44">longer matches</tspan></text>
+</g>
+<g id="security-operations-1080-134" data-name="security-operations-1080-134">
+<rect x="1079" y="136" width="422" height="179" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1080" y="135.5" width="420" height="177.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1080" y="134" width="420" height="176" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(1093.04 149.04) scale(1.87340)" fill="url(#ci-green)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="1194" y="203" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#076540">Security operations</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="1194" y="237.5" font-weight="400" fill="#1f2a44">SIEM, kept as M-26-14</tspan><tspan x="1194" y="265.45" font-weight="400" fill="#1f2a44">requires</tspan></text>
+</g>
+<g id="authorization-package-1080-326" data-name="authorization-package-1080-326">
+<rect x="1079" y="328" width="422" height="179" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1080" y="327.5" width="420" height="177.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1080" y="326" width="420" height="176" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-doc-check-1" data-fmw-original="fmw:color:doc-check" transform="translate(1100 348) scale(1.58)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-green)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-green)"/><path d="M15.5 18.5H27M15.5 25H24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 34L24.6 38.4L33 29" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1194" y="395" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#076540">Authorization package</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="1194" y="429.5" font-weight="400" fill="#1f2a44">Continuous monitoring</tspan><tspan x="1194" y="457.45" font-weight="400" fill="#1f2a44">evidence</tspan></text>
+</g>
+<g id="cmdb-and-itsm-1080-518" data-name="cmdb-and-itsm-1080-518">
+<rect x="1079" y="520" width="422" height="179" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1080" y="519.5" width="420" height="177.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1080" y="518" width="420" height="176" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-folder-1" data-fmw-original="fmw:color:folder" transform="translate(1100 540) scale(1.58)"><path d="M3 11A3.5 3.5 0 0 1 6.5 7.5H17.5L22 12H41.5A3.5 3.5 0 0 1 45 15.5V20H3Z" fill="url(#ci-green)"/><path d="M3 17.5H45V37.5A3.5 3.5 0 0 1 41.5 41H6.5A3.5 3.5 0 0 1 3 37.5Z" fill="url(#cl-green)"/></g>
+<text x="1194" y="587" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#076540">CMDB and ITSM</text>
+<text x="1194" y="621.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Asset and change records</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M380 222L479.1 222" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M476.5 209L496 222L476.5 235Z" fill="#6a35e0"/>
+<path d="M380 414L479.1 414" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M476.5 401L496 414L476.5 427Z" fill="#6a35e0"/>
+<path d="M380 606L479.1 606" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M476.5 593L496 606L476.5 619Z" fill="#6a35e0"/>
+<path d="M944 222L1010 222L1010 200L1061.7 200" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M1059.5 189L1076 200L1059.5 211Z" fill="#0a7a4b"/>
+<path d="M944 392L1010 392L1010 244L1061.7 244" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M1059.5 233L1076 244L1059.5 255Z" fill="#0a7a4b"/>
+<path d="M944 436L1010 436L1010 414L1061.7 414" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M1059.5 403L1076 414L1059.5 425Z" fill="#0a7a4b"/>
+<path d="M944 584L1010 584L1010 458L1061.7 458" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M1059.5 447L1076 458L1059.5 469Z" fill="#0a7a4b"/>
+<path d="M944 606L1061.7 606" stroke="#0a7a4b" stroke-width="5" fill="none" stroke-linejoin="round"/>
+<path d="M1059.5 595L1076 606L1059.5 617Z" fill="#0a7a4b"/>
+</g>
+</svg>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="832" viewBox="0 0 1536 832" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Four ways to send a DNS query</title>
+<desc id="figure-desc">Four ways to send a DNS query and what the network can do about each. Plain DNS on port 53: catch it and redirect it, because the network can see and steer it. DNS over TLS on TCP 853: block the port, except to approved resolvers. DNS over QUIC on UDP 853: block the port, except to approved resolvers. DNS over HTTPS on TCP 443: control the device, because it looks like web traffic; use endpoint policy or TLS inspection.</desc>
+<metadata id="figure-record">
+  <fmw:id>b08-ddi/ch05-encrypted-dns-paths</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b08-ddi/05-edge-interception-and-bypass.md</fmw:used-in>
+  <fmw:source>docs/books/b08-ddi/05-edge-interception-and-bypass.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b08-ddi/svg/ch05-encrypted-dns-paths.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="832" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Four Ways to Send a DNS Query</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">What the network can do about each one.</text>
+</g>
+<g id="plain-dns-36-134" data-name="plain-dns-36-134">
+<rect x="35" y="136" width="522" height="155" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="520" height="153.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="520" height="152" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-lock-open-48-filled-1" data-fmw-icon="fluent/lock_open_48_filled.svg" data-fmw-icon-sha256="b95bb54234c7f7a49e1a06ee425e46ab01a011fa8980471c2fedcb6169fbbddb" transform="translate(48.67 148.67) scale(1.97200)" fill="url(#ci-slate)"><path d="M37 4a9 9 0 0 1 9 9v1.75a1.25 1.25 0 1 1-2.5 0V13a6.5 6.5 0 1 0-13 0v5h2.25C36.2 18 39 20.8 39 24.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5C9 20.8 11.8 18 15.25 18H28v-5a9 9 0 0 1 9-9M24 28.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
+<text x="154" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Port 53</text>
+<text x="154" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#33475f">Plain DNS</text>
+</g>
+<g id="catch-it-and-redirect-it-700-134" data-name="catch-it-and-redirect-it-700-134">
+<rect x="699" y="136" width="802" height="155" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="700" y="135.5" width="800" height="153.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="700" y="134" width="800" height="152" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-filter-32-filled-1" data-fmw-icon="fluent/filter_32_filled.svg" data-fmw-icon-sha256="a7d1ff6570cad8574a046441709c9e120e3218a26c02e1e58713af321e63ef3e" transform="translate(712.49 148.49) scale(3.03195)" fill="url(#ci-green)"><path d="M3 9.25C3 8.56 3.56 8 4.25 8h23.5a1.25 1.25 0 1 1 0 2.5H4.25C3.56 10.5 3 9.94 3 9.25m4 7c0-.69.56-1.25 1.25-1.25h15.5a1.25 1.25 0 1 1 0 2.5H8.25c-.69 0-1.25-.56-1.25-1.25M12.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="820" y="207.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#076540">Catch it and redirect it</text>
+<text x="820" y="243.94" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">The network can see and steer it</text>
+</g>
+<g id="dns-over-tls-36-306" data-name="dns-over-tls-36-306">
+<rect x="35" y="308" width="522" height="155" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="307.5" width="520" height="153.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="306" width="520" height="152" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-lock-closed-48-filled-1" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(48.67 320.67) scale(1.97200)" fill="url(#ci-slate)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text x="154" y="340" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">TCP 853</text>
+<text x="154" y="370" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#33475f">DNS over TLS</text>
+</g>
+<g id="block-the-port-700-306" data-name="block-the-port-700-306">
+<rect x="699" y="308" width="802" height="155" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="700" y="307.5" width="800" height="153.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="700" y="306" width="800" height="152" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(712.49 320.49) scale(2.02130)" fill="url(#ci-orange)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="820" y="379.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#a04a00">Block the port</text>
+<text x="820" y="415.94" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Except to approved resolvers</text>
+</g>
+<g id="dns-over-quic-36-478" data-name="dns-over-quic-36-478">
+<rect x="35" y="480" width="522" height="155" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="479.5" width="520" height="153.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="478" width="520" height="152" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-lock-closed-48-filled-2" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(48.67 492.67) scale(1.97200)" fill="url(#ci-slate)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text x="154" y="512" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">UDP 853</text>
+<text x="154" y="542" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#33475f">DNS over QUIC</text>
+</g>
+<g id="block-the-port-700-478" data-name="block-the-port-700-478">
+<rect x="699" y="480" width="802" height="155" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="700" y="479.5" width="800" height="153.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="700" y="478" width="800" height="152" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-2" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(712.49 492.49) scale(2.02130)" fill="url(#ci-orange)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="820" y="551.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#a04a00">Block the port</text>
+<text x="820" y="587.94" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Except to approved resolvers</text>
+</g>
+<g id="dns-over-https-36-650" data-name="dns-over-https-36-650">
+<rect x="35" y="652" width="522" height="155" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="651.5" width="520" height="153.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="650" width="520" height="152" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-lock-closed-48-filled-3" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(48.67 664.67) scale(1.97200)" fill="url(#ci-slate)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text x="154" y="684" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">TCP 443</text>
+<text x="154" y="714" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#33475f">DNS over HTTPS</text>
+</g>
+<g id="control-the-device-700-650" data-name="control-the-device-700-650">
+<rect x="699" y="652" width="802" height="155" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="700" y="651.5" width="800" height="153.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="700" y="650" width="800" height="152" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(720 672) scale(1.71)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-red)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#b01616"/></g>
+<text x="820" y="723.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#b01616">Control the device</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="820" y="759.94" font-weight="400" fill="#1f2a44">It looks like web traffic. Use endpoint policy or TLS</tspan><tspan x="820" y="790.49" font-weight="400" fill="#1f2a44">inspection.</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M560 210L676.5 210" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M673.5 195L696 210L673.5 225Z" fill="#0a7a4b"/>
+<path d="M560 382L676.5 382" stroke="#d96a10" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M673.5 367L696 382L673.5 397Z" fill="#d96a10"/>
+<path d="M560 554L676.5 554" stroke="#d96a10" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M673.5 539L696 554L673.5 569Z" fill="#d96a10"/>
+<path d="M560 726L676.5 726" stroke="#c81e1e" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M673.5 711L696 726L673.5 741Z" fill="#c81e1e"/>
+</g>
+</svg>

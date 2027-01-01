@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="890" viewBox="0 0 1536 890" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">The path every query should take</title>
+<desc id="figure-desc">The path every query should take. A device at a branch asks; decision 1 is where the edge sends it. The agency resolver is the first stop; decision 2 is that it is always asked first. The DDI policy plane holds the rules; decision 3 is forwarding for every cloud. Private zones in Azure, AWS and the other clouds give the answer. Everything bound for the internet goes through CISA Protective DNS. Decision 4: list AD DNS before you retire it, because what is lost with the last server cannot be recovered. Decision 5: revocation addresses work from on premises, every cloud and every branch.</desc>
+<metadata id="figure-record">
+  <fmw:id>b08-ddi/ch08-reference-architecture</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b08-ddi/08-reference-architecture.md</fmw:used-in>
+  <fmw:source>docs/books/b08-ddi/08-reference-architecture.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b08-ddi/svg/ch08-reference-architecture.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="890" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">The Path Every Query Should Take</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Five decisions keep it on the road.</text>
+</g>
+<g id="branch" data-name="branch">
+<rect x="35" y="136" width="332" height="333" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="330" height="331.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="330" height="330" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H356a10 10 0 0 1 10 10V200Z" fill="url(#hSl)"/>
+<text x="201" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">Branch</text>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(149 218) scale(2.17)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-slate)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#33486e"/></g>
+<text x="201" y="352.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="600" fill="#33475f" text-anchor="middle">A device asks</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="201" y="389.3" font-weight="400" fill="#1f2a44">Decision 1: where the edge</tspan><tspan x="201" y="419.9" font-weight="400" fill="#1f2a44">sends it</tspan></text>
+</g>
+<g id="first-stop" data-name="first-stop">
+<rect x="413" y="136" width="332" height="333" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="414" y="135.5" width="330" height="331.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="414" y="134" width="330" height="330" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M414 200V144a10 10 0 0 1 10-10H734a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="579" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">First stop</text>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(527 218) scale(2.17)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-blue)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="579" y="352.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="600" fill="#0b3fb8" text-anchor="middle">Agency resolver</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="579" y="389.3" font-weight="400" fill="#1f2a44">Decision 2: always asked</tspan><tspan x="579" y="419.9" font-weight="400" fill="#1f2a44">first</tspan></text>
+</g>
+<g id="the-rules" data-name="the-rules">
+<rect x="791" y="136" width="332" height="333" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="792" y="135.5" width="330" height="331.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="792" y="134" width="330" height="330" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M792 200V144a10 10 0 0 1 10-10H1112a10 10 0 0 1 10 10V200Z" fill="url(#hO)"/>
+<text x="957" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">The rules</text>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(905 218) scale(2.17)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-orange)" fill-rule="evenodd"/></g>
+<text x="957" y="352.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="600" fill="#a04a00" text-anchor="middle">DDI policy plane</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="957" y="389.3" font-weight="400" fill="#1f2a44">Decision 3: forwarding for</tspan><tspan x="957" y="419.9" font-weight="400" fill="#1f2a44">every cloud</tspan></text>
+</g>
+<g id="the-answer" data-name="the-answer">
+<rect x="1169" y="136" width="332" height="333" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1170" y="135.5" width="330" height="331.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1170" y="134" width="330" height="330" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M1170 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="1335" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">The answer</text>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(1283 218) scale(2.17)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-blue)"/></g>
+<text x="1335" y="352.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="600" fill="#0b3fb8" text-anchor="middle">Private zones</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" text-anchor="middle"><tspan x="1335" y="389.3" font-weight="400" fill="#1f2a44">In Azure, AWS and the</tspan><tspan x="1335" y="419.9" font-weight="400" fill="#1f2a44">other clouds</tspan></text>
+</g>
+<g id="cisa-protective-dns-414-540" data-name="cisa-protective-dns-414-540">
+<rect x="413" y="542" width="710" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="414" y="541.5" width="708" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="414" y="540" width="708" height="130" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(434 562) scale(1.67)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#4a14c6" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#4a14c6" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#4a14c6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="532" y="574" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Leaving the agency</text>
+<text x="532" y="604" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#5a1fcf">CISA Protective DNS</text>
+<text x="532" y="639.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Everything bound for the internet goes through it</text>
+</g>
+<g id="list-ad-dns-before-you-retire-it-36-710" data-name="list-ad-dns-before-you-retire-it-36-710">
+<rect x="35" y="712" width="722" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="711.5" width="720" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="710" width="720" height="150" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(56 732) scale(1.75)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="158" y="744" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Decision 4</text>
+<text x="158" y="774" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">List AD DNS before you retire it</text>
+<text x="158" y="809.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">What is lost with the last server cannot be recovered</text>
+</g>
+<g id="revocation-addresses-work-everywhere-780-710" data-name="revocation-addresses-work-everywhere-780-710">
+<rect x="779" y="712" width="722" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="711.5" width="720" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="710" width="720" height="150" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-ribbon-1" data-fmw-original="fmw:color:ribbon" transform="translate(800 732) scale(1.75)"><path d="M14 25L9 45L17.5 41L24 46L30.5 41L39 45L34 25Z" fill="#b01616"/><circle cx="24" cy="17.5" r="15" fill="url(#ci-red)"/><path d="M24 8.5L26.8 14.2L33 15.1L28.5 19.5L29.6 25.7L24 22.8L18.4 25.7L19.5 19.5L15 15.1L21.2 14.2Z" fill="#fff"/></g>
+<text x="902" y="744" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">Decision 5</text>
+<text x="902" y="774" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Revocation addresses work everywhere</text>
+<text x="902" y="809.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">From on premises, every cloud and every branch</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M369 299L392.8 299" stroke="#5b6f8c" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M390.0 285L411 299L390.0 313Z" fill="#5b6f8c"/>
+<path d="M747 299L770.8 299" stroke="#5b6f8c" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M768.0 285L789 299L768.0 313Z" fill="#5b6f8c"/>
+<path d="M1125 299L1148.8 299" stroke="#5b6f8c" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1146.0 285L1167 299L1146.0 313Z" fill="#5b6f8c"/>
+<path d="M579 468L579 519.1" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M566 516.5L579 536L592 516.5Z" fill="#6a35e0"/>
+</g>
+</svg>

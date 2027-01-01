@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="540" viewBox="0 0 1536 540" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Six DHCP options to keep under control</title>
+<desc id="figure-desc">Six DHCP options that quietly change where a device sends its traffic. Option 6, DNS servers: which resolver the device uses. Option 15, domain name: what a short name means. Option 119, search list: where short names are tried, in order. Option 81, client name: who writes the DNS record. Option 82, relay info: which switch port the device is on. Option 252, web proxy file: with the wrong value, the proxy is skipped.</desc>
+<metadata id="figure-record">
+  <fmw:id>b08-ddi/ch05-dhcp-options</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b08-ddi/05-edge-interception-and-bypass.md</fmw:used-in>
+  <fmw:source>docs/books/b08-ddi/05-edge-interception-and-bypass.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="540" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Six DHCP Options to Keep Under Control</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Each one quietly changes where a device sends its traffic.</text>
+</g>
+<g id="dns-servers" data-name="dns-servers">
+<rect x="35" y="136" width="466" height="179" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="464" height="177.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="464" height="176" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="108" y="240" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#b01616" text-anchor="middle">6</text>
+<text x="180" y="206" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#b01616">DNS servers</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="180" y="242" font-weight="400" fill="#1f2a44">Which resolver the device</tspan><tspan x="180" y="271.44" font-weight="400" fill="#1f2a44">uses</tspan></text>
+</g>
+<g id="domain-name" data-name="domain-name">
+<rect x="535" y="136" width="466" height="179" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="536" y="135.5" width="464" height="177.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="536" y="134" width="464" height="176" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="608" y="240" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0b3fb8" text-anchor="middle">15</text>
+<text x="680" y="206" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8">Domain name</text>
+<text x="680" y="242" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">What a short name means</text>
+</g>
+<g id="search-list" data-name="search-list">
+<rect x="1035" y="136" width="466" height="179" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036" y="135.5" width="464" height="177.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036" y="134" width="464" height="176" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="1108" y="240" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0b3fb8" text-anchor="middle">119</text>
+<text x="1180" y="206" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8">Search list</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="1180" y="242" font-weight="400" fill="#1f2a44">Where short names are</tspan><tspan x="1180" y="271.44" font-weight="400" fill="#1f2a44">tried, in order</tspan></text>
+</g>
+<g id="client-name" data-name="client-name">
+<rect x="35" y="336" width="466" height="179" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="335.5" width="464" height="177.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="334" width="464" height="176" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<text x="108" y="440" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#5a1fcf" text-anchor="middle">81</text>
+<text x="180" y="406" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#5a1fcf">Client name</text>
+<text x="180" y="442" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Who writes the DNS record</text>
+</g>
+<g id="relay-info" data-name="relay-info">
+<rect x="535" y="336" width="466" height="179" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="536" y="335.5" width="464" height="177.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="536" y="334" width="464" height="176" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="608" y="440" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#33475f" text-anchor="middle">82</text>
+<text x="680" y="406" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">Relay info</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="680" y="442" font-weight="400" fill="#1f2a44">Which switch port the</tspan><tspan x="680" y="471.44" font-weight="400" fill="#1f2a44">device is on</tspan></text>
+</g>
+<g id="web-proxy-file" data-name="web-proxy-file">
+<rect x="1035" y="336" width="466" height="179" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036" y="335.5" width="464" height="177.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036" y="334" width="464" height="176" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="1108" y="440" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#b01616" text-anchor="middle">252</text>
+<text x="1180" y="406" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#b01616">Web proxy file</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="1180" y="442" font-weight="400" fill="#1f2a44">Wrong value, and the proxy</tspan><tspan x="1180" y="471.44" font-weight="400" fill="#1f2a44">is skipped</tspan></text>
+</g>
+</svg>

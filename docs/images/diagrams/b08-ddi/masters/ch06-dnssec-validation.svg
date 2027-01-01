@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="804" viewBox="0 0 1536 804" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Check signatures where you control the checking</title>
+<desc id="figure-desc">Most devices do not check DNSSEC themselves; they trust their resolver. The agency resolver checks signed zones with our keys, and gives no answer, SERVFAIL, for a bad signature. Someone else&#x27;s resolver uses their rules and their keys, so we do not know and cannot prove a check was made. Both query signed DNS zones, where each answer carries a signature.</desc>
+<metadata id="figure-record">
+  <fmw:id>b08-ddi/ch06-dnssec-validation</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b08-ddi/06-dns-identity-and-dnssec.md</fmw:used-in>
+  <fmw:source>docs/books/b08-ddi/06-dns-identity-and-dnssec.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b08-ddi/svg/ch06-dnssec-validation.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="804" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Check Signatures Where You Control the Checking</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Most devices do not check DNSSEC themselves. They trust their resolver.</text>
+</g>
+<g id="a-device-36-320" data-name="a-device-36-320">
+<rect x="35" y="322" width="342" height="183" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="321.5" width="340" height="181.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="320" width="340" height="180" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(56 342) scale(1.88)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-slate)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#33486e"/></g>
+<text x="164" y="354" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Does not check</text>
+<text x="164" y="384" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#33475f">A device</text>
+</g>
+<g id="agency-resolver" data-name="agency-resolver">
+<rect x="499" y="136" width="522" height="293" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="500" y="135.5" width="520" height="291.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="500" y="134" width="520" height="290" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M500 200V144a10 10 0 0 1 10-10H1010a10 10 0 0 1 10 10V200Z" fill="url(#hG)"/>
+<text x="760" y="176.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">Agency resolver</text>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(715 218) scale(1.88)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-green)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="760" y="339.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="600" fill="#076540" text-anchor="middle">Checks with our keys</text>
+<circle cx="527.88" cy="370.82" r="4" fill="#0a7a4b"/>
+<text x="544.33" y="378.58" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Bad signature? No answer (SERVFAIL)</text>
+</g>
+<g id="someone-elses-resolver" data-name="someone-elses-resolver">
+<rect x="499" y="466" width="522" height="313" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="500" y="465.5" width="520" height="311.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="500" y="464" width="520" height="310" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M500 530V474a10 10 0 0 1 10-10H1010a10 10 0 0 1 10 10V530Z" fill="url(#hR)"/>
+<text x="760" y="506.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">Someone else&#x27;s resolver</text>
+<g id="icon-fluent-lock-open-48-filled-1" data-fmw-icon="fluent/lock_open_48_filled.svg" data-fmw-icon-sha256="b95bb54234c7f7a49e1a06ee425e46ab01a011fa8980471c2fedcb6169fbbddb" transform="translate(710.31 540.31) scale(2.07060)" fill="url(#ci-red)"><path d="M37 4a9 9 0 0 1 9 9v1.75a1.25 1.25 0 1 1-2.5 0V13a6.5 6.5 0 1 0-13 0v5h2.25C36.2 18 39 20.8 39 24.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5C9 20.8 11.8 18 15.25 18H28v-5a9 9 0 0 1 9-9M24 28.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
+<text x="760" y="663.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="600" fill="#b01616" text-anchor="middle">We do not know</text>
+<circle cx="527.88" cy="694.83" r="4" fill="#c81e1e"/>
+<text x="544.33" y="702.58" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Their rules, their keys</text>
+<circle cx="527.88" cy="736.19" r="4" fill="#c81e1e"/>
+<text x="544.33" y="743.94" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">We cannot prove a check was made</text>
+</g>
+<g id="dns-zones-1140-320" data-name="dns-zones-1140-320">
+<rect x="1139" y="322" width="362" height="183" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1140" y="321.5" width="360" height="181.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1140" y="320" width="360" height="180" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-signature-32-filled-1" data-fmw-icon="fluent/signature_32_filled.svg" data-fmw-icon-sha256="90315fe1985179d59b299339e3adbf09ef143ba56dbe47f0598f5e70ea27602a" transform="translate(1152.31 334.31) scale(3.10590)" fill="url(#ci-blue)"><path d="M24.54 3.46a5 5 0 0 0-7.07 0L4.39 16.54a3 3 0 0 0-.8 1.45l-1.56 6.79a1 1 0 0 0 1.2 1.2L10 24.41a3 3 0 0 0 1.45-.8l10.87-10.88.2.2a1.5 1.5 0 0 1 0 2.12l-3.24 3.23a1 1 0 0 0 1.42 1.42l3.23-3.23a3.5 3.5 0 0 0 0-4.95l-.2-.2.8-.8a5 5 0 0 0 0-7.07M8.56 29.9a8.8 8.8 0 0 1-4.71-2.53l2.42-.55c.7.5 1.61.93 2.62 1.1 1.54.27 3.43-.07 5.4-2.03a33 33 0 0 1 2.85-2.57c.78-.6 1.5-1.05 2.19-1.23.76-.2 1.5-.08 2.09.44.5.45.8 1.12 1.03 1.78l.03.1c.41 1.22.62 1.84.83 2.22q.14.24.2.28t.3.14s.12.04.45-.13q.47-.26 1.18-.83l.27-.22c.38-.3.8-.65 1.23-.94a6 6 0 0 1 1.82-.9 1 1 0 0 1 .48 1.94q-.48.12-1.16.6-.53.38-1.08.83l-.31.25c-.47.37-1 .78-1.52 1.05a2.55 2.55 0 0 1-2.92-.25q-.44-.36-.69-.85c-.3-.55-.56-1.34-.92-2.38l-.09-.27c-.2-.59-.36-.83-.46-.92-.02-.02-.05-.06-.24 0-.3.07-.76.31-1.48.87q-1.04.81-2.67 2.41c-2.42 2.4-4.94 2.96-7.14 2.59"/></g>
+<text x="1262" y="354" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Signed</text>
+<text x="1262" y="384" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8">DNS zones</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="1162" y="456" font-weight="400" fill="#1f2a44">Each answer carries a</tspan><tspan x="1162" y="484.6" font-weight="400" fill="#1f2a44">signature</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M380 410H440M440 279V615" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M440 279L479.1 279" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M476.5 266L496 279L476.5 292Z" fill="#0a7a4b"/>
+<path d="M440 615L479.1 615" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M476.5 602L496 615L476.5 628Z" fill="#c81e1e"/>
+<path d="M1024 279L1260 279L1260 299.1" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1247 296.5L1260 316L1273 296.5Z" fill="#0a7a4b"/>
+<path d="M1024 615L1260 615L1260 520.9" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1247 523.5L1260 504L1273 523.5Z" fill="#c81e1e"/>
+</g>
+</svg>

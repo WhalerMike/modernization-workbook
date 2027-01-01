@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="724" viewBox="0 0 1536 724" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Reserve the address first, then build</title>
+<desc id="figure-desc">Address blocks are reserved in the enterprise IPAM first, and then a network is created. Two platforms ask the IPAM: AWS VPC IPAM, in commercial Regions only and not GovCloud, and VMware Cloud Foundation 9.1 with NSX, which has blocks and names built in. For the others you keep them in step: copy the reservations into Azure IPAM as fixed ranges, and discover, compare and correct Google Cloud and AWS GovCloud.</desc>
+<metadata id="figure-record">
+  <fmw:id>b08-ddi/ch07-sdn-ipam</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b08-ddi/07-cloud-private-endpoints-and-ipam.md</fmw:used-in>
+  <fmw:source>docs/books/b08-ddi/07-cloud-private-endpoints-and-ipam.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b08-ddi/svg/ch07-sdn-ipam.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="724" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Reserve the Address First, Then Build</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Some clouds ask the agency&#x27;s IPAM. For the others, you copy the plan in.</text>
+</g>
+<g id="enterprise-ipam" data-name="enterprise-ipam">
+<rect x="35" y="136" width="362" height="563" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="360" height="561.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="360" height="560" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H386a10 10 0 0 1 10 10V200Z" fill="url(#hO)"/>
+<text x="216" y="177.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">Enterprise IPAM</text>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(151 218) scale(2.71)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-orange)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-orange)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="216" y="380" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#a04a00" text-anchor="middle">The address plan</text>
+<circle cx="64" cy="411.8" r="4.08" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2"><tspan x="80.8" y="419.72" font-weight="400" fill="#1f2a44">Blocks are reserved here</tspan><tspan x="80.8" y="450.92" font-weight="400" fill="#1f2a44">first</tspan></text>
+<circle cx="64" cy="485.24" r="4.08" fill="#d96a10"/>
+<text x="80.8" y="493.16" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Then a network is created</text>
+</g>
+<g id="they-ask-the-ipam-560" data-name="they-ask-the-ipam-560">
+<rect x="560" y="134" width="946" height="270" rx="13" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="584" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">They ask the IPAM</text>
+</g>
+<g id="you-keep-them-in-step-560" data-name="you-keep-them-in-step-560">
+<rect x="560" y="424" width="946" height="270" rx="13" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="584" y="464" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">You keep them in step</text>
+</g>
+<g id="aws-vpc-ipam-584-196" data-name="aws-vpc-ipam-584-196">
+<rect x="583" y="198" width="444" height="189" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="584" y="197.5" width="442" height="187.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="584" y="196" width="442" height="186" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(604 218) scale(1.58)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-green)"/></g>
+<text x="698" y="265" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#076540">AWS VPC IPAM</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="698" y="300" font-weight="400" fill="#1f2a44">Commercial Regions only, not</tspan><tspan x="698" y="328.6" font-weight="400" fill="#1f2a44">GovCloud</tspan></text>
+</g>
+<g id="vmware-cloud-foundation-9-1-1040-196" data-name="vmware-cloud-foundation-9-1-1040-196">
+<rect x="1039" y="198" width="444" height="189" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1040" y="197.5" width="442" height="187.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1040" y="196" width="442" height="186" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(1053.04 211.04) scale(3.74680)" fill="url(#ci-green)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="1154" y="250.25" font-weight="700" fill="#076540">VMware Cloud</tspan><tspan x="1154" y="279.75" font-weight="700" fill="#076540">Foundation 9.1</tspan></text>
+<text x="1154" y="314.75" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Blocks and names, built in</text>
+</g>
+<g id="azure-ipam-584-486" data-name="azure-ipam-584-486">
+<rect x="583" y="488" width="444" height="189" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="584" y="487.5" width="442" height="187.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="584" y="486" width="442" height="186" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-cloud-2" data-fmw-original="fmw:color:cloud" transform="translate(604 508) scale(1.58)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-slate)"/></g>
+<text x="698" y="555" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#33475f">Azure IPAM</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="698" y="590" font-weight="400" fill="#1f2a44">Copy the reservations in as</tspan><tspan x="698" y="618.6" font-weight="400" fill="#1f2a44">fixed ranges</tspan></text>
+</g>
+<g id="google-cloud-and-govcloud-1040-486" data-name="google-cloud-and-govcloud-1040-486">
+<rect x="1039" y="488" width="444" height="189" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1040" y="487.5" width="442" height="187.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1040" y="486" width="442" height="186" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-cloud-3" data-fmw-original="fmw:color:cloud" transform="translate(1060 508) scale(1.58)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-slate)"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="1154" y="540.25" font-weight="700" fill="#33475f">Google Cloud and</tspan><tspan x="1154" y="569.75" font-weight="700" fill="#33475f">GovCloud</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="1154" y="604.75" font-weight="400" fill="#1f2a44">Discover, compare and</tspan><tspan x="1154" y="633.35" font-weight="400" fill="#1f2a44">correct</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M400 269L536.5 269" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M533.5 254L556 269L533.5 284Z" fill="#0a7a4b"/>
+<path d="M400 559L536.5 559" stroke="#5b6f8c" stroke-width="8" fill="none" stroke-linejoin="round" stroke-dasharray="10 8"/>
+<path d="M533.5 544L556 559L533.5 574Z" fill="#5b6f8c"/>
+</g>
+</svg>

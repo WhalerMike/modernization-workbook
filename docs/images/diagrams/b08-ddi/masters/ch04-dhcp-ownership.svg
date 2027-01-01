@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="666" viewBox="0 0 1536 666" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Two DHCP servers, one DNS account</title>
+<desc id="figure-desc">Whoever writes a name first owns it. When each DHCP server uses its own account, server 1 writes the name and owns it; when server 1 fails and server 2 takes over, server 2 is refused and the record goes stale. When both use one dedicated account, the account owns the name; when server 1 fails and server 2 takes over, server 2 can update it and the record stays right.</desc>
+<metadata id="figure-record">
+  <fmw:id>b08-ddi/ch04-dhcp-ownership</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b08-ddi/04-active-directory-dns-departure.md</fmw:used-in>
+  <fmw:source>docs/books/b08-ddi/04-active-directory-dns-departure.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="666" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Two DHCP Servers, One DNS Account</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Whoever writes a name first owns it.</text>
+</g>
+<g id="each-server-uses-its-own-account-30" data-name="each-server-uses-its-own-account-30">
+<rect x="30" y="134" width="1476" height="236" rx="13" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="54" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Each server uses its own account</text>
+</g>
+<g id="server-1-writes-the-name-54-198" data-name="server-1-writes-the-name-54-198">
+<rect x="53" y="200" width="446" height="149" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="199.5" width="444" height="147.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="198" width="444" height="146" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(67.04 213.04) scale(3.74680)" fill="url(#ci-red)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="168" y="267" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#b01616">Server 1 writes the name</text>
+<text x="168" y="302" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">So server 1 owns it</text>
+</g>
+<g id="server-1-fails-546-198" data-name="server-1-fails-546-198">
+<rect x="545" y="200" width="446" height="149" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="546" y="199.5" width="444" height="147.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="546" y="198" width="444" height="146" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(559.04 213.04) scale(1.87340)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="660" y="267" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#b01616">Server 1 fails</text>
+<text x="660" y="302" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Server 2 takes over</text>
+</g>
+<g id="server-2-is-refused-1038-198" data-name="server-2-is-refused-1038-198">
+<rect x="1037" y="200" width="446" height="149" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1038" y="199.5" width="444" height="147.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1038" y="198" width="444" height="146" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(1051.04 213.04) scale(1.87340)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="1152" y="267" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#b01616">Server 2 is refused</text>
+<text x="1152" y="302" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">The record goes stale</text>
+</g>
+<g id="both-use-one-dedicated-account-30" data-name="both-use-one-dedicated-account-30">
+<rect x="30" y="400" width="1476" height="236" rx="13" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="54" y="440" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Both use one dedicated account</text>
+</g>
+<g id="server-1-writes-the-name-54-464" data-name="server-1-writes-the-name-54-464">
+<rect x="53" y="466" width="446" height="149" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="465.5" width="444" height="147.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="464" width="444" height="146" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-2" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(67.04 479.04) scale(3.74680)" fill="url(#ci-green)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="168" y="533" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#076540">Server 1 writes the name</text>
+<text x="168" y="568" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">The account owns it</text>
+</g>
+<g id="server-1-fails-546-464" data-name="server-1-fails-546-464">
+<rect x="545" y="466" width="446" height="149" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="546" y="465.5" width="444" height="147.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="546" y="464" width="444" height="146" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-2" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(559.04 479.04) scale(1.87340)" fill="url(#ci-green)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="660" y="533" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#076540">Server 1 fails</text>
+<text x="660" y="568" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Server 2 takes over</text>
+</g>
+<g id="server-2-can-update-it-1038-464" data-name="server-2-can-update-it-1038-464">
+<rect x="1037" y="466" width="446" height="149" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1038" y="465.5" width="444" height="147.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1038" y="464" width="444" height="146" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(1051.04 479.04) scale(1.87340)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="1152" y="533" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#076540">Server 2 can update it</text>
+<text x="1152" y="568" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">The record stays right</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M502 271L525.1 271" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M522.5 258L542 271L522.5 284Z" fill="#c81e1e"/>
+<path d="M994 271L1017.1 271" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1014.5 258L1034 271L1014.5 284Z" fill="#c81e1e"/>
+<path d="M502 537L525.1 537" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M522.5 524L542 537L522.5 550Z" fill="#0a7a4b"/>
+<path d="M994 537L1017.1 537" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1014.5 524L1034 537L1014.5 550Z" fill="#0a7a4b"/>
+</g>
+</svg>

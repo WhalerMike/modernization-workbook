@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="730" viewBox="0 0 1536 730" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">How to tell that it is working</title>
+<desc id="figure-desc">How to tell that it is working: ask for the same name from on premises, every cloud and a branch, and check that the answer is the one intended. If yes, it is consistent, and you count it. If no, fix it, because a rule is missing or stale. Report one number: the share of names that give the intended answer from everywhere.</desc>
+<metadata id="figure-record">
+  <fmw:id>b08-ddi/ch12-success-measure</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b08-ddi/12-selection-cost-and-residual-risk.md</fmw:used-in>
+  <fmw:source>docs/books/b08-ddi/12-selection-cost-and-residual-risk.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="730" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">How to Tell That It Is Working</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Ask the same question from everywhere, and compare.</text>
+</g>
+<g id="on-premises-36-134" data-name="on-premises-36-134">
+<rect x="35" y="136" width="342" height="125" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="340" height="123.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="340" height="122" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(56 156) scale(1.5)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-slate)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
+<text x="146" y="201.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">On premises</text>
+</g>
+<g id="every-cloud-36-276" data-name="every-cloud-36-276">
+<rect x="35" y="278" width="342" height="125" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="277.5" width="340" height="123.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="276" width="340" height="122" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(56 298) scale(1.5)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-slate)"/></g>
+<text x="146" y="343.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Every cloud</text>
+</g>
+<g id="a-branch-36-418" data-name="a-branch-36-418">
+<rect x="35" y="420" width="342" height="125" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="419.5" width="340" height="123.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="418" width="340" height="122" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(56 440) scale(1.5)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-slate)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#33486e"/></g>
+<text x="146" y="485.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">A branch</text>
+</g>
+<g id="one-test" data-name="one-test">
+<rect x="539" y="136" width="422" height="409" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="540" y="135.5" width="420" height="407.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="540" y="134" width="420" height="406" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M540 200V144a10 10 0 0 1 10-10H950a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="750" y="177.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">One test</text>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(690 218) scale(2.5)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#0d55d8" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#0d55d8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="750" y="370" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#0b3fb8" text-anchor="middle">The same name</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" text-anchor="middle"><tspan x="750" y="408.72" font-weight="400" fill="#1f2a44">Is the answer the one we</tspan><tspan x="750" y="441.36" font-weight="400" fill="#1f2a44">intended?</tspan></text>
+</g>
+<g id="consistent-1100-134" data-name="consistent-1100-134">
+<rect x="1099" y="136" width="402" height="193" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1100" y="135.5" width="400" height="191.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1100" y="134" width="400" height="190" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(1111.76 147.76) scale(2.21850)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="1228" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Yes</text>
+<text x="1228" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#076540">Consistent</text>
+<text x="1122" y="277" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Count it</text>
+</g>
+<g id="fix-it-1100-350" data-name="fix-it-1100-350">
+<rect x="1099" y="352" width="402" height="193" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1100" y="351.5" width="400" height="191.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1100" y="350" width="400" height="190" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(1111.76 363.76) scale(2.21850)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="1228" y="384" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">No</text>
+<text x="1228" y="414" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#b01616">Fix it</text>
+<text x="1122" y="493" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">A rule is missing or stale</text>
+</g>
+<g id="one-number-to-report-36-574" data-name="one-number-to-report-36-574">
+<rect x="35" y="576" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="575.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="574" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-bars-1" data-fmw-original="fmw:color:bars" transform="translate(56 596) scale(1.62)"><rect x="3" y="29" width="11.5" height="15" rx="2" fill="url(#ci-purple)"/><rect x="18.2" y="18" width="11.5" height="26" rx="2" fill="url(#ci-purple)"/><rect x="33.4" y="5" width="11.5" height="39" rx="2" fill="url(#ci-purple)"/></g>
+<text x="152" y="644.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">One number to report</text>
+<text x="152" y="681.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">The share of names that give the intended answer from everywhere</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M380 195L519.1 195" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M516.5 182L536 195L516.5 208Z" fill="#1158dc"/>
+<path d="M380 337L519.1 337" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M516.5 324L536 337L516.5 350Z" fill="#1158dc"/>
+<path d="M380 479L519.1 479" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M516.5 466L536 479L516.5 492Z" fill="#1158dc"/>
+<path d="M964 229L1077.8 229" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1075.0 215L1096 229L1075.0 243Z" fill="#0a7a4b"/>
+<path d="M964 445L1077.8 445" stroke="#c81e1e" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1075.0 431L1096 445L1075.0 459Z" fill="#c81e1e"/>
+</g>
+</svg>
