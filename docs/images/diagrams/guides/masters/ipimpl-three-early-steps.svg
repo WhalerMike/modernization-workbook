@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="682" viewBox="0 0 1536 682" role="img" aria-labelledby="figure-title figure-desc">
 <title id="figure-title">Three Steps Come Early</title>
-<desc id="figure-desc">Three Steps Come Early: Do not wait for their turn. Week 1: turn on the log: Every later check needs it (Gate 10). Before you lock files: practice opening one: What if its owner is gone? (Gate 5). Before auto-labeling: let SharePoint read locked files: Or it cannot scan them (Gate 7). The rest can go in order: The numbers follow the book.</desc>
+<desc id="figure-desc">Three Steps Come Early: Do not wait for their turn. Week 1: turn on the log: Every later check needs it (Gate 10). Before you lock files: practice opening one: What if its owner is gone? (Gate 5). Before auto-labels: let SharePoint read them: Or it cannot scan them (Gate 7). The rest can go in order: The numbers follow the book.</desc>
 <metadata id="figure-record">
   <fmw:id>guides/ipimpl-three-early-steps</fmw:id>
   <fmw:status>draft</fmw:status>
@@ -34,12 +34,12 @@
 <text x="790" y="326" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">What if its owner is gone?</text>
 <text x="1476" y="326" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#d96a10" text-anchor="end">Gate 5</text>
 </g>
-<g id="before-auto-labeling-let-sharepoint-read-locked-files-390" data-name="before-auto-labeling-let-sharepoint-read-locked-files-390">
+<g id="before-auto-labels-let-sharepoint-read-them-390" data-name="before-auto-labels-let-sharepoint-read-them-390">
 <rect x="35" y="392" width="1466" height="113" rx="12" fill="#0b2a5b" opacity=".05"/>
 <rect x="36" y="391.5" width="1464" height="111.5" rx="11" fill="#0b2a5b" opacity=".08"/>
 <rect x="36" y="390" width="1464" height="110" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
 <g id="icon-folder-1" data-fmw-original="fmw:color:folder" transform="translate(58 411) scale(1.42)"><path d="M3 11A3.5 3.5 0 0 1 6.5 7.5H17.5L22 12H41.5A3.5 3.5 0 0 1 45 15.5V20H3Z" fill="url(#ci-blue)"/><path d="M3 17.5H45V37.5A3.5 3.5 0 0 1 41.5 41H6.5A3.5 3.5 0 0 1 3 37.5Z" fill="url(#cl-blue)"/></g>
-<text x="148" y="454" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">Before auto-labeling: let SharePoint read locked files</text>
+<text x="148" y="454" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">Before auto-labels: let SharePoint read them</text>
 <text x="790" y="454" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Or it cannot scan them</text>
 <text x="1476" y="454" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#1158dc" text-anchor="end">Gate 7</text>
 </g>
