@@ -4,7 +4,8 @@
 <desc id="figure-desc">Two columns joined by a double arrow labeled same CAs and revocation information. Left, the issuance path: the PIV issuer under the Federal PKI, a standalone or third-party CA, or Microsoft Cloud PKI creates and signs a certificate and delivers it to a smart card, device, server or application. Right, the sign-in path: the Entra ID trust store holds the root and issuing CAs, the user signs in with a card and PIN, Entra ID validates the certificate chain, revocation and binding, Conditional Access evaluates the request, and the user reaches the application.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch08-issuance-vs-validation</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>3</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/08-access-plane.md</fmw:used-in>

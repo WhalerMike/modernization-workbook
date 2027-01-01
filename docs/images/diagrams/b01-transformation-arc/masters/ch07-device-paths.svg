@@ -4,7 +4,8 @@
 <desc id="figure-desc">Two panels. User PCs: an existing domain-joined PC, new hardware registered by the maker, and a domain-joined PC converted to hybrid join, a transitional state that still needs line of sight to a domain controller. Reset or reimage, first boot, and reset at refresh or a scheduled window all end at a Microsoft Entra joined PC managed by Intune. Servers: a domain-joined server becomes an Azure Arc-connected server as step 1. A dashed arrow, a separate decision after SPNs resolve and dependencies are met, leads to a server that is Arc-connected and not domain joined.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch07-device-paths</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>3</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/07-compute-transformation.md</fmw:used-in>

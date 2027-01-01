@@ -4,7 +4,8 @@
 <desc id="figure-desc">Group Policy, delivered by OU position and read from SYSVOL on a domain controller, leads to one canonical policy per category, keyed to attributes. Three arrows lead to the modern surfaces: Intune configuration and compliance for user devices; Conditional Access for sign-in; and Azure machine configuration through Azure Arc for servers, assigned at management group, subscription or resource group with tags as a filter. Every change starts in a report-only or pilot mode, and emergency access accounts are excluded from enforced Conditional Access policies.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch05-policy-surfaces</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>3</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/05-policy-transformation.md</fmw:used-in>

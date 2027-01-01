@@ -4,7 +4,8 @@
 <desc id="figure-desc">Seven phases from left to right, each with its weeks: 0, pre-flight, weeks 1 to 4; 1, foundation, weeks 5 to 8; 2, pilot division, weeks 9 to 16; 3, general rollout, weeks 17 to 36; 4, legacy retirement, weeks 37 to 44; 5, AD DS retirement, weeks 45 to 48; and 6, steady state, from week 49. Arrows lead from phases 0 to 5 down to gates G0 to G5. Five workstreams (identity, policy, services, compute and access) run through every phase. A gate that fails halts the program, and the next phase stays closed until a retest passes.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch12-phase-gates</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>3</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/12-migration-roadmap.md</fmw:used-in>

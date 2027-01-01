@@ -4,7 +4,8 @@
 <desc id="figure-desc">Six numbered steps from top to bottom: connect to Azure Arc; onboard reporting with Microsoft Defender for Servers; assign Azure Policy and machine configuration; validate; leave the domain, which is gated; and re-validate that the server reboots, reports and reapplies policy without Active Directory. A red box at the left, unresolved SPN blocks the unjoin, points to step 5: the server stays joined until each SPN is resolved.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch07-server-arc-path</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>3</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/07-compute-transformation.md</fmw:used-in>

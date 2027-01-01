@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three panels: a client, a key distribution center on a domain controller, and an application server. Six numbered messages: the client gets a ticket-granting ticket and then a service ticket from the KDC, presents the service ticket directly to the application server, and gets a reply. Four notes: NAT does not break Kerberos; the five-minute window is clock skew; the Windows client waits and retries; and the application server checks a client address where one is present.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch01-kerberos-and-distance</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>3</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/01-why-modernization-is-hard.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Five numbered panels stacked top to bottom, joined by arrows. 1, the mainframe era: one machine holds the data, logic, state and access control. 2, late 1980s onward: three regions, each with its own database, domain and policies. 3, from 2010: users pass through the network and a security stack to a distant data center. 4, the breaking point: Microsoft 365, other clouds and on-premises domains hold separate identities. 5, the way forward: an authoritative source of truth feeds the identity providers, then a policy and control plane, then the enforcement points.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch01-four-eras</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>4</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/01-why-modernization-is-hard.md</fmw:used-in>

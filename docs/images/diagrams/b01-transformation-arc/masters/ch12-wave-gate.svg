@@ -4,7 +4,8 @@
 <desc id="figure-desc">A wave starts from a known prior state and moves through three steps: check entry criteria, execute the scoped wave, and verify the after-state and evidence. A gate decision then has four results: pass, advance to the next wave; drift, remediate and reverify; halt, freeze and review; or rollback, restore the prior state by a dashed line back to the start.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch12-wave-gate</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>3</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/12-migration-roadmap.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Left, today: a smart card and PIN are validated by a domain controller with the NTAuth store and AD account mapping, which ends when Active Directory retires. Right, the target: the same card and PIN are validated by Entra ID with a PKI-based trust store, a CRL at an internet-facing URL and high-affinity username binding, and then evaluated by Conditional Access. A separate panel covers who issues certificates: the PIV issuer under the Federal PKI, a standalone or third-party CA, or Microsoft Cloud PKI for Intune-managed devices only. A retirement sequence runs in six steps.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch08-cba-reanchor</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>3</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/08-access-plane.md</fmw:used-in>

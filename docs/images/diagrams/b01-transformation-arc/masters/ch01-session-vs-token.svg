@@ -4,7 +4,8 @@
 <desc id="figure-desc">Two side-by-side panels. Session-based Active Directory: a user signs in once and gets a ticket-granting ticket, 10 hours by default and renewable for 7 days, used to request service tickets, 600 minutes by default; a disabled account can keep working tickets. Token-based Entra ID: Conditional Access evaluates each token request, and Entra ID issues an access token of one hour by default, or up to 28 hours in continuous access evaluation sessions. Critical events cut off access, usually within 15 minutes.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch01-session-vs-token</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>4</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/01-why-modernization-is-hard.md</fmw:used-in>

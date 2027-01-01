@@ -4,7 +4,8 @@
 <desc id="figure-desc">Eight steps from left to right: request, technical review, data stewardship, security and risk review, authorization by a named decider, controlled execution, independent verification and evidence. Below authorization, a decision leads to approve, revise or reject. Two tables name the deciders: the steward, the CISO, the sponsor and CIO, and the authorizing official with their gates; and HR, application owners, the records officer and the CISO for further decisions.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch09-who-leads</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>3</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/09-who-leads-the-transformation.md</fmw:used-in>

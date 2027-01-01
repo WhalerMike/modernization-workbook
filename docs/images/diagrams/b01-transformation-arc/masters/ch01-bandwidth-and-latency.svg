@@ -4,7 +4,8 @@
 <desc id="figure-desc">Six panels. 1: a map with Portland, Oregon, and Washington, D.C., a great-circle distance of about 3,780 km and an illustrative fiber route of about 4,530 km. 2: at 5 microseconds per kilometer, propagation takes about 23 ms one way and 45 ms round trip. 3: a layered budget starts from that floor; routing, inspection and application processing each add a delay that varies. 4: a 100 Mbps pipe and a 10 Gbps pipe over the same distance have the same latency. 5 and 6: takeaways and design implications.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch01-bandwidth-and-latency</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>3</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/01-why-modernization-is-hard.md</fmw:used-in>

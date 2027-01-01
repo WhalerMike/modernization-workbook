@@ -4,7 +4,8 @@
 <desc id="figure-desc">A proposed plan, with planned changes, dependencies, risk assessment and supporting evidence, enters the governance layer. A human approval gate is required before any write. The governance layer validates the plan, enforces boundary rules, signs the commit and never touches a target. It passes a signed, authorized plan to the execution layer, which calls the adapters, writes a structured result, decides nothing and enforces outbound controls, and returns results, logs and status. The execution layer acts on the target surfaces: Microsoft Entra ID, Intune, Azure Arc, IPAM and NAC, ITSM and PAM, and other systems. The two layers use separate service accounts, credential stores, log streams and monitoring.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch03-decide-and-act</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>3</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/03-platform-foundation.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Six stages from the current to the target state: assess and classify; migrate discrete transactions through an API gateway or z/OS Connect; modernize integration patterns; refactor stateful flows, from a series of screens to one stateless request; stabilize and optimize; and complete the migration. Three bars show the order: discrete, read-mostly transactions migrate early, pseudo-conversational transactions are refactored in phases, and high-risk transactions migrate last.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch08-mainframe-transaction-sequence</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>3</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/08-access-plane.md</fmw:used-in>

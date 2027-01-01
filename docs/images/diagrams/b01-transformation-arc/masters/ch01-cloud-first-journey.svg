@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three columns. 1, today, a cloud-attached or hybrid estate: Microsoft Entra ID and Active Directory work side by side, and users, endpoints, servers, applications and data still depend on Active Directory. 2, reduce the dependency population by population: workforce attributes, modern authentication, cloud-managed devices, workload identities, application migration and the remaining Kerberos islands. 3, target, mostly cloud-managed: identity is centralized in Microsoft Entra ID, and Active Directory remains only where a documented requirement exists. This is not a single cutover.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch01-cloud-first-journey</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>3</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/01-why-modernization-is-hard.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Administrators and reviewers reach one platform host, Windows Server 2025, over mutual TLS with client certificates. The host has five roles: source of truth, reverse proxy, authentication bridge, transformation engine and adapter dispatcher. A dashed arrow shows least-privilege, read-only Kerberos access from the authentication bridge to the Active Directory forest. A solid arrow shows authorized plans only, through the adapter dispatcher, to the target surfaces: Microsoft Entra ID, Microsoft Intune, Azure Arc, IPAM and network access control, ITSM and PAM, and more defined by contract. A dashed arrow shows signed replication to a standby replica, cold by default.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch03-platform-host</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>6</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/03-platform-foundation.md</fmw:used-in>

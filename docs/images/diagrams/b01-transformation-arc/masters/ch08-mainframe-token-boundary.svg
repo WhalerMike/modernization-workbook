@@ -4,7 +4,8 @@
 <desc id="figure-desc">Four panels from top to bottom. 1, the caller: a user or application signs in to Entra ID and gets a signed token. 2, the boundary: an API gateway or z/OS Connect validates the token and maps the identity to a RACF user ID. 3, unchanged inside: RACF through SAF authorizes the mapped identity, with a PassTicket where a RACF credential is needed and audit records that hold both identities. 4, unchanged inside: CICS, IMS and batch run under the RACF user ID; pseudo-conversational flows should be refactored toward stateless calls. Arrows are labeled bearer token, mapped identity and authorized unit of work.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch08-mainframe-token-boundary</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>3</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/08-access-plane.md</fmw:used-in>

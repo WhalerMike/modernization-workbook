@@ -4,7 +4,8 @@
 <desc id="figure-desc">Five stacked panels joined by upward arrows labeled makes possible. From the bottom: ownership and accountability, red, labeled where many agencies are stuck; governed groups, which require someone to own them; a clean directory, which requires governed groups; cloud identity migration, which requires the directory to be clean or replaced; and Zero Trust at the top, which requires cloud identity to be authoritative. The stack rests on four pillars: people, process, governance and accountability.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch01-cascade</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>3</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/01-why-modernization-is-hard.md</fmw:used-in>

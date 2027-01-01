@@ -4,7 +4,8 @@
 <desc id="figure-desc">Four columns: just-in-time access with PIM for human administrators; a privileged access vault for accounts that cannot use PIM; two cloud-only emergency access accounts for tenant recovery; and service and workload identities, with managed identities first. All four lead to one policy and approval step, then to access that is time-bound, scoped, monitored and removed at expiration. Logs feed drift detection, which looks for unauthorized standing access and for vaulted accounts with no owner.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch08-privileged-access</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>3</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/08-access-plane.md</fmw:used-in>

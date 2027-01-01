@@ -4,7 +4,8 @@
 <desc id="figure-desc">Eight numbered steps from left to right: define the desired state, observe the actual state, compare and classify, propose a correction, an authorization gate, apply through the execution identity, verify the outcome and record evidence. At the gate, human approval is the default for every change; a pre-approved policy applies to listed low-risk kinds only. A red box, step 9, halts on a failed verification and returns to the proposal. A blue line returns from the evidence to the desired state.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch11-control-loop</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>3</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/11-analysis-plan-delivery.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">A band at the top, program governance as the conductor, covers strategy, shared dependencies, gates, evidence and outcomes. It sends guidance, priorities, sequence, decisions and evidence requirements to five columns of tools, the instruments: identity, policy, network services, compute and access. All five lead to shared services and integration and then to the program outcomes.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch09-instruments-and-orchestra</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>3</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/09-who-leads-the-transformation.md</fmw:used-in>

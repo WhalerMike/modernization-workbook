@@ -4,7 +4,8 @@
 <desc id="figure-desc">Nine steps from left to right under one rail for provenance and correlation: authoritative source fact, observation, finding, proposed plan, authorization, execution evidence, verification, closure evidence and continuous monitoring. Each step records its own identifier and links to the earlier ones. All of them feed an evidence repository, and new insights return to the first step.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch11-evidence-lifecycle</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>3</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/11-analysis-plan-delivery.md</fmw:used-in>
