@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="672" viewBox="0 0 1536 672" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Revoking takes time to be felt</title>
+<desc id="figure-desc">Until a relying party loads a newer CRL, a revoked certificate still works. Now: you revoke it on the CA. Then the CA publishes a new CRL at an address that works. Later each system loads it; Entra ID waits until its cached copy is due. At last it is refused everywhere. If you cannot wait, act on the account: disable it and revoke its sessions, and cloud sign-in stops right away.</desc>
+<metadata id="figure-record">
+  <fmw:id>b07-pki/ch08-revocation-delay</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b07-pki/08-lifecycle-monitoring-and-decommissioning.md</fmw:used-in>
+  <fmw:source>docs/books/b07-pki/08-lifecycle-monitoring-and-decommissioning.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="672" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Revoking Takes Time to Be Felt</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Until a relying party loads a newer CRL, the certificate still works.</text>
+</g>
+<g id="now" data-name="now">
+<rect x="35" y="136" width="332" height="353" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="330" height="351.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="330" height="350" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H356a10 10 0 0 1 10 10V200Z" fill="url(#hR)"/>
+<text x="201" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">Now</text>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(139.47 208.47) scale(2.56360)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="201" y="353.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="600" fill="#b01616" text-anchor="middle">You revoke it</text>
+<text x="201" y="391.58" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44" text-anchor="middle">On the CA</text>
+</g>
+<g id="then" data-name="then">
+<rect x="413" y="136" width="332" height="353" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="414" y="135.5" width="330" height="351.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="414" y="134" width="330" height="350" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M414 200V144a10 10 0 0 1 10-10H734a10 10 0 0 1 10 10V200Z" fill="url(#hO)"/>
+<text x="579" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">Then</text>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(527 218) scale(2.17)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#cf5200" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#cf5200" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#cf5200" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="579" y="353.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="600" fill="#a04a00" text-anchor="middle">The CA publishes</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" text-anchor="middle"><tspan x="579" y="391.58" font-weight="400" fill="#1f2a44">A new CRL, at an address</tspan><tspan x="579" y="423.54" font-weight="400" fill="#1f2a44">that works</tspan></text>
+</g>
+<g id="later" data-name="later">
+<rect x="791" y="136" width="332" height="353" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="792" y="135.5" width="330" height="351.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="792" y="134" width="330" height="350" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M792 200V144a10 10 0 0 1 10-10H1112a10 10 0 0 1 10 10V200Z" fill="url(#hO)"/>
+<text x="957" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">Later</text>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(895.47 208.47) scale(2.56360)" fill="url(#ci-orange)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="957" y="353.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="600" fill="#a04a00" text-anchor="middle">Each system loads it</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" text-anchor="middle"><tspan x="957" y="391.58" font-weight="400" fill="#1f2a44">Entra ID waits until its</tspan><tspan x="957" y="423.54" font-weight="400" fill="#1f2a44">cached copy is due</tspan></text>
+</g>
+<g id="at-last" data-name="at-last">
+<rect x="1169" y="136" width="332" height="353" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1170" y="135.5" width="330" height="351.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1170" y="134" width="330" height="350" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1170 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hG)"/>
+<text x="1335" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">At last</text>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(1283 218) scale(2.17)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-green)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1335" y="353.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="600" fill="#076540" text-anchor="middle">Refused everywhere</text>
+<text x="1335" y="391.58" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44" text-anchor="middle">Only now is it really over</text>
+</g>
+<g id="cannot-wait-act-on-the-account-36-516" data-name="cannot-wait-act-on-the-account-36-516">
+<rect x="35" y="518" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="517.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="516" width="1464" height="126" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-person-warning-48-filled-1" data-fmw-icon="fluent/person_warning_48_filled.svg" data-fmw-icon-sha256="98d7bb7b2d83c50b47ad0e3e7f9a38f0803c5549a46588569864cce9153b62c9" transform="translate(48.86 530.86) scale(1.92270)" fill="url(#ci-blue)"><path d="M24 4a10 10 0 1 0 0 20 10 10 0 0 0 0-20M12.25 28A4.25 4.25 0 0 0 8 32.25V33c0 3.76 1.94 6.57 4.92 8.38 2.47 1.5 5.64 2.33 9.1 2.56-.08-.8.06-1.66.46-2.46L29.22 28zm31.24 18h-17a2.5 2.5 0 0 1-2.23-3.62l8.5-17a2.5 2.5 0 0 1 4.47 0l8.5 17A2.5 2.5 0 0 1 43.49 46M36 31a1 1 0 1 0-2 0v6a1 1 0 1 0 2 0zm-1 11.25a1.25 1.25 0 1 0 0-2.5 1.25 1.25 0 0 0 0 2.5"/></g>
+<text x="152" y="586.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Cannot wait? Act on the account</text>
+<text x="152" y="623.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Disable it and revoke its sessions. Cloud sign-in stops right away.</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M370 309L391.8 309" stroke="#5b6f8c" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M389.0 295.0L410.0 309.0L389.0 323.0Z" fill="#5b6f8c"/>
+<path d="M748 309L769.8 309" stroke="#5b6f8c" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M767.0 295.0L788.0 309.0L767.0 323.0Z" fill="#5b6f8c"/>
+<path d="M1126 309L1147.8 309" stroke="#5b6f8c" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1145.0 295.0L1166.0 309.0L1145.0 323.0Z" fill="#5b6f8c"/>
+</g>
+</svg>

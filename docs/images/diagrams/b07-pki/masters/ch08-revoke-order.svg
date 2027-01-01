@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="666" viewBox="0 0 1536 666" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Revoke a Cloud PKI certificate in the right order</title>
+<desc id="figure-desc">A device that still has the profile simply asks for another certificate. Wrong order: you revoke while the profile is still assigned, the device checks in and sees it has no certificate, and it gets a new one. Right order: remove the assignment for that user or device, then revoke, so nothing asks again, and the certificate stays gone until you assign the profile again.</desc>
+<metadata id="figure-record">
+  <fmw:id>b07-pki/ch08-revoke-order</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b07-pki/08-lifecycle-monitoring-and-decommissioning.md</fmw:used-in>
+  <fmw:source>docs/books/b07-pki/08-lifecycle-monitoring-and-decommissioning.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="666" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Revoke a Cloud PKI Certificate in the Right Order</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">A device that still has the profile simply asks for another.</text>
+</g>
+<g id="wrong-order-30" data-name="wrong-order-30">
+<rect x="30" y="134" width="1476" height="236" rx="13" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="54" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Wrong order</text>
+</g>
+<g id="revoke-54-198" data-name="revoke-54-198">
+<rect x="53" y="200" width="446" height="149" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="199.5" width="444" height="147.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="198" width="444" height="146" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(66.86 212.86) scale(1.92270)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="170" y="268.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Revoke</text>
+<text x="170" y="303.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">The profile is still assigned</text>
+</g>
+<g id="the-device-checks-in-546-198" data-name="the-device-checks-in-546-198">
+<rect x="545" y="200" width="446" height="149" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="546" y="199.5" width="444" height="147.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="546" y="198" width="444" height="146" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(566 220) scale(1.62)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-red)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#b01616"/></g>
+<text x="662" y="268.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">The device checks in</text>
+<text x="662" y="303.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">It sees it has no certificate</text>
+</g>
+<g id="it-gets-a-new-one-1038-198" data-name="it-gets-a-new-one-1038-198">
+<rect x="1037" y="200" width="446" height="149" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1038" y="199.5" width="444" height="147.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1038" y="198" width="444" height="146" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-sync-24-filled-1" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(1050.86 212.86) scale(3.84540)" fill="url(#ci-red)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<text x="1154" y="268.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">It gets a new one</text>
+<text x="1154" y="303.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Back where you started</text>
+</g>
+<g id="right-order-30" data-name="right-order-30">
+<rect x="30" y="400" width="1476" height="236" rx="13" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="54" y="440" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Right order</text>
+</g>
+<g id="remove-the-assignment-54-464" data-name="remove-the-assignment-54-464">
+<rect x="53" y="466" width="446" height="149" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="465.5" width="444" height="147.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="464" width="444" height="146" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(74 486) scale(1.62)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-green)" fill-rule="evenodd"/></g>
+<text x="170" y="534.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Remove the assignment</text>
+<text x="170" y="569.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">For that user or device</text>
+</g>
+<g id="revoke-546-464" data-name="revoke-546-464">
+<rect x="545" y="466" width="446" height="149" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="546" y="465.5" width="444" height="147.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="546" y="464" width="444" height="146" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-2" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(558.86 478.86) scale(1.92270)" fill="url(#ci-green)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="662" y="534.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Revoke</text>
+<text x="662" y="569.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Now nothing asks again</text>
+</g>
+<g id="it-stays-gone-1038-464" data-name="it-stays-gone-1038-464">
+<rect x="1037" y="466" width="446" height="149" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1038" y="465.5" width="444" height="147.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1038" y="464" width="444" height="146" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(1050.86 478.86) scale(1.92270)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="1154" y="534.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">It stays gone</text>
+<text x="1154" y="569.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Until you assign it again</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M502 271L525.1 271" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M522.5 258L542 271L522.5 284Z" fill="#c81e1e"/>
+<path d="M994 271L1017.1 271" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1014.5 258L1034 271L1014.5 284Z" fill="#c81e1e"/>
+<path d="M502 537L525.1 537" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M522.5 524L542 537L522.5 550Z" fill="#0a7a4b"/>
+<path d="M994 537L1017.1 537" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1014.5 524L1034 537L1014.5 550Z" fill="#0a7a4b"/>
+</g>
+</svg>

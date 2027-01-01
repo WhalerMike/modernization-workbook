@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="986" viewBox="0 0 1536 986" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Everything that leans on AD CS</title>
+<desc id="figure-desc">AD CS, the internal PKI today, with an offline root, enterprise issuing CAs, CRL and AIA publication and autoenrollment, feeds three groups of consumers. Directory trust stays while AD stays: KDC certificates on domain controllers, LDAPS on ports 636 and 3269, and NTAuth trust for smart card logon. Device and network access moves with the devices: 802.1X client certificates, VPN client certificates, and NPS and RADIUS server certificates. Servers, code and data need their own issuer: TLS on web, API and SQL Server listeners, code signing keys, and S/MIME and EFS decryption keys. Each one fails when its certificate expires, not when the directory is cut over.</desc>
+<metadata id="figure-record">
+  <fmw:id>b07-pki/ch01-certificate-consumers</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b07-pki/01-why-certificates-outlive-every-migration.md</fmw:used-in>
+  <fmw:source>docs/books/b07-pki/01-why-certificates-outlive-every-migration.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b07-pki/svg/ch01-certificate-consumers.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="986" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Everything That Leans on AD CS</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Three groups of consumers, and each leaves on its own schedule.</text>
+</g>
+<g id="internal-pki-today-336-134" data-name="internal-pki-today-336-134">
+<rect x="335" y="136" width="866" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="336" y="135.5" width="864" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="336" y="134" width="864" height="150" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-ribbon-1" data-fmw-original="fmw:color:ribbon" transform="translate(356 156) scale(1.92)"><path d="M14 25L9 45L17.5 41L24 46L30.5 41L39 45L34 25Z" fill="#33486e"/><circle cx="24" cy="17.5" r="15" fill="url(#ci-slate)"/><path d="M24 8.5L26.8 14.2L33 15.1L28.5 19.5L29.6 25.7L24 22.8L18.4 25.7L19.5 19.5L15 15.1L21.2 14.2Z" fill="#fff"/></g>
+<text x="466" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">AD CS hierarchy</text>
+<text x="466" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#33475f">Internal PKI today</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="466" y="233.5" font-weight="400" fill="#1f2a44">Offline root, enterprise issuing CAs, CRL and AIA publication,</tspan><tspan x="466" y="262.75" font-weight="400" fill="#1f2a44">autoenrollment</tspan></text>
+</g>
+<g id="bus" data-name="bus">
+<path d="M768 288V324M270 324H1266" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M270 324V352" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M259 349.5L270 366L281 349.5Z" fill="#5b6f8c"/>
+<path d="M768 324V352" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M757 349.5L768 366L779 349.5Z" fill="#5b6f8c"/>
+<path d="M1266 324V352" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1255 349.5L1266 366L1277 349.5Z" fill="#5b6f8c"/>
+</g>
+<g id="directory-trust" data-name="directory-trust">
+<rect x="35" y="372" width="450" height="433" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="371.5" width="448" height="431.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="370" width="448" height="430" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M36 436V380a10 10 0 0 1 10-10H474a10 10 0 0 1 10 10V436Z" fill="url(#hSl)"/>
+<text x="260" y="412.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">Directory trust</text>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="247.15" cy="557.92" rx="40.66" ry="3.14" fill="#0b1a33" opacity=".16"/>
+<path d="M209.4 458.62L242.8 451.33V559.6L209.4 551.18Z" fill="url(#tw-side)"/><path d="M209.4 458.62L241.34 447.4L282 451.33V453.29H242.8Z" fill="#5a667a"/>
+<path d="M242.8 451.33H282V556.23L242.8 559.6Z" fill="url(#tw-front)"/><path d="M242.8 451.33V559.6" stroke="#7b889d" stroke-width="0.87"/>
+<rect x="246.72" y="458.62" width="31.36" height="7.63" rx="0.58" fill="#0a0e15" stroke="#3d4859" stroke-width="0.36"/>
+<rect x="247.97" y="464.23" width="28.85" height="1.23" rx="0.45" fill="url(#tw-led)"/>
+<rect x="246.72" y="467.82" width="31.36" height="7.63" rx="0.58" fill="#0a0e15" stroke="#3d4859" stroke-width="0.36"/>
+<rect x="247.97" y="473.43" width="28.85" height="1.23" rx="0.45" fill="url(#tw-led)"/>
+<rect x="246.72" y="477.02" width="31.36" height="7.63" rx="0.58" fill="#0a0e15" stroke="#3d4859" stroke-width="0.36"/>
+<rect x="247.97" y="482.63" width="28.85" height="1.23" rx="0.45" fill="url(#tw-led)"/>
+<rect x="246.72" y="486.22" width="31.36" height="7.63" rx="0.58" fill="#0a0e15" stroke="#3d4859" stroke-width="0.36"/>
+<rect x="247.97" y="491.83" width="28.85" height="1.23" rx="0.45" fill="url(#tw-led)"/>
+<rect x="246.72" y="495.42" width="31.36" height="7.63" rx="0.58" fill="#0a0e15" stroke="#3d4859" stroke-width="0.36"/>
+<rect x="247.97" y="501.03" width="28.85" height="1.23" rx="0.45" fill="url(#tw-led)"/>
+<rect x="246.72" y="506.87" width="31.36" height="37.03" rx="0.58" fill="#0a0e15" stroke="#323c4b" stroke-width="0.36"/>
+<rect x="248.28" y="508.89" width="28.23" height="1.01" rx="0.22" fill="#2b3442"/>
+<rect x="248.28" y="511.97" width="28.23" height="1.01" rx="0.22" fill="#2b3442"/>
+<rect x="248.28" y="515.06" width="28.23" height="1.01" rx="0.22" fill="#2b3442"/>
+<rect x="248.28" y="518.14" width="28.23" height="1.01" rx="0.22" fill="#2b3442"/>
+<rect x="248.28" y="521.23" width="28.23" height="1.01" rx="0.22" fill="#2b3442"/>
+<rect x="248.28" y="524.31" width="28.23" height="1.01" rx="0.22" fill="#2b3442"/>
+<rect x="248.28" y="527.4" width="28.23" height="1.01" rx="0.22" fill="#2b3442"/>
+<rect x="248.28" y="530.48" width="28.23" height="1.01" rx="0.22" fill="#2b3442"/>
+<rect x="248.28" y="533.57" width="28.23" height="1.01" rx="0.22" fill="#2b3442"/>
+<rect x="248.28" y="536.66" width="28.23" height="1.01" rx="0.22" fill="#2b3442"/>
+<rect x="248.28" y="539.74" width="28.23" height="1.01" rx="0.22" fill="#2b3442"/>
+<circle cx="262.4" cy="550.62" r="1.89" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.8"/></g>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(242.4 491.4) scale(1.65)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="260" y="594" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#33475f" text-anchor="middle">Stays while AD stays</text>
+<circle cx="63.5" cy="623.9" r="3.74" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="78.9" y="631.16" font-weight="400" fill="#1f2a44">KDC certificates on domain</tspan><tspan x="78.9" y="659.76" font-weight="400" fill="#1f2a44">controllers</tspan></text>
+<circle cx="63.5" cy="691.22" r="3.74" fill="#5b6f8c"/>
+<text x="78.9" y="698.48" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">LDAPS on ports 636 and 3269</text>
+<circle cx="63.5" cy="729.94" r="3.74" fill="#5b6f8c"/>
+<text x="78.9" y="737.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">NTAuth trust for smart card logon</text>
+</g>
+<g id="device-and-network-access" data-name="device-and-network-access">
+<rect x="543" y="372" width="450" height="433" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="544" y="371.5" width="448" height="431.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="544" y="370" width="448" height="430" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M544 436V380a10 10 0 0 1 10-10H982a10 10 0 0 1 10 10V436Z" fill="url(#hB)"/>
+<text x="768" y="412.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">Device and network access</text>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(713 454) scale(2.29)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-blue)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#0d55d8"/></g>
+<text x="768" y="594" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#0b3fb8" text-anchor="middle">Moves with the devices</text>
+<circle cx="571.5" cy="623.9" r="3.74" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="586.9" y="631.16" font-weight="400" fill="#1f2a44">802.1X client certificates, Wi-Fi and</tspan><tspan x="586.9" y="659.76" font-weight="400" fill="#1f2a44">wired</tspan></text>
+<circle cx="571.5" cy="691.22" r="3.74" fill="#1158dc"/>
+<text x="586.9" y="698.48" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">VPN client certificates</text>
+<circle cx="571.5" cy="729.94" r="3.74" fill="#1158dc"/>
+<text x="586.9" y="737.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">NPS and RADIUS server certificates</text>
+</g>
+<g id="servers-code-and-data" data-name="servers-code-and-data">
+<rect x="1051" y="372" width="450" height="433" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1052" y="371.5" width="448" height="431.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1052" y="370" width="448" height="430" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M1052 436V380a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V436Z" fill="url(#hO)"/>
+<text x="1276" y="412.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">Servers, code and data</text>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(1210.92 443.92) scale(5.42300)" fill="url(#ci-orange)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="1276" y="594" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#a04a00" text-anchor="middle">Needs its own issuer</text>
+<circle cx="1079.5" cy="623.9" r="3.74" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="1094.9" y="631.16" font-weight="400" fill="#1f2a44">TLS on web, API and SQL Server</tspan><tspan x="1094.9" y="659.76" font-weight="400" fill="#1f2a44">listeners</tspan></text>
+<circle cx="1079.5" cy="691.22" r="3.74" fill="#d96a10"/>
+<text x="1094.9" y="698.48" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Code signing keys</text>
+<circle cx="1079.5" cy="729.94" r="3.74" fill="#d96a10"/>
+<text x="1094.9" y="737.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">S/MIME and EFS decryption keys</text>
+</g>
+<g id="each-one-fails-when-its-certificate-expires-36-830" data-name="each-one-fails-when-its-certificate-expires-36-830">
+<rect x="35" y="832" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="831.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="830" width="1464" height="126" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(48.86 844.86) scale(1.92270)" fill="url(#ci-red)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="152" y="900.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Each one fails when its certificate expires</text>
+<text x="152" y="937.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Not when the directory is cut over</text>
+</g>
+</svg>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="698" viewBox="0 0 1536 698" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">How another agency&#x27;s people sign in</title>
+<desc id="figure-desc">Recommended: federate. The guest uses their own PIV card, their agency&#x27;s Entra ID checks the card at home, our Entra ID trusts the MFA claim if we turn that on, and our application gives access by our policy. Not recommended: adding their CA to our trust store, which means one more way in to our tenant, one more CRL to depend on, and keeping up with their card changes.</desc>
+<metadata id="figure-record">
+  <fmw:id>b07-pki/ch09-other-agencies</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b07-pki/09-federal-workforce-credentials.md</fmw:used-in>
+  <fmw:source>docs/books/b07-pki/09-federal-workforce-credentials.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="cl-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fae78"/><stop offset="1" stop-color="#15945c"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="698" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">How Another Agency&#x27;s People Sign In</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Trust their sign-in, not their certificate authority.</text>
+</g>
+<g id="recommended-federate-30" data-name="recommended-federate-30">
+<rect x="30" y="134" width="1476" height="290" rx="13" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="54" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Recommended: federate</text>
+</g>
+<g id="guest-54-196" data-name="guest-54-196">
+<rect x="53" y="198" width="326" height="207" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="197.5" width="324" height="205.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="196" width="324" height="204" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-card-1" data-fmw-original="fmw:color:card" transform="translate(74 218) scale(1.62)"><rect x="2" y="8" width="44" height="32" rx="4.5" fill="url(#ci-green)"/><rect x="7" y="15" width="11" height="9" rx="1.8" fill="#ffd35c"/><path d="M7 19.5H18M12.5 15V24" fill="none" stroke="#b98a12" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><rect x="7" y="30" width="18" height="3" rx="1.5" fill="#fff"/><circle cx="36" cy="18" r="4.4" fill="#fff"/><path d="M28.5 31.5C28.5 26.5 31.5 24.6 36 24.6S43.5 26.5 43.5 31.5Z" fill="#fff"/></g>
+<text x="170" y="266" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#076540">Guest</text>
+<text x="76" y="326" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">With their own PIV card</text>
+</g>
+<g id="their-agencys-entra-id-417-196" data-name="their-agencys-entra-id-417-196">
+<rect x="416" y="198" width="326" height="207" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="417" y="197.5" width="324" height="205.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="417" y="196" width="324" height="204" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-entra-id-1" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(437 218) scale(4.33333)">
+<path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
+  <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
+  <polygon points="4.636 10.199 4.688 10.231 9 12.927 9.001 12.927 9.001 12.927 9.001 5.276 9 5.275 4.636 10.199" fill="#cbf8ff"/>
+  <path d="m17.324,12.078c.751-.469.902-1.457.323-2.111l-4.921-5.551c-.397-.185-.842-.291-1.313-.291-.925,0-1.752.399-2.302,1.026l-.109.123h0s4.364,4.924,4.364,4.924h0s0,0,0,0l-4.365,2.728v4.073c.287,0,.573-.078.823-.234l7.5-4.688Z" fill="#074793"/>
+  <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
+  <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
+</g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="533" y="251.25" font-weight="700" fill="#076540">Their agency&#x27;s</tspan><tspan x="533" y="280.75" font-weight="700" fill="#076540">Entra ID</tspan></text>
+<text x="439" y="326" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Checks the card at home</text>
+</g>
+<g id="our-entra-id-780-196" data-name="our-entra-id-780-196">
+<rect x="779" y="198" width="326" height="207" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="197.5" width="324" height="205.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="196" width="324" height="204" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(800 218) scale(1.62)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-green)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="896" y="266" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#076540">Our Entra ID</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="802" y="326" font-weight="400" fill="#1f2a44">Trusts the MFA claim, if we</tspan><tspan x="802" y="354.6" font-weight="400" fill="#1f2a44">turn it on</tspan></text>
+</g>
+<g id="our-application-1143-196" data-name="our-application-1143-196">
+<rect x="1142" y="198" width="326" height="207" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1143" y="197.5" width="324" height="205.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1143" y="196" width="324" height="204" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-apps-1" data-fmw-original="fmw:color:apps" transform="translate(1163 218) scale(1.62)"><rect x="4" y="4" width="18.5" height="18.5" rx="3" fill="url(#ci-green)"/><rect x="25.5" y="4" width="18.5" height="18.5" rx="3" fill="url(#cl-green)"/><rect x="4" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#cl-green)"/><rect x="25.5" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#ci-green)"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="1259" y="251.25" font-weight="700" fill="#076540">Our</tspan><tspan x="1259" y="280.75" font-weight="700" fill="#076540">application</tspan></text>
+<text x="1165" y="326" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Access by our policy</text>
+</g>
+<g id="not-this-add-their-ca-to-our-trust-store-30" data-name="not-this-add-their-ca-to-our-trust-store-30">
+<rect x="30" y="454" width="1476" height="214" rx="13" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="54" y="494" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Not this: add their CA to our trust store</text>
+</g>
+<g id="one-more-way-in-to-our-tenant-54-516" data-name="one-more-way-in-to-our-tenant-54-516">
+<rect x="53" y="518" width="462" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="517.5" width="460" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="516" width="460" height="126" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-lock-open-48-filled-1" data-fmw-icon="fluent/lock_open_48_filled.svg" data-fmw-icon-sha256="b95bb54234c7f7a49e1a06ee425e46ab01a011fa8980471c2fedcb6169fbbddb" transform="translate(67.59 531.59) scale(1.72550)" fill="url(#ci-red)"><path d="M37 4a9 9 0 0 1 9 9v1.75a1.25 1.25 0 1 1-2.5 0V13a6.5 6.5 0 1 0-13 0v5h2.25C36.2 18 39 20.8 39 24.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5C9 20.8 11.8 18 15.25 18H28v-5a9 9 0 0 1 9-9M24 28.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="162" y="567.25" font-weight="700" fill="#b01616">One more way in to our</tspan><tspan x="162" y="596.75" font-weight="700" fill="#b01616">tenant</tspan></text>
+</g>
+<g id="one-more-crl-to-depend-on-538-516" data-name="one-more-crl-to-depend-on-538-516">
+<rect x="537" y="518" width="462" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="538" y="517.5" width="460" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="538" y="516" width="460" height="126" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(558 538) scale(1.46)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#b01616" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#b01616" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#b01616" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="646" y="567.25" font-weight="700" fill="#b01616">One more CRL to depend</tspan><tspan x="646" y="596.75" font-weight="700" fill="#b01616">on</tspan></text>
+</g>
+<g id="their-card-changes-our-problem-1022-516" data-name="their-card-changes-our-problem-1022-516">
+<rect x="1021" y="518" width="462" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1022" y="517.5" width="460" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1022" y="516" width="460" height="126" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-sync-24-filled-1" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(1035.59 531.59) scale(3.45100)" fill="url(#ci-red)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="1130" y="567.25" font-weight="700" fill="#b01616">Their card changes, our</tspan><tspan x="1130" y="596.75" font-weight="700" fill="#b01616">problem</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M380 298L398.4 298" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M396.0 286L414 298L396.0 310Z" fill="#0a7a4b"/>
+<path d="M743 298L761.4 298" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M759.0 286L777 298L759.0 310Z" fill="#0a7a4b"/>
+<path d="M1106 298L1124.4 298" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1122.0 286L1140 298L1122.0 310Z" fill="#0a7a4b"/>
+</g>
+</svg>

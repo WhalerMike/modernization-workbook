@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="976" viewBox="0 0 1536 976" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Four places to check, eight known weaknesses</title>
+<desc id="figure-desc">The eight ESC weakness classes sit in four control points. Templates in Active Directory hold ESC1, requester names the subject; ESC2, any purpose or none; ESC3, enrollment agents; and ESC4, template permissions. PKI objects in the configuration partition hold ESC5, object permissions, including NTAuthCertificates and Enrollment Services. CA settings on the CA server hold ESC6, the subject name flag, and ESC7, CA permissions. Web enrollment endpoints in IIS hold ESC8, no HTTPS or no Extended Protection. ESC1 to ESC4 are found by Defender for Identity template assessments; ESC5 by manual review and event 5136, because no assessment covers it; ESC6 to ESC8 by CA assessments, which need a sensor on the CA, and by events 4882, 4890 and 4892. Fix Critical and High findings first: no workload migrates until they are fixed and verified.</desc>
+<metadata id="figure-record">
+  <fmw:id>b07-pki/ch03-esc-control-points</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b07-pki/03-hardening-what-stays.md</fmw:used-in>
+  <fmw:source>docs/books/b07-pki/03-hardening-what-stays.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b07-pki/svg/ch03-esc-control-points.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="cl-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#647ba2"/><stop offset="1" stop-color="#4c648c"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="976" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Four Places to Check, Eight Known Weaknesses</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Each ESC class lives in one of four control points.</text>
+</g>
+<g id="templates" data-name="templates">
+<rect x="35" y="136" width="350" height="433" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="348" height="431.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="348" height="430" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H374a10 10 0 0 1 10 10V200Z" fill="url(#hSl)"/>
+<text x="210" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">Templates</text>
+<g id="icon-doc-1" data-fmw-original="fmw:color:doc" transform="translate(162 218) scale(2)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-slate)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-slate)"/><path d="M15.5 21H32.5M15.5 28.5H32.5M15.5 36H26" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="210" y="344" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#33475f" text-anchor="middle">In Active Directory</text>
+<circle cx="63.5" cy="373.9" r="3.74" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="78.9" y="381.16" font-weight="400" fill="#1f2a44">ESC1 requester names the</tspan><tspan x="78.9" y="409.76" font-weight="400" fill="#1f2a44">subject</tspan></text>
+<circle cx="63.5" cy="441.22" r="3.74" fill="#5b6f8c"/>
+<text x="78.9" y="448.48" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">ESC2 any purpose, or none</text>
+<circle cx="63.5" cy="479.94" r="3.74" fill="#5b6f8c"/>
+<text x="78.9" y="487.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">ESC3 enrollment agents</text>
+<circle cx="63.5" cy="518.66" r="3.74" fill="#5b6f8c"/>
+<text x="78.9" y="525.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">ESC4 template permissions</text>
+</g>
+<g id="pki-objects" data-name="pki-objects">
+<rect x="407" y="136" width="350" height="433" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="408" y="135.5" width="348" height="431.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="408" y="134" width="348" height="430" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M408 200V144a10 10 0 0 1 10-10H746a10 10 0 0 1 10 10V200Z" fill="url(#hSl)"/>
+<text x="582" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">PKI objects</text>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(534 218) scale(2)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="582" y="344" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#33475f" text-anchor="middle">Configuration partition</text>
+<circle cx="435.5" cy="373.9" r="3.74" fill="#5b6f8c"/>
+<text x="450.9" y="381.16" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">ESC5 object permissions</text>
+<circle cx="435.5" cy="412.62" r="3.74" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="450.9" y="419.88" font-weight="400" fill="#1f2a44">Includes NTAuthCertificates</tspan><tspan x="450.9" y="448.48" font-weight="400" fill="#1f2a44">and Enrollment Services</tspan></text>
+</g>
+<g id="ca-settings" data-name="ca-settings">
+<rect x="779" y="136" width="350" height="433" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="135.5" width="348" height="431.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="134" width="348" height="430" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M780 200V144a10 10 0 0 1 10-10H1118a10 10 0 0 1 10 10V200Z" fill="url(#hSl)"/>
+<text x="954" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">CA settings</text>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(897.21 209.21) scale(4.73280)" fill="url(#ci-slate)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="954" y="344" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#33475f" text-anchor="middle">On the CA server</text>
+<circle cx="807.5" cy="373.9" r="3.74" fill="#5b6f8c"/>
+<text x="822.9" y="381.16" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">ESC6 subject name flag</text>
+<circle cx="807.5" cy="412.62" r="3.74" fill="#5b6f8c"/>
+<text x="822.9" y="419.88" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">ESC7 CA permissions</text>
+</g>
+<g id="web-enrollment" data-name="web-enrollment">
+<rect x="1151" y="136" width="350" height="433" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1152" y="135.5" width="348" height="431.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1152" y="134" width="348" height="430" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M1152 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hSl)"/>
+<text x="1326" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">Web enrollment</text>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(1278 218) scale(2)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#33486e" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#33486e" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#33486e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1326" y="344" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#33475f" text-anchor="middle">HTTP endpoints in IIS</text>
+<circle cx="1179.5" cy="373.9" r="3.74" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="1194.9" y="381.16" font-weight="400" fill="#1f2a44">ESC8 no HTTPS, or no</tspan><tspan x="1194.9" y="409.76" font-weight="400" fill="#1f2a44">Extended Protection</tspan></text>
+</g>
+<g id="template-assessments-36-624" data-name="template-assessments-36-624">
+<rect x="35" y="626" width="350" height="169" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="625.5" width="348" height="167.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="624" width="348" height="166" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-radar-20-filled-1" data-fmw-icon="fluent/radar_20_filled.svg" data-fmw-icon-sha256="d4e02bf5a2057e74bacaa2faafafad8e7d4d7ffe6e5ca38add8e88f6e50d34a9" transform="translate(50.32 640.32) scale(3.66792)" fill="url(#ci-purple)"><path d="m14.28 3.24-1.09 1.1a6.5 6.5 0 1 0 1.4 10.26.75.75 0 0 1 1.07 1.06 8 8 0 1 1-1.38-12.42m-3.3 3.3 1.17-1.17a5.1 5.1 0 1 0 1.46 8.24.75.75 0 1 0-1.06-1.06 3.6 3.6 0 1 1-1.56-6.01m4.8-2.32c.3.3.3.77 0 1.06l-4.33 4.33a1.5 1.5 0 1 1-1.06-1.06l4.33-4.33c.3-.3.77-.3 1.06 0m1.47 9.03a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0M16.5 7.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5m1.5 3.75a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0m-.75-1.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5M15 11.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0m-.75-1.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5"/></g>
+<text x="136" y="658" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Found by</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2"><tspan x="136" y="688" font-weight="700" fill="#5a1fcf">Template</tspan><tspan x="136" y="716.32" font-weight="700" fill="#5a1fcf">assessments</tspan></text>
+<text x="58" y="750.32" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Defender for Identity</text>
+</g>
+<g id="event-5136-408-624" data-name="event-5136-408-624">
+<rect x="407" y="626" width="350" height="169" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="408" y="625.5" width="348" height="167.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="408" y="624" width="348" height="166" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-radar-20-filled-2" data-fmw-icon="fluent/radar_20_filled.svg" data-fmw-icon-sha256="d4e02bf5a2057e74bacaa2faafafad8e7d4d7ffe6e5ca38add8e88f6e50d34a9" transform="translate(422.32 640.32) scale(3.66792)" fill="url(#ci-purple)"><path d="m14.28 3.24-1.09 1.1a6.5 6.5 0 1 0 1.4 10.26.75.75 0 0 1 1.07 1.06 8 8 0 1 1-1.38-12.42m-3.3 3.3 1.17-1.17a5.1 5.1 0 1 0 1.46 8.24.75.75 0 1 0-1.06-1.06 3.6 3.6 0 1 1-1.56-6.01m4.8-2.32c.3.3.3.77 0 1.06l-4.33 4.33a1.5 1.5 0 1 1-1.06-1.06l4.33-4.33c.3-.3.77-.3 1.06 0m1.47 9.03a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0M16.5 7.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5m1.5 3.75a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0m-.75-1.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5M15 11.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0m-.75-1.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5"/></g>
+<text x="508" y="658" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Found by</text>
+<text x="508" y="688" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#5a1fcf">Event 5136</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="430" y="737" font-weight="400" fill="#1f2a44">Manual review: no assessment</tspan><tspan x="430" y="764.3" font-weight="400" fill="#1f2a44">covers ESC5</tspan></text>
+</g>
+<g id="ca-assessments-and-audit-events-780-624" data-name="ca-assessments-and-audit-events-780-624">
+<rect x="779" y="626" width="722" height="169" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="625.5" width="720" height="167.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="624" width="720" height="166" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-radar-20-filled-3" data-fmw-icon="fluent/radar_20_filled.svg" data-fmw-icon-sha256="d4e02bf5a2057e74bacaa2faafafad8e7d4d7ffe6e5ca38add8e88f6e50d34a9" transform="translate(794.32 640.32) scale(3.66792)" fill="url(#ci-purple)"><path d="m14.28 3.24-1.09 1.1a6.5 6.5 0 1 0 1.4 10.26.75.75 0 0 1 1.07 1.06 8 8 0 1 1-1.38-12.42m-3.3 3.3 1.17-1.17a5.1 5.1 0 1 0 1.46 8.24.75.75 0 1 0-1.06-1.06 3.6 3.6 0 1 1-1.56-6.01m4.8-2.32c.3.3.3.77 0 1.06l-4.33 4.33a1.5 1.5 0 1 1-1.06-1.06l4.33-4.33c.3-.3.77-.3 1.06 0m1.47 9.03a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0M16.5 7.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5m1.5 3.75a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0m-.75-1.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5M15 11.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0m-.75-1.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5"/></g>
+<text x="880" y="658" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Found by</text>
+<text x="880" y="688" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">CA assessments and audit events</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="880" y="722" font-weight="400" fill="#1f2a44">Defender for Identity needs a sensor on the CA. Events 4882,</tspan><tspan x="880" y="749.3" font-weight="400" fill="#1f2a44">4890 and 4892.</tspan></text>
+</g>
+<g id="fix-critical-and-high-findings-first-36-820" data-name="fix-critical-and-high-findings-first-36-820">
+<rect x="35" y="822" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="821.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="820" width="1464" height="126" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(56 842) scale(1.62)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-green)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="890.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">Fix Critical and High findings first</text>
+<text x="152" y="927.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">No workload migrates until they are fixed and verified</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M210 568L210 603.1" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M197 600.5L210 620L223 600.5Z" fill="#6a35e0"/>
+<path d="M582 568L582 603.1" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M569 600.5L582 620L595 600.5Z" fill="#6a35e0"/>
+<path d="M954 568L954 603.1" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M941 600.5L954 620L967 600.5Z" fill="#6a35e0"/>
+<path d="M1326 568L1326 603.1" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1313 600.5L1326 620L1339 600.5Z" fill="#6a35e0"/>
+</g>
+</svg>

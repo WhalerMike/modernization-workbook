@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="960" viewBox="0 0 1536 960" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Two ways to anchor Cloud PKI</title>
+<desc id="figure-desc">Two ways to anchor Cloud PKI. With a Cloud PKI root CA, the cloud root has its key in Azure Managed HSM and is valid 5 to 25 years, and signs a cloud issuing CA valid 2 to 10 years that serves Intune devices through SCEP; the cost is that RADIUS, VPN gateways, web servers and every other relying party need the new root. With bring your own CA, recommended here, your offline AD CS root keeps its key on premises and signs both the AD CS issuing CA, for domain controllers and servers, and a cloud issuing CA whose validity your root sets; the gain is that everyone already trusts the root, though you still deploy the new issuing CA certificate. With BYOCA the root CRL becomes a production dependency and must stay reachable over HTTP, including from Entra ID.</desc>
+<metadata id="figure-record">
+  <fmw:id>b07-pki/ch04-cloud-root-vs-byoca</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b07-pki/04-the-target-pki.md</fmw:used-in>
+  <fmw:source>docs/books/b07-pki/04-the-target-pki.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b07-pki/svg/ch04-cloud-root-vs-byoca.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="960" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Two Ways to Anchor Cloud PKI</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Start a new root in the cloud, or bring the one you have.</text>
+</g>
+<g id="cloud-pki-root-ca-30" data-name="cloud-pki-root-ca-30">
+<rect x="30" y="134" width="716" height="640" rx="13" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="54" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">Cloud PKI root CA</text>
+</g>
+<g id="bring-your-own-ca-byoca-recommended-here-790" data-name="bring-your-own-ca-byoca-recommended-here-790">
+<rect x="790" y="134" width="716" height="640" rx="13" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="814" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Bring your own CA (BYOCA), recommended here</text>
+</g>
+<g id="cloud-root-54-196" data-name="cloud-root-54-196">
+<rect x="53" y="198" width="670" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="197.5" width="668" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="196" width="668" height="130" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(74 218) scale(1.62)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-blue)"/></g>
+<text x="170" y="266.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Cloud root</text>
+<text x="170" y="301.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Key in Azure Managed HSM. Valid 5 to 25 years.</text>
+</g>
+<g id="cloud-issuing-ca-54-386" data-name="cloud-issuing-ca-54-386">
+<rect x="53" y="388" width="670" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="387.5" width="668" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="386" width="668" height="130" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-ribbon-1" data-fmw-original="fmw:color:ribbon" transform="translate(74 408) scale(1.62)"><path d="M14 25L9 45L17.5 41L24 46L30.5 41L39 45L34 25Z" fill="#0d55d8"/><circle cx="24" cy="17.5" r="15" fill="url(#ci-blue)"/><path d="M24 8.5L26.8 14.2L33 15.1L28.5 19.5L29.6 25.7L24 22.8L18.4 25.7L19.5 19.5L15 15.1L21.2 14.2Z" fill="#fff"/></g>
+<text x="170" y="456.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Cloud issuing CA</text>
+<text x="170" y="491.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Valid 2 to 10 years. SCEP to Intune devices.</text>
+</g>
+<g id="everyone-needs-the-new-root-54-580" data-name="everyone-needs-the-new-root-54-580">
+<rect x="53" y="582" width="670" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="581.5" width="668" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="580" width="668" height="170" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(66.49 594.49) scale(2.02130)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="174" y="614" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">The cost</text>
+<text x="174" y="644" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Everyone needs the new root</text>
+<text x="174" y="679.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">RADIUS, VPN gateways and web servers</text>
+</g>
+<g id="your-offline-ad-cs-root-814-196" data-name="your-offline-ad-cs-root-814-196">
+<rect x="813" y="198" width="670" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="814" y="197.5" width="668" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="814" y="196" width="668" height="130" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-lock-closed-48-filled-1" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(826.86 210.86) scale(1.92270)" fill="url(#ci-slate)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text x="930" y="266.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Your offline AD CS root</text>
+<text x="930" y="301.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">The key stays on premises</text>
+</g>
+<g id="ad-cs-issuing-ca-814-386" data-name="ad-cs-issuing-ca-814-386">
+<rect x="813" y="388" width="324" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="814" y="387.5" width="322" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="814" y="386" width="322" height="160" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(828.50 402.50) scale(2.95800)" fill="url(#ci-slate)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="912" y="446.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#33475f">AD CS issuing CA</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53"><tspan x="836" y="496.5" font-weight="400" fill="#1f2a44">Domain controllers and</tspan><tspan x="836" y="523.15" font-weight="400" fill="#1f2a44">servers</tspan></text>
+</g>
+<g id="cloud-issuing-ca-1160-386" data-name="cloud-issuing-ca-1160-386">
+<rect x="1159" y="388" width="324" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1160" y="387.5" width="322" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1160" y="386" width="322" height="160" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-cloud-2" data-fmw-original="fmw:color:cloud" transform="translate(1180 408) scale(1.25)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-blue)"/></g>
+<text x="1258" y="446.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#0b3fb8">Cloud issuing CA</text>
+<text x="1182" y="496.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">Your root sets its validity</text>
+</g>
+<g id="everyone-already-trusts-the-root-814-580" data-name="everyone-already-trusts-the-root-814-580">
+<rect x="813" y="582" width="670" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="814" y="581.5" width="668" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="814" y="580" width="668" height="170" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(834 602) scale(1.71)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-green)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="934" y="614" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">The gain</text>
+<text x="934" y="644" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">Everyone already trusts the root</text>
+<text x="934" y="679.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Still deploy the new issuing CA certificate</text>
+</g>
+<g id="with-byoca-the-root-crl-becomes-a-production-dependency-36-804" data-name="with-byoca-the-root-crl-becomes-a-production-dependency-36-804">
+<rect x="35" y="806" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="805.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="804" width="1464" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(48.86 818.86) scale(1.92270)" fill="url(#ci-orange)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="152" y="874.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">With BYOCA, the root CRL becomes a production dependency</text>
+<text x="152" y="911.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">It must stay reachable over HTTP, including from Entra ID</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M388 330L388 365.1" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M375 362.5L388 382L401 362.5Z" fill="#1158dc"/>
+<path d="M975 330L975 365.1" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M962 362.5L975 382L988 362.5Z" fill="#5b6f8c"/>
+<path d="M1321 330L1321 365.1" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1308 362.5L1321 382L1334 362.5Z" fill="#5b6f8c"/>
+</g>
+</svg>

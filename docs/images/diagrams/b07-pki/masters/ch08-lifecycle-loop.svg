@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="870" viewBox="0 0 1536 870" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">The life of a certificate</title>
+<desc id="figure-desc">The five stages of a certificate&#x27;s life. Discover it through scans, Intune reports and CA records. Own it, with a class, an issuer and one renewal owner. Issue it by policy, through Intune, autoenrollment or the lifecycle platform. Renew it before expiry, with a new key pair, which loops back to issue. End it: let it expire, or revoke it if compromised. All the time, watch CA audit events, CRL health, certificate sign-in failures, Defender for Identity findings and drift, and send findings back to the inventory and its owner.</desc>
+<metadata id="figure-record">
+  <fmw:id>b07-pki/ch08-lifecycle-loop</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b07-pki/08-lifecycle-monitoring-and-decommissioning.md</fmw:used-in>
+  <fmw:source>docs/books/b07-pki/08-lifecycle-monitoring-and-decommissioning.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b07-pki/svg/ch08-lifecycle-loop.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="870" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">The Life of a Certificate</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Five stages, and someone watching all of them.</text>
+</g>
+<g id="discover-36-134" data-name="discover-36-134">
+<rect x="35" y="136" width="882" height="125" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="880" height="123.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="880" height="122" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(56 156) scale(1.54)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#33486e" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#33486e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="148" y="203.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">Discover</text>
+<text x="148" y="239.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Scans, Intune reports and CA records</text>
+</g>
+<g id="own-36-280" data-name="own-36-280">
+<rect x="35" y="282" width="882" height="125" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="281.5" width="880" height="123.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="280" width="880" height="122" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(56 302) scale(1.54)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-blue)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-blue)"/></g>
+<text x="148" y="349.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8">Own</text>
+<text x="148" y="385.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">A class, an issuer and one renewal owner</text>
+</g>
+<g id="issue-36-426" data-name="issue-36-426">
+<rect x="35" y="428" width="882" height="125" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="427.5" width="880" height="123.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="426" width="880" height="122" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-ribbon-1" data-fmw-original="fmw:color:ribbon" transform="translate(56 448) scale(1.54)"><path d="M14 25L9 45L17.5 41L24 46L30.5 41L39 45L34 25Z" fill="#0d55d8"/><circle cx="24" cy="17.5" r="15" fill="url(#ci-blue)"/><path d="M24 8.5L26.8 14.2L33 15.1L28.5 19.5L29.6 25.7L24 22.8L18.4 25.7L19.5 19.5L15 15.1L21.2 14.2Z" fill="#fff"/></g>
+<text x="148" y="495.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8">Issue</text>
+<text x="148" y="531.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">By policy: Intune, autoenrollment or the lifecycle platform</text>
+</g>
+<g id="renew-36-572" data-name="renew-36-572">
+<rect x="35" y="574" width="882" height="125" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="573.5" width="880" height="123.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="572" width="880" height="122" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-sync-24-filled-1" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(49.22 587.22) scale(3.64820)" fill="url(#ci-green)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<text x="148" y="641.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#076540">Renew</text>
+<text x="148" y="677.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Before expiry, with a new key pair</text>
+</g>
+<g id="end-36-718" data-name="end-36-718">
+<rect x="35" y="720" width="882" height="125" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="719.5" width="880" height="123.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="718" width="880" height="122" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-archive-48-filled-1" data-fmw-icon="fluent/archive_48_filled.svg" data-fmw-icon-sha256="fc7bf5cb388bd6c247e787641ed08f9ac109e23b4023ac67b8e17b03b8dc6469" transform="translate(49.22 733.22) scale(1.82410)" fill="url(#ci-orange)"><path d="M8 17.4q.48.1 1 .1h30q.52 0 1-.1v18.35C40 39.2 37.2 42 33.75 42h-19.5A6.25 6.25 0 0 1 8 35.75zM20.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5zM39 6a3 3 0 0 1 3 3v3.5a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/></g>
+<text x="148" y="787.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#a04a00">End</text>
+<text x="148" y="823.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Let it expire, or revoke it if compromised</text>
+</g>
+<g id="watch" data-name="watch">
+<rect x="1079" y="136" width="422" height="563" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1080" y="135.5" width="420" height="561.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1080" y="134" width="420" height="560" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M1080 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hP)"/>
+<text x="1290" y="177.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">Watch</text>
+<g id="icon-fluent-eye-48-filled-1" data-fmw-icon="fluent/eye_48_filled.svg" data-fmw-icon-sha256="d619fac91ab219c880d649d5ee251267cceb6662c4bf1f01f6b40814be35e174" transform="translate(1219.01 207.01) scale(2.95800)" fill="url(#ci-purple)"><path d="M41.56 26.13a1.25 1.25 0 0 0 2.38-.76C43.85 25.1 38.84 10 24 10S4.15 25.1 4.06 25.37c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></g>
+<text x="1290" y="370" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#5a1fcf" text-anchor="middle">All the time</text>
+<circle cx="1108" cy="401.8" r="4.08" fill="#6a35e0"/>
+<text x="1124.8" y="409.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">CA audit events</text>
+<circle cx="1108" cy="444.04" r="4.08" fill="#6a35e0"/>
+<text x="1124.8" y="451.96" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">CRL health</text>
+<circle cx="1108" cy="486.28" r="4.08" fill="#6a35e0"/>
+<text x="1124.8" y="494.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Certificate sign-in failures</text>
+<circle cx="1108" cy="528.52" r="4.08" fill="#6a35e0"/>
+<text x="1124.8" y="536.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Defender for Identity findings</text>
+<circle cx="1108" cy="570.76" r="4.08" fill="#6a35e0"/>
+<text x="1124.8" y="578.68" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Drift</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M476 259L476 264" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M466 262.0L476 277L486 262.0Z" fill="#5b6f8c"/>
+<path d="M476 405L476 410" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M466 408.0L476 423L486 408.0Z" fill="#5b6f8c"/>
+<path d="M476 551L476 556" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M466 554.0L476 569L486 554.0Z" fill="#5b6f8c"/>
+<path d="M476 697L476 702" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M466 700.0L476 715L486 700.0Z" fill="#5b6f8c"/>
+<path d="M1076 341L936.9 341" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round" stroke-dasharray="10 8"/>
+<path d="M939.5 328L920 341L939.5 354Z" fill="#6a35e0"/>
+<text x="998" y="322" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#5a1fcf" text-anchor="middle">findings</text>
+<path d="M920 645L976 645L976 487L936.9 487" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M939.5 474L920 487L939.5 500Z" fill="#0a7a4b"/>
+<text x="992" y="578" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#076540">again</text>
+</g>
+</svg>

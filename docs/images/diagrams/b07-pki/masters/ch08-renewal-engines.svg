@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="544" viewBox="0 0 1536 544" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">No certificate waits for a person</title>
+<desc id="figure-desc">Three engines renew certificates and a schedule covers the rest. Intune renews managed devices at the threshold set in the profile. Autoenrollment renews domain controllers, driven by Group Policy and the template. The lifecycle platform finds, tracks and renews servers and public TLS, with ACME where it fits. PIV, code signing and CA certificates run on a schedule, in controlled steps, on purpose.</desc>
+<metadata id="figure-record">
+  <fmw:id>b07-pki/ch08-renewal-engines</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b07-pki/08-lifecycle-monitoring-and-decommissioning.md</fmw:used-in>
+  <fmw:source>docs/books/b07-pki/08-lifecycle-monitoring-and-decommissioning.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="544" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">No Certificate Waits for a Person</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Three engines renew, and a schedule covers the rest.</text>
+</g>
+<g id="intune" data-name="intune">
+<rect x="35" y="136" width="332" height="383" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="330" height="381.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="330" height="380" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H356a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="201" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">Intune</text>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(149 218) scale(2.17)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-blue)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#0d55d8"/></g>
+<text x="201" y="353" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#0b3fb8" text-anchor="middle">Managed devices</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" text-anchor="middle"><tspan x="201" y="390.44" font-weight="400" fill="#1f2a44">Renews at the threshold</tspan><tspan x="201" y="421.72" font-weight="400" fill="#1f2a44">set in the profile</tspan></text>
+</g>
+<g id="autoenrollment" data-name="autoenrollment">
+<rect x="413" y="136" width="332" height="383" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="414" y="135.5" width="330" height="381.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="414" y="134" width="330" height="380" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M414 200V144a10 10 0 0 1 10-10H734a10 10 0 0 1 10 10V200Z" fill="url(#hSl)"/>
+<text x="579" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">Autoenrollment</text>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="566.85" cy="316.25" rx="38.44" ry="2.97" fill="#0b1a33" opacity=".16"/>
+<path d="M531.16 222.37L562.73 215.47V317.84L531.16 309.88Z" fill="url(#tw-side)"/><path d="M531.16 222.37L561.36 211.76L599.8 215.47V217.33H562.73Z" fill="#5a667a"/>
+<path d="M562.73 215.47H599.8V314.66L562.73 317.84Z" fill="url(#tw-front)"/><path d="M562.73 215.47V317.84" stroke="#7b889d" stroke-width="0.82"/>
+<rect x="566.44" y="222.37" width="29.65" height="7.21" rx="0.55" fill="#0a0e15" stroke="#3d4859" stroke-width="0.34"/>
+<rect x="567.63" y="227.67" width="27.28" height="1.17" rx="0.42" fill="url(#tw-led)"/>
+<rect x="566.44" y="231.07" width="29.65" height="7.21" rx="0.55" fill="#0a0e15" stroke="#3d4859" stroke-width="0.34"/>
+<rect x="567.63" y="236.37" width="27.28" height="1.17" rx="0.42" fill="url(#tw-led)"/>
+<rect x="566.44" y="239.77" width="29.65" height="7.21" rx="0.55" fill="#0a0e15" stroke="#3d4859" stroke-width="0.34"/>
+<rect x="567.63" y="245.07" width="27.28" height="1.17" rx="0.42" fill="url(#tw-led)"/>
+<rect x="566.44" y="248.46" width="29.65" height="7.21" rx="0.55" fill="#0a0e15" stroke="#3d4859" stroke-width="0.34"/>
+<rect x="567.63" y="253.77" width="27.28" height="1.17" rx="0.42" fill="url(#tw-led)"/>
+<rect x="566.44" y="257.16" width="29.65" height="7.21" rx="0.55" fill="#0a0e15" stroke="#3d4859" stroke-width="0.34"/>
+<rect x="567.63" y="262.47" width="27.28" height="1.17" rx="0.42" fill="url(#tw-led)"/>
+<rect x="566.44" y="267.98" width="29.65" height="35.01" rx="0.55" fill="#0a0e15" stroke="#323c4b" stroke-width="0.34"/>
+<rect x="567.92" y="269.89" width="26.69" height="0.95" rx="0.21" fill="#2b3442"/>
+<rect x="567.92" y="272.81" width="26.69" height="0.95" rx="0.21" fill="#2b3442"/>
+<rect x="567.92" y="275.73" width="26.69" height="0.95" rx="0.21" fill="#2b3442"/>
+<rect x="567.92" y="278.64" width="26.69" height="0.95" rx="0.21" fill="#2b3442"/>
+<rect x="567.92" y="281.56" width="26.69" height="0.95" rx="0.21" fill="#2b3442"/>
+<rect x="567.92" y="284.48" width="26.69" height="0.95" rx="0.21" fill="#2b3442"/>
+<rect x="567.92" y="287.4" width="26.69" height="0.95" rx="0.21" fill="#2b3442"/>
+<rect x="567.92" y="290.31" width="26.69" height="0.95" rx="0.21" fill="#2b3442"/>
+<rect x="567.92" y="293.23" width="26.69" height="0.95" rx="0.21" fill="#2b3442"/>
+<rect x="567.92" y="296.15" width="26.69" height="0.95" rx="0.21" fill="#2b3442"/>
+<rect x="567.92" y="299.06" width="26.69" height="0.95" rx="0.21" fill="#2b3442"/>
+<circle cx="581.27" cy="309.35" r="1.78" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.76"/></g>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(562.36 253.36) scale(1.56)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="579" y="353" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#33475f" text-anchor="middle">Domain controllers</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" text-anchor="middle"><tspan x="579" y="390.44" font-weight="400" fill="#1f2a44">Group Policy and the</tspan><tspan x="579" y="421.72" font-weight="400" fill="#1f2a44">template drive it</tspan></text>
+</g>
+<g id="lifecycle-platform" data-name="lifecycle-platform">
+<rect x="791" y="136" width="332" height="383" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="792" y="135.5" width="330" height="381.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="792" y="134" width="330" height="380" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M792 200V144a10 10 0 0 1 10-10H1112a10 10 0 0 1 10 10V200Z" fill="url(#hO)"/>
+<text x="957" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">Lifecycle platform</text>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(895.47 208.47) scale(5.12720)" fill="url(#ci-orange)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="957" y="353" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#a04a00" text-anchor="middle">Servers and public TLS</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" text-anchor="middle"><tspan x="957" y="390.44" font-weight="400" fill="#1f2a44">Finds, tracks and renews,</tspan><tspan x="957" y="421.72" font-weight="400" fill="#1f2a44">with ACME where it fits</tspan></text>
+</g>
+<g id="on-a-schedule" data-name="on-a-schedule">
+<rect x="1169" y="136" width="332" height="383" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1170" y="135.5" width="330" height="381.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1170" y="134" width="330" height="380" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M1170 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hP)"/>
+<text x="1335" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">On a schedule</text>
+<g id="icon-fluent-calendar-ltr-48-filled-1" data-fmw-icon="fluent/calendar_ltr_48_filled.svg" data-fmw-icon-sha256="bd50b4aacec7025e03addee40cfbae64062cc109a9719b76b61f80c25eaf55e0" transform="translate(1273.47 208.47) scale(2.56360)" fill="url(#ci-purple)"><path d="M6 12.25C6 8.8 8.8 6 12.25 6h23.5C39.2 6 42 8.8 42 12.25V14H6zm0 4.25v19.25C6 39.2 8.8 42 12.25 42h23.5C39.2 42 42 39.2 42 35.75V16.5zm12 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m6 2.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M15.5 34a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0"/></g>
+<text x="1335" y="353" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#5a1fcf" text-anchor="middle">PIV, code signing, CAs</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" text-anchor="middle"><tspan x="1335" y="390.44" font-weight="400" fill="#1f2a44">Controlled steps, on</tspan><tspan x="1335" y="421.72" font-weight="400" fill="#1f2a44">purpose</tspan></text>
+</g>
+</svg>
