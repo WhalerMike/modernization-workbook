@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. AI Agents Need Identities: Once it can act, it needs a name, a boss and an end date. Part 1, What changed: It does things now. Reads and sends mail; Opens and closes tickets; Changes records. Part 2, What is missing: It came in the back door. No owner; A saved password; No end date. Part 3, What to do: Treat it like a person. Give it a record; Give it a sponsor; Watch it; Turn it off at the end. You do not need new rules: AC-2 (Accounts); IA-4 and IA-5 (Names and keys); AC-6 (Only what it needs); IA-9 (Apps prove who they are). A tricked agent can do as much harm as its access allows. So give it less.</desc>
 <metadata id="figure-record">
   <fmw:id>b17-ai-identity/ch01-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b17-ai-identity/01-ai-agents-need-identities.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">The Life of an AI Agent: It starts, it changes, and it ends. Step 1, Start: Name it, and name its sponsor. Step 2, Work: Access has an end date. Step 3, The sponsor leaves: Find a new one fast. Step 4, Ask again: Do we still need it? Step 5, End: Turn it off, then delete it. No sponsor? No owner? Not used? Turn it off now. Decide later. Deleted by mistake? You have 30 days to bring it back.</desc>
 <metadata id="figure-record">
   <fmw:id>b17-ai-identity/ch05-agent-lifecycle</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b17-ai-identity/05-owners-sponsors-and-lifecycle.md</fmw:used-in>

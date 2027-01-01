@@ -4,7 +4,8 @@
 <desc id="figure-desc">Compare Three Lists: Where they do not match, you have work to do. What we said: The list and the records. What we see: Sign-ins and changes. What we found: AI that nobody told us about. Compare: What does not match? Dangerous: Stop it, and call someone: A person decides. Never a machine. Less dangerous: Give it an owner and a date. Close it only when you look again and it is fixed: One record for each.</desc>
 <metadata id="figure-record">
   <fmw:id>b17-ai-identity/ch07-three-sources</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b17-ai-identity/07-monitoring-drift-and-shadow-ai.md</fmw:used-in>

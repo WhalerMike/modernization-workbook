@@ -4,7 +4,8 @@
 <desc id="figure-desc">One Mold, Many Agents: How Microsoft makes agent IDs. The mold (blueprint): It holds the key: And the access every copy starts with. Copy 1: Agent: It has its own name. Copy 2: Agent: It has its own access. If needed: A user account: For a mailbox. In preview. Lose the key, and you lose every copy: So do not mix important agents with test ones. Every copy must have a sponsor: A person who says why it exists. These are Microsoft Entra Agent ID objects: the agent identity blueprint, agent identities, and the optional agent&#x27;s user account, which pairs with one agent identity.</desc>
 <metadata id="figure-record">
   <fmw:id>b17-ai-identity/ch04-agent-id-objects</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b17-ai-identity/04-kinds-of-ai-identity.md</fmw:used-in>

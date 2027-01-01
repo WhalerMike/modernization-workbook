@@ -4,7 +4,8 @@
 <desc id="figure-desc">Four Ways an AI Agent Gets In: Three can be seen. One cannot. For a person: It uses your sign-in. As itself: It has its own ID. Like a person: It has its own mailbox. With a saved key: Nobody can see it. The sign-in system: Checks it, limits it, and writes it down. All four can reach: Your mail, files, records and tools. Close the fourth way: Chapter 06 shows how to replace the saved key. The sign-in system is Microsoft Entra ID. An agent that uses an API key skips it, so Conditional Access never applies.</desc>
 <metadata id="figure-record">
   <fmw:id>b17-ai-identity/ch01-three-ways-in</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b17-ai-identity/01-ai-agents-need-identities.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Whose Name Is on the Badge? When the AI opens a door, who does the door see? You: It works for you. It can go where you can; Your rules apply. The AI: It works alone. Only what you gave it; It can be blocked. An AI with an account: It looks like a person. It has a mailbox; Still being tested (preview). No badge? That is a saved key. The door opens, and nobody writes it down. The three are delegated access, autonomous access, and an agent&#x27;s user account.</desc>
 <metadata id="figure-record">
   <fmw:id>b17-ai-identity/ch04-whose-token</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b17-ai-identity/04-kinds-of-ai-identity.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Evidence and Authorization: Put the AI in the package you already have. Part 1, Where is it? Pick the package. Inside a system; On its own; In a vendor&#x27;s cloud. Part 2, Five answers: About its ID. Who answers for it?; How does it sign in?; What can it reach?; Who is watching?; When does it end? Part 3, One decision: The same as always. The authorizing official; Then keep it fresh. Ask again if it gets: A new tool; More access; Its own account; A new model. A certified cloud proves the vendor&#x27;s part. The rest is yours.</desc>
 <metadata id="figure-record">
   <fmw:id>b17-ai-identity/ch10-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b17-ai-identity/10-evidence-and-authorization.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Microsoft Blocks Some Roles. Not Enough. A few powerful ones are still allowed. Blocked: An agent can never have these. Global Administrator; User Administrator; Groups that carry a role. Still allowed: You must say no yourself. Exchange Administrator; SharePoint Administrator; Teams Administrator. Ask what it needs for this one job: Give it that, and an end date.</desc>
 <metadata id="figure-record">
   <fmw:id>b17-ai-identity/ch06-blocked-is-not-enough</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b17-ai-identity/06-credentials-and-least-privilege.md</fmw:used-in>

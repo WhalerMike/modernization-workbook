@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Monitoring, Drift and Shadow AI: Watch the AI you know. Find the AI you do not. Part 1, Watch: The ones you know. Where did it sign in?; Did its key change?; Save the logs (They go away in 30 days). Part 2, Find: The ones you do not. On the web; Behind an &quot;allow&quot; click; On laptops; In your cloud. Part 3, Compare: Then act. What does not match?; Who should fix it?; Look again, then close. Stop it right away if: It has a key and no record; It looks hacked; Nobody answers for it. A tool can find it. A person must decide.</desc>
 <metadata id="figure-record">
   <fmw:id>b17-ai-identity/ch07-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b17-ai-identity/07-monitoring-drift-and-shadow-ai.md</fmw:used-in>

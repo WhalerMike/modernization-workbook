@@ -22,9 +22,9 @@ hide-description: true
 
 ## Week 3: AI identity governance
 
-- [Book 17 — AI Identity Governance](../../books/b17-ai-identity/index.md) (Book, 11 chapters, about 5 hr 32 min). Why AI agents need identities and owners: what federal AI rules require and don't, the use-case inventory as an identity source, the kinds of AI identity, owners and lifecycle, credentials and least privilege, monitoring and shadow AI….
+- [Book 17 — AI Identity Governance](../../books/b17-ai-identity/index.md) (Book, 11 chapters, about 5 hr 36 min). Why AI agents need identities and owners: what federal AI rules require and don't, the use-case inventory as an identity source, the kinds of AI identity, owners and lifecycle, credentials and least privilege, monitoring and shadow AI….
 
-*Milestone 3: about 5 hr 32 min.*
+*Milestone 3: about 5 hr 36 min.*
 
 ## Week 4: the HCM pipeline
 
@@ -32,5 +32,5 @@ hide-description: true
 
 *Milestone 4: about 47 min.*
 
-**Whole plan:** about 20 hr 59 min of reading and video, plus the labs.
+**Whole plan:** about 21 hr 3 min of reading and video, plus the labs.
 

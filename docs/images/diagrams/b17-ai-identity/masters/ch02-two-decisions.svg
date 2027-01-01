@@ -4,7 +4,8 @@
 <desc id="figure-desc">Two Signatures, Not One: A high-impact AI system needs both. Start with: One record for the AI system. The AI decision: Is it good for people?. We tested it; Someone else checked; An official signs for its effects. The security decision: Is it safe to run?. Same as any system; An assessor tested it; The authorizing official signs. Both are signed: Now you can turn it on. The first comes from OMB M-25-21, the second from OMB A-130 and the NIST Risk Management Framework.</desc>
 <metadata id="figure-record">
   <fmw:id>b17-ai-identity/ch02-two-decisions</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b17-ai-identity/02-what-federal-ai-rules-require.md</fmw:used-in>

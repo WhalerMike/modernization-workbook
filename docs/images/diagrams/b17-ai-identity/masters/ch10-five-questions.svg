@@ -4,7 +4,8 @@
 <desc id="figure-desc">Five Questions the Official Will Ask: Have the answers ready. Who answers for it? Are they still here? How does it sign in? Is there a saved password? What can it reach? Who said yes? Is anyone watching? What did they find? When does it end? What happens then?</desc>
 <metadata id="figure-record">
   <fmw:id>b17-ai-identity/ch10-five-questions</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b17-ai-identity/10-evidence-and-authorization.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Credentials and Least Privilege: An agent cannot tap &quot;approve.&quot; So decide everything before it starts. Part 1, The key: Best is none. Let Azure handle it (First choice); Trust another system (Second); A certificate (Third); A password (Never live). Part 2, The access: As little as you can. Use your access, not its own (If you are there); Only this mailbox, only this site; With an end date. Part 3, The tools: Each one is a door. Only from our list; Someone said yes. Watch for these: A key in a file; A powerful role; &quot;Give it everything&quot; It works fast, and it never gets tired. That is why less is better.</desc>
 <metadata id="figure-record">
   <fmw:id>b17-ai-identity/ch06-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b17-ai-identity/06-credentials-and-least-privilege.md</fmw:used-in>

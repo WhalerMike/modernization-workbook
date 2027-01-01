@@ -4,7 +4,8 @@
 <desc id="figure-desc">From Proof to a Decision: What the official needs to see. Step 1, Five kinds of proof: Owner, key, access, watching, end date. Step 2, What it is: The security plan. Step 3, How it is doing: Test results, and open items. Step 4, Yes, or no: The official decides. Nobody else can sign: Not the AI board, and not a good score. The plan and the results can be written in OSCAL, a format that machines can read.</desc>
 <metadata id="figure-record">
   <fmw:id>b17-ai-identity/ch10-evidence-to-package</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b17-ai-identity/10-evidence-and-authorization.md</fmw:used-in>

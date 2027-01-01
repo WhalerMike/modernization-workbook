@@ -4,7 +4,8 @@
 <desc id="figure-desc">One Idea, Many Sign-Ins: A use case is not an ID. One line on the list: &quot;Sort the mail&quot; (an example). The app: It has one ID. The agent: It has another. The test copy: And one more. Did you find all of them? The list will not tell you. Look in the directory.</desc>
 <metadata id="figure-record">
   <fmw:id>b17-ai-identity/ch03-one-idea-many-sign-ins</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b17-ai-identity/03-the-inventory-as-an-identity-source.md</fmw:used-in>

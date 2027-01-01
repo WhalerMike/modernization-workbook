@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. What Federal AI Rules Require: What you must do, what you should read, and what is not a rule. Part 1, You must: OMB M-25-21. List your AI every year; Have a Chief AI Officer; Have a policy. Part 2, For high-impact AI: Seven things to do. Test it first; Study it, and sign; Keep watching; Let people appeal. Part 3, And as always: Like any system. Approve it before it runs; Protect private facts. Good advice, not rules: NIST AI framework; NIST Generative AI Profile; CISA guides for agents. There is no special approval for AI. Two signatures: one for its effects, one for its safety.</desc>
 <metadata id="figure-record">
   <fmw:id>b17-ai-identity/ch02-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b17-ai-identity/02-what-federal-ai-rules-require.md</fmw:used-in>
