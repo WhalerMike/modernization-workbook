@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. The Four-Class Pattern for Applications: Two questions for each app: how do people sign in, and how does it reach the data? Part 1, Class 3: Best: OIDC. New, simple sign-in. Part 2, Class 2: Good: SAML. An older standard that works. Part 3, Class 1: App Proxy. Cannot change the app; Put a front door on it. Part 4, Class 4: Last resort. Entra Domain Services; Only with a plan to leave. Then ask about the database: Just a setting?; A code change?; Ask the vendor?; No way at all? Fix the server and not the app, and the old sign-in is still there.</desc>
 <metadata id="figure-record">
   <fmw:id>b06-data-platform/ch18-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b06-data-platform/18-the-four-class-pattern-for-applications.md</fmw:used-in>

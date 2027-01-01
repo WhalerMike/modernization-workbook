@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 The connection-string change that ends the application-chain migration: from Integrated Security or SQL Authentication to Entra ID authentication keywords. The Entra options in each Microsoft driver family. The gate conditions that must hold before the change can be made. How the `Azure.Identity` library's `DefaultAzureCredential` chain lets a .NET application use one credential code path across production and development, and why production should name its credential explicitly.
 :::
 
+![The chapter on one page.](../../images/diagrams/b06-data-platform/art/ch19-opening.png){#fig-ch19-opening fig-alt="Chapter overview. Connection String Migration: One line in a file is the last thing to change. Part 1, Before: The old line. 'Use my Windows login'; Or a name and password. Part 2, After: The new line. 'Use my cloud ID' (Managed identity); No password in it. Change it only when: The server is ready (Arc and Entra); The new login works; It has the right role; The app has a new enough driver. For developers: One piece of code works at home and at work; In production, name the ID (Do not let it guess). The last mile is short. Check all four first."}
+
 The final step in the application-chain migration is the SQL Server connection-string change. It's the moment the engine sees an Entra ID identity in the application connection rather than a SQL Authentication credential or a Windows Integrated Security token. Technically it's the simplest step in the entire migration. Operationally it's the most gate-controlled, and the two facts together are why it's treated as a distinct step rather than folded into the work before it.
 
 ## The connection-string change

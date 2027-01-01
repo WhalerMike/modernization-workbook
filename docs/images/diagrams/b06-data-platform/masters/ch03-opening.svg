@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. The Shape of Twenty Years: You have more than you think. Find out before you start. Part 1, Too many servers: Instances. One for each project; Some no one remembers. Part 2, Too many databases: Inside them. Copies of copies; No one knows the owner. Part 3, Tied in knots: Across AD. Servers that call each other; Accounts from many domains. Why it matters: You do not know how big the job is; Some of these should not move at all. Do not move the mess. Measure it.</desc>
 <metadata id="figure-record">
   <fmw:id>b06-data-platform/ch03-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b06-data-platform/03-the-shape-of-twenty-years.md</fmw:used-in>

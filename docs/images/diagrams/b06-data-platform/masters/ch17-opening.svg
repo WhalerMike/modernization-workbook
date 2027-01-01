@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Dynamic Membership, Delegation and Privileged Access: A rule can fill a group. So who can change what the rule reads? Part 1, The fact: From HR. Your office code; Few may change it. Part 2, The rule: Reads the fact. Test it first; Give it a clear name. Part 3, The access: Everyday use. Read or write. Part 4, Not for admins: Use PIM. Ask, and someone approves; It runs out. Keep checking: Review who has access; Keep an emergency way in; Watch for changes. Whoever can change the fact can open the door.</desc>
 <metadata id="figure-record">
   <fmw:id>b06-data-platform/ch17-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b06-data-platform/17-dynamic-membership-delegation-and-privilege.md</fmw:used-in>

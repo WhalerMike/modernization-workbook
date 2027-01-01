@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. The Estate Inventory: Find every SQL Server. Even the one under a desk. Part 1, Three ways to look: Use all three. Scan the network; Ask AD for the names (SPNs); Use Microsoft&#x27;s tools. Part 2, Write down: For each one. Version and edition; What is on it; Who owns it; Is it used? Part 3, Then you can choose: What stays. One list, all agreed. Be careful: Look, do not change; The list has names in it (Guard it); Each way misses some (Compare them). If it is not on the list, it will surprise you.</desc>
 <metadata id="figure-record">
   <fmw:id>b06-data-platform/ch04-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b06-data-platform/04-the-estate-inventory.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Why the Inheritance Must End: Three things push. They also tell you the order. Part 1, Old sign-in must go: NTLM. Our date: April 1, 2027 (The program set it, not Microsoft). Part 2, Check each request: Zero Trust. Today, Entra ID never sees it; So it cannot say no. Part 3, Service accounts: Passwords in AD. They live in AD; AD is going away. So do it in this order: 1. Look, and clean up; 2. Connect to Azure Arc; 3. Move the logins; 4. Turn off NTLM. Clean up first. Do not fix a server you will throw away.</desc>
 <metadata id="figure-record">
   <fmw:id>b06-data-platform/ch02-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b06-data-platform/02-why-the-inheritance-must-end.md</fmw:used-in>

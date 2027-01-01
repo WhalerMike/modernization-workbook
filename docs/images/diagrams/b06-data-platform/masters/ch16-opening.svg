@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Groups, Roles and How Membership Reaches the Engine: Put people in a group. Give the group one job. Part 1, A person: In Entra ID. Joins a group. Part 2, A group: Keep it flat. No groups inside groups; The name says what it does. Part 3, A login: In SQL Server. One for the group (Not one for each person). Part 4, A role: One each. Read, or write, or run. How fast does it change? Everyday change: maybe hours; Urgent? End the session, too. Who is at the outer door? People: Conditional Access; Apps: other controls. To see who can read it, look at one group.</desc>
 <metadata id="figure-record">
   <fmw:id>b06-data-platform/ch16-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b06-data-platform/16-groups-roles-and-membership.md</fmw:used-in>

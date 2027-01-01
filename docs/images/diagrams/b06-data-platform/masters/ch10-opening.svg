@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Arc Deployment Sequencing: Five steps. Check the last one before you move a login. Part 1, Open the way: Step 1. Let it call out to Azure. Part 2, Install: Steps 2 and 3. The Arc agent; The SQL part follows by itself. Part 3, Turn it on: Step 4. Entra sign-in for SQL Server. Part 4, Test it: Step 5. Can it get a token?; Can one test person sign in? If you skip the test: People find out for you. Not tested means not ready.</desc>
 <metadata id="figure-record">
   <fmw:id>b06-data-platform/ch10-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b06-data-platform/10-arc-deployment-sequencing.md</fmw:used-in>

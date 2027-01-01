@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Reading the Audit: Three groups. Get all of them to the first one. Part 1, Group 1: Ready. Start moving logins. Part 2, Group 2: Almost. Connect it to Arc; Turn on Entra sign-in. Part 3, Group 3: Too old. Upgrade it; Or sign an exception (With an end date). Two doors, not one: Signing in to SQL Server (Do this now); Signing in to Windows on that server (A different job, for later). The server can stay in the domain while you do this.</desc>
 <metadata id="figure-record">
   <fmw:id>b06-data-platform/ch08-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b06-data-platform/08-reading-the-audit.md</fmw:used-in>

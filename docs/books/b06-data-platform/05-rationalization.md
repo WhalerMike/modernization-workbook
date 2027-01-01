@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 The three analytical lenses that convert a raw inventory into a rationalization judgment: utilization and zombie detection, version and end-of-life posture, and dependency mapping. Why the dependency map in particular decides which instances can be consolidated and which are load-bearing in ways that stay invisible until they're mapped.
 :::
 
+![The chapter on one page.](../../images/diagrams/b06-data-platform/art/ch05-opening.png){#fig-ch05-opening fig-alt="Chapter overview. Rationalization: Three questions turn a long list into a plan. Part 1, Is anyone using it? Look at the use. Any sign-ins?; None for months? A zombie. Part 2, How old is it? Look at the version. Is support over?; Can it be upgraded? Part 3, What needs it? Look at the links. Which apps call it?; Any jobs that run once a year? Part 4, Put it together: One answer each. Now you can decide. Do not rush this: A quiet server can hold up a big one; Watch long enough to see month-end. The links matter most. They are the hardest to see."}
+
 An inventory establishes what exists. Rationalization establishes what each item is worth keeping. The assessment applies three lenses to every instance and every database the inventory surfaced, and the combined picture drives the **retain / consolidate / retire** decision that [Chapter 06](06-retain-consolidate-retire.md) formalizes.
 
 ## Utilization and zombie detection

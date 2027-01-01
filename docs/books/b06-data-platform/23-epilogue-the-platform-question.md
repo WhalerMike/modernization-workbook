@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 What to do with the rationalized estate once its authentication has moved to Microsoft Entra ID. The cost of fragmentation, the three candidate destinations for a retained data domain, the ten dimensions on which to score them, and why the platform decision follows the authentication move instead of preceding it.
 :::
 
+![The chapter on one page.](../../images/diagrams/b06-data-platform/art/ch23-opening.png){#fig-ch23-opening fig-alt="Chapter overview. Epilogue: The Platform Question: Sign-in is fixed. Now, is SQL Server still the right home? Part 1, First: What you already did. Cleaned up; Moved the sign-in. Part 2, Three homes: For each set of data. Stay on SQL Server; Move to PostgreSQL; Move to Oracle. Part 3, Score them: Ten questions. How hard is the move?; Do we have the skills?; Will the apps work?; How do people sign in? Good to know: There is no deadline for this one; Use proof, not opinions; Different data can go to different homes. Fix who gets in first. Then pick the house."}
+
 ::: {.callout-note}
 ## An epilogue, not another migration step
 Chapters 01–22 are the SQL Server identity transformation. This epilogue starts where they end: with a rationalized estate whose authentication has moved to Microsoft Entra ID. Nothing in Chapters 01–22 depends on it, and the [Data Platform project charter](https://github.com/WhalerMike/modernization-workbook/blob/main/docs/projects/data-platform-charter.md) leaves full consolidation and platform replacement out of its initial phase.

@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 Why NTLMv1 is blocked early in the program while NTLMv2 runs to the program's 2027-04-01 backstop, and how both dates relate to what Microsoft has actually announced. Then the four SQL Server connection patterns that generate NTLM: a missing SPN, an unreachable domain controller, linked-server passthrough, and application hosts that are no longer domain-joined.
 :::
 
+![The chapter on one page.](../../images/diagrams/b06-data-platform/art/ch14-opening.png){#fig-ch14-opening fig-alt="Chapter overview. NTLMv1, NTLMv2 and the Patterns That Generate NTLM: No one picks the old sign-in. It happens when something is wrong. Part 1, Four causes: Look for these. A missing service name (SPN); Cannot reach a domain controller; One server calls another (Linked servers); A PC that is not in the domain. Part 2, Fix each one: One at a time. Add the name; Fix the path; Or move it to Entra ID. Part 3, Then block it: In two steps. Version 1: early; Version 2: by April 1, 2027 (Our date). What Microsoft says: It is deprecated. Some versions are gone; April 1, 2027 is our date, not theirs. Find the cause. Do not just block it."}
+
 ::: {.callout-tip}
 ## Where this part of the book starts
 SQL Server is one of the most common sources of NTLM traffic in a large Windows estate, and the reasons are more varied than most database teams expect. Chapters 14 and 15 apply the Kerberos/NTLM-elimination program's three phases (discover, restrict, eliminate) to the SQL Server workload, against the program's own backstop of 2027-04-01. In the program's dependency chain this is step 8, enforcing protocol retirement. The working procedure is [Runbook R06](r06-ntlm-detection-and-remediation.md).

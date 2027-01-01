@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. The Authentication Audit: A script reads each server and tells you who signs in, and how. Part 1, It reads: Each server. The version; How sign-in is set; Every login; The account it runs as. Part 2, It sorts: Three groups. 1. Ready now; 2. Needs Azure Arc first; 3. Too old. Upgrade it. Part 3, It reports: To monitoring. Not a spreadsheet; It runs again and again. Look for these: The sa account is on; A missing service name (SPN); Servers linked to servers. Do not ask people how they sign in. Ask the server.</desc>
 <metadata id="figure-record">
   <fmw:id>b06-data-platform/ch07-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b06-data-platform/07-the-authentication-audit.md</fmw:used-in>

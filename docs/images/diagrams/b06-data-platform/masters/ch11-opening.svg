@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Three Principal Types: Make the new login first. Turn off the old one last. Part 1, Three kinds: Who signs in?. A person; A group (Use this one most); An app (No password). Part 2, Make the new ones: Phase 1. One new for each old. Part 3, Test them: Phase 2. A real sign-in, each one. Part 4, Turn off the old: Phase 3. Off, not deleted; Wait 30 days, then delete. Good to know: Same rights as before (Only the sign-in changes); Problem? Turn the old one back on. Both work for a while. That is the plan.</desc>
 <metadata id="figure-record">
   <fmw:id>b06-data-platform/ch11-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b06-data-platform/11-three-principal-types.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. The Closure Condition: Done means five things are true, all at once. Part 1, Five things: On every server. No Windows logins; No SQL passwords; Entra sign-in is seen working; The server has a cloud ID; Every person uses MFA. Part 2, Check it: Again and again. The same audit, on a schedule; One record for each server. Part 3, If it slips: It opens again. An old login came back?; Fix it, and check again. Also watch how people act: Defender for SQL; Entra sign-in logs; The server&#x27;s own logs. Four out of five is not done.</desc>
 <metadata id="figure-record">
   <fmw:id>b06-data-platform/ch20-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b06-data-platform/20-the-closure-condition.md</fmw:used-in>

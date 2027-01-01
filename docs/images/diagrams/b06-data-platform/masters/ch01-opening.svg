@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. What Windows Authentication Actually Is: SQL Server does not check who you are. It asks Windows. Part 1, You connect: To the database. Your app asks. Part 2, Windows checks: With AD. Kerberos, if the name is right (SPN); Or the old way, if it is not (NTLM). Part 3, SQL Server lets you in: It trusts Windows. It looks you up in its own list. Two other accounts: The one SQL Server runs as (A service account); The built-in admin (sa, with a password). The quiet problem: The name is missing? It uses the old way, and tells no one. It was a good design for its time. Times have changed.</desc>
 <metadata id="figure-record">
   <fmw:id>b06-data-platform/ch01-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b06-data-platform/01-what-windows-authentication-actually-is.md</fmw:used-in>

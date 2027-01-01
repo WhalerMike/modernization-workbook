@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. The Three Phases of NTLM Elimination: Look, fix, then block. Part 1, Phase A: Look. Turn on the logs; Who still uses it? Part 2, Phase B: Fix. Fix the names and paths; Fix linked servers; Block version 1. Part 3, Phase C: Block. Block it everywhere; By April 1, 2027. What happens on that day: Entra logins: fine; Kerberos logins: fine (But Entra ID cannot see them); Still on NTLM: stops. If you moved your logins, block day is a quiet day.</desc>
 <metadata id="figure-record">
   <fmw:id>b06-data-platform/ch15-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b06-data-platform/15-the-three-phases-of-ntlm-elimination.md</fmw:used-in>

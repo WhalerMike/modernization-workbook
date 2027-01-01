@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Epilogue: The Platform Question: Sign-in is fixed. Now, is SQL Server still the right home? Part 1, First: What you already did. Cleaned up; Moved the sign-in. Part 2, Three homes: For each set of data. Stay on SQL Server; Move to PostgreSQL; Move to Oracle. Part 3, Score them: Ten questions. How hard is the move?; Do we have the skills?; Will the apps work?; How do people sign in? Good to know: There is no deadline for this one; Use proof, not opinions; Different data can go to different homes. Fix who gets in first. Then pick the house.</desc>
 <metadata id="figure-record">
   <fmw:id>b06-data-platform/ch23-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b06-data-platform/23-epilogue-the-platform-question.md</fmw:used-in>
