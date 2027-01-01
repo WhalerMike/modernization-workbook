@@ -4,7 +4,8 @@
 <desc id="figure-desc">Category 3 instances are upgraded, Category 2 instances are Arc-enabled and configured for Entra authentication, and both arrive at Category 1, Entra-auth-ready.</desc>
 <metadata id="figure-record">
   <fmw:id>b06-data-platform/book-03-ch02-triage-by-category</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b06-data-platform/08-reading-the-audit.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">A client connection authenticates by Kerberos via SSPI, by NTLM fallback when there is no SPN, or by a SQL login and password, all anchored in Active Directory or the instance&#x27;s master database; only a Microsoft Entra token is anchored in Entra ID.</desc>
 <metadata id="figure-record">
   <fmw:id>b06-data-platform/book-01-authentication-paths-and-anchors</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b06-data-platform/01-what-windows-authentication-actually-is.md</fmw:used-in>

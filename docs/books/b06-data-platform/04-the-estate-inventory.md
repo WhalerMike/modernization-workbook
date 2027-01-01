@@ -34,7 +34,7 @@ The inventory isn't a point-in-time spreadsheet. Like the authentication audit i
 
 ## Discovery instruments
 
-![Three independent discovery instruments feed one re-runnable estate inventory.](../../images/sql-server/diagrams/svg/book-02-ch02-discovery-instruments.svg){#fig-c04-discovery-instruments fig-alt="Find-DbaInstance from dbatools, a forest-wide setspn MSSQLSvc query and Microsoft assessment tools (Azure Migrate, the MAP Toolkit and the SSMS migration component) feed one estate inventory that is re-run rather than kept as a snapshot, which then feeds rationalization."}
+![Three independent discovery instruments feed one re-runnable estate inventory.](../../images/diagrams/b06-data-platform/art/book-02-ch02-discovery-instruments.png){#fig-c04-discovery-instruments fig-alt="Three discovery instruments on the left: Find-DbaInstance from dbatools, which sweeps the network and directory; a forest-wide setspn query for MSSQLSvc names; and Microsoft assessment tools, Azure Migrate and the SSMS migration component. All three feed one estate inventory that is re-run rather than kept as a snapshot and that holds version, edition, build and host OS, domain state, the engine service account, and facts about each database. The inventory then feeds rationalization in Chapter 05."}
 
 No single instrument finds every instance, because instances hide in different ways. A complete sweep combines several, each blind to what the others surface.
 
