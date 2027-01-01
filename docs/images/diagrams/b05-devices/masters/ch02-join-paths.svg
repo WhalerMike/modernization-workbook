@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="810" viewBox="0 0 1536 810" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Two ways to Entra join</title>
+<desc id="figure-desc">Left to right. A gray box, existing domain-joined device, leads by an arrow labelled minimal user impact to an orange card tagged waypoint, Microsoft Entra hybrid joined: not an end state, still needs line of sight to a domain controller. From the orange card an arrow labelled at refresh or rebuild, reset required, leads to a green card tagged recommended end state, Microsoft Entra joined, the default for new devices. A separate gray box, new, refurbished or reset device, leads directly to the green card by an arrow labelled default. A dashed red line from the orange card leads to a red card tagged ungoverned: the waypoint becomes the destination, with no exit plan and no refresh trigger.</desc>
+<metadata id="figure-record">
+  <fmw:id>b05-devices/ch02-join-paths</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b05-devices/02-the-hybrid-join-trap.md</fmw:used-in>
+  <fmw:source>docs/books/b05-devices/02-the-hybrid-join-trap.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b05-devices/svg/ch02-join-paths.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="810" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Two Ways to Entra Join</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">New devices go straight there. Existing ones may stop on the way, but shouldn&#x27;t stay.</text>
+</g>
+<g id="existing-domain-joined-device-36" data-name="existing-domain-joined-device-36">
+<rect x="35" y="152" width="342" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="151.5" width="340" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="150" width="340" height="150" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(56 172) scale(1.5)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-slate)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#33486e"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="146" y="202.25" font-weight="700" fill="#33475f">Existing domain-</tspan><tspan x="146" y="231.75" font-weight="700" fill="#33475f">joined device</tspan></text>
+</g>
+<g id="microsoft-entra-hybrid-joined" data-name="microsoft-entra-hybrid-joined">
+<rect x="559" y="136" width="402" height="333" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="560" y="135.5" width="400" height="331.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="560" y="134" width="400" height="330" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M560 200V144a10 10 0 0 1 10-10H950a10 10 0 0 1 10 10V200Z" fill="url(#hO)"/>
+<text x="760" y="176" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#fff" text-anchor="middle">Microsoft Entra hybrid joined</text>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(707.94 209.94) scale(2.16920)" fill="url(#ci-orange)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="760" y="336.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="600" fill="#a04a00" text-anchor="middle">Waypoint</text>
+<circle cx="587.62" cy="366.88" r="3.83" fill="#d96a10"/>
+<text x="603.38" y="374.3" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Not an end state</text>
+<circle cx="587.62" cy="406.48" r="3.83" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="603.38" y="413.9" font-weight="400" fill="#1f2a44">Still needs line of sight to a</tspan><tspan x="603.38" y="443.15" font-weight="400" fill="#1f2a44">domain controller</tspan></text>
+</g>
+<g id="microsoft-entra-joined" data-name="microsoft-entra-joined">
+<rect x="1149" y="136" width="352" height="643" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1150" y="135.5" width="350" height="641.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1150" y="134" width="350" height="640" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1150 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hG)"/>
+<text x="1325" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">Microsoft Entra joined</text>
+<g id="icon-entra-id-1" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(1230 218) scale(10.5556)">
+<path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
+  <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
+  <polygon points="4.636 10.199 4.688 10.231 9 12.927 9.001 12.927 9.001 12.927 9.001 5.276 9 5.275 4.636 10.199" fill="#cbf8ff"/>
+  <path d="m17.324,12.078c.751-.469.902-1.457.323-2.111l-4.921-5.551c-.397-.185-.842-.291-1.313-.291-.925,0-1.752.399-2.302,1.026l-.109.123h0s4.364,4.924,4.364,4.924h0s0,0,0,0l-4.365,2.728v4.073c.287,0,.573-.078.823-.234l7.5-4.688Z" fill="#074793"/>
+  <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
+  <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
+</g>
+<text x="1325" y="440" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#076540" text-anchor="middle">Recommended end state</text>
+<text x="1325" y="478.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="middle">Default for new devices</text>
+</g>
+<g id="new-refurbished-or-reset-device-36" data-name="new-refurbished-or-reset-device-36">
+<rect x="35" y="622" width="342" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="621.5" width="340" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="620" width="340" height="150" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-box-48-filled-1" data-fmw-icon="fluent/box_48_filled.svg" data-fmw-icon-sha256="45ccd66377ea6d4fcfd4fb1c157fa835a8319cf381e31ef488904b6198acbac1" transform="translate(49.40 635.40) scale(1.77480)" fill="url(#ci-slate)"><path d="M26.32 4.83a6.3 6.3 0 0 0-4.64 0l-5.3 2.12 18.75 7.5 7.34-2.93a4 4 0 0 0-1.14-.69zm5.44 10.97L13.02 8.3l-6.35 2.53q-.63.26-1.14.69L24 18.9zM4 14.78q0-.58.15-1.12l18.6 7.44v22.39a6 6 0 0 1-1.07-.32l-15-6A4.25 4.25 0 0 1 4 33.21zm22.32 28.39q-.52.2-1.07.32v-22.4l18.6-7.43q.15.54.15 1.12v18.44c0 1.74-1.06 3.3-2.67 3.94z"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="146" y="672.25" font-weight="700" fill="#33475f">New, refurbished</tspan><tspan x="146" y="701.75" font-weight="700" fill="#33475f">or reset device</tspan></text>
+</g>
+<g id="the-waypoint-becomes-the-destination-36" data-name="the-waypoint-becomes-the-destination-36">
+<rect x="35" y="392" width="402" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="391.5" width="400" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="390" width="400" height="170" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(50.32 406.32) scale(1.52830)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="136" y="424" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">Ungoverned</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2"><tspan x="136" y="454" font-weight="700" fill="#b01616">The waypoint becomes</tspan><tspan x="136" y="482.32" font-weight="700" fill="#b01616">the destination</tspan></text>
+<text x="58" y="515.82" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="400" fill="#1f2a44">No exit plan, no refresh trigger</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M380 225L539.1 225" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M536.5 212L556 225L536.5 238Z" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" text-anchor="middle"><tspan x="466" y="178" font-weight="700" fill="#a04a00">minimal user</tspan><tspan x="466" y="200.43" font-weight="700" fill="#a04a00">impact</tspan></text>
+<path d="M964 300L1127.8 300" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1125.0 286L1146 300L1125.0 314Z" fill="#0a7a4b"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" text-anchor="middle"><tspan x="1055" y="210" font-weight="700" fill="#076540">at refresh or</tspan><tspan x="1055" y="232.43" font-weight="700" fill="#076540">rebuild (reset</tspan><tspan x="1055" y="254.85" font-weight="700" fill="#076540">required)</tspan></text>
+<path d="M380 695L1127.8 695" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1125.0 681L1146 695L1125.0 709Z" fill="#0a7a4b"/>
+<text x="760" y="676" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#076540" text-anchor="middle">default</text>
+<path d="M600 468L600 500L456.9 500" stroke="#c81e1e" stroke-width="6" fill="none" stroke-linejoin="round" stroke-dasharray="10 7"/>
+<path d="M459.5 487L440 500L459.5 513Z" fill="#c81e1e"/>
+</g>
+</svg>

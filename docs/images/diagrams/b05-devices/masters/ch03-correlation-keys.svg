@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="780" viewBox="0 0 1536 780" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">The keys that link each record</title>
+<desc id="figure-desc">A table with four columns: record, its own key, link to Entra ID, and hardware link. Procurement and CMDB: asset tag or purchase order line; no Entra link; serial number. Windows Autopilot registration: registration ID; no reliable link, because the Entra device ID property is being deprecated; serial number plus group tag and purchase order ID. Microsoft Entra ID device object: object ID and deviceId; is the anchor; no serial number on the object. Intune managed device: Intune device ID; azureADDeviceId; serialNumber. Defender for Endpoint machine: machine ID; aadDeviceId, only when Entra joined; no serial in the machine API. Azure Arc machine: Azure resource ID; managed identity principal ID; serial number in detected properties.</desc>
+<metadata id="figure-record">
+  <fmw:id>b05-devices/ch03-correlation-keys</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b05-devices/03-where-device-and-server-data-lives.md</fmw:used-in>
+  <fmw:source>docs/books/b05-devices/03-where-device-and-server-data-lives.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b05-devices/svg/ch03-correlation-keys.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f3f8c"/><stop offset="1" stop-color="#082a63"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient></defs>
+<rect id="background" width="1536" height="780" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">The Keys That Link Each Record</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The Entra device ID links the Microsoft records. The serial number links them to procurement.</text>
+</g>
+<g id="table" data-name="table">
+<path d="M36 190V142a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V190Z" fill="url(#hN)"/>
+<text x="120" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff">Record</text>
+<text x="446" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff">Its own key</text>
+<text x="756" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff">Link to Entra ID</text>
+<text x="1176" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff">Hardware link</text>
+</g>
+<g id="procurement-and-cmdb" data-name="procurement-and-cmdb">
+<rect x="36" y="190" width="1464" height="92" rx="0" fill="#fff"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(54 212) scale(1)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-blue)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="120" y="244.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#0b2a5b">Procurement and CMDB</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="446" y="229.62" font-weight="500" fill="#1f2a44">Asset tag or purchase</tspan><tspan x="446" y="258.22" font-weight="500" fill="#1f2a44">order line</tspan></text>
+<text x="756" y="243.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">None</text>
+<text x="1176" y="243.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Serial number</text>
+<g id="connector-1">
+<path d="M36 282L1500 282" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="windows-autopilot-registration" data-name="windows-autopilot-registration">
+<rect x="36" y="282" width="1464" height="92" rx="0" fill="#f6f9fe"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(54 304) scale(1)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-blue)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#0d55d8"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="120" y="321.33" font-weight="700" fill="#0b2a5b">Windows Autopilot</tspan><tspan x="120" y="351.23" font-weight="700" fill="#0b2a5b">registration</tspan></text>
+<text x="446" y="335.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="500" fill="#1f2a44">Registration ID</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="756" y="321.62" font-weight="400" fill="#1f2a44">None reliable: the property is being</tspan><tspan x="756" y="350.22" font-weight="400" fill="#1f2a44">deprecated</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="1176" y="321.62" font-weight="400" fill="#1f2a44">Serial number, group tag,</tspan><tspan x="1176" y="350.22" font-weight="400" fill="#1f2a44">purchase order ID</tspan></text>
+<g id="connector-2">
+<path d="M36 374L1500 374" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="microsoft-entra-id-device-object" data-name="microsoft-entra-id-device-object">
+<rect x="36" y="374" width="1464" height="92" rx="0" fill="#fff"/>
+<g id="icon-entra-id-1" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(54 396) scale(2.66667)">
+<path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
+  <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
+  <polygon points="4.636 10.199 4.688 10.231 9 12.927 9.001 12.927 9.001 12.927 9.001 5.276 9 5.275 4.636 10.199" fill="#cbf8ff"/>
+  <path d="m17.324,12.078c.751-.469.902-1.457.323-2.111l-4.921-5.551c-.397-.185-.842-.291-1.313-.291-.925,0-1.752.399-2.302,1.026l-.109.123h0s4.364,4.924,4.364,4.924h0s0,0,0,0l-4.365,2.728v4.073c.287,0,.573-.078.823-.234l7.5-4.688Z" fill="#074793"/>
+  <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
+  <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
+</g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="120" y="413.33" font-weight="700" fill="#0b2a5b">Microsoft Entra ID device</tspan><tspan x="120" y="443.23" font-weight="700" fill="#0b2a5b">object</tspan></text>
+<text x="446" y="427.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="500" fill="#1f2a44">Object ID and deviceId</text>
+<text x="756" y="427.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Is the anchor</text>
+<text x="1176" y="427.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">None on the object</text>
+<g id="connector-3">
+<path d="M36 466L1500 466" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="intune-managed-device" data-name="intune-managed-device">
+<rect x="36" y="466" width="1464" height="92" rx="0" fill="#f6f9fe"/>
+<g id="icon-intune-1" data-icon-id="microsoft:azure:intune" data-icon-sha256="a90c553f57031340c6ef44e3773c0a49249f9783eb26d83a6590b95c5370fb04" transform="translate(54 488) scale(2.66667)">
+<defs><linearGradient id="icon-intune-1-aaede26b-698f-4a65-b6db-859d207e2da6" x1="8.05" y1="11.32" x2="8.05" y2="1.26" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0078d4" /><stop offset="0.82" stop-color="#5ea0ef" /></linearGradient><linearGradient id="icon-intune-1-bc54987f-34ba-4701-8ce4-6eca10aff9e9" x1="8.05" y1="15.21" x2="8.05" y2="11.32" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1490df" /><stop offset="0.98" stop-color="#1f56a3" /></linearGradient><linearGradient id="icon-intune-1-a5434fd8-c18c-472c-be91-f2aa070858b7" x1="8.05" y1="7.87" x2="8.05" y2="4.94" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#d2ebff" /><stop offset="1" stop-color="#f0fffd" /></linearGradient></defs><rect x="0.5" y="1.26" width="15.1" height="10.06" rx="0.5" fill="url(#icon-intune-1-aaede26b-698f-4a65-b6db-859d207e2da6)" /><rect x="1.34" y="2.1" width="13.42" height="8.39" rx="0.28" fill="#fff" /><path d="M11.08,14.37c-1.5-.23-1.56-1.31-1.55-3h-3c0,1.74-.06,2.82-1.55,3a.87.87,0,0,0-.74.84h7.54A.88.88,0,0,0,11.08,14.37Z" fill="url(#icon-intune-1-bc54987f-34ba-4701-8ce4-6eca10aff9e9)" /><path d="M17.17,5.91H10.29a2.31,2.31,0,1,0,0,.92H11v9.58a.33.33,0,0,0,.33.33h5.83a.33.33,0,0,0,.33-.33V6.24A.33.33,0,0,0,17.17,5.91Z" fill="#32bedd" /><rect x="11.62" y="6.82" width="5.27" height="8.7" rx="0.12" fill="#fff" /><circle cx="8.05" cy="6.41" r="1.46" opacity="0.9" fill="url(#icon-intune-1-a5434fd8-c18c-472c-be91-f2aa070858b7)" /><path d="M14.88,10.82,13.76,9.7a.06.06,0,0,0-.1.05v.68a.06.06,0,0,1-.06.06H11v.83H13.6a.06.06,0,0,1,.06.06v.69a.06.06,0,0,0,.1,0L14.88,11A.12.12,0,0,0,14.88,10.82Z" fill="#0078d4" />
+</g>
+<text x="120" y="520.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#0b2a5b">Intune managed device</text>
+<text x="446" y="519.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="500" fill="#1f2a44">Intune device ID</text>
+<text x="756" y="519.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">azureADDeviceId</text>
+<text x="1176" y="519.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">serialNumber</text>
+<g id="connector-4">
+<path d="M36 558L1500 558" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="defender-for-endpoint-machine" data-name="defender-for-endpoint-machine">
+<rect x="36" y="558" width="1464" height="92" rx="0" fill="#fff"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(54 580) scale(1)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-blue)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="120" y="597.33" font-weight="700" fill="#0b2a5b">Defender for Endpoint</tspan><tspan x="120" y="627.23" font-weight="700" fill="#0b2a5b">machine</tspan></text>
+<text x="446" y="611.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="500" fill="#1f2a44">Machine ID</text>
+<text x="756" y="611.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">aadDeviceId, only when Entra joined</text>
+<text x="1176" y="611.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">None in the machine API</text>
+<g id="connector-5">
+<path d="M36 650L1500 650" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="azure-arc-machine" data-name="azure-arc-machine">
+<rect x="36" y="650" width="1464" height="92" rx="0" fill="#f6f9fe"/>
+<g id="icon-azure-arc-1" data-icon-id="microsoft:azure:arc" data-icon-sha256="00f4a57d6e0391bec619a9298d114f783dbb7dd4165d44242202ca37d00d9bfa" transform="translate(54 672) scale(2.66667)">
+<defs><linearGradient id="icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313" x1="-1194.321" y1="9.128" x2="-1190.755" y2="9.128" gradientTransform="matrix(-1, 0, 0, 1, -1179.887, 0)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#32bedd" /><stop offset="0.998" stop-color="#9cebff" stop-opacity="0.5" /></linearGradient><linearGradient id="icon-azure-arc-1-e690cc62-d1a2-4325-90ca-ac2fe51a5b58" x1="80.363" y1="9.135" x2="83.929" y2="9.135" gradientTransform="translate(-76.796)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#005ba1" /><stop offset="0.998" stop-color="#005ba1" stop-opacity="0" /></linearGradient><linearGradient id="icon-azure-arc-1-ff649864-6b4c-4fa8-bcca-c12b2b910f3c" x1="3.555" y1="9.326" x2="14.434" y2="9.326" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#005ba1" /><stop offset="0.974" stop-color="#32bedd" /></linearGradient></defs><g id="icon-azure-arc-1-a826c017-5e9e-4208-897f-2ade2eb58cd6"><polygon points="7.132 4.469 3.567 6.542 0 4.468 3.567 2.395 7.132 4.469" fill="#5ea0ef" /><polygon points="7.132 13.794 3.566 11.735 3.566 15.867 7.132 13.794" fill="#005ba1" /><polygon points="3.567 6.542 3.566 6.541 3.566 6.542 0 4.468 0 13.801 3.566 15.874 7.132 13.801 7.132 13.794 3.566 15.867 3.566 11.735 7.132 13.794 7.132 4.469 3.567 6.542" fill="#0078d4" /><polygon points="10.868 4.469 14.433 6.542 18 4.468 14.433 2.395 10.868 4.469" fill="#9cebff" /><polygon points="10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794" fill="#32bedd" /><polygon points="14.433 6.535 14.434 6.535 14.434 6.535 14.434 11.728 10.868 13.794 10.868 4.462 14.433 6.535" fill="url(#icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313)" /><polygon points="10.868 4.469 14.433 6.542 18 4.468 14.433 2.395 10.868 4.469" fill="#9cebff" /><polygon points="14.433 6.542 10.868 4.469 10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794 10.868 13.801 14.434 15.874 18 13.801 18 4.468 18 4.468 14.433 6.542" fill="#50e6ff" /><polygon points="10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794" fill="#32bedd" /><polygon points="14.433 6.535 14.434 6.535 14.434 6.535 14.434 11.728 10.868 13.794 10.868 4.462 14.433 6.535" fill="url(#icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313)" /><polygon points="3.567 6.541 3.566 6.541 3.566 6.541 3.566 11.734 7.132 13.801 7.132 4.469 3.567 6.541" fill="url(#icon-azure-arc-1-e690cc62-d1a2-4325-90ca-ac2fe51a5b58)" /><path d="M14.423,10.126c-.624,1.556-3.066,2.584-5.348,2.584l-.081,0-.08,0c-2.282,0-4.724-1.028-5.348-2.584,0,0-.025-1.561,0-1.713C4.02,10.15,6.4,11.435,8.859,11.435l.135,0,.136,0c2.455,0,4.839-1.285,5.293-3.022C14.448,8.565,14.423,10.126,14.423,10.126ZM13.4,5.942A6.653,6.653,0,0,1,9.13,7.416l-.136,0-.135,0a6.656,6.656,0,0,1-4.267-1.47l-.856.5C4.553,7.809,6.8,8.69,8.914,8.69h.161c2.115,0,4.366-.883,5.181-2.251Z" fill="url(#icon-azure-arc-1-ff649864-6b4c-4fa8-bcca-c12b2b910f3c)" /></g>
+</g>
+<text x="120" y="704.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#0b2a5b">Azure Arc machine</text>
+<text x="446" y="703.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="500" fill="#1f2a44">Azure resource ID</text>
+<text x="756" y="703.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Managed identity principal ID</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="1176" y="689.62" font-weight="400" fill="#1f2a44">Serial number in detected</tspan><tspan x="1176" y="718.22" font-weight="400" fill="#1f2a44">properties</tspan></text>
+<g id="connector-6">
+<path d="M36 742L1500 742" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="grid" data-name="grid">
+<g id="connector-7">
+<path d="M426 190L426 742" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-8">
+<path d="M736 190L736 742" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-9">
+<path d="M1156 190L1156 742" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<rect x="36" y="132" width="1464" height="610" rx="10" fill="none" stroke="#8fb2e6" stroke-width="1.8"/>
+</g>
+</svg>

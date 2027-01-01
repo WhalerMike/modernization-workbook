@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="800" viewBox="0 0 1536 800" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Seven phases, each with an exit gate</title>
+<desc id="figure-desc">Seven cards in a chain, phases 1 to 4 left to right and phases 5 to 7 right to left below them, each with a phase number, focus, typical duration and the exit gate. Phase 1, gray, inventory and classify, 3 to 5 weeks, gate: a decision record for every setting and a captured baseline. Phase 2, orange, coexistence planning, 2 to 3 weeks, gate: pilot devices enrolled and co-managed, one authority per workload. Phase 3, blue, baseline authoring, 3 to 4 weeks, gate: policies built, unassigned and peer reviewed. Phase 4, blue, pilot, 4 to 6 weeks, gate: no unexplained conflicts on a representative five percent. Phase 5, blue, workload cutover in four waves, 8 to 12 weeks, gate: each wave watched 72 hours before the next. Phase 6, purple, verification and residual cleanup, about 2 weeks, gate: residual settings cleared and evidence collected. Phase 7, green, formal retirement, about 2 weeks plus a 90-day retention window, gate: GPOs archived and deleted, only dated exceptions remain. A red card beside the chain reads: rollback while a phase is open, remove assignments, return the slider, re-enable the link.</desc>
+<metadata id="figure-record">
+  <fmw:id>b05-devices/ch08-migration-phases</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b05-devices/08-gpo-to-intune-policy-migration.md</fmw:used-in>
+  <fmw:source>docs/books/b05-devices/08-gpo-to-intune-policy-migration.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b05-devices/svg/ch08-migration-phases.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="cl-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#2c86f5"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="800" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Seven Phases, Each With an Exit Gate</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The bullets in each card are what must be true before the next phase starts.</text>
+</g>
+<g id="1-inventory-and-classify" data-name="1-inventory-and-classify">
+<rect x="35" y="136" width="344" height="293" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="342" height="291.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="342" height="290" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="72" cy="174" r="23" fill="#5b6f8c"/>
+<text x="72" y="182.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="106" y="181" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="600" fill="#5b6f8c">3 to 5 weeks</text>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(309 153) scale(1.12)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#33486e" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#33486e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="56" y="238" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#33475f">Inventory and classify</text>
+<circle cx="63.38" cy="272.9" r="3.66" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="78.42" y="280" font-weight="400" fill="#1f2a44">A decision record for every</tspan><tspan x="78.42" y="307.52" font-weight="400" fill="#1f2a44">setting</tspan></text>
+<circle cx="63.38" cy="334.39" r="3.66" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="78.42" y="341.49" font-weight="400" fill="#1f2a44">Effective-policy baseline per</tspan><tspan x="78.42" y="369.01" font-weight="400" fill="#1f2a44">tier</tspan></text>
+</g>
+<g id="2-coexistence-planning" data-name="2-coexistence-planning">
+<rect x="409" y="136" width="344" height="293" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="410" y="135.5" width="342" height="291.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="410" y="134" width="342" height="290" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<circle cx="446" cy="174" r="23" fill="#d96a10"/>
+<text x="446" y="182.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="480" y="181" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="600" fill="#d96a10">2 to 3 weeks</text>
+<g id="icon-people2-1" data-fmw-original="fmw:color:people2" transform="translate(683 153) scale(1.12)"><circle cx="35.5" cy="17" r="6" fill="#ea6f0c"/><path d="M25.5 38.8V36.37C25.5 28.59 30.3 26 35.5 26S45.5 28.59 45.5 36.37V38.8Q45.5 41 43.3 41H27.7Q25.5 41 25.5 38.8Z" fill="#ea6f0c"/><circle cx="18" cy="13.5" r="8.4" fill="url(#ci-orange)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M3.5 40.8V37.44C3.5 28.11 10.46 25 18 25S32.5 28.11 32.5 37.44V40.8Q32.5 43 30.3 43H5.7Q3.5 43 3.5 40.8Z" fill="url(#ci-orange)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="430" y="238" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#a04a00">Coexistence planning</text>
+<circle cx="437.38" cy="272.9" r="3.66" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="452.43" y="280" font-weight="400" fill="#1f2a44">Pilot devices enrolled and</tspan><tspan x="452.43" y="307.52" font-weight="400" fill="#1f2a44">co-managed</tspan></text>
+<circle cx="437.38" cy="334.39" r="3.66" fill="#d96a10"/>
+<text x="452.43" y="341.49" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">One authority per workload</text>
+</g>
+<g id="3-baseline-authoring" data-name="3-baseline-authoring">
+<rect x="783" y="136" width="344" height="293" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="784" y="135.5" width="342" height="291.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="784" y="134" width="342" height="290" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="820" cy="174" r="23" fill="#1158dc"/>
+<text x="820" y="182.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="854" y="181" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="600" fill="#1158dc">3 to 4 weeks</text>
+<g id="icon-doc-check-1" data-fmw-original="fmw:color:doc-check" transform="translate(1057 153) scale(1.12)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-blue)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-blue)"/><path d="M15.5 18.5H27M15.5 25H24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 34L24.6 38.4L33 29" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="804" y="238" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#0b3fb8">Baseline authoring</text>
+<circle cx="811.38" cy="272.9" r="3.66" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="826.42" y="280" font-weight="400" fill="#1f2a44">Policies built, unassigned,</tspan><tspan x="826.42" y="307.52" font-weight="400" fill="#1f2a44">peer reviewed</tspan></text>
+</g>
+<g id="4-pilot" data-name="4-pilot">
+<rect x="1157" y="136" width="344" height="293" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1158" y="135.5" width="342" height="291.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1158" y="134" width="342" height="290" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="1194" cy="174" r="23" fill="#1158dc"/>
+<text x="1194" y="182.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="1228" y="181" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="600" fill="#1158dc">4 to 6 weeks</text>
+<g id="icon-fluent-rocket-48-filled-1" data-fmw-icon="fluent/rocket_48_filled.svg" data-fmw-icon-sha256="0d2b53b75c16ca861dcbeedb3bacd8d2deb1846f1a8216d7abc76b5b14a13d31" transform="translate(1426.05 148.05) scale(1.33110)" fill="url(#ci-blue)"><path d="M14.37 38.87a1.25 1.25 0 0 1 1.76 1.76l-2.5 2.5a1.25 1.25 0 1 1-1.76-1.76zm-3.5-3.5a1.25 1.25 0 0 1 1.76 1.76l-4.5 4.5a1.25 1.25 0 1 1-1.76-1.76zM36.75 5C40.2 5 43 7.8 43 11.25v1.54c0 4.3-1.71 8.44-4.76 11.49l-1.35 1.34a7.25 7.25 0 0 1-1 9l-3 3.01c-.5.5-1.29.5-1.77 0l-3.14-3.13c-1.27.98-3.11.89-4.28-.28l-.42-.43-2.21 3.61a1.25 1.25 0 0 1-1.95.23l-8.75-8.75a1.25 1.25 0 0 1 .23-1.95l3.6-2.2-.42-.43a3.25 3.25 0 0 1-.28-4.28l-3.13-3.14a1.25 1.25 0 0 1 0-1.76l3-3.01a7.25 7.25 0 0 1 9-1l1.35-1.35A16.3 16.3 0 0 1 35.22 5zM7.37 31.87a1.25 1.25 0 1 1 1.76 1.76l-2.5 2.5a1.25 1.25 0 1 1-1.76-1.76zM35.2 7.5c-3.64 0-7.14 1.45-9.72 4.03l-9.94 9.94c-.3.3-.3.77 0 1.06l9.92 9.92c.3.3.77.3 1.06 0l9.94-9.94a13.8 13.8 0 0 0 4.03-9.72v-1.54a3.75 3.75 0 0 0-3.75-3.75zm-5.71 6a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
+<text x="1178" y="238" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#0b3fb8">Pilot</text>
+<circle cx="1185.38" cy="272.9" r="3.66" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="1200.42" y="280" font-weight="400" fill="#1f2a44">No unexplained conflicts on</tspan><tspan x="1200.42" y="307.52" font-weight="400" fill="#1f2a44">a representative 5%</tspan></text>
+</g>
+<g id="5-workload-cutover-in-four-waves" data-name="5-workload-cutover-in-four-waves">
+<rect x="1157" y="490" width="344" height="273" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1158" y="489.5" width="342" height="271.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1158" y="488" width="342" height="270" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="1194" cy="528" r="23" fill="#1158dc"/>
+<text x="1194" y="536.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="1228" y="535" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="600" fill="#1158dc">8 to 12 weeks</text>
+<g id="icon-fluent-arrow-sync-24-filled-1" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(1426.05 502.05) scale(2.66220)" fill="url(#ci-blue)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2"><tspan x="1178" y="592" font-weight="700" fill="#0b3fb8">Workload cutover in</tspan><tspan x="1178" y="620.32" font-weight="700" fill="#0b3fb8">four waves</tspan></text>
+<circle cx="1185.38" cy="654.9" r="3.66" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="1200.42" y="662" font-weight="400" fill="#1f2a44">Each wave watched 72</tspan><tspan x="1200.42" y="689.52" font-weight="400" fill="#1f2a44">hours before the next</tspan></text>
+</g>
+<g id="6-verification-and-residual-cleanup" data-name="6-verification-and-residual-cleanup">
+<rect x="783" y="490" width="344" height="273" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="784" y="489.5" width="342" height="271.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="784" y="488" width="342" height="270" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<circle cx="820" cy="528" r="23" fill="#6a35e0"/>
+<text x="820" y="536.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="854" y="535" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="600" fill="#6a35e0">About 2 weeks</text>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(1057 507) scale(1.12)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-purple)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2"><tspan x="804" y="592" font-weight="700" fill="#5a1fcf">Verification and residual</tspan><tspan x="804" y="620.32" font-weight="700" fill="#5a1fcf">cleanup</tspan></text>
+<circle cx="811.38" cy="654.9" r="3.66" fill="#6a35e0"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="826.42" y="662" font-weight="400" fill="#1f2a44">Residual settings cleared,</tspan><tspan x="826.42" y="689.52" font-weight="400" fill="#1f2a44">evidence filed</tspan></text>
+</g>
+<g id="7-formal-retirement" data-name="7-formal-retirement">
+<rect x="409" y="490" width="344" height="273" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="410" y="489.5" width="342" height="271.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="410" y="488" width="342" height="270" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<circle cx="446" cy="528" r="23" fill="#0a7a4b"/>
+<text x="446" y="536.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+<text x="480" y="535" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="600" fill="#0a7a4b">2 weeks + 90 days</text>
+<g id="icon-fluent-archive-48-filled-1" data-fmw-icon="fluent/archive_48_filled.svg" data-fmw-icon-sha256="fc7bf5cb388bd6c247e787641ed08f9ac109e23b4023ac67b8e17b03b8dc6469" transform="translate(678.05 502.05) scale(1.33110)" fill="url(#ci-green)"><path d="M8 17.4q.48.1 1 .1h30q.52 0 1-.1v18.35C40 39.2 37.2 42 33.75 42h-19.5A6.25 6.25 0 0 1 8 35.75zM20.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5zM39 6a3 3 0 0 1 3 3v3.5a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/></g>
+<text x="430" y="592" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#076540">Formal retirement</text>
+<circle cx="437.38" cy="626.9" r="3.66" fill="#0a7a4b"/>
+<text x="452.43" y="634" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">GPOs archived and deleted</text>
+<circle cx="437.38" cy="660.88" r="3.66" fill="#0a7a4b"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="452.43" y="667.97" font-weight="400" fill="#1f2a44">Only dated exceptions</tspan><tspan x="452.43" y="695.49" font-weight="400" fill="#1f2a44">remain</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M381 279L394 279" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M392.0 269.0L407 279.0L392.0 289.0Z" fill="#5b6f8c"/>
+<path d="M755 279L768 279" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M766.0 269.0L781 279.0L766.0 289.0Z" fill="#5b6f8c"/>
+<path d="M1129 279L1142 279" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1140.0 269.0L1155 279.0L1140.0 289.0Z" fill="#5b6f8c"/>
+<path d="M1329 428L1329 468.4" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1317 466.0L1329 484L1341 466.0Z" fill="#5b6f8c"/>
+<path d="M1155 623L1142 623" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1144.0 613.0L1129 623.0L1144.0 633.0Z" fill="#5b6f8c"/>
+<path d="M781 623L768 623" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M770.0 613.0L755 623.0L770.0 633.0Z" fill="#5b6f8c"/>
+</g>
+<g id="rollback-36" data-name="rollback-36">
+<rect x="35" y="490" width="344" height="273" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="489.5" width="342" height="271.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="488" width="342" height="270" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-undo-48-filled-1" data-fmw-icon="fluent/arrow_undo_48_filled.svg" data-fmw-icon-sha256="a668e1b5d9413b2af7a3f4dc8d26c1aeec8d9b6db7a86c9f04f648d144868767" transform="translate(50.69 504.69) scale(1.42970)" fill="url(#ci-red)"><path d="M7 5.5a1.5 1.5 0 1 1 3 0v11.48l7.9-8.06c5.57-6.3 14.95-6.16 19.93-.67 5 5.52 3.38 13.31.03 17.23h-.01l-2.26 2.55-2.54 2.54-4.24 4.16-8.25 8.33-.5.5a1.5 1.5 0 1 1-2.12-2.12l.5-.5 8.25-8.34 4.25-4.17 2.47-2.46 2.18-2.46c2.63-3.09 3.74-9.14.02-13.24-3.74-4.12-11.05-4.37-15.49.67l-.02.03L12.22 19H23.5a1.5 1.5 0 1 1 0 3h-15A1.5 1.5 0 0 1 7 20.5z"/></g>
+<text x="132" y="522" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">Any open phase</text>
+<text x="132" y="552" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#b01616">Rollback</text>
+<circle cx="65.38" cy="590.4" r="3.66" fill="#c81e1e"/>
+<text x="80.42" y="597.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Remove assignments</text>
+<circle cx="65.38" cy="624.38" r="3.66" fill="#c81e1e"/>
+<text x="80.42" y="631.47" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Return the slider</text>
+<circle cx="65.38" cy="658.35" r="3.66" fill="#c81e1e"/>
+<text x="80.42" y="665.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Re-enable the GPO link</text>
+</g>
+</svg>

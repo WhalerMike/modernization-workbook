@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1124" viewBox="0 0 1536 1124" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Where one GPO setting lands</title>
+<desc id="figure-desc">A decision tree that starts from a gray pill, one GPO setting from the inventory. Question 1, still required in the target operating model: if no, a green card, retire, do not trangray, obsolete, redundant or high-risk. If yes, question 2, native equivalent in the settings catalog or Endpoint security: if yes, a blue card, migrate to an Intune policy, settings catalog including ADMX, or an Endpoint security policy. If no, question 3, a cloud-native pattern that replaces the need rather than the setting: if yes, a blue card, replace with a cloud-native pattern such as Known Folder Move, Universal Print, Windows LAPS or update rings. If no, question 4, can a script enforce and prove it: if yes, an orange interim card, remediation script, detect and fix, licensed per user. If no, a red card, dated exception with owner, reason and review date, where the GPO stays linked for that population only.</desc>
+<metadata id="figure-record">
+  <fmw:id>b05-devices/ch07-setting-dispositions</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b05-devices/07-the-gpo-sunset-program.md</fmw:used-in>
+  <fmw:source>docs/books/b05-devices/07-the-gpo-sunset-program.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b05-devices/svg/ch07-setting-dispositions.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="1124" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Where One GPO Setting Lands</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Ask four questions in order. Stop at the first answer that fits.</text>
+<rect x="110.53" y="118" width="438.95" height="43.7" rx="21.85" fill="#fff" stroke="#8fa3bd" stroke-width="1.6"/>
+<text x="330" y="147.9" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#33475f" text-anchor="middle">One GPO setting from the inventory</text>
+</g>
+<g id="still-required" data-name="still-required">
+<rect x="59" y="224" width="542" height="135" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="60" y="223.5" width="540" height="133.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="60" y="222" width="540" height="132" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<circle cx="106" cy="288" r="30" fill="#d96a10"/>
+<text x="106" y="298.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="33.08" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="156" y="280" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">Still required?</text>
+<text x="156" y="316" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">In the target operating model</text>
+</g>
+<g id="do-not-translate-830" data-name="do-not-translate-830">
+<rect x="829" y="216" width="672" height="151" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="830" y="215.5" width="670" height="149.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="830" y="214" width="670" height="148" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-archive-48-filled-1" data-fmw-icon="fluent/archive_48_filled.svg" data-fmw-icon-sha256="fc7bf5cb388bd6c247e787641ed08f9ac109e23b4023ac67b8e17b03b8dc6469" transform="translate(843.40 229.40) scale(1.77480)" fill="url(#ci-green)"><path d="M8 17.4q.48.1 1 .1h30q.52 0 1-.1v18.35C40 39.2 37.2 42 33.75 42h-19.5A6.25 6.25 0 0 1 8 35.75zM20.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5zM39 6a3 3 0 0 1 3 3v3.5a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/></g>
+<text x="940" y="248" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Retire</text>
+<text x="940" y="278" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">Do not translate</text>
+<text x="940" y="312.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Obsolete, redundant or high-risk</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M604 288L807.8 288" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M805.0 274L826 288L805.0 302Z" fill="#0a7a4b"/>
+<text x="715" y="270" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#076540" text-anchor="middle">no</text>
+<path d="M330 356L330 386.4" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M318 384.0L330 402L342 384.0Z" fill="#5b6f8c"/>
+<rect x="341" y="366.54" width="56.1" height="33.35" rx="5" fill="#fff"/>
+<text x="350" y="390" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#33475f">yes</text>
+<path d="M604 472L807.8 472" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M805.0 458L826 472L805.0 486Z" fill="#1158dc"/>
+<text x="715" y="454" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#0b3fb8" text-anchor="middle">yes</text>
+<path d="M330 540L330 570.4" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M318 568.0L330 586L342 568.0Z" fill="#5b6f8c"/>
+<rect x="341" y="550.54" width="47.36" height="33.35" rx="5" fill="#fff"/>
+<text x="350" y="574" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#33475f">no</text>
+<path d="M604 656L807.8 656" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M805.0 642L826 656L805.0 670Z" fill="#1158dc"/>
+<text x="715" y="638" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#0b3fb8" text-anchor="middle">yes</text>
+<path d="M330 724L330 754.4" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M318 752.0L330 770L342 752.0Z" fill="#5b6f8c"/>
+<rect x="341" y="734.54" width="47.36" height="33.35" rx="5" fill="#fff"/>
+<text x="350" y="758" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#33475f">no</text>
+<path d="M604 840L807.8 840" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M805.0 826L826 840L805.0 854Z" fill="#d96a10"/>
+<text x="715" y="822" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#a04a00" text-anchor="middle">yes</text>
+<path d="M330 908L330 938.4" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M318 936.0L330 954L342 936.0Z" fill="#c81e1e"/>
+<rect x="341" y="918.54" width="47.36" height="33.35" rx="5" fill="#fff"/>
+<text x="350" y="942" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#b01616">no</text>
+<path d="M330 170L330 203.7" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M319 201.5L330 218L341 201.5Z" fill="#5b6f8c"/>
+</g>
+<g id="native-equivalent" data-name="native-equivalent">
+<rect x="59" y="408" width="542" height="135" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="60" y="407.5" width="540" height="133.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="60" y="406" width="540" height="132" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<circle cx="106" cy="472" r="30" fill="#d96a10"/>
+<text x="106" y="482.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="33.08" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="156" y="464" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">Native equivalent?</text>
+<text x="156" y="500" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Settings catalog or Endpoint security</text>
+</g>
+<g id="intune-policy-830" data-name="intune-policy-830">
+<rect x="829" y="400" width="672" height="151" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="830" y="399.5" width="670" height="149.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="830" y="398" width="670" height="148" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-intune-1" data-icon-id="microsoft:azure:intune" data-icon-sha256="a90c553f57031340c6ef44e3773c0a49249f9783eb26d83a6590b95c5370fb04" transform="translate(850 420) scale(4)">
+<defs><linearGradient id="icon-intune-1-aaede26b-698f-4a65-b6db-859d207e2da6" x1="8.05" y1="11.32" x2="8.05" y2="1.26" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0078d4" /><stop offset="0.82" stop-color="#5ea0ef" /></linearGradient><linearGradient id="icon-intune-1-bc54987f-34ba-4701-8ce4-6eca10aff9e9" x1="8.05" y1="15.21" x2="8.05" y2="11.32" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1490df" /><stop offset="0.98" stop-color="#1f56a3" /></linearGradient><linearGradient id="icon-intune-1-a5434fd8-c18c-472c-be91-f2aa070858b7" x1="8.05" y1="7.87" x2="8.05" y2="4.94" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#d2ebff" /><stop offset="1" stop-color="#f0fffd" /></linearGradient></defs><rect x="0.5" y="1.26" width="15.1" height="10.06" rx="0.5" fill="url(#icon-intune-1-aaede26b-698f-4a65-b6db-859d207e2da6)" /><rect x="1.34" y="2.1" width="13.42" height="8.39" rx="0.28" fill="#fff" /><path d="M11.08,14.37c-1.5-.23-1.56-1.31-1.55-3h-3c0,1.74-.06,2.82-1.55,3a.87.87,0,0,0-.74.84h7.54A.88.88,0,0,0,11.08,14.37Z" fill="url(#icon-intune-1-bc54987f-34ba-4701-8ce4-6eca10aff9e9)" /><path d="M17.17,5.91H10.29a2.31,2.31,0,1,0,0,.92H11v9.58a.33.33,0,0,0,.33.33h5.83a.33.33,0,0,0,.33-.33V6.24A.33.33,0,0,0,17.17,5.91Z" fill="#32bedd" /><rect x="11.62" y="6.82" width="5.27" height="8.7" rx="0.12" fill="#fff" /><circle cx="8.05" cy="6.41" r="1.46" opacity="0.9" fill="url(#icon-intune-1-a5434fd8-c18c-472c-be91-f2aa070858b7)" /><path d="M14.88,10.82,13.76,9.7a.06.06,0,0,0-.1.05v.68a.06.06,0,0,1-.06.06H11v.83H13.6a.06.06,0,0,1,.06.06v.69a.06.06,0,0,0,.1,0L14.88,11A.12.12,0,0,0,14.88,10.82Z" fill="#0078d4" />
+</g>
+<text x="940" y="432" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Migrate</text>
+<text x="940" y="462" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Intune policy</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="940" y="496.5" font-weight="400" fill="#1f2a44">Settings catalog, including ADMX, or an Endpoint</tspan><tspan x="940" y="524.45" font-weight="400" fill="#1f2a44">security policy</tspan></text>
+</g>
+<g id="cloud-native-pattern" data-name="cloud-native-pattern">
+<rect x="59" y="592" width="542" height="135" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="60" y="591.5" width="540" height="133.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="60" y="590" width="540" height="132" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<circle cx="106" cy="656" r="30" fill="#d96a10"/>
+<text x="106" y="666.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="33.08" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="156" y="648" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">Cloud-native pattern?</text>
+<text x="156" y="684" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Replaces the need, not the setting</text>
+</g>
+<g id="cloud-native-pattern-830" data-name="cloud-native-pattern-830">
+<rect x="829" y="584" width="672" height="151" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="830" y="583.5" width="670" height="149.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="830" y="582" width="670" height="148" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(850 604) scale(1.5)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-blue)"/></g>
+<text x="940" y="616" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Replace</text>
+<text x="940" y="646" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Cloud-native pattern</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="940" y="680.5" font-weight="400" fill="#1f2a44">Known Folder Move, Universal Print, Windows LAPS,</tspan><tspan x="940" y="708.45" font-weight="400" fill="#1f2a44">update rings</tspan></text>
+</g>
+<g id="can-a-script-enforce-and-prove-it" data-name="can-a-script-enforce-and-prove-it">
+<rect x="59" y="776" width="542" height="135" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="60" y="775.5" width="540" height="133.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="60" y="774" width="540" height="132" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<circle cx="106" cy="840" r="30" fill="#d96a10"/>
+<text x="106" y="850.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="33.08" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="156" y="850" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#a04a00">Can a script enforce and prove it?</text>
+</g>
+<g id="remediation-script-830" data-name="remediation-script-830">
+<rect x="829" y="768" width="672" height="151" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="830" y="767.5" width="670" height="149.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="830" y="766" width="670" height="148" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-sync-24-filled-1" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(843.40 781.40) scale(3.54960)" fill="url(#ci-orange)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<text x="940" y="800" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Interim</text>
+<text x="940" y="830" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Remediation script</text>
+<text x="940" y="864.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Detect and fix; licensed per user</text>
+</g>
+<g id="dated-exception-60" data-name="dated-exception-60">
+<rect x="59" y="962" width="1442" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="60" y="961.5" width="1440" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="60" y="960" width="1440" height="130" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(73.04 975.04) scale(1.87340)" fill="url(#ci-red)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="174" y="994" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">Exception</text>
+<text x="174" y="1024" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#b01616">Dated exception</text>
+<text x="174" y="1059.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Owner, reason and review date. The GPO stays linked for that population only.</text>
+</g>
+</svg>

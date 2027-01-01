@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="842" viewBox="0 0 1536 842" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">The GPO sunset in seven steps</title>
+<desc id="figure-desc">A chain of seven cards: steps 1 to 4 run left to right, then steps 5 to 7 run right to left below them. Step 1, gray, inventory and parse: every linked GPO and every setting, using Get-GPOReport XML and Group Policy analytics. Step 2, orange, classify each setting as required, obsolete, high-risk or redundant. Step 3, blue, crosswalk to the closest Intune surface or none, referring to Appendix A. Step 4, orange, decide and record: migrate, replace, retire, or keep as a dated exception. Step 5, blue, sequence by population: a pilot cohort, then waves, with one authority per workload. Step 6, purple, freeze, then disable links: back up, disable the link per population, and watch. Step 7, green, retire the GPO: archive after the retention window, leaving only dated exceptions. A purple note with a dashed arrow into step 6 reads: evidence gate, the Intune setting reports Succeeded on the population before its GPO link is disabled.</desc>
+<metadata id="figure-record">
+  <fmw:id>b05-devices/ch07-sunset-pipeline</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b05-devices/07-the-gpo-sunset-program.md</fmw:used-in>
+  <fmw:source>docs/books/b05-devices/07-the-gpo-sunset-program.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b05-devices/svg/ch07-sunset-pipeline.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="842" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">The GPO Sunset in Seven Steps</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">No link is disabled until its replacement is proven.</text>
+</g>
+<g id="1-inventory-and-parse" data-name="1-inventory-and-parse">
+<rect x="35" y="136" width="344" height="293" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="342" height="291.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="342" height="290" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="72" cy="174" r="23" fill="#5b6f8c"/>
+<text x="72" y="182.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="106" y="181" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="600" fill="#5b6f8c">Step 1</text>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(309 153) scale(1.12)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#33486e" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#33486e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="56" y="238" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#33475f">Inventory and parse</text>
+<circle cx="63.38" cy="272.9" r="3.66" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="78.42" y="280" font-weight="400" fill="#1f2a44">Every linked GPO, every</tspan><tspan x="78.42" y="307.52" font-weight="400" fill="#1f2a44">setting</tspan></text>
+<circle cx="63.38" cy="334.39" r="3.66" fill="#5b6f8c"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="78.42" y="341.49" font-weight="400" fill="#1f2a44">Get-GPOReport XML, Group</tspan><tspan x="78.42" y="369.01" font-weight="400" fill="#1f2a44">Policy analytics</tspan></text>
+</g>
+<g id="2-classify-each-setting" data-name="2-classify-each-setting">
+<rect x="409" y="136" width="344" height="293" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="410" y="135.5" width="342" height="291.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="410" y="134" width="342" height="290" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<circle cx="446" cy="174" r="23" fill="#d96a10"/>
+<text x="446" y="182.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="480" y="181" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="600" fill="#d96a10">Step 2</text>
+<g id="icon-fluent-filter-32-filled-1" data-fmw-icon="fluent/filter_32_filled.svg" data-fmw-icon-sha256="a7d1ff6570cad8574a046441709c9e120e3218a26c02e1e58713af321e63ef3e" transform="translate(678.05 148.05) scale(1.99665)" fill="url(#ci-orange)"><path d="M3 9.25C3 8.56 3.56 8 4.25 8h23.5a1.25 1.25 0 1 1 0 2.5H4.25C3.56 10.5 3 9.94 3 9.25m4 7c0-.69.56-1.25 1.25-1.25h15.5a1.25 1.25 0 1 1 0 2.5H8.25c-.69 0-1.25-.56-1.25-1.25M12.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="430" y="238" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#a04a00">Classify each setting</text>
+<circle cx="437.38" cy="272.9" r="3.66" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="452.43" y="280" font-weight="400" fill="#1f2a44">Required, obsolete,</tspan><tspan x="452.43" y="307.52" font-weight="400" fill="#1f2a44">high-risk or redundant</tspan></text>
+</g>
+<g id="3-crosswalk" data-name="3-crosswalk">
+<rect x="783" y="136" width="344" height="293" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="784" y="135.5" width="342" height="291.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="784" y="134" width="342" height="290" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="820" cy="174" r="23" fill="#1158dc"/>
+<text x="820" y="182.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="854" y="181" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="600" fill="#1158dc">Step 3</text>
+<g id="icon-intune-1" data-icon-id="microsoft:azure:intune" data-icon-sha256="a90c553f57031340c6ef44e3773c0a49249f9783eb26d83a6590b95c5370fb04" transform="translate(1057 153) scale(3)">
+<defs><linearGradient id="icon-intune-1-aaede26b-698f-4a65-b6db-859d207e2da6" x1="8.05" y1="11.32" x2="8.05" y2="1.26" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0078d4" /><stop offset="0.82" stop-color="#5ea0ef" /></linearGradient><linearGradient id="icon-intune-1-bc54987f-34ba-4701-8ce4-6eca10aff9e9" x1="8.05" y1="15.21" x2="8.05" y2="11.32" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1490df" /><stop offset="0.98" stop-color="#1f56a3" /></linearGradient><linearGradient id="icon-intune-1-a5434fd8-c18c-472c-be91-f2aa070858b7" x1="8.05" y1="7.87" x2="8.05" y2="4.94" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#d2ebff" /><stop offset="1" stop-color="#f0fffd" /></linearGradient></defs><rect x="0.5" y="1.26" width="15.1" height="10.06" rx="0.5" fill="url(#icon-intune-1-aaede26b-698f-4a65-b6db-859d207e2da6)" /><rect x="1.34" y="2.1" width="13.42" height="8.39" rx="0.28" fill="#fff" /><path d="M11.08,14.37c-1.5-.23-1.56-1.31-1.55-3h-3c0,1.74-.06,2.82-1.55,3a.87.87,0,0,0-.74.84h7.54A.88.88,0,0,0,11.08,14.37Z" fill="url(#icon-intune-1-bc54987f-34ba-4701-8ce4-6eca10aff9e9)" /><path d="M17.17,5.91H10.29a2.31,2.31,0,1,0,0,.92H11v9.58a.33.33,0,0,0,.33.33h5.83a.33.33,0,0,0,.33-.33V6.24A.33.33,0,0,0,17.17,5.91Z" fill="#32bedd" /><rect x="11.62" y="6.82" width="5.27" height="8.7" rx="0.12" fill="#fff" /><circle cx="8.05" cy="6.41" r="1.46" opacity="0.9" fill="url(#icon-intune-1-a5434fd8-c18c-472c-be91-f2aa070858b7)" /><path d="M14.88,10.82,13.76,9.7a.06.06,0,0,0-.1.05v.68a.06.06,0,0,1-.06.06H11v.83H13.6a.06.06,0,0,1,.06.06v.69a.06.06,0,0,0,.1,0L14.88,11A.12.12,0,0,0,14.88,10.82Z" fill="#0078d4" />
+</g>
+<text x="804" y="238" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#0b3fb8">Crosswalk</text>
+<circle cx="811.38" cy="272.9" r="3.66" fill="#1158dc"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="826.42" y="280" font-weight="400" fill="#1f2a44">Closest Intune surface, or</tspan><tspan x="826.42" y="307.52" font-weight="400" fill="#1f2a44">none</tspan></text>
+<circle cx="811.38" cy="334.39" r="3.66" fill="#1158dc"/>
+<text x="826.42" y="341.49" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Appendix A</text>
+</g>
+<g id="4-decide-and-record" data-name="4-decide-and-record">
+<rect x="1157" y="136" width="344" height="293" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1158" y="135.5" width="342" height="291.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1158" y="134" width="342" height="290" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<circle cx="1194" cy="174" r="23" fill="#d96a10"/>
+<text x="1194" y="182.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="1228" y="181" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="600" fill="#d96a10">Step 4</text>
+<g id="icon-fluent-signature-32-filled-1" data-fmw-icon="fluent/signature_32_filled.svg" data-fmw-icon-sha256="90315fe1985179d59b299339e3adbf09ef143ba56dbe47f0598f5e70ea27602a" transform="translate(1426.05 148.05) scale(1.99665)" fill="url(#ci-orange)"><path d="M24.54 3.46a5 5 0 0 0-7.07 0L4.39 16.54a3 3 0 0 0-.8 1.45l-1.56 6.79a1 1 0 0 0 1.2 1.2L10 24.41a3 3 0 0 0 1.45-.8l10.87-10.88.2.2a1.5 1.5 0 0 1 0 2.12l-3.24 3.23a1 1 0 0 0 1.42 1.42l3.23-3.23a3.5 3.5 0 0 0 0-4.95l-.2-.2.8-.8a5 5 0 0 0 0-7.07M8.56 29.9a8.8 8.8 0 0 1-4.71-2.53l2.42-.55c.7.5 1.61.93 2.62 1.1 1.54.27 3.43-.07 5.4-2.03a33 33 0 0 1 2.85-2.57c.78-.6 1.5-1.05 2.19-1.23.76-.2 1.5-.08 2.09.44.5.45.8 1.12 1.03 1.78l.03.1c.41 1.22.62 1.84.83 2.22q.14.24.2.28t.3.14s.12.04.45-.13q.47-.26 1.18-.83l.27-.22c.38-.3.8-.65 1.23-.94a6 6 0 0 1 1.82-.9 1 1 0 0 1 .48 1.94q-.48.12-1.16.6-.53.38-1.08.83l-.31.25c-.47.37-1 .78-1.52 1.05a2.55 2.55 0 0 1-2.92-.25q-.44-.36-.69-.85c-.3-.55-.56-1.34-.92-2.38l-.09-.27c-.2-.59-.36-.83-.46-.92-.02-.02-.05-.06-.24 0-.3.07-.76.31-1.48.87q-1.04.81-2.67 2.41c-2.42 2.4-4.94 2.96-7.14 2.59"/></g>
+<text x="1178" y="238" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#a04a00">Decide and record</text>
+<circle cx="1185.38" cy="272.9" r="3.66" fill="#d96a10"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="1200.42" y="280" font-weight="400" fill="#1f2a44">Migrate, replace, retire, or</tspan><tspan x="1200.42" y="307.52" font-weight="400" fill="#1f2a44">keep as a dated exception</tspan></text>
+</g>
+<g id="5-sequence-by-population" data-name="5-sequence-by-population">
+<rect x="1157" y="490" width="344" height="273" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1158" y="489.5" width="342" height="271.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1158" y="488" width="342" height="270" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="1194" cy="528" r="23" fill="#1158dc"/>
+<text x="1194" y="536.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="1228" y="535" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="600" fill="#1158dc">Step 5</text>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(1431 507) scale(1.12)"><circle cx="10.5" cy="16" r="5.6" fill="#2c86f5"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#2c86f5"/><circle cx="37.5" cy="16" r="5.6" fill="#4a14c6"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4a14c6"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="1178" y="592" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#0b3fb8">Sequence by population</text>
+<circle cx="1185.38" cy="626.9" r="3.66" fill="#1158dc"/>
+<text x="1200.42" y="634" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Pilot cohort, then waves</text>
+<circle cx="1185.38" cy="660.88" r="3.66" fill="#1158dc"/>
+<text x="1200.42" y="667.97" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">One authority per workload</text>
+</g>
+<g id="6-freeze-then-disable-links" data-name="6-freeze-then-disable-links">
+<rect x="783" y="490" width="344" height="273" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="784" y="489.5" width="342" height="271.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="784" y="488" width="342" height="270" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<circle cx="820" cy="528" r="23" fill="#6a35e0"/>
+<text x="820" y="536.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="854" y="535" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="600" fill="#6a35e0">Step 6</text>
+<g id="icon-fluent-lock-closed-48-filled-1" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(1052.05 502.05) scale(1.33110)" fill="url(#ci-purple)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2"><tspan x="804" y="592" font-weight="700" fill="#5a1fcf">Freeze, then disable</tspan><tspan x="804" y="620.32" font-weight="700" fill="#5a1fcf">links</tspan></text>
+<circle cx="811.38" cy="654.9" r="3.66" fill="#6a35e0"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="826.42" y="662" font-weight="400" fill="#1f2a44">Back up, disable the link per</tspan><tspan x="826.42" y="689.52" font-weight="400" fill="#1f2a44">population, watch</tspan></text>
+</g>
+<g id="7-retire-the-gpo" data-name="7-retire-the-gpo">
+<rect x="409" y="490" width="344" height="273" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="410" y="489.5" width="342" height="271.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="410" y="488" width="342" height="270" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<circle cx="446" cy="528" r="23" fill="#0a7a4b"/>
+<text x="446" y="536.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+<text x="480" y="535" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="600" fill="#0a7a4b">Step 7</text>
+<g id="icon-fluent-archive-48-filled-1" data-fmw-icon="fluent/archive_48_filled.svg" data-fmw-icon-sha256="fc7bf5cb388bd6c247e787641ed08f9ac109e23b4023ac67b8e17b03b8dc6469" transform="translate(678.05 502.05) scale(1.33110)" fill="url(#ci-green)"><path d="M8 17.4q.48.1 1 .1h30q.52 0 1-.1v18.35C40 39.2 37.2 42 33.75 42h-19.5A6.25 6.25 0 0 1 8 35.75zM20.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5zM39 6a3 3 0 0 1 3 3v3.5a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/></g>
+<text x="430" y="592" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#076540">Retire the GPO</text>
+<circle cx="437.38" cy="626.9" r="3.66" fill="#0a7a4b"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="452.43" y="634" font-weight="400" fill="#1f2a44">Archive after the retention</tspan><tspan x="452.43" y="661.52" font-weight="400" fill="#1f2a44">window</tspan></text>
+<circle cx="437.38" cy="688.39" r="3.66" fill="#0a7a4b"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="452.43" y="695.49" font-weight="400" fill="#1f2a44">Only dated exceptions</tspan><tspan x="452.43" y="723.01" font-weight="400" fill="#1f2a44">remain</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M381 279L394 279" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M392.0 269.0L407 279.0L392.0 289.0Z" fill="#5b6f8c"/>
+<path d="M755 279L768 279" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M766.0 269.0L781 279.0L766.0 289.0Z" fill="#5b6f8c"/>
+<path d="M1129 279L1142 279" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1140.0 269.0L1155 279.0L1140.0 289.0Z" fill="#5b6f8c"/>
+<path d="M1329 428L1329 468.4" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1317 466.0L1329 484L1341 466.0Z" fill="#5b6f8c"/>
+<path d="M1155 623L1142 623" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1144.0 613.0L1129 623.0L1144.0 633.0Z" fill="#5b6f8c"/>
+<path d="M781 623L768 623" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M770.0 613.0L755 623.0L770.0 633.0Z" fill="#5b6f8c"/>
+</g>
+<g id="before-step-6-36" data-name="before-step-6-36">
+<rect x="35" y="490" width="344" height="273" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="489.5" width="342" height="271.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="488" width="342" height="270" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(56 510) scale(1.21)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-purple)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="132" y="522" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Evidence gate</text>
+<text x="132" y="552" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#5a1fcf">Before step 6</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53"><tspan x="58" y="596.5" font-weight="400" fill="#1f2a44">The Intune setting reports</tspan><tspan x="58" y="623.15" font-weight="400" fill="#1f2a44">Succeeded on the population</tspan><tspan x="58" y="649.8" font-weight="400" fill="#1f2a44">before its GPO link is disabled</tspan></text>
+</g>
+<g id="evidence-gate-arrow" data-name="evidence-gate-arrow">
+<path d="M207 762L207 800L955 800L955 778.9" stroke="#6a35e0" stroke-width="6" fill="none" stroke-linejoin="round" stroke-dasharray="10 7"/>
+<path d="M942 781.5L955 762L968 781.5Z" fill="#6a35e0"/>
+</g>
+</svg>
