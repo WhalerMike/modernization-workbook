@@ -4,7 +4,8 @@
 <desc id="figure-desc">The assessment report is a map for an attacker, because it lists every weak spot you have. Run it on your own clean host inside your boundary. Move the report, unchanged, to the safe evidence store. Delete the local copy and the export folder too. Share it with a few people who need it. Do not email it or post it; treat it like a password list.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch05-report-is-a-map</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/05-two-assessment-tools.md</fmw:used-in>

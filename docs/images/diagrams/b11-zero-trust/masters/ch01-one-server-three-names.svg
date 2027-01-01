@@ -4,7 +4,8 @@
 <desc id="figure-desc">One server counted three times is what happens when every team keeps its own list. One real database server appears in the network list as an address on an agency subnet, in the cloud list as a backup bucket with the provider&#x27;s tags, and in the virtual server list as a machine name on some host. The total is three objects, each scored by a different tool. A better scanner does not fix this: a scan can confirm one list, but it cannot make one.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch01-one-server-three-names</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/01-a-whole-agency-property.md</fmw:used-in>

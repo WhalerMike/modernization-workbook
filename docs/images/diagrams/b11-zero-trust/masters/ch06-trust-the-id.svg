@@ -4,7 +4,8 @@
 <desc id="figure-desc">Trust a name and anyone can borrow it: the ESX Admins problem, CVE-2024-37085. The host trusted a group name, so anyone in a group called ESX Admins was an administrator, and an attacker able to make a group with that name could take over the host. Trust the group&#x27;s real identifier instead, because it cannot be made again, so a copycat group gets nothing: the name matches and the identifier does not. Look for this everywhere, because any rule that matches on a name can be fooled the same way.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch06-trust-the-id</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/06-beyond-microsoft-365.md</fmw:used-in>

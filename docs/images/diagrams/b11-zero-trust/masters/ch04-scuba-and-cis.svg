@@ -4,7 +4,8 @@
 <desc id="figure-desc">SCuBA first and CIS second: two lists for the same tenant, and only one is required. SCuBA, from CISA, has 56 required policies: report these results to CISA, and if the two differ, follow this one. The CIS Benchmark is your choice: it is good for a second look, and you write it down as your own setting. Passing one does not mean passing the other; no official CISA or CIS mapping between them was found as of December 16, 2026.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch04-scuba-and-cis</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/04-scuba-and-bod-25-01.md</fmw:used-in>

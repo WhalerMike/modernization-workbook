@@ -4,7 +4,8 @@
 <desc id="figure-desc">One part decides and another opens the gate: how a Zero Trust request works in NIST SP 800-207. You ask for one thing, such as an app or a file. The policy engine decides, looking at who you are, what device you use and its state, with many signals at once. The policy administrator acts, setting up the path or closing it. The policy enforcement point is the gate: it lets you in, keeps watching and can end the session. Where you sit does not count; the office network gets no free pass.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch03-decide-and-enforce</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/03-what-the-mandates-require.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">You can pass and still be exposed, because of what the directive does not look at. BOD 25-01 looks at cloud tenant settings, in Microsoft 365 and Google Workspace. It does not look at everything around them: Active Directory and NTLM, laptops and servers, the network, and Azure subscriptions. A clean report can sit on top of an old forest. Chapter 06 covers the rest.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch04-pass-and-exposed</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/04-scuba-and-bod-25-01.md</fmw:used-in>

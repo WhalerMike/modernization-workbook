@@ -4,7 +4,8 @@
 <desc id="figure-desc">Signing in once is not enough, because something can change a minute later. You sign in at nine and all is good. Then the account is turned off, the password is changed, an administrator ends the sessions, or the user is marked high risk. Access should end soon, in minutes and not when the token runs out. This is called continuous access evaluation. It works where both the client and the service support it; everywhere else, tokens last about an hour by default.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch02-check-again</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/02-governance-principles.md</fmw:used-in>

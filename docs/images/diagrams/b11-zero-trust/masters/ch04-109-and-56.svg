@@ -4,7 +4,8 @@
 <desc id="figure-desc">CISA&#x27;s Microsoft 365 baseline holds 109 policies, and 56 are required, as of December 2026 with ScubaGear 2.0.0. Entra ID: 22 of 34. Security Suite: 8 of 24. Teams: 4 of 14. Exchange Online: 10 of 12. Power Platform: 4 of 9. SharePoint and OneDrive: 8 of 8. Power BI: 0 of 8. Do the 56 first, then look at the other 53, which are still good advice from CISA.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch04-109-and-56</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/04-scuba-and-bod-25-01.md</fmw:used-in>

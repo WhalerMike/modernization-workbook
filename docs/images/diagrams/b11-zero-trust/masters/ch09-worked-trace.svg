@@ -4,7 +4,8 @@
 <desc id="figure-desc">Follow one result all the way; this is an illustrative example using the policy that legacy authentication shall be blocked. One, the tool says Fail for MS.AAD.1.1v1, because no policy blocks old sign-in for everyone. Two, it gets a label with an ID, the tenant, the time and a fingerprint, and is marked authoritative. Three, it joins the set, opens a plan of action and milestones item, and is sealed with everything else from that run. Four, it becomes OSCAL, tied to control CM-7 and linked to the POA&amp;M item. An assessor can walk it back: the lineage hash leads from step 4 to step 1 with no need to run the tool again.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch09-worked-trace</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/09-running-the-assessment.md</fmw:used-in>

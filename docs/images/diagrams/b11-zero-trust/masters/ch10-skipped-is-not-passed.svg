@@ -4,7 +4,8 @@
 <desc id="figure-desc">Skipped is not passed, and it is not failed either; give it its own column. Pass: it ran and it matched, so count it as evidence. Did not run: we do not know, because there was no license, it was not connected, it does not apply here, or it hit an error. Fail: it ran and it did not match, so count it as a finding. Write down why it did not run; if the feature is missing in your cloud, that is a boundary note and not a failure.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch10-skipped-is-not-passed</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/10-evidence-not-verdicts.md</fmw:used-in>

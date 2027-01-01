@@ -4,7 +4,8 @@
 <desc id="figure-desc">The five pillars stand on three things, and most programs buy the top and skip the bottom. The pillars are identity, devices, networks, applications and workloads, and data. Beneath them are three cross-cutting capabilities. Visibility and analytics: see what is happening everywhere. Automation and orchestration: the same steps every time, with a person watching. Governance: write the policy and enforce it across all five. Governance is the one that gets the least money; you can buy a tool for every pillar and still not have it.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch02-pillars-and-capabilities</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/02-governance-principles.md</fmw:used-in>

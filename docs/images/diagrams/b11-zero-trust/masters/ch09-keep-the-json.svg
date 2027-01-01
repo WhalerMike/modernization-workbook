@@ -4,7 +4,8 @@
 <desc id="figure-desc">Read the web page and keep the JSON: one is for people and one is for proof. The HTML report is for you to read: open it and find the problems; it is not your evidence. The JSON file is for the record: it holds every result and the raw data, and it is the one you send to CISA. Do not edit it or rename it, because after one small change nobody can prove it is the original.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch09-keep-the-json</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/09-running-the-assessment.md</fmw:used-in>

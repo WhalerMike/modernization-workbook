@@ -4,7 +4,8 @@
 <desc id="figure-desc">A thermometer does not cure a fever, and running the scan again changes nothing. If you scan and scan again, you get the same findings and a longer list every week; after a year you have a very accurate list and nothing is fixed. If you fix and then scan, there are fewer findings because each one had an owner; after a year the scan proves it, which is what the scan is for. Saying we run ScubaGear is not the answer: how many findings did you close?</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch08-thermometer</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/08-close-before-you-assess.md</fmw:used-in>

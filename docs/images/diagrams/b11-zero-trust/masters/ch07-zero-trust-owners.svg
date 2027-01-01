@@ -4,7 +4,8 @@
 <desc id="figure-desc">Who owns Zero Trust: one person for the whole picture. At the top, the sponsor and CIO set the plan and the money, the authorizing official accepts the risk, and the CISO and ISSO set the rules and the evidence. The Zero Trust program lead owns the whole picture: the score, what comes first and the test calendar. Tool operators run the tests with read-only access, the five pillar owners fix what is found, and assessors check and stay independent. The identity plane owner keeps the one record everyone uses, and security operations watches alarms and logs. The lead must not also run your biggest cloud contract.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch07-zero-trust-owners</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/07-who-owns-zero-trust.md</fmw:used-in>

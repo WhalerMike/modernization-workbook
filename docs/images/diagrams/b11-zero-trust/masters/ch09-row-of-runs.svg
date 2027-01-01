@@ -4,7 +4,8 @@
 <desc id="figure-desc">A row of runs tells you more than one. As an example, one rule is tested every week for a quarter. Rule A passes every week except week 7: it broke once, so something changed; find out what. Rule B fails all twelve weeks: it never worked, so it is an old problem; plan a fix. A single report cannot tell these two apart, because in week 7 both would only say Fail.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch09-row-of-runs</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/09-running-the-assessment.md</fmw:used-in>

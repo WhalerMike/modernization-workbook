@@ -4,7 +4,8 @@
 <desc id="figure-desc">If the tool and the page disagree, which has happened before and can happen again, the page decides. When ScubaGear marks a new policy it is a heads-up that it may be required soon. When CISA&#x27;s Required Configurations page lists it, it is required, with a date. In October 2026 the tool marked 56 policies while the page listed 50; on December 11 the page listed 56, about seven weeks of warning for anyone who was looking. Follow the page and watch the tool. Pin the tool version you test with so results can be compared.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch04-page-or-tool</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/04-scuba-and-bod-25-01.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Every finding goes one of three ways, and no finding stays without an answer. Ask of a finding from ScubaGear or the Zero Trust Assessment: can a setting fix it today and break nothing? If yes, change the setting through normal change control. If no because something is missing, build what is missing, with an owner and a date. If no because we need it this way for now, accept the risk: the authorizing official signs with a review date, and it shows as Omitted with a reason. Then test again: it is closed, or it is still open and getting older.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch08-finding-triage</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/08-close-before-you-assess.md</fmw:used-in>

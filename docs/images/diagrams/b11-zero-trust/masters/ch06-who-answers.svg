@@ -4,7 +4,8 @@
 <desc id="figure-desc">Who can answer for what: each tool sees only its own house. CISA&#x27;s SCuBA tools, the binding baseline, see Microsoft 365 and Google Workspace but not Azure infrastructure, the network or virtual servers. Microsoft&#x27;s Zero Trust Assessment sees the Microsoft cloud but not other clouds, the network or virtual servers. AWS Security Hub sees some controls on AWS but nothing checked by hand or outside AWS. Azure Policy sees Azure, and only a partial view, but nothing outside Azure. VMware hardening guides cover host and vCenter settings, but your own setup may differ. Only your agency sees it all, with one inventory, one set of controls and one owner.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch06-who-answers</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/06-beyond-microsoft-365.md</fmw:used-in>

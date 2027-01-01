@@ -4,7 +4,8 @@
 <desc id="figure-desc">Two names for the same problem; match them in the middle. ScubaGear calls it MS.AAD.1.1v1 and rates it SHALL. The Zero Trust Assessment uses a test number and rates it High, Medium or Low. They meet at the tenant setting, old sign-in is blocked, and at the control, CM-7. That makes one finding with one owner and one fix, counted once. CISA already maps its policies to NIST SP 800-53 controls; you map the other tool to the same list.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch05-match-in-the-middle</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/05-two-assessment-tools.md</fmw:used-in>

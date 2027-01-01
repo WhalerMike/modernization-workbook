@@ -4,7 +4,8 @@
 <desc id="figure-desc">What you must do and what is advice: four papers get quoted as if they were one. Two are binding: Executive Order 14028, which required a plan, and OMB M-22-09, which sets specific actions. Two are guides: CISA&#x27;s Zero Trust Maturity Model, which gives the words and the stages, and NIST SP 800-207, which shows how the parts fit together. Also binding, each for one part only: BOD 25-01 for cloud tenant settings, OMB M-26-14 for logs, and the NIST SP 800-53 controls in your security plan. No federal paper tells you to reach a maturity stage; you choose the stage you aim for.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch03-instrument-authority</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/03-what-the-mandates-require.md</fmw:used-in>

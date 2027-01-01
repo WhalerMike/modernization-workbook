@@ -4,7 +4,8 @@
 <desc id="figure-desc">Can you claim a whole-agency Zero Trust score? Only if you can say yes to all six. One, one inventory, with nothing counted twice. Two, one source for names and identities that every platform uses. Three, no free passes: being inside is not enough. Four, the unified list is protected like a top administrator system. Five, one owner above every vendor. Six, one set of controls, with every finding mapped to it. If any answer is no, you have partial scores: say so in the report and do not add them up.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch06-can-you-claim-a-score</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/06-beyond-microsoft-365.md</fmw:used-in>

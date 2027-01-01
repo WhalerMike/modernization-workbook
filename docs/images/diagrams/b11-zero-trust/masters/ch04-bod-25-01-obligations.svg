@@ -4,7 +4,8 @@
 <desc id="figure-desc">The six actions in CISA&#x27;s directive, BOD 25-01: three are paperwork and setup, and three are real work. Paperwork, done in days: action 1, list your tenants and update the list every year; action 2, run the tools and report, continuously or every quarter; action 6, explain in every report what does not match. Real work, which makes you safer: action 3, turn on the required settings, due June 20, 2025; action 4, keep up when the list changes, on CISA&#x27;s dates; action 5, set up new tenants before anyone signs the authorization to operate. Count open problems and not reports sent: each one gets a fix date or a signed risk acceptance.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch04-bod-25-01-obligations</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/04-scuba-and-bod-25-01.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">The emergency key needs testing too, because you can lock yourself out of your own cloud. Have two or more emergency accounts in case one fails. Use them only in an emergency, when sign-in is down or nobody can approve. Sound an alarm every time one is used, even in a test. Test them at least every 90 days and whenever staff change. An account nobody tests is not a plan; it is a permanent administrator account that nobody watches.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch02-emergency-key</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/02-governance-principles.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">From a finding to a fix in five steps; do not jump from step one to step five. One, collect results from both tools. Two, read them: is it a real finding, or a test that never ran? Fail, Warning, Failed and Investigate are findings; skipped and planned checks are not. Three, rank: how bad is it and how hard is the fix? Four, decide: map it to a control, then fix it or sign an exception. Five, do: an owner, a date, a change and a new test. Test again after every round of fixes. A list of problems is not a program, because a program has owners and dates.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch10-finding-to-program</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/10-evidence-not-verdicts.md</fmw:used-in>

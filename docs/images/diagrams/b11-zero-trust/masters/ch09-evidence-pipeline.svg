@@ -4,7 +4,8 @@
 <desc id="figure-desc">From a scan to proof in four steps, with nothing changed by hand. One, run the tool and keep its own file untouched. Two, label every result with a claim ID, who issued it, when, and a fingerprint called a lineage hash. Three, seal the set, with all results from one run locked together. Four, write it as OSCAL, a file any assessor&#x27;s tool can read. Next run, compare and look for change. The result goes into a dashboard, your security plan and your plan of action and milestones.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch09-evidence-pipeline</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/09-running-the-assessment.md</fmw:used-in>

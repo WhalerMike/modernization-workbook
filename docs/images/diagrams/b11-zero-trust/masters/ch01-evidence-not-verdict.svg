@@ -4,7 +4,8 @@
 <desc id="figure-desc">Tools bring evidence and you give the verdict, because no tool can see the whole agency. ScubaGear answers compliance: Microsoft 365 against CISA&#x27;s baseline. The Zero Trust Assessment answers maturity: the Microsoft cloud against Microsoft&#x27;s guidance. Other tools cover other clouds, the network and virtual servers. Match them up by tying each finding to a control and to one asset and identity record. Then the agency owns the answer, and not a tool. A good score from a provider covers that provider only.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch01-evidence-not-verdict</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/01-a-whole-agency-property.md</fmw:used-in>

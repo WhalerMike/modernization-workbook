@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three reports do not make one score, so first agree what things are called and then measure. Today, measuring first uses three lists with three owners: the network&#x27;s list of addresses, each cloud provider&#x27;s own tags, and whatever the virtualization tool calls its machines. You get three partial answers under one cover page. It is better to agree first on one record for every thing, with one inventory, one name and one identity. You then get one answer you can add up, because every tool measured the same things. Protect that one record as a high-value target, because it is a map of everything you have.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch01-three-reports-one-plane</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/01-a-whole-agency-property.md</fmw:used-in>

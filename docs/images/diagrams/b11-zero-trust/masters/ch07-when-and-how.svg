@@ -4,7 +4,8 @@
 <desc id="figure-desc">The lead says when and the owner says how: different people make different decisions. The program lead decides what comes first, putting the list in order across all five pillars. The pillar owner decides how to fix it, picking the change through normal change control. The authorizing official decides if we can live with it, and accepts the risk in writing. Nobody can quietly drop a finding: it is fixed, planned or accepted in writing.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch07-when-and-how</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/07-who-owns-zero-trust.md</fmw:used-in>

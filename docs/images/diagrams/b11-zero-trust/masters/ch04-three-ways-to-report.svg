@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three ways to send your results to CISA; all three count, so pick the one you can keep up. CISA runs it: ScubaConnect hosted by CISA, which you set up once, for Microsoft 365. You run it and it sends: your own host, with some setup work, at least every quarter. You upload it by hand to CyberScope, at least every quarter. Do not rename the results file, because CISA expects the name the tool gave it.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch04-three-ways-to-report</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/04-scuba-and-bod-25-01.md</fmw:used-in>

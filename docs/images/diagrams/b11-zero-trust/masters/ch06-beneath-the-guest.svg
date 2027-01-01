@@ -4,7 +4,8 @@
 <desc id="figure-desc">The layer below reaches everything above, so protect the host as its own thing. Each virtual server has its own guards: a security agent, identity signals and a firewall. The host underneath, ESXi and vCenter, reaches every server on it, so whoever takes it has them all. Attackers got in through a service left open, such as SLP, or a directory group trusted by name, ESX Admins. What to do: check the host on its own and not through its servers; send its logs to your monitoring tool; bind access to verified identifiers and never trust a group name; and assess host sign-in apart from vCenter sign-in.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch06-beneath-the-guest</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/06-beyond-microsoft-365.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Two free tools answer two different questions, and you need both answers. ScubaGear, from CISA, asks if we meet the federal baseline, with a result for each policy; BOD 25-01 requires it. The Zero Trust Assessment, from Microsoft, asks how mature we are against Microsoft&#x27;s own guidance; it is useful and not required. Both stop at the edge of Microsoft&#x27;s cloud, so together they are still not a whole-agency answer.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch01-two-questions</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/01-a-whole-agency-property.md</fmw:used-in>

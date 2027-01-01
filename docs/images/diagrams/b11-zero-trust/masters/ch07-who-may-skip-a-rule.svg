@@ -4,7 +4,8 @@
 <desc id="figure-desc">Who may say skip this rule? It depends on whether there is an end date. You want to skip a rule in the ScubaGear configuration file. If it has an end date, the CISO decides: it is a short exception, written in the file. If it has no end date, the authorizing official decides, because that is accepting a risk for good. The engineer types it and does not decide it, because skipping a rule takes it out of the report.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch07-who-may-skip-a-rule</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/07-who-owns-zero-trust.md</fmw:used-in>

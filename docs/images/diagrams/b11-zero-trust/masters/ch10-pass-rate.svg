@@ -4,7 +4,8 @@
 <desc id="figure-desc">Ninety-five percent passed can still be bad news. This is an example: every test counts the same and the risks do not. The other five percent may be one door open to everyone, from the internet into the whole tenant. The number also moves by itself: a new tool version adds tests, so 95 this month and 91 next month may mean nothing changed. Report counts, risk and stage instead: how many findings, how bad, and the maturity stage of each pillar.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch10-pass-rate</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/10-evidence-not-verdicts.md</fmw:used-in>

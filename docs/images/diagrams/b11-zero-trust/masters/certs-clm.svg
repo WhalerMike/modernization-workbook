@@ -4,7 +4,8 @@
 <desc id="figure-desc">This book&#x27;s certificates and the engine that renews each. CyberArk Certificate Manager renews and installs HTTPS certificates for every web and API endpoint, which M-22-09 calls for. The PIV card system renews PIV and derived PIV credentials for phishing-resistant MFA. Microsoft Intune renews device certificates. DNSSEC validation is platform-managed or not X.509, so there is no certificate to manage.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/certs-clm</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/08-close-before-you-assess.md</fmw:used-in>

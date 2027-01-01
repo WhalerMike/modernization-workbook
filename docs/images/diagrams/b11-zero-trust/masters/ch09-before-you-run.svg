@@ -4,7 +4,8 @@
 <desc id="figure-desc">Five things to settle before you run an assessment; each one is easy now and hard later. Which tenants: use your BOD 25-01 list. Which computer: Windows, clean, inside your boundary, and one host or session per tool. Which account: read-only and approved by the CISO. Where does the report go: a protected folder and then the evidence store. Who watches: log every sign-in by these accounts. The administrator who gives consent does not run the test.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch09-before-you-run</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/09-running-the-assessment.md</fmw:used-in>

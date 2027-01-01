@@ -4,7 +4,8 @@
 <desc id="figure-desc">Six questions before you put findings in order; the tool knows the setting and you know your agency. Is it being used in attacks, and how easy would it be? How far would they get: one application or everything? Who can reach it: the internet or only staff? Does something else help, and can you prove it? How hard is the fix, with testing and people affected? What must come first, since another fix may be in the way? Write one line saying why it is in that place.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch10-six-questions</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/10-evidence-not-verdicts.md</fmw:used-in>
