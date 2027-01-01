@@ -4,7 +4,8 @@
 <desc id="figure-desc">Five decisions in order: consolidation gates migration, parallel run required, SQL authentication eliminated with sa disabled and renamed, pre-2022 instances upgraded or excepted, and the per-instance compliance record as the closure artifact.</desc>
 <metadata id="figure-record">
   <fmw:id>b06-data-platform/book-05-ch02-five-decisions</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b06-data-platform/12-the-engine-authentication-decision.md</fmw:used-in>

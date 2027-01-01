@@ -4,7 +4,8 @@
 <desc id="figure-desc">NTLMv1 and LM have a target date that the agency sets, set to fall right after Phase A discovery; NTLMv2 has a backstop of 2027-04-01.</desc>
 <metadata id="figure-record">
   <fmw:id>b06-data-platform/book-06-ch01-ntlmv1-vs-ntlmv2</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b06-data-platform/14-ntlm-and-the-patterns-that-generate-it.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Under the Phase C block, Windows logins that fall back to NTLM fail at the LSA, Windows logins on Kerberos still work but stay invisible to Conditional Access, excepted instances still on NTLM fail, and Entra logins are unaffected.</desc>
 <metadata id="figure-record">
   <fmw:id>b06-data-platform/book-06-ch02-phase-c-impact</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b06-data-platform/15-the-three-phases-of-ntlm-elimination.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">A comparison table. SQL Server 2022 uses an Entra app registration with a certificate kept in Azure Key Vault and installed on the host by the Arc agent; it needs Directory.Read.All, or Application.Read.All, Group.Read.All and User.Read.All, with admin consent, and it covers inbound sign-in only. SQL Server 2025, the recommended path, uses the Arc server&#x27;s system-assigned managed identity as the instance&#x27;s primary managed identity, has no credential to manage, needs User.Read.All, GroupMember.Read.All and Application.Read.All, and covers inbound and outbound connections. A Privileged Role Administrator or higher grants the permissions in both. A note says neither version supports failover cluster instances, and both need a network path to the Azure public cloud.</desc>
 <metadata id="figure-record">
   <fmw:id>b06-data-platform/book-04-ch01-instance-identity-2022-vs-2025</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b06-data-platform/09-what-arc-provides-to-sql-server.md</fmw:used-in>

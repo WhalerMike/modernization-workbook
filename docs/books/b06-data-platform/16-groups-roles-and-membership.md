@@ -29,7 +29,7 @@ The migration moves SQL Server's groups from Active Directory to Microsoft Entra
 People's group-derived logins are the HR track. Service accounts and application principals are the [non-person identity track](../guides/attribute-driven-migration.md#non-person-identity-track), which has no HR record and runs on its owner's record instead.
 :::
 
-![The directory half of SQL Server access moves to Entra ID; the engine half barely changes.](../../images/sql-server/diagrams/svg/book-07-two-halves-of-access.svg){fig-alt="Outside the engine, the HR system of record feeds user attributes in Entra ID and Entra security groups; inside the engine, a type X group login maps to a user-defined database role and its permissions, unchanged from before."}
+![The directory half of SQL Server access moves to Entra ID; the engine half barely changes.](../../images/diagrams/b06-data-platform/art/book-07-two-halves-of-access.png){fig-alt="Outside the engine, the HR system of record feeds user attributes in Entra ID and Entra security groups; inside the engine, a type X group login maps to a user-defined database role and its permissions, unchanged from before."}
 
 SQL Server's access model has two halves: roles and permissions inside the engine, and the directory outside it that decides group membership. For twenty years the outside half was Active Directory: a DBA mapped `DOMAIN\SQL-Reporting-Readers` to a login and role, and whoever controlled that AD group controlled access.
 
@@ -37,7 +37,7 @@ The transformation replaces the outside half and leaves the inside nearly untouc
 
 ## How an Entra group becomes SQL Server access
 
-![How one Entra group becomes exactly one database role.](../../images/sql-server/diagrams/svg/book-07-ch01-group-to-login-mapping.svg){fig-alt="An Entra security group named by environment, instance, database and role becomes a type X group login in master, a database user, and a member of exactly one user-defined database role."}
+![How one Entra group becomes exactly one database role.](../../images/diagrams/b06-data-platform/art/book-07-ch01-group-to-login-mapping.png){fig-alt="An Entra security group named by environment, instance, database and role becomes a type X group login in master, a database user, and a member of exactly one user-defined database role."}
 
 ::: {.callout-tip title="Established in Chapters 11–12"}
 `CREATE LOGIN … FROM EXTERNAL PROVIDER` creates logins for Entra users and applications (type E, `EXTERNAL_LOGIN`) and for Entra groups (type X, `EXTERNAL_GROUP`).
@@ -85,7 +85,7 @@ Nesting builds on behavior that is unsupported, ending or undocumented. A flat m
 
 ## When a change takes effect
 
-![The chain between an HR change and the engine, and the urgent path that doesn't wait for it.](../../images/sql-server/diagrams/svg/book-07-ch01-when-a-change-takes-effect.svg){fig-alt="Routine changes pass through rule processing, token lifetime and open sessions, so they can take hours; urgent removal disables the Entra account, revokes sign-in sessions and ends SQL sessions directly."}
+![The chain between an HR change and the engine, and the urgent path that doesn't wait for it.](../../images/diagrams/b06-data-platform/art/book-07-ch01-when-a-change-takes-effect.png){fig-alt="Routine changes pass through rule processing, token lifetime and open sessions, so they can take hours; urgent removal disables the Entra account, revokes sign-in sessions and ends SQL sessions directly."}
 
 Under Windows Authentication a membership change arrived with the next Kerberos ticket, usually the next logon. The Entra chain is longer:
 

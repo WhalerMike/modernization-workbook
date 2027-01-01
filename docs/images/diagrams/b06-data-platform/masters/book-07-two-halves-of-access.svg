@@ -4,7 +4,8 @@
 <desc id="figure-desc">Outside the engine, the HR system of record feeds user attributes in Entra ID and Entra security groups; inside the engine, a type X group login maps to a user-defined database role and its permissions, unchanged from before.</desc>
 <metadata id="figure-record">
   <fmw:id>b06-data-platform/book-07-two-halves-of-access</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b06-data-platform/16-groups-roles-and-membership.md</fmw:used-in>

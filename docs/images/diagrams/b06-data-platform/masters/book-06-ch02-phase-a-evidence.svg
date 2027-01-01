@@ -4,7 +4,8 @@
 <desc id="figure-desc">The authentication audit, the Security log on SQL Server hosts (events 4624 and 4625 with the NTLM package), the NTLM operational log and linked-server definitions combine into a per-instance NTLM baseline in compliance monitoring.</desc>
 <metadata id="figure-record">
   <fmw:id>b06-data-platform/book-06-ch02-phase-a-evidence</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b06-data-platform/15-the-three-phases-of-ntlm-elimination.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Six cards in two rows, joined in order by arrows. Step 1, CIO and data leadership in orange: the verdict, retain or consolidation target, Chapter 06. Step 2, server infrastructure in gray: the Arc agent and SQL extension, with egress, the onboarding service principal and Key Vault access, Chapter 10. Step 3, the identity team in blue: instance identity permissions, Graph app roles or admin consent granted by a Privileged Role Administrator. Step 4, the data platform team in blue: the Entra admin group and logins, through create, validate, disable, observe and drop, Chapters 11 and 12. Step 5, application owners in gray: connection strings moved to a managed identity or service principal and tested first, Chapter 19. Step 6, the ISSO and then the system owner in purple: the closure record, with evidence verified and exceptions sent to the authorizing official, Chapter 20.</desc>
 <metadata id="figure-record">
   <fmw:id>b06-data-platform/b06-ch13-instance-handoffs</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b06-data-platform/13-who-owns-the-data-platform.md</fmw:used-in>

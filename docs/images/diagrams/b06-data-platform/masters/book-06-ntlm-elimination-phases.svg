@@ -4,7 +4,8 @@
 <desc id="figure-desc">Phase A discovers and measures every NTLM source, phase B blocks LM and NTLMv1 where safe and fixes SPNs and linked servers, and phase C blocks NTLM estate-wide by the program backstop of 2027-04-01.</desc>
 <metadata id="figure-record">
   <fmw:id>b06-data-platform/book-06-ntlm-elimination-phases</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b06-data-platform/14-ntlm-and-the-patterns-that-generate-it.md</fmw:used-in>
