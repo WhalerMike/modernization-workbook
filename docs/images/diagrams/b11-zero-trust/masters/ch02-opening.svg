@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Governance Principles for Zero Trust: You cannot buy the part that is missing. Part 1, What people buy: Five pillars. Identity; Devices; Networks; Apps; Data. Part 2, Why it gets stuck: Three reasons. Five owners, no one in charge; Five kinds of proof; Problems found at audit time. Part 3, What works: Five rules. Guard identity first; Admin rights run out; Check all the time; Block it, do not just report it; Know what your cloud lacks. The parts under all five pillars: See it all; Let machines do it; Someone decides. Ask: if someone breaks the rule today, what stops them?</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch02-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/02-governance-principles.md</fmw:used-in>

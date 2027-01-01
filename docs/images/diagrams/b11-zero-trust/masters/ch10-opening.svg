@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Evidence, Not Verdicts: The tool tells you what it saw. You decide what it means. Part 1, Read it: Before you count. Passed; Failed; Skipped (It did not run). Part 2, Rank it: Your call. Is it being attacked?; Who can reach it?; How hard is the fix? Part 3, Fix it: With a name on it. Quick wins first; Each one has an owner; Done when the next run passes. Part 4, Do it again: On a calendar. Keep the old runs; Compare. Do not be fooled: 95 percent passed can be bad (The last 5 may be the front door); Skipped is not passed (Show it on its own). A closed ticket is not a closed finding.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch10-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/10-evidence-not-verdicts.md</fmw:used-in>

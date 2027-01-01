@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. SCuBA and BOD 25-01: CISA wrote the list. You must do it, and prove it. Part 1, The list: CISA&#x27;s baselines. 109 rules (For Microsoft 365); 56 are required (As of December 2026); Google Workspace, too. Part 2, Paperwork: It takes days. List your tenants; Run the tool and report; Explain what does not match. Part 3, Real work: This makes you safer. Fix what it finds; Keep up with new rules; Set up new tenants right. What it does not look at: Active Directory; Laptops and servers; The network; Azure subscriptions. You can pass, and still be open somewhere else. If the tool and CISA&#x27;s page disagree, follow the page.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch04-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/04-scuba-and-bod-25-01.md</fmw:used-in>

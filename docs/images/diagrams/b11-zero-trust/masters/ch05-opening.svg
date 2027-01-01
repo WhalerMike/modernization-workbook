@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. ScubaGear and the Zero Trust Assessment: They ask different questions. Use both. Part 1, Only ScubaGear: CISA&#x27;s baseline. Mail flow; Teams; SharePoint and OneDrive; Power Platform. Part 2, Both: They meet here. Sign-in; Conditional Access; Admin roles; Mail protection. Part 3, Only Microsoft&#x27;s: How mature are you?. Devices; Network; Data. How to use them: Same problem twice? Count it once; The report shows every weak spot (Guard it like a password); Neither one fixes it (A person does). Drop one, and you cannot see part of your agency.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch05-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/05-two-assessment-tools.md</fmw:used-in>

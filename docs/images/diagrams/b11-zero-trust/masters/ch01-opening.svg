@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Zero Trust Is a Whole-Agency Property: No one tool sees it all. So no one tool can give you the score. Part 1, Three reports: Three lists. The network; The clouds; The virtual servers. Part 2, The problem: They do not match. One server, three names; No one looks underneath. Part 3, Fix the names first: Then measure. One list of everything; One name for each thing; Then run the tools. Two free tools: ScubaGear, from CISA (Do we meet the baseline?); Zero Trust Assessment, from Microsoft (How far along are we?). The tools bring proof. You give the answer.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch01-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/01-a-whole-agency-property.md</fmw:used-in>

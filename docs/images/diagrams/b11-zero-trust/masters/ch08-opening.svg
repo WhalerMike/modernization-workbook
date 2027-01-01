@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Close Before You Assess: A thermometer does not cure a fever. Part 1, First: Understand it. What is missing?; How will we fix it? Part 2, Then build: From the bottom up. Names and certificates; Devices we know; Old sign-in, gone; Then the rules. Part 3, Then test: Step five. Run the tools. Part 4, Keep going: Each finding. Change a setting; Or build what is missing; Or accept it, in writing. If you test first: The list is right, and it never gets shorter; You scan again, and nothing has changed. Fix it, then test it.</desc>
 <metadata id="figure-record">
   <fmw:id>b11-zero-trust/ch08-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b11-zero-trust/08-close-before-you-assess.md</fmw:used-in>
