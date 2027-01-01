@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="732" viewBox="0 0 1536 732" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">What Conditional Access Can Do for an App</title>
+<desc id="figure-desc">What Conditional Access Can Do for an App: Less than it can do for a person. It can: Block it from unknown places (By IP address); Block it when it looks risky (Entra ID watches for that); Just watch first (Report-only). It cannot: Ask it for a second factor (It is not a person); Cover managed identities (Or apps from other companies); Work through a group (Pick each app by itself). You need Workload ID Premium: We start with the riskiest apps. It covers single-tenant service principals that are registered in your own tenant.</desc>
+<metadata id="figure-record">
+  <fmw:id>guides/npi-impl-conditional-access-limits</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/guides/non-person-identity-implementation.md</fmw:used-in>
+  <fmw:source>docs/books/guides/non-person-identity-implementation.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="732" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">What Conditional Access Can Do for an App</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Less than it can do for a person.</text>
+</g>
+<g id="it-can-30" data-name="it-can-30">
+<rect x="30" y="134" width="728" height="420" rx="13" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="54" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">It can</text>
+</g>
+<g id="it-cannot-778" data-name="it-cannot-778">
+<rect x="778" y="134" width="728" height="420" rx="13" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="802" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">It cannot</text>
+</g>
+<g id="block-it-from-unknown-places" data-name="block-it-from-unknown-places">
+<rect x="54" y="196" width="680" height="104" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.6"/>
+<g id="icon-fluent-map-24-filled-1" data-fmw-icon="fluent/map_24_filled.svg" data-fmw-icon-sha256="43424810d4514c8017251cb40b8856878fdf9cc8463ad8f958afded2ab12165c" transform="translate(70.87 214.87) scale(2.76080)" fill="url(#ci-green)"><path d="M8.5 4.36v12.46l-4.32 3.04a.75.75 0 0 1-1.17-.5L3 19.24V8.62q0-.33.24-.55L3.32 8zm12.5.29v10.73q0 .33-.24.55l-.08.07-5.18 3.64V7.17l4.32-3.03a.75.75 0 0 1 1.17.5m-11-.3 4 2.82v12.47l-4-2.82z"/></g>
+<text x="150" y="242" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Block it from unknown places</text>
+<text x="150" y="276" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">By IP address</text>
+</g>
+<g id="block-it-when-it-looks-risky" data-name="block-it-when-it-looks-risky">
+<rect x="54" y="312" width="680" height="104" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.6"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(70.87 330.87) scale(1.38040)" fill="url(#ci-green)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="150" y="358" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Block it when it looks risky</text>
+<text x="150" y="392" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Entra ID watches for that</text>
+</g>
+<g id="just-watch-first" data-name="just-watch-first">
+<rect x="54" y="428" width="680" height="104" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.6"/>
+<g id="icon-fluent-eye-48-filled-1" data-fmw-icon="fluent/eye_48_filled.svg" data-fmw-icon-sha256="d619fac91ab219c880d649d5ee251267cceb6662c4bf1f01f6b40814be35e174" transform="translate(70.87 446.87) scale(1.38040)" fill="url(#ci-green)"><path d="M41.56 26.13a1.25 1.25 0 0 0 2.38-.76C43.85 25.1 38.84 10 24 10S4.15 25.1 4.06 25.37c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></g>
+<text x="150" y="474" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">Just watch first</text>
+<text x="150" y="508" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Report-only</text>
+</g>
+<g id="ask-it-for-a-second-factor" data-name="ask-it-for-a-second-factor">
+<rect x="802" y="196" width="680" height="104" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.6"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(824 220) scale(1.17)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-red)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-red)"/></g>
+<text x="898" y="242" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Ask it for a second factor</text>
+<text x="898" y="276" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">It is not a person</text>
+</g>
+<g id="cover-managed-identities" data-name="cover-managed-identities">
+<rect x="802" y="312" width="680" height="104" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.6"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(824 336) scale(1.17)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-red)"/></g>
+<text x="898" y="358" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Cover managed identities</text>
+<text x="898" y="392" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Or apps from other companies</text>
+</g>
+<g id="work-through-a-group" data-name="work-through-a-group">
+<rect x="802" y="428" width="680" height="104" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.6"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(824 452) scale(1.17)"><circle cx="10.5" cy="16" r="5.6" fill="#e03b3a"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#e03b3a"/><circle cx="37.5" cy="16" r="5.6" fill="#e03b3a"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#e03b3a"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-red)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-red)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="898" y="474" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Work through a group</text>
+<text x="898" y="508" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Pick each app by itself</text>
+</g>
+<g id="you-need-workload-id-premium-36-584" data-name="you-need-workload-id-premium-36-584">
+<rect x="35" y="586" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="585.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="584" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-card-1" data-fmw-original="fmw:color:card" transform="translate(56 606) scale(1.62)"><rect x="2" y="8" width="44" height="32" rx="4.5" fill="url(#ci-purple)"/><rect x="7" y="15" width="11" height="9" rx="1.8" fill="#ffd35c"/><path d="M7 19.5H18M12.5 15V24" fill="none" stroke="#b98a12" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><rect x="7" y="30" width="18" height="3" rx="1.5" fill="#fff"/><circle cx="36" cy="18" r="4.4" fill="#fff"/><path d="M28.5 31.5C28.5 26.5 31.5 24.6 36 24.6S43.5 26.5 43.5 31.5Z" fill="#fff"/></g>
+<text x="152" y="654.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">You need Workload ID Premium</text>
+<text x="152" y="691.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">We start with the riskiest apps</text>
+</g>
+</svg>

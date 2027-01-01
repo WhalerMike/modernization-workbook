@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="732" viewBox="0 0 1536 732" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Who Needs a Certificate After the Move? Some do. Some need nothing at all.</title>
+<desc id="figure-desc">Who Needs a Certificate After the Move? Some do. Some need nothing at all. Needs a certificate: SQL Server that takes Entra sign-ins (A TLS certificate on each one); An app outside Azure (Its own, for 180 days at most); A program outside AWS that calls AWS (One from your own PKI). Needs no certificate: A program on Azure or Azure Arc (It uses a managed identity); SQL Server 2025 with Azure Arc (None for its own ID); A program in AWS or Oracle Cloud (It uses that cloud&#x27;s ID). Kerberos never needed one: That is why this step is easy to miss. SQL Server 2022 also gets an app registration certificate, kept in Key Vault. SQL Server 2025 needs none for its own identity, but it still needs a TLS certificate when it takes Entra logins.</desc>
+<metadata id="figure-record">
+  <fmw:id>guides/npi-zt-certificates-after</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/guides/non-person-identity-zero-trust-sase.md</fmw:used-in>
+  <fmw:source>docs/books/guides/non-person-identity-zero-trust-sase.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="cl-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f08a35"/><stop offset="1" stop-color="#ea6f0c"/></linearGradient></defs>
+<rect id="background" width="1536" height="732" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Who Needs a Certificate After the Move?</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Some do. Some need nothing at all.</text>
+</g>
+<g id="yes-you-need-one-30" data-name="yes-you-need-one-30">
+<rect x="30" y="134" width="728" height="420" rx="13" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<text x="54" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">Yes, you need one</text>
+</g>
+<g id="no-certificate-778" data-name="no-certificate-778">
+<rect x="778" y="134" width="728" height="420" rx="13" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="802" y="174" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">No certificate</text>
+</g>
+<g id="sql-server-that-takes-entra-sign-ins" data-name="sql-server-that-takes-entra-sign-ins">
+<rect x="54" y="196" width="680" height="104" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.6"/>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(76 220) scale(1.17)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-orange)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-orange)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="150" y="242" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#a04a00">SQL Server that takes Entra sign-ins</text>
+<text x="150" y="276" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">A TLS certificate on each one</text>
+</g>
+<g id="an-app-outside-azure" data-name="an-app-outside-azure">
+<rect x="54" y="312" width="680" height="104" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.6"/>
+<g id="icon-apps-1" data-fmw-original="fmw:color:apps" transform="translate(76 336) scale(1.17)"><rect x="4" y="4" width="18.5" height="18.5" rx="3" fill="url(#ci-orange)"/><rect x="25.5" y="4" width="18.5" height="18.5" rx="3" fill="url(#cl-orange)"/><rect x="4" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#cl-orange)"/><rect x="25.5" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#ci-orange)"/></g>
+<text x="150" y="358" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#a04a00">An app outside Azure</text>
+<text x="150" y="392" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">Its own, for 180 days at most</text>
+</g>
+<g id="a-program-outside-aws-that-calls-aws" data-name="a-program-outside-aws-that-calls-aws">
+<rect x="54" y="428" width="680" height="104" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.6"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(76 452) scale(1.17)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-orange)"/></g>
+<text x="150" y="474" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#a04a00">A program outside AWS that calls AWS</text>
+<text x="150" y="508" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">One from your own PKI</text>
+</g>
+<g id="a-program-on-azure-or-azure-arc" data-name="a-program-on-azure-or-azure-arc">
+<rect x="802" y="196" width="680" height="104" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.6"/>
+<g id="icon-cloud-2" data-fmw-original="fmw:color:cloud" transform="translate(824 220) scale(1.17)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-green)"/></g>
+<text x="898" y="242" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#076540">A program on Azure or Azure Arc</text>
+<text x="898" y="276" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">It uses a managed identity</text>
+</g>
+<g id="sql-server-2025-with-azure-arc" data-name="sql-server-2025-with-azure-arc">
+<rect x="802" y="312" width="680" height="104" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.6"/>
+<g id="icon-db-2" data-fmw-original="fmw:color:db" transform="translate(824 336) scale(1.17)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-green)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-green)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="898" y="358" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#076540">SQL Server 2025 with Azure Arc</text>
+<text x="898" y="392" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">None for its own ID</text>
+</g>
+<g id="a-program-in-aws-or-oracle-cloud" data-name="a-program-in-aws-or-oracle-cloud">
+<rect x="802" y="428" width="680" height="104" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.6"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(818.87 446.87) scale(2.76080)" fill="url(#ci-green)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="898" y="474" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#076540">A program in AWS or Oracle Cloud</text>
+<text x="898" y="508" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">It uses that cloud&#x27;s ID</text>
+</g>
+<g id="kerberos-never-needed-one-36-584" data-name="kerberos-never-needed-one-36-584">
+<rect x="35" y="586" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="585.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="584" width="1464" height="126" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-lightbulb-48-filled-1" data-fmw-icon="fluent/lightbulb_48_filled.svg" data-fmw-icon-sha256="91a43aa9d9aca0af7199bfadb135021a5da93436f7744bfbf0f0af591c298706" transform="translate(48.86 598.86) scale(1.92270)" fill="url(#ci-blue)"><path d="M24 4a14.5 14.5 0 0 0-9.79 25.2q.68.62.87 1.34l1.27 4.96h15.3l1.27-4.96q.19-.71.87-1.34A14.5 14.5 0 0 0 24 4m7 34H17l.61 2.43a4.75 4.75 0 0 0 4.6 3.57h3.57a4.75 4.75 0 0 0 4.6-3.57z"/></g>
+<text x="152" y="654.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Kerberos never needed one</text>
+<text x="152" y="691.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">That is why this step is easy to miss</text>
+</g>
+</svg>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="810" viewBox="0 0 1536 810" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">How Does Each Kind Score? Four questions from the CISA Zero Trust model. The answers are our reading.</title>
+<desc id="figure-desc">How Does Each Kind Score? Four questions from the CISA Zero Trust model. The answers are our reading. Columns: a user account used as a service; a gMSA or dMSA; an Entra workload identity. Can it be stolen? User account: Yes. It is a password that often never changes. gMSA or dMSA: Hard. Windows changes it. Entra workload identity: A managed identity has nothing to steal. Where does it live? User account: Only in AD. gMSA or dMSA: Only in AD. Entra workload identity: In Entra ID, with the rest. Can we see risk? User account: On domain controllers only. gMSA or dMSA: On domain controllers only. Entra workload identity: Yes, in Entra ID, for apps we own. How long does access last? User account: Always on. gMSA or dMSA: Always on, but to fewer things. Entra workload identity: Always on, but easy to see and review. The model is the CISA Zero Trust Maturity Model, Identity pillar. Risk checks in Entra ID cover single-tenant service principals only, not managed identities.</desc>
+<metadata id="figure-record">
+  <fmw:id>guides/npi-zt-scorecard</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/guides/non-person-identity-zero-trust-sase.md</fmw:used-in>
+  <fmw:source>docs/books/guides/non-person-identity-zero-trust-sase.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient></defs>
+<rect id="background" width="1536" height="810" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">How Does Each Kind Score?</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Four questions from the CISA Zero Trust model. The answers are our reading.</text>
+</g>
+<g id="user-account" data-name="user-account">
+<rect x="385" y="136" width="362" height="653" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="386" y="135.5" width="360" height="651.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="386" y="134" width="360" height="650" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M386 210V144a10 10 0 0 1 10-10H736a10 10 0 0 1 10 10V210Z" fill="url(#hR)"/>
+<text x="406" y="181.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<text x="566" y="182" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">User account</text>
+</g>
+<g id="gmsa-or-dmsa" data-name="gmsa-or-dmsa">
+<rect x="759" y="136" width="362" height="653" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="760" y="135.5" width="360" height="651.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="760" y="134" width="360" height="650" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M760 210V144a10 10 0 0 1 10-10H1110a10 10 0 0 1 10 10V210Z" fill="url(#hO)"/>
+<text x="780" y="181.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<text x="940" y="182" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">gMSA or dMSA</text>
+</g>
+<g id="entra-workload-id" data-name="entra-workload-id">
+<rect x="1133" y="136" width="368" height="653" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1134" y="135.5" width="366" height="651.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1134" y="134" width="366" height="650" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1134 210V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V210Z" fill="url(#hG)"/>
+<text x="1154" y="181.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<text x="1317" y="182" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#fff" text-anchor="middle">Entra workload ID</text>
+</g>
+<g id="can-it-be-stolen" data-name="can-it-be-stolen">
+<text x="42" y="290" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b2a5b">Can it be stolen?</text>
+<rect x="400" y="226" width="332" height="124" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.6"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" text-anchor="middle"><tspan x="566" y="281" font-weight="500" fill="#1f2a44">Yes. It is a password that</tspan><tspan x="566" y="311.08" font-weight="500" fill="#1f2a44">often never changes.</tspan></text>
+<rect x="774" y="226" width="332" height="124" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.6"/>
+<text x="940" y="296" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="500" fill="#1f2a44" text-anchor="middle">Hard. Windows changes it.</text>
+<rect x="1148" y="226" width="338" height="124" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.6"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" text-anchor="middle"><tspan x="1317" y="281" font-weight="500" fill="#1f2a44">A managed identity has</tspan><tspan x="1317" y="311.08" font-weight="500" fill="#1f2a44">nothing to steal</tspan></text>
+</g>
+<g id="where-does-it-live" data-name="where-does-it-live">
+<text x="42" y="428" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b2a5b">Where does it live?</text>
+<rect x="400" y="364" width="332" height="124" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.6"/>
+<text x="566" y="434" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="500" fill="#1f2a44" text-anchor="middle">Only in AD</text>
+<rect x="774" y="364" width="332" height="124" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.6"/>
+<text x="940" y="434" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="500" fill="#1f2a44" text-anchor="middle">Only in AD</text>
+<rect x="1148" y="364" width="338" height="124" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.6"/>
+<text x="1317" y="434" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="500" fill="#1f2a44" text-anchor="middle">In Entra ID, with the rest</text>
+</g>
+<g id="can-we-see-risk" data-name="can-we-see-risk">
+<text x="42" y="566" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b2a5b">Can we see risk?</text>
+<rect x="400" y="502" width="332" height="124" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.6"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" text-anchor="middle"><tspan x="566" y="557" font-weight="500" fill="#1f2a44">On domain controllers</tspan><tspan x="566" y="587.08" font-weight="500" fill="#1f2a44">only</tspan></text>
+<rect x="774" y="502" width="332" height="124" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.6"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" text-anchor="middle"><tspan x="940" y="557" font-weight="500" fill="#1f2a44">On domain controllers</tspan><tspan x="940" y="587.08" font-weight="500" fill="#1f2a44">only</tspan></text>
+<rect x="1148" y="502" width="338" height="124" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.6"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" text-anchor="middle"><tspan x="1317" y="557" font-weight="500" fill="#1f2a44">Yes, in Entra ID, for apps</tspan><tspan x="1317" y="587.08" font-weight="500" fill="#1f2a44">we own</tspan></text>
+</g>
+<g id="how-long-does-access-last" data-name="how-long-does-access-last">
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35"><tspan x="42" y="688" font-weight="700" fill="#0b2a5b">How long does access</tspan><tspan x="42" y="720.4" font-weight="700" fill="#0b2a5b">last?</tspan></text>
+<rect x="400" y="640" width="332" height="124" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.6"/>
+<text x="566" y="710" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="500" fill="#1f2a44" text-anchor="middle">Always on</text>
+<rect x="774" y="640" width="332" height="124" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.6"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" text-anchor="middle"><tspan x="940" y="695" font-weight="500" fill="#1f2a44">Always on, but to fewer</tspan><tspan x="940" y="725.08" font-weight="500" fill="#1f2a44">things</tspan></text>
+<rect x="1148" y="640" width="338" height="124" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.6"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" text-anchor="middle"><tspan x="1317" y="695" font-weight="500" fill="#1f2a44">Always on, but easy to see</tspan><tspan x="1317" y="725.08" font-weight="500" fill="#1f2a44">and review</tspan></text>
+</g>
+</svg>

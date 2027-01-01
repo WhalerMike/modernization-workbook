@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="782" viewBox="0 0 1536 782" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Turn Off First. Delete Later. How long can you still get it back?</title>
+<desc id="figure-desc">Turn Off First. Delete Later. How long can you still get it back? An AD account: Turn it off. Keep it 90 days. Then delete it. An app: Turn it off. No new tokens. Deleted by mistake? 30 days to restore. A managed identity: Take away its access first. Once deleted, you cannot get it back. An AI agent: A sponsor can turn it off, but not on. Deleted by mistake? 30 days to restore. Tokens it already has still work for a while: Turning it off stops only the new ones. An account that a dMSA replaced is different: it stays off and is never deleted.</desc>
+<metadata id="figure-record">
+  <fmw:id>guides/npi-impl-off-then-delete</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/guides/non-person-identity-implementation.md</fmw:used-in>
+  <fmw:source>docs/books/guides/non-person-identity-implementation.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="cl-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#647ba2"/><stop offset="1" stop-color="#4c648c"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="782" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Turn Off First. Delete Later.</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">How long can you still get it back?</text>
+</g>
+<g id="an-ad-account" data-name="an-ad-account">
+<rect x="35" y="136" width="442" height="107" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="440" height="105.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="440" height="104" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(59 157) scale(1.21)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="132" y="195" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b2a5b">An AD account</text>
+<rect x="499" y="136" width="482" height="107" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="500" y="135.5" width="480" height="105.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="500" y="134" width="480" height="104" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<text x="740" y="194" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#a04a00" text-anchor="middle">Turn it off. Keep it 90 days.</text>
+<rect x="1003" y="136" width="498" height="107" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1004" y="135.5" width="496" height="105.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1004" y="134" width="496" height="104" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="1252" y="194" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#076540" text-anchor="middle">Then delete it</text>
+</g>
+<g id="an-app" data-name="an-app">
+<rect x="35" y="256" width="442" height="107" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="255.5" width="440" height="105.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="254" width="440" height="104" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-apps-1" data-fmw-original="fmw:color:apps" transform="translate(59 277) scale(1.21)"><rect x="4" y="4" width="18.5" height="18.5" rx="3" fill="url(#ci-slate)"/><rect x="25.5" y="4" width="18.5" height="18.5" rx="3" fill="url(#cl-slate)"/><rect x="4" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#cl-slate)"/><rect x="25.5" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#ci-slate)"/></g>
+<text x="132" y="315" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b2a5b">An app</text>
+<rect x="499" y="256" width="482" height="107" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="500" y="255.5" width="480" height="105.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="500" y="254" width="480" height="104" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<text x="740" y="314" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#a04a00" text-anchor="middle">Turn it off. No new tokens.</text>
+<rect x="1003" y="256" width="498" height="107" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1004" y="255.5" width="496" height="105.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1004" y="254" width="496" height="104" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="1252" y="314" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#076540" text-anchor="middle">Deleted by mistake? 30 days to restore.</text>
+</g>
+<g id="a-managed-identity" data-name="a-managed-identity">
+<rect x="35" y="376" width="442" height="107" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="375.5" width="440" height="105.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="374" width="440" height="104" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(59 397) scale(1.21)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-slate)"/></g>
+<text x="132" y="435" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b2a5b">A managed identity</text>
+<rect x="499" y="376" width="482" height="107" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="500" y="375.5" width="480" height="105.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="500" y="374" width="480" height="104" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<text x="740" y="434" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#a04a00" text-anchor="middle">Take away its access first</text>
+<rect x="1003" y="376" width="498" height="107" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1004" y="375.5" width="496" height="105.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1004" y="374" width="496" height="104" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="1252" y="434" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#b01616" text-anchor="middle">Once deleted, you cannot get it back</text>
+</g>
+<g id="an-ai-agent" data-name="an-ai-agent">
+<rect x="35" y="496" width="442" height="107" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="495.5" width="440" height="105.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="494" width="440" height="104" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-lightbulb-48-filled-1" data-fmw-icon="fluent/lightbulb_48_filled.svg" data-fmw-icon-sha256="91a43aa9d9aca0af7199bfadb135021a5da93436f7744bfbf0f0af591c298706" transform="translate(53.69 511.69) scale(1.42970)" fill="url(#ci-slate)"><path d="M24 4a14.5 14.5 0 0 0-9.79 25.2q.68.62.87 1.34l1.27 4.96h15.3l1.27-4.96q.19-.71.87-1.34A14.5 14.5 0 0 0 24 4m7 34H17l.61 2.43a4.75 4.75 0 0 0 4.6 3.57h3.57a4.75 4.75 0 0 0 4.6-3.57z"/></g>
+<text x="132" y="555" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b2a5b">An AI agent</text>
+<rect x="499" y="496" width="482" height="107" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="500" y="495.5" width="480" height="105.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="500" y="494" width="480" height="104" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<text x="740" y="554" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#a04a00" text-anchor="middle">A sponsor can turn it off, but not on</text>
+<rect x="1003" y="496" width="498" height="107" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1004" y="495.5" width="496" height="105.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1004" y="494" width="496" height="104" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="1252" y="554" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#076540" text-anchor="middle">Deleted by mistake? 30 days to restore.</text>
+</g>
+<g id="tokens-it-already-has-still-work-for-a-while-36-634" data-name="tokens-it-already-has-still-work-for-a-while-36-634">
+<rect x="35" y="636" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="635.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="634" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(48.86 648.86) scale(1.92270)" fill="url(#ci-purple)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="152" y="704.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Tokens it already has still work for a while</text>
+<text x="152" y="741.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Turning it off stops only the new ones</text>
+</g>
+</svg>
