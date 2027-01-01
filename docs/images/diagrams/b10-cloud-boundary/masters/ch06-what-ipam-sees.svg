@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="636" viewBox="0 0 1536 636" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">What an address list can and cannot tell you</title>
+<desc id="figure-desc">What an address list can and cannot tell you. IPAM sees every device with an address: its name and its lease, managed or not, on premises and in every cloud. IPAM does not see everything else: the software and the patches, who owns it and its data, and anything with no address. Join it to an asset database, a CMDB, in which each asset record points back to its address.</desc>
+<metadata id="figure-record">
+  <fmw:id>b10-cloud-boundary/ch06-what-ipam-sees</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b10-cloud-boundary/06-ipam-and-network-as-code.md</fmw:used-in>
+  <fmw:source>docs/books/b10-cloud-boundary/06-ipam-and-network-as-code.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="636" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">What an Address List Can and Cannot Tell You</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">It is the key that joins everything else.</text>
+</g>
+<g id="ipam-sees" data-name="ipam-sees">
+<rect x="35" y="136" width="718" height="313" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="716" height="311.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="716" height="310" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M36 198V144a10 10 0 0 1 10-10H742a10 10 0 0 1 10 10V198Z" fill="url(#hG)"/>
+<text x="56" y="175.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff">IPAM sees</text>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(55.01 250.01) scale(2.95800)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="220" y="240" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#076540">Every device with an address</text>
+<circle cx="226" cy="274.08" r="4.08" fill="#0a7a4b"/>
+<text x="242.8" y="282" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Its name and its lease</text>
+<circle cx="226" cy="313.92" r="4.08" fill="#0a7a4b"/>
+<text x="242.8" y="321.84" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Managed or not</text>
+<circle cx="226" cy="353.76" r="4.08" fill="#0a7a4b"/>
+<text x="242.8" y="361.68" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">On premises and in every cloud</text>
+</g>
+<g id="ipam-does-not-see" data-name="ipam-does-not-see">
+<rect x="783" y="136" width="718" height="313" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="784" y="135.5" width="716" height="311.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="784" y="134" width="716" height="310" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M784 198V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V198Z" fill="url(#hR)"/>
+<text x="804" y="175.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff">IPAM does not see</text>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(803.01 250.01) scale(2.95800)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="968" y="240" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#b01616">Everything else</text>
+<circle cx="974" cy="274.08" r="4.08" fill="#c81e1e"/>
+<text x="990.8" y="282" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">The software, and the patches</text>
+<circle cx="974" cy="313.92" r="4.08" fill="#c81e1e"/>
+<text x="990.8" y="321.84" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Who owns it, and its data</text>
+<circle cx="974" cy="353.76" r="4.08" fill="#c81e1e"/>
+<text x="990.8" y="361.68" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">Anything with no address</text>
+</g>
+<g id="join-it-to-an-asset-database-cmdb-36-480" data-name="join-it-to-an-asset-database-cmdb-36-480">
+<rect x="35" y="482" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="481.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="480" width="1464" height="126" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(56 502) scale(1.62)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-blue)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-blue)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="152" y="550.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Join it to an asset database (CMDB)</text>
+<text x="152" y="587.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Each asset record points back to its address</text>
+</g>
+</svg>

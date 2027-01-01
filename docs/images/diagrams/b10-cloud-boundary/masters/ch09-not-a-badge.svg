@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="546" viewBox="0 0 1536 546" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Ask for what it must do, not for a badge</title>
+<desc id="figure-desc">Ask for what it must do and not for a badge. A requirement that a vendor must be in the program is too narrow, because Microsoft&#x27;s Network Provider Program is closed to new members and new vendors are shut out. A better requirement says it must read the Microsoft 365 address list itself and send Optimize and Allow traffic straight out; then anyone who can do it may bid.</desc>
+<metadata id="figure-record">
+  <fmw:id>b10-cloud-boundary/ch09-not-a-badge</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b10-cloud-boundary/09-equivalents-and-exceptions.md</fmw:used-in>
+  <fmw:source>docs/books/b10-cloud-boundary/09-equivalents-and-exceptions.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="cl-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fae78"/><stop offset="1" stop-color="#15945c"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="546" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Ask for What It Must Do, Not for a Badge</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">How to write the requirement.</text>
+</g>
+<g id="must-be-in-the-program-36-134" data-name="must-be-in-the-program-36-134">
+<rect x="35" y="136" width="822" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="820" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="820" height="170" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(49.40 149.40) scale(1.77480)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="146" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">Too narrow</text>
+<text x="146" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">&quot;Must be in the program&quot;</text>
+<text x="146" y="234" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Microsoft&#x27;s network program is closed to new members</text>
+</g>
+<g id="new-vendors-are-shut-out-970-134" data-name="new-vendors-are-shut-out-970-134">
+<rect x="969" y="136" width="532" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="970" y="135.5" width="530" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="970" y="134" width="530" height="170" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(990 156) scale(1.5)"><circle cx="10.5" cy="16" r="5.6" fill="#e03b3a"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#e03b3a"/><circle cx="37.5" cy="16" r="5.6" fill="#e03b3a"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#e03b3a"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-red)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-red)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="1080" y="201.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">New vendors are shut out</text>
+</g>
+<g id="must-read-the-address-list-itself-36-334" data-name="must-read-the-address-list-itself-36-334">
+<rect x="35" y="336" width="822" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="335.5" width="820" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="334" width="820" height="170" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-doc-check-1" data-fmw-original="fmw:color:doc-check" transform="translate(56 356) scale(1.5)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-green)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-green)"/><path d="M15.5 18.5H27M15.5 25H24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 34L24.6 38.4L33 29" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="146" y="368" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Better</text>
+<text x="146" y="398" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">&quot;Must read the address list itself&quot;</text>
+<text x="146" y="434" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">And send Optimize and Allow traffic straight out</text>
+</g>
+<g id="anyone-who-can-do-it-may-bid-970-334" data-name="anyone-who-can-do-it-may-bid-970-334">
+<rect x="969" y="336" width="532" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="970" y="335.5" width="530" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="970" y="334" width="530" height="170" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(983.40 349.40) scale(1.77480)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="1080" y="401.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">Anyone who can do it may bid</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M860 219L947.8 219" stroke="#c81e1e" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M945.0 205.0L966 219.0L945.0 233.0Z" fill="#c81e1e"/>
+<path d="M860 419L947.8 419" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M945.0 405.0L966 419.0L945.0 433.0Z" fill="#0a7a4b"/>
+</g>
+</svg>

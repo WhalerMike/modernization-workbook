@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="816" viewBox="0 0 1536 816" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">The boundary is now a set of promises</title>
+<desc id="figure-desc">The boundary is now a set of promises. Before, under Rev5 packages, it was a line the provider drew, with one level stamped on everything inside it. Now FedRAMP&#x27;s 2026 rules give the provider four sets of duties tagged boundary: MAS, Minimum Assessment Scope, what is in the service; CMU, Cryptographic Module Use, tested modules protect the data; VDR, Vulnerability Detection and Response, how weaknesses are found and fixed; and CDS, Certification Data Sharing, how the evidence reaches you. Still yours: the agency&#x27;s own boundary, which includes the certified service. The agency authorizes it and accepts the risk of its own configuration and integrations.</desc>
+<metadata id="figure-record">
+  <fmw:id>b10-cloud-boundary/ch03-boundary-as-obligations</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b10-cloud-boundary/03-what-changed-at-fedramp.md</fmw:used-in>
+  <fmw:source>docs/books/b10-cloud-boundary/03-what-changed-at-fedramp.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b10-cloud-boundary/svg/ch03-boundary-as-obligations.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="cl-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#2c86f5"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="816" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">The Boundary Is Now a Set of Promises</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">FedRAMP&#x27;s 2026 rules replaced the provider&#x27;s line on a diagram.</text>
+</g>
+<g id="a-line-the-provider-drew-300-134" data-name="a-line-the-provider-drew-300-134">
+<rect x="299" y="136" width="938" height="123" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="300" y="135.5" width="936" height="121.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="300" y="134" width="936" height="120" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-lock-closed-48-filled-1" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(313.04 149.04) scale(1.87340)" fill="url(#ci-slate)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text x="414" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Before</text>
+<text x="414" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">A line the provider drew</text>
+<text x="414" y="233.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">One level, stamped on everything inside it</text>
+</g>
+<g id="now-four-sets-of-duties-for-the-provider-30" data-name="now-four-sets-of-duties-for-the-provider-30">
+<rect x="30" y="310" width="1476" height="260" rx="13" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="54" y="350" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">Now: four sets of duties for the provider</text>
+</g>
+<g id="scope-54-372" data-name="scope-54-372">
+<rect x="53" y="374" width="341" height="183" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="373.5" width="339" height="181.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="372" width="339" height="180" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(74 394) scale(1.38)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-blue)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="158" y="406" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">MAS</text>
+<text x="158" y="436" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Scope</text>
+<text x="76" y="489.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">What is in the service</text>
+</g>
+<g id="encryption-417-372" data-name="encryption-417-372">
+<rect x="416" y="374" width="341" height="183" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="417" y="373.5" width="339" height="181.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="417" y="372" width="339" height="180" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(430.95 387.95) scale(2.44035)" fill="url(#ci-blue)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="521" y="406" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">CMU</text>
+<text x="521" y="436" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Encryption</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="439" y="489.5" font-weight="400" fill="#1f2a44">Tested modules protect the</tspan><tspan x="439" y="517.45" font-weight="400" fill="#1f2a44">data</tspan></text>
+</g>
+<g id="weaknesses-780-372" data-name="weaknesses-780-372">
+<rect x="779" y="374" width="341" height="183" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="373.5" width="339" height="181.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="372" width="339" height="180" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(800 394) scale(1.38)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#0d55d8" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#0d55d8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="884" y="406" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">VDR</text>
+<text x="884" y="436" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Weaknesses</text>
+<text x="802" y="489.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">How they are found and fixed</text>
+</g>
+<g id="evidence-1143-372" data-name="evidence-1143-372">
+<rect x="1142" y="374" width="341" height="183" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1143" y="373.5" width="339" height="181.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1143" y="372" width="339" height="180" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-doc-check-1" data-fmw-original="fmw:color:doc-check" transform="translate(1163 394) scale(1.38)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-blue)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-blue)"/><path d="M15.5 18.5H27M15.5 25H24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 34L24.6 38.4L33 29" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1247" y="406" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">CDS</text>
+<text x="1247" y="436" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Evidence</text>
+<text x="1165" y="489.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">How it reaches you</text>
+</g>
+<g id="your-agencys-own-boundary-36-630" data-name="your-agencys-own-boundary-36-630">
+<rect x="35" y="632" width="1466" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="631.5" width="1464" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="630" width="1464" height="150" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(56 652) scale(1.88)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-purple)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
+<text x="164" y="664" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Still yours</text>
+<text x="164" y="694" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#5a1fcf">Your agency&#x27;s own boundary</text>
+<text x="164" y="730.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">It includes the certified service. You authorize it, and you accept the risk of your own setup.</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M768 258L768 289.1" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round" stroke-dasharray="9 7"/>
+<path d="M755 286.5L768 306L781 286.5Z" fill="#1158dc"/>
+<path d="M768 574L768 607.8" stroke="#6a35e0" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M754 605.0L768 626L782 605.0Z" fill="#6a35e0"/>
+</g>
+</svg>

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="830" viewBox="0 0 1536 830" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">An owner for each kind of change</title>
+<desc id="figure-desc">An owner for each of the four kinds of change at a boundary; if one has no owner, nobody will notice it. Signals, DRIFT-SCHEMA or DRIFT-PROVENANCE: the CISO decides, and the platform team and security operations test what arrives with the boundary probe. Identity, DRIFT-IDENTITY: the CISO decides who is trusted from outside, and identity engineering does it. Enforcement, DRIFT-AUTHZ: the authorizing official decides to replace the control or accept the risk, and the platform team or the owning team builds it. Trust in the data, DRIFT-SEMANTIC: the ISSO decides how every estimate is labeled, and the system owner keeps the record.</desc>
+<metadata id="figure-record">
+  <fmw:id>b10-cloud-boundary/ch08-dimension-owners</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b10-cloud-boundary/08-who-owns-the-boundary.md</fmw:used-in>
+  <fmw:source>docs/books/b10-cloud-boundary/08-who-owns-the-boundary.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b10-cloud-boundary/svg/ch08-dimension-owners.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="830" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">An Owner for Each Kind of Change</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">If one has no owner, nobody will notice it.</text>
+</g>
+<g id="signals-36-134" data-name="signals-36-134">
+<rect x="35" y="136" width="602" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="600" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="600" height="150" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-bars-1" data-fmw-original="fmw:color:bars" transform="translate(56 156) scale(1.5)"><rect x="3" y="29" width="11.5" height="15" rx="2" fill="url(#ci-purple)"/><rect x="18.2" y="18" width="11.5" height="26" rx="2" fill="url(#ci-purple)"/><rect x="33.4" y="5" width="11.5" height="39" rx="2" fill="url(#ci-purple)"/></g>
+<text x="146" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">DRIFT-SCHEMA, DRIFT-PROVENANCE</text>
+<text x="146" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#5a1fcf">Signals</text>
+</g>
+<g id="platform-team-and-secops-do-it-760-134" data-name="platform-team-and-secops-do-it-760-134">
+<rect x="759" y="136" width="742" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="760" y="135.5" width="740" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="760" y="134" width="740" height="150" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(780 156) scale(1.5)"><circle cx="10.5" cy="16" r="5.6" fill="#4c648c"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#4c648c"/><circle cx="37.5" cy="16" r="5.6" fill="#4c648c"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4c648c"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-slate)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-slate)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="870" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">CISO decides</text>
+<text x="870" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">Platform team and SecOps do it</text>
+<text x="870" y="233" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Test what arrives</text>
+</g>
+<g id="identity-36-306" data-name="identity-36-306">
+<rect x="35" y="308" width="602" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="307.5" width="600" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="306" width="600" height="150" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-people-2" data-fmw-original="fmw:color:people" transform="translate(56 328) scale(1.5)"><circle cx="10.5" cy="16" r="5.6" fill="#2c86f5"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#2c86f5"/><circle cx="37.5" cy="16" r="5.6" fill="#4a14c6"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4a14c6"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="146" y="340" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">DRIFT-IDENTITY</text>
+<text x="146" y="370" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">Identity</text>
+</g>
+<g id="identity-engineering-does-it-760-306" data-name="identity-engineering-does-it-760-306">
+<rect x="759" y="308" width="742" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="760" y="307.5" width="740" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="760" y="306" width="740" height="150" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-people-3" data-fmw-original="fmw:color:people" transform="translate(780 328) scale(1.5)"><circle cx="10.5" cy="16" r="5.6" fill="#4c648c"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#4c648c"/><circle cx="37.5" cy="16" r="5.6" fill="#4c648c"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4c648c"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-slate)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-slate)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="870" y="340" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">CISO decides</text>
+<text x="870" y="370" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">Identity engineering does it</text>
+<text x="870" y="405" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Who is trusted from outside</text>
+</g>
+<g id="enforcement-36-478" data-name="enforcement-36-478">
+<rect x="35" y="480" width="602" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="479.5" width="600" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="478" width="600" height="150" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(56 500) scale(1.5)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-orange)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="146" y="512" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">DRIFT-AUTHZ</text>
+<text x="146" y="542" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">Enforcement</text>
+</g>
+<g id="platform-or-owning-team-builds-it-760-478" data-name="platform-or-owning-team-builds-it-760-478">
+<rect x="759" y="480" width="742" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="760" y="479.5" width="740" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="760" y="478" width="740" height="150" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-signature-32-filled-1" data-fmw-icon="fluent/signature_32_filled.svg" data-fmw-icon-sha256="90315fe1985179d59b299339e3adbf09ef143ba56dbe47f0598f5e70ea27602a" transform="translate(773.40 493.40) scale(2.66220)" fill="url(#ci-orange)"><path d="M24.54 3.46a5 5 0 0 0-7.07 0L4.39 16.54a3 3 0 0 0-.8 1.45l-1.56 6.79a1 1 0 0 0 1.2 1.2L10 24.41a3 3 0 0 0 1.45-.8l10.87-10.88.2.2a1.5 1.5 0 0 1 0 2.12l-3.24 3.23a1 1 0 0 0 1.42 1.42l3.23-3.23a3.5 3.5 0 0 0 0-4.95l-.2-.2.8-.8a5 5 0 0 0 0-7.07M8.56 29.9a8.8 8.8 0 0 1-4.71-2.53l2.42-.55c.7.5 1.61.93 2.62 1.1 1.54.27 3.43-.07 5.4-2.03a33 33 0 0 1 2.85-2.57c.78-.6 1.5-1.05 2.19-1.23.76-.2 1.5-.08 2.09.44.5.45.8 1.12 1.03 1.78l.03.1c.41 1.22.62 1.84.83 2.22q.14.24.2.28t.3.14s.12.04.45-.13q.47-.26 1.18-.83l.27-.22c.38-.3.8-.65 1.23-.94a6 6 0 0 1 1.82-.9 1 1 0 0 1 .48 1.94q-.48.12-1.16.6-.53.38-1.08.83l-.31.25c-.47.37-1 .78-1.52 1.05a2.55 2.55 0 0 1-2.92-.25q-.44-.36-.69-.85c-.3-.55-.56-1.34-.92-2.38l-.09-.27c-.2-.59-.36-.83-.46-.92-.02-.02-.05-.06-.24 0-.3.07-.76.31-1.48.87q-1.04.81-2.67 2.41c-2.42 2.4-4.94 2.96-7.14 2.59"/></g>
+<text x="870" y="512" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Authorizing official decides</text>
+<text x="870" y="542" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">Platform or owning team builds it</text>
+<text x="870" y="577" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Replace the control, or accept the risk</text>
+</g>
+<g id="trust-in-the-data-36-650" data-name="trust-in-the-data-36-650">
+<rect x="35" y="652" width="602" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="651.5" width="600" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="650" width="600" height="150" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(56 672) scale(1.5)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#33486e" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#33486e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="146" y="684" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">DRIFT-SEMANTIC</text>
+<text x="146" y="714" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">Trust in the data</text>
+</g>
+<g id="the-system-owner-keeps-it-760-650" data-name="the-system-owner-keeps-it-760-650">
+<rect x="759" y="652" width="742" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="760" y="651.5" width="740" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="760" y="650" width="740" height="150" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-people-4" data-fmw-original="fmw:color:people" transform="translate(780 672) scale(1.5)"><circle cx="10.5" cy="16" r="5.6" fill="#4c648c"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#4c648c"/><circle cx="37.5" cy="16" r="5.6" fill="#4c648c"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4c648c"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-slate)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-slate)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="870" y="684" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">ISSO decides</text>
+<text x="870" y="714" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">The system owner keeps it</text>
+<text x="870" y="749" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Label every estimate</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M640 209L737.8 209" stroke="#5b6f8c" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M735.0 195.0L756 209.0L735.0 223.0Z" fill="#5b6f8c"/>
+<path d="M640 381L737.8 381" stroke="#5b6f8c" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M735.0 367.0L756 381.0L735.0 395.0Z" fill="#5b6f8c"/>
+<path d="M640 553L737.8 553" stroke="#d96a10" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M735.0 539.0L756 553.0L735.0 567.0Z" fill="#d96a10"/>
+<path d="M640 725L737.8 725" stroke="#5b6f8c" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M735.0 711.0L756 725.0L735.0 739.0Z" fill="#5b6f8c"/>
+</g>
+</svg>
