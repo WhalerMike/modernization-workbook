@@ -4,7 +4,8 @@
 <desc id="figure-desc">An administrator on a privileged access workstation passes three checks and gets access: CA004 requires a compliant device, PIM activation requires a compliant device again, and CA025 blocks the admin portals and Azure management from any device not labeled as a PAW. A device that is not a PAW is blocked by CA025 even if it is compliant.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch04-paw-enforcement</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/04-privileged-roles-and-tiers.md</fmw:used-in>

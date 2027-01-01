@@ -4,7 +4,8 @@
 <desc id="figure-desc">Four problems and the rollback for each. Need more data: set the policy to report-only. One population blocked: exclude it for a limited time, fix the cause, then remove the exclusion. One policy blocking widely: turn that policy off and investigate. Several policies clashing: set the whole wave to report-only and open an incident. Never delete a policy.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch07-rollback-choices</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/07-the-conditional-access-policy-library.md</fmw:used-in>

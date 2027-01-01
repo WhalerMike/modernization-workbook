@@ -4,7 +4,8 @@
 <desc id="figure-desc">Four rings for turning on auto-apply. Ring 0: pilot groups, results applied by hand and matching the decisions. Ring 1: the same pilot groups with auto-apply on, denied members gone within five business days. Ring 2: applications and guests, one full instance with no wrong removal to restore. Ring 3: privileged groups, where no answer means removed, except that the emergency accounts are never removed.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch09-auto-apply-rings</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/09-access-governance.md</fmw:used-in>

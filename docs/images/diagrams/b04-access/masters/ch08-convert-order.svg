@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three steps in order: create the eligible assignment through the role-assignable group; prove it, by having the person activate the role once; and only then remove the active assignment. Repeat ring by ring: ring 0, read-only roles and the identity team&#x27;s own Tier 2 assignments; ring 1, other Tier 2 roles; ring 2, Tier 1 roles; ring 3, Tier 0 roles with Global Administrator last.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch08-convert-order</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/08-pim-self-request-with-approval.md</fmw:used-in>

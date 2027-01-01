@@ -4,7 +4,8 @@
 <desc id="figure-desc">Four things end or renew an administrator session: a 4-hour sign-in frequency on privileged resources (CA003 and CA026); closing the browser, because persistent browser sessions are never allowed (CA004); continuous access evaluation, in near real time when the account is disabled, the password is reset, tokens are revoked or user risk is high; and reauthentication at every PIM activation through PIM-Activation-c1.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch07-session-limits</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/07-the-conditional-access-policy-library.md</fmw:used-in>

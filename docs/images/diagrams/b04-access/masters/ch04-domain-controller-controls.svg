@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three panels for a domain controller that remains Tier 0. Harden: administer only from a privileged access workstation or secure host, no browser or internet, patch apart from other servers, and keep the built-in admin groups empty. Watch: advanced audit subcategories, auditpol to read the policy in effect, and investigate a single High event such as 4719. Plan: a compromised forest needs a known good backup, administration stays on cloud-only accounts, and retiring the forest is the end state.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch04-domain-controller-controls</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/04-privileged-roles-and-tiers.md</fmw:used-in>
