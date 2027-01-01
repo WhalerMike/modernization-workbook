@@ -4,7 +4,8 @@
 <desc id="figure-desc">Read the listing and not the press release, because one name can hide two different certifications. An announcement may say our AI is FedRAMP High and mean the version inside the suite, while the Marketplace has two listings: in the chapter&#x27;s example, the suite is Class D (High) and the separately listed AI product is Class B (Low). The class can be right for your data, but the package names each service, so turn on only what it covers. Look again on the day you decide, because listings change.</desc>
 <metadata id="figure-record">
   <fmw:id>b10-cloud-boundary/ch10-read-the-listing</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b10-cloud-boundary/10-alternative-collaboration-paths.md</fmw:used-in>

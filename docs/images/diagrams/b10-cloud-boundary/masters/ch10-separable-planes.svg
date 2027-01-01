@@ -4,7 +4,8 @@
 <desc id="figure-desc">Keep identity and change the suite: one place decides who you are, whatever tools you use. It starts with HR: joiners, movers and leavers. Microsoft Entra ID stays: people and groups, who may sign in and from where through Conditional Access, and sign-in logs. Microsoft 365 GCC, Class D (High), is built in. Another suite, for example one at Class D (High), is connected through provisioning and federated sign-in; its list of people is a copy and never the original. Both go in your package: class, settings, connections and any difference between the two lists.</desc>
 <metadata id="figure-record">
   <fmw:id>b10-cloud-boundary/ch10-separable-planes</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b10-cloud-boundary/10-alternative-collaboration-paths.md</fmw:used-in>

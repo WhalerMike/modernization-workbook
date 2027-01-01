@@ -4,7 +4,8 @@
 <desc id="figure-desc">Before you change the suite, three questions; mail and documents can move, and identity should not. Question 1, where is the problem: the suite, or how we manage people? If it is how we manage people, a new suite will not fix it; it stays identity work. Question 2, is it certified at our class? Read the Marketplace and not the press release. If no, build your own equivalent or document an exception, as in Chapter 09. Question 3, can our identity system run it: accounts, sign-in and the admin accounts that go around single sign-on? If no, the same. If all pass, try it with a small group, measure who uses it, and decide in advance what would make you stop. Write it in the package: the decision, the class, the settings and the connections.</desc>
 <metadata id="figure-record">
   <fmw:id>b10-cloud-boundary/ch10-path-decision</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b10-cloud-boundary/10-alternative-collaboration-paths.md</fmw:used-in>

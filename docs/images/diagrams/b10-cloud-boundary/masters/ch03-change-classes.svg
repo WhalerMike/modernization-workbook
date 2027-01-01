@@ -4,7 +4,8 @@
 <desc id="figure-desc">When the provider changes something, it tells you more when the risk is bigger. The provider evaluates every change under SCN-CSO-EVA and asks what kind it is. Routine recurring: no notice; patches, updates and everyday work. Adaptive, or ordinary: told within 10 business days after; most other changes. Transformative, or big: told 30 and 10 business days before, again within 5 business days after it is done, and within 5 after it is checked. New class: a new assessment, because it cannot be done by notice. Notices come as plain text and JSON and are kept for 12 months. In an emergency the change may come first.</desc>
 <metadata id="figure-record">
   <fmw:id>b10-cloud-boundary/ch03-change-classes</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b10-cloud-boundary/03-what-changed-at-fedramp.md</fmw:used-in>

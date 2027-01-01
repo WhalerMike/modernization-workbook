@@ -4,7 +4,8 @@
 <desc id="figure-desc">GCC moved up to High; the name stayed the same but the package did not. Until late 2026 the package was MSO365MT, Class C (Moderate), certified November 20, 2014, and it is no longer listed. Now it is MSO365MTA, with the same name, Class D (High), certified October 19, 2026, with 99 authorizations as read on December 10, 2026. Find the old name in your documents: any plan that still says GCC is Class C is out of date. The missing features did not come back; that is a separate question.</desc>
 <metadata id="figure-record">
   <fmw:id>b10-cloud-boundary/ch04-three-packages</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b10-cloud-boundary/04-gcc-and-the-feature-gap.md</fmw:used-in>

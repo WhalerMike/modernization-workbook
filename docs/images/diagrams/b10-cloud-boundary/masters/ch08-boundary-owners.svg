@@ -4,7 +4,8 @@
 <desc id="figure-desc">Who owns the boundary: one person decides it and another keeps it true. The sponsor and CIO handle money and which cloud. The authorizing official sets the line and accepts the risk, including every documented exception. The CISO and ISSO set the rules, assemble the evidence and read the provider&#x27;s change notices. The system owner keeps the boundary record and the authorization package. The cloud platform team builds and runs the landing zone, its rules and subscription vending. The cloud provider supplies its certification package, change notices and secure configuration guidance. Acquisition and the contracting officer own the contract and the SKU. Workload owners build inside it. Security operations watches it and looks for drift. FedRAMP is told and not asked: you send your authorization letter, and it does not approve your system.</desc>
 <metadata id="figure-record">
   <fmw:id>b10-cloud-boundary/ch08-boundary-owners</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b10-cloud-boundary/08-who-owns-the-boundary.md</fmw:used-in>

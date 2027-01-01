@@ -4,7 +4,8 @@
 <desc id="figure-desc">The second suite has a back door: two gaps to close before anyone moves. Top administrators can skip your sign-in, so keep few accounts, strong keys on each one and an alert on every use. A second list of people can drift, so only the sync may write to it, anything else is reported, and the two are compared often.</desc>
 <metadata id="figure-record">
   <fmw:id>b10-cloud-boundary/ch10-back-door</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b10-cloud-boundary/10-alternative-collaboration-paths.md</fmw:used-in>

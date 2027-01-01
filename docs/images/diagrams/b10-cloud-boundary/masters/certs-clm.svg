@@ -4,7 +4,8 @@
 <desc id="figure-desc">This book&#x27;s certificates and the engine that renews each. CyberArk Certificate Manager renews and installs HTTPS Git (Gitea) TLS on 443, optional API TLS and WinRM over HTTPS. AD CS autoenrollment renews the certificates behind Gitea&#x27;s LDAPS connection to domain controllers, and the platform only watches. The application&#x27;s owner or Key Vault renews Google&#x27;s trust of Entra&#x27;s SAML signing certificate, which is outside Book 07&#x27;s classes. Hook signing is platform-managed or not X.509, so there is no certificate to manage.</desc>
 <metadata id="figure-record">
   <fmw:id>b10-cloud-boundary/certs-clm</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b10-cloud-boundary/appendix-b-platform-host-interfaces.md</fmw:used-in>

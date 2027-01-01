@@ -4,7 +4,8 @@
 <desc id="figure-desc">The customer is two teams, so shared responsibility has three parties inside an agency. The provider runs the service: buildings, hosts and the service itself. Your platform team sets the limits: tenant-wide settings, policy and shared networks. Your workload team uses it well: its own data, its application, sites and access. Write down which team and not just customer; otherwise each one thinks the other is doing it.</desc>
 <metadata id="figure-record">
   <fmw:id>b10-cloud-boundary/ch08-three-parties</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b10-cloud-boundary/08-who-owns-the-boundary.md</fmw:used-in>

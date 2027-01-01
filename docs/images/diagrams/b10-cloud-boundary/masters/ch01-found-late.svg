@@ -4,7 +4,8 @@
 <desc id="figure-desc">Why the problem turns up late: nothing fails loudly. One, you read the commercial documentation. Two, you design around a feature it describes. Three, you write it down in the security plan. Four, an assessor asks, and there is no data. Move the check to the start: list every cloud feature the design needs, with its source page.</desc>
 <metadata id="figure-record">
   <fmw:id>b10-cloud-boundary/ch01-found-late</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b10-cloud-boundary/01-why-the-boundary-decides.md</fmw:used-in>

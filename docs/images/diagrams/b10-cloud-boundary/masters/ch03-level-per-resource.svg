@@ -4,7 +4,8 @@
 <desc id="figure-desc">One level for everything is no longer the rule; each resource can have its own category. In the old habit, mail, files and logs all carry one level, so one part can block the rest. The 2026 rules allow each part to sit at the level its data needs, for example mail at Moderate, files at High and logs at Low. When someone says it would raise the whole level, ask which resource and which data. It is still the provider&#x27;s choice. The levels shown are an example.</desc>
 <metadata id="figure-record">
   <fmw:id>b10-cloud-boundary/ch03-level-per-resource</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b10-cloud-boundary/03-what-changed-at-fedramp.md</fmw:used-in>

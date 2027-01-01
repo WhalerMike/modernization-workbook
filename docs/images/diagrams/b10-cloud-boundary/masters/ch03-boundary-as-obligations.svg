@@ -4,7 +4,8 @@
 <desc id="figure-desc">The boundary is now a set of promises. Before, under Rev5 packages, it was a line the provider drew, with one level stamped on everything inside it. Now FedRAMP&#x27;s 2026 rules give the provider four sets of duties tagged boundary: MAS, Minimum Assessment Scope, what is in the service; CMU, Cryptographic Module Use, tested modules protect the data; VDR, Vulnerability Detection and Response, how weaknesses are found and fixed; and CDS, Certification Data Sharing, how the evidence reaches you. Still yours: the agency&#x27;s own boundary, which includes the certified service. The agency authorizes it and accepts the risk of its own configuration and integrations.</desc>
 <metadata id="figure-record">
   <fmw:id>b10-cloud-boundary/ch03-boundary-as-obligations</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b10-cloud-boundary/03-what-changed-at-fedramp.md</fmw:used-in>

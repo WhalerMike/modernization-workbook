@@ -4,7 +4,8 @@
 <desc id="figure-desc">The best-known list of five GCC gaps, checked against Microsoft&#x27;s own pages; only one was real. Locations, part of network connectivity in the admin center, is really missing: Microsoft says so for GCC. Endpoint analytics, Device Health Attestation and expedited updates are not documented gaps, because Intune in GCC is the commercial Intune. Azure Arc monitoring is a different question: it is an Azure service, in Azure&#x27;s FedRAMP High scope, and not Microsoft 365. Also really missing are three more: informed network routing, Adoption Score and the Office 365 CDN. What to do: build your own, test it with a boundary probe, mark it as derived, and write it in one place that the SSP, POA&amp;M and component definition cite.</desc>
 <metadata id="figure-record">
   <fmw:id>b10-cloud-boundary/ch02-invisible-boundary</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b10-cloud-boundary/02-the-invisible-boundary.md</fmw:used-in>

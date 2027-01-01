@@ -4,7 +4,8 @@
 <desc id="figure-desc">Four things must exist first, because a landing zone, where every workload lands, stands on them. Names and addresses: DNS, DHCP, IPAM and certificates. Devices: what is connected and its proof. People: one source for who works here. Roads: encrypted, with rules. Build the landing zone before the address plan and it will make up its own addresses, and then you have to untangle the overlaps.</desc>
 <metadata id="figure-record">
   <fmw:id>b10-cloud-boundary/ch05-four-foundations</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b10-cloud-boundary/05-the-landing-zone.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">One place hands out addresses; Azure gets a copy of the plan and a rule to follow it. The enterprise IPAM reserves every range first. Azure Virtual Network Manager address pools mirror it, and ranges used elsewhere are marked as taken with static CIDRs. Azure Policy enforces it: no network without an address from the pool. Your network asks for a size and the pool picks the range. Then discovery compares what was used with the plan. Check the tool too: Azure&#x27;s pool service is not named in Microsoft&#x27;s FedRAMP audit-scope list, so ask in writing.</desc>
 <metadata id="figure-record">
   <fmw:id>b10-cloud-boundary/ch06-address-authority</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b10-cloud-boundary/06-ipam-and-network-as-code.md</fmw:used-in>

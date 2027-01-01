@@ -4,7 +4,8 @@
 <desc id="figure-desc">Ask for what it must do and not for a badge. A requirement that a vendor must be in the program is too narrow, because Microsoft&#x27;s Network Provider Program is closed to new members and new vendors are shut out. A better requirement says it must read the Microsoft 365 address list itself and send Optimize and Allow traffic straight out; then anyone who can do it may bid.</desc>
 <metadata id="figure-record">
   <fmw:id>b10-cloud-boundary/ch09-not-a-badge</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b10-cloud-boundary/09-equivalents-and-exceptions.md</fmw:used-in>

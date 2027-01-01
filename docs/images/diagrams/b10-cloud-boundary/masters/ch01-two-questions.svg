@@ -4,7 +4,8 @@
 <desc id="figure-desc">A higher level does not bring a feature back, because they are two different questions. The certification class answers what data may go in: FedRAMP sets it, GCC is now Class D (High), and it was Class C (Moderate). The feature list answers what the service does here: the provider decides it one feature at a time, and the class does not change it. Do not wait for a certification to fix a missing feature; ask the provider what would bring that one feature to GCC.</desc>
 <metadata id="figure-record">
   <fmw:id>b10-cloud-boundary/ch01-two-questions</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b10-cloud-boundary/01-why-the-boundary-decides.md</fmw:used-in>

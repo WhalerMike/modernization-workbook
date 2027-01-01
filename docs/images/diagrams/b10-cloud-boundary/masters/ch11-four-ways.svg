@@ -4,7 +4,8 @@
 <desc id="figure-desc">Four ways to describe a control; pick one and name it in the text. Inherited: the provider does it, so name their package and your review. Shared: each does a part, so write your part in full. Yours, or agency-implemented: you do all of it, including agents on your machines. Compensating: the feature is missing here, so say what is missing, what you built and what it does not cover. The worst one is describing a feature you do not have, because it was in the portal and someone wrote it down.</desc>
 <metadata id="figure-record">
   <fmw:id>b10-cloud-boundary/ch11-four-ways</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b10-cloud-boundary/11-the-authorization-package.md</fmw:used-in>
