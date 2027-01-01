@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="846" viewBox="0 0 1536 846" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">What Kind of Notice Is It? Each kind needs something different.</title>
+<desc id="figure-desc">What Kind of Notice Is It? Each kind needs something different. Retirement: It is going away. Move off it. Maintenance: It will be down for a while. Change: It will work in a new way. Security: Read this one first. Incident: Something is broken today. Advice: Good to know. Not every provider says all six: Google&#x27;s feed has no planned maintenance. Write down that gap.</desc>
+<metadata id="figure-record">
+  <fmw:id>guides/notices-impl-six-kinds</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/guides/provider-notices-implementation.md</fmw:used-in>
+  <fmw:source>docs/books/guides/provider-notices-implementation.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="cl-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#647ba2"/><stop offset="1" stop-color="#4c648c"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="846" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">What Kind of Notice Is It?</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Each kind needs something different.</text>
+</g>
+<g id="retirement-134" data-name="retirement-134">
+<rect x="35" y="136" width="474" height="253" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="472" height="251.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="472" height="250" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(219.94 149.94) scale(2.16920)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="272" y="286" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#b01616" text-anchor="middle">Retirement</text>
+<text x="272" y="328.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44" text-anchor="middle">It is going away. Move off it.</text>
+</g>
+<g id="maintenance-134" data-name="maintenance-134">
+<rect x="531" y="136" width="474" height="253" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="532" y="135.5" width="472" height="251.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="532" y="134" width="472" height="250" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(715.94 149.94) scale(2.16920)" fill="url(#ci-orange)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="768" y="286" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#a04a00" text-anchor="middle">Maintenance</text>
+<text x="768" y="328.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44" text-anchor="middle">It will be down for a while</text>
+</g>
+<g id="change-134" data-name="change-134">
+<rect x="1027" y="136" width="474" height="253" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1028" y="135.5" width="472" height="251.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1028" y="134" width="472" height="250" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-arrow-sync-24-filled-1" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(1211.94 149.94) scale(4.33840)" fill="url(#ci-blue)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<text x="1264" y="286" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#0b3fb8" text-anchor="middle">Change</text>
+<text x="1264" y="328.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44" text-anchor="middle">It will work in a new way</text>
+</g>
+<g id="security-412" data-name="security-412">
+<rect x="35" y="414" width="474" height="253" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="413.5" width="472" height="251.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="412" width="472" height="250" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(228 436) scale(1.83)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-red)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="272" y="564" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#b01616" text-anchor="middle">Security</text>
+<text x="272" y="606.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44" text-anchor="middle">Read this one first</text>
+</g>
+<g id="incident-412" data-name="incident-412">
+<rect x="531" y="414" width="474" height="253" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="532" y="413.5" width="472" height="251.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="532" y="412" width="472" height="250" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(715.94 427.94) scale(2.16920)" fill="url(#ci-purple)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="768" y="564" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#5a1fcf" text-anchor="middle">Incident</text>
+<text x="768" y="606.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44" text-anchor="middle">Something is broken today</text>
+</g>
+<g id="advice-412" data-name="advice-412">
+<rect x="1027" y="414" width="474" height="253" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1028" y="413.5" width="472" height="251.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1028" y="412" width="472" height="250" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-doc-1" data-fmw-original="fmw:color:doc" transform="translate(1220 436) scale(1.83)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-slate)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-slate)"/><path d="M15.5 21H32.5M15.5 28.5H32.5M15.5 36H26" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1264" y="564" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#33475f" text-anchor="middle">Advice</text>
+<text x="1264" y="606.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44" text-anchor="middle">Good to know</text>
+</g>
+<g id="not-every-provider-says-all-six-36-698" data-name="not-every-provider-says-all-six-36-698">
+<rect x="35" y="700" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="699.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="698" width="1464" height="126" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(56 720) scale(1.62)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#08734b" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#08734b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="768.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">Not every provider says all six</text>
+<text x="152" y="805.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Google&#x27;s feed has no planned maintenance. Write down that gap.</text>
+</g>
+</svg>
