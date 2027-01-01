@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="788" viewBox="0 0 1536 788" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Ansible Beside Arc</title>
+<desc id="figure-desc">Chapter overview. Ansible Beside Arc: Two good tools, one server. Decide who does what before you start. Part 1, Who owns it? Two tags for each server. Who sets it up? (ConfigOwner); Who patches it? (PatchOwner). Part 2, Plan: Before you run. Which servers, in which group?; Someone reads the plan. Part 3, Go slowly: Stop if it breaks. First 1; Then 5; Then 25 percent. Part 4, Check: What really happened?. Compare it with the plan. What can go wrong: No tag (Two tools think it is theirs, or none do); A typo in a tag (It ends up in no group); All the servers at once (One mistake hits them all). One setting, one owner. One patch, one owner.</desc>
+<metadata id="figure-record">
+  <fmw:id>b19-developer-workbook/ch08-opening</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b19-developer-workbook/08-ansible-beside-arc.md</fmw:used-in>
+  <fmw:source>docs/books/b19-developer-workbook/08-ansible-beside-arc.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="788" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Ansible Beside Arc</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Two good tools, one server. Decide who does what before you start.</text>
+</g>
+<g id="who-owns-it" data-name="who-owns-it">
+<rect x="29" y="130" width="335" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="30" y="129.5" width="333" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="30" y="128" width="333" height="370" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M30 220V138a10 10 0 0 1 10-10H353a10 10 0 0 1 10 10V220Z" fill="url(#hSl)"/>
+<text x="50" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="72" cy="174" r="24" fill="#fff"/>
+<text x="72" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#5b6f8c" text-anchor="middle">1</text>
+<text x="110" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">Who owns it?</text>
+<text x="110" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="500" fill="#fff">Two tags for each server</text>
+</g>
+<g id="who-sets-it-up-0-238" data-name="who-sets-it-up-0-238">
+<rect x="50" y="238" width="293" height="116" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.7"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(64 272) scale(1)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-slate)" fill-rule="evenodd"/></g>
+<text x="124" y="291" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#33475f">Who sets it up?</text>
+<text x="124" y="315" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">ConfigOwner</text>
+</g>
+<g id="who-patches-it-0-364" data-name="who-patches-it-0-364">
+<rect x="50" y="364" width="293" height="116" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.7"/>
+<g id="icon-fluent-arrow-sync-24-filled-1" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(59.60 393.60) scale(2.36640)" fill="url(#ci-slate)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<text x="124" y="417" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#33475f">Who patches it?</text>
+<text x="124" y="441" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">PatchOwner</text>
+</g>
+<g id="flow-0" data-name="flow-0">
+<path d="M365 313L381 313" stroke="#5b6f8c" stroke-width="13" fill="none" stroke-linejoin="round"/>
+<path d="M377.0 293.0L407.0 313.0L377.0 333.0Z" fill="#5b6f8c"/>
+</g>
+<g id="plan" data-name="plan">
+<rect x="410" y="130" width="335" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="411" y="129.5" width="333" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="411" y="128" width="333" height="370" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M411 220V138a10 10 0 0 1 10-10H734a10 10 0 0 1 10 10V220Z" fill="url(#hB)"/>
+<text x="431" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="453" cy="174" r="24" fill="#fff"/>
+<text x="453" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#1158dc" text-anchor="middle">2</text>
+<text x="491" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">Plan</text>
+<text x="491" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">Before you run</text>
+</g>
+<g id="which-servers-in-which-group-1-238" data-name="which-servers-in-which-group-1-238">
+<rect x="431" y="238" width="293" height="116" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="1.7"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(445 272) scale(1)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-blue)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="505" y="290" font-weight="700" fill="#0b3fb8">Which servers, in</tspan><tspan x="505" y="317" font-weight="700" fill="#0b3fb8">which group?</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="someone-reads-the-plan-1-364" data-name="someone-reads-the-plan-1-364">
+<rect x="431" y="364" width="293" height="116" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="1.7"/>
+<g id="icon-fluent-eye-48-filled-1" data-fmw-icon="fluent/eye_48_filled.svg" data-fmw-icon-sha256="d619fac91ab219c880d649d5ee251267cceb6662c4bf1f01f6b40814be35e174" transform="translate(440.60 393.60) scale(1.18320)" fill="url(#ci-blue)"><path d="M41.56 26.13a1.25 1.25 0 0 0 2.38-.76C43.85 25.1 38.84 10 24 10S4.15 25.1 4.06 25.37c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="505" y="416" font-weight="700" fill="#0b3fb8">Someone reads</tspan><tspan x="505" y="443" font-weight="700" fill="#0b3fb8">the plan</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="flow-1" data-name="flow-1">
+<path d="M746 313L762 313" stroke="#1158dc" stroke-width="13" fill="none" stroke-linejoin="round"/>
+<path d="M758.0 293.0L788.0 313.0L758.0 333.0Z" fill="#1158dc"/>
+</g>
+<g id="go-slowly" data-name="go-slowly">
+<rect x="791" y="130" width="335" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="792" y="129.5" width="333" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="792" y="128" width="333" height="370" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M792 220V138a10 10 0 0 1 10-10H1115a10 10 0 0 1 10 10V220Z" fill="url(#hO)"/>
+<text x="812" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="834" cy="174" r="24" fill="#fff"/>
+<text x="834" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#d96a10" text-anchor="middle">3</text>
+<text x="872" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">Go slowly</text>
+<text x="872" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">Stop if it breaks</text>
+</g>
+<g id="first-1-2-238" data-name="first-1-2-238">
+<rect x="812" y="238" width="293" height="74" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.7"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(821.60 246.60) scale(2.36640)" fill="url(#ci-orange)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="886" y="282.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#a04a00">First 1</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="then-5-2-322" data-name="then-5-2-322">
+<rect x="812" y="322" width="293" height="74" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.7"/>
+<g id="icon-fluent-server-24-filled-2" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(821.60 330.60) scale(2.36640)" fill="url(#ci-orange)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="886" y="366.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#a04a00">Then 5</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="then-25-percent-2-406" data-name="then-25-percent-2-406">
+<rect x="812" y="406" width="293" height="74" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.7"/>
+<g id="icon-fluent-server-24-filled-3" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(821.60 414.60) scale(2.36640)" fill="url(#ci-orange)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="886" y="450.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#a04a00">Then 25 percent</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="flow-2" data-name="flow-2">
+<path d="M1127 313L1143 313" stroke="#d96a10" stroke-width="13" fill="none" stroke-linejoin="round"/>
+<path d="M1139.0 293.0L1169.0 313.0L1139.0 333.0Z" fill="#d96a10"/>
+</g>
+<g id="check" data-name="check">
+<rect x="1172" y="130" width="335" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1173" y="129.5" width="333" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1173" y="128" width="333" height="370" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1173 220V138a10 10 0 0 1 10-10H1496a10 10 0 0 1 10 10V220Z" fill="url(#hG)"/>
+<text x="1193" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="1215" cy="174" r="24" fill="#fff"/>
+<text x="1215" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#0a7a4b" text-anchor="middle">4</text>
+<text x="1253" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">Check</text>
+<text x="1253" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">What really happened?</text>
+</g>
+<g id="compare-it-with-the-plan-3-299" data-name="compare-it-with-the-plan-3-299">
+<rect x="1193" y="299" width="293" height="120" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.7"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(1207 335) scale(1)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#08734b" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#08734b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="1267" y="353" font-weight="700" fill="#076540">Compare it with</tspan><tspan x="1267" y="380" font-weight="700" fill="#076540">the plan</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="what-can-go-wrong-518" data-name="what-can-go-wrong-518">
+<rect x="30" y="518" width="1476" height="146" rx="13" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="54" y="556" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">What can go wrong</text>
+</g>
+<g id="no-tag-b0-518" data-name="no-tag-b0-518">
+<rect x="54" y="572" width="466.67" height="72" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.7"/>
+<g id="icon-fluent-question-circle-48-filled-1" data-fmw-icon="fluent/question_circle_48_filled.svg" data-fmw-icon-sha256="9c618d0b6fa59c45781639146d1cb1ac03cc94fe1765c6768c63b7ffd3d646ca" transform="translate(63.97 581.97) scale(1.08460)" fill="url(#ci-red)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m.25 28a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3m0-19A6.37 6.37 0 0 0 18 19.25a1.25 1.25 0 0 0 2.47.25l.02-.12.02-.32a3.9 3.9 0 0 1 3.74-3.56A3.87 3.87 0 0 1 28 19.25c0 1.19-.42 2.04-1.62 3.4l-.2.23-1.03 1.1c-1.64 1.77-2.32 2.99-2.31 4.78a1.25 1.25 0 0 0 2.44.35l.03-.12.02-.12v-.13l.01-.16c.04-.8.4-1.49 1.28-2.5l.19-.22 1.01-1.08c1.91-2.06 2.68-3.41 2.68-5.53A6.36 6.36 0 0 0 24.25 13"/></g>
+<text x="122" y="603" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#b01616">No tag</text>
+<text x="122" y="626" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="400" fill="#1f2a44">Two tools think it is theirs, or none do</text>
+</g>
+<g id="a-typo-in-a-tag-b1-518" data-name="a-typo-in-a-tag-b1-518">
+<rect x="534.67" y="572" width="466.67" height="72" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.7"/>
+<g id="icon-fluent-tag-48-filled-1" data-fmw-icon="fluent/tag_48_filled.svg" data-fmw-icon-sha256="43fbfd7a3cca70318fb56c875cd62edc6012914d68bf9216661f27b8d12473f5" transform="translate(544.64 581.97) scale(1.08460)" fill="url(#ci-red)"><path d="M23.49 7.24c.8-.8 1.88-1.24 3-1.24h11.26C40.1 6 42 7.9 42 10.25v11.26c0 1.12-.45 2.2-1.24 3L24.52 40.75a4.25 4.25 0 0 1-6.01 0L7.25 29.5a4.25 4.25 0 0 1 0-6.02zM33.5 17a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"/></g>
+<text x="602.67" y="603" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#b01616">A typo in a tag</text>
+<text x="602.67" y="626" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="400" fill="#1f2a44">It ends up in no group</text>
+</g>
+<g id="all-the-servers-at-once-b2-518" data-name="all-the-servers-at-once-b2-518">
+<rect x="1015.33" y="572" width="466.67" height="72" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.7"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(1025.30 581.97) scale(1.08460)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="1083.33" y="603" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#b01616">All the servers at once</text>
+<text x="1083.33" y="626" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="400" fill="#1f2a44">One mistake hits them all</text>
+</g>
+<g id="closing-line" data-name="closing-line">
+<rect x="30" y="684" width="1476" height="84" rx="12" fill="#0b2a5b"/>
+<text x="768" y="736" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff" text-anchor="middle">One setting, one owner. One patch, one owner.</text>
+</g>
+</svg>

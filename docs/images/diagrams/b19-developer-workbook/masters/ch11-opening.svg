@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="872" viewBox="0 0 1536 872" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Proving AD Is Retired</title>
+<desc id="figure-desc">Chapter overview. Proving AD Is Retired: &quot;It is off&quot; is not proof. Here is how to show it. Part 1, Look: The kit only reads. Any servers left?; Any old DNS names?; Any trusts?; Anyone still signing in? Part 2, Compare: With what you said. What did we say would stay?; When does it end? Part 3, Save the proof: For the last gate (G5). One packet; Anyone can check it. Do not be fooled: Switched off is not removed (DNS still points to it); No sign-ins? Check the log (It may be broken); &quot;Just one server&quot; with no end (Then AD is not retired). If one server must stay, write down why, and when it goes.</desc>
+<metadata id="figure-record">
+  <fmw:id>b19-developer-workbook/ch11-opening</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b19-developer-workbook/11-proving-ad-is-retired.md</fmw:used-in>
+  <fmw:source>docs/books/b19-developer-workbook/11-proving-ad-is-retired.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="872" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Proving AD Is Retired</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">&quot;It is off&quot; is not proof. Here is how to show it.</text>
+</g>
+<g id="look" data-name="look">
+<rect x="29" y="130" width="462" height="457" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="30" y="129.5" width="460" height="455.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="30" y="128" width="460" height="454" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M30 220V138a10 10 0 0 1 10-10H480a10 10 0 0 1 10 10V220Z" fill="url(#hSl)"/>
+<text x="50" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="72" cy="174" r="24" fill="#fff"/>
+<text x="72" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#5b6f8c" text-anchor="middle">1</text>
+<text x="110" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">Look</text>
+<text x="110" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">The kit only reads</text>
+</g>
+<g id="any-servers-left-0-238" data-name="any-servers-left-0-238">
+<rect x="50" y="238" width="420" height="74" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.7"/>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="82.39" cy="296.35" rx="17.74" ry="1.37" fill="#0b1a33" opacity=".16"/>
+<path d="M65.92 253.02L80.49 249.83V297.08L65.92 293.41Z" fill="url(#tw-side)"/><path d="M65.92 253.02L79.86 248.12L97.6 249.83V250.69H80.49Z" fill="#5a667a"/>
+<path d="M80.49 249.83H97.6V295.61L80.49 297.08Z" fill="url(#tw-front)"/><path d="M80.49 249.83V297.08" stroke="#7b889d" stroke-width="0.38"/>
+<rect x="82.2" y="253.02" width="13.69" height="3.33" rx="0.25" fill="#0a0e15" stroke="#3d4859" stroke-width="0.16"/>
+<rect x="82.75" y="255.46" width="12.59" height="0.54" rx="0.2" fill="url(#tw-led)"/>
+<rect x="82.2" y="257.03" width="13.69" height="3.33" rx="0.25" fill="#0a0e15" stroke="#3d4859" stroke-width="0.16"/>
+<rect x="82.75" y="259.48" width="12.59" height="0.54" rx="0.2" fill="url(#tw-led)"/>
+<rect x="82.2" y="261.05" width="13.69" height="3.33" rx="0.25" fill="#0a0e15" stroke="#3d4859" stroke-width="0.16"/>
+<rect x="82.75" y="263.49" width="12.59" height="0.54" rx="0.2" fill="url(#tw-led)"/>
+<rect x="82.2" y="265.06" width="13.69" height="3.33" rx="0.25" fill="#0a0e15" stroke="#3d4859" stroke-width="0.16"/>
+<rect x="82.75" y="267.51" width="12.59" height="0.54" rx="0.2" fill="url(#tw-led)"/>
+<rect x="82.2" y="269.07" width="13.69" height="3.33" rx="0.25" fill="#0a0e15" stroke="#3d4859" stroke-width="0.16"/>
+<rect x="82.75" y="271.52" width="12.59" height="0.54" rx="0.2" fill="url(#tw-led)"/>
+<rect x="82.2" y="274.07" width="13.69" height="16.16" rx="0.25" fill="#0a0e15" stroke="#323c4b" stroke-width="0.16"/>
+<rect x="82.89" y="274.95" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="82.89" y="276.3" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="82.89" y="277.64" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="82.89" y="278.99" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="82.89" y="280.34" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="82.89" y="281.68" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="82.89" y="283.03" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="82.89" y="284.37" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="82.89" y="285.72" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="82.89" y="287.07" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="82.89" y="288.41" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<circle cx="89.05" cy="293.16" r="0.82" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.35"/></g>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(80.32 267.32) scale(0.72)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="124" y="282.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#33475f">Any servers left?</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="any-old-dns-names-0-322" data-name="any-old-dns-names-0-322">
+<rect x="50" y="322" width="420" height="74" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.7"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(64 335) scale(1)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#33486e" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#33486e" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#33486e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="124" y="366.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#33475f">Any old DNS names?</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="any-trusts-0-406" data-name="any-trusts-0-406">
+<rect x="50" y="406" width="420" height="74" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.7"/>
+<g id="icon-fluent-link-48-filled-1" data-fmw-icon="fluent/link_48_filled.svg" data-fmw-icon-sha256="266ddd3ad17580700148cd962a4eb6abf05f56ec6b0a5e52f88c616435ed2cc8" transform="translate(59.60 414.60) scale(1.18320)" fill="url(#ci-slate)"><path d="M33.25 13c5.84 0 10.6 4.66 10.75 10.46v.79c0 5.84-4.66 10.6-10.46 10.75h-4.79a1.75 1.75 0 0 1-.14-3.5h4.64a7.25 7.25 0 0 0 7.25-7.01v-.74a7.25 7.25 0 0 0-7.01-7.25h-4.74a1.75 1.75 0 0 1-.14-3.5h4.64m-14 0a1.75 1.75 0 0 1 .14 3.5h-4.64a7.25 7.25 0 0 0-7.25 7.01v.74a7.25 7.25 0 0 0 7.01 7.25h4.74a1.75 1.75 0 0 1 .14 3.5h-4.64C8.91 35 4.15 30.34 4 24.54v-.79C4 17.91 8.66 13.15 14.46 13h4.79M14 22.25h20a1.75 1.75 0 0 1 .14 3.5H14a1.75 1.75 0 0 1-.14-3.5zh20z"/></g>
+<text x="124" y="450.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#33475f">Any trusts?</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="anyone-still-signing-in-0-490" data-name="anyone-still-signing-in-0-490">
+<rect x="50" y="490" width="420" height="74" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.7"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(64 503) scale(1)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-slate)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-slate)"/></g>
+<text x="124" y="534.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#33475f">Anyone still signing in?</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="flow-0" data-name="flow-0">
+<path d="M492 355L508 355" stroke="#5b6f8c" stroke-width="13" fill="none" stroke-linejoin="round"/>
+<path d="M504.0 335.0L534.0 355.0L504.0 375.0Z" fill="#5b6f8c"/>
+</g>
+<g id="compare" data-name="compare">
+<rect x="537" y="130" width="462" height="457" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="538" y="129.5" width="460" height="455.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="538" y="128" width="460" height="454" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M538 220V138a10 10 0 0 1 10-10H988a10 10 0 0 1 10 10V220Z" fill="url(#hP)"/>
+<text x="558" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="580" cy="174" r="24" fill="#fff"/>
+<text x="580" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#6a35e0" text-anchor="middle">2</text>
+<text x="618" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">Compare</text>
+<text x="618" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">With what you said</text>
+</g>
+<g id="what-did-we-say-would-stay-1-257" data-name="what-did-we-say-would-stay-1-257">
+<rect x="558" y="257" width="420" height="120" rx="9" fill="#fff" stroke="#8250f0" stroke-width="1.7"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(572 293) scale(1)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-purple)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="632" y="311" font-weight="700" fill="#5a1fcf">What did we say would</tspan><tspan x="632" y="338" font-weight="700" fill="#5a1fcf">stay?</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="when-does-it-end-1-425" data-name="when-does-it-end-1-425">
+<rect x="558" y="425" width="420" height="120" rx="9" fill="#fff" stroke="#8250f0" stroke-width="1.7"/>
+<g id="icon-fluent-calendar-ltr-48-filled-1" data-fmw-icon="fluent/calendar_ltr_48_filled.svg" data-fmw-icon-sha256="bd50b4aacec7025e03addee40cfbae64062cc109a9719b76b61f80c25eaf55e0" transform="translate(567.60 456.60) scale(1.18320)" fill="url(#ci-purple)"><path d="M6 12.25C6 8.8 8.8 6 12.25 6h23.5C39.2 6 42 8.8 42 12.25V14H6zm0 4.25v19.25C6 39.2 8.8 42 12.25 42h23.5C39.2 42 42 39.2 42 35.75V16.5zm12 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m6 2.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M15.5 34a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0"/></g>
+<text x="632" y="492.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#5a1fcf">When does it end?</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="flow-1" data-name="flow-1">
+<path d="M1000 355L1016 355" stroke="#6a35e0" stroke-width="13" fill="none" stroke-linejoin="round"/>
+<path d="M1012.0 335.0L1042.0 355.0L1012.0 375.0Z" fill="#6a35e0"/>
+</g>
+<g id="save-the-proof" data-name="save-the-proof">
+<rect x="1045" y="130" width="462" height="457" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1046" y="129.5" width="460" height="455.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1046" y="128" width="460" height="454" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1046 220V138a10 10 0 0 1 10-10H1496a10 10 0 0 1 10 10V220Z" fill="url(#hG)"/>
+<text x="1066" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="1088" cy="174" r="24" fill="#fff"/>
+<text x="1088" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#0a7a4b" text-anchor="middle">3</text>
+<text x="1126" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">Save the proof</text>
+<text x="1126" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">For the last gate (G5)</text>
+</g>
+<g id="one-packet-2-257" data-name="one-packet-2-257">
+<rect x="1066" y="257" width="420" height="120" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.7"/>
+<g id="icon-fluent-archive-48-filled-1" data-fmw-icon="fluent/archive_48_filled.svg" data-fmw-icon-sha256="fc7bf5cb388bd6c247e787641ed08f9ac109e23b4023ac67b8e17b03b8dc6469" transform="translate(1075.60 288.60) scale(1.18320)" fill="url(#ci-green)"><path d="M8 17.4q.48.1 1 .1h30q.52 0 1-.1v18.35C40 39.2 37.2 42 33.75 42h-19.5A6.25 6.25 0 0 1 8 35.75zM20.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5zM39 6a3 3 0 0 1 3 3v3.5a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/></g>
+<text x="1140" y="324.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#076540">One packet</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="anyone-can-check-it-2-425" data-name="anyone-can-check-it-2-425">
+<rect x="1066" y="425" width="420" height="120" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.7"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(1080 461) scale(1)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#08734b" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#08734b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1140" y="492.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#076540">Anyone can check it</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="do-not-be-fooled-602" data-name="do-not-be-fooled-602">
+<rect x="30" y="602" width="1476" height="146" rx="13" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="54" y="640" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Do not be fooled</text>
+</g>
+<g id="switched-off-is-not-removed-b0-602" data-name="switched-off-is-not-removed-b0-602">
+<rect x="54" y="656" width="466.67" height="72" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.7"/>
+<g id="server-tower-2" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="84.86" cy="711.57" rx="16.26" ry="1.26" fill="#0b1a33" opacity=".16"/>
+<path d="M69.76 671.85L83.12 668.93V712.24L69.76 708.87Z" fill="url(#tw-side)"/><path d="M69.76 671.85L82.54 667.36L98.8 668.93V669.72H83.12Z" fill="#5a667a"/>
+<path d="M83.12 668.93H98.8V710.89L83.12 712.24Z" fill="url(#tw-front)"/><path d="M83.12 668.93V712.24" stroke="#7b889d" stroke-width="0.35"/>
+<rect x="84.69" y="671.85" width="12.55" height="3.05" rx="0.23" fill="#0a0e15" stroke="#3d4859" stroke-width="0.15"/>
+<rect x="85.19" y="674.09" width="11.54" height="0.49" rx="0.18" fill="url(#tw-led)"/>
+<rect x="84.69" y="675.53" width="12.55" height="3.05" rx="0.23" fill="#0a0e15" stroke="#3d4859" stroke-width="0.15"/>
+<rect x="85.19" y="677.77" width="11.54" height="0.49" rx="0.18" fill="url(#tw-led)"/>
+<rect x="84.69" y="679.21" width="12.55" height="3.05" rx="0.23" fill="#0a0e15" stroke="#3d4859" stroke-width="0.15"/>
+<rect x="85.19" y="681.45" width="11.54" height="0.49" rx="0.18" fill="url(#tw-led)"/>
+<rect x="84.69" y="682.89" width="12.55" height="3.05" rx="0.23" fill="#0a0e15" stroke="#3d4859" stroke-width="0.15"/>
+<rect x="85.19" y="685.13" width="11.54" height="0.49" rx="0.18" fill="url(#tw-led)"/>
+<rect x="84.69" y="686.57" width="12.55" height="3.05" rx="0.23" fill="#0a0e15" stroke="#3d4859" stroke-width="0.15"/>
+<rect x="85.19" y="688.81" width="11.54" height="0.49" rx="0.18" fill="url(#tw-led)"/>
+<rect x="84.69" y="691.15" width="12.55" height="14.81" rx="0.23" fill="#0a0e15" stroke="#323c4b" stroke-width="0.15"/>
+<rect x="85.31" y="691.95" width="11.29" height="0.4" rx="0.09" fill="#2b3442"/>
+<rect x="85.31" y="693.19" width="11.29" height="0.4" rx="0.09" fill="#2b3442"/>
+<rect x="85.31" y="694.42" width="11.29" height="0.4" rx="0.09" fill="#2b3442"/>
+<rect x="85.31" y="695.66" width="11.29" height="0.4" rx="0.09" fill="#2b3442"/>
+<rect x="85.31" y="696.89" width="11.29" height="0.4" rx="0.09" fill="#2b3442"/>
+<rect x="85.31" y="698.13" width="11.29" height="0.4" rx="0.09" fill="#2b3442"/>
+<rect x="85.31" y="699.36" width="11.29" height="0.4" rx="0.09" fill="#2b3442"/>
+<rect x="85.31" y="700.59" width="11.29" height="0.4" rx="0.09" fill="#2b3442"/>
+<rect x="85.31" y="701.83" width="11.29" height="0.4" rx="0.09" fill="#2b3442"/>
+<rect x="85.31" y="703.06" width="11.29" height="0.4" rx="0.09" fill="#2b3442"/>
+<rect x="85.31" y="704.3" width="11.29" height="0.4" rx="0.09" fill="#2b3442"/>
+<circle cx="90.96" cy="708.65" r="0.76" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.32"/></g>
+<g id="icon-ad-2" data-fmw-original="fmw:color:ad" transform="translate(82.96 684.96) scale(0.66)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text x="122" y="687" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#b01616">Switched off is not removed</text>
+<text x="122" y="710" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="400" fill="#1f2a44">DNS still points to it</text>
+</g>
+<g id="no-sign-ins-check-the-log-b1-602" data-name="no-sign-ins-check-the-log-b1-602">
+<rect x="534.67" y="656" width="466.67" height="72" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.7"/>
+<g id="icon-fluent-question-circle-48-filled-1" data-fmw-icon="fluent/question_circle_48_filled.svg" data-fmw-icon-sha256="9c618d0b6fa59c45781639146d1cb1ac03cc94fe1765c6768c63b7ffd3d646ca" transform="translate(544.64 665.97) scale(1.08460)" fill="url(#ci-red)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m.25 28a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3m0-19A6.37 6.37 0 0 0 18 19.25a1.25 1.25 0 0 0 2.47.25l.02-.12.02-.32a3.9 3.9 0 0 1 3.74-3.56A3.87 3.87 0 0 1 28 19.25c0 1.19-.42 2.04-1.62 3.4l-.2.23-1.03 1.1c-1.64 1.77-2.32 2.99-2.31 4.78a1.25 1.25 0 0 0 2.44.35l.03-.12.02-.12v-.13l.01-.16c.04-.8.4-1.49 1.28-2.5l.19-.22 1.01-1.08c1.91-2.06 2.68-3.41 2.68-5.53A6.36 6.36 0 0 0 24.25 13"/></g>
+<text x="602.67" y="687" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#b01616">No sign-ins? Check the log</text>
+<text x="602.67" y="710" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="400" fill="#1f2a44">It may be broken</text>
+</g>
+<g id="just-one-server-with-no-end-b2-602" data-name="just-one-server-with-no-end-b2-602">
+<rect x="1015.33" y="656" width="466.67" height="72" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.7"/>
+<g id="icon-fluent-calendar-ltr-48-filled-2" data-fmw-icon="fluent/calendar_ltr_48_filled.svg" data-fmw-icon-sha256="bd50b4aacec7025e03addee40cfbae64062cc109a9719b76b61f80c25eaf55e0" transform="translate(1025.30 665.97) scale(1.08460)" fill="url(#ci-red)"><path d="M6 12.25C6 8.8 8.8 6 12.25 6h23.5C39.2 6 42 8.8 42 12.25V14H6zm0 4.25v19.25C6 39.2 8.8 42 12.25 42h23.5C39.2 42 42 39.2 42 35.75V16.5zm12 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m6 2.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M15.5 34a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0"/></g>
+<text x="1083.33" y="687" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#b01616">&quot;Just one server&quot; with no end</text>
+<text x="1083.33" y="710" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="400" fill="#1f2a44">Then AD is not retired</text>
+</g>
+<g id="closing-line" data-name="closing-line">
+<rect x="30" y="768" width="1476" height="84" rx="12" fill="#0b2a5b"/>
+<text x="768" y="820" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff" text-anchor="middle">If one server must stay, write down why, and when it goes.</text>
+</g>
+</svg>
