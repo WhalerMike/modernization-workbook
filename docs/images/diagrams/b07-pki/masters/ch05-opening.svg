@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Who Owns the Certificate Estate: The one who can change it should not be the only one who decides. Part 1, They decide: And answer for it. CIO (The plan); CISO and ISSO (What may be issued); Authorizing official (Exceptions). Part 2, They run it: Every day. PKI administrators; The renewal tool&#x27;s owner; The PIV office. Part 3, They use it: And know their own. Endpoint team; Server and network teams; App owners. Small clicks that are big choices: Leave an old template on; Trust a CA with no CRL; Allow weak matches; Make the CRL last longer. Each kind of certificate has one person who answers when it runs out.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch05-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/05-who-owns-the-certificate-estate.md</fmw:used-in>

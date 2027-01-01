@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Federal Workforce Credentials: The PIV card is still the key. The cloud is one more door it opens. Part 1, The card: From the card office. Prove who you are; Get your PIV card; Put a copy on your phone (Derived PIV). Part 2, Entra ID checks it: It does not issue it. Do we trust the issuer?; Is it canceled?; Whose is it?; Count it as two factors. Part 3, You leave: Two things at once. Turn off the account (Works right away); Cancel the card (And the copy on the phone). Someone from another agency? Let their agency check their card (Recommended); Do not add their CA to yours (One more way in). The day the card ends, every door must close.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch09-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/09-federal-workforce-credentials.md</fmw:used-in>

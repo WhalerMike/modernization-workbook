@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 The coexistence architecture: what stays on AD CS until Active Directory itself retires (domain controller, LDAPS and other server certificates), how trust has to run in both directions between AD CS and the cloud, why CRL reachability is the most common cause of failure, and how renewals behave while two issuers overlap. Then the migration playbook as six waves, each with an entry gate, the work, an exit gate, a rollback and a planning duration.
 :::
 
+![The chapter on one page.](../../images/diagrams/b07-pki/art/ch07-opening.png){#fig-ch07-opening fig-alt="Chapter overview. Coexistence and Migration: For a long time, you will run both. Plan for it. Part 1, Trust both first: Before anything moves. Servers trust old and new; The CRL can be read (From all three places). Part 2, Move in waves: Six of them. Assess and build; Try a few; Then many; Switch over. Part 3, Then retire: Last of all. Let old ones run out; Turn off the old CA. Always keep a way back: Leave the old one on (Until the new one works); Taking away a profile cancels the certificate (The device can lose Wi-Fi); Test the backup (Before you remove a CA). Never remove the thing you need to go back."}
+
 ## Two PKIs, one estate
 
 Coexistence isn't a phase at the end of the project; it's the condition the project runs in. From the day the first Cloud PKI certificate is issued until the last AD CS-dependent workload retires, devices carry certificates from both issuers, relying parties trust both chains, and two sets of CRLs have to stay reachable. [Chapter 06](06-device-and-user-certificates.md) showed what Intune and Entra ID can take over. This chapter covers the remainder and the order of the moves.

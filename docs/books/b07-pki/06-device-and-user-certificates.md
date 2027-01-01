@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 The three Intune certificate profile types: trusted certificate, SCEP (issued by Microsoft Cloud PKI, or by AD CS through NDES and the Certificate Connector) and PKCS. Which profile fits which use, and what TPM key attestation adds. Strong certificate mapping under KB5014754, where its enforcement stands today, and what Intune profiles need in order to meet it. Then Microsoft Entra certificate-based authentication (CBA): the sign-in flow, the trust store and revocation, username bindings and affinity, single-factor and multifactor certificates, staged rollout, and the move off AD FS.
 :::
 
+![The chapter on one page.](../../images/diagrams/b07-pki/art/ch06-opening.png){#fig-ch06-opening fig-alt="Chapter overview. Device and User Certificates: Intune and Entra CBA: Intune delivers it. Entra ID checks it. Part 1, Intune delivers: To the device. First: whom to trust; Then the certificate; The key stays on the device (With SCEP). Part 2, Entra ID checks: At sign-in. Do we trust the issuer?; Was it canceled?; Which one person is it? Part 3, Then decide: How strong is it?. PIV card and PIN (Two factors); Just on the PC (One factor). Be careful: Match on a number, not a name (Two people can share a name); Each CA you trust is a new way in (Add only what you need); Start with 10 to 20 people. A missing certificate is loud. A bad match is quiet."}
+
 ## Two jobs, two failure modes
 
 Intune is a delivery system. A certificate profile tells a managed device which CA to trust, where to ask for a certificate and what the certificate must contain. When delivery fails, a device has no certificate and Wi-Fi, VPN or an application refuses it. The failure is local and visible in the profile report.

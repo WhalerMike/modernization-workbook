@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Lifecycle, Monitoring and Decommissioning: Find it, own it, renew it, end it. Then do it again. Part 1, Find and own: No strangers. Look everywhere; One owner for each; No owner? Find out why. Part 2, Renew: By machine. Intune (Devices); Autoenrollment (Domain controllers); The renewal tool (Servers and websites); By hand, on a date (PIV, code signing, CAs). Part 3, Cancel: It takes time. It works until the CRL updates; In a hurry? Turn off the account. Part 4, Retire the old CA: Nine steps. Does anything still use it?; Back it up; Then remove it. Keep watching: What ends soon?; Is the CRL fresh?; Did a renewal fail? It will fail at the next end date, or at the next old CRL.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch08-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/08-lifecycle-monitoring-and-decommissioning.md</fmw:used-in>

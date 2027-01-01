@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. The Target PKI: There is no one replacement. There are four, and each has its own job. Part 1, Microsoft Cloud PKI: Managed devices. Laptops and phones; Not servers. Part 2, AD CS, what is left: Inside names. Domain controllers; Internal servers. Part 3, A public CA: Outside names. Public websites. Part 4, Federal PKI: People. PIV cards. What you choose: Keep your own root (Our recommendation); Or start a new one in the cloud (Then everything must learn to trust it). Over all four: One tool keeps track, and renews the servers (CyberArk Certificate Manager). Ask who must trust it. That tells you who should issue it.</desc>
 <metadata id="figure-record">
   <fmw:id>b07-pki/ch04-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b07-pki/04-the-target-pki.md</fmw:used-in>
