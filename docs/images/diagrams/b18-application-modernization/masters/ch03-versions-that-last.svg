@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="668" viewBox="0 0 1536 668" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Pick Versions That Will Last</title>
+<desc id="figure-desc">Pick Versions That Will Last: A new app on an old version is already old. Look for: Long support. &quot;LTS&quot; means long-term support; An end date that is years away; Someone owns the upgrade. Watch out: It can end soon. Spring Boot 4.0: ended Dec 31, 2026; Spring Boot 3.5: ended June 30, 2026; After that, you pay for fixes. Keep one list of approved versions: And put the end dates on it. The dates are for free, open-source support. Paid support runs longer.</desc>
+<metadata id="figure-record">
+  <fmw:id>b18-application-modernization/ch03-versions-that-last</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b18-application-modernization/03-the-target-reference-architecture.md</fmw:used-in>
+  <fmw:source>docs/books/b18-application-modernization/03-the-target-reference-architecture.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="668" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Pick Versions That Will Last</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">A new app on an old version is already old.</text>
+</g>
+<g id="look-for" data-name="look-for">
+<rect x="35" y="136" width="718" height="353" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="716" height="351.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="716" height="350" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M36 198V144a10 10 0 0 1 10-10H742a10 10 0 0 1 10 10V198Z" fill="url(#hG)"/>
+<text x="56" y="175.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff">Look for</text>
+<g id="icon-fluent-calendar-ltr-48-filled-1" data-fmw-icon="fluent/calendar_ltr_48_filled.svg" data-fmw-icon-sha256="bd50b4aacec7025e03addee40cfbae64062cc109a9719b76b61f80c25eaf55e0" transform="translate(55.01 270.01) scale(2.95800)" fill="url(#ci-green)"><path d="M6 12.25C6 8.8 8.8 6 12.25 6h23.5C39.2 6 42 8.8 42 12.25V14H6zm0 4.25v19.25C6 39.2 8.8 42 12.25 42h23.5C39.2 42 42 39.2 42 35.75V16.5zm12 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m6 2.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M15.5 34a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0"/></g>
+<text x="220" y="240" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#076540">Long support</text>
+<circle cx="226.5" cy="273.42" r="4.42" fill="#0a7a4b"/>
+<text x="244.7" y="282" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">&quot;LTS&quot; means long-term support</text>
+<circle cx="226.5" cy="316.58" r="4.42" fill="#0a7a4b"/>
+<text x="244.7" y="325.16" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">An end date that is years away</text>
+<circle cx="226.5" cy="359.74" r="4.42" fill="#0a7a4b"/>
+<text x="244.7" y="368.32" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">Someone owns the upgrade</text>
+</g>
+<g id="watch-out" data-name="watch-out">
+<rect x="783" y="136" width="718" height="353" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="784" y="135.5" width="716" height="351.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="784" y="134" width="716" height="350" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M784 198V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V198Z" fill="url(#hR)"/>
+<text x="804" y="175.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff">Watch out</text>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(803.01 270.01) scale(2.95800)" fill="url(#ci-red)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="968" y="240" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#b01616">It can end soon</text>
+<circle cx="974.5" cy="273.42" r="4.42" fill="#c81e1e"/>
+<text x="992.7" y="282" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">Spring Boot 4.0: ended Dec 31, 2026</text>
+<circle cx="974.5" cy="316.58" r="4.42" fill="#c81e1e"/>
+<text x="992.7" y="325.16" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">Spring Boot 3.5: ended June 30, 2026</text>
+<circle cx="974.5" cy="359.74" r="4.42" fill="#c81e1e"/>
+<text x="992.7" y="368.32" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">After that, you pay for fixes</text>
+</g>
+<g id="keep-one-list-of-approved-versions-36-520" data-name="keep-one-list-of-approved-versions-36-520">
+<rect x="35" y="522" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="521.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="520" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(56 542) scale(1.62)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-purple)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="590.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Keep one list of approved versions</text>
+<text x="152" y="627.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">And put the end dates on it</text>
+</g>
+</svg>

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="668" viewBox="0 0 1536 668" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Is the Factory Working? The fifth group should cost less than the first.</title>
+<desc id="figure-desc">Is the Factory Working? The fifth group should cost less than the first. Yes: It gets easier. The steps are written down; People use them; Problems happen only once. No: Every app is a new fight. Each team starts over; The same problems come back; It costs the same every time. If it is not cheaper, fix the steps: Do not just add people.</desc>
+<metadata id="figure-record">
+  <fmw:id>b18-application-modernization/ch10-is-the-factory-working</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b18-application-modernization/10-running-the-portfolio-in-waves.md</fmw:used-in>
+  <fmw:source>docs/books/b18-application-modernization/10-running-the-portfolio-in-waves.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="668" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Is the Factory Working?</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The fifth group should cost less than the first.</text>
+</g>
+<g id="yes" data-name="yes">
+<rect x="35" y="136" width="718" height="353" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="716" height="351.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="716" height="350" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M36 198V144a10 10 0 0 1 10-10H742a10 10 0 0 1 10 10V198Z" fill="url(#hG)"/>
+<text x="56" y="175.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff">Yes</text>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(55.01 270.01) scale(2.95800)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="220" y="240" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#076540">It gets easier</text>
+<circle cx="226.5" cy="273.42" r="4.42" fill="#0a7a4b"/>
+<text x="244.7" y="282" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">The steps are written down</text>
+<circle cx="226.5" cy="316.58" r="4.42" fill="#0a7a4b"/>
+<text x="244.7" y="325.16" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">People use them</text>
+<circle cx="226.5" cy="359.74" r="4.42" fill="#0a7a4b"/>
+<text x="244.7" y="368.32" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">Problems happen only once</text>
+</g>
+<g id="no" data-name="no">
+<rect x="783" y="136" width="718" height="353" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="784" y="135.5" width="716" height="351.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="784" y="134" width="716" height="350" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M784 198V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V198Z" fill="url(#hR)"/>
+<text x="804" y="175.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff">No</text>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(803.01 270.01) scale(2.95800)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="968" y="240" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#b01616">Every app is a new fight</text>
+<circle cx="974.5" cy="273.42" r="4.42" fill="#c81e1e"/>
+<text x="992.7" y="282" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">Each team starts over</text>
+<circle cx="974.5" cy="316.58" r="4.42" fill="#c81e1e"/>
+<text x="992.7" y="325.16" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">The same problems come back</text>
+<circle cx="974.5" cy="359.74" r="4.42" fill="#c81e1e"/>
+<text x="992.7" y="368.32" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="400" fill="#1f2a44">It costs the same every time</text>
+</g>
+<g id="if-it-is-not-cheaper-fix-the-steps-36-520" data-name="if-it-is-not-cheaper-fix-the-steps-36-520">
+<rect x="35" y="522" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="521.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="520" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(56 542) scale(1.62)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-purple)" fill-rule="evenodd"/></g>
+<text x="152" y="590.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">If it is not cheaper, fix the steps</text>
+<text x="152" y="627.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Do not just add people</text>
+</g>
+</svg>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="924" viewBox="0 0 1536 924" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Six Answers, From Cheap to Costly</title>
+<desc id="figure-desc">Six Answers, From Cheap to Costly: Take the first one that does the job. Retire: Turn it off, and keep the records. Retain: Keep it on purpose, with a date to look again. Rehost: Same app, new place. Replatform: Same app, new engine. Refactor: Change it a piece at a time. Rebuild: Write it again, in small steps. To go one step down, you need a good reason: Each step costs more, and risks more.</desc>
+<metadata id="figure-record">
+  <fmw:id>b18-application-modernization/ch02-six-answers</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b18-application-modernization/02-triaging-the-portfolio.md</fmw:used-in>
+  <fmw:source>docs/books/b18-application-modernization/02-triaging-the-portfolio.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="924" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Six Answers, From Cheap to Costly</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Take the first one that does the job.</text>
+</g>
+<g id="retire-134" data-name="retire-134">
+<rect x="35" y="136" width="1466" height="95" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="1464" height="93.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="1464" height="92" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(54.99 142.99) scale(1.54210)" fill="url(#ci-green)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="148" y="189" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#076540">Retire</text>
+<text x="460" y="189" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f2a44">Turn it off, and keep the records</text>
+</g>
+<g id="retain-240" data-name="retain-240">
+<rect x="35" y="242" width="1466" height="95" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="241.5" width="1464" height="93.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="240" width="1464" height="92" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(54.99 248.99) scale(1.54210)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="148" y="295" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#076540">Retain</text>
+<text x="460" y="295" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f2a44">Keep it on purpose, with a date to look again</text>
+</g>
+<g id="rehost-346" data-name="rehost-346">
+<rect x="35" y="348" width="1466" height="95" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="347.5" width="1464" height="93.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="346" width="1464" height="92" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(54.99 354.99) scale(3.08421)" fill="url(#ci-blue)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="148" y="401" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#0b3fb8">Rehost</text>
+<text x="460" y="401" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f2a44">Same app, new place</text>
+</g>
+<g id="replatform-452" data-name="replatform-452">
+<rect x="35" y="454" width="1466" height="95" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="453.5" width="1464" height="93.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="452" width="1464" height="92" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(60.72 466.72) scale(1.3)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-blue)" fill-rule="evenodd"/></g>
+<text x="148" y="507" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#0b3fb8">Replatform</text>
+<text x="460" y="507" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f2a44">Same app, new engine</text>
+</g>
+<g id="refactor-558" data-name="refactor-558">
+<rect x="35" y="560" width="1466" height="95" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="559.5" width="1464" height="93.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="558" width="1464" height="92" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-code-24-filled-1" data-fmw-icon="fluent/code_24_filled.svg" data-fmw-icon-sha256="99df95507dba8f1c4de8e32c96795c7020cdab2e5cdedd763ba6f70d6e1df82b" transform="translate(54.99 566.99) scale(3.08421)" fill="url(#ci-orange)"><path d="M14.04 1.71a1 1 0 0 1 1.92.58l-6 20a1 1 0 0 1-1.92-.58zM6.3 6.3a1 1 0 0 1 1.42 1.42L3.4 12l4.3 4.3a1 1 0 0 1-1.42 1.4l-5-5a1 1 0 0 1 0-1.4zm10 0a1 1 0 0 1 1.42 0l5 5a1 1 0 0 1 0 1.42l-5 5a1 1 0 0 1-1.42-1.42L20.6 12l-4.3-4.3a1 1 0 0 1 0-1.4"/></g>
+<text x="148" y="613" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#a04a00">Refactor</text>
+<text x="460" y="613" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f2a44">Change it a piece at a time</text>
+</g>
+<g id="rebuild-664" data-name="rebuild-664">
+<rect x="35" y="666" width="1466" height="95" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="665.5" width="1464" height="93.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="664" width="1464" height="92" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-road-cone-48-filled-1" data-fmw-icon="fluent/road_cone_48_filled.svg" data-fmw-icon-sha256="d0085da5c91cf507d64ec2dfb546fe0aedd355369cd2bcd7ca6cf8a8f04f1574" transform="translate(54.99 672.99) scale(1.54210)" fill="url(#ci-red)"><path d="M22.39 4a2.5 2.5 0 0 0-2.43 1.91A651 651 0 0 1 15.19 24H25.5a1.5 1.5 0 1 1 0 3H14.36l-1.1 4H27.5a1.5 1.5 0 0 1 0 3H12.44q-.97 3.6-1.86 7H5.5a1.5 1.5 0 0 0 0 3h37a1.5 1.5 0 1 0 0-3h-5.08L28.05 5.86A2.5 2.5 0 0 0 25.63 4z"/></g>
+<text x="148" y="719" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#b01616">Rebuild</text>
+<text x="460" y="719" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f2a44">Write it again, in small steps</text>
+</g>
+<g id="to-go-one-step-down-you-need-a-good-reason-36-776" data-name="to-go-one-step-down-you-need-a-good-reason-36-776">
+<rect x="35" y="778" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="777.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="776" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-bars-1" data-fmw-original="fmw:color:bars" transform="translate(56 798) scale(1.62)"><rect x="3" y="29" width="11.5" height="15" rx="2" fill="url(#ci-purple)"/><rect x="18.2" y="18" width="11.5" height="26" rx="2" fill="url(#ci-purple)"/><rect x="33.4" y="5" width="11.5" height="39" rx="2" fill="url(#ci-purple)"/></g>
+<text x="152" y="846.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">To go one step down, you need a good reason</text>
+<text x="152" y="883.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Each step costs more, and risks more</text>
+</g>
+</svg>

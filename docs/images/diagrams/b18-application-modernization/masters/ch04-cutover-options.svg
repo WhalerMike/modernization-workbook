@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="884" viewBox="0 0 1536 884" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Three Ways to Switch Over</title>
+<desc id="figure-desc">Three Ways to Switch Over: Pick the one that fits the risk. All at once: Small apps. Stop, copy, check, switch; To go back: use the old one. Piece by piece: Apps with clear parts. Move one part at a time; Keep the rest in step. Side by side: When a mistake would hurt. Run both for a while; Switch when they agree. Before any of them: Pass all three checks, and practice going back. Never let the app write to both: One writer for each table. Copy from there.</desc>
+<metadata id="figure-record">
+  <fmw:id>b18-application-modernization/ch04-cutover-options</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b18-application-modernization/04-moving-the-data.md</fmw:used-in>
+  <fmw:source>docs/books/b18-application-modernization/04-moving-the-data.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b18-application-modernization/svg/ch04-cutover-options.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="cl-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f08a35"/><stop offset="1" stop-color="#ea6f0c"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="884" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Three Ways to Switch Over</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Pick the one that fits the risk.</text>
+</g>
+<g id="all-at-once" data-name="all-at-once">
+<rect x="35" y="136" width="466" height="383" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="464" height="381.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="464" height="380" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H490a10 10 0 0 1 10 10V200Z" fill="url(#hO)"/>
+<text x="268" y="178.16" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#fff" text-anchor="middle">All at once</text>
+<g id="icon-fluent-rocket-48-filled-1" data-fmw-icon="fluent/rocket_48_filled.svg" data-fmw-icon-sha256="0d2b53b75c16ca861dcbeedb3bacd8d2deb1846f1a8216d7abc76b5b14a13d31" transform="translate(201.74 207.74) scale(2.76080)" fill="url(#ci-orange)"><path d="M14.37 38.87a1.25 1.25 0 0 1 1.76 1.76l-2.5 2.5a1.25 1.25 0 1 1-1.76-1.76zm-3.5-3.5a1.25 1.25 0 0 1 1.76 1.76l-4.5 4.5a1.25 1.25 0 1 1-1.76-1.76zM36.75 5C40.2 5 43 7.8 43 11.25v1.54c0 4.3-1.71 8.44-4.76 11.49l-1.35 1.34a7.25 7.25 0 0 1-1 9l-3 3.01c-.5.5-1.29.5-1.77 0l-3.14-3.13c-1.27.98-3.11.89-4.28-.28l-.42-.43-2.21 3.61a1.25 1.25 0 0 1-1.95.23l-8.75-8.75a1.25 1.25 0 0 1 .23-1.95l3.6-2.2-.42-.43a3.25 3.25 0 0 1-.28-4.28l-3.13-3.14a1.25 1.25 0 0 1 0-1.76l3-3.01a7.25 7.25 0 0 1 9-1l1.35-1.35A16.3 16.3 0 0 1 35.22 5zM7.37 31.87a1.25 1.25 0 1 1 1.76 1.76l-2.5 2.5a1.25 1.25 0 1 1-1.76-1.76zM35.2 7.5c-3.64 0-7.14 1.45-9.72 4.03l-9.94 9.94c-.3.3-.3.77 0 1.06l9.92 9.92c.3.3.77.3 1.06 0l9.94-9.94a13.8 13.8 0 0 0 4.03-9.72v-1.54a3.75 3.75 0 0 0-3.75-3.75zm-5.71 6a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
+<text x="268" y="362.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="600" fill="#a04a00" text-anchor="middle">Small apps</text>
+<circle cx="64.12" cy="394.78" r="4.17" fill="#d96a10"/>
+<text x="81.28" y="402.86" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">Stop, copy, check, switch</text>
+<circle cx="64.12" cy="437.9" r="4.17" fill="#d96a10"/>
+<text x="81.28" y="445.98" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">To go back: use the old one</text>
+</g>
+<g id="piece-by-piece" data-name="piece-by-piece">
+<rect x="535" y="136" width="466" height="383" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="536" y="135.5" width="464" height="381.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="536" y="134" width="464" height="380" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M536 200V144a10 10 0 0 1 10-10H990a10 10 0 0 1 10 10V200Z" fill="url(#hO)"/>
+<text x="768" y="178.16" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#fff" text-anchor="middle">Piece by piece</text>
+<g id="icon-apps-1" data-fmw-original="fmw:color:apps" transform="translate(712 218) scale(2.33)"><rect x="4" y="4" width="18.5" height="18.5" rx="3" fill="url(#ci-orange)"/><rect x="25.5" y="4" width="18.5" height="18.5" rx="3" fill="url(#cl-orange)"/><rect x="4" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#cl-orange)"/><rect x="25.5" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#ci-orange)"/></g>
+<text x="768" y="362.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="600" fill="#a04a00" text-anchor="middle">Apps with clear parts</text>
+<circle cx="564.12" cy="394.78" r="4.17" fill="#d96a10"/>
+<text x="581.27" y="402.86" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">Move one part at a time</text>
+<circle cx="564.12" cy="437.9" r="4.17" fill="#d96a10"/>
+<text x="581.27" y="445.98" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">Keep the rest in step</text>
+</g>
+<g id="side-by-side" data-name="side-by-side">
+<rect x="1035" y="136" width="466" height="383" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036" y="135.5" width="464" height="381.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036" y="134" width="464" height="380" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M1036 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hO)"/>
+<text x="1268" y="178.16" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#fff" text-anchor="middle">Side by side</text>
+<g id="icon-fluent-link-48-filled-1" data-fmw-icon="fluent/link_48_filled.svg" data-fmw-icon-sha256="266ddd3ad17580700148cd962a4eb6abf05f56ec6b0a5e52f88c616435ed2cc8" transform="translate(1201.74 207.74) scale(2.76080)" fill="url(#ci-orange)"><path d="M33.25 13c5.84 0 10.6 4.66 10.75 10.46v.79c0 5.84-4.66 10.6-10.46 10.75h-4.79a1.75 1.75 0 0 1-.14-3.5h4.64a7.25 7.25 0 0 0 7.25-7.01v-.74a7.25 7.25 0 0 0-7.01-7.25h-4.74a1.75 1.75 0 0 1-.14-3.5h4.64m-14 0a1.75 1.75 0 0 1 .14 3.5h-4.64a7.25 7.25 0 0 0-7.25 7.01v.74a7.25 7.25 0 0 0 7.01 7.25h4.74a1.75 1.75 0 0 1 .14 3.5h-4.64C8.91 35 4.15 30.34 4 24.54v-.79C4 17.91 8.66 13.15 14.46 13h4.79M14 22.25h20a1.75 1.75 0 0 1 .14 3.5H14a1.75 1.75 0 0 1-.14-3.5zh20z"/></g>
+<text x="1268" y="362.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="600" fill="#a04a00" text-anchor="middle">When a mistake would hurt</text>
+<circle cx="1064.12" cy="394.78" r="4.17" fill="#d96a10"/>
+<text x="1081.28" y="402.86" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">Run both for a while</text>
+<circle cx="1064.12" cy="437.9" r="4.17" fill="#d96a10"/>
+<text x="1081.28" y="445.98" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44">Switch when they agree</text>
+</g>
+<g id="f" data-name="f">
+<path d="M268 518V538M768 518V538M1268 518V538M268 538H1268M768 538V556" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M757 553.5L768 570L779 553.5Z" fill="#6a35e0"/>
+</g>
+<g id="pass-all-three-checks-and-practice-going-back-236-574" data-name="pass-all-three-checks-and-practice-going-back-236-574">
+<rect x="235" y="576" width="1066" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="236" y="575.5" width="1064" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="236" y="574" width="1064" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(256 596) scale(1.83)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#4a14c6" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#4a14c6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="362" y="608" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Before any of them</text>
+<text x="362" y="638" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#5a1fcf">Pass all three checks, and practice going back</text>
+</g>
+<g id="never-let-the-app-write-to-both-36-736" data-name="never-let-the-app-write-to-both-36-736">
+<rect x="35" y="738" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="737.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="736" width="1464" height="126" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(48.86 750.86) scale(1.92270)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="152" y="806.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Never let the app write to both</text>
+<text x="152" y="843.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">One writer for each table. Copy from there.</text>
+</g>
+</svg>

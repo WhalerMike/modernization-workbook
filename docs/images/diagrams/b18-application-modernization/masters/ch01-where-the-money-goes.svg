@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="640" viewBox="0 0 1536 640" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Where the Money Goes</title>
+<desc id="figure-desc">Where the Money Goes: Federal IT spending planned for 2025, as GAO reported it. Keeping systems running takes about 83 billion dollars, or 79 percent, of more than 100 billion dollars a year. 79 of every 100 dollars: goes to what we already have. 11 need help the most: 8 use very old languages. Only 3 of those 11: have a complete plan. What is missing is the plan, not the technology: Say when, say how, and say what happens to the old one. Figures are from GAO-25-107795, July 2025.</desc>
+<metadata id="figure-record">
+  <fmw:id>b18-application-modernization/ch01-where-the-money-goes</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b18-application-modernization/01-a-portfolio-not-a-rewrite.md</fmw:used-in>
+  <fmw:source>docs/books/b18-application-modernization/01-a-portfolio-not-a-rewrite.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="cl-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#7436ee"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="640" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Where the Money Goes</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Federal IT spending planned for 2025, as GAO reported it.</text>
+</g>
+<g id="bar" data-name="bar">
+<rect x="36" y="140" width="1464" height="120" rx="12" fill="#dbe7ff"/>
+<rect x="36" y="140" width="1157" height="120" rx="12" fill="#d96a10"/>
+<text x="64" y="212" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#fff">Keeping existing systems running: about $83 billion</text>
+<text x="1346" y="212" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8" text-anchor="middle">The rest</text>
+</g>
+<g id="79-of-every-100-dollars-36-296" data-name="79-of-every-100-dollars-36-296">
+<rect x="35" y="298" width="466" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="297.5" width="464" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="296" width="464" height="160" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-bars-1" data-fmw-original="fmw:color:bars" transform="translate(56 318) scale(1.75)"><rect x="3" y="29" width="11.5" height="15" rx="2" fill="url(#ci-slate)"/><rect x="18.2" y="18" width="11.5" height="26" rx="2" fill="url(#ci-slate)"/><rect x="33.4" y="5" width="11.5" height="39" rx="2" fill="url(#ci-slate)"/></g>
+<text x="158" y="369.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">79 of every 100 dollars</text>
+<text x="158" y="405.86" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">goes to what we already have</text>
+</g>
+<g id="11-need-help-the-most-536-296" data-name="11-need-help-the-most-536-296">
+<rect x="535" y="298" width="466" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="536" y="297.5" width="464" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="536" y="296" width="464" height="160" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(548.31 310.31) scale(4.14120)" fill="url(#ci-slate)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="658" y="369.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">11 need help the most</text>
+<text x="658" y="405.86" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">8 use very old languages</text>
+</g>
+<g id="only-3-of-those-11-1036-296" data-name="only-3-of-those-11-1036-296">
+<rect x="1035" y="298" width="466" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036" y="297.5" width="464" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036" y="296" width="464" height="160" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-map-24-filled-1" data-fmw-icon="fluent/map_24_filled.svg" data-fmw-icon-sha256="43424810d4514c8017251cb40b8856878fdf9cc8463ad8f958afded2ab12165c" transform="translate(1048.31 310.31) scale(4.14120)" fill="url(#ci-slate)"><path d="M8.5 4.36v12.46l-4.32 3.04a.75.75 0 0 1-1.17-.5L3 19.24V8.62q0-.33.24-.55L3.32 8zm12.5.29v10.73q0 .33-.24.55l-.08.07-5.18 3.64V7.17l4.32-3.03a.75.75 0 0 1 1.17.5m-11-.3 4 2.82v12.47l-4-2.82z"/></g>
+<text x="1158" y="369.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">Only 3 of those 11</text>
+<text x="1158" y="405.86" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">have a complete plan</text>
+</g>
+<g id="what-is-missing-is-the-plan-not-the-technology-36-492" data-name="what-is-missing-is-the-plan-not-the-technology-36-492">
+<rect x="35" y="494" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="493.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="492" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-doc-1" data-fmw-original="fmw:color:doc" transform="translate(56 514) scale(1.62)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-purple)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-purple)"/><path d="M15.5 21H32.5M15.5 28.5H32.5M15.5 36H26" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="562.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">What is missing is the plan, not the technology</text>
+<text x="152" y="599.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Say when, say how, and say what happens to the old one</text>
+</g>
+</svg>
