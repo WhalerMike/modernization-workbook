@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. The Conditional Access Model: A policy is one sentence: if this, then that. Part 1, If: Who and what. Who; Which app; Which device; What risk. Part 2, Then: What it asks for. Strong sign-in; A healthy device; Or no. Part 3, Try it first: Report-only. See what would happen; Then a small group; Then everyone. Keep it in order: Write rules for kinds of people (Personas); Give each rule a number and a clear name. Leave out only: Emergency accounts (Always); Others, with an end date. If you cannot say it in one sentence, split it.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch03-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/03-the-conditional-access-model.md</fmw:used-in>

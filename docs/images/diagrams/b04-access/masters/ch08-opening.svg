@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. PIM Self-Request with Approval: You may ask to be an admin. Someone else says yes. Part 1, You ask: From a clean PC. Say why; Prove it is you (PIV or passkey). Part 2, Someone approves: Not from your team. Yes, or no; Always more than one approver (If one is out). Part 3, You get it: For a short time. Then it turns off; It is all written down. Build it in this order: Emergency accounts first; Then the approvers; Then the settings; Then test it. How to lock yourself out: No one is an active admin; And no one is set to approve; And no emergency account. Build the way back in before you lock the door.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch08-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/08-pim-self-request-with-approval.md</fmw:used-in>

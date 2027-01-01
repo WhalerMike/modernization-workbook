@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Applications and Workload Identities: Apps sign in, too. Who let them, and with what key? Part 1, What an app is: Two records. The plan (App registration); The one in your tenant (Service principal). Part 2, What it may do: Two kinds. As the person using it; Or by itself (Much more power). Part 3, What key it uses: Best first. No key at all (Managed identity); Trust from another platform; A certificate; A password, last. Part 4, Who answers for it: Always someone. Two technical owners; A date to look again. Be careful: Limit who can say &quot;I accept&quot;; An app with no owner is high risk. An old, forgotten app is an open window.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch05-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/05-applications-and-workload-identities.md</fmw:used-in>

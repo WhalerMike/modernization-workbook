@@ -121,7 +121,7 @@
       "ready": "Every Tier 0 account has 'Account is sensitive and cannot be delegated' set, with administrators added to Protected Users after testing and never service or computer accounts. The next run's PrivilegedDelegable.csv lists none.",
       "confidence": "high",
       "evidence": [
-        "docs/books/b04-access/04-privileged-roles-and-tiers.md:86 — Mark every Tier 0 account **Account is sensitive and cannot be delegated**",
+        "docs/books/b04-access/04-privileged-roles-and-tiers.md:88 — Mark every Tier 0 account **Account is sensitive and cannot be delegated**",
         "docs/books/b02-identity/08-assessing-the-forest.md:369 — Prefer the flag for administrator accounts; add Protected Users after testing",
         "docs/books/b02-identity/08-assessing-the-forest.md:371 — `PrivilegedDelegable.csv` for privileged users that can still be delegated"
       ],

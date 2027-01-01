@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Privileged Roles and Tiers: Some roles can change everything. Keep them apart. Part 1, Tier 0: Runs everything. Top admin roles; Domain controllers. Part 2, Lower tiers: Run one part. One service; Everyday help. Part 3, How you get a role: Not for keeps. Ask; Someone approves; It runs out (PIM). Part 4, Where you use it: A clean PC. Only for admin work (No mail, no web). Always have a way in: Two emergency accounts; Only in the cloud; Test them. Never use a Tier 0 account on an everyday PC.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch04-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/04-privileged-roles-and-tiers.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. The Conditional Access Policy Library: Thirty-nine rules, turned on in five waves. Part 1, Waves 1 and 2: The base, then admins. Block old sign-in; Admins prove more. Part 2, Wave 3: Everyone. Strong sign-in; A healthy device. Part 3, Wave 4: Risk, and apps. Risky? Prove it or stop; Apps that sign in. Part 4, Wave 5: The last parts. Special apps; The end state. For each rule: Report-only first (Two to four weeks); Then a small group; Know how to undo it; Leave out emergency accounts. A rule you did not test is a guess.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch07-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/07-the-conditional-access-policy-library.md</fmw:used-in>

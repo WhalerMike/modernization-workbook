@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 What federal Zero Trust policy says about how access is decided, and the policy decision point and policy enforcement point that NIST SP 800-207 describes. How Conditional Access fills the decision-point role in Microsoft Entra ID, and the rules it follows when several policies apply. What goes wrong when access is still granted by group membership and network location. The argument in brief, for the book's opening presentation.
 :::
 
+![The chapter on one page.](../../images/diagrams/b04-access/art/ch01-opening.png){#fig-ch01-opening fig-alt="Chapter overview. Access Is a Policy Decision: Being in a group is not enough. Ask each time. Part 1, The old way: Decide once. You are inside, so come in; You are in the group, so come in. Part 2, Ask each time: Four questions. Who is it?; On what?; From where?; How risky? Part 3, One place decides: Conditional Access. Yes, no, or prove more. Part 4, Apps obey: And it asks again. Each app enforces it; Access can end in minutes. How rules add up: All of them must pass; One block wins. You should be able to say why someone got in."}
+
 ## Every request is a decision
 
 In the directory era, access was settled in advance. An administrator put a person in a group, the group was on an access list, and the person's workstation sat inside the network perimeter. From then on, every request that person made was approved by default. Nobody asked again whether the device was healthy, whether the sign-in looked normal, or whether the person still needed the access. The decision had been made once, at the time the group membership was granted, and the network carried it forward.

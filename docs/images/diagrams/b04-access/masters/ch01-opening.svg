@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Access Is a Policy Decision: Being in a group is not enough. Ask each time. Part 1, The old way: Decide once. You are inside, so come in; You are in the group, so come in. Part 2, Ask each time: Four questions. Who is it?; On what?; From where?; How risky? Part 3, One place decides: Conditional Access. Yes, no, or prove more. Part 4, Apps obey: And it asks again. Each app enforces it; Access can end in minutes. How rules add up: All of them must pass; One block wins. You should be able to say why someone got in.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch01-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/01-access-is-a-policy-decision.md</fmw:used-in>

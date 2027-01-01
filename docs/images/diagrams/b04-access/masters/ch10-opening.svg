@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Access as Code, and the Evidence: The rules live in files. People check every change. Part 1, Write it: In a file. Policies, roles, groups; All in one library. Part 2, Check it: Before it goes in. Someone else reads it; Tests run. Part 3, Apply it: A machine does it. Not by hand; The record is made for you. Part 4, Watch it: Every day. Does the tenant match the file?; If not, find out why. What an assessor reads: What it should be; What it is; Who said yes. If someone clicks it in by hand, you will see it.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch10-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/10-access-as-code-and-evidence.md</fmw:used-in>
