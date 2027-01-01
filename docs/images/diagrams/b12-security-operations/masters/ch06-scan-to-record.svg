@@ -4,7 +4,8 @@
 <desc id="figure-desc">From the list to the record: a finding is not done until it is seen to be gone. One, start with your asset list: every machine and whether the internet can reach it. Two, scan the same list every day with Defender Vulnerability Management. Three, add what CISA knows from the KEV catalog and its exploitation data: is it being used in attacks and how bad is it. Four, queue one line for each flaw on each machine, with a start date and a due date. Five, fix it with that platform&#x27;s own tool, covered in Chapter 07. Six, record when it was found, due and fixed, for the CDM dashboard and your package. The next scan decides if it is closed, and not the person who ran the patch.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch06-scan-to-record</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/06-vulnerability-management.md</fmw:used-in>

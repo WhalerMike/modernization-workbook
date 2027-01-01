@@ -4,7 +4,8 @@
 <desc id="figure-desc">When does a source count as watched? Not when it is connected. One, data arrives, and it is only stored. Two, at least one enabled rule reads it. Three, a match opens an incident in a queue. Four, someone owns that queue by name. Miss one step and nobody is watching. Count your sources this way and the number may drop.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch05-when-it-counts</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/05-from-log-warehouse-to-detection.md</fmw:used-in>

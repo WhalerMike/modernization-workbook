@@ -4,7 +4,8 @@
 <desc id="figure-desc">Do not restart the clock every morning. In this example a flaw has 14 days to fix. If you count from today, it always has 14 days left, so it is never late. If you count from the first day, on day 5 it has about 9 days left, on day 10 about 4, and by day 14 it is due. Save the day you first saw it, for every flaw on every machine, and never change it.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch06-do-not-restart</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/06-vulnerability-management.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">There are four kinds of sign-in, and the first log does not show the other three. A person signs in with a password or a key: the interactive log. An application signs in for the person in the background with a saved token: the non-interactive log. A service signs in by itself with a secret or a certificate: the service principal log. An Azure service signs in and Azure keeps the secret: the managed identity log. Each of the last three has its own log. Nobody is watching them because nobody is sitting there, so collect all four.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch03-four-sign-ins</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/03-identity-telemetry.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">The policy only fixes new things; old resources stay silent until you tell it to go back. A database created after a DeployIfNotExists policy is assigned starts sending logs by itself, about 10 minutes later by default. Every old database made before the policy stays silent: it is only marked as non-compliant until you run a remediation task. A rising green line can fool you, so run a remediation task for each policy and then count against your full list.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch04-old-things-stay-silent</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/04-platform-and-m365-telemetry.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Sign-in logs are about people: who you are, where you were and what you used. Say why you collect them: security monitoring and incident response only. Collect only what you need, with nothing extra in exports. Few people may read them: the security team and named investigators. Delete them on time: keep them as long as the rules say and no longer. If someone wants them for another reason, send them to the privacy office first.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch03-logs-are-about-people</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/03-identity-telemetry.md</fmw:used-in>

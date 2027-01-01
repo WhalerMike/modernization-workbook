@@ -4,7 +4,8 @@
 <desc id="figure-desc">A finding has only three endings, and the ticket is closed is not one of them. Fixed, recorded as applied: someone looked again, the bad state is gone and the record shows when. Accepted: the authorizing official signed, and it has a plan of action and milestones reference and a review date. Open: everything else, still being worked on or nobody checked. Look again before you call it fixed: test the same machine and keep the new result.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch02-three-endings</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/02-the-evidence-contract.md</fmw:used-in>

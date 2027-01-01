@@ -4,7 +4,8 @@
 <desc id="figure-desc">Look from inside and from outside, because each one sees things the other cannot. From inside, Defender knows each machine well: every program and version, but only on machines it is installed on. From outside, CISA&#x27;s Cyber Hygiene scan sees what an attacker sees: it is free, with a report every week, and finds even machines you forgot. An address you do not recognize is the most important line in the report: it is on the internet and nobody is looking after it.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch06-inside-and-outside</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/06-vulnerability-management.md</fmw:used-in>

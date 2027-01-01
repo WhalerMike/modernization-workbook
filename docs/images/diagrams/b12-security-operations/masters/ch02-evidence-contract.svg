@@ -4,7 +4,8 @@
 <desc id="figure-desc">Every tool fills in the same form, so the answers can be put side by side. Identity and Microsoft 365 audit, cloud and patch logs, and laptop, network and data alerts all write to the evidence contract. It has eight fields for every record: asset_id, which one; source, who says; surface, where; control, which rule; state, what is it; verdict, good or bad; observed_at, when; and disposition, is it fixed yet. Records are joined on the asset&#x27;s one true name, which comes from the naming plane, and on the time. They go into one queue, with threats, missing patches and bad settings together. From there people respond, fix, report to the CDM dashboard and build the authorization package.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch02-evidence-contract</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/02-the-evidence-contract.md</fmw:used-in>

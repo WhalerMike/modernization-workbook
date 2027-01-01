@@ -4,7 +4,8 @@
 <desc id="figure-desc">No single log tells the whole story, and most investigations need all four. Identity says who: which account was used. The network says from where and to where: which addresses. The laptop or server says what ran: which program. The data says what was touched: which files. If one is dark, the story has a hole in it, and that includes systems a contractor runs for you.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch01-four-answers</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/01-you-cant-defend-what-you-cant-see.md</fmw:used-in>

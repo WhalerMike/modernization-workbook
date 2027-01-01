@@ -4,7 +4,8 @@
 <desc id="figure-desc">One setting at the top is not enough: for the Azure activity log, every subscription needs its own. Setting it only on the top management group looks like it covers everything, but some events in subscriptions A, B and C never travel up. Do both: one setting at the top and one on every subscription, and remove the doubles later. Doubles are fine and gaps are not.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch04-every-subscription</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/04-platform-and-m365-telemetry.md</fmw:used-in>

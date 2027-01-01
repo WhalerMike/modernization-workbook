@@ -4,7 +4,8 @@
 <desc id="figure-desc">Your score is your lowest part: how OMB M-26-14 measures logging maturity. In this example, knowing what you own is at level 3, collecting from all of it is at level 3, turning logs into alerts is at level 1, keeping logs long enough is at level 4 and managing logs well is at level 3. The overall score is level 1, and not the average. Alerts are part of the score and storage alone does not count. Agencies must reach level 3 in every element within 320 days of CISA&#x27;s Logging Reference Architecture, published August 20, 2026.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch01-lowest-part</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/01-you-cant-defend-what-you-cant-see.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Keeping logs is not watching them; logs only help when someone acts on them. Six planes must send telemetry: identity, cloud platform, Microsoft 365, endpoints, network and data. All six send to the log store, where you can search six months and get back one year. Stop there and nothing happens: it is full of data and there is no alarm, which meets retention but not the review in AU-6. Go on, and rules read it all day, every day; then someone acts and writes it down. A source that was never connected makes no noise either: no data, no alarm and no error.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch01-warehouse-not-detection</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/01-you-cant-defend-what-you-cant-see.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Six months to search and one year to get back: the federal minimum for logs, from OMB M-26-14. For the first six months you can search right now. From six months to one year you may have to get it back first and then search. The usual default in a Log Analytics workspace is only 30 days. Set it for each table: at least 183 days to search and 366 days in all, more if your records schedule says so.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch03-search-and-get-back</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/03-identity-telemetry.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">How sign-in records leave Microsoft Entra ID: one setting sends them all, so keep that setting in code. Entra ID holds changes to accounts and roles, four kinds of sign-in, provisioning, calls to Microsoft Graph and risk warnings. The Entra diagnostic setting, for the whole tenant, decides what is sent and where. The main copy goes to a log store in your own Log Analytics workspace, and it can also go to another SIEM through Event Hubs. For one quick question, ask the Microsoft Graph audit log API: it is good for a lookup and is not a way to collect everything. Every day, check that each table has new data, because a table that went quiet is worse than one you never turned on.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch03-identity-emission-paths</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/03-identity-telemetry.md</fmw:used-in>

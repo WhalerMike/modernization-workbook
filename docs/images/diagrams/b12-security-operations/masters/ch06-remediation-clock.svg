@@ -4,7 +4,8 @@
 <desc id="figure-desc">Four questions set the deadline under CISA&#x27;s BOD 26-04, issued in June 2026: can the internet reach it, from your tag on the asset; is it used in attacks now, from CISA&#x27;s KEV catalog; can an attack run by itself, and does it give full control or only part, both from CISA&#x27;s data. Three days and a forensic triage: used in attacks with full control, except inside your network when the attack cannot run by itself (rows 1, 3 and 9). Three days: on the internet, able to run by itself, and either used in attacks or giving full control (rows 2 and 5). Fourteen days: most of the rest that is used in attacks or on the internet (rows 4, 6, 7, 10, 11 and 12). Sixty days: on the internet with partial impact and no automation, or inside, not used in attacks and able to run by itself (rows 8, 13 and 14). At the next upgrade: inside, not used in attacks and not able to run by itself (rows 15 and 16). The clock starts at the earlier of the day CISA lists it or the day you find it; you may be faster, never slower.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch06-remediation-clock</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/06-vulnerability-management.md</fmw:used-in>

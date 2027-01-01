@@ -4,7 +4,8 @@
 <desc id="figure-desc">The same logs can end in two very different places: one waits for a question and the other tells you. A store, or log warehouse, waits: nothing runs by itself, someone has to ask, and you cannot show what happened last month. A detection engine looks all day: rules run every few minutes, a match opens an incident, and someone answers and closes it. When the assessor asks to see one alert, the store has nothing to show; the engine can show the alert and what was done. It is not about the product you bought, because the same product can be either one.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch05-warehouse-vs-engine</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/05-from-log-warehouse-to-detection.md</fmw:used-in>
