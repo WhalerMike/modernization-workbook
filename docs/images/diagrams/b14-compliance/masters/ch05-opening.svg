@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="897" viewBox="0 0 1536 897" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Program Management Controls</title>
+<desc id="figure-desc">Chapter overview. Program management controls are the agency&#x27;s own homework, and no provider can do it for you. Part 1, the plan for the whole agency: the security program plan, PM-1; a leader with the means, PM-2; and how systems get authorized, PM-10. Part 2, three strategies signed by senior leaders: how much risk is too much, PM-9; what do we watch, PM-31; and which suppliers do we trust, PM-30. Part 3, the daily work, kept up to date: every system on one list, PM-5; one way to track fixes, PM-4; numbers that show progress, PM-6; and test, train and watch, PM-14. Also in the family: enterprise architecture, PM-7; mission and business processes, PM-11; and groups and contacts, PM-15. Every system stands on these, and if they are weak, every system is weak.</desc>
+<metadata id="figure-record">
+  <fmw:id>b14-compliance/ch05-opening</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b14-compliance/05-program-management-controls.md</fmw:used-in>
+  <fmw:source>docs/books/b14-compliance/05-program-management-controls.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="897" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Program Management Controls</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The agency&#x27;s own homework. No provider can do it for you.</text>
+</g>
+<g id="the-plan" data-name="the-plan">
+<rect x="29" y="130" width="462" height="482" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="30" y="129.5" width="460" height="480.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="30" y="128" width="460" height="479" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M30 220V138a10 10 0 0 1 10-10H480a10 10 0 0 1 10 10V220Z" fill="url(#hP)"/>
+<text x="50" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="72" cy="174" r="24" fill="#fff"/>
+<text x="72" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#6a35e0" text-anchor="middle">1</text>
+<text x="110" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">The plan</text>
+<text x="110" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">For the whole agency</text>
+</g>
+<g id="security-program-plan-0-238" data-name="security-program-plan-0-238">
+<rect x="50" y="238" width="420" height="110.33" rx="9" fill="#fff" stroke="#8250f0" stroke-width="1.7"/>
+<g id="icon-fluent-book-open-48-filled-1" data-fmw-icon="fluent/book_open_48_filled.svg" data-fmw-icon-sha256="c980c776efbfdfc32b61c3a5cb656990d9aa1710aad0af5dc0295a0fc357d3cf" transform="translate(59.60 264.77) scale(1.18320)" fill="url(#ci-purple)"><path d="M20 8c1.58 0 3 .66 4 1.73A5.5 5.5 0 0 1 28 8h13a3 3 0 0 1 3 3v26a3 3 0 0 1-3 3H28c-1.58 0-3-.66-4-1.73A5.5 5.5 0 0 1 20 40H7a3 3 0 0 1-3-3V11a3 3 0 0 1 3-3zm2.5 26.5v-21A2.5 2.5 0 0 0 20 11H7v26h13a2.5 2.5 0 0 0 2.5-2.5m3-21v21A2.5 2.5 0 0 0 28 37h13V11H28a2.5 2.5 0 0 0-2.5 2.5"/></g>
+<text x="124" y="288.17" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#5a1fcf">Security program plan</text>
+<text x="124" y="312.17" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">PM-1</text>
+</g>
+<g id="a-leader-with-the-means-0-358" data-name="a-leader-with-the-means-0-358">
+<rect x="50" y="358.33" width="420" height="110.33" rx="9" fill="#fff" stroke="#8250f0" stroke-width="1.7"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(64 389.5) scale(1)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-purple)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-purple)"/></g>
+<text x="124" y="408.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#5a1fcf">A leader with the means</text>
+<text x="124" y="432.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">PM-2</text>
+</g>
+<g id="how-systems-get-authorized-0-479" data-name="how-systems-get-authorized-0-479">
+<rect x="50" y="478.67" width="420" height="110.33" rx="9" fill="#fff" stroke="#8250f0" stroke-width="1.7"/>
+<g id="icon-fluent-signature-32-filled-1" data-fmw-icon="fluent/signature_32_filled.svg" data-fmw-icon-sha256="90315fe1985179d59b299339e3adbf09ef143ba56dbe47f0598f5e70ea27602a" transform="translate(59.60 505.44) scale(1.77480)" fill="url(#ci-purple)"><path d="M24.54 3.46a5 5 0 0 0-7.07 0L4.39 16.54a3 3 0 0 0-.8 1.45l-1.56 6.79a1 1 0 0 0 1.2 1.2L10 24.41a3 3 0 0 0 1.45-.8l10.87-10.88.2.2a1.5 1.5 0 0 1 0 2.12l-3.24 3.23a1 1 0 0 0 1.42 1.42l3.23-3.23a3.5 3.5 0 0 0 0-4.95l-.2-.2.8-.8a5 5 0 0 0 0-7.07M8.56 29.9a8.8 8.8 0 0 1-4.71-2.53l2.42-.55c.7.5 1.61.93 2.62 1.1 1.54.27 3.43-.07 5.4-2.03a33 33 0 0 1 2.85-2.57c.78-.6 1.5-1.05 2.19-1.23.76-.2 1.5-.08 2.09.44.5.45.8 1.12 1.03 1.78l.03.1c.41 1.22.62 1.84.83 2.22q.14.24.2.28t.3.14s.12.04.45-.13q.47-.26 1.18-.83l.27-.22c.38-.3.8-.65 1.23-.94a6 6 0 0 1 1.82-.9 1 1 0 0 1 .48 1.94q-.48.12-1.16.6-.53.38-1.08.83l-.31.25c-.47.37-1 .78-1.52 1.05a2.55 2.55 0 0 1-2.92-.25q-.44-.36-.69-.85c-.3-.55-.56-1.34-.92-2.38l-.09-.27c-.2-.59-.36-.83-.46-.92-.02-.02-.05-.06-.24 0-.3.07-.76.31-1.48.87q-1.04.81-2.67 2.41c-2.42 2.4-4.94 2.96-7.14 2.59"/></g>
+<text x="124" y="528.83" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#5a1fcf">How systems get authorized</text>
+<text x="124" y="552.83" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">PM-10</text>
+</g>
+<g id="flow-0" data-name="flow-0">
+<path d="M492 367.5L508 367.5" stroke="#6a35e0" stroke-width="13" fill="none" stroke-linejoin="round"/>
+<path d="M504.0 347.5L534.0 367.5L504.0 387.5Z" fill="#6a35e0"/>
+</g>
+<g id="three-strategies" data-name="three-strategies">
+<rect x="537" y="130" width="462" height="482" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="538" y="129.5" width="460" height="480.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="538" y="128" width="460" height="479" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M538 220V138a10 10 0 0 1 10-10H988a10 10 0 0 1 10 10V220Z" fill="url(#hO)"/>
+<text x="558" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="580" cy="174" r="24" fill="#fff"/>
+<text x="580" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#d96a10" text-anchor="middle">2</text>
+<text x="618" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">Three strategies</text>
+<text x="618" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">Signed by senior leaders</text>
+</g>
+<g id="how-much-risk-is-too-much-1-238" data-name="how-much-risk-is-too-much-1-238">
+<rect x="558" y="238" width="420" height="102" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.7"/>
+<g id="icon-fluent-ruler-48-filled-1" data-fmw-icon="fluent/ruler_48_filled.svg" data-fmw-icon-sha256="69e0b43c2f7b49edff8446df8a2ff2be00831ecd1866e239bf007a9547f26896" transform="translate(567.60 260.60) scale(1.18320)" fill="url(#ci-orange)"><path d="M14.02 7.82A4.25 4.25 0 0 1 18.25 4h11.5C32.1 4 34 5.9 34 8.25v31.5C34 42.1 32.1 44 29.75 44h-11.5A4.25 4.25 0 0 1 14 39.75V8.25q0-.23.02-.43m2.48 2.43v2.5h4.25a1.25 1.25 0 1 0 0-2.5zm0 6.25V19h8.25a1.25 1.25 0 1 0 0-2.5zm0 6.25v2.5h4.25a1.25 1.25 0 1 0 0-2.5zm0 6.25v2.5h8.25a1.25 1.25 0 1 0 0-2.5zm0 6.25v2.5h4.25a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="632" y="284" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#a04a00">How much risk is too much?</text>
+<text x="632" y="308" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">PM-9</text>
+</g>
+<g id="what-do-we-watch-1-350" data-name="what-do-we-watch-1-350">
+<rect x="558" y="350" width="420" height="102" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.7"/>
+<g id="icon-fluent-eye-48-filled-1" data-fmw-icon="fluent/eye_48_filled.svg" data-fmw-icon-sha256="d619fac91ab219c880d649d5ee251267cceb6662c4bf1f01f6b40814be35e174" transform="translate(567.60 372.60) scale(1.18320)" fill="url(#ci-orange)"><path d="M41.56 26.13a1.25 1.25 0 0 0 2.38-.76C43.85 25.1 38.84 10 24 10S4.15 25.1 4.06 25.37c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></g>
+<text x="632" y="396" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#a04a00">What do we watch?</text>
+<text x="632" y="420" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">PM-31</text>
+</g>
+<g id="which-suppliers-do-we-trust-1-462" data-name="which-suppliers-do-we-trust-1-462">
+<rect x="558" y="462" width="420" height="127" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.7"/>
+<g id="icon-fluent-link-48-filled-1" data-fmw-icon="fluent/link_48_filled.svg" data-fmw-icon-sha256="266ddd3ad17580700148cd962a4eb6abf05f56ec6b0a5e52f88c616435ed2cc8" transform="translate(567.60 497.10) scale(1.18320)" fill="url(#ci-orange)"><path d="M33.25 13c5.84 0 10.6 4.66 10.75 10.46v.79c0 5.84-4.66 10.6-10.46 10.75h-4.79a1.75 1.75 0 0 1-.14-3.5h4.64a7.25 7.25 0 0 0 7.25-7.01v-.74a7.25 7.25 0 0 0-7.01-7.25h-4.74a1.75 1.75 0 0 1-.14-3.5h4.64m-14 0a1.75 1.75 0 0 1 .14 3.5h-4.64a7.25 7.25 0 0 0-7.25 7.01v.74a7.25 7.25 0 0 0 7.01 7.25h4.74a1.75 1.75 0 0 1 .14 3.5h-4.64C8.91 35 4.15 30.34 4 24.54v-.79C4 17.91 8.66 13.15 14.46 13h4.79M14 22.25h20a1.75 1.75 0 0 1 .14 3.5H14a1.75 1.75 0 0 1-.14-3.5zh20z"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="632" y="507" font-weight="700" fill="#a04a00">Which suppliers do we</tspan><tspan x="632" y="534" font-weight="700" fill="#a04a00">trust?</tspan></text>
+<text x="632" y="558" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">PM-30</text>
+</g>
+<g id="flow-1" data-name="flow-1">
+<path d="M1000 367.5L1016 367.5" stroke="#d96a10" stroke-width="13" fill="none" stroke-linejoin="round"/>
+<path d="M1012.0 347.5L1042.0 367.5L1012.0 387.5Z" fill="#d96a10"/>
+</g>
+<g id="the-daily-work" data-name="the-daily-work">
+<rect x="1045" y="130" width="462" height="482" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1046" y="129.5" width="460" height="480.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1046" y="128" width="460" height="479" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M1046 220V138a10 10 0 0 1 10-10H1496a10 10 0 0 1 10 10V220Z" fill="url(#hB)"/>
+<text x="1066" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="1088" cy="174" r="24" fill="#fff"/>
+<text x="1088" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#1158dc" text-anchor="middle">3</text>
+<text x="1126" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">The daily work</text>
+<text x="1126" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">Kept up to date</text>
+</g>
+<g id="every-system-on-one-list-2-238" data-name="every-system-on-one-list-2-238">
+<rect x="1066" y="238" width="420" height="74" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="1.7"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(1080 251) scale(1)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-blue)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1140" y="270" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#0b3fb8">Every system on one list</text>
+<text x="1140" y="294" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">PM-5</text>
+</g>
+<g id="one-way-to-track-fixes-2-322" data-name="one-way-to-track-fixes-2-322">
+<rect x="1066" y="322" width="420" height="74" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="1.7"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(1080 335) scale(1)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-blue)" fill-rule="evenodd"/></g>
+<text x="1140" y="354" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#0b3fb8">One way to track fixes</text>
+<text x="1140" y="378" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">PM-4</text>
+</g>
+<g id="numbers-that-show-progress-2-406" data-name="numbers-that-show-progress-2-406">
+<rect x="1066" y="406" width="420" height="99" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="1.7"/>
+<g id="icon-bars-1" data-fmw-original="fmw:color:bars" transform="translate(1080 431.5) scale(1)"><rect x="3" y="29" width="11.5" height="15" rx="2" fill="url(#ci-blue)"/><rect x="18.2" y="18" width="11.5" height="26" rx="2" fill="url(#ci-blue)"/><rect x="33.4" y="5" width="11.5" height="39" rx="2" fill="url(#ci-blue)"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="1140" y="437" font-weight="700" fill="#0b3fb8">Numbers that show</tspan><tspan x="1140" y="464" font-weight="700" fill="#0b3fb8">progress</tspan></text>
+<text x="1140" y="488" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">PM-6</text>
+</g>
+<g id="test-train-and-watch-2-515" data-name="test-train-and-watch-2-515">
+<rect x="1066" y="515" width="420" height="74" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="1.7"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(1080 528) scale(1)"><circle cx="10.5" cy="16" r="5.6" fill="#2c86f5"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#2c86f5"/><circle cx="37.5" cy="16" r="5.6" fill="#4a14c6"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4a14c6"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="1140" y="547" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#0b3fb8">Test, train and watch</text>
+<text x="1140" y="571" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">PM-14</text>
+</g>
+<g id="also-in-the-family-627" data-name="also-in-the-family-627">
+<rect x="30" y="627" width="1476" height="146" rx="13" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="54" y="665" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">Also in the family</text>
+</g>
+<g id="enterprise-architecture-b0-627" data-name="enterprise-architecture-b0-627">
+<rect x="54" y="681" width="466.67" height="72" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.7"/>
+<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(68 695) scale(0.92)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-slate)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
+<text x="122" y="712" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#33475f">Enterprise architecture</text>
+<text x="122" y="735" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="400" fill="#1f2a44">PM-7</text>
+</g>
+<g id="mission-and-business-processes-b1-627" data-name="mission-and-business-processes-b1-627">
+<rect x="534.67" y="681" width="466.67" height="72" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.7"/>
+<g id="icon-fluent-map-24-filled-1" data-fmw-icon="fluent/map_24_filled.svg" data-fmw-icon-sha256="43424810d4514c8017251cb40b8856878fdf9cc8463ad8f958afded2ab12165c" transform="translate(544.64 690.97) scale(2.16920)" fill="url(#ci-slate)"><path d="M8.5 4.36v12.46l-4.32 3.04a.75.75 0 0 1-1.17-.5L3 19.24V8.62q0-.33.24-.55L3.32 8zm12.5.29v10.73q0 .33-.24.55l-.08.07-5.18 3.64V7.17l4.32-3.03a.75.75 0 0 1 1.17.5m-11-.3 4 2.82v12.47l-4-2.82z"/></g>
+<text x="602.67" y="712" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#33475f">Mission and business processes</text>
+<text x="602.67" y="735" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="400" fill="#1f2a44">PM-11</text>
+</g>
+<g id="groups-and-contacts-b2-627" data-name="groups-and-contacts-b2-627">
+<rect x="1015.33" y="681" width="466.67" height="72" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.7"/>
+<g id="icon-fluent-chat-48-filled-1" data-fmw-icon="fluent/chat_48_filled.svg" data-fmw-icon-sha256="41738bebf545e5ae0d5d0d3c6efab1a57eb69cebf4276cba7128afaf8b862d39" transform="translate(1025.30 690.97) scale(1.08460)" fill="url(#ci-slate)"><path d="M4 24a20 20 0 1 1 10.47 17.59l-8.24 2.34a1.75 1.75 0 0 1-2.16-2.16l2.34-8.24A20 20 0 0 1 4 24m12-3.75c0 .69.56 1.25 1.25 1.25h13.5a1.25 1.25 0 1 0 0-2.5h-13.5c-.69 0-1.25.56-1.25 1.25m1.25 6.25a1.25 1.25 0 1 0 0 2.5h9.5a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="1083.33" y="712" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#33475f">Groups and contacts</text>
+<text x="1083.33" y="735" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="400" fill="#1f2a44">PM-15</text>
+</g>
+<g id="closing-line" data-name="closing-line">
+<rect x="30" y="793" width="1476" height="84" rx="12" fill="#0b2a5b"/>
+<text x="768" y="845" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff" text-anchor="middle">Every system stands on these. If they are weak, every system is weak.</text>
+</g>
+</svg>

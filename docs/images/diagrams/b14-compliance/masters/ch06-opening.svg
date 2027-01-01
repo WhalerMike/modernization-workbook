@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="874" viewBox="0 0 1536 874" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Contingency and Continuity</title>
+<desc id="figure-desc">Chapter overview. When it breaks: who decides, what comes first, and how you get back. Part 1, ask the mission before you buy anything: how long can you wait, the MTD; how fast must it be back, the RTO; how much work can you lose, the RPO. Part 2, get ready and have two of what matters: backups kept apart and not just a live copy, a second place to run, and a second way to connect. Part 3, write the plan for people, not machines: who declares it, who gets a call, what comes back first, and when it is over. Part 4, practice at least once a year: train the team, restore a backup, and fix what went wrong. What comes back first: network and names, sign-in, what the public uses, logs, then the rest. The order is an example, and yours comes from your own impact analysis. If you have never tested it, you do not have a plan, you have a hope.</desc>
+<metadata id="figure-record">
+  <fmw:id>b14-compliance/ch06-opening</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b14-compliance/06-contingency-and-continuity.md</fmw:used-in>
+  <fmw:source>docs/books/b14-compliance/06-contingency-and-continuity.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient></defs>
+<rect id="background" width="1536" height="874" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Contingency and Continuity</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">When it breaks: who decides, what comes first, and how you get back.</text>
+</g>
+<g id="ask-the-mission" data-name="ask-the-mission">
+<rect x="29" y="130" width="335" height="457" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="30" y="129.5" width="333" height="455.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="30" y="128" width="333" height="454" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M30 220V138a10 10 0 0 1 10-10H353a10 10 0 0 1 10 10V220Z" fill="url(#hO)"/>
+<text x="50" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="72" cy="174" r="24" fill="#fff"/>
+<text x="72" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#d96a10" text-anchor="middle">1</text>
+<text x="110" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">Ask the mission</text>
+<text x="110" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="500" fill="#fff">Before you buy anything</text>
+</g>
+<g id="how-long-can-you-wait-0-238" data-name="how-long-can-you-wait-0-238">
+<rect x="50" y="238" width="293" height="102" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.7"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(59.60 260.60) scale(1.18320)" fill="url(#ci-orange)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="124" y="270.5" font-weight="700" fill="#a04a00">How long can you</tspan><tspan x="124" y="297.5" font-weight="700" fill="#a04a00">wait?</tspan></text>
+<text x="124" y="321.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">MTD</text>
+</g>
+<g id="how-fast-must-it-be-back-0-350" data-name="how-fast-must-it-be-back-0-350">
+<rect x="50" y="350" width="293" height="102" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.7"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(64 377) scale(1)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-orange)" fill-rule="evenodd"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="124" y="382.5" font-weight="700" fill="#a04a00">How fast must it</tspan><tspan x="124" y="409.5" font-weight="700" fill="#a04a00">be back?</tspan></text>
+<text x="124" y="433.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">RTO</text>
+</g>
+<g id="how-much-work-can-you-lose-0-462" data-name="how-much-work-can-you-lose-0-462">
+<rect x="50" y="462" width="293" height="102" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.7"/>
+<g id="icon-fluent-archive-48-filled-1" data-fmw-icon="fluent/archive_48_filled.svg" data-fmw-icon-sha256="fc7bf5cb388bd6c247e787641ed08f9ac109e23b4023ac67b8e17b03b8dc6469" transform="translate(59.60 484.60) scale(1.18320)" fill="url(#ci-orange)"><path d="M8 17.4q.48.1 1 .1h30q.52 0 1-.1v18.35C40 39.2 37.2 42 33.75 42h-19.5A6.25 6.25 0 0 1 8 35.75zM20.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5zM39 6a3 3 0 0 1 3 3v3.5a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="124" y="494.5" font-weight="700" fill="#a04a00">How much work</tspan><tspan x="124" y="521.5" font-weight="700" fill="#a04a00">can you lose?</tspan></text>
+<text x="124" y="545.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">RPO</text>
+</g>
+<g id="flow-0" data-name="flow-0">
+<path d="M365 355L381 355" stroke="#d96a10" stroke-width="13" fill="none" stroke-linejoin="round"/>
+<path d="M377.0 335.0L407.0 355.0L377.0 375.0Z" fill="#d96a10"/>
+</g>
+<g id="get-ready" data-name="get-ready">
+<rect x="410" y="130" width="335" height="457" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="411" y="129.5" width="333" height="455.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="411" y="128" width="333" height="454" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M411 220V138a10 10 0 0 1 10-10H734a10 10 0 0 1 10 10V220Z" fill="url(#hB)"/>
+<text x="431" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="453" cy="174" r="24" fill="#fff"/>
+<text x="453" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#1158dc" text-anchor="middle">2</text>
+<text x="491" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">Get ready</text>
+<text x="491" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="500" fill="#fff">Have two of what matters</text>
+</g>
+<g id="backups-kept-apart-1-238" data-name="backups-kept-apart-1-238">
+<rect x="431" y="238" width="293" height="118.67" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="1.7"/>
+<g id="icon-fluent-archive-48-filled-2" data-fmw-icon="fluent/archive_48_filled.svg" data-fmw-icon-sha256="fc7bf5cb388bd6c247e787641ed08f9ac109e23b4023ac67b8e17b03b8dc6469" transform="translate(440.60 268.94) scale(1.18320)" fill="url(#ci-blue)"><path d="M8 17.4q.48.1 1 .1h30q.52 0 1-.1v18.35C40 39.2 37.2 42 33.75 42h-19.5A6.25 6.25 0 0 1 8 35.75zM20.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5zM39 6a3 3 0 0 1 3 3v3.5a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="505" y="278.83" font-weight="700" fill="#0b3fb8">Backups, kept</tspan><tspan x="505" y="305.83" font-weight="700" fill="#0b3fb8">apart</tspan></text>
+<text x="505" y="329.83" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">Not just a live copy</text>
+</g>
+<g id="a-second-place-to-run-1-367" data-name="a-second-place-to-run-1-367">
+<rect x="431" y="366.67" width="293" height="93.67" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="1.7"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(440.60 385.10) scale(2.36640)" fill="url(#ci-blue)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="505" y="407.5" font-weight="700" fill="#0b3fb8">A second place to</tspan><tspan x="505" y="434.5" font-weight="700" fill="#0b3fb8">run</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="a-second-way-to-connect-1-470" data-name="a-second-way-to-connect-1-470">
+<rect x="431" y="470.33" width="293" height="93.67" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="1.7"/>
+<g id="icon-mesh-1" data-fmw-original="fmw:color:mesh" transform="translate(445 493.17) scale(1)"><path d="M24 7L41 24L24 41L7 24ZM7 24H41M24 7L16 24L24 41L32 24Z" fill="none" stroke="#0d55d8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="7" r="5" fill="url(#ci-blue)"/><circle cx="41" cy="24" r="5" fill="url(#ci-blue)"/><circle cx="24" cy="41" r="5" fill="url(#ci-blue)"/><circle cx="7" cy="24" r="5" fill="url(#ci-blue)"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="505" y="511.17" font-weight="700" fill="#0b3fb8">A second way to</tspan><tspan x="505" y="538.17" font-weight="700" fill="#0b3fb8">connect</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="flow-1" data-name="flow-1">
+<path d="M746 355L762 355" stroke="#1158dc" stroke-width="13" fill="none" stroke-linejoin="round"/>
+<path d="M758.0 335.0L788.0 355.0L758.0 375.0Z" fill="#1158dc"/>
+</g>
+<g id="write-the-plan" data-name="write-the-plan">
+<rect x="791" y="130" width="335" height="457" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="792" y="129.5" width="333" height="455.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="792" y="128" width="333" height="454" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M792 220V138a10 10 0 0 1 10-10H1115a10 10 0 0 1 10 10V220Z" fill="url(#hP)"/>
+<text x="812" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="834" cy="174" r="24" fill="#fff"/>
+<text x="834" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#6a35e0" text-anchor="middle">3</text>
+<text x="872" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">Write the plan</text>
+<text x="872" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="500" fill="#fff">For people, not machines</text>
+</g>
+<g id="who-declares-it-2-238" data-name="who-declares-it-2-238">
+<rect x="812" y="238" width="293" height="74" rx="9" fill="#fff" stroke="#8250f0" stroke-width="1.7"/>
+<g id="icon-fluent-megaphone-loud-48-filled-1" data-fmw-icon="fluent/megaphone_loud_48_filled.svg" data-fmw-icon-sha256="51fbf9f1552a1adcc77253b6a42be1792dab3b75e330bbee1195061b61476c94" transform="translate(821.60 246.60) scale(1.18320)" fill="url(#ci-purple)"><path d="M18.62 8.44a4.25 4.25 0 0 1 6.7-.81l14.6 14.96.19.2a4.25 4.25 0 0 1-1.2 6.5l-.24.13-7.2 3.31q.52 1.3.53 2.77a7.5 7.5 0 0 1-14.13 3.51l-3.46 1.6c-1.5.7-3.27.44-4.52-.62l-.25-.22-2.37-2.35a4.25 4.25 0 0 1-.8-4.93l12.02-23.8zm1.53 29.52a5 5 0 0 0 9.05-4.18zM45.25 15a1.25 1.25 0 0 1 0 2.5h-5a1.25 1.25 0 0 1 0-2.5zm-4.38-9.63a1.25 1.25 0 0 1 1.76 1.76l-4.5 4.5a1.25 1.25 0 1 1-1.76-1.76zM31.6 2.74a1.25 1.25 0 0 1 2.36.78l-.03.13-1.5 4.5a1.25 1.25 0 0 1-2.38-.8l1.5-4.5z"/></g>
+<text x="886" y="282.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#5a1fcf">Who declares it</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="who-gets-a-call-2-322" data-name="who-gets-a-call-2-322">
+<rect x="812" y="322" width="293" height="74" rx="9" fill="#fff" stroke="#8250f0" stroke-width="1.7"/>
+<g id="icon-fluent-phone-48-filled-1" data-fmw-icon="fluent/phone_48_filled.svg" data-fmw-icon-sha256="540bb9e7d487ad55d9f0acd7ee4703cabb091517c033671c142411c70e231e52" transform="translate(821.60 330.60) scale(1.18320)" fill="url(#ci-purple)"><path d="M16.25 4A4.25 4.25 0 0 0 12 8.25v31.5C12 42.1 13.9 44 16.25 44h15.5C34.1 44 36 42.1 36 39.75V8.25C36 5.9 34.1 4 31.75 4zm5 31.5h5.5a1.25 1.25 0 1 1 0 2.5h-5.5a1.25 1.25 0 1 1 0-2.5"/></g>
+<text x="886" y="366.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#5a1fcf">Who gets a call</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="what-comes-back-first-2-406" data-name="what-comes-back-first-2-406">
+<rect x="812" y="406" width="293" height="74" rx="9" fill="#fff" stroke="#8250f0" stroke-width="1.7"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(826 419) scale(1)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-purple)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="886" y="437" font-weight="700" fill="#5a1fcf">What comes back</tspan><tspan x="886" y="464" font-weight="700" fill="#5a1fcf">first</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="when-it-is-over-2-490" data-name="when-it-is-over-2-490">
+<rect x="812" y="490" width="293" height="74" rx="9" fill="#fff" stroke="#8250f0" stroke-width="1.7"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(821.60 498.60) scale(1.18320)" fill="url(#ci-purple)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="886" y="534.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#5a1fcf">When it is over</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="flow-2" data-name="flow-2">
+<path d="M1127 355L1143 355" stroke="#6a35e0" stroke-width="13" fill="none" stroke-linejoin="round"/>
+<path d="M1139.0 335.0L1169.0 355.0L1139.0 375.0Z" fill="#6a35e0"/>
+</g>
+<g id="practice" data-name="practice">
+<rect x="1172" y="130" width="335" height="457" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1173" y="129.5" width="333" height="455.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1173" y="128" width="333" height="454" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1173 220V138a10 10 0 0 1 10-10H1496a10 10 0 0 1 10 10V220Z" fill="url(#hG)"/>
+<text x="1193" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="1215" cy="174" r="24" fill="#fff"/>
+<text x="1215" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#0a7a4b" text-anchor="middle">4</text>
+<text x="1253" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">Practice</text>
+<text x="1253" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">At least once a year</text>
+</g>
+<g id="train-the-team-3-238" data-name="train-the-team-3-238">
+<rect x="1193" y="238" width="293" height="102" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.7"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(1207 265) scale(1)"><circle cx="10.5" cy="16" r="5.6" fill="#15945c"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#15945c"/><circle cx="37.5" cy="16" r="5.6" fill="#15945c"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#15945c"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-green)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-green)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="1267" y="296.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#076540">Train the team</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="restore-a-backup-3-350" data-name="restore-a-backup-3-350">
+<rect x="1193" y="350" width="293" height="102" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.7"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(1207 377) scale(1)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#08734b" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#08734b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1267" y="408.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#076540">Restore a backup</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="fix-what-went-wrong-3-462" data-name="fix-what-went-wrong-3-462">
+<rect x="1193" y="462" width="293" height="102" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.7"/>
+<g id="icon-fluent-arrow-sync-24-filled-1" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(1202.60 484.60) scale(2.36640)" fill="url(#ci-green)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="1267" y="507" font-weight="700" fill="#076540">Fix what went</tspan><tspan x="1267" y="534" font-weight="700" fill="#076540">wrong</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="what-comes-back-first-602" data-name="what-comes-back-first-602">
+<rect x="30" y="602" width="1476" height="148" rx="13" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="54" y="640" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">What comes back first</text>
+</g>
+<g id="network-and-names-b0-602" data-name="network-and-names-b0-602">
+<rect x="54" y="656" width="274.4" height="74" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.7"/>
+<circle cx="86" cy="693" r="19" fill="#c81e1e"/>
+<text x="86" y="699.84" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.95" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="116" y="687" font-weight="700" fill="#b01616">Network and</tspan><tspan x="116" y="713" font-weight="700" fill="#b01616">names</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48"></text>
+</g>
+<g id="sign-in-b1-602" data-name="sign-in-b1-602">
+<rect x="342.4" y="656" width="274.4" height="74" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.7"/>
+<circle cx="374.4" cy="693" r="19" fill="#c81e1e"/>
+<text x="374.4" y="699.84" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.95" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="404.4" y="700" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#b01616">Sign-in</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48"></text>
+</g>
+<g id="what-the-public-uses-b2-602" data-name="what-the-public-uses-b2-602">
+<rect x="630.8" y="656" width="274.4" height="74" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.7"/>
+<circle cx="662.8" cy="693" r="19" fill="#c81e1e"/>
+<text x="662.8" y="699.84" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.95" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="692.8" y="687" font-weight="700" fill="#b01616">What the public</tspan><tspan x="692.8" y="713" font-weight="700" fill="#b01616">uses</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48"></text>
+</g>
+<g id="logs-b3-602" data-name="logs-b3-602">
+<rect x="919.2" y="656" width="274.4" height="74" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.7"/>
+<circle cx="951.2" cy="693" r="19" fill="#c81e1e"/>
+<text x="951.2" y="699.84" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.95" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="981.2" y="700" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#b01616">Logs</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48"></text>
+</g>
+<g id="the-rest-b4-602" data-name="the-rest-b4-602">
+<rect x="1207.6" y="656" width="274.4" height="74" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.7"/>
+<circle cx="1239.6" cy="693" r="19" fill="#c81e1e"/>
+<text x="1239.6" y="699.84" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.95" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="1269.6" y="700" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#b01616">The rest</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48"></text>
+</g>
+<g id="closing-line" data-name="closing-line">
+<rect x="30" y="770" width="1476" height="84" rx="12" fill="#0b2a5b"/>
+<text x="768" y="808" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff" text-anchor="middle">If you have never tested it, you do not have a plan. You have a hope.</text>
+<text x="768" y="838" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#dbe7ff" text-anchor="middle">The order is an example. Yours comes from your own impact analysis.</text>
+</g>
+</svg>

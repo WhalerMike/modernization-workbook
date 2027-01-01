@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="852" viewBox="0 0 1536 852" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">The agency&#x27;s own controls</title>
+<desc id="figure-desc">The agency&#x27;s own controls: no cloud provider can do these for you. PM-1, the security program plan: one plan for the whole agency, signed by a senior official. Three strategies follow. PM-9, the risk strategy: how much is too much? PM-31, the watching or continuous monitoring strategy: what do we check, and how often? PM-30, the supplier or supply chain strategy: who do we trust, and why? Then the daily parts: a leader, a list of systems, a fix-it process for plans of action, measures and training. Every system uses these and reports back.</desc>
+<metadata id="figure-record">
+  <fmw:id>b14-compliance/ch05-pm-layer</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b14-compliance/05-program-management-controls.md</fmw:used-in>
+  <fmw:source>docs/books/b14-compliance/05-program-management-controls.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b14-compliance/svg/ch05-pm-layer.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient></defs>
+<rect id="background" width="1536" height="852" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">The Agency&#x27;s Own Controls</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">No cloud provider can do these for you.</text>
+</g>
+<g id="the-security-program-plan-236-134" data-name="the-security-program-plan-236-134">
+<rect x="235" y="136" width="1066" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="236" y="135.5" width="1064" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="236" y="134" width="1064" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-book-open-48-filled-1" data-fmw-icon="fluent/book_open_48_filled.svg" data-fmw-icon-sha256="c980c776efbfdfc32b61c3a5cb656990d9aa1710aad0af5dc0295a0fc357d3cf" transform="translate(248.12 148.12) scale(2.11990)" fill="url(#ci-purple)"><path d="M20 8c1.58 0 3 .66 4 1.73A5.5 5.5 0 0 1 28 8h13a3 3 0 0 1 3 3v26a3 3 0 0 1-3 3H28c-1.58 0-3-.66-4-1.73A5.5 5.5 0 0 1 20 40H7a3 3 0 0 1-3-3V11a3 3 0 0 1 3-3zm2.5 26.5v-21A2.5 2.5 0 0 0 20 11H7v26h13a2.5 2.5 0 0 0 2.5-2.5m3-21v21A2.5 2.5 0 0 0 28 37h13V11H28a2.5 2.5 0 0 0-2.5 2.5"/></g>
+<text x="360" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">PM-1</text>
+<text x="360" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="31.5" font-weight="700" fill="#5a1fcf">The security program plan</text>
+<text x="360" y="234.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">One plan for the whole agency, signed by a senior official</text>
+</g>
+<g id="f1" data-name="f1">
+<path d="M768 264V288M268 288H1268" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M268 288V306" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M257 303.5L268 320L279 303.5Z" fill="#6a35e0"/>
+<path d="M768 288V306" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M757 303.5L768 320L779 303.5Z" fill="#6a35e0"/>
+<path d="M1268 288V306" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1257 303.5L1268 320L1279 303.5Z" fill="#6a35e0"/>
+</g>
+<g id="risk-strategy-36-324" data-name="risk-strategy-36-324">
+<rect x="35" y="326" width="466" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="325.5" width="464" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="324" width="464" height="150" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-ruler-48-filled-1" data-fmw-icon="fluent/ruler_48_filled.svg" data-fmw-icon-sha256="69e0b43c2f7b49edff8446df8a2ff2be00831ecd1866e239bf007a9547f26896" transform="translate(48.31 338.31) scale(2.07060)" fill="url(#ci-purple)"><path d="M14.02 7.82A4.25 4.25 0 0 1 18.25 4h11.5C32.1 4 34 5.9 34 8.25v31.5C34 42.1 32.1 44 29.75 44h-11.5A4.25 4.25 0 0 1 14 39.75V8.25q0-.23.02-.43m2.48 2.43v2.5h4.25a1.25 1.25 0 1 0 0-2.5zm0 6.25V19h8.25a1.25 1.25 0 1 0 0-2.5zm0 6.25v2.5h4.25a1.25 1.25 0 1 0 0-2.5zm0 6.25v2.5h8.25a1.25 1.25 0 1 0 0-2.5zm0 6.25v2.5h4.25a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="158" y="358" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">PM-9</text>
+<text x="158" y="388" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#5a1fcf">Risk strategy</text>
+<text x="158" y="424" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">How much is too much?</text>
+</g>
+<g id="watching-strategy-536-324" data-name="watching-strategy-536-324">
+<rect x="535" y="326" width="466" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="536" y="325.5" width="464" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="536" y="324" width="464" height="150" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-eye-48-filled-1" data-fmw-icon="fluent/eye_48_filled.svg" data-fmw-icon-sha256="d619fac91ab219c880d649d5ee251267cceb6662c4bf1f01f6b40814be35e174" transform="translate(548.31 338.31) scale(2.07060)" fill="url(#ci-purple)"><path d="M41.56 26.13a1.25 1.25 0 0 0 2.38-.76C43.85 25.1 38.84 10 24 10S4.15 25.1 4.06 25.37c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></g>
+<text x="658" y="358" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">PM-31</text>
+<text x="658" y="388" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#5a1fcf">Watching strategy</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15"><tspan x="658" y="424" font-weight="400" fill="#1f2a44">What do we check, and how</tspan><tspan x="658" y="453.9" font-weight="400" fill="#1f2a44">often?</tspan></text>
+</g>
+<g id="suppliers-strategy-1036-324" data-name="suppliers-strategy-1036-324">
+<rect x="1035" y="326" width="466" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036" y="325.5" width="464" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036" y="324" width="464" height="150" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-link-48-filled-1" data-fmw-icon="fluent/link_48_filled.svg" data-fmw-icon-sha256="266ddd3ad17580700148cd962a4eb6abf05f56ec6b0a5e52f88c616435ed2cc8" transform="translate(1048.31 338.31) scale(2.07060)" fill="url(#ci-purple)"><path d="M33.25 13c5.84 0 10.6 4.66 10.75 10.46v.79c0 5.84-4.66 10.6-10.46 10.75h-4.79a1.75 1.75 0 0 1-.14-3.5h4.64a7.25 7.25 0 0 0 7.25-7.01v-.74a7.25 7.25 0 0 0-7.01-7.25h-4.74a1.75 1.75 0 0 1-.14-3.5h4.64m-14 0a1.75 1.75 0 0 1 .14 3.5h-4.64a7.25 7.25 0 0 0-7.25 7.01v.74a7.25 7.25 0 0 0 7.01 7.25h4.74a1.75 1.75 0 0 1 .14 3.5h-4.64C8.91 35 4.15 30.34 4 24.54v-.79C4 17.91 8.66 13.15 14.46 13h4.79M14 22.25h20a1.75 1.75 0 0 1 .14 3.5H14a1.75 1.75 0 0 1-.14-3.5zh20z"/></g>
+<text x="1158" y="358" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">PM-30</text>
+<text x="1158" y="388" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#5a1fcf">Suppliers strategy</text>
+<text x="1158" y="424" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Who do we trust, and why?</text>
+</g>
+<g id="f2" data-name="f2">
+<path d="M268 478V502M768 478V502M1268 478V502M268 502H1268M768 502V520" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M757 517.5L768 534L779 517.5Z" fill="#1158dc"/>
+</g>
+<g id="leader-list-of-systems-fix-it-process-measures-training-36-538" data-name="leader-list-of-systems-fix-it-process-measures-training-36-538">
+<rect x="35" y="540" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="539.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="538" width="1464" height="126" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(56 560) scale(1.75)"><circle cx="10.5" cy="16" r="5.6" fill="#2c86f5"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#2c86f5"/><circle cx="37.5" cy="16" r="5.6" fill="#4a14c6"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4a14c6"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="158" y="572" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Then the daily parts</text>
+<text x="158" y="602" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8">Leader, list of systems, fix-it process, measures, training</text>
+</g>
+<g id="f3" data-name="f3">
+<path d="M768 668L768 681.1" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M755 678.5L768 698L781 678.5Z" fill="#0a7a4b"/>
+</g>
+<g id="uses-these-and-reports-back-36-702" data-name="uses-these-and-reports-back-36-702">
+<rect x="35" y="704" width="1466" height="123" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="703.5" width="1464" height="121.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="702" width="1464" height="120" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(48.49 716.49) scale(4.04260)" fill="url(#ci-green)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="156" y="736" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Every system</text>
+<text x="156" y="766" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#076540">Uses these, and reports back</text>
+</g>
+</svg>

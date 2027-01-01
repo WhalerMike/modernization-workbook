@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="782" viewBox="0 0 1536 782" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">A plan is not a runbook</title>
+<desc id="figure-desc">A plan is not a runbook: the plan runs the event and the runbooks fix the machines. Start: who declares it, and who gets told? That is found in the plan. Recover, most important first: that is found in the runbooks for network, sign-in, database, applications and logs. Go back to normal: check, move back and learn. That is found in the plan. A great failover script still leaves questions: who decides, who calls the public, and when is it over?</desc>
+<metadata id="figure-record">
+  <fmw:id>b14-compliance/ch06-plan-and-runbooks</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b14-compliance/06-contingency-and-continuity.md</fmw:used-in>
+  <fmw:source>docs/books/b14-compliance/06-contingency-and-continuity.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b14-compliance/svg/ch06-plan-and-runbooks.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="782" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">A Plan Is Not a Runbook</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The plan runs the event. The runbooks fix the machines.</text>
+</g>
+<g id="start-134" data-name="start-134">
+<rect x="35" y="136" width="466" height="293" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="464" height="291.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="464" height="290" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<circle cx="74" cy="174" r="25" fill="#6a35e0"/>
+<text x="74" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<g id="icon-fluent-megaphone-loud-48-filled-1" data-fmw-icon="fluent/megaphone_loud_48_filled.svg" data-fmw-icon-sha256="51fbf9f1552a1adcc77253b6a42be1792dab3b75e330bbee1195061b61476c94" transform="translate(213.57 177.57) scale(2.26780)" fill="url(#ci-purple)"><path d="M18.62 8.44a4.25 4.25 0 0 1 6.7-.81l14.6 14.96.19.2a4.25 4.25 0 0 1-1.2 6.5l-.24.13-7.2 3.31q.52 1.3.53 2.77a7.5 7.5 0 0 1-14.13 3.51l-3.46 1.6c-1.5.7-3.27.44-4.52-.62l-.25-.22-2.37-2.35a4.25 4.25 0 0 1-.8-4.93l12.02-23.8zm1.53 29.52a5 5 0 0 0 9.05-4.18zM45.25 15a1.25 1.25 0 0 1 0 2.5h-5a1.25 1.25 0 0 1 0-2.5zm-4.38-9.63a1.25 1.25 0 0 1 1.76 1.76l-4.5 4.5a1.25 1.25 0 1 1-1.76-1.76zM31.6 2.74a1.25 1.25 0 0 1 2.36.78l-.03.13-1.5 4.5a1.25 1.25 0 0 1-2.38-.8l1.5-4.5z"/></g>
+<text x="268" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#5a1fcf" text-anchor="middle">Start</text>
+<text x="268" y="373.65" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44" text-anchor="middle">Who declares it? Who gets told?</text>
+</g>
+<g id="recover-134" data-name="recover-134">
+<rect x="535" y="136" width="466" height="293" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="536" y="135.5" width="464" height="291.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="536" y="134" width="464" height="290" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="574" cy="174" r="25" fill="#1158dc"/>
+<text x="574" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(722 186) scale(1.92)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-blue)" fill-rule="evenodd"/></g>
+<text x="768" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#0b3fb8" text-anchor="middle">Recover</text>
+<text x="768" y="373.65" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44" text-anchor="middle">Most important first</text>
+</g>
+<g id="go-back-to-normal-134" data-name="go-back-to-normal-134">
+<rect x="1035" y="136" width="466" height="293" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036" y="135.5" width="464" height="291.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036" y="134" width="464" height="290" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<circle cx="1074" cy="174" r="25" fill="#0a7a4b"/>
+<text x="1074" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(1213.57 177.57) scale(2.26780)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="1268" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="32.55" font-weight="700" fill="#076540" text-anchor="middle">Go back to normal</text>
+<text x="1268" y="373.65" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="400" fill="#1f2a44" text-anchor="middle">Check, move back, and learn</text>
+</g>
+<g id="the-plan-36-460" data-name="the-plan-36-460">
+<rect x="35" y="462" width="466" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="461.5" width="464" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="460" width="464" height="130" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-book-open-48-filled-1" data-fmw-icon="fluent/book_open_48_filled.svg" data-fmw-icon-sha256="c980c776efbfdfc32b61c3a5cb656990d9aa1710aad0af5dc0295a0fc357d3cf" transform="translate(48.67 474.67) scale(1.97200)" fill="url(#ci-purple)"><path d="M20 8c1.58 0 3 .66 4 1.73A5.5 5.5 0 0 1 28 8h13a3 3 0 0 1 3 3v26a3 3 0 0 1-3 3H28c-1.58 0-3-.66-4-1.73A5.5 5.5 0 0 1 20 40H7a3 3 0 0 1-3-3V11a3 3 0 0 1 3-3zm2.5 26.5v-21A2.5 2.5 0 0 0 20 11H7v26h13a2.5 2.5 0 0 0 2.5-2.5m3-21v21A2.5 2.5 0 0 0 28 37h13V11H28a2.5 2.5 0 0 0-2.5 2.5"/></g>
+<text x="154" y="494" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Found in</text>
+<text x="154" y="524" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#5a1fcf">The plan</text>
+</g>
+<g id="the-runbooks-536-460" data-name="the-runbooks-536-460">
+<rect x="535" y="462" width="466" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="536" y="461.5" width="464" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="536" y="460" width="464" height="130" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(556 482) scale(1.67)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-blue)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="654" y="494" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Found in</text>
+<text x="654" y="524" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8">The runbooks</text>
+<text x="654" y="559" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">One for each system</text>
+</g>
+<g id="the-plan-1036-460" data-name="the-plan-1036-460">
+<rect x="1035" y="462" width="466" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036" y="461.5" width="464" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036" y="460" width="464" height="130" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-book-open-48-filled-2" data-fmw-icon="fluent/book_open_48_filled.svg" data-fmw-icon-sha256="c980c776efbfdfc32b61c3a5cb656990d9aa1710aad0af5dc0295a0fc357d3cf" transform="translate(1048.67 474.67) scale(1.97200)" fill="url(#ci-purple)"><path d="M20 8c1.58 0 3 .66 4 1.73A5.5 5.5 0 0 1 28 8h13a3 3 0 0 1 3 3v26a3 3 0 0 1-3 3H28c-1.58 0-3-.66-4-1.73A5.5 5.5 0 0 1 20 40H7a3 3 0 0 1-3-3V11a3 3 0 0 1 3-3zm2.5 26.5v-21A2.5 2.5 0 0 0 20 11H7v26h13a2.5 2.5 0 0 0 2.5-2.5m3-21v21A2.5 2.5 0 0 0 28 37h13V11H28a2.5 2.5 0 0 0-2.5 2.5"/></g>
+<text x="1154" y="494" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Found in</text>
+<text x="1154" y="524" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#5a1fcf">The plan</text>
+</g>
+<g id="a-great-failover-script-still-leaves-questions-36-626" data-name="a-great-failover-script-still-leaves-questions-36-626">
+<rect x="35" y="628" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="627.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="626" width="1464" height="126" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-question-circle-48-filled-1" data-fmw-icon="fluent/question_circle_48_filled.svg" data-fmw-icon-sha256="9c618d0b6fa59c45781639146d1cb1ac03cc94fe1765c6768c63b7ffd3d646ca" transform="translate(48.86 640.86) scale(1.92270)" fill="url(#ci-red)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m.25 28a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3m0-19A6.37 6.37 0 0 0 18 19.25a1.25 1.25 0 0 0 2.47.25l.02-.12.02-.32a3.9 3.9 0 0 1 3.74-3.56A3.87 3.87 0 0 1 28 19.25c0 1.19-.42 2.04-1.62 3.4l-.2.23-1.03 1.1c-1.64 1.77-2.32 2.99-2.31 4.78a1.25 1.25 0 0 0 2.44.35l.03-.12.02-.12v-.13l.01-.16c.04-.8.4-1.49 1.28-2.5l.19-.22 1.01-1.08c1.91-2.06 2.68-3.41 2.68-5.53A6.36 6.36 0 0 0 24.25 13"/></g>
+<text x="152" y="696.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">A great failover script still leaves questions</text>
+<text x="152" y="733.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Who decides? Who calls the public? When is it over?</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M503 279L518.7 279" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M516.5 268.0L533.0 279.0L516.5 290.0Z" fill="#5b6f8c"/>
+<path d="M1003 279L1018.7 279" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1016.5 268.0L1033.0 279.0L1016.5 290.0Z" fill="#5b6f8c"/>
+</g>
+</svg>
