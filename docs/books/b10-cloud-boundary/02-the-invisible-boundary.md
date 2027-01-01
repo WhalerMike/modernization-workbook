@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 Why the features a boundary removes stay out of sight until a design depends on one. The most-cited GCC example, checked against Microsoft's documentation and corrected: one of its five features is documented as unavailable in GCC, and the other four aren't GCC gaps at all. The program's model of the four things that change across a boundary and the drift class each raises. How the program makes the boundary visible, the rules for evidence about it, and why it is treated as architecture rather than as a compliance footnote.
 :::
 
+![The chapter on one page.](../../images/diagrams/b10-cloud-boundary/art/ch02-opening.png){#fig-ch02-opening fig-alt="Chapter overview. The Invisible Boundary: You cannot see what is missing. The screen looks the same. Part 1, Why it hides: Four reasons. The same screens; Notes on many pages; It keeps changing; No error message. Part 2, What can change: Four things. What you can see; Who vouches for people; Who enforces the rule; What proof you get. Part 3, Make it visible: Test it. Did the data arrive?; Write it down, with a date; Test it again later. Check what people say: A well-known list had five gaps; Microsoft's pages confirm one (Network connectivity in the admin center). No alerts can mean a quiet day. Or that no one is listening."}
+
 ## Why the boundary is invisible
 
 [Chapter 01](01-why-the-boundary-decides.md) established that three checks decide whether an agency can use a cloud feature: FedRAMP's certification of the offering, the provider's exclusions for the agency's environment, and the agency's own authorization. The difficulty is that none of the three is visible where designs are made.

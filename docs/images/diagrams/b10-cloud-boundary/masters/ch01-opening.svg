@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Why the Boundary Decides What You Can Use: You bought it. That does not mean you may use it. Part 1, Start here: The catalog. All that Microsoft sells. Part 2, FedRAMP: Is it certified?. Look it up on the Marketplace. Part 3, The provider: Is it in our cloud?. Look for &quot;not in GCC&quot; Part 4, Your agency: Did we say yes?. Is it in our package? Two different questions: What data may go in? (The certification level); What does it do here? (The feature list). If one says no: Build your own; Get an exception; Argue the scope. All three must say yes. Check before you design.</desc>
 <metadata id="figure-record">
   <fmw:id>b10-cloud-boundary/ch01-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b10-cloud-boundary/01-why-the-boundary-decides.md</fmw:used-in>

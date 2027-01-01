@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. What Changed at FedRAMP: It was a line around a service. Now it is a list of promises. Part 1, Before: Rev5. One line around it all; One level for everything. Part 2, Now: The 2026 rules. Four sets of duties; A level for each part; They tell you about changes. Part 3, Still yours: No one else covers it. Agents on your servers; Your settings; Your own approval. When they change something: Everyday (No notice); Most changes (Within 10 business days after); Big changes (Ahead of time). &quot;Boundary&quot; has two meanings. Ask which one they mean. Theirs, or yours.</desc>
 <metadata id="figure-record">
   <fmw:id>b10-cloud-boundary/ch03-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b10-cloud-boundary/03-what-changed-at-fedramp.md</fmw:used-in>

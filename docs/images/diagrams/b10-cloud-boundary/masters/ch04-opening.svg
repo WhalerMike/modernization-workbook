@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. GCC and the Commercial Feature Gap: GCC is the same cloud, with a list of things left out. Part 1, What GCC is: Mostly the same. The same network addresses; FedRAMP High since October 2026 (It was Moderate). Part 2, What is left out: Four that matter here. Network connectivity view; Informed network routing; Adoption Score; Office 365 CDN. Part 3, What to do: Say it with care. Name one feature; Link to Microsoft&#x27;s page; Write the date you read it. Do not mix these up: A higher level does not add features; The package has a new ID (Find the old one in your files). It is a list, not a wall. You can read a list.</desc>
 <metadata id="figure-record">
   <fmw:id>b10-cloud-boundary/ch04-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b10-cloud-boundary/04-gcc-and-the-feature-gap.md</fmw:used-in>
