@@ -216,8 +216,8 @@
       "confidence": "low",
       "evidence": [
         "docs/books/guides/intune-track-implementation.md:464 — **Clean hybrid-joined devices in Active Directory** and let sync carry it",
-        "docs/books/b05-devices/10-operating-and-evidencing-the-fleet.md:498 — the first cleanup run disables, and doesn't delete, a small batch of the oldest stale objects",
-        "docs/books/b05-devices/10-operating-and-evidencing-the-fleet.md:513 — the next reconciliation run shows the batch's findings closed"
+        "docs/books/b05-devices/10-operating-and-evidencing-the-fleet.md:500 — the first cleanup run disables, and doesn't delete, a small batch of the oldest stale objects",
+        "docs/books/b05-devices/10-operating-and-evidencing-the-fleet.md:515 — the next reconciliation run shows the batch's findings closed"
       ],
       "note": "The procedure is written for Entra and Intune device objects and reaches AD only for hybrid-joined devices. No page covers stale server or non-synced computer objects in AD."
     },

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Intune-First Onboarding: A new laptop is yours before it arrives. Part 1, Buy it: Say who it is for. On the order; Before it ships. Part 2, Register it: The seller does it. Windows Autopilot; With your tag on it. Part 3, Turn it on: The person signs in. It sets itself up; Settings and guards go on. Part 4, Check it: Then let it in. Healthy? Go to work; Not healthy? Wait here. Four exceptions, each with a reason: Personal devices; Some Linux PCs; Older servers; Lab machines. No stranger devices. Ever. This is for new devices only.</desc>
 <metadata id="figure-record">
   <fmw:id>b05-devices/ch04-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b05-devices/04-intune-first-onboarding.md</fmw:used-in>

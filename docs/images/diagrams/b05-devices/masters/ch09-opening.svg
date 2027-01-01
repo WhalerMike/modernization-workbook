@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Servers Under Azure Arc: Your server stays put. Azure can see it and check it. Part 1, Get ready: Before you connect. Open the way out (It only calls out); Say who owns it; Use a certificate, not a password. Part 2, Connect: Install one agent. Here, or in another cloud; Now Azure knows it. Part 3, Turn on three things: On day one. Check its settings; Patch it; Guard it. What Arc does not do: It does not change how people sign in; It does not take it out of the domain (That is a later step); It does not move it. Connect it first. Leave the domain later.</desc>
 <metadata id="figure-record">
   <fmw:id>b05-devices/ch09-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b05-devices/09-servers-under-azure-arc.md</fmw:used-in>

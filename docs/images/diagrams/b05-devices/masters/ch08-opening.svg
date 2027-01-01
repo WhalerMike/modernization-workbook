@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. GPO to Intune Policy Migration: The working plan: what to build, and how to turn it on. Part 1, What you build: A library of policies. Is it healthy? (Compliance); How is it set? (Configuration); How is it guarded? (Endpoint security); Is the app safe? (App protection). Part 2, Who gets it: By facts. Facts on the device; Groups made from them; Filters to narrow it. Part 3, Turn it on: Ring by ring. A small ring first; Then more; Then all. Watch out: Files on a share do not move by themselves; Keep the exceptions list short; Know the way back for each ring. Each policy has a name, an owner, and a test.</desc>
 <metadata id="figure-record">
   <fmw:id>b05-devices/ch08-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b05-devices/08-gpo-to-intune-policy-migration.md</fmw:used-in>
