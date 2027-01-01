@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Microsoft 365 Traffic and the Inspection Exemption: Let calls, mail and files go straight. Write down why. Part 1, Why? Checking slows it. Calls break up; It is encrypted already. Part 2, Goes straight: Only these three. Mail; Files; Teams calls. Part 3, Still gets checked: All the rest. Sign-in; The web. Part 4, Three signatures: One for each question. Which offices?; Is the design right?; Is the risk OK? Say what you give up: No virus scan on the way; Fewer details in the logs; A way to another tenant (Close it another way). And check DNS: Ask for the address near the office, or you get a door far away. In GCC Moderate, Microsoft does not tell your network which path is best. Your own tests must.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch12-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/12-microsoft-365-traffic.md</fmw:used-in>

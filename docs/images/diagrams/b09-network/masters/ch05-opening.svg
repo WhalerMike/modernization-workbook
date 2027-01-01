@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. SD-WAN, SASE and Governed-Path Transport: One picks the road. One checks the cargo. Part 1, SD-WAN: Picks the road. Calls take the quick one; Backups take the wide one; A spare packet fixes a lost one. Part 2, SASE: Checks the cargo. Looks at web traffic; Stops bad files; Opens one app, not the network. Part 3, Your VPN goes away: In steps. Start broad (Quick Access); Then app by app; Then turn the VPN off. Guard the box that steers: Strong sign-in; Keep it patched; No admin page on the internet; Do not break 911 calls. Neither one does the other&#x27;s job.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch05-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/05-sd-wan-sase-and-governed-transport.md</fmw:used-in>

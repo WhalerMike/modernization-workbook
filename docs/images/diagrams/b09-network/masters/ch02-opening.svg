@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Transport Is Physics, Control Is Compliance: The pipe decides how fast. The control decides if it is safe. Part 1, The pipe: It carries. Internet, fiber, 5G, MPLS; It gives you speed; It gives you no safety. Part 2, The governor: It steers. Picks the path for each app; Encrypts every pipe; Measures it. Part 3, The security edge: It checks. Looks inside web traffic; Stops bad files; Sends logs to CISA. Common mistakes: A local exit with no guard (Faster, and less safe); &quot;Private&quot; means secret (It does not. Encrypt it.); Nobody guards the governor (It can steer every office). &quot;SD-WAN or internet?&quot; is two questions. Answer them one at a time.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch02-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/02-transport-is-physics-control-is-compliance.md</fmw:used-in>

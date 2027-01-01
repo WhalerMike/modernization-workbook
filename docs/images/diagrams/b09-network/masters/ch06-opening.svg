@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Legacy Protocols on Re-Routed Paths: You change the road. Some old things stop working. Part 1, Still works: With no domain controller. Microsoft 365; Entra sign-in; Cloud apps. Part 2, Stops: It needs a domain controller. Domain sign-in; Kerberos tickets; Group Policy. Part 3, So plan for it: Before you switch. Keep one private path; Give each office a steady address; Ask the database fewer questions. It can fail quietly: Windows tries an older way (NTLM, and no one is told); Quiet connections get closed; A new address means sign in again. There is a short list of things that break. Use the list.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch06-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/06-legacy-protocols-on-re-routed-paths.md</fmw:used-in>

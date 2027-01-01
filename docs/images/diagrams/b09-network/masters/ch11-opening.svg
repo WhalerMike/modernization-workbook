@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Field Office WAN Transformation: An example. They asked for 1,500 servers. They need about 24. Part 1, The question: A server in each office?. 1,500 offices (So 1,500 servers); 70,000 devices (So about 24). Part 2, The new plan: 12 hubs. Two servers in each hub; PCs share with each other; Updates come from the cloud. Part 3, The new road: Two paths. Internet and 5G; With a guard on each. Part 4, The end: Five gates. Apps from Intune; Updates from Intune; Then no servers at all. Check this first: Every number here is an assumption (Use your own); Approval takes longer than the circuits (Start there). Count the devices, not the offices.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch11-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/11-field-office-wan-transformation.md</fmw:used-in>

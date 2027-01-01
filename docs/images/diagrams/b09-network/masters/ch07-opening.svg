@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Network Access Control: 802.1X and RADIUS: Before a device gets on, it has to show ID. Part 1, The device: Shows its certificate. The key cannot be copied (If it is in the TPM). Part 2, The switch: Passes it on. It opens or closes the port. Part 3, The RADIUS server: Decides. Is the certificate good?; Is the device healthy? (Intune says). Part 4, Where it lands: Five places. Work; Repair; Quarantine; Guest; Printers and phones. How to turn it on: Watch for a month (Block nothing); Then wired ports; Then Wi-Fi; Then the odd devices. Windows RADIUS (NPS) leans on AD. Plan to replace it.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch07-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/07-network-access-control.md</fmw:used-in>

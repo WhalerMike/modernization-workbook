@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Reference Architecture: Match each kind of data to the right road. Part 1, Ask about the data: How soon?. Everyone must agree now; It can wait a bit. Part 2, Pick the road: Quick or wide. Quick road (Stay in one region); Wide road (Go between regions). Part 3, Pick the way out: For each office. Local, with a guard (SD-WAN and SASE); Or a guard on each laptop; Not a bare exit. Five things to check: One writer, one region; Each app has a path; Boundary changed first; The controller is guarded; You measured it. The wrong road costs you, either way.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch08-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/08-reference-architecture.md</fmw:used-in>

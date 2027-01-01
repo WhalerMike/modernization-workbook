@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 The question this book answers and the case in one paragraph. Why the pendulum is swinging back from fragmented data toward logical centralization, and the three forces pushing it. The speed-of-light floor stated precisely, with measured, estimated and assumed figures kept apart. What ITU-T G.114's 150 ms figure actually allows a network, what a hairpin spends of it, why no product shortens a fiber path, and why the correct response is to need less global synchronization rather than faster synchronization.
 :::
 
+![The chapter on one page.](../../images/diagrams/b09-network/art/ch01-opening.png){#fig-ch01-opening fig-alt="Chapter overview. Why Physics Decides the Architecture: You can buy a bigger pipe. You cannot buy a shorter trip. Part 1, Distance costs time: Always. Light in fiber has a speed; About 5 microseconds a kilometer. Part 2, The long way around: A hairpin. Seattle to Virginia and back (7,390 km, 37 ms or more); A call has only so much time (About 150 ms). Part 3, So do two things: To save time. Go out near the office; Ask far away less often. Why one central truth works now: Better networks; Security that travels (A token); One true copy (Others follow it). Do not try to go faster. Try to need it less."}
+
 ## Why physics decides
 
 Every network modernization argument eventually reaches a number measured in milliseconds. A voice call sounds wrong, a thick client takes four seconds to open a record, a database replica falls behind, and someone proposes a product to fix it. Some of those problems are product problems. Many are not. Part of every delay on a wide-area path is the time light takes to travel through glass, and that part is set by geography. Nothing sold to an agency changes it.

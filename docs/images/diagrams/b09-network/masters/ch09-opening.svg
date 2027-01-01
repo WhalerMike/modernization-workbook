@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Who Owns the Network and Its Transport: The costly mistakes are not about wires. They are about who decides. Part 1, They decide: And answer for it. CIO (Money and order); Authorizing official (The boundary); CISO and ISSO (Logs and controls). Part 2, They build and buy: Every day. Network engineering; Security architecture; Contracting officer. Part 3, They watch and use: Every day. Security operations; Endpoint and identity teams; Field offices. These look small. They are risk decisions. Turn on a local exit early; Cancel the TIC circuit; Stop checking some traffic. If someone says no, ask which control it breaks.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch09-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/09-who-owns-the-network.md</fmw:used-in>

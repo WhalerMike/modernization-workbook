@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Logical Centralization and Token Security: Keep one true copy. Put other copies near people. Part 1, Many true copies: The old way. Each app keeps its own; Which one is right? Part 2, One true copy: The new way. One place to change it; Other copies follow. Part 3, A token guards it: Not a wall. Each request says who it is; And is checked. Before you make a copy, ask: Who holds the truth?; How old may the copy be?; Which road does it need? One truth does not mean one server.</desc>
 <metadata id="figure-record">
   <fmw:id>b09-network/ch04-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b09-network/04-logical-centralization-and-token-security.md</fmw:used-in>
