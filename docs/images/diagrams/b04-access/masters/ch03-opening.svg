@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1038" viewBox="0 0 1536 1038" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">The Conditional Access Model</title>
+<desc id="figure-desc">Chapter overview. The Conditional Access Model: A policy is one sentence: if this, then that. Part 1, If: Who and what. Who; Which app; Which device; What risk. Part 2, Then: What it asks for. Strong sign-in; A healthy device; Or no. Part 3, Try it first: Report-only. See what would happen; Then a small group; Then everyone. Keep it in order: Write rules for kinds of people (Personas); Give each rule a number and a clear name. Leave out only: Emergency accounts (Always); Others, with an end date. If you cannot say it in one sentence, split it.</desc>
+<metadata id="figure-record">
+  <fmw:id>b04-access/ch03-opening</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b04-access/03-the-conditional-access-model.md</fmw:used-in>
+  <fmw:source>docs/books/b04-access/03-the-conditional-access-model.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="cl-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#647ba2"/><stop offset="1" stop-color="#4c648c"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="1038" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">The Conditional Access Model</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">A policy is one sentence: if this, then that.</text>
+</g>
+<g id="if" data-name="if">
+<rect x="29" y="130" width="462" height="457" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="30" y="129.5" width="460" height="455.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="30" y="128" width="460" height="454" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M30 220V138a10 10 0 0 1 10-10H480a10 10 0 0 1 10 10V220Z" fill="url(#hSl)"/>
+<text x="50" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="72" cy="174" r="24" fill="#fff"/>
+<text x="72" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#5b6f8c" text-anchor="middle">1</text>
+<text x="110" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">If</text>
+<text x="110" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">Who and what</text>
+</g>
+<g id="who-0-238" data-name="who-0-238">
+<rect x="50" y="238" width="420" height="74" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.7"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(64 251) scale(1)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-slate)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-slate)"/></g>
+<text x="124" y="282.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#33475f">Who</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="which-app-0-322" data-name="which-app-0-322">
+<rect x="50" y="322" width="420" height="74" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.7"/>
+<g id="icon-apps-1" data-fmw-original="fmw:color:apps" transform="translate(64 335) scale(1)"><rect x="4" y="4" width="18.5" height="18.5" rx="3" fill="url(#ci-slate)"/><rect x="25.5" y="4" width="18.5" height="18.5" rx="3" fill="url(#cl-slate)"/><rect x="4" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#cl-slate)"/><rect x="25.5" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#ci-slate)"/></g>
+<text x="124" y="366.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#33475f">Which app</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="which-device-0-406" data-name="which-device-0-406">
+<rect x="50" y="406" width="420" height="74" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.7"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(64 419) scale(1)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-slate)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#33486e"/></g>
+<text x="124" y="450.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#33475f">Which device</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="what-risk-0-490" data-name="what-risk-0-490">
+<rect x="50" y="490" width="420" height="74" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.7"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(59.60 498.60) scale(1.18320)" fill="url(#ci-slate)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="124" y="534.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#33475f">What risk</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="flow-0" data-name="flow-0">
+<path d="M492 355L508 355" stroke="#5b6f8c" stroke-width="13" fill="none" stroke-linejoin="round"/>
+<path d="M504.0 335.0L534.0 355.0L504.0 375.0Z" fill="#5b6f8c"/>
+</g>
+<g id="then" data-name="then">
+<rect x="537" y="130" width="462" height="457" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="538" y="129.5" width="460" height="455.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="538" y="128" width="460" height="454" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M538 220V138a10 10 0 0 1 10-10H988a10 10 0 0 1 10 10V220Z" fill="url(#hB)"/>
+<text x="558" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="580" cy="174" r="24" fill="#fff"/>
+<text x="580" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#1158dc" text-anchor="middle">2</text>
+<text x="618" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">Then</text>
+<text x="618" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">What it asks for</text>
+</g>
+<g id="strong-sign-in-1-238" data-name="strong-sign-in-1-238">
+<rect x="558" y="238" width="420" height="102" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="1.7"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(567.60 260.60) scale(1.77480)" fill="url(#ci-blue)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="632" y="296.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#0b3fb8">Strong sign-in</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="a-healthy-device-1-350" data-name="a-healthy-device-1-350">
+<rect x="558" y="350" width="420" height="102" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="1.7"/>
+<g id="icon-laptop-2" data-fmw-original="fmw:color:laptop" transform="translate(572 377) scale(1)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-blue)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#0d55d8"/></g>
+<text x="632" y="408.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#0b3fb8">A healthy device</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="or-no-1-462" data-name="or-no-1-462">
+<rect x="558" y="462" width="420" height="102" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="1.7"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(567.60 484.60) scale(1.18320)" fill="url(#ci-blue)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="632" y="520.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#0b3fb8">Or no</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="flow-1" data-name="flow-1">
+<path d="M1000 355L1016 355" stroke="#1158dc" stroke-width="13" fill="none" stroke-linejoin="round"/>
+<path d="M1012.0 335.0L1042.0 355.0L1012.0 375.0Z" fill="#1158dc"/>
+</g>
+<g id="try-it-first" data-name="try-it-first">
+<rect x="1045" y="130" width="462" height="457" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1046" y="129.5" width="460" height="455.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1046" y="128" width="460" height="454" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1046 220V138a10 10 0 0 1 10-10H1496a10 10 0 0 1 10 10V220Z" fill="url(#hG)"/>
+<text x="1066" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="1088" cy="174" r="24" fill="#fff"/>
+<text x="1088" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#0a7a4b" text-anchor="middle">3</text>
+<text x="1126" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">Try it first</text>
+<text x="1126" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">Report-only</text>
+</g>
+<g id="see-what-would-happen-2-238" data-name="see-what-would-happen-2-238">
+<rect x="1066" y="238" width="420" height="102" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.7"/>
+<g id="icon-fluent-eye-48-filled-1" data-fmw-icon="fluent/eye_48_filled.svg" data-fmw-icon-sha256="d619fac91ab219c880d649d5ee251267cceb6662c4bf1f01f6b40814be35e174" transform="translate(1075.60 260.60) scale(1.18320)" fill="url(#ci-green)"><path d="M41.56 26.13a1.25 1.25 0 0 0 2.38-.76C43.85 25.1 38.84 10 24 10S4.15 25.1 4.06 25.37c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></g>
+<text x="1140" y="296.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#076540">See what would happen</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="then-a-small-group-2-350" data-name="then-a-small-group-2-350">
+<rect x="1066" y="350" width="420" height="102" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.7"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(1080 377) scale(1)"><circle cx="10.5" cy="16" r="5.6" fill="#15945c"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#15945c"/><circle cx="37.5" cy="16" r="5.6" fill="#15945c"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#15945c"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-green)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-green)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="1140" y="408.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#076540">Then a small group</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="then-everyone-2-462" data-name="then-everyone-2-462">
+<rect x="1066" y="462" width="420" height="102" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.7"/>
+<g id="icon-fluent-rocket-48-filled-1" data-fmw-icon="fluent/rocket_48_filled.svg" data-fmw-icon-sha256="0d2b53b75c16ca861dcbeedb3bacd8d2deb1846f1a8216d7abc76b5b14a13d31" transform="translate(1075.60 484.60) scale(1.18320)" fill="url(#ci-green)"><path d="M14.37 38.87a1.25 1.25 0 0 1 1.76 1.76l-2.5 2.5a1.25 1.25 0 1 1-1.76-1.76zm-3.5-3.5a1.25 1.25 0 0 1 1.76 1.76l-4.5 4.5a1.25 1.25 0 1 1-1.76-1.76zM36.75 5C40.2 5 43 7.8 43 11.25v1.54c0 4.3-1.71 8.44-4.76 11.49l-1.35 1.34a7.25 7.25 0 0 1-1 9l-3 3.01c-.5.5-1.29.5-1.77 0l-3.14-3.13c-1.27.98-3.11.89-4.28-.28l-.42-.43-2.21 3.61a1.25 1.25 0 0 1-1.95.23l-8.75-8.75a1.25 1.25 0 0 1 .23-1.95l3.6-2.2-.42-.43a3.25 3.25 0 0 1-.28-4.28l-3.13-3.14a1.25 1.25 0 0 1 0-1.76l3-3.01a7.25 7.25 0 0 1 9-1l1.35-1.35A16.3 16.3 0 0 1 35.22 5zM7.37 31.87a1.25 1.25 0 1 1 1.76 1.76l-2.5 2.5a1.25 1.25 0 1 1-1.76-1.76zM35.2 7.5c-3.64 0-7.14 1.45-9.72 4.03l-9.94 9.94c-.3.3-.3.77 0 1.06l9.92 9.92c.3.3.77.3 1.06 0l9.94-9.94a13.8 13.8 0 0 0 4.03-9.72v-1.54a3.75 3.75 0 0 0-3.75-3.75zm-5.71 6a5 5 0 1 1 0 10 5 5 0 0 1 0-10m0 2.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
+<text x="1140" y="520.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#076540">Then everyone</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="keep-it-in-order-602" data-name="keep-it-in-order-602">
+<rect x="30" y="602" width="1476" height="146" rx="13" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<text x="54" y="640" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#5a1fcf">Keep it in order</text>
+</g>
+<g id="write-rules-for-kinds-of-people-b0-602" data-name="write-rules-for-kinds-of-people-b0-602">
+<rect x="54" y="656" width="707" height="72" rx="9" fill="#fff" stroke="#8250f0" stroke-width="1.7"/>
+<g id="icon-people-2" data-fmw-original="fmw:color:people" transform="translate(68 670) scale(0.92)"><circle cx="10.5" cy="16" r="5.6" fill="#7436ee"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#7436ee"/><circle cx="37.5" cy="16" r="5.6" fill="#7436ee"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#7436ee"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-purple)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-purple)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="122" y="687" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#5a1fcf">Write rules for kinds of people</text>
+<text x="122" y="710" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="400" fill="#1f2a44">Personas</text>
+</g>
+<g id="give-each-rule-a-number-and-a-clear-name-b1-602" data-name="give-each-rule-a-number-and-a-clear-name-b1-602">
+<rect x="775" y="656" width="707" height="72" rx="9" fill="#fff" stroke="#8250f0" stroke-width="1.7"/>
+<g id="icon-fluent-tag-48-filled-1" data-fmw-icon="fluent/tag_48_filled.svg" data-fmw-icon-sha256="43fbfd7a3cca70318fb56c875cd62edc6012914d68bf9216661f27b8d12473f5" transform="translate(784.97 665.97) scale(1.08460)" fill="url(#ci-purple)"><path d="M23.49 7.24c.8-.8 1.88-1.24 3-1.24h11.26C40.1 6 42 7.9 42 10.25v11.26c0 1.12-.45 2.2-1.24 3L24.52 40.75a4.25 4.25 0 0 1-6.01 0L7.25 29.5a4.25 4.25 0 0 1 0-6.02zM33.5 17a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"/></g>
+<text x="843" y="699" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#5a1fcf">Give each rule a number and a clear name</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48"></text>
+</g>
+<g id="leave-out-only-768" data-name="leave-out-only-768">
+<rect x="30" y="768" width="1476" height="146" rx="13" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<text x="54" y="806" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#b01616">Leave out only</text>
+</g>
+<g id="emergency-accounts-b0-768" data-name="emergency-accounts-b0-768">
+<rect x="54" y="822" width="707" height="72" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.7"/>
+<g id="icon-fluent-key-32-filled-2" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(63.97 831.97) scale(1.62690)" fill="url(#ci-red)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="122" y="853" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#b01616">Emergency accounts</text>
+<text x="122" y="876" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="400" fill="#1f2a44">Always</text>
+</g>
+<g id="others-with-an-end-date-b1-768" data-name="others-with-an-end-date-b1-768">
+<rect x="775" y="822" width="707" height="72" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.7"/>
+<g id="icon-fluent-calendar-ltr-48-filled-1" data-fmw-icon="fluent/calendar_ltr_48_filled.svg" data-fmw-icon-sha256="bd50b4aacec7025e03addee40cfbae64062cc109a9719b76b61f80c25eaf55e0" transform="translate(784.97 831.97) scale(1.08460)" fill="url(#ci-red)"><path d="M6 12.25C6 8.8 8.8 6 12.25 6h23.5C39.2 6 42 8.8 42 12.25V14H6zm0 4.25v19.25C6 39.2 8.8 42 12.25 42h23.5C39.2 42 42 39.2 42 35.75V16.5zm12 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m6 2.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M15.5 34a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0"/></g>
+<text x="843" y="865" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#b01616">Others, with an end date</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48"></text>
+</g>
+<g id="closing-line" data-name="closing-line">
+<rect x="30" y="934" width="1476" height="84" rx="12" fill="#0b2a5b"/>
+<text x="768" y="986" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff" text-anchor="middle">If you cannot say it in one sentence, split it.</text>
+</g>
+</svg>

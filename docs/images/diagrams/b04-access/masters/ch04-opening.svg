@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="784" viewBox="0 0 1536 784" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Privileged Roles and Tiers</title>
+<desc id="figure-desc">Chapter overview. Privileged Roles and Tiers: Some roles can change everything. Keep them apart. Part 1, Tier 0: Runs everything. Top admin roles; Domain controllers. Part 2, Lower tiers: Run one part. One service; Everyday help. Part 3, How you get a role: Not for keeps. Ask; Someone approves; It runs out (PIM). Part 4, Where you use it: A clean PC. Only for admin work (No mail, no web). Always have a way in: Two emergency accounts; Only in the cloud; Test them. Never use a Tier 0 account on an everyday PC.</desc>
+<metadata id="figure-record">
+  <fmw:id>b04-access/ch04-opening</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b04-access/04-privileged-roles-and-tiers.md</fmw:used-in>
+  <fmw:source>docs/books/b04-access/04-privileged-roles-and-tiers.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="cl-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f08a35"/><stop offset="1" stop-color="#ea6f0c"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient></defs>
+<rect id="background" width="1536" height="784" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Privileged Roles and Tiers</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Some roles can change everything. Keep them apart.</text>
+</g>
+<g id="tier-0" data-name="tier-0">
+<rect x="29" y="130" width="335" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="30" y="129.5" width="333" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="30" y="128" width="333" height="370" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M30 220V138a10 10 0 0 1 10-10H353a10 10 0 0 1 10 10V220Z" fill="url(#hR)"/>
+<text x="50" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="72" cy="174" r="24" fill="#fff"/>
+<text x="72" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#c81e1e" text-anchor="middle">1</text>
+<text x="110" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">Tier 0</text>
+<text x="110" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">Runs everything</text>
+</g>
+<g id="top-admin-roles-0-238" data-name="top-admin-roles-0-238">
+<rect x="50" y="238" width="293" height="116" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.7"/>
+<g id="icon-admin-1" data-fmw-original="fmw:color:admin" transform="translate(64 272) scale(1)"><circle cx="20" cy="13" r="8.8" fill="url(#ci-red)"/><path d="M5 40.8V37.44C5 28.11 12.2 25 20 25S35 28.11 35 37.44V40.8Q35 43 32.8 43H7.2Q5 43 5 40.8Z" fill="url(#ci-red)"/><path d="M34.07 27.24L34.28 24.14L37.72 24.14L37.93 27.24L40.13 28.15L42.47 26.1L44.9 28.53L42.85 30.87L43.76 33.07L46.86 33.28L46.86 36.72L43.76 36.93L42.85 39.13L44.9 41.47L42.47 43.9L40.13 41.85L37.93 42.76L37.72 45.86L34.28 45.86L34.07 42.76L31.87 41.85L29.53 43.9L27.1 41.47L29.15 39.13L28.24 36.93L25.14 36.72L25.14 33.28L28.24 33.07L29.15 30.87L27.1 28.53L29.53 26.1L31.87 28.15ZM39.4 35A3.4 3.4 0 1 0 32.6 35A3.4 3.4 0 1 0 39.4 35Z" fill="#b01616" stroke="#fff" stroke-width="2.6" paint-order="stroke" fill-rule="evenodd"/></g>
+<text x="124" y="303.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#b01616">Top admin roles</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="domain-controllers-0-364" data-name="domain-controllers-0-364">
+<rect x="50" y="364" width="293" height="116" rx="9" fill="#fff" stroke="#e46a6a" stroke-width="1.7"/>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="82.39" cy="443.35" rx="17.74" ry="1.37" fill="#0b1a33" opacity=".16"/>
+<path d="M65.92 400.02L80.49 396.83V444.08L65.92 440.41Z" fill="url(#tw-side)"/><path d="M65.92 400.02L79.86 395.12L97.6 396.83V397.69H80.49Z" fill="#5a667a"/>
+<path d="M80.49 396.83H97.6V442.61L80.49 444.08Z" fill="url(#tw-front)"/><path d="M80.49 396.83V444.08" stroke="#7b889d" stroke-width="0.38"/>
+<rect x="82.2" y="400.02" width="13.69" height="3.33" rx="0.25" fill="#0a0e15" stroke="#3d4859" stroke-width="0.16"/>
+<rect x="82.75" y="402.46" width="12.59" height="0.54" rx="0.2" fill="url(#tw-led)"/>
+<rect x="82.2" y="404.03" width="13.69" height="3.33" rx="0.25" fill="#0a0e15" stroke="#3d4859" stroke-width="0.16"/>
+<rect x="82.75" y="406.48" width="12.59" height="0.54" rx="0.2" fill="url(#tw-led)"/>
+<rect x="82.2" y="408.05" width="13.69" height="3.33" rx="0.25" fill="#0a0e15" stroke="#3d4859" stroke-width="0.16"/>
+<rect x="82.75" y="410.49" width="12.59" height="0.54" rx="0.2" fill="url(#tw-led)"/>
+<rect x="82.2" y="412.06" width="13.69" height="3.33" rx="0.25" fill="#0a0e15" stroke="#3d4859" stroke-width="0.16"/>
+<rect x="82.75" y="414.51" width="12.59" height="0.54" rx="0.2" fill="url(#tw-led)"/>
+<rect x="82.2" y="416.07" width="13.69" height="3.33" rx="0.25" fill="#0a0e15" stroke="#3d4859" stroke-width="0.16"/>
+<rect x="82.75" y="418.52" width="12.59" height="0.54" rx="0.2" fill="url(#tw-led)"/>
+<rect x="82.2" y="421.07" width="13.69" height="16.16" rx="0.25" fill="#0a0e15" stroke="#323c4b" stroke-width="0.16"/>
+<rect x="82.89" y="421.95" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="82.89" y="423.3" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="82.89" y="424.64" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="82.89" y="425.99" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="82.89" y="427.34" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="82.89" y="428.68" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="82.89" y="430.03" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="82.89" y="431.37" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="82.89" y="432.72" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="82.89" y="434.07" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<rect x="82.89" y="435.41" width="12.32" height="0.44" rx="0.1" fill="#2b3442"/>
+<circle cx="89.05" cy="440.16" r="0.82" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.35"/></g>
+<g id="icon-ad-1" data-fmw-original="fmw:color:ad" transform="translate(80.32 414.32) scale(0.72)"><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="9.5" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)" stroke="#0d55d8" stroke-width="4.6" stroke-linejoin="round"/><path d="M24 5.5L44 41.5H4Z" fill="url(#ci-blue)"/><path d="M24 21.5V28M24 28L15.5 35M24 28L32.5 35" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="20" r="4.3" fill="#fff"/><circle cx="15" cy="35.3" r="4.3" fill="#fff"/><circle cx="33" cy="35.3" r="4.3" fill="#fff"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="124" y="416" font-weight="700" fill="#b01616">Domain</tspan><tspan x="124" y="443" font-weight="700" fill="#b01616">controllers</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="lower-tiers" data-name="lower-tiers">
+<rect x="410" y="130" width="335" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="411" y="129.5" width="333" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="411" y="128" width="333" height="370" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M411 220V138a10 10 0 0 1 10-10H734a10 10 0 0 1 10 10V220Z" fill="url(#hO)"/>
+<text x="431" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="453" cy="174" r="24" fill="#fff"/>
+<text x="453" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#d96a10" text-anchor="middle">2</text>
+<text x="491" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">Lower tiers</text>
+<text x="491" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">Run one part</text>
+</g>
+<g id="one-service-1-238" data-name="one-service-1-238">
+<rect x="431" y="238" width="293" height="116" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.7"/>
+<g id="icon-apps-1" data-fmw-original="fmw:color:apps" transform="translate(445 272) scale(1)"><rect x="4" y="4" width="18.5" height="18.5" rx="3" fill="url(#ci-orange)"/><rect x="25.5" y="4" width="18.5" height="18.5" rx="3" fill="url(#cl-orange)"/><rect x="4" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#cl-orange)"/><rect x="25.5" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#ci-orange)"/></g>
+<text x="505" y="303.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#a04a00">One service</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="everyday-help-1-364" data-name="everyday-help-1-364">
+<rect x="431" y="364" width="293" height="116" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.7"/>
+<g id="icon-fluent-headset-48-filled-1" data-fmw-icon="fluent/headset_48_filled.svg" data-fmw-icon-sha256="5b9768263ed35b01eece8266e5e5d57bd9476d22f52932c2401018fb2ce1b8f3" transform="translate(440.60 393.60) scale(1.18320)" fill="url(#ci-orange)"><path d="M12.5 18a11.5 11.5 0 1 1 23 0v2h-5.25C29.01 20 28 21 28 22.25v7.5c0 1.24 1 2.25 2.25 2.25h3.5C36.1 32 38 30.1 38 27.75V18a14 14 0 1 0-28 0v14c0 4.56 3.7 8.25 8.25 8.25h.9a5 5 0 1 0 0-2.5h-.9A5.75 5.75 0 0 1 12.5 32v-.38q.8.38 1.75.38h3.5c1.24 0 2.25-1 2.25-2.25v-7.5c0-1.24-1-2.25-2.25-2.25H12.5z"/></g>
+<text x="505" y="429.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#a04a00">Everyday help</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="how-you-get-a-role" data-name="how-you-get-a-role">
+<rect x="791" y="130" width="335" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="792" y="129.5" width="333" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="792" y="128" width="333" height="370" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M792 220V138a10 10 0 0 1 10-10H1115a10 10 0 0 1 10 10V220Z" fill="url(#hB)"/>
+<text x="812" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="834" cy="174" r="24" fill="#fff"/>
+<text x="834" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#1158dc" text-anchor="middle">3</text>
+<text x="872" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#fff">How you get a role</text>
+<text x="872" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">Not for keeps</text>
+</g>
+<g id="ask-2-238" data-name="ask-2-238">
+<rect x="812" y="238" width="293" height="74" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="1.7"/>
+<g id="icon-fluent-mail-48-filled-1" data-fmw-icon="fluent/mail_48_filled.svg" data-fmw-icon-sha256="2f903b425345300e8b2a7f2b2aad8ab093e3f059699892e31e5498d2bece44b8" transform="translate(821.60 246.60) scale(1.18320)" fill="url(#ci-blue)"><path d="M4.02 13.75A6.25 6.25 0 0 1 10.25 8h27.5a6.25 6.25 0 0 1 6.24 5.83L24 24.35zM4 16.57v17.18C4 37.2 6.8 40 10.25 40h27.5C41.2 40 44 37.2 44 33.75v-17.1L24.58 26.87c-.36.2-.8.2-1.17 0z"/></g>
+<text x="886" y="282.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#0b3fb8">Ask</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="someone-approves-2-322" data-name="someone-approves-2-322">
+<rect x="812" y="322" width="293" height="74" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="1.7"/>
+<g id="icon-fluent-signature-32-filled-1" data-fmw-icon="fluent/signature_32_filled.svg" data-fmw-icon-sha256="90315fe1985179d59b299339e3adbf09ef143ba56dbe47f0598f5e70ea27602a" transform="translate(821.60 330.60) scale(1.77480)" fill="url(#ci-blue)"><path d="M24.54 3.46a5 5 0 0 0-7.07 0L4.39 16.54a3 3 0 0 0-.8 1.45l-1.56 6.79a1 1 0 0 0 1.2 1.2L10 24.41a3 3 0 0 0 1.45-.8l10.87-10.88.2.2a1.5 1.5 0 0 1 0 2.12l-3.24 3.23a1 1 0 0 0 1.42 1.42l3.23-3.23a3.5 3.5 0 0 0 0-4.95l-.2-.2.8-.8a5 5 0 0 0 0-7.07M8.56 29.9a8.8 8.8 0 0 1-4.71-2.53l2.42-.55c.7.5 1.61.93 2.62 1.1 1.54.27 3.43-.07 5.4-2.03a33 33 0 0 1 2.85-2.57c.78-.6 1.5-1.05 2.19-1.23.76-.2 1.5-.08 2.09.44.5.45.8 1.12 1.03 1.78l.03.1c.41 1.22.62 1.84.83 2.22q.14.24.2.28t.3.14s.12.04.45-.13q.47-.26 1.18-.83l.27-.22c.38-.3.8-.65 1.23-.94a6 6 0 0 1 1.82-.9 1 1 0 0 1 .48 1.94q-.48.12-1.16.6-.53.38-1.08.83l-.31.25c-.47.37-1 .78-1.52 1.05a2.55 2.55 0 0 1-2.92-.25q-.44-.36-.69-.85c-.3-.55-.56-1.34-.92-2.38l-.09-.27c-.2-.59-.36-.83-.46-.92-.02-.02-.05-.06-.24 0-.3.07-.76.31-1.48.87q-1.04.81-2.67 2.41c-2.42 2.4-4.94 2.96-7.14 2.59"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="886" y="353" font-weight="700" fill="#0b3fb8">Someone</tspan><tspan x="886" y="380" font-weight="700" fill="#0b3fb8">approves</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="it-runs-out-2-406" data-name="it-runs-out-2-406">
+<rect x="812" y="406" width="293" height="74" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="1.7"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(821.60 414.60) scale(1.18320)" fill="url(#ci-blue)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="886" y="438" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#0b3fb8">It runs out</text>
+<text x="886" y="462" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">PIM</text>
+</g>
+<g id="where-you-use-it" data-name="where-you-use-it">
+<rect x="1172" y="130" width="335" height="373" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1173" y="129.5" width="333" height="371.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1173" y="128" width="333" height="370" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1173 220V138a10 10 0 0 1 10-10H1496a10 10 0 0 1 10 10V220Z" fill="url(#hG)"/>
+<text x="1193" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="1215" cy="174" r="24" fill="#fff"/>
+<text x="1215" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#0a7a4b" text-anchor="middle">4</text>
+<text x="1253" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff">Where you use it</text>
+<text x="1253" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">A clean PC</text>
+</g>
+<g id="only-for-admin-work-3-286" data-name="only-for-admin-work-3-286">
+<rect x="1193" y="286.5" width="293" height="145" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.7"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(1207 335) scale(1)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-green)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#08734b"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="1267" y="340.5" font-weight="700" fill="#076540">Only for admin</tspan><tspan x="1267" y="367.5" font-weight="700" fill="#076540">work</tspan></text>
+<text x="1267" y="391.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="400" fill="#1f2a44">No mail, no web</text>
+</g>
+<g id="always-have-a-way-in-518" data-name="always-have-a-way-in-518">
+<rect x="30" y="518" width="1476" height="142" rx="13" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<text x="54" y="556" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#5a1fcf">Always have a way in</text>
+</g>
+<g id="two-emergency-accounts-b0-518" data-name="two-emergency-accounts-b0-518">
+<rect x="54" y="572" width="466.67" height="68" rx="9" fill="#fff" stroke="#8250f0" stroke-width="1.7"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(63.97 579.97) scale(1.62690)" fill="url(#ci-purple)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="122" y="613" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#5a1fcf">Two emergency accounts</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48"></text>
+</g>
+<g id="only-in-the-cloud-b1-518" data-name="only-in-the-cloud-b1-518">
+<rect x="534.67" y="572" width="466.67" height="68" rx="9" fill="#fff" stroke="#8250f0" stroke-width="1.7"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(548.67 584) scale(0.92)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-purple)"/></g>
+<text x="602.67" y="613" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#5a1fcf">Only in the cloud</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48"></text>
+</g>
+<g id="test-them-b2-518" data-name="test-them-b2-518">
+<rect x="1015.33" y="572" width="466.67" height="68" rx="9" fill="#fff" stroke="#8250f0" stroke-width="1.7"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(1029.33 584) scale(0.92)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#4a14c6" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#4a14c6" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1083.33" y="613" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#5a1fcf">Test them</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48"></text>
+</g>
+<g id="closing-line" data-name="closing-line">
+<rect x="30" y="680" width="1476" height="84" rx="12" fill="#0b2a5b"/>
+<text x="768" y="732" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff" text-anchor="middle">Never use a Tier 0 account on an everyday PC.</text>
+</g>
+</svg>
