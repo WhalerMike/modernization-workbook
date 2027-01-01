@@ -37,6 +37,19 @@ class Masters(unittest.TestCase):
     def test_good(self):
         self.assertEqual(self.found(GOOD), "")
 
+    def test_figure_icons(self):
+        name = "microsoft-365/key.svg"
+        file = build_art.ROOT / "assets" / "figure-icons" / name
+        shapes = "".join(f'<path d="{p.get("d")}"/>' for p in build_art.ET.parse(file).getroot().iter()
+                         if p.tag.endswith("}path"))
+        sha = build_art.hashlib.sha256(file.read_bytes()).hexdigest()
+        icon = f'<g id="icon" data-fmw-icon="{name}" data-fmw-icon-sha256="{sha}">{shapes}</g>'
+        placed = GOOD.replace('<g id="two">', '<g id="two">' + icon)
+        self.assertEqual(self.found(placed), "")
+        self.assertIn("was altered", self.found(placed.replace('<path d="', '<path d="M0 0', 1)))
+        self.assertIn("has changed", self.found(placed.replace(sha, "0" * 64)))
+        self.assertIn("isn't in", self.found(placed.replace(name, "microsoft-365/nothing.svg")))
+
     def test_rules(self):
         for change, message in (
             (('<g id="one">', '<g id="one"><image href="x.png"/>'), "<image> isn't allowed"),

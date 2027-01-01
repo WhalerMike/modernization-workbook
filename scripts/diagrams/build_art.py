@@ -280,12 +280,33 @@ def problems(master: Path, width=None) -> list[str]:
                 r = min(home, key=lambda r: r[2] * r[3])
                 if left + w > r[0] + r[2] + 1:
                     bad.append(f"runs {left + w - r[0] - r[2]:.0f} past its box: {words!r}")
+    bad += icon_problems(root)
     png = art(master)
     if status == "approved" and not png.exists():
         bad.append(f"approved, but {png.name} isn't built: run build_art.py")
     elif status == "approved" and recorded_digest(png) != digest(master):
         bad.append(f"{png.name} was built from another version of the master: run build_art.py")
     return bad + point_problems(master, root, status, text, width)
+
+
+def icon_problems(root: ET.Element) -> list[str]:
+    """Each icon tagged data-fmw-icon has to match its file in assets/figure-icons/, shape for shape."""
+    def shapes(e: ET.Element) -> list[tuple]:
+        return [(c.tag.split("}")[-1], " ".join((c.get("d") or c.get("points") or "").split()))
+                for c in e.iter() if isinstance(c.tag, str) and c.tag.split("}")[-1] in ("path", "polygon")]
+    bad = []
+    for e in root.iter():
+        name = e.get("data-fmw-icon")
+        if not name:
+            continue
+        file = ROOT / "assets" / "figure-icons" / name
+        if not file.exists():
+            bad.append(f"icon {name} isn't in assets/figure-icons/")
+        elif hashlib.sha256(file.read_bytes()).hexdigest() != e.get("data-fmw-icon-sha256"):
+            bad.append(f"icon {name} has changed since it was placed")
+        elif shapes(ET.parse(file).getroot()) != shapes(e):
+            bad.append(f"icon {name} was altered: resize it, but keep Microsoft's shapes")
+    return bad
 
 
 def rects(root: ET.Element) -> list[tuple]:

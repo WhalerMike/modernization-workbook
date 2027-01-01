@@ -25,9 +25,9 @@ hide-description: true
 
 ## Week 3: the hard parts
 
-- [Book 01 — The Transformation Arc](../../books/b01-transformation-arc/index.md) (Book, 14 chapters, about 4 hr 31 min). Client-server to hybrid cloud: why modernization is so hard, what changes across identity, policy, services, compute and access, who leads it, and how to analyze, plan and deliver it in gated phases.
+- [Book 01 — The Transformation Arc](../../books/b01-transformation-arc/index.md) (Book, 14 chapters, about 4 hr 32 min). Client-server to hybrid cloud: why modernization is so hard, what changes across identity, policy, services, compute and access, who leads it, and how to analyze, plan and deliver it in gated phases.
 
-*Milestone 3: about 4 hr 31 min.*
+*Milestone 3: about 4 hr 32 min.*
 
-**Whole plan:** about 9 hr 47 min of reading and video, plus the labs.
+**Whole plan:** about 9 hr 48 min of reading and video, plus the labs.
 

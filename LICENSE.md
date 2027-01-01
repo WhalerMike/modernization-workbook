@@ -9,6 +9,7 @@ This repository is under two licenses: one for the writing, one for the code.
 | **Content:** the books, guides, explainers, evaluations, training, reference pages, project plans and developer workbook prose under `docs/`; the slide text, speaker notes, narration scripts and captions under `presentations/`; diagrams and images; the site's home and map pages; the built Word bundles, decks, audio and videos | [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International](https://creativecommons.org/licenses/by-nc-nd/4.0/) (CC BY-NC-ND 4.0) | [LICENSE-CONTENT](LICENSE-CONTENT) |
 | **Code:** everything under `examples/` (except `examples/third_party/`) and `scripts/`, the deck build kit under `presentations/_build/`, each deck's `build.js`, Quarto filters and extensions, and workflow files | [MIT License](https://opensource.org/license/mit) | [LICENSE-CODE](LICENSE-CODE) |
 | **Third-party material:** Microsoft's and others' samples pinned under `examples/third_party/` | Each one's own license, kept in its folder | Each folder's `LICENSE` |
+| **Microsoft icons:** the files in `assets/figure-icons/` and the copies of them inside figures | Microsoft's terms for each set | [`assets/figure-icons/README.md`](assets/figure-icons/README.md) |
 
 Where a file isn't clearly one or the other, code blocks inside a page (commands, scripts, payloads) are under the MIT License, and the rest of the page is under CC BY-NC-ND 4.0.
 
