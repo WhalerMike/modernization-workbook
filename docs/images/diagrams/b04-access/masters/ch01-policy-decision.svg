@@ -4,7 +4,8 @@
 <desc id="figure-desc">Left to right. A gray box, signals per request: user, group and attributes; device and its compliance; location, labelled one signal and not a grant; the application requested; sign-in and user risk. An arrow labelled evaluated leads to a blue box, the policy decision point, Conditional Access, where every policy that applies is evaluated and all must be satisfied. It leads to a purple box, the decision: block wins over any grant; require an MFA strength, a compliant device or terms of use; limit the session. An arrow labelled token or denial leads to a green box, the policy enforcement point, the application and data, which accepts only the token the decision produced.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch01-policy-decision</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/01-access-is-a-policy-decision.md</fmw:used-in>

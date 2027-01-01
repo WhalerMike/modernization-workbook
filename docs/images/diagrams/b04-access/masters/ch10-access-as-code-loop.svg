@@ -4,7 +4,8 @@
 <desc id="figure-desc">Left to right. A gray box, repository, holds Conditional Access, PIM settings, groups, access packages and reviews as files. It feeds an orange box, pull request, with author and a different reviewer and automated checks such as the emergency-access exclusion. That feeds a blue box, pipeline, which applies through Microsoft Graph with a federated workload identity, report-only first. That feeds a blue box, Entra ID tenant. A purple box, drift monitor, compares the tenant with the baseline every six hours. A dashed red arrow labeled drift goes from the monitor back to the repository as an issue. A gray box, evidence store, receives commits, pipeline runs, audit records and drift results.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch10-access-as-code-loop</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/10-access-as-code-and-evidence.md</fmw:used-in>

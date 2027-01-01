@@ -4,7 +4,8 @@
 <desc id="figure-desc">A top-to-bottom flow. A gray request card, application owner submits, lists scopes by exact name, justification per scope, and a least-privilege analysis. It leads to an orange security review card, governance analyst checks, asking whether delegated permissions can be used and whether a narrower scope is available. The review branches to three cards in a row: green R3, application owner approves with the governance officer informed; orange R2, owner confirms and governance officer approves; red R1, governance officer approves with the CISO notified. A separate red escalation card, application permission or critical scope, treated as R1, with critical scopes needing the governance officer and the CISO, has a dashed arrow labeled forces into the R1 card. All three tier cards lead to a blue grant card: a role holder grants in Entra ID, with Microsoft Graph application permissions granted by a Privileged Role Administrator, logged, and the registry updated.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch06-approval-chain-by-tier</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/06-who-decides-access.md</fmw:used-in>

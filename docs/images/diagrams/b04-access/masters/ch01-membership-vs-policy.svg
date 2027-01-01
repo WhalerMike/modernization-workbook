@@ -4,7 +4,8 @@
 <desc id="figure-desc">A gray box on the left, the access request: may this person, on this device, reach this resource now? Two arrows leave it. The upper arrow, labelled inherited model, leads to a red box, granted by membership and location, decided once and trusted after: inside the network, so trusted; in the group, so allowed; membership outlives the need; nothing re-checks the session. The lower arrow, labelled Zero Trust model, leads to a green box, decided by policy, evaluated on every request: identity, device, risk and resource together; network location is one signal; conditions change, so the answer changes; every decision is logged.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch01-membership-vs-policy</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/01-access-is-a-policy-decision.md</fmw:used-in>

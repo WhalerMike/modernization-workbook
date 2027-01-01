@@ -4,7 +4,8 @@
 <desc id="figure-desc">A sequence diagram with four participants: an eligible administrator on a standard account and a PAW, Privileged Identity Management with the role&#x27;s settings, Conditional Access with the authentication context policy, and an approver group outside the requester&#x27;s tier. Step 1, the administrator asks PIM to activate the role, with a duration within the maximum, a justification and a ticket number. Step 2, PIM tells Conditional Access an authentication context is required. Step 3, Conditional Access requires a fresh phishing-resistant sign-in with sign-in frequency every time. Step 4, the administrator resubmits the request with the new claim. PIM marks the request pending approval. Step 5, PIM sends the approval request by email and in Approve requests. A green frame, approved within 24 hours: step 6, the approver approves with their own justification; step 7, the role is active until the requested end time; at expiry it returns to eligible with no action needed. An orange frame, denied or no decision in 24 hours: step 6, the approver denies with justification or the request expires; step 7, the role stays eligible and a new request is needed. A purple note across the bottom says every step lands in the Microsoft Entra audit log, which keeps 30 days, and diagnostic settings export it to the log workspace for the retention AU-11 requires.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch08-activation-sequence</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/08-pim-self-request-with-approval.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">A top-to-bottom flow. First-factor authentication, in gray, noting that Conditional Access runs after this step and isn&#x27;t a front-line defense. Phase 1, in blue: collect session details such as network location and device identity, for enabled and report-only policies. Applicability, in blue: all assignments in a policy must match, and an exclusion removes the policy. A dashed purple branch for report-only policies leads to a purple box: result logged, nothing enforced. A red branch for enabled policies leads to a red box: does any applicable policy block? If yes, the sign-in is blocked. If no, an orange box: prompt for unmet grant controls in order, MFA or authentication strength, compliant device, hybrid join, app protection, password change, terms of use, until every applicable policy is satisfied. Then a blue box applies session controls, and a green box issues the token, which Continuous Access Evaluation can still revoke on critical events.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch03-evaluation-flow</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/03-the-conditional-access-model.md</fmw:used-in>

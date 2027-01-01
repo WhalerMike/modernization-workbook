@@ -4,7 +4,8 @@
 <desc id="figure-desc">A top-to-bottom stack of four cards. Tier 0, control plane, tenant-wide control: Global, Privileged Role, Privileged Authentication, Security and Conditional Access Administrator; gate of a Tier 0 approver group, a phishing-resistant authentication context, and 4 hours. A red arrow labeled can take over leads to Tier 1, management plane, service-wide administration: Exchange, SharePoint, Intune, Teams, Application, Cloud Application and Hybrid Identity Administrator; gate of a Tier 1 approver group, the authentication context, and 8 hours. Another red arrow labeled can take over leads to Tier 2, scoped operations, administration inside an administrative unit: User, Groups, Helpdesk, Password and Authentication Administrator scoped to an administrative unit (AU); gate of the authentication context and justification, approval optional with a risk acceptance, 8 hours. A dashed line leads to a gray read-only card: Global Reader, Security Reader, Reports Reader; the authentication context and justification, no approval, 8 hours. Beside Tier 0, an orange card, outside the tiers, standing active by exception: two emergency access accounts with permanent Global Administrator, and service principals that can&#x27;t perform an activation; a dashed orange arrow labeled bypasses the gate points to Tier 0. Beside Tier 1, a purple card, approver groups: one group per tier, members outside the tier they approve, membership reviewed like a privileged object; a dashed purple arrow labeled approve activation points to Tier 1.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch04-tier-model</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/04-privileged-roles-and-tiers.md</fmw:used-in>

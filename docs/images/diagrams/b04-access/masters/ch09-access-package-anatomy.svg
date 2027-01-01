@@ -4,7 +4,8 @@
 <desc id="figure-desc">Left to right. A purple box, catalog, owned by a catalog owner, contains resources the owner added. It feeds a blue box, access package, which bundles resource roles: group membership, application role, SharePoint site role. The package feeds a blue box, assignment policy, listing who can request, approval stages one to three, requestor questions, expiration and extension, and separation-of-duties checks. The policy feeds a green box, assignment, with an expiry date. Two dashed purple arrows return from the assignment: one labeled access review, deny removes; one labeled expiry removes.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch09-access-package-anatomy</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/09-access-governance.md</fmw:used-in>

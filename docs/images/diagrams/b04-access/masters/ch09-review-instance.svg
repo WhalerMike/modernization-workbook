@@ -4,7 +4,8 @@
 <desc id="figure-desc">Left to right. A gray box, instance starts, takes a snapshot of who holds the access. It feeds a purple box, reviewers decide, listing owner, manager, sponsor or self, with justification and recommendations. An orange box, fallback reviewer, receives items where there is no manager or owner, and feeds back into the reviewers box. The reviewers box feeds an orange box, no-response default, listing no change, remove, approve, or take recommendations. That feeds a green box, auto-apply, which removes denied access at the end of the instance. A dashed arrow from auto-apply leads to a gray box, evidence: results CSV, review history, audit records.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch09-review-instance</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/09-access-governance.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Six cards in two rows of three. Top row, left to right: orange card 1, Request, owner and purpose, with a registry owner and two technical owners, specific scopes named and risk tier assigned; orange card 2, Consent, scoped consent, delegated before application, the risk tier&#x27;s approver, no blanket grants; blue card 3, Credential, no stored secret, managed identity or federation, otherwise a short-lived certificate, secrets blocked by policy. Bottom row, from right to left: blue card 4, Rotate, before expiry, raised automatically and approved by the owner; purple card 5, Attest, review on a cadence, owners still valid, permissions still needed, unused credentials removed; red card 6, Retire, deactivate then delete, revoke grants, remove credentials, record the decision. Arrows connect the stages in order. A red arrow labeled orphaned or unused runs from Attest to Retire, and a dashed purple arrow labeled scope change runs from Attest back to Consent.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch05-app-lifecycle</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/05-applications-and-workload-identities.md</fmw:used-in>

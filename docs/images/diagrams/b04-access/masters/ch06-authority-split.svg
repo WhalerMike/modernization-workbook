@@ -4,7 +4,8 @@
 <desc id="figure-desc">A top-to-bottom flow. A gray intake card, one front door, turns a catalog item or redirected email into a ticket. It leads to an orange triage card that classifies by required authority, A0 to A3 or out of scope, with mail from Microsoft forced to A3. Triage branches three ways: a blue card for A0 and A1, the ITSM pipeline, where A0 needs no approver and the requester&#x27;s manager or the service desk supervisor approves A1; a purple card for A2 and A3, the IGA pipeline, where the owner the task names approves A2 and A3 follows the task&#x27;s own chain; and a red card for out of scope, escalate, covering Conditional Access, directory roles and service principals. The ITSM and IGA cards each have a green arrow, labeled cleared and approved, into a green execute card: automation first, help desk for gaps, PIM activation before any change, no approval authority; A3 is never automated and a specialist role holder does it. That leads to a purple evidence card: closed ticket plus audit log, with approver, executor, object IDs and the audit reference.</desc>
 <metadata id="figure-record">
   <fmw:id>b04-access/ch06-authority-split</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, December 31, 2026</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b04-access/06-who-decides-access.md</fmw:used-in>
