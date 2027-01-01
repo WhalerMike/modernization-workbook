@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1114" viewBox="0 0 1536 1114" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Five steps before any login moves</title>
+<desc id="figure-desc">Five steps in order: confirm egress, install the Connected Machine agent, let the Azure extension for SQL Server deploy, enable Microsoft Entra authentication on the instance, and verify before any login moves.</desc>
+<metadata id="figure-record">
+  <fmw:id>b06-data-platform/book-04-ch02-arc-deployment-sequence</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b06-data-platform/10-arc-deployment-sequencing.md</fmw:used-in>
+  <fmw:source>docs/books/b06-data-platform/10-arc-deployment-sequencing.md</fmw:source>
+  <fmw:source>docs/images/sql-server/diagrams/svg/book-04-ch02-arc-deployment-sequence.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="1114" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Five Steps Before Any Login Moves</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Skip one, and the failure looks like a migration problem.</text>
+</g>
+<g id="1-confirm-egress" data-name="1-confirm-egress">
+<rect x="35" y="132" width="1466" height="153" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="131.5" width="1464" height="151.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="130" width="1464" height="150" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="80" cy="205" r="28" fill="#5b6f8c"/>
+<text x="80" y="215.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.87" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(126 163) scale(1.75)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-slate)"/></g>
+<text x="236" y="166" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="600" fill="#5b6f8c">Step 1</text>
+<text x="236" y="197" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Confirm egress</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="236" y="230" font-weight="400" fill="#1f2a44">Outbound HTTPS to the Arc endpoints (management.azure.com, login.microsoftonline.com, regional Arc endpoints)</tspan><tspan x="236" y="257.95" font-weight="400" fill="#1f2a44">through the program&#x27;s approved proxy. No direct internet egress.</tspan></text>
+</g>
+<g id="2-install-the-connected-machine-agent" data-name="2-install-the-connected-machine-agent">
+<rect x="35" y="318" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="317.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="316" width="1464" height="126" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="80" cy="379" r="28" fill="#5b6f8c"/>
+<text x="80" y="389.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.87" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<g id="icon-azure-arc-1" data-icon-id="microsoft:azure:arc" data-icon-sha256="00f4a57d6e0391bec619a9298d114f783dbb7dd4165d44242202ca37d00d9bfa" transform="translate(126 337) scale(4.66667)">
+<defs><linearGradient id="icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313" x1="-1194.321" y1="9.128" x2="-1190.755" y2="9.128" gradientTransform="matrix(-1, 0, 0, 1, -1179.887, 0)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#32bedd" /><stop offset="0.998" stop-color="#9cebff" stop-opacity="0.5" /></linearGradient><linearGradient id="icon-azure-arc-1-e690cc62-d1a2-4325-90ca-ac2fe51a5b58" x1="80.363" y1="9.135" x2="83.929" y2="9.135" gradientTransform="translate(-76.796)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#005ba1" /><stop offset="0.998" stop-color="#005ba1" stop-opacity="0" /></linearGradient><linearGradient id="icon-azure-arc-1-ff649864-6b4c-4fa8-bcca-c12b2b910f3c" x1="3.555" y1="9.326" x2="14.434" y2="9.326" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#005ba1" /><stop offset="0.974" stop-color="#32bedd" /></linearGradient></defs><g id="icon-azure-arc-1-a826c017-5e9e-4208-897f-2ade2eb58cd6"><polygon points="7.132 4.469 3.567 6.542 0 4.468 3.567 2.395 7.132 4.469" fill="#5ea0ef" /><polygon points="7.132 13.794 3.566 11.735 3.566 15.867 7.132 13.794" fill="#005ba1" /><polygon points="3.567 6.542 3.566 6.541 3.566 6.542 0 4.468 0 13.801 3.566 15.874 7.132 13.801 7.132 13.794 3.566 15.867 3.566 11.735 7.132 13.794 7.132 4.469 3.567 6.542" fill="#0078d4" /><polygon points="10.868 4.469 14.433 6.542 18 4.468 14.433 2.395 10.868 4.469" fill="#9cebff" /><polygon points="10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794" fill="#32bedd" /><polygon points="14.433 6.535 14.434 6.535 14.434 6.535 14.434 11.728 10.868 13.794 10.868 4.462 14.433 6.535" fill="url(#icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313)" /><polygon points="10.868 4.469 14.433 6.542 18 4.468 14.433 2.395 10.868 4.469" fill="#9cebff" /><polygon points="14.433 6.542 10.868 4.469 10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794 10.868 13.801 14.434 15.874 18 13.801 18 4.468 18 4.468 14.433 6.542" fill="#50e6ff" /><polygon points="10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794" fill="#32bedd" /><polygon points="14.433 6.535 14.434 6.535 14.434 6.535 14.434 11.728 10.868 13.794 10.868 4.462 14.433 6.535" fill="url(#icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313)" /><polygon points="3.567 6.541 3.566 6.541 3.566 6.541 3.566 11.734 7.132 13.801 7.132 4.469 3.567 6.541" fill="url(#icon-azure-arc-1-e690cc62-d1a2-4325-90ca-ac2fe51a5b58)" /><path d="M14.423,10.126c-.624,1.556-3.066,2.584-5.348,2.584l-.081,0-.08,0c-2.282,0-4.724-1.028-5.348-2.584,0,0-.025-1.561,0-1.713C4.02,10.15,6.4,11.435,8.859,11.435l.135,0,.136,0c2.455,0,4.839-1.285,5.293-3.022C14.448,8.565,14.423,10.126,14.423,10.126ZM13.4,5.942A6.653,6.653,0,0,1,9.13,7.416l-.136,0-.135,0a6.656,6.656,0,0,1-4.267-1.47l-.856.5C4.553,7.809,6.8,8.69,8.914,8.69h.161c2.115,0,4.366-.883,5.181-2.251Z" fill="url(#icon-azure-arc-1-ff649864-6b4c-4fa8-bcca-c12b2b910f3c)" /></g>
+</g>
+<text x="236" y="352" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="600" fill="#5b6f8c">Step 2</text>
+<text x="236" y="383" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Install the Connected Machine agent</text>
+<text x="236" y="416" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">The server becomes an Azure Resource Manager resource and gets a system-assigned managed identity.</text>
+</g>
+<g id="3-let-the-azure-extension-for-sql-server-deploy" data-name="3-let-the-azure-extension-for-sql-server-deploy">
+<rect x="35" y="480" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="479.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="478" width="1464" height="126" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="80" cy="541" r="28" fill="#1158dc"/>
+<text x="80" y="551.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.87" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(126 499) scale(1.75)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-blue)" fill-rule="evenodd"/></g>
+<text x="236" y="514" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="600" fill="#1158dc">Step 3</text>
+<text x="236" y="545" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Let the Azure extension for SQL Server deploy</text>
+<text x="236" y="578" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Installed automatically when a server with SQL Server connects (opt out by tag). Registers each instance and its version.</text>
+</g>
+<g id="4-enable-microsoft-entra-authentication-on-the-instance" data-name="4-enable-microsoft-entra-authentication-on-the-instance">
+<rect x="35" y="642" width="1466" height="207" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="641.5" width="1464" height="205.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="640" width="1464" height="204" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="80" cy="742" r="28" fill="#1158dc"/>
+<text x="80" y="752.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.87" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<g id="icon-entra-id-1" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(126 700) scale(4.66667)">
+<path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
+  <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
+  <polygon points="4.636 10.199 4.688 10.231 9 12.927 9.001 12.927 9.001 12.927 9.001 5.276 9 5.275 4.636 10.199" fill="#cbf8ff"/>
+  <path d="m17.324,12.078c.751-.469.902-1.457.323-2.111l-4.921-5.551c-.397-.185-.842-.291-1.313-.291-.925,0-1.752.399-2.302,1.026l-.109.123h0s4.364,4.924,4.364,4.924h0s0,0,0,0l-4.365,2.728v4.073c.287,0,.573-.078.823-.234l7.5-4.688Z" fill="#074793"/>
+  <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
+  <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
+</g>
+<text x="236" y="676" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="600" fill="#1158dc">Step 4</text>
+<text x="236" y="707" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">Enable Microsoft Entra authentication on the instance</text>
+<circle cx="243.38" cy="732.9" r="3.66" fill="#1158dc"/>
+<text x="258.43" y="740" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">SQL Server 2022: app registration and Key Vault certificate. SQL Server 2025: primary managed identity</text>
+<circle cx="243.38" cy="764.73" r="3.66" fill="#1158dc"/>
+<text x="258.43" y="771.82" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Both: Microsoft Graph permissions, granted by a Privileged Role Administrator</text>
+<circle cx="243.38" cy="796.55" r="3.66" fill="#1158dc"/>
+<text x="258.43" y="803.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Set the instance&#x27;s Entra admin to a group (Chapter 16)</text>
+</g>
+<g id="5-verify-before-any-login-moves" data-name="5-verify-before-any-login-moves">
+<rect x="35" y="882" width="1466" height="207" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="881.5" width="1464" height="205.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="880" width="1464" height="204" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<circle cx="80" cy="982" r="28" fill="#0a7a4b"/>
+<text x="80" y="992.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.87" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(126 940) scale(1.75)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-green)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="236" y="916" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="600" fill="#0a7a4b">Step 5, the gate</text>
+<text x="236" y="947" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">Verify before any login moves</text>
+<circle cx="243.38" cy="972.9" r="3.66" fill="#0a7a4b"/>
+<text x="258.43" y="980" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Extension healthy; agent returns a token from its local endpoint</text>
+<circle cx="243.38" cy="1004.73" r="3.66" fill="#0a7a4b"/>
+<text x="258.43" y="1011.82" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">A test Entra login connects</text>
+<circle cx="243.38" cy="1036.55" r="3.66" fill="#0a7a4b"/>
+<text x="258.43" y="1043.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="400" fill="#1f2a44">Next audit run shows Category 1 (Chapter 07)</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M168 283L168 298.7" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M157 296.5L168 313L179 296.5Z" fill="#5b6f8c"/>
+<path d="M168 445L168 460.7" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M157 458.5L168 475L179 458.5Z" fill="#5b6f8c"/>
+<path d="M168 607L168 622.7" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M157 620.5L168 637L179 620.5Z" fill="#5b6f8c"/>
+<path d="M168 847L168 862.7" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M157 860.5L168 877L179 860.5Z" fill="#5b6f8c"/>
+</g>
+</svg>

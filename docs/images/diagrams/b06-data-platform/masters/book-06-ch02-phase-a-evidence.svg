@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="876" viewBox="0 0 1536 876" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">What goes into the NTLM baseline</title>
+<desc id="figure-desc">The authentication audit, the Security log on SQL Server hosts (events 4624 and 4625 with the NTLM package), the NTLM operational log and linked-server definitions combine into a per-instance NTLM baseline in compliance monitoring.</desc>
+<metadata id="figure-record">
+  <fmw:id>b06-data-platform/book-06-ch02-phase-a-evidence</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b06-data-platform/15-the-three-phases-of-ntlm-elimination.md</fmw:used-in>
+  <fmw:source>docs/books/b06-data-platform/15-the-three-phases-of-ntlm-elimination.md</fmw:source>
+  <fmw:source>docs/images/sql-server/diagrams/svg/book-06-ch02-phase-a-evidence.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="cl-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#647ba2"/><stop offset="1" stop-color="#4c648c"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="876" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">What Goes Into the NTLM Baseline</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Configuration says what could happen. Logs say what did.</text>
+</g>
+<g id="authentication-audit-36-134" data-name="authentication-audit-36-134">
+<rect x="35" y="136" width="802" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="800" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="800" height="160" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-doc-check-1" data-fmw-original="fmw:color:doc-check" transform="translate(56 156) scale(1.62)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-slate)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-slate)"/><path d="M15.5 18.5H27M15.5 25H24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 34L24.6 38.4L33 29" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Configuration</text>
+<text x="152" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Authentication audit</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="152" y="233" font-weight="400" fill="#1f2a44">Instance inventory, Arc category, login types, SPN status, engine</tspan><tspan x="152" y="261.6" font-weight="400" fill="#1f2a44">service account</tspan></text>
+</g>
+<g id="security-log-on-sql-server-hosts-36-316" data-name="security-log-on-sql-server-hosts-36-316">
+<rect x="35" y="318" width="802" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="317.5" width="800" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="316" width="800" height="160" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(56 338) scale(1.62)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-slate)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="350" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">What actually happened</text>
+<text x="152" y="380" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Security log on SQL Server hosts</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="152" y="415" font-weight="400" fill="#1f2a44">Events 4624 and 4625, logon type 3, authentication package</tspan><tspan x="152" y="443.6" font-weight="400" fill="#1f2a44">NTLM</tspan></text>
+</g>
+<g id="ntlm-operational-log-36-498" data-name="ntlm-operational-log-36-498">
+<rect x="35" y="500" width="802" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="499.5" width="800" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="498" width="800" height="160" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(56 520) scale(1.62)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#33486e" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#33486e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="532" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Who and from where</text>
+<text x="152" y="562" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">NTLM operational log</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1"><tspan x="152" y="597" font-weight="400" fill="#1f2a44">With the &quot;Restrict NTLM&quot; audit policies on servers and domain</tspan><tspan x="152" y="625.6" font-weight="400" fill="#1f2a44">controllers</tspan></text>
+</g>
+<g id="linked-server-definitions-36-680" data-name="linked-server-definitions-36-680">
+<rect x="35" y="682" width="802" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="681.5" width="800" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="680" width="800" height="160" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(48.86 694.86) scale(3.84540)" fill="url(#ci-slate)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="152" y="714" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Hidden hops</text>
+<text x="152" y="744" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">Linked-server definitions</text>
+<text x="152" y="779" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">sys.servers, sys.linked_logins, plus traffic between instances</text>
+</g>
+<g id="ntlm-baseline" data-name="ntlm-baseline">
+<rect x="1059" y="236" width="442" height="493" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1060" y="235.5" width="440" height="491.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1060" y="234" width="440" height="490" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M1060 300V244a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V300Z" fill="url(#hP)"/>
+<text x="1280" y="277.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">NTLM baseline</text>
+<g id="icon-fluent-radar-20-filled-1" data-fmw-icon="fluent/radar_20_filled.svg" data-fmw-icon-sha256="d4e02bf5a2057e74bacaa2faafafad8e7d4d7ffe6e5ca38add8e88f6e50d34a9" transform="translate(1185.34 303.34) scale(9.46560)" fill="url(#ci-purple)"><path d="m14.28 3.24-1.09 1.1a6.5 6.5 0 1 0 1.4 10.26.75.75 0 0 1 1.07 1.06 8 8 0 1 1-1.38-12.42m-3.3 3.3 1.17-1.17a5.1 5.1 0 1 0 1.46 8.24.75.75 0 1 0-1.06-1.06 3.6 3.6 0 1 1-1.56-6.01m4.8-2.32c.3.3.3.77 0 1.06l-4.33 4.33a1.5 1.5 0 1 1-1.06-1.06l4.33-4.33c.3-.3.77-.3 1.06 0m1.47 9.03a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0M16.5 7.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5m1.5 3.75a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0m-.75-1.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5M15 11.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0m-.75-1.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5"/></g>
+<text x="1280" y="510.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="600" fill="#5a1fcf" text-anchor="middle">One per instance</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" text-anchor="middle"><tspan x="1280" y="549.86" font-weight="400" fill="#1f2a44">Ingested by compliance</tspan><tspan x="1280" y="583.18" font-weight="400" fill="#1f2a44">monitoring. Phases B and C</tspan><tspan x="1280" y="616.5" font-weight="400" fill="#1f2a44">measure against it.</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M840 214H946V760H840M840 396H946M840 578H946" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M946 479L1036.5 479" stroke="#6a35e0" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M1033.5 464L1056 479L1033.5 494Z" fill="#6a35e0"/>
+</g>
+</svg>

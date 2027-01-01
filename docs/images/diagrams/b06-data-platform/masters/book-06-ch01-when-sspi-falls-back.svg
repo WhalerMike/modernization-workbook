@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1148" viewBox="0 0 1536 1148" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Why a connection ends up on NTLM</title>
+<desc id="figure-desc">Decision flow for an Integrated Security connection: a client that isn&#x27;t domain-joined, can&#x27;t reach a KDC, or finds no registered SPN falls back to NTLM or fails; a duplicate or wrong-account SPN fails instead; a linked server passing the caller on without delegation leads to NTLM or a failed hop; each failure is labelled with its pattern and fix.</desc>
+<metadata id="figure-record">
+  <fmw:id>b06-data-platform/book-06-ch01-when-sspi-falls-back</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b06-data-platform/14-ntlm-and-the-patterns-that-generate-it.md</fmw:used-in>
+  <fmw:source>docs/books/b06-data-platform/14-ntlm-and-the-patterns-that-generate-it.md</fmw:source>
+  <fmw:source>docs/images/sql-server/diagrams/svg/book-06-ch01-when-sspi-falls-back.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="cl-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f08a35"/><stop offset="1" stop-color="#ea6f0c"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="1148" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Why a Connection Ends Up on NTLM</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Integrated Security=True passes four checks, in this order.</text>
+</g>
+<g id="is-the-client-host-domain-joined-with-a-domain-identity" data-name="is-the-client-host-domain-joined-with-a-domain-identity">
+<rect x="35" y="136" width="622" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="620" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="620" height="160" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="88" cy="214" r="30" fill="#5b6f8c"/>
+<text x="88" y="224.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="33.08" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3"><tspan x="144" y="208.4" font-weight="700" fill="#33475f">Is the client host domain-joined, with</tspan><tspan x="144" y="239.6" font-weight="700" fill="#33475f">a domain identity?</tspan></text>
+</g>
+<g id="non-domain-joined-app-host-860-130" data-name="non-domain-joined-app-host-860-130">
+<rect x="859" y="132" width="642" height="171" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="860" y="131.5" width="640" height="169.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="860" y="130" width="640" height="168" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-apps-1" data-fmw-original="fmw:color:apps" transform="translate(880 152) scale(1.62)"><rect x="4" y="4" width="18.5" height="18.5" rx="3" fill="url(#ci-orange)"/><rect x="25.5" y="4" width="18.5" height="18.5" rx="3" fill="url(#cl-orange)"/><rect x="4" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#cl-orange)"/><rect x="25.5" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#ci-orange)"/></g>
+<text x="976" y="164" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Pattern 4: NTLM, or it fails</text>
+<text x="976" y="194" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Non-domain-joined app host</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="976" y="228.5" font-weight="400" fill="#1f2a44">Fix: a managed identity or service principal</tspan><tspan x="976" y="256.45" font-weight="400" fill="#1f2a44">connection string.</tspan></text>
+</g>
+<g id="can-the-client-reach-a-kdc-for-the-servers-domain-port-88" data-name="can-the-client-reach-a-kdc-for-the-servers-domain-port-88">
+<rect x="35" y="350" width="622" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="349.5" width="620" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="348" width="620" height="160" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="88" cy="428" r="30" fill="#5b6f8c"/>
+<text x="88" y="438.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="33.08" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3"><tspan x="144" y="422.4" font-weight="700" fill="#33475f">Can the client reach a KDC for the</tspan><tspan x="144" y="453.6" font-weight="700" fill="#33475f">server&#x27;s domain (port 88)?</tspan></text>
+</g>
+<g id="cross-site-connection-860-344" data-name="cross-site-connection-860-344">
+<rect x="859" y="346" width="642" height="171" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="860" y="345.5" width="640" height="169.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="860" y="344" width="640" height="168" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(880 366) scale(1.62)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-orange)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
+<text x="976" y="378" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Pattern 2: NTLM, or it fails</text>
+<text x="976" y="408" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Cross-site connection</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="976" y="442.5" font-weight="400" fill="#1f2a44">Fix: KDC reachability and DNS, or move to Entra</tspan><tspan x="976" y="470.45" font-weight="400" fill="#1f2a44">tokens.</tspan></text>
+</g>
+<g id="is-the-spn-registered-on-the-engines-service-account-and-nowhere-else" data-name="is-the-spn-registered-on-the-engines-service-account-and-nowhere-else">
+<rect x="35" y="564" width="622" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="563.5" width="620" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="562" width="620" height="160" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="88" cy="642" r="30" fill="#5b6f8c"/>
+<text x="88" y="652.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="33.08" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3"><tspan x="144" y="636.4" font-weight="700" fill="#33475f">Is the SPN registered on the engine&#x27;s</tspan><tspan x="144" y="667.6" font-weight="700" fill="#33475f">service account, and nowhere else?</tspan></text>
+</g>
+<g id="missing-spn-860-558" data-name="missing-spn-860-558">
+<rect x="859" y="560" width="642" height="171" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="860" y="559.5" width="640" height="169.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="860" y="558" width="640" height="168" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(872.86 572.86) scale(2.88405)" fill="url(#ci-orange)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="976" y="592" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Pattern 1</text>
+<text x="976" y="622" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Missing SPN</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="976" y="656.5" font-weight="400" fill="#1f2a44">Missing: NTLM. Duplicate or wrong account: it</tspan><tspan x="976" y="684.45" font-weight="400" fill="#1f2a44">fails. Fix: setspn -S on the right account.</tspan></text>
+</g>
+<g id="does-a-linked-server-pass-the-callers-identity-on-without-kerberos-delegation" data-name="does-a-linked-server-pass-the-callers-identity-on-without-kerberos-delegation">
+<rect x="35" y="778" width="622" height="163" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="777.5" width="620" height="161.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="776" width="620" height="160" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="88" cy="856" r="30" fill="#5b6f8c"/>
+<text x="88" y="866.8" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="33.08" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3"><tspan x="144" y="834.8" font-weight="700" fill="#33475f">Does a linked server pass the caller&#x27;s</tspan><tspan x="144" y="866" font-weight="700" fill="#33475f">identity on without Kerberos</tspan><tspan x="144" y="897.2" font-weight="700" fill="#33475f">delegation?</tspan></text>
+</g>
+<g id="linked-server-passthrough-860-772" data-name="linked-server-passthrough-860-772">
+<rect x="859" y="774" width="642" height="171" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="860" y="773.5" width="640" height="169.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="860" y="772" width="640" height="168" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(872.86 786.86) scale(3.84540)" fill="url(#ci-orange)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="976" y="806" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Pattern 3: NTLM, or a failed hop</text>
+<text x="976" y="836" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Linked-server passthrough</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="976" y="870.5" font-weight="400" fill="#1f2a44">Fix: a defined security context (specific login or</tspan><tspan x="976" y="898.45" font-weight="400" fill="#1f2a44">managed identity).</tspan></text>
+</g>
+<g id="kerberos-36-990" data-name="kerberos-36-990">
+<rect x="35" y="992" width="1466" height="133" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="991.5" width="1464" height="131.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="990" width="1464" height="130" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(48.67 1004.67) scale(1.97200)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="154" y="1062.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#076540">Kerberos</text>
+<text x="154" y="1098.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Still Windows Authentication: migrate the login (Chapters 11 to 12).</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M660 214L837.8 214" stroke="#d96a10" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M835.0 200.0L856 214.0L835.0 228.0Z" fill="#d96a10"/>
+<text x="758" y="196" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#a04a00" text-anchor="middle">no</text>
+<path d="M346 296L346 327.1" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M333 324.5L346 344L359 324.5Z" fill="#5b6f8c"/>
+<rect x="359" y="306.54" width="56.1" height="33.35" rx="5" fill="#fff"/>
+<text x="368" y="330" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#33475f">yes</text>
+<path d="M660 428L837.8 428" stroke="#d96a10" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M835.0 414.0L856 428.0L835.0 442.0Z" fill="#d96a10"/>
+<text x="758" y="410" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#a04a00" text-anchor="middle">no</text>
+<path d="M346 510L346 541.1" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M333 538.5L346 558L359 538.5Z" fill="#5b6f8c"/>
+<rect x="359" y="520.54" width="56.1" height="33.35" rx="5" fill="#fff"/>
+<text x="368" y="544" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#33475f">yes</text>
+<path d="M660 642L837.8 642" stroke="#d96a10" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M835.0 628.0L856 642.0L835.0 656.0Z" fill="#d96a10"/>
+<text x="758" y="624" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#a04a00" text-anchor="middle">no</text>
+<path d="M346 724L346 755.1" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M333 752.5L346 772L359 752.5Z" fill="#5b6f8c"/>
+<rect x="359" y="734.54" width="56.1" height="33.35" rx="5" fill="#fff"/>
+<text x="368" y="758" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#33475f">yes</text>
+<path d="M660 856L837.8 856" stroke="#d96a10" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M835.0 842.0L856 856.0L835.0 870.0Z" fill="#d96a10"/>
+<text x="758" y="838" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#a04a00" text-anchor="middle">yes</text>
+<path d="M346 938L346 969.1" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M333 966.5L346 986L359 966.5Z" fill="#0a7a4b"/>
+<rect x="359" y="948.54" width="47.36" height="33.35" rx="5" fill="#fff"/>
+<text x="368" y="972" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#076540">no</text>
+</g>
+</svg>

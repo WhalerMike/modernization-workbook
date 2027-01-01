@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1012" viewBox="0 0 1536 1012" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Five decisions, in order</title>
+<desc id="figure-desc">Five decisions in order: consolidation gates migration, parallel run required, SQL authentication eliminated with sa disabled and renamed, pre-2022 instances upgraded or excepted, and the per-instance compliance record as the closure artifact.</desc>
+<metadata id="figure-record">
+  <fmw:id>b06-data-platform/book-05-ch02-five-decisions</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b06-data-platform/12-the-engine-authentication-decision.md</fmw:used-in>
+  <fmw:source>docs/books/b06-data-platform/12-the-engine-authentication-decision.md</fmw:source>
+  <fmw:source>docs/images/sql-server/diagrams/svg/book-05-ch02-five-decisions.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="cl-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fae78"/><stop offset="1" stop-color="#15945c"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="1012" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Five Decisions, in Order</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Governance positions that engineering alone cannot settle.</text>
+</g>
+<g id="1-consolidation-gates-migration" data-name="1-consolidation-gates-migration">
+<rect x="35" y="132" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="131.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="130" width="1464" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<circle cx="80" cy="193" r="28" fill="#d96a10"/>
+<text x="80" y="203.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.87" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<g id="icon-fluent-filter-32-filled-1" data-fmw-icon="fluent/filter_32_filled.svg" data-fmw-icon-sha256="a7d1ff6570cad8574a046441709c9e120e3218a26c02e1e58713af321e63ef3e" transform="translate(118.31 143.31) scale(3.10590)" fill="url(#ci-orange)"><path d="M3 9.25C3 8.56 3.56 8 4.25 8h23.5a1.25 1.25 0 1 1 0 2.5H4.25C3.56 10.5 3 9.94 3 9.25m4 7c0-.69.56-1.25 1.25-1.25h15.5a1.25 1.25 0 1 1 0 2.5H8.25c-.69 0-1.25-.56-1.25-1.25M12.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="236" y="166" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="600" fill="#d96a10">Decision 1</text>
+<text x="236" y="197" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Consolidation gates migration</text>
+<text x="236" y="230" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Only retain instances and consolidation targets are migrated (Chapter 06).</text>
+</g>
+<g id="2-the-parallel-run-is-required-in-production" data-name="2-the-parallel-run-is-required-in-production">
+<rect x="35" y="294" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="293.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="292" width="1464" height="126" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="80" cy="355" r="28" fill="#1158dc"/>
+<text x="80" y="365.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.87" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<g id="icon-fluent-arrow-sync-24-filled-1" data-fmw-icon="fluent/arrow_sync_24_filled.svg" data-fmw-icon-sha256="81358e9a0d19b99c4de3ad721f69c4dd6353437d0f8ff1d782b36226fc521251" transform="translate(118.31 305.31) scale(4.14120)" fill="url(#ci-blue)"><path d="M16.05 5.03a1 1 0 0 0 .2 1.4 6.99 6.99 0 0 1-3.17 12.49l.71-.71a1 1 0 0 0-1.41-1.42l-2.5 2.5a1 1 0 0 0 0 1.42l2.5 2.5a1 1 0 0 0 1.41-1.42l-.84-.84a9 9 0 0 0 4.5-16.11 1 1 0 0 0-1.4.19m-1.93-1.74L11.62.8a1 1 0 0 0-1.5 1.32l.09.1.84.84a9 9 0 0 0-4.78 15.9 1 1 0 0 0 1.28-1.55 6.98 6.98 0 0 1 3.37-12.32l-.71.71a1 1 0 0 0 1.32 1.5l.1-.08 2.5-2.5a1 1 0 0 0 .07-1.32z"/></g>
+<text x="236" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="600" fill="#1158dc">Decision 2</text>
+<text x="236" y="359" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">The parallel run is required in production</text>
+<text x="236" y="392" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Create, validate, disable, observe 30 days, drop. Non-production may shorten the window with owner sign-off.</text>
+</g>
+<g id="3-sql-authentication-eliminated-sa-disabled-and-renamed" data-name="3-sql-authentication-eliminated-sa-disabled-and-renamed">
+<rect x="35" y="456" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="455.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="454" width="1464" height="126" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<circle cx="80" cy="517" r="28" fill="#c81e1e"/>
+<text x="80" y="527.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.87" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<g id="icon-fluent-lock-closed-48-filled-1" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(118.31 467.31) scale(2.07060)" fill="url(#ci-red)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text x="236" y="490" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="600" fill="#c81e1e">Decision 3</text>
+<text x="236" y="521" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">SQL Authentication eliminated; sa disabled and renamed</text>
+<text x="236" y="554" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Every type-S login migrates or carries an exception with a compensating control and sunset date.</text>
+</g>
+<g id="4-pre-2022-instances-upgrade-or-except" data-name="4-pre-2022-instances-upgrade-or-except">
+<rect x="35" y="618" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="617.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="616" width="1464" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<circle cx="80" cy="679" r="28" fill="#d96a10"/>
+<text x="80" y="689.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.87" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(118.31 629.31) scale(2.07060)" fill="url(#ci-orange)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="236" y="652" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="600" fill="#d96a10">Decision 4</text>
+<text x="236" y="683" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Pre-2022 instances: upgrade or except</text>
+<text x="236" y="716" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Certificate-based authentication is the interim posture. The program&#x27;s 2027-04-01 NTLM block ignores exceptions.</text>
+</g>
+<g id="5-the-per-instance-compliance-record" data-name="5-the-per-instance-compliance-record">
+<rect x="35" y="780" width="1466" height="207" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="779.5" width="1464" height="205.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="778" width="1464" height="204" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<circle cx="80" cy="880" r="28" fill="#0a7a4b"/>
+<text x="80" y="890.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.87" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<g id="icon-doc-check-1" data-fmw-original="fmw:color:doc-check" transform="translate(126 838) scale(1.75)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-green)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-green)"/><path d="M15.5 18.5H27M15.5 25H24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M20 34L24.6 38.4L33 29" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="236" y="814" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="600" fill="#0a7a4b">Decision 5, the closure artifact</text>
+<text x="236" y="845" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">The per-instance compliance record</text>
+<circle cx="243.5" cy="870.74" r="3.74" fill="#0a7a4b"/>
+<text x="258.9" y="878" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">SQL authentication refused; no active U, G or S logins outside the exception registry</text>
+<circle cx="243.5" cy="903.3" r="3.74" fill="#0a7a4b"/>
+<text x="258.9" y="910.56" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">sa disabled and renamed; Arc agent healthy; SQL extension deployed</text>
+<circle cx="243.5" cy="935.86" r="3.74" fill="#0a7a4b"/>
+<text x="258.9" y="943.12" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Conditional Access MFA satisfied for human sign-ins; re-checked on every audit run</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M168 259L168 274.7" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M157 272.5L168 289L179 272.5Z" fill="#5b6f8c"/>
+<path d="M168 421L168 436.7" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M157 434.5L168 451L179 434.5Z" fill="#5b6f8c"/>
+<path d="M168 583L168 598.7" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M157 596.5L168 613L179 596.5Z" fill="#5b6f8c"/>
+<path d="M168 745L168 760.7" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M157 758.5L168 775L179 758.5Z" fill="#5b6f8c"/>
+</g>
+</svg>

@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="950" viewBox="0 0 1536 950" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Who owns the SQL Server transformation</title>
+<desc id="figure-desc">Three rows of cards. Top row, decision makers: CIO and data leadership in orange, who decide retain, consolidate or retire, the consolidation targets, and closure as system owner; the authorizing official in orange, who accepts residual risk such as NTLM, SQL login and pre-2022 exceptions; and the CISO and ISSO in purple, who set the authentication standard, the privileged access model and evidence. Middle row, in blue, the teams that design and do the work: the data platform team, which owns logins, the parallel run, the Entra admin group, the audit and certificates on the instance; the identity team, which owns Graph permissions, groups and rules, PIM and Conditional Access; and server infrastructure, which owns the Arc agent, the SQL extension, egress, Azure RBAC, Key Vault and PKI. Bottom row: application owners in gray, who decide for their application on connection strings, service accounts, test sign-off and cutover windows; the help desk in green, which supports with sign-in triage from Entra logs and the urgent removal runbook; and security operations in purple, which operates drift, NTLM telemetry and Defender for SQL alerts. Arrows run from data leadership to the data platform team labeled verdicts, from the authorizing official to server infrastructure labeled risk decisions, and from the CISO and ISSO to the data platform and identity teams. A dashed two-way arrow labeled consulted joins application owners and the data platform team. The data platform team sends runbooks to the help desk and signals to security operations.</desc>
+<metadata id="figure-record">
+  <fmw:id>b06-data-platform/b06-ch13-decide-and-do</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b06-data-platform/13-who-owns-the-data-platform.md</fmw:used-in>
+  <fmw:source>docs/books/b06-data-platform/13-who-owns-the-data-platform.md</fmw:source>
+  <fmw:source>docs/images/sql-server/diagrams/svg/b06-ch13-decide-and-do.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="cl-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#647ba2"/><stop offset="1" stop-color="#4c648c"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="950" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Who Owns the SQL Server Transformation</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Who decides, who designs and does, and who operates.</text>
+</g>
+<g id="ciso-and-isso-36-134" data-name="ciso-and-isso-36-134">
+<rect x="35" y="136" width="446" height="191" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="444" height="189.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="444" height="188" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(56 156) scale(1.42)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-purple)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="142" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Decides</text>
+<text x="142" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#5a1fcf">CISO and ISSO</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="142" y="232.5" font-weight="400" fill="#1f2a44">Authentication standard,</tspan><tspan x="142" y="260.45" font-weight="400" fill="#1f2a44">privileged access model,</tspan><tspan x="142" y="288.4" font-weight="400" fill="#1f2a44">evidence</tspan></text>
+</g>
+<g id="cio-and-data-leadership-546-134" data-name="cio-and-data-leadership-546-134">
+<rect x="545" y="136" width="446" height="191" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="546" y="135.5" width="444" height="189.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="546" y="134" width="444" height="188" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(566 156) scale(1.42)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-orange)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-orange)"/></g>
+<text x="652" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Decides</text>
+<text x="652" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#a04a00">CIO and data leadership</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="652" y="232.5" font-weight="400" fill="#1f2a44">Retain, consolidate or retire;</tspan><tspan x="652" y="260.45" font-weight="400" fill="#1f2a44">targets; closure as system</tspan><tspan x="652" y="288.4" font-weight="400" fill="#1f2a44">owner</tspan></text>
+</g>
+<g id="authorizing-official-1056-134" data-name="authorizing-official-1056-134">
+<rect x="1055" y="136" width="446" height="191" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1056" y="135.5" width="444" height="189.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1056" y="134" width="444" height="188" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-signature-32-filled-1" data-fmw-icon="fluent/signature_32_filled.svg" data-fmw-icon-sha256="90315fe1985179d59b299339e3adbf09ef143ba56dbe47f0598f5e70ea27602a" transform="translate(1069.77 149.77) scale(2.51430)" fill="url(#ci-orange)"><path d="M24.54 3.46a5 5 0 0 0-7.07 0L4.39 16.54a3 3 0 0 0-.8 1.45l-1.56 6.79a1 1 0 0 0 1.2 1.2L10 24.41a3 3 0 0 0 1.45-.8l10.87-10.88.2.2a1.5 1.5 0 0 1 0 2.12l-3.24 3.23a1 1 0 0 0 1.42 1.42l3.23-3.23a3.5 3.5 0 0 0 0-4.95l-.2-.2.8-.8a5 5 0 0 0 0-7.07M8.56 29.9a8.8 8.8 0 0 1-4.71-2.53l2.42-.55c.7.5 1.61.93 2.62 1.1 1.54.27 3.43-.07 5.4-2.03a33 33 0 0 1 2.85-2.57c.78-.6 1.5-1.05 2.19-1.23.76-.2 1.5-.08 2.09.44.5.45.8 1.12 1.03 1.78l.03.1c.41 1.22.62 1.84.83 2.22q.14.24.2.28t.3.14s.12.04.45-.13q.47-.26 1.18-.83l.27-.22c.38-.3.8-.65 1.23-.94a6 6 0 0 1 1.82-.9 1 1 0 0 1 .48 1.94q-.48.12-1.16.6-.53.38-1.08.83l-.31.25c-.47.37-1 .78-1.52 1.05a2.55 2.55 0 0 1-2.92-.25q-.44-.36-.69-.85c-.3-.55-.56-1.34-.92-2.38l-.09-.27c-.2-.59-.36-.83-.46-.92-.02-.02-.05-.06-.24 0-.3.07-.76.31-1.48.87q-1.04.81-2.67 2.41c-2.42 2.4-4.94 2.96-7.14 2.59"/></g>
+<text x="1162" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#d96a10">Decides</text>
+<text x="1162" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#a04a00">Authorizing official</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="1162" y="232.5" font-weight="400" fill="#1f2a44">Accepts residual risk: NTLM,</tspan><tspan x="1162" y="260.45" font-weight="400" fill="#1f2a44">SQL login and pre-2022</tspan><tspan x="1162" y="288.4" font-weight="400" fill="#1f2a44">exceptions</tspan></text>
+</g>
+<g id="identity-team-36-434" data-name="identity-team-36-434">
+<rect x="35" y="436" width="446" height="191" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="435.5" width="444" height="189.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="434" width="444" height="188" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-entra-id-1" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(56 456) scale(3.77778)">
+<path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
+  <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
+  <polygon points="4.636 10.199 4.688 10.231 9 12.927 9.001 12.927 9.001 12.927 9.001 5.276 9 5.275 4.636 10.199" fill="#cbf8ff"/>
+  <path d="m17.324,12.078c.751-.469.902-1.457.323-2.111l-4.921-5.551c-.397-.185-.842-.291-1.313-.291-.925,0-1.752.399-2.302,1.026l-.109.123h0s4.364,4.924,4.364,4.924h0s0,0,0,0l-4.365,2.728v4.073c.287,0,.573-.078.823-.234l7.5-4.688Z" fill="#074793"/>
+  <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
+  <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
+</g>
+<text x="142" y="468" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Designs and does</text>
+<text x="142" y="498" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b3fb8">Identity team</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="142" y="532.5" font-weight="400" fill="#1f2a44">Graph permissions, groups and</tspan><tspan x="142" y="560.45" font-weight="400" fill="#1f2a44">rules, PIM, Conditional Access</tspan></text>
+</g>
+<g id="data-platform-team-546-434" data-name="data-platform-team-546-434">
+<rect x="545" y="436" width="446" height="191" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="546" y="435.5" width="444" height="189.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="546" y="434" width="444" height="188" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(566 456) scale(1.42)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-blue)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-blue)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="652" y="468" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Designs and does</text>
+<text x="652" y="498" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b3fb8">Data platform team</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="652" y="532.5" font-weight="400" fill="#1f2a44">Logins, parallel run, Entra</tspan><tspan x="652" y="560.45" font-weight="400" fill="#1f2a44">admin group, audit, certificates</tspan><tspan x="652" y="588.4" font-weight="400" fill="#1f2a44">on the instance</tspan></text>
+</g>
+<g id="server-infrastructure-1056-434" data-name="server-infrastructure-1056-434">
+<rect x="1055" y="436" width="446" height="191" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1056" y="435.5" width="444" height="189.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1056" y="434" width="444" height="188" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-azure-arc-1" data-icon-id="microsoft:azure:arc" data-icon-sha256="00f4a57d6e0391bec619a9298d114f783dbb7dd4165d44242202ca37d00d9bfa" transform="translate(1076 456) scale(3.77778)">
+<defs><linearGradient id="icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313" x1="-1194.321" y1="9.128" x2="-1190.755" y2="9.128" gradientTransform="matrix(-1, 0, 0, 1, -1179.887, 0)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#32bedd" /><stop offset="0.998" stop-color="#9cebff" stop-opacity="0.5" /></linearGradient><linearGradient id="icon-azure-arc-1-e690cc62-d1a2-4325-90ca-ac2fe51a5b58" x1="80.363" y1="9.135" x2="83.929" y2="9.135" gradientTransform="translate(-76.796)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#005ba1" /><stop offset="0.998" stop-color="#005ba1" stop-opacity="0" /></linearGradient><linearGradient id="icon-azure-arc-1-ff649864-6b4c-4fa8-bcca-c12b2b910f3c" x1="3.555" y1="9.326" x2="14.434" y2="9.326" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#005ba1" /><stop offset="0.974" stop-color="#32bedd" /></linearGradient></defs><g id="icon-azure-arc-1-a826c017-5e9e-4208-897f-2ade2eb58cd6"><polygon points="7.132 4.469 3.567 6.542 0 4.468 3.567 2.395 7.132 4.469" fill="#5ea0ef" /><polygon points="7.132 13.794 3.566 11.735 3.566 15.867 7.132 13.794" fill="#005ba1" /><polygon points="3.567 6.542 3.566 6.541 3.566 6.542 0 4.468 0 13.801 3.566 15.874 7.132 13.801 7.132 13.794 3.566 15.867 3.566 11.735 7.132 13.794 7.132 4.469 3.567 6.542" fill="#0078d4" /><polygon points="10.868 4.469 14.433 6.542 18 4.468 14.433 2.395 10.868 4.469" fill="#9cebff" /><polygon points="10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794" fill="#32bedd" /><polygon points="14.433 6.535 14.434 6.535 14.434 6.535 14.434 11.728 10.868 13.794 10.868 4.462 14.433 6.535" fill="url(#icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313)" /><polygon points="10.868 4.469 14.433 6.542 18 4.468 14.433 2.395 10.868 4.469" fill="#9cebff" /><polygon points="14.433 6.542 10.868 4.469 10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794 10.868 13.801 14.434 15.874 18 13.801 18 4.468 18 4.468 14.433 6.542" fill="#50e6ff" /><polygon points="10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794" fill="#32bedd" /><polygon points="14.433 6.535 14.434 6.535 14.434 6.535 14.434 11.728 10.868 13.794 10.868 4.462 14.433 6.535" fill="url(#icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313)" /><polygon points="3.567 6.541 3.566 6.541 3.566 6.541 3.566 11.734 7.132 13.801 7.132 4.469 3.567 6.541" fill="url(#icon-azure-arc-1-e690cc62-d1a2-4325-90ca-ac2fe51a5b58)" /><path d="M14.423,10.126c-.624,1.556-3.066,2.584-5.348,2.584l-.081,0-.08,0c-2.282,0-4.724-1.028-5.348-2.584,0,0-.025-1.561,0-1.713C4.02,10.15,6.4,11.435,8.859,11.435l.135,0,.136,0c2.455,0,4.839-1.285,5.293-3.022C14.448,8.565,14.423,10.126,14.423,10.126ZM13.4,5.942A6.653,6.653,0,0,1,9.13,7.416l-.136,0-.135,0a6.656,6.656,0,0,1-4.267-1.47l-.856.5C4.553,7.809,6.8,8.69,8.914,8.69h.161c2.115,0,4.366-.883,5.181-2.251Z" fill="url(#icon-azure-arc-1-ff649864-6b4c-4fa8-bcca-c12b2b910f3c)" /></g>
+</g>
+<text x="1162" y="468" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">Designs and does</text>
+<text x="1162" y="498" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b3fb8">Server infrastructure</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="1162" y="532.5" font-weight="400" fill="#1f2a44">Arc agent, SQL extension,</tspan><tspan x="1162" y="560.45" font-weight="400" fill="#1f2a44">egress, Azure RBAC, Key Vault,</tspan><tspan x="1162" y="588.4" font-weight="400" fill="#1f2a44">PKI</tspan></text>
+</g>
+<g id="application-owners-36-734" data-name="application-owners-36-734">
+<rect x="35" y="736" width="446" height="191" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="735.5" width="444" height="189.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="734" width="444" height="188" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-apps-1" data-fmw-original="fmw:color:apps" transform="translate(56 756) scale(1.42)"><rect x="4" y="4" width="18.5" height="18.5" rx="3" fill="url(#ci-slate)"/><rect x="25.5" y="4" width="18.5" height="18.5" rx="3" fill="url(#cl-slate)"/><rect x="4" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#cl-slate)"/><rect x="25.5" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#ci-slate)"/></g>
+<text x="142" y="768" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Decides for its app</text>
+<text x="142" y="798" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#33475f">Application owners</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="142" y="832.5" font-weight="400" fill="#1f2a44">Connection strings, service</tspan><tspan x="142" y="860.45" font-weight="400" fill="#1f2a44">accounts, test sign-off, cutover</tspan><tspan x="142" y="888.4" font-weight="400" fill="#1f2a44">window</tspan></text>
+</g>
+<g id="help-desk-546-734" data-name="help-desk-546-734">
+<rect x="545" y="736" width="446" height="191" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="546" y="735.5" width="444" height="189.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="546" y="734" width="444" height="188" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-headset-48-filled-1" data-fmw-icon="fluent/headset_48_filled.svg" data-fmw-icon-sha256="5b9768263ed35b01eece8266e5e5d57bd9476d22f52932c2401018fb2ce1b8f3" transform="translate(559.77 749.77) scale(1.67620)" fill="url(#ci-green)"><path d="M12.5 18a11.5 11.5 0 1 1 23 0v2h-5.25C29.01 20 28 21 28 22.25v7.5c0 1.24 1 2.25 2.25 2.25h3.5C36.1 32 38 30.1 38 27.75V18a14 14 0 1 0-28 0v14c0 4.56 3.7 8.25 8.25 8.25h.9a5 5 0 1 0 0-2.5h-.9A5.75 5.75 0 0 1 12.5 32v-.38q.8.38 1.75.38h3.5c1.24 0 2.25-1 2.25-2.25v-7.5c0-1.24-1-2.25-2.25-2.25H12.5z"/></g>
+<text x="652" y="768" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Supports</text>
+<text x="652" y="798" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#076540">Help desk</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="652" y="832.5" font-weight="400" fill="#1f2a44">Sign-in triage from Entra logs,</tspan><tspan x="652" y="860.45" font-weight="400" fill="#1f2a44">urgent removal runbook</tspan></text>
+</g>
+<g id="security-operations-1056-734" data-name="security-operations-1056-734">
+<rect x="1055" y="736" width="446" height="191" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1056" y="735.5" width="444" height="189.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1056" y="734" width="444" height="188" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-radar-20-filled-1" data-fmw-icon="fluent/radar_20_filled.svg" data-fmw-icon-sha256="d4e02bf5a2057e74bacaa2faafafad8e7d4d7ffe6e5ca38add8e88f6e50d34a9" transform="translate(1069.77 749.77) scale(4.02288)" fill="url(#ci-purple)"><path d="m14.28 3.24-1.09 1.1a6.5 6.5 0 1 0 1.4 10.26.75.75 0 0 1 1.07 1.06 8 8 0 1 1-1.38-12.42m-3.3 3.3 1.17-1.17a5.1 5.1 0 1 0 1.46 8.24.75.75 0 1 0-1.06-1.06 3.6 3.6 0 1 1-1.56-6.01m4.8-2.32c.3.3.3.77 0 1.06l-4.33 4.33a1.5 1.5 0 1 1-1.06-1.06l4.33-4.33c.3-.3.77-.3 1.06 0m1.47 9.03a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0M16.5 7.5a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5m1.5 3.75a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0m-.75-1.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5M15 11.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0m-.75-1.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5"/></g>
+<text x="1162" y="768" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Operates</text>
+<text x="1162" y="798" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#5a1fcf">Security operations</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57"><tspan x="1162" y="832.5" font-weight="400" fill="#1f2a44">Drift, NTLM telemetry,</tspan><tspan x="1162" y="860.45" font-weight="400" fill="#1f2a44">Defender for SQL alerts</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M258 326L258 414.4" stroke="#6a35e0" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M246 412.0L258 430L270 412.0Z" fill="#6a35e0"/>
+<rect x="267" y="389.09" width="158.34" height="29.72" rx="5" fill="#fff"/>
+<text x="276" y="410" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="700" fill="#5a1fcf">requirements</text>
+<path d="M430 326L430 364L650 364L650 414.4" stroke="#6a35e0" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M638 412.0L650 430L662 412.0Z" fill="#6a35e0"/>
+<text x="540" y="352" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="700" fill="#5a1fcf" text-anchor="middle">standard</text>
+<path d="M800 326L800 414.4" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M788 412.0L800 430L812 412.0Z" fill="#d96a10"/>
+<rect x="809" y="389.09" width="99.94" height="29.72" rx="5" fill="#fff"/>
+<text x="818" y="410" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="700" fill="#a04a00">verdicts</text>
+<path d="M1278 326L1278 414.4" stroke="#d96a10" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1266 412.0L1278 430L1290 412.0Z" fill="#d96a10"/>
+<rect x="1287" y="389.09" width="156.47" height="29.72" rx="5" fill="#fff"/>
+<text x="1296" y="410" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="700" fill="#a04a00">risk decisions</text>
+<path d="M650 641.6L650 680L258 680L258 714.4" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round" stroke-dasharray="10 7"/>
+<path d="M246 712.0L258 730L270 712.0Z" fill="#5b6f8c"/>
+<path d="M638 644.0L650 626L662 644.0Z" fill="#5b6f8c"/>
+<text x="450" y="668" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="700" fill="#33475f" text-anchor="middle">consulted</text>
+<path d="M768 626L768 714.4" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M756 712.0L768 730L780 712.0Z" fill="#5b6f8c"/>
+<rect x="777" y="689.09" width="115.52" height="29.72" rx="5" fill="#fff"/>
+<text x="786" y="710" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="700" fill="#33475f">runbooks</text>
+<path d="M886 626L886 680L1278 680L1278 714.4" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1266 712.0L1278 730L1290 712.0Z" fill="#5b6f8c"/>
+<text x="1084" y="668" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="700" fill="#33475f" text-anchor="middle">signals</text>
+</g>
+</svg>

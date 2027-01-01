@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="764" viewBox="0 0 1536 764" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">How Arc connects SQL Server to Entra ID</title>
+<desc id="figure-desc">The Connected Machine agent on the on-premises host projects it into Azure Resource Manager; the Azure extension for SQL Server and the instance&#x27;s Entra identity let the engine validate Entra tokens.</desc>
+<metadata id="figure-record">
+  <fmw:id>b06-data-platform/book-04-arc-identity-bridge</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b06-data-platform/09-what-arc-provides-to-sql-server.md</fmw:used-in>
+  <fmw:source>docs/books/b06-data-platform/09-what-arc-provides-to-sql-server.md</fmw:source>
+  <fmw:source>docs/images/sql-server/diagrams/svg/book-04-arc-identity-bridge.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="764" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">How Arc Connects SQL Server to Entra ID</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The server stays where it is. Its identity comes from Azure.</text>
+</g>
+<g id="azure-commercial-cloud-30" data-name="azure-commercial-cloud-30">
+<rect x="30" y="130" width="1030" height="232" rx="13" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="54" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b3fb8">Azure (commercial cloud)</text>
+</g>
+<g id="on-premises-host-can-stay-domain-joined-30" data-name="on-premises-host-can-stay-domain-joined-30">
+<rect x="30" y="470" width="1030" height="262" rx="13" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="54" y="508" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#33475f">On-premises host (can stay domain-joined)</text>
+</g>
+<g id="azure-resource-manager-54-186" data-name="azure-resource-manager-54-186">
+<rect x="53" y="188" width="482" height="161" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="187.5" width="480" height="159.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="186" width="480" height="158" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(74 208) scale(1.5)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-blue)"/></g>
+<text x="164" y="253" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b3fb8">Azure Resource Manager</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="164" y="287" font-weight="400" fill="#1f2a44">Arc-enabled server and SQL Server</tspan><tspan x="164" y="314.3" font-weight="400" fill="#1f2a44">resources; Azure Policy</tspan></text>
+</g>
+<g id="microsoft-entra-id-560-186" data-name="microsoft-entra-id-560-186">
+<rect x="559" y="188" width="478" height="161" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="560" y="187.5" width="476" height="159.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="560" y="186" width="476" height="158" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-entra-id-1" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(580 208) scale(4)">
+<path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
+  <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
+  <polygon points="4.636 10.199 4.688 10.231 9 12.927 9.001 12.927 9.001 12.927 9.001 5.276 9 5.275 4.636 10.199" fill="#cbf8ff"/>
+  <path d="m17.324,12.078c.751-.469.902-1.457.323-2.111l-4.921-5.551c-.397-.185-.842-.291-1.313-.291-.925,0-1.752.399-2.302,1.026l-.109.123h0s4.364,4.924,4.364,4.924h0s0,0,0,0l-4.365,2.728v4.073c.287,0,.573-.078.823-.234l7.5-4.688Z" fill="#074793"/>
+  <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
+  <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
+</g>
+<text x="670" y="253" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b3fb8">Microsoft Entra ID</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05"><tspan x="670" y="287" font-weight="400" fill="#1f2a44">The instance&#x27;s identity; issues</tspan><tspan x="670" y="314.3" font-weight="400" fill="#1f2a44">tokens to users and apps</tspan></text>
+</g>
+<g id="connected-machine-agent-54-526" data-name="connected-machine-agent-54-526">
+<rect x="53" y="528" width="320" height="191" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="54" y="527.5" width="318" height="189.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="54" y="526" width="318" height="188" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-azure-arc-1" data-icon-id="microsoft:azure:arc" data-icon-sha256="00f4a57d6e0391bec619a9298d114f783dbb7dd4165d44242202ca37d00d9bfa" transform="translate(74 548) scale(3.22222)">
+<defs><linearGradient id="icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313" x1="-1194.321" y1="9.128" x2="-1190.755" y2="9.128" gradientTransform="matrix(-1, 0, 0, 1, -1179.887, 0)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#32bedd" /><stop offset="0.998" stop-color="#9cebff" stop-opacity="0.5" /></linearGradient><linearGradient id="icon-azure-arc-1-e690cc62-d1a2-4325-90ca-ac2fe51a5b58" x1="80.363" y1="9.135" x2="83.929" y2="9.135" gradientTransform="translate(-76.796)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#005ba1" /><stop offset="0.998" stop-color="#005ba1" stop-opacity="0" /></linearGradient><linearGradient id="icon-azure-arc-1-ff649864-6b4c-4fa8-bcca-c12b2b910f3c" x1="3.555" y1="9.326" x2="14.434" y2="9.326" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#005ba1" /><stop offset="0.974" stop-color="#32bedd" /></linearGradient></defs><g id="icon-azure-arc-1-a826c017-5e9e-4208-897f-2ade2eb58cd6"><polygon points="7.132 4.469 3.567 6.542 0 4.468 3.567 2.395 7.132 4.469" fill="#5ea0ef" /><polygon points="7.132 13.794 3.566 11.735 3.566 15.867 7.132 13.794" fill="#005ba1" /><polygon points="3.567 6.542 3.566 6.541 3.566 6.542 0 4.468 0 13.801 3.566 15.874 7.132 13.801 7.132 13.794 3.566 15.867 3.566 11.735 7.132 13.794 7.132 4.469 3.567 6.542" fill="#0078d4" /><polygon points="10.868 4.469 14.433 6.542 18 4.468 14.433 2.395 10.868 4.469" fill="#9cebff" /><polygon points="10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794" fill="#32bedd" /><polygon points="14.433 6.535 14.434 6.535 14.434 6.535 14.434 11.728 10.868 13.794 10.868 4.462 14.433 6.535" fill="url(#icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313)" /><polygon points="10.868 4.469 14.433 6.542 18 4.468 14.433 2.395 10.868 4.469" fill="#9cebff" /><polygon points="14.433 6.542 10.868 4.469 10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794 10.868 13.801 14.434 15.874 18 13.801 18 4.468 18 4.468 14.433 6.542" fill="#50e6ff" /><polygon points="10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794" fill="#32bedd" /><polygon points="14.433 6.535 14.434 6.535 14.434 6.535 14.434 11.728 10.868 13.794 10.868 4.462 14.433 6.535" fill="url(#icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313)" /><polygon points="3.567 6.541 3.566 6.541 3.566 6.541 3.566 11.734 7.132 13.801 7.132 4.469 3.567 6.541" fill="url(#icon-azure-arc-1-e690cc62-d1a2-4325-90ca-ac2fe51a5b58)" /><path d="M14.423,10.126c-.624,1.556-3.066,2.584-5.348,2.584l-.081,0-.08,0c-2.282,0-4.724-1.028-5.348-2.584,0,0-.025-1.561,0-1.713C4.02,10.15,6.4,11.435,8.859,11.435l.135,0,.136,0c2.455,0,4.839-1.285,5.293-3.022C14.448,8.565,14.423,10.126,14.423,10.126ZM13.4,5.942A6.653,6.653,0,0,1,9.13,7.416l-.136,0-.135,0a6.656,6.656,0,0,1-4.267-1.47l-.856.5C4.553,7.809,6.8,8.69,8.914,8.69h.161c2.115,0,4.366-.883,5.181-2.251Z" fill="url(#icon-azure-arc-1-ff649864-6b4c-4fa8-bcca-c12b2b910f3c)" /></g>
+</g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="150" y="571.83" font-weight="700" fill="#33475f">Connected</tspan><tspan x="150" y="598.38" font-weight="700" fill="#33475f">Machine agent</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"><tspan x="76" y="634" font-weight="400" fill="#1f2a44">Registers the server; holds its</tspan><tspan x="76" y="660" font-weight="400" fill="#1f2a44">managed identity</tspan></text>
+</g>
+<g id="azure-extension-for-sql-server-386-526" data-name="azure-extension-for-sql-server-386-526">
+<rect x="385" y="528" width="320" height="191" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="386" y="527.5" width="318" height="189.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="386" y="526" width="318" height="188" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(406 548) scale(1.21)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-slate)" fill-rule="evenodd"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="482" y="571.83" font-weight="700" fill="#33475f">Azure extension</tspan><tspan x="482" y="598.38" font-weight="700" fill="#33475f">for SQL Server</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"><tspan x="408" y="634" font-weight="400" fill="#1f2a44">Registers each instance;</tspan><tspan x="408" y="660" font-weight="400" fill="#1f2a44">configures Entra</tspan><tspan x="408" y="686" font-weight="400" fill="#1f2a44">authentication</tspan></text>
+</g>
+<g id="sql-server-engine-718-526" data-name="sql-server-engine-718-526">
+<rect x="717" y="528" width="320" height="191" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="718" y="527.5" width="318" height="189.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="718" y="526" width="318" height="188" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(738 548) scale(1.21)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-green)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-green)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="814" y="585.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#076540">SQL Server engine</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"><tspan x="740" y="634" font-weight="400" fill="#1f2a44">2022 or later; validates Entra</tspan><tspan x="740" y="660" font-weight="400" fill="#1f2a44">tokens</tspan></text>
+</g>
+<g id="client" data-name="client">
+<rect x="1199" y="302" width="302" height="353" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1200" y="301.5" width="300" height="351.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1200" y="300" width="300" height="350" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M1200 366V310a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V366Z" fill="url(#hSl)"/>
+<text x="1350" y="342.18" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.78" font-weight="700" fill="#fff" text-anchor="middle">Client</text>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(1295 384) scale(2.29)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-slate)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#33486e"/></g>
+<text x="1350" y="524" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="600" fill="#33475f" text-anchor="middle">User or application</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" text-anchor="middle"><tspan x="1350" y="560.16" font-weight="400" fill="#1f2a44">Signs in to Entra ID, then</tspan><tspan x="1350" y="590.08" font-weight="400" fill="#1f2a44">presents the token to</tspan><tspan x="1350" y="620" font-weight="400" fill="#1f2a44">SQL Server</tspan></text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M200 382.9L200 449.1" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M187 446.5L200 466L213 446.5Z" fill="#1158dc"/>
+<path d="M187 385.5L200 366L213 385.5Z" fill="#1158dc"/>
+<text x="222" y="424" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="700" fill="#0b3fb8">HTTPS through the approved proxy</text>
+<path d="M620 382.9L620 449.1" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M607 446.5L620 466L633 446.5Z" fill="#1158dc"/>
+<path d="M607 385.5L620 366L633 385.5Z" fill="#1158dc"/>
+<path d="M1056.9 265L1350 265L1350 279.1" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1337 276.5L1350 296L1363 276.5Z" fill="#1158dc"/>
+<path d="M1059.5 252L1040 265L1059.5 278Z" fill="#1158dc"/>
+<text x="1196" y="247" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#0b3fb8" text-anchor="middle">sign in</text>
+<path d="M1056.9 600L1179.1 600" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1176.5 587L1196 600L1176.5 613Z" fill="#1158dc"/>
+<path d="M1059.5 587L1040 600L1059.5 613Z" fill="#1158dc"/>
+<text x="1130" y="582" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#0b3fb8" text-anchor="middle">token</text>
+</g>
+</svg>

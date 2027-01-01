@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="630" viewBox="0 0 1536 630" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">What the Phase C block does</title>
+<desc id="figure-desc">Under the Phase C block, Windows logins that fall back to NTLM fail at the LSA, Windows logins on Kerberos still work but stay invisible to Conditional Access, excepted instances still on NTLM fail, and Entra logins are unaffected.</desc>
+<metadata id="figure-record">
+  <fmw:id>b06-data-platform/book-06-ch02-phase-c-impact</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b06-data-platform/15-the-three-phases-of-ntlm-elimination.md</fmw:used-in>
+  <fmw:source>docs/books/b06-data-platform/15-the-three-phases-of-ntlm-elimination.md</fmw:source>
+  <fmw:source>docs/images/sql-server/diagrams/svg/book-06-ch02-phase-c-impact.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f3f8c"/><stop offset="1" stop-color="#082a63"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient></defs>
+<rect id="background" width="1536" height="630" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">What the Phase C Block Does</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Only a login that needs NTLM fails. Exceptions do not help.</text>
+</g>
+<g id="table" data-name="table">
+<path d="M36 190V142a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V190Z" fill="url(#hN)"/>
+<text x="120" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff">Connection</text>
+<text x="486" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff">Before Phase C</text>
+<text x="886" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff">After the 2027-04-01 block</text>
+</g>
+<g id="windows-login-ntlm-fallback" data-name="windows-login-ntlm-fallback">
+<rect x="36" y="190" width="1464" height="98" rx="0" fill="#fff"/>
+<g id="icon-fluent-shield-error-48-filled-1" data-fmw-icon="fluent/shield_error_48_filled.svg" data-fmw-icon-sha256="972d3ccb2ced99ed91f0c270497ded9a63b122ddbcb94b1fd5d6439242951a67" transform="translate(49.60 210.60) scale(1.18320)" fill="url(#ci-blue)"><path d="M23.35 4.18c.4-.25.9-.24 1.3 0C33.4 9.53 40.82 10.5 40.9 10.5c.63.08 1.1.61 1.1 1.24V24c0 6.03-3.08 11.4-8.9 15.54a33 33 0 0 1-8.74 4.41q-.18.05-.36.05a2 2 0 0 1-.36-.05 33 33 0 0 1-8.74-4.42C9.08 35.4 6 30.03 6 24V11.74c0-.63.47-1.16 1.1-1.24.09 0 7.5-.97 16.25-6.32M24 31.25a1.75 1.75 0 1 0 0 3.5 1.75 1.75 0 0 0 0-3.5M24 13c-.69 0-1.25.56-1.25 1.25v12.5a1.25 1.25 0 0 0 2.5 0v-12.5c0-.69-.56-1.25-1.25-1.25"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73"><tspan x="120" y="231.89" font-weight="700" fill="#0b2a5b">Windows login, NTLM</tspan><tspan x="120" y="263.75" font-weight="700" fill="#0b2a5b">fallback</tspan></text>
+<text x="486" y="247.46" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="500" fill="#1f2a44">Works, silently</text>
+<text x="886" y="247.46" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Fails at the LSA; SQL Server never sees the login</text>
+<g id="connector-1">
+<path d="M36 288L1500 288" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="windows-login-kerberos" data-name="windows-login-kerberos">
+<rect x="36" y="288" width="1464" height="98" rx="0" fill="#f6f9fe"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(49.60 308.60) scale(1.77480)" fill="url(#ci-blue)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="120" y="345.82" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="700" fill="#0b2a5b">Windows login, Kerberos</text>
+<text x="486" y="345.46" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="500" fill="#1f2a44">Works</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="886" y="330.19" font-weight="400" fill="#1f2a44">Still works, but still invisible to Conditional Access and</tspan><tspan x="886" y="360.74" font-weight="400" fill="#1f2a44">tied to AD</tspan></text>
+<g id="connector-2">
+<path d="M36 386L1500 386" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="excepted-instance-still-on-ntlm" data-name="excepted-instance-still-on-ntlm">
+<rect x="36" y="386" width="1464" height="112" rx="0" fill="#fff"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(49.60 413.60) scale(1.18320)" fill="url(#ci-blue)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73"><tspan x="120" y="434.89" font-weight="700" fill="#0b2a5b">Excepted instance still on</tspan><tspan x="120" y="466.75" font-weight="700" fill="#0b2a5b">NTLM</tspan></text>
+<text x="486" y="450.46" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="500" fill="#1f2a44">Works under the exception</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="886" y="435.19" font-weight="400" fill="#1f2a44">Fails: the block doesn&#x27;t read the exception registry.</tspan><tspan x="886" y="465.74" font-weight="400" fill="#1f2a44">Use the certificate-based interim posture.</tspan></text>
+<g id="connector-3">
+<path d="M36 498L1500 498" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="entra-login-type-e-or-x" data-name="entra-login-type-e-or-x">
+<rect x="36" y="498" width="1464" height="98" rx="0" fill="#f6f9fe"/>
+<g id="icon-entra-id-1" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(54 523) scale(2.66667)">
+<path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
+  <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
+  <polygon points="4.636 10.199 4.688 10.231 9 12.927 9.001 12.927 9.001 12.927 9.001 5.276 9 5.275 4.636 10.199" fill="#cbf8ff"/>
+  <path d="m17.324,12.078c.751-.469.902-1.457.323-2.111l-4.921-5.551c-.397-.185-.842-.291-1.313-.291-.925,0-1.752.399-2.302,1.026l-.109.123h0s4.364,4.924,4.364,4.924h0s0,0,0,0l-4.365,2.728v4.073c.287,0,.573-.078.823-.234l7.5-4.688Z" fill="#074793"/>
+  <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
+  <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
+</g>
+<text x="120" y="555.82" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.73" font-weight="700" fill="#0b2a5b">Entra login (type E or X)</text>
+<text x="486" y="555.46" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="500" fill="#1f2a44">Works</text>
+<text x="886" y="555.46" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Unaffected: no NTLM or Kerberos in the path</text>
+<g id="connector-4">
+<path d="M36 596L1500 596" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+</g>
+<g id="grid" data-name="grid">
+<g id="connector-5">
+<path d="M466 190L466 596" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<g id="connector-6">
+<path d="M866 190L866 596" stroke="#c5d6ee" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
+<rect x="36" y="132" width="1464" height="464" rx="10" fill="none" stroke="#8fb2e6" stroke-width="1.8"/>
+</g>
+</svg>
