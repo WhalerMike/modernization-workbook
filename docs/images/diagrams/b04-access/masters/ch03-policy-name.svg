@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="736" viewBox="0 0 1536 736" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Read a policy by its name</title>
+<desc id="figure-desc">The policy name CA007-Internals-RequireCompliantOrHybridDevice, taken apart. Number, CA007: a label and not an order, never reused. Population, Internals: a persona, a group inside one, or everyone. Control, RequireCompliantOrHybridDevice: what the policy does. Some names have a fourth part, the resource or condition, before the control, as in CA013-AllUsers-HighUserRisk-RequireRemediation.</desc>
+<metadata id="figure-record">
+  <fmw:id>b04-access/ch03-policy-name</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b04-access/03-the-conditional-access-model.md</fmw:used-in>
+  <fmw:source>docs/books/b04-access/03-the-conditional-access-model.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="736" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Read a Policy by Its Name</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">You should know what it does without opening it.</text>
+</g>
+<g id="ca007" data-name="ca007">
+<rect x="35" y="142" width="302" height="119" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="141.5" width="300" height="117.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="140" width="300" height="116" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="186" y="210" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="35.7" font-weight="700" fill="#33475f" text-anchor="middle">CA007</text>
+</g>
+<g id="number-36-340" data-name="number-36-340">
+<rect x="35" y="342" width="302" height="213" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="341.5" width="300" height="211.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="340" width="300" height="210" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(56 362) scale(1.46)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-slate)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="144" y="407.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f">Number</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="58" y="462.5" font-weight="400" fill="#1f2a44">A label, not an order.</tspan><tspan x="58" y="491.75" font-weight="400" fill="#1f2a44">Never reused.</tspan></text>
+</g>
+<g id="internals" data-name="internals">
+<rect x="395" y="142" width="382" height="119" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="396" y="141.5" width="380" height="117.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="396" y="140" width="380" height="116" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="586" y="210" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="35.7" font-weight="700" fill="#0b3fb8" text-anchor="middle">Internals</text>
+</g>
+<g id="population-396-340" data-name="population-396-340">
+<rect x="395" y="342" width="382" height="213" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="396" y="341.5" width="380" height="211.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="396" y="340" width="380" height="210" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(416 362) scale(1.46)"><circle cx="10.5" cy="16" r="5.6" fill="#2c86f5"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#2c86f5"/><circle cx="37.5" cy="16" r="5.6" fill="#4a14c6"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#4a14c6"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-blue)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="504" y="407.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8">Population</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62"><tspan x="418" y="462.5" font-weight="400" fill="#1f2a44">A persona, a group inside one,</tspan><tspan x="418" y="491.75" font-weight="400" fill="#1f2a44">or everyone</tspan></text>
+</g>
+<g id="requirecompliantorhybriddevice" data-name="requirecompliantorhybriddevice">
+<rect x="835" y="142" width="666" height="119" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="836" y="141.5" width="664" height="117.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="836" y="140" width="664" height="116" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="1168" y="210" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="34.65" font-weight="700" fill="#076540" text-anchor="middle">RequireCompliantOrHybridDevice</text>
+</g>
+<g id="control-836-340" data-name="control-836-340">
+<rect x="835" y="342" width="666" height="213" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="836" y="341.5" width="664" height="211.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="836" y="340" width="664" height="210" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(856 362) scale(1.46)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-green)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="944" y="407.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#076540">Control</text>
+<text x="944" y="442.58" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">What the policy does</text>
+</g>
+<g id="resource-or-condition-36-580" data-name="resource-or-condition-36-580">
+<rect x="35" y="582" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="581.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="580" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-filter-32-filled-1" data-fmw-icon="fluent/filter_32_filled.svg" data-fmw-icon-sha256="a7d1ff6570cad8574a046441709c9e120e3218a26c02e1e58713af321e63ef3e" transform="translate(49.40 595.40) scale(2.66220)" fill="url(#ci-purple)"><path d="M3 9.25C3 8.56 3.56 8 4.25 8h23.5a1.25 1.25 0 1 1 0 2.5H4.25C3.56 10.5 3 9.94 3 9.25m4 7c0-.69.56-1.25 1.25-1.25h15.5a1.25 1.25 0 1 1 0 2.5H8.25c-.69 0-1.25-.56-1.25-1.25M12.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="146" y="614" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Sometimes there is a fourth part</text>
+<text x="146" y="644" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#5a1fcf">Resource or condition</text>
+<text x="146" y="679.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="400" fill="#1f2a44">It comes before the control, as in CA013-AllUsers-HighUserRisk-RequireRemediation</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M186.0 260V336" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<text x="366" y="212" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="42" font-weight="700" fill="#1f2a44" text-anchor="middle">-</text>
+<path d="M586.0 260V336" stroke="#1158dc" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<text x="806" y="212" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="42" font-weight="700" fill="#1f2a44" text-anchor="middle">-</text>
+<path d="M1168.0 260V336" stroke="#0a7a4b" stroke-width="6" fill="none" stroke-linejoin="round"/>
+</g>
+</svg>

@@ -32,6 +32,8 @@ The figure shows the path a sign-in takes through the policies that could apply 
 
 A policy that can be enforced needs at least a name, a user or workload identity assignment, a target resource, and a grant or block control.[^c03-policies] Conditional Access requires Microsoft Entra ID P1. Policies that use sign-in risk or user risk need Microsoft Entra ID P2, and policies that target workload identities need Workload ID Premium. When a license lapses, existing policies keep enforcing but can't be edited.[^c03-overview][^c03-workload]
 
+![The parts of a policy: assignments on one side, access controls on the other.](../../images/diagrams/b04-access/art/ch03-if-then.png){#fig-ch03-if-then fig-alt="A Conditional Access policy as an if-then statement. If: who, meaning users, groups, roles or workloads; what, meaning apps, user actions or authentication contexts; where, meaning named locations and countries; and how, meaning risk, platform, client and device filter. Then: block, which stops the sign-in; grant, which allows it if the requirements are met; and session, which limits what happens next. Every part on the left must match."}
+
 Two facts about where Conditional Access sits matter for design. It runs **after first-factor authentication**, so it isn't a front-line defense against password spray or denial of service, though it can act on the signals those attacks produce.[^c03-network] And it evaluates **token requests**, not sessions in progress: a policy is checked when a user signs in and when an application uses a refresh token to get a new access token, which for modern clients happens about once an hour.[^c03-network] Continuous Access Evaluation (CAE) closes part of that gap. Services that support it, initially Exchange Online, SharePoint Online and Teams, subscribe to critical events (account disabled or deleted, password changed or reset, MFA enabled, refresh tokens revoked, high user risk) and enforce them in near real time, typically within 15 minutes, and enforce IP-location policy changes immediately.[^c03-cae][^c03-cae-resilience]
 
 ## Assignments: the signals a policy tests
@@ -81,6 +83,8 @@ Two conditions need more than a table row.
 
 **Filters for devices** evaluate attributes of a *registered* device. For an unregistered device every property is null, so a rule with a positive operator (`-eq`, `-startsWith`, `-in`) never matches it, and a rule with a negative operator (`-ne`, `-notIn`) always does. Microsoft's guidance is to target unregistered devices with negative operators. Extension attribute values are available at evaluation time only for devices that are Intune-managed, compliant, or Microsoft Entra hybrid joined. Device extension attributes are set through Microsoft Graph, and a filter rule can be up to 3,072 characters.[^c03-device-filter] These are the device's own attributes, separate from the user extension attributes the workbook recommends for personas.
 
+![A positive match never sees an unregistered device; a negative match always does.](../../images/diagrams/b04-access/art/ch03-negative-filter.png){#fig-ch03-negative-filter fig-alt="An unregistered device has an empty label. With a rule that applies if the label is PAW, a positive match, the device slips past because the policy doesn't apply. With a rule that blocks if the label is not PAW, a negative match, the device is blocked because an empty label is not PAW."}
+
 **Authentication flows** use protocol tracking. Once a session has used device code flow, its refresh tokens stay marked, so a policy that blocks device code flow can block later requests in that session even when they use a different flow. Since September 2024 these policies also apply to the Device Registration Service when they target all resources, so a tenant that registers devices with device code flow must exclude that service.[^c03-auth-flows]
 
 ## Access controls: what a policy requires
@@ -122,6 +126,8 @@ An authentication strength names the method combinations a policy accepts. There
 | Multifactor authentication | `00000000-0000-0000-0000-000000000002` | Everything below, plus Temporary Access Pass, password with a second factor (SMS, voice, push, OATH), and federated MFA |
 | Passwordless MFA | `00000000-0000-0000-0000-000000000003` | The phishing-resistant methods, plus Microsoft Authenticator phone sign-in |
 | Phishing-resistant MFA | `00000000-0000-0000-0000-000000000004` | Windows Hello for Business or platform credential, FIDO2 security key (passkey), certificate-based authentication configured as multifactor |
+
+![The three built-in authentication strengths, each accepting a shorter list of methods than the one before.](../../images/diagrams/b04-access/art/ch03-three-strengths.png){#fig-ch03-three-strengths fig-alt="Three built-in authentication strengths, each accepting a shorter list. Multifactor authentication accepts everything below plus a password with a second factor and Temporary Access Pass. Passwordless MFA accepts everything below plus Microsoft Authenticator phone sign-in. Phishing-resistant MFA accepts Windows Hello for Business, a FIDO2 passkey or a certificate, and is the end state for everyone."}
 
 Custom strengths narrow the list further, for example to FIDO2 keys with specific AAGUIDs through a combination configuration.[^c03-auth-strength-graph] Four limits matter in practice:
 
@@ -193,6 +199,8 @@ Report-only is a policy state: the policy is evaluated at every sign-in, its res
 | Report-only: User action required | Conditions matched and the user would have been prompted (MFA, terms of use) |
 | Report-only: Not applied | Conditions didn't match, for example because the user is excluded |
 
+![The four report-only results and what each would have meant for the user.](../../images/diagrams/b04-access/art/ch03-report-only-results.png){#fig-ch03-report-only-results fig-alt="The four report-only results. Success: the user already met the policy and would notice nothing. User action required: the user would have been prompted for MFA or terms of use. Failure: the user would have been stopped; this is what a block looks like. Not applied: the policy did not match, for example because the user is excluded."}
+
 In the sign-in logs and Microsoft Graph these appear as `reportOnlySuccess`, `reportOnlyFailure`, `reportOnlyInterrupted` and `reportOnlyNotApplied`.[^c03-report-only][^c03-applied-graph]
 
 Three limits apply. Policies scoped to user actions can't run in report-only. A report-only policy that requires a compliant device can still prompt users on macOS, iOS and Android to pick a device certificate, so Microsoft advises excluding those platforms from report-only compliance policies. And GPS-based named locations prompt users for location even in report-only.[^c03-report-only][^c03-network]
@@ -209,6 +217,8 @@ Microsoft recommends excluding two kinds of account from policies: emergency acc
 - **Test the exclusion, not just the policy.** An excluded user can still be prompted by another policy. Microsoft's test guidance is explicit about checking that.[^c03-plan]
 
 The opposite failure is quieter. A policy that *includes* a dynamic group misses every user whose attribute is empty, so incomplete attributes are an exclusion nobody approved. The program's baseline policies include all users and exclude narrowly for that reason, and attribute completeness is checked before any attribute-scoped policy is enforced ([Chapter 01](01-access-is-a-policy-decision.md); [Book 03](../b03-hr-identity/index.md)).
+
+![Three ways a user ends up outside a policy: permanent, temporary, and by accident.](../../images/diagrams/b04-access/art/ch03-exclusions.png){#fig-ch03-exclusions fig-alt="Three ways to be outside a policy. Permanent: the emergency access group is out of policies that block or restrict sign-in, and is the only permanent exclusion. Temporary: a governed group, never a named user, with an owner, a reason, an expiry and a review. Accidental: a user with an empty attribute misses the dynamic group and nobody approved it; the fix is to include all users and exclude narrowly."}
 
 ::: {.callout-note}
 ## Open items in this chapter
@@ -244,6 +254,8 @@ Microsoft recommends a naming standard that shows a sequence number, the resourc
 | Population | A persona, a sub-population of one, or `AllUsers` (all users minus the emergency access group) or `Members` (all users minus guest and external user types) | `Admins`, `Internals`, `WebOnly` |
 | Resource or condition | What narrows the policy, omitted when it's all resources with no condition | `HighUserRisk`, `OfficeApps`, `ProductionApps` |
 | Control | The response | `Block`, `RequirePhishResistantMFA` |
+
+![The parts of a policy name.](../../images/diagrams/b04-access/art/ch03-policy-name.png){#fig-ch03-policy-name fig-alt="The policy name CA007-Internals-RequireCompliantOrHybridDevice, taken apart. Number, CA007: a label and not an order, never reused. Population, Internals: a persona, a group inside one, or everyone. Control, RequireCompliantOrHybridDevice: what the policy does. Some names have a fourth part, the resource or condition, before the control, as in CA013-AllUsers-HighUserRisk-RequireRemediation."}
 
 Contingency policies follow Microsoft's emergency naming pattern: they're created disabled, begin with `ENABLE IN EMERGENCY`, name the disruption, and carry an order number, for example `EM01 - ENABLE IN EMERGENCY: MFA Disruption [1/4]`.[^c03-plan][^c03-resilient-controls] Policies that target an authentication context instead of users and resources are named for the context, `{Purpose}-c{N}`, and take no library number: `PIM-Activation-c1` gates privileged role activation and `ProtectedActions-c2` gates protected actions ([Chapter 08, Step 6](08-pim-self-request-with-approval.md#step-6-close-the-loop-with-protected-actions)). Groups used by policies are prefixed by purpose: `CA-Persona-` for persona groups, `CA-Access-` for populations allowed to reach a restricted resource, and `CA-Exclude-` for governed exclusions.
 

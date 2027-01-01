@@ -50,7 +50,11 @@ In Microsoft Entra ID, the decision point is Conditional Access. Microsoft descr
 
 In SP 800-207's terms, the program reads the mapping this way. Conditional Access is the policy engine. Entra ID's token issuance plays the policy administrator: it either issues the token the decision allows or refuses. The applications and services that accept only Entra-issued tokens, together with gateways in front of older applications, are the enforcement points. This is the program's interpretation of the architecture, not a mapping Microsoft or NIST publishes, but it explains why the rest of the book treats a Conditional Access policy as the unit of access control.
 
+![Signals feed the policy engine, token issuance carries out the decision, and the applications enforce it.](../../images/diagrams/b04-access/art/ch01-decide-and-enforce.png){#fig-ch01-decide-and-enforce fig-alt="The workbook's reading of NIST SP 800-207 in Microsoft Entra ID, left to right. Signals: user and group, device and location, application, and risk. Policy engine: Conditional Access weighs every signal against policy and decides. Policy administrator: token issuance issues the token the decision allows, or refuses. Enforcement points: applications and gateways accept only tokens that Entra ID issued."}
+
 Two facts about where Conditional Access sits keep the claim honest. First, policies are enforced after first-factor authentication completes. Conditional Access is not a front-line defense against, for example, denial-of-service attacks, though it can use signals from them.[^c01-ca-overview] Second, a decision made at sign-in isn't the end of the story. Continuous Access Evaluation re-evaluates access during an active session when critical events occur, such as an account being disabled, a password reset or token revocation, and when Conditional Access conditions such as network location change, so that policy changes take effect in near real time instead of waiting for the token to expire.[^c01-rbac-best] That is the product's answer to M-22-09's requirement to evaluate active sessions.
+
+![Access is decided at sign-in and decided again when a critical event or condition changes during the session.](../../images/diagrams/b04-access/art/ch01-session-recheck.png){#fig-ch01-session-recheck fig-alt="Conditional Access decides at sign-in, the session is in use, and with continuous access evaluation the decision is made again in near real time. Four examples of what can trigger it: the account is disabled, the password is reset, tokens are revoked, or the network location changes."}
 
 ### How the decision is computed
 
@@ -61,6 +65,8 @@ Conditional Access doesn't work like Group Policy, and administrators who carry 
 3. **Controls inside a policy combine as configured.** A policy can require all of its selected controls or one of them. With "require one of the selected controls," the user is prompted in a defined order until one is satisfied.[^c01-ca-policies]
 4. **Assignments inside a policy combine with AND.** A policy applies only when all of its assignments match.[^c01-ca-policies]
 5. **Exclusions are absolute.** When a user or group is both included and excluded, the exclusion wins.[^c01-ca-users]
+
+![The five rules Conditional Access uses to reach a decision.](../../images/diagrams/b04-access/art/ch01-five-rules.png){#fig-ch01-five-rules fig-alt="The five evaluation rules. One: all must pass, so every policy that applies has to be satisfied. Two: block wins, and one block ends the sign-in. Three: each policy says whether all its controls are needed or any one. Four: a policy applies only if all its assignments match. Five: exclusions win, because excluded beats included, so each exclusion is a hole."}
 
 The last rule is the one that causes damage. Because an exclusion overrides everything, each one is a standing hole in policy, and exclusions accumulate the way Group Policy exceptions did. The only exclusion the program treats as permanent by design is the emergency access group described in [Chapter 02](02-why-standing-privilege-fails.md). Every other exclusion needs an owner, a reason and an expiry. [Chapter 03](03-the-conditional-access-model.md) covers the model in depth, including session controls, authentication strengths and authentication context.
 
@@ -88,6 +94,8 @@ Replacing membership-by-hand with policy doesn't remove the dependency on direct
 
 - **Unpopulated attributes mean policy bypass.** A user or device whose attribute is empty falls outside the dynamic group, and therefore outside every policy that includes only that group. Attributes must be populated and verified before policies that depend on them are enforced, and the baseline policies should include all users and exclude narrowly, rather than include narrowly.
 - **Dynamic membership isn't instant.** Microsoft states that dynamic membership changes are typically processed within a few hours and can take more than 24 hours, depending on tenant size, the number of changes, and the rule's operators.[^c01-dynamic-processing] A mover's access changes when the group catches up, not when HR records the move. Policy design has to tolerate that lag, and urgent removals (a leaver, a compromised account) use account disablement and session revocation, not group recalculation.
+
+![A normal move waits for the group to update; an urgent removal disables the account and revokes its sessions.](../../images/diagrams/b04-access/art/ch01-membership-lag.png){#fig-ch01-membership-lag fig-alt="A normal move: HR records the move, an attribute changes, the dynamic group updates in hours and can take more than 24, and then access changes. An urgent removal, for a leaver or a compromised account, doesn't wait for the group: disable the account and revoke the sessions."}
 
 Where those attributes come from, and how they stay correct through joiners, movers and leavers, is the subject of [Book 03](../b03-hr-identity/index.md).
 

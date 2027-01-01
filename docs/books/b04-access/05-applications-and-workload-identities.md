@@ -67,6 +67,8 @@ An application asks for access to an API as permissions, and the two kinds carry
 | Who can grant it | The user, if the consent policy allows it for that permission; otherwise an administrator | An administrator only |
 | Typical use | Interactive apps, single sign-on, add-ins | Daemons, integrations, connectors, background jobs |
 
+![Delegated permissions stay within a user's own rights; application permissions reach across the tenant.](../../images/diagrams/b04-access/art/ch05-permission-types.png){#fig-ch05-permission-types fig-alt="Delegated permission: the app acts as a signed-in person, and its access is limited to where the person's own rights and the granted scope both allow it, so it reaches what that user could already reach. Application permission: the app acts as itself with no user, limited only by the scope, so it can reach the whole tenant, for example every mailbox. Prefer delegated wherever it works."}
+
 Microsoft's guidance is to request the least permissive permission that works, to prefer delegated access over app-only access wherever possible, and to remove permissions the app no longer uses.[^c05-best-practice] Removing a permission from the app registration doesn't revoke a grant that already exists; an administrator has to revoke it on the enterprise application too.[^c05-update-perms]
 
 The program assigns every commonly requested Microsoft Graph permission a risk level, and that level sets who approves it ([Chapter 06](06-who-decides-access.md#who-approves-admin-consent)). The table is the program's classification, used in security review; it isn't a Microsoft rating.
@@ -117,6 +119,8 @@ Get-MgPolicyPermissionGrantPolicyInclude -PermissionGrantPolicyId 'microsoft-use
 
 The program's setting is the middle option: user consent only for verified-publisher and in-tenant apps, only for permissions classified as low. Everything else goes to the admin consent workflow. One interaction makes this safer than it looks: an app configured to require user assignment always needs admin consent, even when the user consent policy would otherwise allow a user to consent for themselves.[^c05-user-consent] The workbook recommends requiring assignment on every enterprise application ([Chapter 06](06-who-decides-access.md#assignment)), so user consent in practice covers only a narrow set of sign-in permissions. This setting is one of the two ways CISA's Microsoft Entra ID baseline allows an agency to address MS.AAD.5.2v1, "User consent to applications SHALL be restricted": the baseline's more flexible option lets users consent to applications from Microsoft-verified publishers that use permissions an administrator has classified as low risk, and its stricter option allows no user consent at all.[^c05-scuba-consent]
 
+![Users may consent to low-impact permissions only; everything else goes through an admin consent request.](../../images/diagrams/b04-access/art/ch05-who-can-consent.png){#fig-ch05-who-can-consent fig-alt="An app asks for access. If it asks only for low-impact permissions and comes from a verified publisher or is registered in this tenant, the user may consent, which covers sign-in and basic profile. For anything else, or an app that requires assignment, an admin consent request goes through a security review and then approval by risk tier."}
+
 ### Permission classifications
 
 Permission classifications are how a tenant tells the consent policy which permissions are low impact. Entra ID supports Low, plus Medium and High in preview, and only delegated permissions that don't already require admin consent can be classified. Classifying takes Application Administrator or Cloud Application Administrator.[^c05-classify] The program classifies exactly the low row of the table above as Low and leaves everything else unclassified, which keeps it out of user consent.
@@ -141,6 +145,8 @@ Four behaviors of consent grants shape the governance around them:
 - **Granting can also revoke.** Granting tenant-wide admin consent can revoke permissions already granted tenant-wide for that app; permissions users granted for themselves aren't affected.[^c05-grant-admin]
 - **Revoking isn't instant.** When a delegated grant is deleted, access tokens already issued stay valid for their lifetime; only new tokens are refused.[^c05-oauth-delete]
 - **Revoking isn't permanent.** Revoking a permission doesn't stop users from consenting to it again; the app has to stop requesting it, or user consent has to be blocked.[^c05-review-perms]
+
+![What revoking a grant stops at once, and the two gaps it leaves.](../../images/diagrams/b04-access/art/ch05-revoke-gaps.png){#fig-ch05-revoke-gaps fig-alt="When a delegated grant is deleted, new tokens are refused right away. Two gaps remain. Gap one: old tokens still work until each reaches the end of its lifetime. Gap two: users can consent again, unless the app stops asking for the permission or user consent is blocked."}
 
 Grants made programmatically through Microsoft Graph take effect immediately, with no confirmation prompt.[^c05-grant-admin] That's another reason the program treats Graph write access to `oauth2PermissionGrants` and `appRoleAssignedTo` as critical.
 
@@ -285,6 +291,8 @@ An application that isn't a public client needs a credential to prove its identi
 3. **A certificate**, kept in a key vault and issued by a trusted certificate authority rather than self-signed, though a self-signed certificate is still better than a password.[^c05-add-creds]
 4. **Never a client secret.** Microsoft's guidance is not to use password credentials, because they're often mismanaged and easily compromised.[^c05-migrate-secrets]
 
+![Four kinds of application credential, in order of preference.](../../images/diagrams/b04-access/art/ch05-credential-order.png){#fig-ch05-credential-order fig-alt="Four kinds of application credential in order of preference. One, a managed identity, which Azure manages, for workloads on Azure or Azure Arc servers. Two, a federated credential, which trusts a token from the workload's own platform, so there is no secret. Three, a certificate from a trusted authority, kept in a key vault, for 180 days at most. Four, a client secret, blocked for new apps and allowed only by time-limited exception."}
+
 The same guidance says to keep no credentials on public clients, to remove unused credentials, to roll credentials over often, not to share them across apps or pile many onto one app, and to scan pipelines so credentials never reach a code repository.[^c05-best-practice][^c05-unused-creds]
 
 ### Enforcing the order with app management policies
@@ -325,6 +333,8 @@ The conventions are [Book 00, Appendix D](../b00-orientation/appendix-d-control-
 | Day-two ownership | The identity governance office owns the policy and the exceptions; [Book 15](../b15-day2-operations/index.md) holds the help-desk path for an app owner whose credential change is refused |
 
 One property keeps the risk of this rollout low. Neither the tenant default policy nor an app's own policy blocks token issuance for an existing application: an app that doesn't meet the policy keeps working, and only the create or update operation that would break the rule is refused.[^c05-p4-amp-tokens] The help-desk load falls on the next credential rotation, not on the day of enforcement, which is when the backout triggers below are read.
+
+![A credential policy leaves running apps alone and refuses only the next change that breaks the rule.](../../images/diagrams/b04-access/art/ch05-policy-refuses-changes.png){#fig-ch05-policy-refuses-changes fig-alt="What a credential policy does to an app that breaks the rule. Today the app keeps working, because the policy never stops a token for an existing app. At its next credential change, a new secret is refused, which is when the help desk hears about it, and a 180-day certificate is accepted."}
 
 **Change safety**
 
@@ -398,6 +408,8 @@ Workload identity federation lets an app registration or a user-assigned managed
 
 Federation moves the trust decision rather than removing it. Approving a federated credential is approving every workload the external issuer will vouch for under that subject, so the program treats a new federated credential as a change of credential that needs the owner's and the governance office's approval, and records the issuer and subject in the application registry.
 
+![How a workload exchanges its own platform's token for a Microsoft Entra access token.](../../images/diagrams/b04-access/art/ch05-federation.png){#fig-ch05-federation fig-alt="Workload identity federation in four steps. A workload runs elsewhere, such as in GitHub Actions, Kubernetes or Google Cloud. Its own platform vouches for it by issuing a token that names the workload. Microsoft Entra ID checks the issuer, subject and audience. The result is an access token for the app or managed identity. You are trusting the issuer: anything it vouches for under that subject gets in, so the owner and the governance office approve each federated credential."}
+
 ## Conditional Access for workload identities
 
 Conditional Access can target service principals directly. Microsoft notes why workload identities need it: they can't perform multifactor authentication, often have no formal lifecycle, and have to store their credentials somewhere.[^c05-ca-wid] A workload identity policy can block a service principal:[^c05-ca-wid]
@@ -411,6 +423,8 @@ Block is the only grant control. Policies can run in report-only mode first, and
 - Creating or modifying these policies requires Workload ID Premium licenses. Without them, existing policies keep working but can't be changed.
 - Policies apply only to single-tenant service principals registered in the tenant. Microsoft and third-party SaaS apps, multitenant apps and managed identities aren't covered.
 - A policy assigned to a group that contains a service principal isn't enforced for it; the service principal has to be assigned to the policy directly.
+
+![Which workload identities a Conditional Access policy can block.](../../images/diagrams/b04-access/art/ch05-workload-coverage.png){#fig-ch05-workload-coverage fig-alt="Which workload identities Conditional Access can block. A single-tenant service principal assigned to the policy directly is covered. A service principal assigned through a group is not enforced. A managed identity is not covered; use access reviews instead. A multitenant or SaaS app, from Microsoft or a third party, is not covered."}
 
 [Book 02, Chapter 09](../b02-identity/09-building-the-entra-target.md#conditional-access-for-workload-identities) states the same limits. In this book, location policies for workload identities are part of the policy library in [Chapter 07](07-the-conditional-access-policy-library.md).
 

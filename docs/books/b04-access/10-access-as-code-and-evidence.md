@@ -105,6 +105,8 @@ The table summarizes the tool references cited above. The program's reference ch
 - **Drift detection:** Tenant configuration monitoring for every class it covers, because it runs inside the service and needs no pipeline to stay healthy; a scheduled read-only comparison (Terraform plan or a Microsoft365DSC export compared with the repository) for access reviews and Lifecycle Workflows.
 - **Backup export:** Entra Exporter weekly, stored separately from the baselines, as Microsoft advises.
 
+![The recommended choice of tools: one writes, one watches, and one backs up.](../../images/diagrams/b04-access/art/ch10-write-watch-backup.png){#fig-ch10-write-watch-backup fig-alt="The recommended choice of tools. Write: Microsoft365DSC is the only tool that applies changes from the repository. Watch: the tenant configuration monitor compares the tenant with the baseline every six hours. Back up: Entra Exporter makes a weekly copy kept apart from the baselines. The monitor does not cover access reviews and Lifecycle Workflows, so a daily read-only comparison does."}
+
 ## Illustrative code
 
 ::: {.callout-warning}
@@ -309,6 +311,10 @@ The repository is the only normal path to production. The rules below are design
 5. **Emergency changes.** During an incident, an administrator may change a policy in the portal under a PIM activation with a ticket number as justification. The change is back-ported to the repository within one business day. Until then the drift monitor reports it, which is the point: an emergency change that never reaches the repository stays visible.
 6. **Rollback is a revert.** Undoing a change means reverting its commit and redeploying, so the rollback has the same record as the change.
 
+![The pipeline identity and the four guards around it.](../../images/diagrams/b04-access/art/ch10-pipeline-tier0.png){#fig-ch10-pipeline-tier0 fig-alt="The pipeline identity is a service principal that applies every approved change to the tenant, so it is a Tier 0 asset. Four guards: no secret, because it uses workload identity federation; few permissions, only what its objects need; two owners, with permissions reviewed monthly; and known places only, because Conditional Access limits where it signs in from."}
+
+![An emergency change stays visible as drift until it reaches the repository.](../../images/diagrams/b04-access/art/ch10-emergency-change.png){#fig-ch10-emergency-change fig-alt="An emergency change in four steps. During an incident, an administrator changes a policy in the portal under PIM with a ticket number. Within hours the monitor reports it as drift, until someone closes it. Within one business day it goes back to the repository through a pull request reviewed by a second person. At the next run the drift closes because the tenant and the repository match again."}
+
 ## Drift detection and closure
 
 Code governs the policy, but a Global Administrator can still change the tenant directly. Drift detection is the control that catches those changes, and the design rule is the program's own: close each finding at the source, never by editing the copy. [Book 03, Chapter 11](../b03-hr-identity/11-drift-metrics-and-evidence.md) closes findings the same way, at the right end.
@@ -324,6 +330,8 @@ Every drift is one of two things, and the issue records which:
 
 - **Unauthorized or accidental.** Redeploy the repository's version, which closes the drift on the next monitor run, and investigate who made the change from the audit log.[^c10-misconfig]
 - **Intended but not yet in code.** Usually an emergency change. Back-port it through a pull request, which updates the baseline. Export the monitor's results first, because a baseline update deletes them.
+
+![The two kinds of drift, and which side each one corrects.](../../images/diagrams/b04-access/art/ch10-two-drifts.png){#fig-ch10-two-drifts fig-alt="When the tenant and the repository differ, the drift is one of two things. Nobody approved it, so it is unauthorized or accidental: fix the tenant by redeploying the repository version, and find out who made the change. It was intended, usually an emergency change: fix the repository by exporting the monitor results first and then opening a pull request."}
 
 A drift open for more than one business day is reported to the governance office. A drift on a Tier 0 object (an emergency access exclusion removed, a PIM approval rule relaxed) is a security incident.
 
