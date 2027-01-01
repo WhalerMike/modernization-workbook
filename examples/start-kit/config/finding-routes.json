@@ -199,9 +199,9 @@
       "ready": "The class's fix is made under a change record with a CA backup first. The Defender for Identity assessment shows no exposed entities after its 24-hour refresh, or ESC5 passes a manual re-check, and a legitimate request still succeeds.",
       "confidence": "high",
       "evidence": [
-        "docs/books/b07-pki/03-hardening-what-stays.md:254 — Every row is a migration blocker until it's verified closed.",
+        "docs/books/b07-pki/03-hardening-what-stays.md:260 — Every row is a migration blocker until it's verified closed.",
         "docs/books/b07-pki/03-hardening-what-stays.md:33 — remediated and verified before any certificate workload migrates",
-        "docs/books/b07-pki/03-hardening-what-stays.md:273 — ready for closure when every applicable state has evidence"
+        "docs/books/b07-pki/03-hardening-what-stays.md:281 — ready for closure when every applicable state has evidence"
       ],
       "note": "Book 02 Chapter 08 hands PKI remediation to the PKI owner; the per-class fixes are under the ESC taxonomy's subsections."
     },
