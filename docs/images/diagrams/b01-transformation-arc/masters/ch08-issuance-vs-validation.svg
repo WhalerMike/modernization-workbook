@@ -5,18 +5,18 @@
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch08-issuance-vs-validation</fmw:id>
   <fmw:status>draft</fmw:status>
-  <fmw:version>2</fmw:version>
+  <fmw:version>3</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/08-access-plane.md</fmw:used-in>
   <fmw:source>docs/books/b01-transformation-arc/08-access-plane.md</fmw:source>
   <fmw:source>docs/images/diagrams/b01-transformation-arc/art/ch08-issuance-vs-validation.png</fmw:source>
 </metadata>
-<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0a4a9c"/></linearGradient></defs>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-deep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#115a9e"/><stop offset="1" stop-color="#0a437f"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient></defs>
 <rect id="background" width="1024" height="1536" fill="#ffffff"/>
 <g id="heading" data-name="heading">
-<text x="512" y="46" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#0b2a5b" text-anchor="middle" letter-spacing="-0.7">Certificate issuance and sign-in validation</text>
-<text x="510" y="76" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="21.5" font-weight="600" fill="#0b2a5b" text-anchor="middle">Separate paths with a common trust foundation</text>
-<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.4" text-anchor="middle"><tspan x="508" y="108" font-weight="400" fill="#24499a">Issuance creates the certificate. Sign-in validation uses the certificate.</tspan><tspan x="508" y="133.02" font-weight="400" fill="#24499a">They are different processes that should use the same trusted CAs.</tspan></text>
+<text x="512" y="46" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="35.7" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Certificate issuance and sign-in validation</text>
+<text x="510" y="76" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="600" fill="#0b2a5b" text-anchor="middle">Separate paths with a common trust foundation</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.32" text-anchor="middle"><tspan x="508" y="108" font-weight="400" fill="#1f3f9a">Issuance creates the certificate. Sign-in validation uses the certificate.</tspan><tspan x="508" y="133.02" font-weight="400" fill="#1f3f9a">They are different processes that should use the same trusted CAs.</tspan></text>
 </g>
 <g id="divider" data-name="divider">
 <g id="connector-1">
@@ -30,54 +30,54 @@
 <rect x="5" y="157" width="470" height="1213" rx="10" fill="#0b2a5b" opacity=".05"/>
 <rect x="6" y="156.5" width="468" height="1211.5" rx="9" fill="#0b2a5b" opacity=".08"/>
 <rect x="6" y="155" width="468" height="1210" rx="9" fill="#eff7fe" stroke="#4d93e0" stroke-width="1.7"/>
-<circle cx="45" cy="189" r="24" fill="#0b5cb8"/>
-<text x="45" y="197.64" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff" text-anchor="middle">1</text>
-<text x="91" y="193" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#0a4a9c" letter-spacing="-0.5">Certificate issuance path</text>
-<text x="91" y="221" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.6" font-weight="400" fill="#1f2a44">Creates and delivers the certificate.</text>
+<circle cx="45" cy="189" r="24" fill="#1158dc"/>
+<text x="45" y="197.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="91" y="193" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8" letter-spacing="-.1">Certificate issuance path</text>
+<text x="91" y="221" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.53" font-weight="400" fill="#1f2a44">Creates and delivers the certificate.</text>
 <rect x="22" y="240" width="440" height="330" rx="8" fill="#fff" stroke="#bcd7f3" stroke-width="1.3"/>
-<text x="38" y="270" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18"><tspan font-weight="700" fill="#0b2a5b">Issuing authorities</tspan><tspan dx="6" font-weight="400" font-size="16" fill="#1f2a44">(choose the right issuer)</tspan></text>
+<text x="38" y="270" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9"><tspan font-weight="700" fill="#0b2a5b">Issuing authorities</tspan><tspan dx="6" font-weight="400" font-size="16.8" fill="#1f2a44">(choose the right issuer)</tspan></text>
 <rect x="30" y="290" width="134" height="272" rx="7" fill="#e6f7ee" stroke="#22a86d" stroke-width="1.5"/>
-<g id="icon-cloud-enterprise-smartcard-1" data-fmw-icon="cloud-enterprise/smartcard.svg" data-fmw-icon-sha256="a525f00a070ddcfed9ab75984442399d6b686c2e0fc11aae99a299b4d60e2273" transform="translate(61.80 293.71) scale(0.87033)"><path fill="#2A3282" d="M8.4,21.3v40.8h64.1V21.3H8.4z M65.5,53.4H42.5V29.8h23.1V53.4z"/><rect x="43.9" y="31" fill="#2A3282" width="5.2" height="5.5"/><rect x="51.3" y="31" fill="#2A3282" width="5.2" height="5.5"/><rect x="58.8" y="31" fill="#2A3282" width="5.2" height="5.5"/><rect x="43.9" y="46.8" fill="#2A3282" width="5.2" height="5.5"/><rect x="43.9" y="38.4" fill="#2A3282" width="20.1" height="6.4"/><rect x="51.4" y="46.8" fill="#2A3282" width="5.2" height="5.5"/><rect x="58.8" y="46.8" fill="#2A3282" width="5.2" height="5.5"/></g>
-<text x="97" y="386" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.6" font-weight="700" fill="#076540" text-anchor="middle">Federal PKI</text>
-<text x="97" y="408" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15.4" font-weight="400" fill="#1f2a44" text-anchor="middle">(PIV issuer)</text>
-<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.6"><tspan x="38" y="440" font-weight="400" fill="#1f2a44">Issues PIV cards</tspan><tspan x="38" y="458.5" font-weight="400" fill="#1f2a44">(smart cards)</tspan></text>
-<rect x="171" y="290" width="138" height="272" rx="7" fill="#f0eafe" stroke="#8a63ea" stroke-width="1.5"/>
-<g id="icon-microsoft-365-certificate-1" data-fmw-icon="microsoft-365/certificate.svg" data-fmw-icon-sha256="2e46399dbae8449a1a10d96a2e7eee685be9f9e32bae50979bd548af4c1d77d0" transform="translate(206.54 295.14) scale(1.39430)"><path d="M3.99805 28.0013C3.99805 23.5823 7.58035 20 11.9993 20C16.4183 20 20.0006 23.5823 20.0006 28.0013C20.0006 32.4203 16.4183 36.0026 11.9993 36.0026C7.58035 36.0026 3.99805 32.4203 3.99805 28.0013Z" fill="#0078D4"/><path d="M11.9993 38.0026C14.2515 38.0026 16.3297 37.2582 18.0015 36.002L17.9985 42.4974L17.9846 42.7061C17.8392 43.7892 16.5751 44.3808 15.6393 43.727L12 41.1824L8.35933 43.727L8.18037 43.8352C7.2092 44.3363 6.0002 43.639 6.0002 42.4974L6.00115 36.005C7.67225 37.2594 9.74899 38.0026 11.9993 38.0026Z" fill="#2A446F"/><path fill-rule="evenodd" clip-rule="evenodd" d="M9.5 6C6.46243 6 4 8.46243 4 11.5V21.999C5.82446 19.5707 8.7288 18 12 18C17.5228 18 22 22.4772 22 28C22 30.2516 21.2558 32.3295 20 34.001V36H38.5C41.5376 36 44 33.5376 44 30.5V11.5C44 8.46243 41.5376 6 38.5 6H9.5ZM34.5 14H13.5C12.6716 14 12 14.6716 12 15.5C12 16.3284 12.6716 17 13.5 17H34.5C35.3284 17 36 16.3284 36 15.5C36 14.6716 35.3284 14 34.5 14ZM25.5 24C24.6716 24 24 24.6716 24 25.5C24 26.3284 24.6716 27 25.5 27H34.5C35.3284 27 36 26.3284 36 25.5C36 24.6716 35.3284 24 34.5 24H25.5Z" fill="#2A446F"/></g>
-<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.6" text-anchor="middle"><tspan x="240" y="386" font-weight="700" fill="#5b2fc0">Standalone or</tspan><tspan x="240" y="406.58" font-weight="700" fill="#5b2fc0">third-party CA</tspan></text>
-<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.6"><tspan x="179" y="440" font-weight="400" fill="#1f2a44">Issues user, server,</tspan><tspan x="179" y="458.5" font-weight="400" fill="#1f2a44">and application</tspan><tspan x="179" y="476.99" font-weight="400" fill="#1f2a44">certificates</tspan></text>
+<g id="icon-card-1" data-fmw-original="fmw:color:card" transform="translate(66.31 299.31) scale(1.28)"><rect x="2" y="8" width="44" height="32" rx="4.5" fill="url(#ci-green)"/><rect x="7" y="15" width="11" height="9" rx="1.8" fill="#ffd35c"/><path d="M7 19.5H18M12.5 15V24" fill="none" stroke="#b98a12" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/><rect x="7" y="30" width="18" height="3" rx="1.5" fill="#e6f7ee"/><circle cx="36" cy="18" r="4.4" fill="#e6f7ee"/><path d="M28.5 31.5C28.5 26.5 31.5 24.6 36 24.6S43.5 26.5 43.5 31.5Z" fill="#e6f7ee"/></g>
+<text x="97" y="386" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43" font-weight="700" fill="#076540" text-anchor="middle">Federal PKI</text>
+<text x="97" y="408" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.17" font-weight="400" fill="#1f2a44" text-anchor="middle">(PIV issuer)</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28"><tspan x="38" y="440" font-weight="400" fill="#1f2a44">Issues PIV cards</tspan><tspan x="38" y="458.5" font-weight="400" fill="#1f2a44">(smart cards)</tspan></text>
+<rect x="171" y="290" width="138" height="272" rx="7" fill="#f0eafe" stroke="#8250f0" stroke-width="1.5"/>
+<g id="icon-fluent-certificate-32-filled-1" data-fmw-icon="fluent/certificate_32_filled.svg" data-fmw-icon-sha256="559ebfa2beebc13a7077a8b590a60d27c191135b70baabb17acd16af3bf966c7" transform="translate(206.99 296.99) scale(2.06320)" fill="url(#ci-purple)"><path d="M5.25 4A3.25 3.25 0 0 0 2 7.25v7.92a6.99 6.99 0 0 1 11.5 7.94V25h13.25c1.8 0 3.25-1.46 3.25-3.25V7.25C30 5.45 28.54 4 26.75 4zM9 10h14a1 1 0 1 1 0 2H9a1 1 0 1 1 0-2m7 8a1 1 0 0 1 1-1h6a1 1 0 1 1 0 2h-6a1 1 0 0 1-1-1m-3 1.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0m-1 5.36a7 7 0 0 1-9 0V29a1 1 0 0 0 1.53.85L7.5 28l2.97 1.85A1 1 0 0 0 12 29z"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43" text-anchor="middle"><tspan x="240" y="386" font-weight="700" fill="#5a1fcf">Standalone or</tspan><tspan x="240" y="406.58" font-weight="700" fill="#5a1fcf">third-party CA</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28"><tspan x="179" y="440" font-weight="400" fill="#1f2a44">Issues user, server,</tspan><tspan x="179" y="458.5" font-weight="400" fill="#1f2a44">and application</tspan><tspan x="179" y="476.99" font-weight="400" fill="#1f2a44">certificates</tspan></text>
 <rect x="316" y="290" width="137" height="272" rx="7" fill="#e4f1fe" stroke="#4d93e0" stroke-width="1.5"/>
 <g id="icon-intune-1" data-icon-id="microsoft:azure:intune" data-icon-sha256="a90c553f57031340c6ef44e3773c0a49249f9783eb26d83a6590b95c5370fb04" transform="translate(353.5 299) scale(3.44444)">
 <defs><linearGradient id="icon-intune-1-aaede26b-698f-4a65-b6db-859d207e2da6" x1="8.05" y1="11.32" x2="8.05" y2="1.26" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0078d4" /><stop offset="0.82" stop-color="#5ea0ef" /></linearGradient><linearGradient id="icon-intune-1-bc54987f-34ba-4701-8ce4-6eca10aff9e9" x1="8.05" y1="15.21" x2="8.05" y2="11.32" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1490df" /><stop offset="0.98" stop-color="#1f56a3" /></linearGradient><linearGradient id="icon-intune-1-a5434fd8-c18c-472c-be91-f2aa070858b7" x1="8.05" y1="7.87" x2="8.05" y2="4.94" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#d2ebff" /><stop offset="1" stop-color="#f0fffd" /></linearGradient></defs><rect x="0.5" y="1.26" width="15.1" height="10.06" rx="0.5" fill="url(#icon-intune-1-aaede26b-698f-4a65-b6db-859d207e2da6)" /><rect x="1.34" y="2.1" width="13.42" height="8.39" rx="0.28" fill="#fff" /><path d="M11.08,14.37c-1.5-.23-1.56-1.31-1.55-3h-3c0,1.74-.06,2.82-1.55,3a.87.87,0,0,0-.74.84h7.54A.88.88,0,0,0,11.08,14.37Z" fill="url(#icon-intune-1-bc54987f-34ba-4701-8ce4-6eca10aff9e9)" /><path d="M17.17,5.91H10.29a2.31,2.31,0,1,0,0,.92H11v9.58a.33.33,0,0,0,.33.33h5.83a.33.33,0,0,0,.33-.33V6.24A.33.33,0,0,0,17.17,5.91Z" fill="#32bedd" /><rect x="11.62" y="6.82" width="5.27" height="8.7" rx="0.12" fill="#fff" /><circle cx="8.05" cy="6.41" r="1.46" opacity="0.9" fill="url(#icon-intune-1-a5434fd8-c18c-472c-be91-f2aa070858b7)" /><path d="M14.88,10.82,13.76,9.7a.06.06,0,0,0-.1.05v.68a.06.06,0,0,1-.06.06H11v.83H13.6a.06.06,0,0,1,.06.06v.69a.06.06,0,0,0,.1,0L14.88,11A.12.12,0,0,0,14.88,10.82Z" fill="#0078d4" />
 </g>
-<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.6" text-anchor="middle"><tspan x="384.5" y="386" font-weight="700" fill="#0a4a9c">Microsoft</tspan><tspan x="384.5" y="406.58" font-weight="700" fill="#0a4a9c">Cloud PKI</tspan></text>
-<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.6"><tspan x="324" y="440" font-weight="400" fill="#1f2a44">Issues device</tspan><tspan x="324" y="458.5" font-weight="400" fill="#1f2a44">certificates to</tspan><tspan x="324" y="476.99" font-weight="400" fill="#1f2a44">Intune-enrolled</tspan><tspan x="324" y="495.49" font-weight="400" fill="#1f2a44">devices (SCEP)</tspan></text>
-<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="12.6"><tspan x="324" y="518" font-weight="400" fill="#1f2a44">Not for smart cards,</tspan><tspan x="324" y="534.38" font-weight="400" fill="#1f2a44">domain controllers,</tspan><tspan x="324" y="550.76" font-weight="400" fill="#1f2a44">or servers</tspan></text>
-<path d="M93 563V594Q93 600 99 600H381Q387 600 387 594V563M240 563V600" stroke="#0b5cb8" stroke-width="3.4" fill="none"/>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43" text-anchor="middle"><tspan x="384.5" y="386" font-weight="700" fill="#0b3fb8">Microsoft</tspan><tspan x="384.5" y="406.58" font-weight="700" fill="#0b3fb8">Cloud PKI</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.28"><tspan x="324" y="440" font-weight="400" fill="#1f2a44">Issues device</tspan><tspan x="324" y="458.5" font-weight="400" fill="#1f2a44">certificates to</tspan><tspan x="324" y="476.99" font-weight="400" fill="#1f2a44">Intune-enrolled</tspan><tspan x="324" y="495.49" font-weight="400" fill="#1f2a44">devices (SCEP)</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.23"><tspan x="324" y="518" font-weight="400" fill="#1f2a44">Not for smart cards,</tspan><tspan x="324" y="534.38" font-weight="400" fill="#1f2a44">domain controllers,</tspan><tspan x="324" y="550.76" font-weight="400" fill="#1f2a44">or servers</tspan></text>
+<path d="M93 563V594Q93 600 99 600H381Q387 600 387 594V563M240 563V600" stroke="#1158dc" stroke-width="3.4" fill="none"/>
 <g id="connector-4">
-<path d="M240 660L232.74 645.04L240 648.63L247.26 645.04Z" fill="#0b5cb8"/>
-<path d="M240 600L240 649.53" stroke="#0b5cb8" stroke-width="4.4" fill="none" stroke-linecap="round"/></g>
+<path d="M240 660L232.74 645.04L240 648.63L247.26 645.04Z" fill="#1158dc"/>
+<path d="M240 600L240 649.53" stroke="#1158dc" stroke-width="4.4" fill="none" stroke-linecap="round"/></g>
 <rect x="40" y="663" width="402" height="173" rx="8" fill="#fff" stroke="#4d93e0" stroke-width="1.5"/>
-<g id="icon-microsoft-365-certificate-2" data-fmw-icon="microsoft-365/certificate.svg" data-fmw-icon-sha256="2e46399dbae8449a1a10d96a2e7eee685be9f9e32bae50979bd548af4c1d77d0" transform="translate(54.58 698.64) scale(1.93403)"><path d="M3.99805 28.0013C3.99805 23.5823 7.58035 20 11.9993 20C16.4183 20 20.0006 23.5823 20.0006 28.0013C20.0006 32.4203 16.4183 36.0026 11.9993 36.0026C7.58035 36.0026 3.99805 32.4203 3.99805 28.0013Z" fill="#0078D4"/><path d="M11.9993 38.0026C14.2515 38.0026 16.3297 37.2582 18.0015 36.002L17.9985 42.4974L17.9846 42.7061C17.8392 43.7892 16.5751 44.3808 15.6393 43.727L12 41.1824L8.35933 43.727L8.18037 43.8352C7.2092 44.3363 6.0002 43.639 6.0002 42.4974L6.00115 36.005C7.67225 37.2594 9.74899 38.0026 11.9993 38.0026Z" fill="#2A446F"/><path fill-rule="evenodd" clip-rule="evenodd" d="M9.5 6C6.46243 6 4 8.46243 4 11.5V21.999C5.82446 19.5707 8.7288 18 12 18C17.5228 18 22 22.4772 22 28C22 30.2516 21.2558 32.3295 20 34.001V36H38.5C41.5376 36 44 33.5376 44 30.5V11.5C44 8.46243 41.5376 6 38.5 6H9.5ZM34.5 14H13.5C12.6716 14 12 14.6716 12 15.5C12 16.3284 12.6716 17 13.5 17H34.5C35.3284 17 36 16.3284 36 15.5C36 14.6716 35.3284 14 34.5 14ZM25.5 24C24.6716 24 24 24.6716 24 25.5C24 26.3284 24.6716 27 25.5 27H34.5C35.3284 27 36 26.3284 36 25.5C36 24.6716 35.3284 24 34.5 24H25.5Z" fill="#2A446F"/></g>
-<text x="172" y="692" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20.5" font-weight="700" fill="#0a4a9c">Issue certificate</text>
+<g id="icon-fluent-certificate-32-filled-2" data-fmw-icon="fluent/certificate_32_filled.svg" data-fmw-icon-sha256="559ebfa2beebc13a7077a8b590a60d27c191135b70baabb17acd16af3bf966c7" transform="translate(55.21 701.21) scale(2.86186)" fill="url(#ci-blue)"><path d="M5.25 4A3.25 3.25 0 0 0 2 7.25v7.92a6.99 6.99 0 0 1 11.5 7.94V25h13.25c1.8 0 3.25-1.46 3.25-3.25V7.25C30 5.45 28.54 4 26.75 4zM9 10h14a1 1 0 1 1 0 2H9a1 1 0 1 1 0-2m7 8a1 1 0 0 1 1-1h6a1 1 0 1 1 0 2h-6a1 1 0 0 1-1-1m-3 1.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0m-1 5.36a7 7 0 0 1-9 0V29a1 1 0 0 0 1.53.85L7.5 28l2.97 1.85A1 1 0 0 0 12 29z"/></g>
+<text x="172" y="692" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="700" fill="#0b3fb8">Issue certificate</text>
 <circle cx="176.1" cy="721.59" r="2.79" fill="#1f2a44"/>
-<text x="187.58" y="727" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.4" font-weight="400" fill="#1f2a44">Create and sign X.509 certificate</text>
+<text x="187.58" y="727" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.22" font-weight="400" fill="#1f2a44">Create and sign X.509 certificate</text>
 <circle cx="176.1" cy="746.19" r="2.79" fill="#1f2a44"/>
-<text x="187.58" y="751.6" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.4" font-weight="400" fill="#1f2a44">Include identity information</text>
+<text x="187.58" y="751.6" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.22" font-weight="400" fill="#1f2a44">Include identity information</text>
 <circle cx="176.1" cy="770.79" r="2.79" fill="#1f2a44"/>
-<text x="187.58" y="776.2" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.4" font-weight="400" fill="#1f2a44">Set validity period</text>
+<text x="187.58" y="776.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.22" font-weight="400" fill="#1f2a44">Set validity period</text>
 <circle cx="176.1" cy="795.39" r="2.79" fill="#1f2a44"/>
-<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.4"><tspan x="187.58" y="800.8" font-weight="400" fill="#1f2a44">Publish revocation information</tspan><tspan x="187.58" y="822.12" font-weight="400" fill="#1f2a44">(CRL)</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.22"><tspan x="187.58" y="800.8" font-weight="400" fill="#1f2a44">Publish revocation information</tspan><tspan x="187.58" y="822.12" font-weight="400" fill="#1f2a44">(CRL)</tspan></text>
 <g id="connector-5">
-<path d="M240 900L232.74 885.04L240 888.63L247.26 885.04Z" fill="#0b5cb8"/>
-<path d="M240 838L240 889.53" stroke="#0b5cb8" stroke-width="4.4" fill="none" stroke-linecap="round"/></g>
+<path d="M240 900L232.74 885.04L240 888.63L247.26 885.04Z" fill="#1158dc"/>
+<path d="M240 838L240 889.53" stroke="#1158dc" stroke-width="4.4" fill="none" stroke-linecap="round"/></g>
 <rect x="27" y="903" width="427" height="214" rx="8" fill="#fff" stroke="#4d93e0" stroke-width="1.5"/>
-<text x="240" y="932" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="21.5" font-weight="700" fill="#0a4a9c" text-anchor="middle">Deliver to subject</text>
+<text x="240" y="932" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.57" font-weight="700" fill="#0b3fb8" text-anchor="middle">Deliver to subject</text>
 <rect x="37" y="948" width="112" height="152" rx="7" fill="#dcecfd" stroke="#dcecfd" stroke-width="1"/>
-<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" text-anchor="middle"><tspan x="93" y="1048" font-weight="700" fill="#0b2a5b">Smart card</tspan><tspan x="93" y="1067.5" font-weight="700" fill="#0b2a5b">(PIV)</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75" text-anchor="middle"><tspan x="93" y="1048" font-weight="700" fill="#0b2a5b">Smart card</tspan><tspan x="93" y="1067.5" font-weight="700" fill="#0b2a5b">(PIV)</tspan></text>
 <rect x="159" y="948" width="142" height="152" rx="7" fill="#dcecfd" stroke="#dcecfd" stroke-width="1"/>
-<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" text-anchor="middle"><tspan x="230" y="1048" font-weight="700" fill="#0b2a5b">Device certificate</tspan><tspan x="230" y="1067.5" font-weight="700" fill="#0b2a5b">(Intune/SCEP)</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75" text-anchor="middle"><tspan x="230" y="1048" font-weight="700" fill="#0b2a5b">Device certificate</tspan><tspan x="230" y="1067.5" font-weight="700" fill="#0b2a5b">(Intune/SCEP)</tspan></text>
 <rect x="311" y="948" width="135" height="152" rx="7" fill="#dcecfd" stroke="#dcecfd" stroke-width="1"/>
-<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15" text-anchor="middle"><tspan x="378.5" y="1048" font-weight="700" fill="#0b2a5b">Server or</tspan><tspan x="378.5" y="1067.5" font-weight="700" fill="#0b2a5b">application</tspan><tspan x="378.5" y="1087" font-weight="700" fill="#0b2a5b">certificate</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="15.75" text-anchor="middle"><tspan x="378.5" y="1048" font-weight="700" fill="#0b2a5b">Server or</tspan><tspan x="378.5" y="1067.5" font-weight="700" fill="#0b2a5b">application</tspan><tspan x="378.5" y="1087" font-weight="700" fill="#0b2a5b">certificate</tspan></text>
 <g id="smart-card-1" data-fmw-original="fmw:identity:smart-card">
 <rect x="56" y="976" width="76" height="47.12" rx="5.32" fill="#0b2a5b" opacity=".2"/>
 <rect x="56" y="974" width="76" height="47.12" rx="5.32" fill="url(#hB)"/>
@@ -86,46 +86,72 @@
 <rect x="95.52" y="986.72" width="24.32" height="4.24" rx="1.5" fill="#dcecff"/>
 <rect x="95.52" y="996.62" width="16.72" height="3.3" rx="1.5" fill="#9cc6f2"/>
 </g>
-<g id="icon-microsoft-365-laptop-1" data-fmw-icon="microsoft-365/laptop.svg" data-fmw-icon-sha256="7f0588a9a9e3db5d2ac73750909e396ee19ea4a7dc0ff89989b97ace18db9d80" transform="translate(195.36 960.36) scale(1.44315)"><path d="M6.85653 14.1429C6.85653 12.0126 8.58343 10.2857 10.7137 10.2857H37.2865C39.4167 10.2857 41.1436 12.0126 41.1436 14.1429V29.5714C41.1436 31.7017 39.4167 33.4286 37.2865 33.4286H10.7137C8.58343 33.4286 6.85653 31.7017 6.85653 29.5714V14.1429ZM4.7143 35.1429C4.00422 35.1429 3.42859 35.7185 3.42859 36.4286C3.42859 37.1387 4.00422 37.7143 4.7143 37.7143H43.2857C43.9958 37.7143 44.5714 37.1387 44.5714 36.4286C44.5714 35.7185 43.9958 35.1429 43.2857 35.1429H4.7143Z" fill="#2A446F"/></g>
-<g id="icon-cloud-enterprise-server-generic-1" data-fmw-icon="cloud-enterprise/server-generic.svg" data-fmw-icon-sha256="ad48653923f33e26b833269fa4426879d4864b1a19282278aaa41885703d3389" transform="translate(305.08 930.38) scale(1.65763)"><path fill="#2A3282" d="M52.6,19.1h-16c-1.1,0-2,0.9-2,2v39h20v-39C54.6,20,53.7,19.1,52.6,19.1z M51.6,56.1h-14v-2h14V56.1z M51.6,52.1h-14v-2h14V52.1z M51.6,27.1h-14v-2h14V27.1z"/></g>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(197.33 962.33) scale(1.36)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-blue)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#0d55d8"/></g>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="379.98" cy="1030.3" rx="27.42" ry="1.98" fill="#0b1a33" opacity=".16"/>
+<path d="M354.52 967.71L377.04 963.12V1031.36L354.52 1026.06Z" fill="url(#tw-side)"/><path d="M354.52 967.71L376.06 960.64L403.48 963.12V964.35H377.04Z" fill="#5a667a"/>
+<path d="M377.04 963.12H403.48V1029.24L377.04 1031.36Z" fill="url(#tw-front)"/><path d="M377.04 963.12V1031.36" stroke="#7b889d" stroke-width="0.59"/>
+<rect x="379.69" y="967.71" width="21.15" height="4.81" rx="0.39" fill="#0a0e15" stroke="#3d4859" stroke-width="0.24"/>
+<rect x="380.53" y="971.25" width="19.46" height="0.78" rx="0.28" fill="url(#tw-led)"/>
+<rect x="379.69" y="973.51" width="21.15" height="4.81" rx="0.39" fill="#0a0e15" stroke="#3d4859" stroke-width="0.24"/>
+<rect x="380.53" y="977.05" width="19.46" height="0.78" rx="0.28" fill="url(#tw-led)"/>
+<rect x="379.69" y="979.31" width="21.15" height="4.81" rx="0.39" fill="#0a0e15" stroke="#3d4859" stroke-width="0.24"/>
+<rect x="380.53" y="982.85" width="19.46" height="0.78" rx="0.28" fill="url(#tw-led)"/>
+<rect x="379.69" y="985.11" width="21.15" height="4.81" rx="0.39" fill="#0a0e15" stroke="#3d4859" stroke-width="0.24"/>
+<rect x="380.53" y="988.65" width="19.46" height="0.78" rx="0.28" fill="url(#tw-led)"/>
+<rect x="379.69" y="990.91" width="21.15" height="4.81" rx="0.39" fill="#0a0e15" stroke="#3d4859" stroke-width="0.24"/>
+<rect x="380.53" y="994.44" width="19.46" height="0.78" rx="0.28" fill="url(#tw-led)"/>
+<rect x="379.69" y="998.12" width="21.15" height="23.34" rx="0.39" fill="#0a0e15" stroke="#323c4b" stroke-width="0.24"/>
+<rect x="380.74" y="999.39" width="19.04" height="0.64" rx="0.14" fill="#2b3442"/>
+<rect x="380.74" y="1001.34" width="19.04" height="0.64" rx="0.14" fill="#2b3442"/>
+<rect x="380.74" y="1003.28" width="19.04" height="0.64" rx="0.14" fill="#2b3442"/>
+<rect x="380.74" y="1005.23" width="19.04" height="0.64" rx="0.14" fill="#2b3442"/>
+<rect x="380.74" y="1007.17" width="19.04" height="0.64" rx="0.14" fill="#2b3442"/>
+<rect x="380.74" y="1009.12" width="19.04" height="0.64" rx="0.14" fill="#2b3442"/>
+<rect x="380.74" y="1011.06" width="19.04" height="0.64" rx="0.14" fill="#2b3442"/>
+<rect x="380.74" y="1013.01" width="19.04" height="0.64" rx="0.14" fill="#2b3442"/>
+<rect x="380.74" y="1014.95" width="19.04" height="0.64" rx="0.14" fill="#2b3442"/>
+<rect x="380.74" y="1016.9" width="19.04" height="0.64" rx="0.14" fill="#2b3442"/>
+<rect x="380.74" y="1018.84" width="19.04" height="0.64" rx="0.14" fill="#2b3442"/>
+<circle cx="390.26" cy="1025.7" r="1.27" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.54"/></g>
 <rect x="16" y="1161" width="448" height="192" rx="8" fill="#d9ebfc"/>
-<text x="28" y="1192" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="19.6" font-weight="700" fill="#0a4a9c">Issuance notes</text>
+<text x="28" y="1192" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.58" font-weight="700" fill="#0b3fb8">Issuance notes</text>
 <circle cx="33.35" cy="1217.58" r="2.28" fill="#1f2a44"/>
-<text x="42.73" y="1222" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.4" font-weight="400" fill="#1f2a44">For smart cards, use the agency&#x27;s PIV issuer under the Federal PKI.</text>
+<text x="42.73" y="1222" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.07" font-weight="400" fill="#1f2a44">For smart cards, use the agency&#x27;s PIV issuer under the Federal PKI.</text>
 <circle cx="33.35" cy="1239.55" r="2.28" fill="#1f2a44"/>
-<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.4"><tspan x="42.73" y="1243.98" font-weight="400" fill="#1f2a44">An AD CS enterprise CA depends on AD DS and must be replaced</tspan><tspan x="42.73" y="1261.66" font-weight="400" fill="#1f2a44">or moved before AD retires.</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.07"><tspan x="42.73" y="1243.98" font-weight="400" fill="#1f2a44">An AD CS enterprise CA depends on AD DS and must be replaced</tspan><tspan x="42.73" y="1261.66" font-weight="400" fill="#1f2a44">or moved before AD retires.</tspan></text>
 <circle cx="33.35" cy="1279.22" r="2.28" fill="#1f2a44"/>
-<text x="42.73" y="1283.64" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.4" font-weight="400" fill="#1f2a44">Keep issuance and Entra ID trust store aligned to the same CAs.</text>
+<text x="42.73" y="1283.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.07" font-weight="400" fill="#1f2a44">Keep issuance and Entra ID trust store aligned to the same CAs.</text>
 <circle cx="33.35" cy="1301.19" r="2.28" fill="#1f2a44"/>
-<text x="42.73" y="1305.62" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13.4" font-weight="400" fill="#1f2a44">Choose the appropriate issuer for each use case.</text>
+<text x="42.73" y="1305.62" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.07" font-weight="400" fill="#1f2a44">Choose the appropriate issuer for each use case.</text>
 </g>
 <g id="same-cas" data-name="same-cas">
 <path d="M479 543L502 519V533H552V519L575 543L552 567V553H502V567Z" fill="#8a9bb3"/>
-<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="13" text-anchor="middle"><tspan x="527" y="593" font-weight="600" fill="#1f2a44">Same CAs</tspan><tspan x="527" y="609.9" font-weight="600" fill="#1f2a44">and revocation</tspan><tspan x="527" y="626.8" font-weight="600" fill="#1f2a44">information</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.65" text-anchor="middle"><tspan x="527" y="593" font-weight="600" fill="#1f2a44">Same CAs</tspan><tspan x="527" y="609.9" font-weight="600" fill="#1f2a44">and revocation</tspan><tspan x="527" y="626.8" font-weight="600" fill="#1f2a44">information</tspan></text>
 </g>
 <g id="trusted-ca-authorities" data-name="trusted-ca-authorities">
 <rect x="476" y="855" width="102" height="275" rx="9" fill="#0b2a5b" opacity=".05"/>
 <rect x="477" y="854.5" width="100" height="273.5" rx="8" fill="#0b2a5b" opacity=".08"/>
 <rect x="477" y="853" width="100" height="272" rx="8" fill="#fff" stroke="#8dbdf0" stroke-width="1.5"/>
-<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="15.6" text-anchor="middle"><tspan x="527" y="881" font-weight="700" fill="#0b2a5b">Trusted CA</tspan><tspan x="527" y="902.22" font-weight="700" fill="#0b2a5b">authorities</tspan></text>
-<g id="icon-microsoft-365-database-1" data-fmw-icon="microsoft-365/database.svg" data-fmw-icon-sha256="610d41937d076c914bcd66f53b3209e49a897229531c0c300caf262225a19edd" transform="translate(492.46 915.46) scale(1.43928)"><path d="M12.0097 20.1829C10.6773 19.5731 9.20616 18.6978 8 17.5244V36.25H8.00685C8.14576 38.7769 10.3804 40.6879 13.05 41.9096C15.9168 43.2215 19.7894 44 24 44C28.2106 44 32.0832 43.2215 34.95 41.9096C37.6196 40.6879 39.8542 38.7769 39.9932 36.25H40V17.5244C38.7938 18.6978 37.3227 19.5731 35.9903 20.1829C32.7283 21.6756 28.4855 22.5 24 22.5C19.5145 22.5 15.2717 21.6756 12.0097 20.1829Z" fill="#2A446F"/><path d="M13.05 6.09039C15.9168 4.77847 19.7894 4 24 4C28.2106 4 32.0832 4.77847 34.95 6.09039C37.7069 7.35204 40 9.34893 40 12C40 14.6511 37.7069 16.648 34.95 17.9096C32.0832 19.2215 28.2106 20 24 20C19.7894 20 15.9168 19.2215 13.05 17.9096C10.2931 16.648 8 14.6511 8 12C8 9.34893 10.2931 7.35204 13.05 6.09039Z" fill="#2A446F"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.38" text-anchor="middle"><tspan x="527" y="881" font-weight="700" fill="#0b2a5b">Trusted CA</tspan><tspan x="527" y="902.22" font-weight="700" fill="#0b2a5b">authorities</tspan></text>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(495.32 918.32) scale(1.32)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-blue)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-blue)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
 <circle cx="486.1" cy="1007.91" r="2.11" fill="#1f2a44"/>
-<text x="494.78" y="1012" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="12.4" font-weight="400" fill="#1f2a44">Root CAs</text>
+<text x="494.78" y="1012" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.02" font-weight="400" fill="#1f2a44">Root CAs</text>
 <circle cx="486.1" cy="1028.49" r="2.11" fill="#1f2a44"/>
-<text x="494.78" y="1032.58" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="12.4" font-weight="400" fill="#1f2a44">Issuing CAs</text>
+<text x="494.78" y="1032.58" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.02" font-weight="400" fill="#1f2a44">Issuing CAs</text>
 <circle cx="486.1" cy="1049.08" r="2.11" fill="#1f2a44"/>
-<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="12.4"><tspan x="494.78" y="1053.17" font-weight="400" fill="#1f2a44">CRL</tspan><tspan x="494.78" y="1068.54" font-weight="400" fill="#1f2a44">distribution</tspan><tspan x="494.78" y="1083.92" font-weight="400" fill="#1f2a44">points (HTTP/</tspan><tspan x="494.78" y="1099.3" font-weight="400" fill="#1f2a44">HTTPS)</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.02"><tspan x="494.78" y="1053.17" font-weight="400" fill="#1f2a44">CRL</tspan><tspan x="494.78" y="1068.54" font-weight="400" fill="#1f2a44">distribution</tspan><tspan x="494.78" y="1083.92" font-weight="400" fill="#1f2a44">points (HTTP/</tspan><tspan x="494.78" y="1099.3" font-weight="400" fill="#1f2a44">HTTPS)</tspan></text>
 <circle cx="486.1" cy="1115.79" r="2.11" fill="#1f2a44"/>
-<text x="494.78" y="1119.88" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="12.4" font-weight="400" fill="#1f2a44">Keep in sync</text>
+<text x="494.78" y="1119.88" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.02" font-weight="400" fill="#1f2a44">Keep in sync</text>
 </g>
 <g id="sign-in-validation-path" data-name="sign-in-validation-path">
 <rect x="579" y="157" width="440" height="1213" rx="10" fill="#0b2a5b" opacity=".05"/>
 <rect x="580" y="156.5" width="438" height="1211.5" rx="9" fill="#0b2a5b" opacity=".08"/>
 <rect x="580" y="155" width="438" height="1210" rx="9" fill="#effbf5" stroke="#22a86d" stroke-width="1.7"/>
 <circle cx="614" cy="189" r="24" fill="#076540"/>
-<text x="614" y="197.64" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#fff" text-anchor="middle">2</text>
-<text x="655" y="193" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="26" font-weight="700" fill="#076540" letter-spacing="-0.5">Sign-in validation path</text>
-<text x="655" y="221" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.6" font-weight="400" fill="#1f2a44">Validates the certificate and issues a token.</text>
+<text x="614" y="197.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="655" y="193" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540" letter-spacing="-.1">Sign-in validation path</text>
+<text x="655" y="221" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.43" font-weight="400" fill="#1f2a44">Validates the certificate and issues a token.</text>
 <rect x="598" y="240" width="402" height="170" rx="8" fill="#fff" stroke="#4d93e0" stroke-width="1.5"/>
 <g id="icon-entra-id-1" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(612 299) scale(4)">
 <path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
@@ -135,21 +161,21 @@
   <path d="m9.001,1v4.275s.109-.123.109-.123c.55-.627,1.377-1.026,2.302-1.026.472,0,.916.107,1.313.291l-2.579-2.909c-.299-.338-.723-.507-1.146-.507Z" fill="#0294e4"/>
   <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
 </g>
-<text x="611" y="271" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#0a4a9c" letter-spacing="-0.3">Entra ID PKI-based trust store</text>
+<text x="611" y="271" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#0b3fb8" letter-spacing="-.1">Entra ID PKI-based trust store</text>
 <circle cx="703.5" cy="294.38" r="2.38" fill="#1f2a44"/>
-<text x="713.3" y="299" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2a44">Upload root and issuing CA certificates</text>
+<text x="713.3" y="299" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.7" font-weight="400" fill="#1f2a44">Upload root and issuing CA certificates</text>
 <circle cx="703.5" cy="314.82" r="2.38" fill="#1f2a44"/>
-<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14"><tspan x="713.3" y="319.44" font-weight="400" fill="#1f2a44">Configure CRL distribution point</tspan><tspan x="713.3" y="337.08" font-weight="400" fill="#1f2a44">(HTTP/HTTPS only)</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.7"><tspan x="713.3" y="319.44" font-weight="400" fill="#1f2a44">Configure CRL distribution point</tspan><tspan x="713.3" y="337.08" font-weight="400" fill="#1f2a44">(HTTP/HTTPS only)</tspan></text>
 <circle cx="703.5" cy="352.9" r="2.38" fill="#1f2a44"/>
-<text x="713.3" y="357.52" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2a44">OCSP and LDAP not supported</text>
+<text x="713.3" y="357.52" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.7" font-weight="400" fill="#1f2a44">OCSP and LDAP not supported</text>
 <circle cx="703.5" cy="373.34" r="2.38" fill="#1f2a44"/>
-<text x="713.3" y="377.96" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14" font-weight="400" fill="#1f2a44">Every CA in the chain must be uploaded</text>
+<text x="713.3" y="377.96" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.7" font-weight="400" fill="#1f2a44">Every CA in the chain must be uploaded</text>
 <g id="connector-6">
-<path d="M800 453L793.4 439.4L800 442.66L806.6 439.4Z" fill="#0b5cb8"/>
-<path d="M800 412L800 443.48" stroke="#0b5cb8" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<path d="M800 453L793.4 439.4L800 442.66L806.6 439.4Z" fill="#1158dc"/>
+<path d="M800 412L800 443.48" stroke="#1158dc" stroke-width="4" fill="none" stroke-linecap="round"/></g>
 <rect x="598" y="455" width="402" height="126" rx="8" fill="#fff" stroke="#4d93e0" stroke-width="1.5"/>
-<g id="icon-microsoft-365-person-1" data-fmw-icon="microsoft-365/person.svg" data-fmw-icon-sha256="dbe467697d5dba996b4f0caa7067281df5f1dbb328449a1c8ef219c557e17937" transform="translate(609.14 479.14) scale(1.61919)"><path d="M24 4C18.4772 4 14 8.47715 14 14C14 19.5228 18.4772 24 24 24C29.5228 24 34 19.5228 34 14C34 8.47715 29.5228 4 24 4ZM12.2499 28C9.90326 28 8.00002 29.9013 8 32.2489L8 33C8 36.7555 9.94167 39.5669 12.9202 41.3802C15.8491 43.1633 19.7861 44 24 44C28.2139 44 32.1509 43.1633 35.0798 41.3802C38.0583 39.5669 40 36.7555 40 33L40 32.2487C40 29.9011 38.0967 28 35.7502 28H12.2499Z" fill="#2A446F"/></g>
-<text x="799" y="486" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#0a4a9c" text-anchor="middle" letter-spacing="-0.3">User signs in</text>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(612.36 482.36) scale(1.49)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-blue)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-blue)"/></g>
+<text x="799" y="486" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#0b3fb8" text-anchor="middle" letter-spacing="-.1">User signs in</text>
 <g id="smart-card-2" data-fmw-original="fmw:identity:smart-card">
 <rect x="690" y="503" width="60" height="37.2" rx="4.2" fill="#0b2a5b" opacity=".2"/>
 <rect x="690" y="501" width="60" height="37.2" rx="4.2" fill="url(#hB)"/>
@@ -158,63 +184,63 @@
 <rect x="721.2" y="511.04" width="19.2" height="3.35" rx="1.5" fill="#dcecff"/>
 <rect x="721.2" y="518.86" width="13.2" height="2.6" rx="1.5" fill="#9cc6f2"/>
 </g>
-<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17"><tspan x="783" y="527" font-weight="400" fill="#1f2a44">With smart card</tspan><tspan x="783" y="550.12" font-weight="400" fill="#1f2a44">and PIN</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.85"><tspan x="783" y="527" font-weight="400" fill="#1f2a44">With smart card</tspan><tspan x="783" y="550.12" font-weight="400" fill="#1f2a44">and PIN</tspan></text>
 <g id="connector-7">
-<path d="M800 617L793.4 603.4L800 606.66L806.6 603.4Z" fill="#0b5cb8"/>
-<path d="M800 583L800 607.48" stroke="#0b5cb8" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<path d="M800 617L793.4 603.4L800 606.66L806.6 603.4Z" fill="#1158dc"/>
+<path d="M800 583L800 607.48" stroke="#1158dc" stroke-width="4" fill="none" stroke-linecap="round"/></g>
 <rect x="598" y="619" width="402" height="167" rx="8" fill="#fff" stroke="#4d93e0" stroke-width="1.5"/>
-<g id="icon-microsoft-365-checkmark-circle-1" data-fmw-icon="microsoft-365/checkmark-circle.svg" data-fmw-icon-sha256="b63db9d7f071a03ac42b8ee247fd1ffcca47fc5f538711787f7213c5e560dacd" transform="translate(609.14 663.64) scale(1.61919)"><path d="M23.9999 4C35.0456 4 43.9999 12.9543 43.9999 24C43.9999 35.0457 35.0456 44 23.9999 44C12.9542 44 3.99994 35.0457 3.99994 24C3.99994 12.9543 12.9542 4 23.9999 4ZM32.6338 17.6161C32.1782 17.1605 31.4584 17.1301 30.9676 17.525L30.8661 17.6161L20.7499 27.7322L17.1338 24.1161C16.6457 23.628 15.8542 23.628 15.3661 24.1161C14.9104 24.5717 14.8801 25.2915 15.2749 25.7824L15.3661 25.8839L19.8661 30.3839C20.3217 30.8395 21.0415 30.8699 21.5323 30.475L21.6338 30.3839L32.6338 19.3839C33.122 18.8957 33.122 18.1043 32.6338 17.6161Z" fill="#2A446F"/></g>
-<text x="698" y="650" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.4" font-weight="700" fill="#0a4a9c" letter-spacing="-0.3">Entra ID validates the certificate</text>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(609.66 664.16) scale(1.59732)" fill="url(#ci-blue)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="698" y="650" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.32" font-weight="700" fill="#0b3fb8" letter-spacing="-.1">Entra ID validates the certificate</text>
 <circle cx="703.55" cy="671.31" r="2.41" fill="#1f2a44"/>
-<text x="713.49" y="676" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14.2" font-weight="400" fill="#1f2a44">Validates certificate chain</text>
+<text x="713.49" y="676" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.91" font-weight="400" fill="#1f2a44">Validates certificate chain</text>
 <circle cx="703.55" cy="692.05" r="2.41" fill="#1f2a44"/>
-<text x="713.49" y="696.73" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14.2" font-weight="400" fill="#1f2a44">Checks revocation (CRL)</text>
+<text x="713.49" y="696.73" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.91" font-weight="400" fill="#1f2a44">Checks revocation (CRL)</text>
 <circle cx="703.55" cy="712.78" r="2.41" fill="#1f2a44"/>
-<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14.2"><tspan x="713.49" y="717.46" font-weight="400" fill="#1f2a44">Binds certificate to user (use high-affinity</tspan><tspan x="713.49" y="735.36" font-weight="400" fill="#1f2a44">bindings)</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.91"><tspan x="713.49" y="717.46" font-weight="400" fill="#1f2a44">Binds certificate to user (use high-affinity</tspan><tspan x="713.49" y="735.36" font-weight="400" fill="#1f2a44">bindings)</tspan></text>
 <circle cx="703.55" cy="751.4" r="2.41" fill="#1f2a44"/>
-<text x="713.49" y="756.09" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14.2" font-weight="400" fill="#1f2a44">Confirms who is signing in</text>
+<text x="713.49" y="756.09" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.91" font-weight="400" fill="#1f2a44">Confirms who is signing in</text>
 <g id="connector-8">
-<path d="M800 824L793.4 810.4L800 813.66L806.6 810.4Z" fill="#0b5cb8"/>
-<path d="M800 788L800 814.48" stroke="#0b5cb8" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<path d="M800 824L793.4 810.4L800 813.66L806.6 810.4Z" fill="#1158dc"/>
+<path d="M800 788L800 814.48" stroke="#1158dc" stroke-width="4" fill="none" stroke-linecap="round"/></g>
 <rect x="598" y="826" width="402" height="159" rx="8" fill="#fff" stroke="#4d93e0" stroke-width="1.5"/>
 <g id="icon-conditional-access-1" data-icon-id="microsoft:azure:conditional-access" data-icon-sha256="a2b134ba1ea7e774a0e493b3e4e4a8d4b72e5dfc6e1b350960360e1f0c26243a" transform="translate(612 869.5) scale(4)">
 <defs><linearGradient id="icon-conditional-access-1-e2b13d81-97e0-465a-b9ed-b7f57e1b3f8c" x1="9" y1="16.79" x2="9" y2="1.21" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0078d4" /><stop offset="0.06" stop-color="#0a7cd7" /><stop offset="0.34" stop-color="#2e8ce1" /><stop offset="0.59" stop-color="#4897e9" /><stop offset="0.82" stop-color="#589eed" /><stop offset="1" stop-color="#5ea0ef" /></linearGradient></defs><path d="M16.08,8.44c0,4.57-5.62,8.25-6.85,9a.43.43,0,0,1-.46,0c-1.23-.74-6.85-4.42-6.85-9V2.94a.44.44,0,0,1,.43-.44C6.73,2.39,5.72.5,9,.5s2.27,1.89,6.65,2a.44.44,0,0,1,.43.44Z" fill="#0078d4" /><path d="M15.5,8.48c0,4.2-5.16,7.57-6.29,8.25a.4.4,0,0,1-.42,0C7.66,16.05,2.5,12.68,2.5,8.48v-5A.41.41,0,0,1,2.9,3C6.92,2.93,6,1.21,9,1.21S11.08,2.93,15.1,3a.41.41,0,0,1,.4.4Z" fill="url(#icon-conditional-access-1-e2b13d81-97e0-465a-b9ed-b7f57e1b3f8c)" /><path d="M11.85,7.66h-.4V6.24a2.62,2.62,0,0,0-.7-1.81,2.37,2.37,0,0,0-3.48,0,2.61,2.61,0,0,0-.7,1.81V7.66h-.4A.32.32,0,0,0,5.82,8v3.68a.32.32,0,0,0,.33.32h5.7a.32.32,0,0,0,.33-.32V8A.32.32,0,0,0,11.85,7.66Zm-1.55,0H7.7V6.22a1.43,1.43,0,0,1,.41-1,1.19,1.19,0,0,1,1.78,0,1.56,1.56,0,0,1,.16.2h0a1.4,1.4,0,0,1,.25.79Z" fill="#ffbd02" /><path d="M6.15,7.66h5.7a.32.32,0,0,1,.21.08L5.94,11.9a.33.33,0,0,1-.12-.24V8A.32.32,0,0,1,6.15,7.66Z" fill="#ffe452" /><path d="M11.85,7.66H6.15a.32.32,0,0,0-.21.08l6.12,4.16a.3.3,0,0,0,.12-.24V8A.32.32,0,0,0,11.85,7.66Z" fill="#ffd400" opacity="0.5" />
 </g>
-<text x="698" y="857" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#0a4a9c" letter-spacing="-0.3">Conditional Access evaluates</text>
+<text x="698" y="857" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#0b3fb8" letter-spacing="-.1">Conditional Access evaluates</text>
 <circle cx="703.55" cy="878.31" r="2.41" fill="#1f2a44"/>
-<text x="713.49" y="883" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14.2" font-weight="400" fill="#1f2a44">Identity and user attributes</text>
+<text x="713.49" y="883" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.91" font-weight="400" fill="#1f2a44">Identity and user attributes</text>
 <circle cx="703.55" cy="899.05" r="2.41" fill="#1f2a44"/>
-<text x="713.49" y="903.73" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14.2" font-weight="400" fill="#1f2a44">Device state and compliance</text>
+<text x="713.49" y="903.73" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.91" font-weight="400" fill="#1f2a44">Device state and compliance</text>
 <circle cx="703.55" cy="919.78" r="2.41" fill="#1f2a44"/>
-<text x="713.49" y="924.46" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14.2" font-weight="400" fill="#1f2a44">Risk and session state</text>
+<text x="713.49" y="924.46" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.91" font-weight="400" fill="#1f2a44">Risk and session state</text>
 <circle cx="703.55" cy="940.51" r="2.41" fill="#1f2a44"/>
-<text x="713.49" y="945.2" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="14.2" font-weight="400" fill="#1f2a44">Then the token is issued, or not</text>
+<text x="713.49" y="945.2" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="14.91" font-weight="400" fill="#1f2a44">Then the token is issued, or not</text>
 <g id="connector-9">
-<path d="M800 1028L793.4 1014.4L800 1017.66L806.6 1014.4Z" fill="#0b5cb8"/>
-<path d="M800 987L800 1018.48" stroke="#0b5cb8" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<path d="M800 1028L793.4 1014.4L800 1017.66L806.6 1014.4Z" fill="#1158dc"/>
+<path d="M800 987L800 1018.48" stroke="#1158dc" stroke-width="4" fill="none" stroke-linecap="round"/></g>
 <rect x="598" y="1030" width="402" height="111" rx="8" fill="#fff" stroke="#4d93e0" stroke-width="1.5"/>
-<g id="icon-microsoft-365-window-1" data-fmw-icon="microsoft-365/window.svg" data-fmw-icon-sha256="8122d7243d5ed055f1b971b8b7341600033d6160fbe4ab2a8b73ef344c8315a9" transform="translate(604.80 1042.30) scale(1.80000)"><path d="M6 12.25C6 8.79822 8.79822 6 12.25 6H35.75C39.2018 6 42 8.79822 42 12.25V35.75C42 39.2018 39.2018 42 35.75 42H12.25C8.79822 42 6 39.2018 6 35.75V12.25ZM8.5 35.75C8.5 37.8211 10.1789 39.5 12.25 39.5H35.75C37.8211 39.5 39.5 37.8211 39.5 35.75V16.5H8.5V35.75Z" fill="#2A446F"/></g>
-<text x="749" y="1061" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700" fill="#0a4a9c" letter-spacing="-0.3">Application or resource</text>
-<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.4"><tspan x="749" y="1092" font-weight="400" fill="#1f2a44">Access with modern tokens</tspan><tspan x="749" y="1114.3" font-weight="400" fill="#1f2a44">(no network trust required)</tspan></text>
+<g id="icon-window-1" data-fmw-original="fmw:color:window" transform="translate(612.36 1049.86) scale(1.49)"><rect x="3" y="5" width="42" height="38" rx="5" fill="url(#ci-blue)"/><rect x="7.5" y="15" width="33" height="23.5" rx="1.5" fill="#fff"/><circle cx="9.5" cy="10" r="1.7" fill="#fff"/><circle cx="15" cy="10" r="1.7" fill="#fff"/><circle cx="20.5" cy="10" r="1.7" fill="#fff"/></g>
+<text x="749" y="1061" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#0b3fb8" letter-spacing="-.1">Application or resource</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.22"><tspan x="749" y="1092" font-weight="400" fill="#1f2a44">Access with modern tokens</tspan><tspan x="749" y="1114.3" font-weight="400" fill="#1f2a44">(no network trust required)</tspan></text>
 <rect x="590" y="1162" width="418" height="192" rx="8" fill="#cdeedd"/>
-<text x="601" y="1193" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="19.6" font-weight="700" fill="#076540">Validation notes</text>
+<text x="601" y="1193" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.58" font-weight="700" fill="#076540">Validation notes</text>
 <circle cx="604.17" cy="1216.81" r="2.16" fill="#1f2a44"/>
-<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="12.7"><tspan x="613.07" y="1221" font-weight="400" fill="#1f2a44">Username binding: use high-affinity methods where possible (SKI,</tspan><tspan x="613.07" y="1237" font-weight="400" fill="#1f2a44">SHA-1 public key, or issuer and serial number).</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.33"><tspan x="613.07" y="1221" font-weight="400" fill="#1f2a44">Username binding: use high-affinity methods where possible (SKI,</tspan><tspan x="613.07" y="1237" font-weight="400" fill="#1f2a44">SHA-1 public key, or issuer and serial number).</tspan></text>
 <circle cx="604.17" cy="1251.35" r="2.16" fill="#1f2a44"/>
-<text x="613.07" y="1255.54" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="12.7" font-weight="400" fill="#1f2a44">Configure smart-card certificates as multifactor.</text>
+<text x="613.07" y="1255.54" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.33" font-weight="400" fill="#1f2a44">Configure smart-card certificates as multifactor.</text>
 <circle cx="604.17" cy="1269.89" r="2.16" fill="#1f2a44"/>
-<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="12.7"><tspan x="613.07" y="1274.09" font-weight="400" fill="#1f2a44">All CAs must have a CRL URL or revoked certificates may</tspan><tspan x="613.07" y="1290.09" font-weight="400" fill="#1f2a44">authenticate.</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.33"><tspan x="613.07" y="1274.09" font-weight="400" fill="#1f2a44">All CAs must have a CRL URL or revoked certificates may</tspan><tspan x="613.07" y="1290.09" font-weight="400" fill="#1f2a44">authenticate.</tspan></text>
 <circle cx="604.17" cy="1304.44" r="2.16" fill="#1f2a44"/>
-<text x="613.07" y="1308.63" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="12.7" font-weight="400" fill="#1f2a44">Sign-ins are visible in Entra ID sign-in logs.</text>
+<text x="613.07" y="1308.63" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.33" font-weight="400" fill="#1f2a44">Sign-ins are visible in Entra ID sign-in logs.</text>
 <circle cx="604.17" cy="1322.98" r="2.16" fill="#1f2a44"/>
-<text x="613.07" y="1327.17" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="12.7" font-weight="400" fill="#1f2a44">Continuous Access Evaluation can revoke active sessions.</text>
+<text x="613.07" y="1327.17" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="13.33" font-weight="400" fill="#1f2a44">Continuous Access Evaluation can revoke active sessions.</text>
 </g>
 <g id="takeaway" data-name="takeaway">
 <rect x="13" y="1393" width="998" height="123" rx="9" fill="#dceefd"/>
-<g id="icon-microsoft-365-ribbon-star-1" data-fmw-icon="microsoft-365/ribbon-star.svg" data-fmw-icon-sha256="e53d58230a4715c61837e9f1d6b37640d0e3874f8b0c0f0138beb79f13713387" transform="translate(32.74 1408.74) scale(1.84408)"><path d="M34.0018 42.4902L34.0032 30.4882C31.2635 32.6855 27.7853 34 24 34C20.2169 34 16.7404 32.687 14.0014 30.4919L14.005 42.4902C14.005 43.7057 15.3749 44.4165 16.3687 43.7166L24.0015 38.3413L31.6384 43.7168C32.6322 44.4164 34.0018 43.7056 34.0018 42.4902Z" fill="#2A446F"/><path fill-rule="evenodd" clip-rule="evenodd" d="M38 18C38 10.268 31.732 4 24 4C16.268 4 10 10.268 10 18C10 25.732 16.268 32 24 32C31.732 32 38 25.732 38 18ZM26.2827 14.99L24.4577 11.2847C24.2707 10.9051 23.7295 10.9051 23.5425 11.2847L21.7175 14.99L17.6296 15.5807C17.2108 15.6412 17.0435 16.156 17.3468 16.4511L20.3068 19.3318L19.6053 23.4022C19.5335 23.8192 19.9713 24.1373 20.3457 23.9401L24.0001 22.0152L27.6545 23.9401C28.0287 24.1372 28.4664 23.8195 28.395 23.4026L27.697 19.3318L30.6537 16.4509C30.9566 16.1557 30.7893 15.6412 30.3707 15.5807L26.2827 14.99Z" fill="#0078D4"/></g>
+<g id="icon-ribbon-1" data-fmw-original="fmw:color:ribbon" transform="translate(36.41 1412.41) scale(1.69)"><path d="M14 25L9 45L17.5 41L24 46L30.5 41L39 45L34 25Z" fill="#0a437f"/><circle cx="24" cy="17.5" r="15" fill="url(#ci-deep)"/><path d="M24 8.5L26.8 14.2L33 15.1L28.5 19.5L29.6 25.7L24 22.8L18.4 25.7L19.5 19.5L15 15.1L21.2 14.2Z" fill="#fff"/></g>
 <g id="connector-10">
 <path d="M140 1410L140 1498" stroke="#4d93e0" stroke-width="1.4" fill="none" stroke-linecap="round"/></g>
-<text x="160" y="1435" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="25" font-weight="700" fill="#0a4a9c">Result</text>
-<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.4"><tspan x="160" y="1461" font-weight="400" fill="#1f2a44">The same trusted certificate authorities support both issuance and validation, but they are separate</tspan><tspan x="160" y="1484.62" font-weight="400" fill="#1f2a44">processes with different requirements and constraints.</tspan></text>
+<text x="160" y="1435" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b3fb8">Result</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.22"><tspan x="160" y="1461" font-weight="400" fill="#1f2a44">The same trusted certificate authorities support both issuance and validation, but they are separate</tspan><tspan x="160" y="1484.62" font-weight="400" fill="#1f2a44">processes with different requirements and constraints.</tspan></text>
 </g>
 </svg>

@@ -5,40 +5,40 @@
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch07-device-paths</fmw:id>
   <fmw:status>draft</fmw:status>
-  <fmw:version>2</fmw:version>
+  <fmw:version>3</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/07-compute-transformation.md</fmw:used-in>
   <fmw:source>docs/books/b01-transformation-arc/07-compute-transformation.md</fmw:source>
   <fmw:source>docs/images/diagrams/b01-transformation-arc/art/ch07-device-paths.png</fmw:source>
   <fmw:point id="arc-is-not-unjoin" view="850 362 642 530" hide="connector-5">Connecting a server to Azure Arc doesn't take it out of the domain; leaving the domain is a separate decision.</fmw:point>
 </metadata>
-<defs></defs>
+<defs><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-deep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#115a9e"/><stop offset="1" stop-color="#0a437f"/></linearGradient><linearGradient id="tw-front" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#343d4d"/><stop offset="0.5" stop-color="#1d2430"/><stop offset="1" stop-color="#11161f"/></linearGradient><linearGradient id="tw-side" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4a5568"/><stop offset="1" stop-color="#1a212d"/></linearGradient><linearGradient id="tw-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1268d6"/><stop offset="0.5" stop-color="#45b0ff"/><stop offset="1" stop-color="#1268d6"/></linearGradient></defs>
 <rect id="background" width="1536" height="1024" fill="#ffffff"/>
 <g id="heading" data-name="heading">
-<text x="32" y="43" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="40" font-weight="700" fill="#0b2a5b" letter-spacing="-0.8">Different paths out of the domain</text>
-<text x="32" y="77.08" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="24" font-weight="400" fill="#3f5b8c">User PCs move to Entra join through a reset. Servers move to Azure Arc, with domain unjoin as a separate decision.</text>
+<text x="32" y="43" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="42" font-weight="700" fill="#0a1a78" letter-spacing="-.2">Different paths out of the domain</text>
+<text x="32" y="77.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#3b4f7d">User PCs move to Entra join through a reset. Servers move to Azure Arc, with domain unjoin as a separate decision.</text>
 </g>
 <g id="user-pcs" data-name="user-pcs">
 <rect x="33" y="108" width="778" height="802" rx="11" fill="#0b2a5b" opacity=".05"/>
 <rect x="34" y="107.5" width="776" height="800.5" rx="10" fill="#0b2a5b" opacity=".08"/>
 <rect x="34" y="106" width="776" height="799" rx="10" fill="#f5fafe" stroke="#4fb3e8" stroke-width="2"/>
 <path d="M35 184V116a9 9 0 0 1 9-9H800a9 9 0 0 1 9 9V184Z" fill="#dceefd"/>
-<text x="57" y="143" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#0b2a5b" letter-spacing="-0.5">User PCs</text>
-<text x="57" y="171" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="19.4" font-weight="400" fill="#1f2a44">Reset to move from domain join to Entra join</text>
+<text x="57" y="143" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="33.6" font-weight="700" fill="#0b2a5b" letter-spacing="-.1">User PCs</text>
+<text x="57" y="171" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.37" font-weight="400" fill="#1f2a44">Reset to move from domain join to Entra join</text>
 <rect x="60" y="200" width="213" height="188" rx="9" fill="#fff" stroke="#a9b8cf" stroke-width="1.7"/>
-<g id="icon-microsoft-365-laptop-1" data-fmw-icon="microsoft-365/laptop.svg" data-fmw-icon-sha256="7f0588a9a9e3db5d2ac73750909e396ee19ea4a7dc0ff89989b97ace18db9d80" transform="translate(128.72 203.22) scale(1.57434)"><path d="M6.85653 14.1429C6.85653 12.0126 8.58343 10.2857 10.7137 10.2857H37.2865C39.4167 10.2857 41.1436 12.0126 41.1436 14.1429V29.5714C41.1436 31.7017 39.4167 33.4286 37.2865 33.4286H10.7137C8.58343 33.4286 6.85653 31.7017 6.85653 29.5714V14.1429ZM4.7143 35.1429C4.00422 35.1429 3.42859 35.7185 3.42859 36.4286C3.42859 37.1387 4.00422 37.7143 4.7143 37.7143H43.2857C43.9958 37.7143 44.5714 37.1387 44.5714 36.4286C44.5714 35.7185 43.9958 35.1429 43.2857 35.1429H4.7143Z" fill="#2A446F"/></g>
-<text x="166.5" y="307" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20.5" font-weight="700" fill="#0b2a5b" text-anchor="middle" letter-spacing="-0.3">Existing PC</text>
-<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17.4" text-anchor="middle"><tspan x="166.5" y="335" font-weight="400" fill="#1f2a44">Domain-joined</tspan><tspan x="166.5" y="358.32" font-weight="400" fill="#1f2a44">(domain trust)</tspan></text>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(130.86 205.36) scale(1.49)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-slate)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#33486e"/></g>
+<text x="166.5" y="307" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="700" fill="#0b2a5b" text-anchor="middle" letter-spacing="-.1">Existing PC</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.27" text-anchor="middle"><tspan x="166.5" y="335" font-weight="400" fill="#1f2a44">Domain-joined</tspan><tspan x="166.5" y="358.32" font-weight="400" fill="#1f2a44">(domain trust)</tspan></text>
 <rect x="293" y="200" width="225" height="188" rx="9" fill="#fff" stroke="#a9b8cf" stroke-width="1.7"/>
-<g id="icon-microsoft-365-laptop-2" data-fmw-icon="microsoft-365/laptop.svg" data-fmw-icon-sha256="7f0588a9a9e3db5d2ac73750909e396ee19ea4a7dc0ff89989b97ace18db9d80" transform="translate(367.72 203.22) scale(1.57434)"><path d="M6.85653 14.1429C6.85653 12.0126 8.58343 10.2857 10.7137 10.2857H37.2865C39.4167 10.2857 41.1436 12.0126 41.1436 14.1429V29.5714C41.1436 31.7017 39.4167 33.4286 37.2865 33.4286H10.7137C8.58343 33.4286 6.85653 31.7017 6.85653 29.5714V14.1429ZM4.7143 35.1429C4.00422 35.1429 3.42859 35.7185 3.42859 36.4286C3.42859 37.1387 4.00422 37.7143 4.7143 37.7143H43.2857C43.9958 37.7143 44.5714 37.1387 44.5714 36.4286C44.5714 35.7185 43.9958 35.1429 43.2857 35.1429H4.7143Z" fill="#2A446F"/></g>
-<text x="405.5" y="307" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20.5" font-weight="700" fill="#0b2a5b" text-anchor="middle" letter-spacing="-0.3">New hardware</text>
-<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17.4" text-anchor="middle"><tspan x="405.5" y="335" font-weight="400" fill="#1f2a44">OEM-registered</tspan><tspan x="405.5" y="358.32" font-weight="400" fill="#1f2a44">(ready for Entra join)</tspan></text>
+<g id="icon-laptop-2" data-fmw-original="fmw:color:laptop" transform="translate(369.86 205.36) scale(1.49)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-slate)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#33486e"/></g>
+<text x="405.5" y="307" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="700" fill="#0b2a5b" text-anchor="middle" letter-spacing="-.1">New hardware</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.27" text-anchor="middle"><tspan x="405.5" y="335" font-weight="400" fill="#1f2a44">OEM-registered</tspan><tspan x="405.5" y="358.32" font-weight="400" fill="#1f2a44">(ready for Entra join)</tspan></text>
 <rect x="539" y="200" width="251" height="217" rx="9" fill="#fff6ec" stroke="#eebf8c" stroke-width="1.7"/>
-<g id="icon-microsoft-365-laptop-3" data-fmw-icon="microsoft-365/laptop.svg" data-fmw-icon-sha256="7f0588a9a9e3db5d2ac73750909e396ee19ea4a7dc0ff89989b97ace18db9d80" transform="translate(633.01 203.51) scale(1.31195)"><path d="M6.85653 14.1429C6.85653 12.0126 8.58343 10.2857 10.7137 10.2857H37.2865C39.4167 10.2857 41.1436 12.0126 41.1436 14.1429V29.5714C41.1436 31.7017 39.4167 33.4286 37.2865 33.4286H10.7137C8.58343 33.4286 6.85653 31.7017 6.85653 29.5714V14.1429ZM4.7143 35.1429C4.00422 35.1429 3.42859 35.7185 3.42859 36.4286C3.42859 37.1387 4.00422 37.7143 4.7143 37.7143H43.2857C43.9958 37.7143 44.5714 37.1387 44.5714 36.4286C44.5714 35.7185 43.9958 35.1429 43.2857 35.1429H4.7143Z" fill="#2A446F"/></g>
-<text x="664.5" y="294" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="20.5" font-weight="700" fill="#0b2a5b" text-anchor="middle" letter-spacing="-0.3">Domain-joined PC</text>
-<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17.4" text-anchor="middle"><tspan x="664.5" y="320" font-weight="400" fill="#1f2a44">Convert to hybrid join</tspan><tspan x="664.5" y="343.32" font-weight="400" fill="#1f2a44">(transitional state)</tspan></text>
+<g id="icon-laptop-3" data-fmw-original="fmw:color:laptop" transform="translate(634.8 205.3) scale(1.24)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-orange)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#cf5200"/></g>
+<text x="664.5" y="294" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21.53" font-weight="700" fill="#0b2a5b" text-anchor="middle" letter-spacing="-.1">Domain-joined PC</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.27" text-anchor="middle"><tspan x="664.5" y="320" font-weight="400" fill="#1f2a44">Convert to hybrid join</tspan><tspan x="664.5" y="343.32" font-weight="400" fill="#1f2a44">(transitional state)</tspan></text>
 <rect x="548" y="359" width="233" height="50" rx="6" fill="#fde0c0"/>
-<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16" text-anchor="middle"><tspan x="664.5" y="379" font-weight="600" fill="#a84300">Still needs line of sight</tspan><tspan x="664.5" y="400.12" font-weight="600" fill="#a84300">to a domain controller</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="16.8" text-anchor="middle"><tspan x="664.5" y="379" font-weight="600" fill="#a84300">Still needs line of sight</tspan><tspan x="664.5" y="400.12" font-weight="600" fill="#a84300">to a domain controller</tspan></text>
 </g>
 <g id="pc-paths" data-name="pc-paths">
 <path d="M166 390V442L212 487M660 419V438L608 487" stroke="#0a7a4b" stroke-width="3.4" fill="none"/>
@@ -53,20 +53,20 @@
 <g id="connector-4">
 <path d="M458 625L462.62 613.01L464.42 619.01L470.28 621.21Z" fill="#0a7a4b"/>
 <path d="M548 541L463.92 619.48" stroke="#0a7a4b" stroke-width="3.4" fill="none" stroke-linecap="round"/></g>
-<text x="190" y="510" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.6" font-weight="700" fill="#076540" text-anchor="middle">Reset / reimage</text>
-<text x="190" y="535" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.8" font-weight="400" fill="#1f2a44" text-anchor="middle">(remove domain join)</text>
-<text x="404" y="510" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.6" font-weight="700" fill="#076540" text-anchor="middle">First boot</text>
-<text x="404" y="535" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.8" font-weight="400" fill="#1f2a44" text-anchor="middle">(Entra join)</text>
-<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.6" text-anchor="middle"><tspan x="660" y="507" font-weight="700" fill="#076540">Reset at refresh</tspan><tspan x="660" y="530.44" font-weight="700" fill="#076540">or scheduled window</tspan></text>
-<text x="660" y="555.4" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="16.8" font-weight="400" fill="#1f2a44" text-anchor="middle">(remove domain join)</text>
+<text x="190" y="510" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.53" font-weight="700" fill="#076540" text-anchor="middle">Reset / reimage</text>
+<text x="190" y="535" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.64" font-weight="400" fill="#1f2a44" text-anchor="middle">(remove domain join)</text>
+<text x="404" y="510" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.53" font-weight="700" fill="#076540" text-anchor="middle">First boot</text>
+<text x="404" y="535" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.64" font-weight="400" fill="#1f2a44" text-anchor="middle">(Entra join)</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.53" text-anchor="middle"><tspan x="660" y="507" font-weight="700" fill="#076540">Reset at refresh</tspan><tspan x="660" y="530.44" font-weight="700" fill="#076540">or scheduled window</tspan></text>
+<text x="660" y="555.4" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="17.64" font-weight="400" fill="#1f2a44" text-anchor="middle">(remove domain join)</text>
 </g>
 <g id="microsoft-entra-joined-pc" data-name="microsoft-entra-joined-pc">
 <rect x="60" y="630" width="724" height="264" rx="11" fill="#0b2a5b" opacity=".05"/>
 <rect x="61" y="629.5" width="722" height="262.5" rx="10" fill="#0b2a5b" opacity=".08"/>
 <rect x="61" y="628" width="722" height="261" rx="10" fill="#e9f9f0" stroke="#22a86d" stroke-width="2"/>
 <rect x="307" y="643" width="93" height="30" rx="6" fill="#0a7a4b"/>
-<text x="353.5" y="665" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#fff" text-anchor="middle">TARGET</text>
-<g id="icon-microsoft-365-laptop-4" data-fmw-icon="microsoft-365/laptop.svg" data-fmw-icon-sha256="7f0588a9a9e3db5d2ac73750909e396ee19ea4a7dc0ff89989b97ace18db9d80" transform="translate(105.72 657.72) scale(2.01166)"><path d="M6.85653 14.1429C6.85653 12.0126 8.58343 10.2857 10.7137 10.2857H37.2865C39.4167 10.2857 41.1436 12.0126 41.1436 14.1429V29.5714C41.1436 31.7017 39.4167 33.4286 37.2865 33.4286H10.7137C8.58343 33.4286 6.85653 31.7017 6.85653 29.5714V14.1429ZM4.7143 35.1429C4.00422 35.1429 3.42859 35.7185 3.42859 36.4286C3.42859 37.1387 4.00422 37.7143 4.7143 37.7143H43.2857C43.9958 37.7143 44.5714 37.1387 44.5714 36.4286C44.5714 35.7185 43.9958 35.1429 43.2857 35.1429H4.7143Z" fill="#2A446F"/></g>
+<text x="353.5" y="665" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.38" font-weight="700" fill="#fff" text-anchor="middle">TARGET</text>
+<g id="icon-laptop-4" data-fmw-original="fmw:color:laptop" transform="translate(108.46 660.46) scale(1.9)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-green)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#08734b"/></g>
 <g id="icon-entra-id-1" data-icon-id="microsoft:entra:id" data-icon-sha256="efd9f54562bfb78bf3c77aecdd5fc31b61fce8a1cec78c4370b41fc470e54eda" transform="translate(208 672) scale(4.44444)">
 <path d="m3.802,14.032c.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128v4.073c-.286,0-.574-.078-.824-.234l-4.374-2.734Z" fill="#225086"/>
   <path d="m7.853,1.507L.353,9.967c-.579.654-.428,1.642.323,2.111,0,0,2.776,1.735,3.126,1.954.388.242,1.033.511,1.715.511.621,0,1.198-.18,1.676-.487,0,0,.001,0,.002-.001l1.805-1.128-4.364-2.728,4.365-4.924V1s0,0,0,0c-.424,0-.847.169-1.147.507Z" fill="#6df"/>
@@ -76,81 +76,159 @@
   <polygon points="13.365 10.199 13.365 10.199 13.365 10.199 9.001 5.276 9.001 12.926 13.365 10.199" fill="#96bcc2"/>
 </g>
 <circle cx="271" cy="746" r="18" fill="#0a7a4b"/><path d="M262.72 746.72L268.48 752.84L279.28 740.24" stroke="#fff" stroke-width="4.14" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="311" y="704" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="27" font-weight="700" fill="#076540" letter-spacing="-0.5">Microsoft Entra joined PC</text>
-<text x="311" y="738" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="19" font-weight="400" fill="#1f2a44">Managed by Intune</text>
+<text x="311" y="704" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540" letter-spacing="-.1">Microsoft Entra joined PC</text>
+<text x="311" y="738" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="400" fill="#1f2a44">Managed by Intune</text>
 <rect x="75" y="770" width="693" height="108" rx="8" fill="#cdeedd"/>
 <rect x="136" y="779" width="26" height="26" rx="4" fill="#0a7a4b"/>
 <path d="M142.5 792.52L147.44 797.2L155.5 787.58" stroke="#fff" stroke-width="2.86" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="182" y="798" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.6" font-weight="400" fill="#1f2a44">No domain join</text>
+<text x="182" y="798" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.53" font-weight="400" fill="#1f2a44">No domain join</text>
 <rect x="136" y="811" width="26" height="26" rx="4" fill="#0a7a4b"/>
 <path d="M142.5 824.52L147.44 829.2L155.5 819.58" stroke="#fff" stroke-width="2.86" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="182" y="830" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.6" font-weight="400" fill="#1f2a44">Managed with Intune</text>
+<text x="182" y="830" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.53" font-weight="400" fill="#1f2a44">Managed with Intune</text>
 <rect x="136" y="843" width="26" height="26" rx="4" fill="#0a7a4b"/>
 <path d="M142.5 856.52L147.44 861.2L155.5 851.58" stroke="#fff" stroke-width="2.86" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="182" y="862" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.6" font-weight="400" fill="#1f2a44">Access controlled with Conditional Access</text>
+<text x="182" y="862" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.53" font-weight="400" fill="#1f2a44">Access controlled with Conditional Access</text>
 </g>
 <g id="servers" data-name="servers">
 <rect x="824" y="108" width="682" height="802" rx="11" fill="#0b2a5b" opacity=".05"/>
 <rect x="825" y="107.5" width="680" height="800.5" rx="10" fill="#0b2a5b" opacity=".08"/>
 <rect x="825" y="106" width="680" height="799" rx="10" fill="#f5fafe" stroke="#4fb3e8" stroke-width="2"/>
 <path d="M826 184V116a9 9 0 0 1 9-9H1495a9 9 0 0 1 9 9V184Z" fill="#dceefd"/>
-<text x="848" y="143" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="32" font-weight="700" fill="#0b2a5b" letter-spacing="-0.5">Servers</text>
-<text x="848" y="171" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="19.4" font-weight="400" fill="#1f2a44">Move to Azure Arc first; domain unjoin is a separate decision</text>
+<text x="848" y="143" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="33.6" font-weight="700" fill="#0b2a5b" letter-spacing="-.1">Servers</text>
+<text x="848" y="171" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.37" font-weight="400" fill="#1f2a44">Move to Azure Arc first; domain unjoin is a separate decision</text>
 <rect x="858" y="199" width="490" height="120" rx="9" fill="#fff" stroke="#a9b8cf" stroke-width="1.7"/>
-<g id="icon-cloud-enterprise-server-generic-1" data-fmw-icon="cloud-enterprise/server-generic.svg" data-fmw-icon-sha256="ad48653923f33e26b833269fa4426879d4864b1a19282278aaa41885703d3389" transform="translate(833.77 155.70) scale(2.58396)"><path fill="#2A3282" d="M52.6,19.1h-16c-1.1,0-2,0.9-2,2v39h20v-39C54.6,20,53.7,19.1,52.6,19.1z M51.6,56.1h-14v-2h14V56.1z M51.6,52.1h-14v-2h14V52.1z M51.6,27.1h-14v-2h14V27.1z"/></g>
-<text x="1023" y="236" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="22" font-weight="700" fill="#0b2a5b" letter-spacing="-0.3">Domain-joined server</text>
-<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.6"><tspan x="1023" y="268" font-weight="400" fill="#1f2a44">On-premises or VM</tspan><tspan x="1023" y="292.92" font-weight="400" fill="#1f2a44">(domain trust)</tspan></text>
+<g id="server-tower-1" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="950.53" cy="311.47" rx="42.74" ry="3.09" fill="#0b1a33" opacity=".16"/>
+<path d="M910.84 213.9L945.95 206.74V313.12L910.84 304.85Z" fill="url(#tw-side)"/><path d="M910.84 213.9L944.42 202.88L987.16 206.74V208.67H945.95Z" fill="#5a667a"/>
+<path d="M945.95 206.74H987.16V309.81L945.95 313.12Z" fill="url(#tw-front)"/><path d="M945.95 206.74V313.12" stroke="#7b889d" stroke-width="0.92"/>
+<rect x="950.07" y="213.9" width="32.97" height="7.5" rx="0.61" fill="#0a0e15" stroke="#3d4859" stroke-width="0.38"/>
+<rect x="951.39" y="219.42" width="30.33" height="1.21" rx="0.44" fill="url(#tw-led)"/>
+<rect x="950.07" y="222.94" width="32.97" height="7.5" rx="0.61" fill="#0a0e15" stroke="#3d4859" stroke-width="0.38"/>
+<rect x="951.39" y="228.46" width="30.33" height="1.21" rx="0.44" fill="url(#tw-led)"/>
+<rect x="950.07" y="231.98" width="32.97" height="7.5" rx="0.61" fill="#0a0e15" stroke="#3d4859" stroke-width="0.38"/>
+<rect x="951.39" y="237.5" width="30.33" height="1.21" rx="0.44" fill="url(#tw-led)"/>
+<rect x="950.07" y="241.02" width="32.97" height="7.5" rx="0.61" fill="#0a0e15" stroke="#3d4859" stroke-width="0.38"/>
+<rect x="951.39" y="246.54" width="30.33" height="1.21" rx="0.44" fill="url(#tw-led)"/>
+<rect x="950.07" y="250.06" width="32.97" height="7.5" rx="0.61" fill="#0a0e15" stroke="#3d4859" stroke-width="0.38"/>
+<rect x="951.39" y="255.57" width="30.33" height="1.21" rx="0.44" fill="url(#tw-led)"/>
+<rect x="950.07" y="261.31" width="32.97" height="36.38" rx="0.61" fill="#0a0e15" stroke="#323c4b" stroke-width="0.38"/>
+<rect x="951.72" y="263.29" width="29.67" height="0.99" rx="0.22" fill="#2b3442"/>
+<rect x="951.72" y="266.32" width="29.67" height="0.99" rx="0.22" fill="#2b3442"/>
+<rect x="951.72" y="269.35" width="29.67" height="0.99" rx="0.22" fill="#2b3442"/>
+<rect x="951.72" y="272.39" width="29.67" height="0.99" rx="0.22" fill="#2b3442"/>
+<rect x="951.72" y="275.42" width="29.67" height="0.99" rx="0.22" fill="#2b3442"/>
+<rect x="951.72" y="278.45" width="29.67" height="0.99" rx="0.22" fill="#2b3442"/>
+<rect x="951.72" y="281.48" width="29.67" height="0.99" rx="0.22" fill="#2b3442"/>
+<rect x="951.72" y="284.51" width="29.67" height="0.99" rx="0.22" fill="#2b3442"/>
+<rect x="951.72" y="287.54" width="29.67" height="0.99" rx="0.22" fill="#2b3442"/>
+<rect x="951.72" y="290.58" width="29.67" height="0.99" rx="0.22" fill="#2b3442"/>
+<rect x="951.72" y="293.61" width="29.67" height="0.99" rx="0.22" fill="#2b3442"/>
+<circle cx="966.55" cy="304.3" r="1.98" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.84"/></g>
+<text x="1023" y="236" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#0b2a5b" letter-spacing="-.1">Domain-joined server</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.53"><tspan x="1023" y="268" font-weight="400" fill="#1f2a44">On-premises or VM</tspan><tspan x="1023" y="292.92" font-weight="400" fill="#1f2a44">(domain trust)</tspan></text>
 <g id="connector-5">
-<path d="M1147 367L1140.4 353.4L1147 356.66L1153.6 353.4Z" fill="#0b5cb8"/>
-<path d="M1147 321L1147 357.48" stroke="#0b5cb8" stroke-width="4" fill="none" stroke-linecap="round"/></g>
+<path d="M1147 367L1140.4 353.4L1147 356.66L1153.6 353.4Z" fill="#1158dc"/>
+<path d="M1147 321L1147 357.48" stroke="#1158dc" stroke-width="4" fill="none" stroke-linecap="round"/></g>
 </g>
 <g id="azure-arc-connected-server" data-name="azure-arc-connected-server">
 <rect x="857" y="372" width="626" height="185" rx="11" fill="#0b2a5b" opacity=".05"/>
 <rect x="858" y="371.5" width="624" height="183.5" rx="10" fill="#0b2a5b" opacity=".08"/>
-<rect x="858" y="370" width="624" height="182" rx="10" fill="#e4f1fe" stroke="#1f7ad1" stroke-width="2"/>
-<rect x="871" y="379" width="103" height="30" rx="6" fill="#0b5cb8"/>
-<text x="922.5" y="401" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#fff" text-anchor="middle">STEP 1</text>
-<g id="icon-cloud-enterprise-server-generic-2" data-fmw-icon="cloud-enterprise/server-generic.svg" data-fmw-icon-sha256="ad48653923f33e26b833269fa4426879d4864b1a19282278aaa41885703d3389" transform="translate(805.95 371.63) scale(2.53520)"><path fill="#2A3282" d="M52.6,19.1h-16c-1.1,0-2,0.9-2,2v39h20v-39C54.6,20,53.7,19.1,52.6,19.1z M51.6,56.1h-14v-2h14V56.1z M51.6,52.1h-14v-2h14V52.1z M51.6,27.1h-14v-2h14V27.1z"/></g>
+<rect x="858" y="370" width="624" height="182" rx="10" fill="#e4f1fe" stroke="#2176ea" stroke-width="2"/>
+<rect x="871" y="379" width="103" height="30" rx="6" fill="#1158dc"/>
+<text x="922.5" y="401" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.38" font-weight="700" fill="#fff" text-anchor="middle">STEP 1</text>
+<g id="server-tower-2" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="920.5" cy="524.46" rx="41.93" ry="3.03" fill="#0b1a33" opacity=".16"/>
+<path d="M881.56 428.74L916 421.71V526.08L881.56 517.97Z" fill="url(#tw-side)"/><path d="M881.56 428.74L914.51 417.92L956.44 421.71V423.6H916Z" fill="#5a667a"/>
+<path d="M916 421.71H956.44V522.84L916 526.08Z" fill="url(#tw-front)"/><path d="M916 421.71V526.08" stroke="#7b889d" stroke-width="0.9"/>
+<rect x="920.05" y="428.74" width="32.35" height="7.35" rx="0.6" fill="#0a0e15" stroke="#3d4859" stroke-width="0.37"/>
+<rect x="921.34" y="434.14" width="29.76" height="1.19" rx="0.43" fill="url(#tw-led)"/>
+<rect x="920.05" y="437.61" width="32.35" height="7.35" rx="0.6" fill="#0a0e15" stroke="#3d4859" stroke-width="0.37"/>
+<rect x="921.34" y="443.01" width="29.76" height="1.19" rx="0.43" fill="url(#tw-led)"/>
+<rect x="920.05" y="446.47" width="32.35" height="7.35" rx="0.6" fill="#0a0e15" stroke="#3d4859" stroke-width="0.37"/>
+<rect x="921.34" y="451.88" width="29.76" height="1.19" rx="0.43" fill="url(#tw-led)"/>
+<rect x="920.05" y="455.34" width="32.35" height="7.35" rx="0.6" fill="#0a0e15" stroke="#3d4859" stroke-width="0.37"/>
+<rect x="921.34" y="460.75" width="29.76" height="1.19" rx="0.43" fill="url(#tw-led)"/>
+<rect x="920.05" y="464.21" width="32.35" height="7.35" rx="0.6" fill="#0a0e15" stroke="#3d4859" stroke-width="0.37"/>
+<rect x="921.34" y="469.62" width="29.76" height="1.19" rx="0.43" fill="url(#tw-led)"/>
+<rect x="920.05" y="475.24" width="32.35" height="35.69" rx="0.6" fill="#0a0e15" stroke="#323c4b" stroke-width="0.37"/>
+<rect x="921.67" y="477.19" width="29.11" height="0.97" rx="0.22" fill="#2b3442"/>
+<rect x="921.67" y="480.17" width="29.11" height="0.97" rx="0.22" fill="#2b3442"/>
+<rect x="921.67" y="483.14" width="29.11" height="0.97" rx="0.22" fill="#2b3442"/>
+<rect x="921.67" y="486.11" width="29.11" height="0.97" rx="0.22" fill="#2b3442"/>
+<rect x="921.67" y="489.09" width="29.11" height="0.97" rx="0.22" fill="#2b3442"/>
+<rect x="921.67" y="492.06" width="29.11" height="0.97" rx="0.22" fill="#2b3442"/>
+<rect x="921.67" y="495.04" width="29.11" height="0.97" rx="0.22" fill="#2b3442"/>
+<rect x="921.67" y="498.01" width="29.11" height="0.97" rx="0.22" fill="#2b3442"/>
+<rect x="921.67" y="500.99" width="29.11" height="0.97" rx="0.22" fill="#2b3442"/>
+<rect x="921.67" y="503.96" width="29.11" height="0.97" rx="0.22" fill="#2b3442"/>
+<rect x="921.67" y="506.94" width="29.11" height="0.97" rx="0.22" fill="#2b3442"/>
+<circle cx="936.22" cy="517.43" r="1.95" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.82"/></g>
 <circle data-fmw-original="badge" cx="962" cy="498" r="37.2" fill="#fff"/>
 <g id="icon-azure-arc-1" data-icon-id="microsoft:azure:arc" data-icon-sha256="00f4a57d6e0391bec619a9298d114f783dbb7dd4165d44242202ca37d00d9bfa" transform="translate(932 468) scale(3.33333)">
 <defs><linearGradient id="icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313" x1="-1194.321" y1="9.128" x2="-1190.755" y2="9.128" gradientTransform="matrix(-1, 0, 0, 1, -1179.887, 0)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#32bedd" /><stop offset="0.998" stop-color="#9cebff" stop-opacity="0.5" /></linearGradient><linearGradient id="icon-azure-arc-1-e690cc62-d1a2-4325-90ca-ac2fe51a5b58" x1="80.363" y1="9.135" x2="83.929" y2="9.135" gradientTransform="translate(-76.796)" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#005ba1" /><stop offset="0.998" stop-color="#005ba1" stop-opacity="0" /></linearGradient><linearGradient id="icon-azure-arc-1-ff649864-6b4c-4fa8-bcca-c12b2b910f3c" x1="3.555" y1="9.326" x2="14.434" y2="9.326" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#005ba1" /><stop offset="0.974" stop-color="#32bedd" /></linearGradient></defs><g id="icon-azure-arc-1-a826c017-5e9e-4208-897f-2ade2eb58cd6"><polygon points="7.132 4.469 3.567 6.542 0 4.468 3.567 2.395 7.132 4.469" fill="#5ea0ef" /><polygon points="7.132 13.794 3.566 11.735 3.566 15.867 7.132 13.794" fill="#005ba1" /><polygon points="3.567 6.542 3.566 6.541 3.566 6.542 0 4.468 0 13.801 3.566 15.874 7.132 13.801 7.132 13.794 3.566 15.867 3.566 11.735 7.132 13.794 7.132 4.469 3.567 6.542" fill="#0078d4" /><polygon points="10.868 4.469 14.433 6.542 18 4.468 14.433 2.395 10.868 4.469" fill="#9cebff" /><polygon points="10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794" fill="#32bedd" /><polygon points="14.433 6.535 14.434 6.535 14.434 6.535 14.434 11.728 10.868 13.794 10.868 4.462 14.433 6.535" fill="url(#icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313)" /><polygon points="10.868 4.469 14.433 6.542 18 4.468 14.433 2.395 10.868 4.469" fill="#9cebff" /><polygon points="14.433 6.542 10.868 4.469 10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794 10.868 13.801 14.434 15.874 18 13.801 18 4.468 18 4.468 14.433 6.542" fill="#50e6ff" /><polygon points="10.868 13.794 14.434 11.735 14.434 15.867 10.868 13.794" fill="#32bedd" /><polygon points="14.433 6.535 14.434 6.535 14.434 6.535 14.434 11.728 10.868 13.794 10.868 4.462 14.433 6.535" fill="url(#icon-azure-arc-1-b69d2150-b4da-460b-99ae-a9f5a961b313)" /><polygon points="3.567 6.541 3.566 6.541 3.566 6.541 3.566 11.734 7.132 13.801 7.132 4.469 3.567 6.541" fill="url(#icon-azure-arc-1-e690cc62-d1a2-4325-90ca-ac2fe51a5b58)" /><path d="M14.423,10.126c-.624,1.556-3.066,2.584-5.348,2.584l-.081,0-.08,0c-2.282,0-4.724-1.028-5.348-2.584,0,0-.025-1.561,0-1.713C4.02,10.15,6.4,11.435,8.859,11.435l.135,0,.136,0c2.455,0,4.839-1.285,5.293-3.022C14.448,8.565,14.423,10.126,14.423,10.126ZM13.4,5.942A6.653,6.653,0,0,1,9.13,7.416l-.136,0-.135,0a6.656,6.656,0,0,1-4.267-1.47l-.856.5C4.553,7.809,6.8,8.69,8.914,8.69h.161c2.115,0,4.366-.883,5.181-2.251Z" fill="url(#icon-azure-arc-1-ff649864-6b4c-4fa8-bcca-c12b2b910f3c)" /></g>
 </g>
-<text x="1032" y="426" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="22.5" font-weight="700" fill="#0a4a9c" letter-spacing="-0.3">Azure Arc-connected server</text>
+<text x="1032" y="426" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#0b3fb8" letter-spacing="-.1">Azure Arc-connected server</text>
 <circle cx="1042.35" cy="457.26" r="2.96" fill="#1f2a44"/>
-<text x="1054.53" y="463" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17.4" font-weight="400" fill="#1f2a44">Azure resource and managed identity</text>
+<text x="1054.53" y="463" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.27" font-weight="400" fill="#1f2a44">Azure resource and managed identity</text>
 <circle cx="1042.35" cy="484.4" r="2.96" fill="#1f2a44"/>
-<text x="1054.53" y="490.14" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17.4" font-weight="400" fill="#1f2a44">Azure Policy and machine configuration</text>
+<text x="1054.53" y="490.14" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.27" font-weight="400" fill="#1f2a44">Azure Policy and machine configuration</text>
 <circle cx="1042.35" cy="511.55" r="2.96" fill="#1f2a44"/>
-<text x="1054.53" y="517.29" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17.4" font-weight="400" fill="#1f2a44">Monitoring, update management, inventory</text>
+<text x="1054.53" y="517.29" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.27" font-weight="400" fill="#1f2a44">Monitoring, update management, inventory</text>
 </g>
 <g id="separate-decision" data-name="separate-decision">
 <g id="connector-6">
 <path d="M1147 637L1140.4 623.4L1147 626.66L1153.6 623.4Z" fill="#d95f02"/>
 <path d="M1147 554L1147 627.48" stroke="#d95f02" stroke-width="4" fill="none" stroke-linecap="butt" stroke-dasharray="8 6"/></g>
-<text font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18"><tspan x="1212" y="581" font-weight="700" fill="#a84300">Separate decision,</tspan><tspan x="1212" y="602.6" font-weight="700" fill="#a84300">after SPNs resolve and</tspan><tspan x="1212" y="624.2" font-weight="700" fill="#a84300">dependencies are met</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9"><tspan x="1212" y="581" font-weight="700" fill="#a84300">Separate decision,</tspan><tspan x="1212" y="602.6" font-weight="700" fill="#a84300">after SPNs resolve and</tspan><tspan x="1212" y="624.2" font-weight="700" fill="#a84300">dependencies are met</tspan></text>
 </g>
 <g id="arc-connected-not-domain-joined" data-name="arc-connected-not-domain-joined">
 <rect x="857" y="642" width="626" height="246" rx="11" fill="#0b2a5b" opacity=".05"/>
 <rect x="858" y="641.5" width="624" height="244.5" rx="10" fill="#0b2a5b" opacity=".08"/>
 <rect x="858" y="640" width="624" height="243" rx="10" fill="#e9f9f0" stroke="#22a86d" stroke-width="2"/>
 <rect x="1017" y="655" width="91" height="30" rx="6" fill="#0a7a4b"/>
-<text x="1062.5" y="677" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#fff" text-anchor="middle">TARGET</text>
-<g id="icon-cloud-enterprise-server-generic-3" data-fmw-icon="cloud-enterprise/server-generic.svg" data-fmw-icon-sha256="ad48653923f33e26b833269fa4426879d4864b1a19282278aaa41885703d3389" transform="translate(795.90 610.05) scale(2.82773)"><path fill="#2A3282" d="M52.6,19.1h-16c-1.1,0-2,0.9-2,2v39h20v-39C54.6,20,53.7,19.1,52.6,19.1z M51.6,56.1h-14v-2h14V56.1z M51.6,52.1h-14v-2h14V52.1z M51.6,27.1h-14v-2h14V27.1z"/></g>
+<text x="1062.5" y="677" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.38" font-weight="700" fill="#fff" text-anchor="middle">TARGET</text>
+<g id="server-tower-3" data-fmw-original="fmw:hardware:tower">
+<ellipse cx="923.67" cy="780.51" rx="46.77" ry="3.38" fill="#0b1a33" opacity=".16"/>
+<path d="M880.24 673.74L918.66 665.9V782.32L880.24 773.27Z" fill="url(#tw-side)"/><path d="M880.24 673.74L916.99 661.68L963.76 665.9V668.01H918.66Z" fill="#5a667a"/>
+<path d="M918.66 665.9H963.76V778.7L918.66 782.32Z" fill="url(#tw-front)"/><path d="M918.66 665.9V782.32" stroke="#7b889d" stroke-width="1"/>
+<rect x="923.17" y="673.74" width="36.08" height="8.2" rx="0.67" fill="#0a0e15" stroke="#3d4859" stroke-width="0.42"/>
+<rect x="924.61" y="679.78" width="33.19" height="1.33" rx="0.48" fill="url(#tw-led)"/>
+<rect x="923.17" y="683.64" width="36.08" height="8.2" rx="0.67" fill="#0a0e15" stroke="#3d4859" stroke-width="0.42"/>
+<rect x="924.61" y="689.67" width="33.19" height="1.33" rx="0.48" fill="url(#tw-led)"/>
+<rect x="923.17" y="693.53" width="36.08" height="8.2" rx="0.67" fill="#0a0e15" stroke="#3d4859" stroke-width="0.42"/>
+<rect x="924.61" y="699.56" width="33.19" height="1.33" rx="0.48" fill="url(#tw-led)"/>
+<rect x="923.17" y="703.42" width="36.08" height="8.2" rx="0.67" fill="#0a0e15" stroke="#3d4859" stroke-width="0.42"/>
+<rect x="924.61" y="709.45" width="33.19" height="1.33" rx="0.48" fill="url(#tw-led)"/>
+<rect x="923.17" y="713.31" width="36.08" height="8.2" rx="0.67" fill="#0a0e15" stroke="#3d4859" stroke-width="0.42"/>
+<rect x="924.61" y="719.35" width="33.19" height="1.33" rx="0.48" fill="url(#tw-led)"/>
+<rect x="923.17" y="725.62" width="36.08" height="39.81" rx="0.67" fill="#0a0e15" stroke="#323c4b" stroke-width="0.42"/>
+<rect x="924.97" y="727.79" width="32.47" height="1.09" rx="0.24" fill="#2b3442"/>
+<rect x="924.97" y="731.11" width="32.47" height="1.09" rx="0.24" fill="#2b3442"/>
+<rect x="924.97" y="734.43" width="32.47" height="1.09" rx="0.24" fill="#2b3442"/>
+<rect x="924.97" y="737.74" width="32.47" height="1.09" rx="0.24" fill="#2b3442"/>
+<rect x="924.97" y="741.06" width="32.47" height="1.09" rx="0.24" fill="#2b3442"/>
+<rect x="924.97" y="744.38" width="32.47" height="1.09" rx="0.24" fill="#2b3442"/>
+<rect x="924.97" y="747.7" width="32.47" height="1.09" rx="0.24" fill="#2b3442"/>
+<rect x="924.97" y="751.01" width="32.47" height="1.09" rx="0.24" fill="#2b3442"/>
+<rect x="924.97" y="754.33" width="32.47" height="1.09" rx="0.24" fill="#2b3442"/>
+<rect x="924.97" y="757.65" width="32.47" height="1.09" rx="0.24" fill="#2b3442"/>
+<rect x="924.97" y="760.97" width="32.47" height="1.09" rx="0.24" fill="#2b3442"/>
+<circle cx="941.21" cy="772.67" r="2.17" fill="#0a0e15" stroke="#45b0ff" stroke-width="0.92"/></g>
 <circle cx="960" cy="764" r="25" fill="#0a7a4b"/><path d="M948.5 765L956.5 773.5L971.5 756" stroke="#fff" stroke-width="5.75" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="1020" y="713" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="22.5" font-weight="700" fill="#076540" letter-spacing="-0.3">Arc-connected, not domain joined</text>
+<text x="1020" y="713" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="700" fill="#076540" letter-spacing="-.1">Arc-connected, not domain joined</text>
 <circle cx="1030.35" cy="745.26" r="2.96" fill="#1f2a44"/>
-<text x="1042.53" y="751" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17.4" font-weight="400" fill="#1f2a44">Domain unjoin performed in a planned window</text>
+<text x="1042.53" y="751" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.27" font-weight="400" fill="#1f2a44">Domain unjoin performed in a planned window</text>
 <circle cx="1030.35" cy="773.62" r="2.96" fill="#1f2a44"/>
-<text x="1042.53" y="779.36" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17.4" font-weight="400" fill="#1f2a44">Services reconfigured (SPNs, applications)</text>
+<text x="1042.53" y="779.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.27" font-weight="400" fill="#1f2a44">Services reconfigured (SPNs, applications)</text>
 <circle cx="1030.35" cy="801.98" r="2.96" fill="#1f2a44"/>
-<text x="1042.53" y="807.72" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17.4" font-weight="400" fill="#1f2a44">Continues to be managed with Azure Arc</text>
+<text x="1042.53" y="807.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.27" font-weight="400" fill="#1f2a44">Continues to be managed with Azure Arc</text>
 <circle cx="1030.35" cy="830.34" r="2.96" fill="#1f2a44"/>
-<text x="1042.53" y="836.09" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="17.4" font-weight="400" fill="#1f2a44">Runs where it always did, governed from Azure</text>
+<text x="1042.53" y="836.09" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.27" font-weight="400" fill="#1f2a44">Runs where it always did, governed from Azure</text>
 </g>
 <g id="takeaway" data-name="takeaway">
 <rect x="33" y="918" width="1471" height="87" rx="10" fill="#dceefd"/>
-<g id="icon-microsoft-365-map-1" data-fmw-icon="microsoft-365/map.svg" data-fmw-icon-sha256="1279fdbe35b6bab98662472cc0a63d7bd813a2cdd5647215202d9a172f6af148" transform="translate(181.07 919.07) scale(1.74709)"><path d="M42.0024 9.50445L41.9885 9.29547C41.8426 8.21079 40.5751 7.61973 39.6397 8.27732L30.9997 14.3478V39.2798L41.365 31.9966L41.5261 31.8659C41.8277 31.5843 42.0024 31.1881 42.0024 30.7695V9.50445Z" fill="#2A446F"/><path d="M27.9997 14.3418L19.9997 8.71783V33.6478L27.9997 39.2758V14.3418Z" fill="#0078D4"/><path d="M16.9997 8.71583V33.6458L8.36032 39.7227C7.4249 40.3803 6.15741 39.7892 6.01153 38.7045L5.99768 38.4956V17.2305C5.99768 16.8119 6.17238 16.4157 6.47392 16.1342L6.63504 16.0034L16.9997 8.71583Z" fill="#2A446F"/></g>
-<text x="292" y="953" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" fill="#0a4a9c" letter-spacing="-0.3">Two targets. Two different paths.</text>
-<text x="292" y="984" font-family="Open Sans, Segoe UI, Arial, sans-serif" font-size="18.6" font-weight="400" fill="#24499a">User PCs move to Entra join through a reset. Servers move to Azure Arc, with domain unjoin as a separate decision.</text>
+<g id="icon-fluent-map-24-filled-1" data-fmw-icon="fluent/map_24_filled.svg" data-fmw-icon-sha256="43424810d4514c8017251cb40b8856878fdf9cc8463ad8f958afded2ab12165c" transform="translate(185.73 923.73) scale(3.10590)" fill="url(#ci-deep)"><path d="M8.5 4.36v12.46l-4.32 3.04a.75.75 0 0 1-1.17-.5L3 19.24V8.62q0-.33.24-.55L3.32 8zm12.5.29v10.73q0 .33-.24.55l-.08.07-5.18 3.64V7.17l4.32-3.03a.75.75 0 0 1 1.17.5m-11-.3 4 2.82v12.47l-4-2.82z"/></g>
+<text x="292" y="953" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#0b3fb8" letter-spacing="-.1">Two targets. Two different paths.</text>
+<text x="292" y="984" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.53" font-weight="400" fill="#1f3f9a">User PCs move to Entra join through a reset. Servers move to Azure Arc, with domain unjoin as a separate decision.</text>
 </g>
 </svg>
