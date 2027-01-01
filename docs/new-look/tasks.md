@@ -1,7 +1,7 @@
 ---
 title: "Common tasks"
-subtitle: "Where to start, by what you need to do: six common jobs, each a short sequence of pages the workbook already has"
-description: "Ways into the Federal Modernization Workbook by intent (understand, plan, design, assess, implement, practice, operate) and six common modernization tasks, each a sequence of existing books, guides and learning paths."
+subtitle: "Where to start, by what you need to do: common jobs, each a short sequence of pages the workbook already has"
+description: "Ways into the Federal Modernization Workbook by intent (understand, plan, design, assess, implement, practice, operate) and by common modernization task, each a sequence of existing books, guides and learning paths."
 doc-type: section-landing
 css: new-look.css
 body-classes: fmw-new-look
@@ -79,3 +79,46 @@ Pick the question you're asking. Each answer is a page the workbook already has;
 2. **Give each leader their brief.** [For the CIO: The Clocks and the Cost](../books/guides/brief-cio.md); [For the CISO: Leavers and Account Findings](../books/guides/brief-ciso.md); [For the CHCO: HR 2.0 and the Contractor Source](../books/guides/brief-chco.md); [For the Authorizing Official: Evidence over Attestation](../books/guides/brief-authorizing-official.md).
 3. **Ask for the decision on one page.** [The One-Page Ask](../books/guides/one-page-ask.md).
 4. **Get the charter signed.** [Charter Sign-Off Sheet](../books/guides/charter-sign-off-sheet.md); [Book 00, Chapter 03 — The Program Charter](../books/b00-orientation/03-the-charter.md).
+
+## Move applications off AD FS {#ad-fs-applications}
+
+*For: Identity engineers and application owners.*
+
+1. **Inventory the relying parties and classify them.** [Appendix D — Migrating AD FS Applications](../books/b02-identity/appendix-d-migrating-ad-fs-applications.md).
+2. **Set the access policies that replace AD FS rules.** [Book 04, Chapter 07 — The Conditional Access Policy Library](../books/b04-access/07-the-conditional-access-policy-library.md).
+3. **Keep AD FS secure until the last application leaves.** [Appendix D: keeping AD FS secure until it retires](../books/b02-identity/appendix-d-migrating-ad-fs-applications.md#keeping-ad-fs-and-web-application-proxy-secure-until-they-retire).
+
+## Make administrator access just-in-time {#admin-access}
+
+*For: Identity engineers and the CISO's team.*
+
+1. **Inventory every privileged assignment, and test emergency access first.** [Privileged Access: An Implementation Guide](../books/guides/privileged-access-implementation.md).
+2. **Set the tiers.** [Book 04, Chapter 04 — Privileged Roles and Tiers](../books/b04-access/04-privileged-roles-and-tiers.md).
+3. **Turn on self-request with approval.** [Book 04, Chapter 08 — PIM Self-Request with Approval](../books/b04-access/08-pim-self-request-with-approval.md).
+4. **Practice it first.** [Learning path: Privileged Access in Microsoft Entra ID and Azure](../training/privileged-access/index.md).
+
+## Automate joiners, movers and leavers {#joiner-mover-leaver}
+
+*For: HR and governance analysts, and identity engineers.*
+
+1. **Decide which system owns each attribute.** [Book 03, Chapter 04 — Attribute Authority](../books/b03-hr-identity/04-attribute-authority.md).
+2. **Design the three events.** [Book 03, Chapter 08 — Joiner, Mover, Leaver](../books/b03-hr-identity/08-joiner-mover-leaver.md); [Book 03, Chapter 09 — Credentials and Certificates Across Joiner, Mover, Leaver](../books/b03-hr-identity/09-credentials-and-certificates.md).
+3. **Build it, gate by gate.** [HR-Driven Identity: An Implementation Guide](../books/guides/hr-driven-identity-implementation.md).
+4. **Practice it first.** [Learning path: HR-Driven Identity in Microsoft Entra ID](../training/hr-driven-identity/index.md).
+
+## Run a Zero Trust assessment and close its findings {#zero-trust-findings}
+
+*For: Assessors, ISSOs and security engineers.*
+
+1. **Close the known gaps before you assess.** [Book 11, Chapter 08 — Close Before You Assess](../books/b11-zero-trust/08-close-before-you-assess.md).
+2. **Run it safely.** [Zero Trust Assessment: An Implementation Guide](../books/guides/zero-trust-assessment-implementation.md).
+3. **Send each finding to the page and owner that fix it.** [From findings to action: the Zero Trust Assessment families](findings.md#zero-trust).
+4. **Turn the results into a program.** [Book 11, Chapter 10 — Evidence, Not Verdicts: From Findings to a Program](../books/b11-zero-trust/10-evidence-not-verdicts.md).
+
+## Retire an application {#retire-application}
+
+*For: Application owners and ISSOs.*
+
+1. **Decide whether to keep, change or retire it.** [Book 18, Chapter 02 — Triaging the Portfolio](../books/b18-application-modernization/02-triaging-the-portfolio.md).
+2. **Shut it down through the six gates.** [Appendix B — Shutting Down a Retired or Replaced Application](../books/b18-application-modernization/appendix-b-shutting-down-a-retired-application.md).
+3. **Close its authorization.** [Appendix I — Closing a Retired System's Authorization](../books/b14-compliance/appendix-i-closing-a-systems-authorization.md).
