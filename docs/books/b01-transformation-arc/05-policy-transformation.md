@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 How each Group Policy category maps to a modern surface, and why a setting-by-setting port fails. How configuration profiles, compliance policies and Conditional Access are written as versioned manifests, and how servers come under Azure machine configuration. The conflict rules, the emergency access exclusion and the four test stages every change passes, and the order in which the last GPOs retire. [Book 05](../b05-devices/index.md) carries the device-level detail and [Book 04](../b04-access/index.md) the Conditional Access policy library.
 :::
 
+![The chapter on one page.](../../images/diagrams/b01-transformation-arc/art/ch05-opening.png){#fig-ch05-opening fig-alt="Chapter overview. Policy Transformation: Do not copy old settings one by one. Choose them again. Part 1, Old settings: Group Policy. You get them by where you sit; From a domain controller. Part 2, Three new homes: By what it is for. Intune (PCs and phones); Azure Arc (Servers); Conditional Access (Who gets in). Part 3, Turn it on: In four stages. Write it and check it; Test tenant; Pilot; Everyone. Be careful: Two policies, one setting (They clash. One wins, or neither.); Leave out the emergency accounts (Or you can lock yourself out); The password policy goes last. One setting, one policy, one owner."}
+
 > **Dependency chain:** Inventory → Plan → Identity → **Policy** → Network services → Devices and servers → Access plane → Retire AD DS → Prove steady state
 
 ## The policy claim

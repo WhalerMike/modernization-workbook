@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 The four surfaces of the access plane that replaces the AD network perimeter: Zero Trust as the model, Conditional Access as the decision, SASE as the edge, and phishing-resistant MFA with certificate-based authentication as the proof. Why the move from session-based to token-based identity is the heart of it, how smart-card sign-in is re-anchored in Entra ID before AD DS retires, how privileged access works without standing rights, what continuous access evaluation can and can't revoke, and how the same token pattern reaches the mainframe. [Book 04](../b04-access/index.md) owns the policy library and the privilege model in depth; this chapter is the arc-level view.
 :::
 
+![The chapter on one page.](../../images/diagrams/b01-transformation-arc/art/ch08-opening.png){#fig-ch08-opening fig-alt="Chapter overview. The Access Plane: Being inside the building is not a reason to trust you. Part 1, Who are you? Strong proof. Your PIV card; Or a passkey (It cannot be phished). Part 2, Should you get in? Conditional Access. Who; On what device; To what; How risky. Part 3, Where it is checked: Near you. At the cloud edge (SASE); At the mainframe's front door. Part 4, And again: While you work. Access can end in minutes; Admin rights run out. Before AD goes: Move the card check to Entra ID; Keep two emergency accounts. Check each request, not just the first one."}
+
 > **Dependency chain:** Inventory → Plan → Identity → Policy → Network services → Devices and servers → **Access plane** → Retire AD DS → Prove steady state
 
 ## The access claim

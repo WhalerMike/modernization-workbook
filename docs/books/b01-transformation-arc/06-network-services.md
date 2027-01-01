@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 Why DNS, DHCP and IP address management form one surface and move together. How AD-integrated DNS gives way to a governed on-premises authority and Azure private resolution, what Active Directory's authorization of DHCP servers does and doesn't protect against, and why one IPAM authority owns the address space. [Book 08](../b08-ddi/index.md) carries the full DDI design, migration sequence and federal requirements; [Book 09](../b09-network/index.md) carries the network underneath.
 :::
 
+![The chapter on one page.](../../images/diagrams/b01-transformation-arc/art/ch06-opening.png){#fig-ch06-opening fig-alt="Chapter overview. Network Services: DNS, DHCP and IPAM: Names, addresses, and the list of addresses. Move them together. Part 1, They lean on AD: Today. DNS lives inside AD; AD says which DHCP server is OK; Addresses in a spreadsheet. Part 2, Give them a home: Outside AD. DNS you run; Azure private names; One list of addresses. Part 3, Check it: From every place. Same name, right answer?; Does a new PC get an address? Do not say 'later': If DNS stays in AD, AD can never go; They need each other (Move one, and check all three). 'Phase 2' never comes. Put it in this one."}
+
 > **Dependency chain:** Inventory → Plan → Identity → Policy → **Network services** → Devices and servers → Access plane → Retire AD DS → Prove steady state
 
 ## The services claim

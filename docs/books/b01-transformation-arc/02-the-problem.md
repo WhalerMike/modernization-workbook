@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 How Active Directory became the implicit governance model for every Windows-era service, and the eleven categories of object it governs that most migration plans never count. Why the OU tree was a delegation and policy engine, not a folder system, and what has to replace it. Why naive migrations fail, what the Federal Modernization Program provides, and the dependency chain, from inventory to proven steady state, that orders the rest of the book. [Chapter 01](01-why-modernization-is-hard.md) makes the plain-language case; this chapter takes it as given.
 :::
 
+![The chapter on one page.](../../images/diagrams/b01-transformation-arc/art/ch02-opening.png){#fig-ch02-opening fig-alt="Chapter overview. Governance Hidden in the Directory: The folders in AD were never just folders. Part 1, What the folders did: By where you sit. Who can manage you; Which settings you get; Which groups you join. Part 2, What plans miss: Eleven kinds of things. They count: users, PCs, groups; They miss: service accounts; DNS, certificates, Wi-Fi; LDAP apps and trusts. Part 3, What to do: In this order. Find all of it; Write down the rules; Then move it. Why 'just copy it' fails: The cloud has no folders; The rules go away, and no one is told. Count what depends on AD, not just what is in it."}
+
 ## The thesis
 
 Active Directory was the **implicit governance model** for every network service an organization ran. Teams that treat "AD to Entra ID" as a users-and-groups project retire the directory and silently break the governance, and most of the failures take months to surface. This book is about avoiding that.

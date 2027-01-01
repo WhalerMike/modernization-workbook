@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Analyzing the Estate: Look at everything. Change nothing. Part 1, How to look: Three rules. Read only; Ask for more only if you must; Say where each fact came from. Part 2, What to look at: Eleven lists. Users, groups, computers; Folders and policies; DNS, DHCP, certificates; Service accounts and trusts. Part 3, What you get: One set of files. What depends on what; What is broken; What to do first. Moving an app away from its data? Count its questions first (A chatty app will be slow far away). If you did not find it, it will find you.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch10-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/10-analyzing-the-estate.md</fmw:used-in>

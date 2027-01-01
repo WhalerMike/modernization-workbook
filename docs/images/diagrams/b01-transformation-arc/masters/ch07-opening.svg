@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Compute Transformation: Each machine ends in one of two places. Part 1, Where it is now: In the domain. PCs (Group Policy); Servers (Group Policy). Part 2, How PCs move: Three ways. New PC, straight to the cloud; Wipe it and start again; Both for a while (A stop, not the end). Part 3, How servers move: In steps. Connect it to Azure Arc; Check it; Then leave the domain. Part 4, Where it ends: Two places. PC: Entra joined (Intune runs it); Server: Arc (Azure Policy checks it). Before it leaves the domain: Fix service names and old sign-in (SPN and NTLM); Give it a new certificate; Put its facts on the device. Hybrid is a bus stop. Do not live there.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch07-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/07-compute-transformation.md</fmw:used-in>

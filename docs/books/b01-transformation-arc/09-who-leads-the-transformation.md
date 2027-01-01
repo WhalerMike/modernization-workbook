@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 Why retiring Active Directory is a governance transformation that has to be led, not a platform swap that can be delegated. Who leads, decides and does the work across the whole program: the sponsor and CIO, the CISO and authorizing official, the program office, the platform teams, application owners, the help desk, HR and records. A program-level decision matrix, a map of where each book in the workbook assigns ownership for its own domain, and the questions a sponsor should ask before and during the program.
 :::
 
+![The chapter on one page.](../../images/diagrams/b01-transformation-arc/art/ch09-opening.png){#fig-ch09-opening fig-alt="Chapter overview. Who Leads the Transformation: Tools do not lead. Someone has to. Part 1, Leads: Sets the goal. Sponsor and CIO; Program office. Part 2, Guards: Sets the limits. CISO; Authorizing official (Accepts the risk). Part 3, Builds: Does the work. Platform teams; App owners. Part 4, Helps: Must be at the table. HR; Help desk; Records office. Questions a sponsor should ask: Who owns this?; How do you know?; How do we go back?; When is it done? You can hand out the work. You cannot hand out the lead."}
+
 > **Dependency chain:** Inventory → Plan → Identity → Policy → Network services → Devices and servers → Access plane → Retire AD DS → Prove steady state — this chapter is the leadership view of the whole chain.
 
 ## The framing that matters

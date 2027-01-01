@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. The Access Plane: Being inside the building is not a reason to trust you. Part 1, Who are you? Strong proof. Your PIV card; Or a passkey (It cannot be phished). Part 2, Should you get in? Conditional Access. Who; On what device; To what; How risky. Part 3, Where it is checked: Near you. At the cloud edge (SASE); At the mainframe&#x27;s front door. Part 4, And again: While you work. Access can end in minutes; Admin rights run out. Before AD goes: Move the card check to Entra ID; Keep two emergency accounts. Check each request, not just the first one.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch08-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/08-access-plane.md</fmw:used-in>

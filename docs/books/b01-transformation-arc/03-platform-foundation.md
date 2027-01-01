@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 The reference platform host: one Windows Server 2025 server with a standby, built from standard components, that holds the authoritative repository and runs the transformation engine. The chapter covers why one authoritative writer matters, the host's five roles, the separation of governance from execution, the control-plane posture it supports, its integration surface and operating properties, and the things it deliberately is not.
 :::
 
+![The chapter on one page.](../../images/diagrams/b01-transformation-arc/art/ch03-opening.png){#fig-ch03-opening fig-alt="Chapter overview. The Platform Foundation: One server that holds the plan. It is not the one that guards the door. Part 1, What it is: One host and a spare. Windows Server 2025; Common parts, no secret sauce. Part 2, What it does: Five jobs. Keeps the true copy; Guards its own door; Talks to old and new; Turns plans into changes; Connects to other tools. Part 3, What it is not: Be clear. Not a domain controller; Not a product; Not a replacement for people. Two parts, kept apart: One decides (And a person says yes); One acts (With only the access it needs). If two places can change the plan, you have no plan."}
+
 > **Dependency chain:** Inventory → **Plan** → Identity → Policy → Network services → Devices and servers → Access plane → Retire AD DS → Prove steady state. This chapter builds the platform that runs every step.
 
 ## The architectural claim

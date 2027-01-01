@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 The assessment discipline that starts every modernization: why it is read-only, how the access it needs is split into a default tier and a narrow, requested tier, and what provenance every run carries. Then the eleven ingestion streams, which with the NPS inventory cover the eleven dependency categories, what each captures and which later chapter consumes it; the analysis layer; the committed artifact set; and the transaction profile that has to exist before any application is separated from its data. The forest-level depth is in [Book 02](../b02-identity/index.md), Chapters 07 and 08.
 :::
 
+![The chapter on one page.](../../images/diagrams/b01-transformation-arc/art/ch10-opening.png){#fig-ch10-opening fig-alt="Chapter overview. Analyzing the Estate: Look at everything. Change nothing. Part 1, How to look: Three rules. Read only; Ask for more only if you must; Say where each fact came from. Part 2, What to look at: Eleven lists. Users, groups, computers; Folders and policies; DNS, DHCP, certificates; Service accounts and trusts. Part 3, What you get: One set of files. What depends on what; What is broken; What to do first. Moving an app away from its data? Count its questions first (A chatty app will be slow far away). If you did not find it, it will find you."}
+
 > **Dependency chain:** **Inventory** → Plan → Identity → Policy → Network services → Devices and servers → Access plane → Retire AD DS → Prove steady state
 
 ## The assessment discipline

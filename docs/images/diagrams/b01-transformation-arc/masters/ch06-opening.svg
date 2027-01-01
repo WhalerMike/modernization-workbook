@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Network Services: DNS, DHCP and IPAM: Names, addresses, and the list of addresses. Move them together. Part 1, They lean on AD: Today. DNS lives inside AD; AD says which DHCP server is OK; Addresses in a spreadsheet. Part 2, Give them a home: Outside AD. DNS you run; Azure private names; One list of addresses. Part 3, Check it: From every place. Same name, right answer?; Does a new PC get an address? Do not say &quot;later&quot;: If DNS stays in AD, AD can never go; They need each other (Move one, and check all three). &quot;Phase 2&quot; never comes. Put it in this one.</desc>
 <metadata id="figure-record">
   <fmw:id>b01-transformation-arc/ch06-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b01-transformation-arc/06-network-services.md</fmw:used-in>
