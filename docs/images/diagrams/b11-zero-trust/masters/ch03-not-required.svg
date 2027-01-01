@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="826" viewBox="0 0 1536 826" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Four things people say are required</title>
+<desc id="figure-desc">Four things people say are required; check the paper before you buy. You must reach Advanced: no paper sets a stage, and the model calls itself a guide. There is a federal Zero Trust score: no federal paper defines one. You must decrypt all traffic: OMB neither requires it nor forbids it. M-22-09 requires ScubaGear: it does not, BOD 25-01 does. Ask for the page number: if a vendor says required, ask which paper and which section.</desc>
+<metadata id="figure-record">
+  <fmw:id>b11-zero-trust/ch03-not-required</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b11-zero-trust/03-what-the-mandates-require.md</fmw:used-in>
+  <fmw:source>docs/books/b11-zero-trust/03-what-the-mandates-require.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="826" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Four Things People Say Are Required</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Check the paper before you buy.</text>
+</g>
+<g id="you-must-reach-advanced" data-name="you-must-reach-advanced">
+<rect x="35" y="136" width="1466" height="115" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="1464" height="113.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="1464" height="112" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-chat-48-filled-1" data-fmw-icon="fluent/chat_48_filled.svg" data-fmw-icon-sha256="41738bebf545e5ae0d5d0d3c6efab1a57eb69cebf4276cba7128afaf8b862d39" transform="translate(58.59 148.59) scale(1.72550)" fill="url(#ci-red)"><path d="M4 24a20 20 0 1 1 10.47 17.59l-8.24 2.34a1.75 1.75 0 0 1-2.16-2.16l2.34-8.24A20 20 0 0 1 4 24m12-3.75c0 .69.56 1.25 1.25 1.25h13.5a1.25 1.25 0 1 0 0-2.5h-13.5c-.69 0-1.25.56-1.25 1.25m1.25 6.25a1.25 1.25 0 1 0 0 2.5h9.5a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="162" y="200" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">&quot;You must reach Advanced.&quot;</text>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(758.05 158.05) scale(1.33110)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="834" y="199" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="600" fill="#076540">No paper sets a stage. The model calls itself a guide.</text>
+</g>
+<g id="there-is-a-federal-zero-trust-score" data-name="there-is-a-federal-zero-trust-score">
+<rect x="35" y="266" width="1466" height="115" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="265.5" width="1464" height="113.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="264" width="1464" height="112" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-chat-48-filled-2" data-fmw-icon="fluent/chat_48_filled.svg" data-fmw-icon-sha256="41738bebf545e5ae0d5d0d3c6efab1a57eb69cebf4276cba7128afaf8b862d39" transform="translate(58.59 278.59) scale(1.72550)" fill="url(#ci-red)"><path d="M4 24a20 20 0 1 1 10.47 17.59l-8.24 2.34a1.75 1.75 0 0 1-2.16-2.16l2.34-8.24A20 20 0 0 1 4 24m12-3.75c0 .69.56 1.25 1.25 1.25h13.5a1.25 1.25 0 1 0 0-2.5h-13.5c-.69 0-1.25.56-1.25 1.25m1.25 6.25a1.25 1.25 0 1 0 0 2.5h9.5a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="162" y="330" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">&quot;There is a federal Zero Trust score.&quot;</text>
+<g id="icon-fluent-checkmark-circle-48-filled-2" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(758.05 288.05) scale(1.33110)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="834" y="329" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="600" fill="#076540">No federal paper defines one.</text>
+</g>
+<g id="you-must-decrypt-all-traffic" data-name="you-must-decrypt-all-traffic">
+<rect x="35" y="396" width="1466" height="115" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="395.5" width="1464" height="113.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="394" width="1464" height="112" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-chat-48-filled-3" data-fmw-icon="fluent/chat_48_filled.svg" data-fmw-icon-sha256="41738bebf545e5ae0d5d0d3c6efab1a57eb69cebf4276cba7128afaf8b862d39" transform="translate(58.59 408.59) scale(1.72550)" fill="url(#ci-red)"><path d="M4 24a20 20 0 1 1 10.47 17.59l-8.24 2.34a1.75 1.75 0 0 1-2.16-2.16l2.34-8.24A20 20 0 0 1 4 24m12-3.75c0 .69.56 1.25 1.25 1.25h13.5a1.25 1.25 0 1 0 0-2.5h-13.5c-.69 0-1.25.56-1.25 1.25m1.25 6.25a1.25 1.25 0 1 0 0 2.5h9.5a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="162" y="460" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">&quot;You must decrypt all traffic.&quot;</text>
+<g id="icon-fluent-checkmark-circle-48-filled-3" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(758.05 418.05) scale(1.33110)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="834" y="459" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="600" fill="#076540">OMB neither requires it nor forbids it.</text>
+</g>
+<g id="m-22-09-requires-scubagear" data-name="m-22-09-requires-scubagear">
+<rect x="35" y="526" width="1466" height="115" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="525.5" width="1464" height="113.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="524" width="1464" height="112" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-chat-48-filled-4" data-fmw-icon="fluent/chat_48_filled.svg" data-fmw-icon-sha256="41738bebf545e5ae0d5d0d3c6efab1a57eb69cebf4276cba7128afaf8b862d39" transform="translate(58.59 538.59) scale(1.72550)" fill="url(#ci-red)"><path d="M4 24a20 20 0 1 1 10.47 17.59l-8.24 2.34a1.75 1.75 0 0 1-2.16-2.16l2.34-8.24A20 20 0 0 1 4 24m12-3.75c0 .69.56 1.25 1.25 1.25h13.5a1.25 1.25 0 1 0 0-2.5h-13.5c-.69 0-1.25.56-1.25 1.25m1.25 6.25a1.25 1.25 0 1 0 0 2.5h9.5a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="162" y="590" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">&quot;M-22-09 requires ScubaGear.&quot;</text>
+<g id="icon-fluent-checkmark-circle-48-filled-4" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(758.05 548.05) scale(1.33110)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="834" y="589" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="600" fill="#076540">It does not. BOD 25-01 does.</text>
+</g>
+<g id="ask-for-the-page-number-36-670" data-name="ask-for-the-page-number-36-670">
+<rect x="35" y="672" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="671.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="670" width="1464" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(56 692) scale(1.62)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#cf5200" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#cf5200" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="740.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Ask for the page number</text>
+<text x="152" y="777.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">If a vendor says &quot;required,&quot; ask which paper and which section</text>
+</g>
+</svg>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="696" viewBox="0 0 1536 696" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">This book&#x27;s certificates</title>
+<desc id="figure-desc">This book&#x27;s certificates and the engine that renews each. CyberArk Certificate Manager renews and installs HTTPS certificates for every web and API endpoint, which M-22-09 calls for. The PIV card system renews PIV and derived PIV credentials for phishing-resistant MFA. Microsoft Intune renews device certificates. DNSSEC validation is platform-managed or not X.509, so there is no certificate to manage.</desc>
+<metadata id="figure-record">
+  <fmw:id>b11-zero-trust/certs-clm</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b11-zero-trust/08-close-before-you-assess.md</fmw:used-in>
+  <fmw:source>docs/books/b11-zero-trust/08-close-before-you-assess.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b11-zero-trust/svg/certs-clm.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="696" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">This Book&#x27;s Certificates</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The engine that renews each one.</text>
+</g>
+<g id="renewed-by-the-platform" data-name="renewed-by-the-platform">
+<rect x="35" y="136" width="882" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="880" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="880" height="118" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(55.04 148.04) scale(3.74680)" fill="url(#ci-orange)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="164" y="188" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Renewed by the platform</text>
+<circle cx="171.5" cy="216.74" r="3.74" fill="#d96a10"/>
+<text x="186.9" y="224" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">HTTPS for every web and API address (M-22-09)</text>
+</g>
+<g id="renewed-by" data-name="renewed-by">
+<rect x="1019" y="136" width="482" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1020" y="135.5" width="480" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1020" y="134" width="480" height="118" rx="11" fill="#fff" stroke="#e08a35" stroke-width="2.2"/>
+<text x="1044" y="182" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="600" fill="#d96a10">Renews and installs</text>
+<text x="1044" y="218" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">CyberArk Certificate Manager</text>
+<path d="M922 193L997.1 193" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M994.5 180.0L1014 193.0L994.5 206.0Z" fill="#d96a10"/>
+<rect x="1019" y="274" width="482" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1020" y="273.5" width="480" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1020" y="272" width="480" height="118" rx="11" fill="#fff" stroke="#8250f0" stroke-width="2.2"/>
+<text x="1044" y="320" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="600" fill="#6a35e0">Renews</text>
+<text x="1044" y="356" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#5a1fcf">PIV card system</text>
+<path d="M922 331L997.1 331" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M994.5 318.0L1014 331.0L994.5 344.0Z" fill="#6a35e0"/>
+<rect x="1019" y="412" width="482" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1020" y="411.5" width="480" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1020" y="410" width="480" height="118" rx="11" fill="#fff" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="1044" y="458" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="600" fill="#1158dc">Renews</text>
+<text x="1044" y="494" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8">Microsoft Intune</text>
+<path d="M922 469L997.1 469" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M994.5 456.0L1014 469.0L994.5 482.0Z" fill="#1158dc"/>
+<rect x="1019" y="550" width="482" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1020" y="549.5" width="480" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1020" y="548" width="480" height="118" rx="11" fill="#fff" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="1044" y="596" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="19.95" font-weight="600" fill="#5b6f8c">Outside the CLM platform</text>
+<text x="1044" y="632" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">Platform-managed, or not X.509</text>
+<path d="M922 607L997.1 607" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M994.5 594.0L1014 607.0L994.5 620.0Z" fill="#5b6f8c"/>
+</g>
+<g id="on-a-smart-card" data-name="on-a-smart-card">
+<rect x="35" y="274" width="882" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="273.5" width="880" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="272" width="880" height="118" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(62 293) scale(1.58)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-purple)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-purple)"/></g>
+<text x="164" y="326" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">On a smart card</text>
+<circle cx="171.5" cy="354.74" r="3.74" fill="#6a35e0"/>
+<text x="186.9" y="362" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">PIV and derived PIV, for phishing-resistant MFA</text>
+</g>
+<g id="on-the-device" data-name="on-the-device">
+<rect x="35" y="412" width="882" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="411.5" width="880" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="410" width="880" height="118" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(62 431) scale(1.58)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-blue)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#0d55d8"/></g>
+<text x="164" y="464" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">On the device</text>
+<circle cx="171.5" cy="492.74" r="3.74" fill="#1158dc"/>
+<text x="186.9" y="500" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">Device certificates</text>
+</g>
+<g id="no-certificate-to-manage" data-name="no-certificate-to-manage">
+<rect x="35" y="550" width="882" height="121" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="549.5" width="880" height="119.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="548" width="880" height="118" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(62 569) scale(1.58)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#33486e" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#33486e" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#33486e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="164" y="602" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">No certificate to manage</text>
+<circle cx="171.5" cy="630.74" r="3.74" fill="#5b6f8c"/>
+<text x="186.9" y="638" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">DNSSEC validation</text>
+</g>
+</svg>

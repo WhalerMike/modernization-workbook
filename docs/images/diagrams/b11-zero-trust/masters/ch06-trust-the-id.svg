@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="702" viewBox="0 0 1536 702" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Trust a name, and anyone can borrow it</title>
+<desc id="figure-desc">Trust a name and anyone can borrow it: the ESX Admins problem, CVE-2024-37085. The host trusted a group name, so anyone in a group called ESX Admins was an administrator, and an attacker able to make a group with that name could take over the host. Trust the group&#x27;s real identifier instead, because it cannot be made again, so a copycat group gets nothing: the name matches and the identifier does not. Look for this everywhere, because any rule that matches on a name can be fooled the same way.</desc>
+<metadata id="figure-record">
+  <fmw:id>b11-zero-trust/ch06-trust-the-id</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b11-zero-trust/06-beyond-microsoft-365.md</fmw:used-in>
+  <fmw:source>docs/books/b11-zero-trust/06-beyond-microsoft-365.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="702" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Trust a Name, and Anyone Can Borrow It</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">The &quot;ESX Admins&quot; problem, CVE-2024-37085.</text>
+</g>
+<g id="a-group-name-36-134" data-name="a-group-name-36-134">
+<rect x="35" y="136" width="642" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="640" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="640" height="170" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-people-1" data-fmw-original="fmw:color:people" transform="translate(56 156) scale(1.88)"><circle cx="10.5" cy="16" r="5.6" fill="#e03b3a"/><path d="M1 36.8V34.37C1 26.59 5.56 24 10.5 24S20 26.59 20 34.37V36.8Q20 39 17.8 39H3.2Q1 39 1 36.8Z" fill="#e03b3a"/><circle cx="37.5" cy="16" r="5.6" fill="#e03b3a"/><path d="M28 36.8V34.37C28 26.59 32.56 24 37.5 24S47 26.59 47 34.37V36.8Q47 39 44.8 39H30.2Q28 39 28 36.8Z" fill="#e03b3a"/><circle cx="24" cy="14" r="7.6" fill="url(#ci-red)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/><path d="M10.5 40.8V37.32C10.5 27.78 16.98 24.6 24 24.6S37.5 27.78 37.5 37.32V40.8Q37.5 43 35.3 43H12.7Q10.5 43 10.5 40.8Z" fill="url(#ci-red)" stroke="#fff" stroke-width="2.6" paint-order="stroke"/></g>
+<text x="164" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">The host trusted</text>
+<text x="164" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#b01616">A group name</text>
+<text x="164" y="234.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Anyone in a group called &quot;ESX Admins&quot;</text>
+</g>
+<g id="make-a-group-with-that-name-800-134" data-name="make-a-group-with-that-name-800-134">
+<rect x="799" y="136" width="702" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="800" y="135.5" width="700" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="800" y="134" width="700" height="170" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(811.76 147.76) scale(2.21850)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="928" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#c81e1e">So an attacker could</text>
+<text x="928" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#b01616">Make a group with that name</text>
+<text x="928" y="234.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">And become admin of the host</text>
+</g>
+<g id="the-groups-real-id-36-334" data-name="the-groups-real-id-36-334">
+<rect x="35" y="336" width="642" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="335.5" width="640" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="334" width="640" height="170" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(56 356) scale(1.88)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-green)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-green)"/></g>
+<text x="164" y="368" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">Trust instead</text>
+<text x="164" y="398" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#076540">The group&#x27;s real ID</text>
+<text x="164" y="434.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">It cannot be made again</text>
+</g>
+<g id="gets-nothing-800-334" data-name="gets-nothing-800-334">
+<rect x="799" y="336" width="702" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="800" y="335.5" width="700" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="800" y="334" width="700" height="170" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(820 356) scale(1.88)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-green)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="928" y="368" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">So a copycat group</text>
+<text x="928" y="398" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#076540">Gets nothing</text>
+<text x="928" y="434.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">The name matches, and the ID does not</text>
+</g>
+<g id="look-for-this-everywhere-36-546" data-name="look-for-this-everywhere-36-546">
+<rect x="35" y="548" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="547.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="546" width="1464" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(56 568) scale(1.62)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#cf5200" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#cf5200" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="616.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Look for this everywhere</text>
+<text x="152" y="653.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Any rule that matches on a name can be fooled the same way</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M680 219L777.8 219" stroke="#c81e1e" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M775.0 205.0L796 219.0L775.0 233.0Z" fill="#c81e1e"/>
+<path d="M680 419L777.8 419" stroke="#0a7a4b" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="M775.0 405.0L796 419.0L775.0 433.0Z" fill="#0a7a4b"/>
+</g>
+</svg>

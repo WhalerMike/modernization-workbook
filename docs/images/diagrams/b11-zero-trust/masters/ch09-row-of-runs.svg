@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="676" viewBox="0 0 1536 676" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">A row of runs tells you more than one</title>
+<desc id="figure-desc">A row of runs tells you more than one. As an example, one rule is tested every week for a quarter. Rule A passes every week except week 7: it broke once, so something changed; find out what. Rule B fails all twelve weeks: it never worked, so it is an old problem; plan a fix. A single report cannot tell these two apart, because in week 7 both would only say Fail.</desc>
+<metadata id="figure-record">
+  <fmw:id>b11-zero-trust/ch09-row-of-runs</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b11-zero-trust/09-running-the-assessment.md</fmw:used-in>
+  <fmw:source>docs/books/b11-zero-trust/09-running-the-assessment.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="676" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">A Row of Runs Tells You More Than One</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">An example: one rule, tested every week for a quarter.</text>
+</g>
+<g id="rule-a" data-name="rule-a">
+<text x="36" y="206" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b2a5b">Rule A</text>
+<rect x="170" y="160" width="52" height="70" rx="8" fill="#0a7a4b"/>
+<text x="196" y="205" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#fff" text-anchor="middle">Pass</text>
+<rect x="232" y="160" width="52" height="70" rx="8" fill="#0a7a4b"/>
+<text x="258" y="205" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#fff" text-anchor="middle">Pass</text>
+<rect x="294" y="160" width="52" height="70" rx="8" fill="#0a7a4b"/>
+<text x="320" y="205" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#fff" text-anchor="middle">Pass</text>
+<rect x="356" y="160" width="52" height="70" rx="8" fill="#0a7a4b"/>
+<text x="382" y="205" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#fff" text-anchor="middle">Pass</text>
+<rect x="418" y="160" width="52" height="70" rx="8" fill="#0a7a4b"/>
+<text x="444" y="205" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#fff" text-anchor="middle">Pass</text>
+<rect x="480" y="160" width="52" height="70" rx="8" fill="#0a7a4b"/>
+<text x="506" y="205" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#fff" text-anchor="middle">Pass</text>
+<rect x="542" y="160" width="52" height="70" rx="8" fill="#c81e1e"/>
+<text x="568" y="205" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#fff" text-anchor="middle">Fail</text>
+<rect x="604" y="160" width="52" height="70" rx="8" fill="#0a7a4b"/>
+<text x="630" y="205" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#fff" text-anchor="middle">Pass</text>
+<rect x="666" y="160" width="52" height="70" rx="8" fill="#0a7a4b"/>
+<text x="692" y="205" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#fff" text-anchor="middle">Pass</text>
+<rect x="728" y="160" width="52" height="70" rx="8" fill="#0a7a4b"/>
+<text x="754" y="205" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#fff" text-anchor="middle">Pass</text>
+<rect x="790" y="160" width="52" height="70" rx="8" fill="#0a7a4b"/>
+<text x="816" y="205" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#fff" text-anchor="middle">Pass</text>
+<rect x="852" y="160" width="52" height="70" rx="8" fill="#0a7a4b"/>
+<text x="878" y="205" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#fff" text-anchor="middle">Pass</text>
+</g>
+<g id="it-broke-once-960-134" data-name="it-broke-once-960-134">
+<rect x="959" y="136" width="542" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="960" y="135.5" width="540" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="960" y="134" width="540" height="140" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(972.31 148.31) scale(2.07060)" fill="url(#ci-orange)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="1082" y="208.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#a04a00">It broke once</text>
+<text x="1082" y="244.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Something changed. Find out what.</text>
+</g>
+<g id="rule-b" data-name="rule-b">
+<text x="36" y="396" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b2a5b">Rule B</text>
+<rect x="170" y="350" width="52" height="70" rx="8" fill="#c81e1e"/>
+<text x="196" y="395" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#fff" text-anchor="middle">Fail</text>
+<rect x="232" y="350" width="52" height="70" rx="8" fill="#c81e1e"/>
+<text x="258" y="395" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#fff" text-anchor="middle">Fail</text>
+<rect x="294" y="350" width="52" height="70" rx="8" fill="#c81e1e"/>
+<text x="320" y="395" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#fff" text-anchor="middle">Fail</text>
+<rect x="356" y="350" width="52" height="70" rx="8" fill="#c81e1e"/>
+<text x="382" y="395" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#fff" text-anchor="middle">Fail</text>
+<rect x="418" y="350" width="52" height="70" rx="8" fill="#c81e1e"/>
+<text x="444" y="395" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#fff" text-anchor="middle">Fail</text>
+<rect x="480" y="350" width="52" height="70" rx="8" fill="#c81e1e"/>
+<text x="506" y="395" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#fff" text-anchor="middle">Fail</text>
+<rect x="542" y="350" width="52" height="70" rx="8" fill="#c81e1e"/>
+<text x="568" y="395" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#fff" text-anchor="middle">Fail</text>
+<rect x="604" y="350" width="52" height="70" rx="8" fill="#c81e1e"/>
+<text x="630" y="395" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#fff" text-anchor="middle">Fail</text>
+<rect x="666" y="350" width="52" height="70" rx="8" fill="#c81e1e"/>
+<text x="692" y="395" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#fff" text-anchor="middle">Fail</text>
+<rect x="728" y="350" width="52" height="70" rx="8" fill="#c81e1e"/>
+<text x="754" y="395" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#fff" text-anchor="middle">Fail</text>
+<rect x="790" y="350" width="52" height="70" rx="8" fill="#c81e1e"/>
+<text x="816" y="395" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#fff" text-anchor="middle">Fail</text>
+<rect x="852" y="350" width="52" height="70" rx="8" fill="#c81e1e"/>
+<text x="878" y="395" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="700" fill="#fff" text-anchor="middle">Fail</text>
+</g>
+<g id="it-never-worked-960-324" data-name="it-never-worked-960-324">
+<rect x="959" y="326" width="542" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="960" y="325.5" width="540" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="960" y="324" width="540" height="140" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(972.31 338.31) scale(2.07060)" fill="url(#ci-red)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="1082" y="398.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#b01616">It never worked</text>
+<text x="1082" y="434.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">It is an old problem. Plan a fix.</text>
+</g>
+<g id="weeks" data-name="weeks">
+<text x="170" y="136" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="600" fill="#5b6f8c">Week 1</text>
+<text x="904" y="136" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21" font-weight="600" fill="#5b6f8c" text-anchor="end">Week 12</text>
+</g>
+<g id="a-single-report-cannot-tell-these-two-apart-36-520" data-name="a-single-report-cannot-tell-these-two-apart-36-520">
+<rect x="35" y="522" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="521.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="520" width="1464" height="126" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-eye-48-filled-1" data-fmw-icon="fluent/eye_48_filled.svg" data-fmw-icon-sha256="d619fac91ab219c880d649d5ee251267cceb6662c4bf1f01f6b40814be35e174" transform="translate(48.86 534.86) scale(1.92270)" fill="url(#ci-blue)"><path d="M41.56 26.13a1.25 1.25 0 0 0 2.38-.76C43.85 25.1 38.84 10 24 10S4.15 25.1 4.06 25.37c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></g>
+<text x="152" y="590.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">A single report cannot tell these two apart</text>
+<text x="152" y="627.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">In week 7, both would only say &quot;Fail&quot;</text>
+</g>
+</svg>

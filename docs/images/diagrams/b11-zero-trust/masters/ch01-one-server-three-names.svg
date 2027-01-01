@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="852" viewBox="0 0 1536 852" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">One server, counted three times</title>
+<desc id="figure-desc">One server counted three times is what happens when every team keeps its own list. One real database server appears in the network list as an address on an agency subnet, in the cloud list as a backup bucket with the provider&#x27;s tags, and in the virtual server list as a machine name on some host. The total is three objects, each scored by a different tool. A better scanner does not fix this: a scan can confirm one list, but it cannot make one.</desc>
+<metadata id="figure-record">
+  <fmw:id>b11-zero-trust/ch01-one-server-three-names</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b11-zero-trust/01-a-whole-agency-property.md</fmw:used-in>
+  <fmw:source>docs/books/b11-zero-trust/01-a-whole-agency-property.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-deep" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#115a9e"/><stop offset="1" stop-color="#0a437f"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="ci-screen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7cc8fb"/><stop offset="1" stop-color="#3aa0f0"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="852" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">One Server, Counted Three Times</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">That is what happens when every team keeps its own list.</text>
+</g>
+<g id="one-database-server-36-304" data-name="one-database-server-36-304">
+<rect x="35" y="306" width="362" height="173" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="305.5" width="360" height="171.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="304" width="360" height="170" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(48.31 318.31) scale(4.14120)" fill="url(#ci-green)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="158" y="338" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#0a7a4b">The real thing</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35"><tspan x="158" y="368" font-weight="700" fill="#076540">One database</tspan><tspan x="158" y="399.86" font-weight="700" fill="#076540">server</tspan></text>
+</g>
+<g id="an-address-540-134" data-name="an-address-540-134">
+<rect x="539" y="136" width="502" height="165" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="540" y="135.5" width="500" height="163.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="540" y="134" width="500" height="162" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-mesh-1" data-fmw-original="fmw:color:mesh" transform="translate(560 156) scale(1.67)"><path d="M24 7L41 24L24 41L7 24ZM7 24H41M24 7L16 24L24 41L32 24Z" fill="none" stroke="#33486e" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="7" r="5" fill="url(#ci-slate)"/><circle cx="41" cy="24" r="5" fill="url(#ci-slate)"/><circle cx="24" cy="41" r="5" fill="url(#ci-slate)"/><circle cx="7" cy="24" r="5" fill="url(#ci-slate)"/></g>
+<text x="658" y="168" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">The network list says</text>
+<text x="658" y="198" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f">An address</text>
+<text x="658" y="233" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">On an agency subnet</text>
+</g>
+<g id="a-backup-bucket-540-316" data-name="a-backup-bucket-540-316">
+<rect x="539" y="318" width="502" height="165" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="540" y="317.5" width="500" height="163.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="540" y="316" width="500" height="162" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(560 338) scale(1.67)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-blue)"/></g>
+<text x="658" y="350" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#1158dc">The cloud list says</text>
+<text x="658" y="380" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8">A backup bucket</text>
+<text x="658" y="415" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">With the provider&#x27;s tags</text>
+</g>
+<g id="a-machine-name-540-498" data-name="a-machine-name-540-498">
+<rect x="539" y="500" width="502" height="165" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="540" y="499.5" width="500" height="163.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="540" y="498" width="500" height="162" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-monitor-1" data-fmw-original="fmw:color:monitor" transform="translate(560 520) scale(1.67)"><rect x="2.5" y="5" width="43" height="30" rx="3.5" fill="url(#ci-deep)"/><rect x="6.5" y="9" width="35" height="22" rx="1" fill="url(#ci-screen)"/><path d="M20 35H28L29.5 41H34A2 2 0 0 1 36 43V44H12V43A2 2 0 0 1 14 41H18.5Z" fill="#0a437f"/></g>
+<text x="658" y="532" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">The virtual server list says</text>
+<text x="658" y="562" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">A machine name</text>
+<text x="658" y="597" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44">On some host</text>
+</g>
+<g id="the-total" data-name="the-total">
+<rect x="1139" y="136" width="362" height="529" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1140" y="135.5" width="360" height="527.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1140" y="134" width="360" height="526" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M1140 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hR)"/>
+<text x="1320" y="177.08" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#fff" text-anchor="middle">The total</text>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(1237.18 205.18) scale(3.45100)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="1320" y="391" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="600" fill="#b01616" text-anchor="middle">Three objects</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" text-anchor="middle"><tspan x="1320" y="431" font-weight="400" fill="#1f2a44">Each one scored by a</tspan><tspan x="1320" y="465" font-weight="400" fill="#1f2a44">different tool</tspan></text>
+</g>
+<g id="a-better-scanner-does-not-fix-this-36-696" data-name="a-better-scanner-does-not-fix-this-36-696">
+<rect x="35" y="698" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="697.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="696" width="1464" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(56 718) scale(1.62)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#cf5200" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#cf5200" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="766.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">A better scanner does not fix this</text>
+<text x="152" y="803.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">A scan can confirm one list. It cannot make one.</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M400 389H466M466 215V579" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M466 215L519.1 215" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M516.5 202L536 215L516.5 228Z" fill="#0a7a4b"/>
+<path d="M1044 215L1119.1 215" stroke="#5b6f8c" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1116.5 202L1136 215L1116.5 228Z" fill="#5b6f8c"/>
+<path d="M466 397L519.1 397" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M516.5 384L536 397L516.5 410Z" fill="#0a7a4b"/>
+<path d="M1044 397L1119.1 397" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1116.5 384L1136 397L1116.5 410Z" fill="#1158dc"/>
+<path d="M466 579L519.1 579" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M516.5 566L536 579L516.5 592Z" fill="#0a7a4b"/>
+<path d="M1044 579L1119.1 579" stroke="#6a35e0" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M1116.5 566L1136 579L1116.5 592Z" fill="#6a35e0"/>
+</g>
+</svg>

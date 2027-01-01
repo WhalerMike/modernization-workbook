@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="796" viewBox="0 0 1536 796" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">109 policies in the baseline, 56 are required</title>
+<desc id="figure-desc">CISA&#x27;s Microsoft 365 baseline holds 109 policies, and 56 are required, as of December 2026 with ScubaGear 2.0.0. Entra ID: 22 of 34. Security Suite: 8 of 24. Teams: 4 of 14. Exchange Online: 10 of 12. Power Platform: 4 of 9. SharePoint and OneDrive: 8 of 8. Power BI: 0 of 8. Do the 56 first, then look at the other 53, which are still good advice from CISA.</desc>
+<metadata id="figure-record">
+  <fmw:id>b11-zero-trust/ch04-109-and-56</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b11-zero-trust/04-scuba-and-bod-25-01.md</fmw:used-in>
+  <fmw:source>docs/books/b11-zero-trust/04-scuba-and-bod-25-01.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient></defs>
+<rect id="background" width="1536" height="796" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">109 Policies in the Baseline. 56 Are Required.</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">CISA&#x27;s Microsoft 365 baseline, December 2026.</text>
+</g>
+<g id="bars" data-name="bars">
+<text x="390" y="182" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#1f2a44" text-anchor="end">Entra ID</text>
+<rect x="410" y="150" width="884" height="46" rx="6" fill="#dbe6f5" stroke="#8fb2e6" stroke-width="1.5"/>
+<rect x="410" y="150" width="572" height="46" rx="6" fill="#1158dc"/>
+<text x="1312" y="182" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#0b2a5b">22 of 34</text>
+<text x="390" y="248" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#1f2a44" text-anchor="end">Security Suite</text>
+<rect x="410" y="216" width="624" height="46" rx="6" fill="#dbe6f5" stroke="#8fb2e6" stroke-width="1.5"/>
+<rect x="410" y="216" width="208" height="46" rx="6" fill="#1158dc"/>
+<text x="1052" y="248" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#0b2a5b">8 of 24</text>
+<text x="390" y="314" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#1f2a44" text-anchor="end">Teams</text>
+<rect x="410" y="282" width="364" height="46" rx="6" fill="#dbe6f5" stroke="#8fb2e6" stroke-width="1.5"/>
+<rect x="410" y="282" width="104" height="46" rx="6" fill="#1158dc"/>
+<text x="792" y="314" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#0b2a5b">4 of 14</text>
+<text x="390" y="380" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#1f2a44" text-anchor="end">Exchange Online</text>
+<rect x="410" y="348" width="312" height="46" rx="6" fill="#dbe6f5" stroke="#8fb2e6" stroke-width="1.5"/>
+<rect x="410" y="348" width="260" height="46" rx="6" fill="#1158dc"/>
+<text x="740" y="380" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#0b2a5b">10 of 12</text>
+<text x="390" y="446" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#1f2a44" text-anchor="end">Power Platform</text>
+<rect x="410" y="414" width="234" height="46" rx="6" fill="#dbe6f5" stroke="#8fb2e6" stroke-width="1.5"/>
+<rect x="410" y="414" width="104" height="46" rx="6" fill="#1158dc"/>
+<text x="662" y="446" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#0b2a5b">4 of 9</text>
+<text x="390" y="512" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#1f2a44" text-anchor="end">SharePoint and OneDrive</text>
+<rect x="410" y="480" width="208" height="46" rx="6" fill="#dbe6f5" stroke="#8fb2e6" stroke-width="1.5"/>
+<rect x="410" y="480" width="208" height="46" rx="6" fill="#1158dc"/>
+<text x="636" y="512" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#0b2a5b">8 of 8</text>
+<text x="390" y="578" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="600" fill="#1f2a44" text-anchor="end">Power BI</text>
+<rect x="410" y="546" width="208" height="46" rx="6" fill="#dbe6f5" stroke="#8fb2e6" stroke-width="1.5"/>
+<text x="636" y="578" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="700" fill="#0b2a5b">0 of 8</text>
+</g>
+<g id="legend" data-name="legend">
+<rect x="1120" y="420" width="34" height="30" rx="5" fill="#1158dc"/>
+<text x="1168" y="444" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#1f2a44">Required by BOD 25-01</text>
+<rect x="1120" y="468" width="34" height="30" rx="5" fill="#dbe6f5" stroke="#8fb2e6" stroke-width="1.5"/>
+<text x="1168" y="492" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#1f2a44">In the baseline, not required</text>
+</g>
+<g id="do-the-56-first-then-look-at-the-other-53-36-640" data-name="do-the-56-first-then-look-at-the-other-53-36-640">
+<rect x="35" y="642" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="641.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="640" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(56 662) scale(1.62)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-purple)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="152" y="710.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Do the 56 first. Then look at the other 53.</text>
+<text x="152" y="747.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">They are still good advice from CISA</text>
+</g>
+</svg>

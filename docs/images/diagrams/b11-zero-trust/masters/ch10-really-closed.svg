@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="676" viewBox="0 0 1536 676" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">When is a finding really closed?</title>
+<desc id="figure-desc">When is a finding really closed? Not when the ticket is closed. One, found: which tool, which test and what day. Two, owned: a name and what must come first. Three, changed: tried on a few and then turned on. Four, tested: what should happen and what did. Five, seen to pass: the next run says Pass. Any blank means it is still open; if one does not apply, write down why.</desc>
+<metadata id="figure-record">
+  <fmw:id>b11-zero-trust/ch10-really-closed</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b11-zero-trust/10-evidence-not-verdicts.md</fmw:used-in>
+  <fmw:source>docs/books/b11-zero-trust/10-evidence-not-verdicts.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="676" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">When Is a Finding Really Closed?</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Not when the ticket is closed.</text>
+</g>
+<g id="found-134" data-name="found-134">
+<rect x="35" y="136" width="269.2" height="353" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="267.2" height="351.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="267.2" height="350" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="74" cy="174" r="25" fill="#5b6f8c"/>
+<text x="74" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(123.6 186) scale(1.92)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#33486e" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#33486e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="169.6" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f" text-anchor="middle">Found</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" text-anchor="middle"><tspan x="169.6" y="369.05" font-weight="400" fill="#1f2a44">Which tool, which test,</tspan><tspan x="169.6" y="397.21" font-weight="400" fill="#1f2a44">what day</tspan></text>
+</g>
+<g id="owned-134" data-name="owned-134">
+<rect x="334.2" y="136" width="269.2" height="353" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="335.2" y="135.5" width="267.2" height="351.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="335.2" y="134" width="267.2" height="350" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<circle cx="373.2" cy="174" r="25" fill="#6a35e0"/>
+<text x="373.2" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(422.8 186) scale(1.92)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-purple)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-purple)"/></g>
+<text x="468.8" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf" text-anchor="middle">Owned</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" text-anchor="middle"><tspan x="468.8" y="369.05" font-weight="400" fill="#1f2a44">A name, and what</tspan><tspan x="468.8" y="397.21" font-weight="400" fill="#1f2a44">must come first</tspan></text>
+</g>
+<g id="changed-134" data-name="changed-134">
+<rect x="633.4" y="136" width="269.2" height="353" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="634.4" y="135.5" width="267.2" height="351.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="634.4" y="134" width="267.2" height="350" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="672.4" cy="174" r="25" fill="#1158dc"/>
+<text x="672.4" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<g id="icon-gear-1" data-fmw-original="fmw:color:gear" transform="translate(722 186) scale(1.92)"><path d="M20.02 7.99L20.64 2.76L27.36 2.76L27.98 7.99L32.51 9.86L36.64 6.61L41.39 11.36L38.14 15.49L40.01 20.02L45.24 20.64L45.24 27.36L40.01 27.98L38.14 32.51L41.39 36.64L36.64 41.39L32.51 38.14L27.98 40.01L27.36 45.24L20.64 45.24L20.02 40.01L15.49 38.14L11.36 41.39L6.61 36.64L9.86 32.51L7.99 27.98L2.76 27.36L2.76 20.64L7.99 20.02L9.86 15.49L6.61 11.36L11.36 6.61L15.49 9.86ZM31.6 24A7.6 7.6 0 1 0 16.4 24A7.6 7.6 0 1 0 31.6 24Z" fill="url(#ci-blue)" fill-rule="evenodd"/></g>
+<text x="768" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8" text-anchor="middle">Changed</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" text-anchor="middle"><tspan x="768" y="369.05" font-weight="400" fill="#1f2a44">Tried on a few, then</tspan><tspan x="768" y="397.21" font-weight="400" fill="#1f2a44">turned on</tspan></text>
+</g>
+<g id="tested-134" data-name="tested-134">
+<rect x="932.6" y="136" width="269.2" height="353" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="933.6" y="135.5" width="267.2" height="351.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="933.6" y="134" width="267.2" height="350" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<circle cx="971.6" cy="174" r="25" fill="#d96a10"/>
+<text x="971.6" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(1021.2 186) scale(1.92)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-orange)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1067.2" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00" text-anchor="middle">Tested</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" text-anchor="middle"><tspan x="1067.2" y="369.05" font-weight="400" fill="#1f2a44">What should happen,</tspan><tspan x="1067.2" y="397.21" font-weight="400" fill="#1f2a44">and what did</tspan></text>
+</g>
+<g id="seen-to-pass-134" data-name="seen-to-pass-134">
+<rect x="1231.8" y="136" width="269.2" height="353" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1232.8" y="135.5" width="267.2" height="351.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1232.8" y="134" width="267.2" height="350" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<circle cx="1270.8" cy="174" r="25" fill="#0a7a4b"/>
+<text x="1270.8" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(1311.97 177.57) scale(2.26780)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="1366.4" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540" text-anchor="middle">Seen to pass</text>
+<text x="1366.4" y="369.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="400" fill="#1f2a44" text-anchor="middle">The next run says Pass</text>
+</g>
+<g id="any-blank-means-it-is-still-open-36-520" data-name="any-blank-means-it-is-still-open-36-520">
+<rect x="35" y="522" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="521.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="520" width="1464" height="126" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(48.86 534.86) scale(1.92270)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="152" y="590.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Any blank means it is still open</text>
+<text x="152" y="627.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">If one does not apply, write down why</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M306.2 309L317.9 309" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M315.7 298.0L332.2 309.0L315.7 320.0Z" fill="#5b6f8c"/>
+<path d="M605.4 309L617.1 309" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M614.9 298.0L631.4 309.0L614.9 320.0Z" fill="#5b6f8c"/>
+<path d="M904.6 309L916.3 309" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M914.0999999999999 298.0L930.5999999999999 309.0L914.0999999999999 320.0Z" fill="#5b6f8c"/>
+<path d="M1203.8 309L1215.5 309" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1213.3 298.0L1229.8 309.0L1213.3 320.0Z" fill="#5b6f8c"/>
+</g>
+</svg>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="846" viewBox="0 0 1536 846" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Two tools, and where they meet</title>
+<desc id="figure-desc">Two tools and where they meet: they share identity and mail protection, and the rest is not shared. Only ScubaGear, with CISA&#x27;s baseline, covers mail flow with SPF, DKIM and DMARC, Teams meetings and guests, SharePoint and OneDrive sharing, and Power Platform. Both look at sign-in and MFA, Conditional Access, administrator roles, and Safe Links and Safe Attachments, with different checks in the same area. Only the Zero Trust Assessment, with Microsoft&#x27;s guidance, covers devices in Intune, Azure networks, Purview data labels, and security operations and AI agents. Match them on the tenant setting and the NIST SP 800-53 control, never by comparing one report with the other.</desc>
+<metadata id="figure-record">
+  <fmw:id>b11-zero-trust/ch05-two-tools-overlap</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b11-zero-trust/05-two-assessment-tools.md</fmw:used-in>
+  <fmw:source>docs/books/b11-zero-trust/05-two-assessment-tools.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b11-zero-trust/svg/ch05-two-tools-overlap.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient></defs>
+<rect id="background" width="1536" height="846" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Two Tools, and Where They Meet</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">They share identity and mail protection. The rest is not shared.</text>
+</g>
+<g id="only-scubagear" data-name="only-scubagear">
+<rect x="35" y="136" width="466" height="523" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="464" height="521.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="464" height="520" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H490a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="268" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">Only ScubaGear</text>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(218 218) scale(2.08)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-blue)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="268" y="349" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#0b3fb8" text-anchor="middle">CISA&#x27;s baseline</text>
+<circle cx="63.75" cy="379.85" r="3.91" fill="#1158dc"/>
+<text x="79.85" y="387.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Mail flow: SPF, DKIM and DMARC</text>
+<circle cx="63.75" cy="420.33" r="3.91" fill="#1158dc"/>
+<text x="79.85" y="427.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Teams meetings and guests</text>
+<circle cx="63.75" cy="460.81" r="3.91" fill="#1158dc"/>
+<text x="79.85" y="468.4" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">SharePoint sharing</text>
+<circle cx="63.75" cy="501.29" r="3.91" fill="#1158dc"/>
+<text x="79.85" y="508.88" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Power Platform</text>
+</g>
+<g id="both" data-name="both">
+<rect x="535" y="136" width="466" height="523" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="536" y="135.5" width="464" height="521.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="536" y="134" width="464" height="520" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M536 200V144a10 10 0 0 1 10-10H990a10 10 0 0 1 10 10V200Z" fill="url(#hG)"/>
+<text x="768" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">Both</text>
+<g id="icon-fluent-merge-24-filled-1" data-fmw-icon="fluent/merge_24_filled.svg" data-fmw-icon-sha256="ef89b20494ac9597718dbab6c4229ea95dc1f5be646c2bbda08e65a9731b27c4" transform="translate(708.84 208.84) scale(4.93000)" fill="url(#ci-green)"><path d="M3 7a1 1 0 0 1 1-1h2.76a4 4 0 0 1 2.83 1.17l2.95 2.95a3 3 0 0 0 2.12.88h3.92L15.3 7.71a1 1 0 0 1 1.42-1.41l5 5a1 1 0 0 1 0 1.4l-5 5a1 1 0 0 1-1.42-1.4l3.3-3.3h-3.97a3 3 0 0 0-2.08.88l-2.95 2.95A4 4 0 0 1 6.76 18H4a1 1 0 1 1 0-2h2.76a2 2 0 0 0 1.41-.59l2.95-2.95a5 5 0 0 1 .54-.46 5 5 0 0 1-.54-.46L8.17 8.59A2 2 0 0 0 6.76 8H4a1 1 0 0 1-1-1"/></g>
+<text x="768" y="349" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#076540" text-anchor="middle">Different checks, same area</text>
+<circle cx="563.75" cy="379.85" r="3.91" fill="#0a7a4b"/>
+<text x="579.85" y="387.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Sign-in and MFA</text>
+<circle cx="563.75" cy="420.33" r="3.91" fill="#0a7a4b"/>
+<text x="579.85" y="427.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Conditional Access</text>
+<circle cx="563.75" cy="460.81" r="3.91" fill="#0a7a4b"/>
+<text x="579.85" y="468.4" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Admin roles</text>
+<circle cx="563.75" cy="501.29" r="3.91" fill="#0a7a4b"/>
+<text x="579.85" y="508.88" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Safe Links and Safe Attachments</text>
+</g>
+<g id="only-zero-trust-assessment" data-name="only-zero-trust-assessment">
+<rect x="1035" y="136" width="466" height="523" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036" y="135.5" width="464" height="521.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036" y="134" width="464" height="520" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M1036 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hP)"/>
+<text x="1268" y="176.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff" text-anchor="middle">Only Zero Trust Assessment</text>
+<g id="icon-bars-1" data-fmw-original="fmw:color:bars" transform="translate(1218 218) scale(2.08)"><rect x="3" y="29" width="11.5" height="15" rx="2" fill="url(#ci-purple)"/><rect x="18.2" y="18" width="11.5" height="26" rx="2" fill="url(#ci-purple)"/><rect x="33.4" y="5" width="11.5" height="39" rx="2" fill="url(#ci-purple)"/></g>
+<text x="1268" y="349" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="600" fill="#5a1fcf" text-anchor="middle">Microsoft&#x27;s advice</text>
+<circle cx="1063.75" cy="379.85" r="3.91" fill="#6a35e0"/>
+<text x="1079.85" y="387.44" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Devices in Intune</text>
+<circle cx="1063.75" cy="420.33" r="3.91" fill="#6a35e0"/>
+<text x="1079.85" y="427.92" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Azure networks</text>
+<circle cx="1063.75" cy="460.81" r="3.91" fill="#6a35e0"/>
+<text x="1079.85" y="468.4" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Purview data labels</text>
+<circle cx="1063.75" cy="501.29" r="3.91" fill="#6a35e0"/>
+<text x="1079.85" y="508.88" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44">Security operations and AI agents</text>
+</g>
+<g id="match-them-on-the-setting-and-the-control-36-690" data-name="match-them-on-the-setting-and-the-control-36-690">
+<rect x="35" y="692" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="691.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="690" width="1464" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-link-48-filled-1" data-fmw-icon="fluent/link_48_filled.svg" data-fmw-icon-sha256="266ddd3ad17580700148cd962a4eb6abf05f56ec6b0a5e52f88c616435ed2cc8" transform="translate(48.86 704.86) scale(1.92270)" fill="url(#ci-orange)"><path d="M33.25 13c5.84 0 10.6 4.66 10.75 10.46v.79c0 5.84-4.66 10.6-10.46 10.75h-4.79a1.75 1.75 0 0 1-.14-3.5h4.64a7.25 7.25 0 0 0 7.25-7.01v-.74a7.25 7.25 0 0 0-7.01-7.25h-4.74a1.75 1.75 0 0 1-.14-3.5h4.64m-14 0a1.75 1.75 0 0 1 .14 3.5h-4.64a7.25 7.25 0 0 0-7.25 7.01v.74a7.25 7.25 0 0 0 7.01 7.25h4.74a1.75 1.75 0 0 1 .14 3.5h-4.64C8.91 35 4.15 30.34 4 24.54v-.79C4 17.91 8.66 13.15 14.46 13h4.79M14 22.25h20a1.75 1.75 0 0 1 .14 3.5H14a1.75 1.75 0 0 1-.14-3.5zh20z"/></g>
+<text x="152" y="760.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Match them on the setting and the control</text>
+<text x="152" y="797.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Never by comparing one report with the other</text>
+</g>
+</svg>

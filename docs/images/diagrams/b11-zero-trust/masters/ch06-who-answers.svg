@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="962" viewBox="0 0 1536 962" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Who can answer for what</title>
+<desc id="figure-desc">Who can answer for what: each tool sees only its own house. CISA&#x27;s SCuBA tools, the binding baseline, see Microsoft 365 and Google Workspace but not Azure infrastructure, the network or virtual servers. Microsoft&#x27;s Zero Trust Assessment sees the Microsoft cloud but not other clouds, the network or virtual servers. AWS Security Hub sees some controls on AWS but nothing checked by hand or outside AWS. Azure Policy sees Azure, and only a partial view, but nothing outside Azure. VMware hardening guides cover host and vCenter settings, but your own setup may differ. Only your agency sees it all, with one inventory, one set of controls and one owner.</desc>
+<metadata id="figure-record">
+  <fmw:id>b11-zero-trust/ch06-who-answers</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b11-zero-trust/06-beyond-microsoft-365.md</fmw:used-in>
+  <fmw:source>docs/books/b11-zero-trust/06-beyond-microsoft-365.md</fmw:source>
+  <fmw:source>docs/images/diagrams/b11-zero-trust/svg/ch06-who-answers.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="962" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Who Can Answer for What</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Each tool sees only its own house.</text>
+</g>
+<g id="cisas-scuba-tools" data-name="cisas-scuba-tools">
+<rect x="35" y="198" width="1466" height="105" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="197.5" width="1464" height="103.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="196" width="1464" height="102" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-shield-check-1" data-fmw-original="fmw:color:shield-check" transform="translate(65 216) scale(1.29)"><path d="M24 3C30 7.6 36 9.4 42 9.6V23C42 33.6 35 41 24 45.4C13 41 6 33.6 6 23V9.6C12 9.4 18 7.6 24 3Z" fill="url(#ci-green)"/><path d="M15.5 24.5L21.5 30.5L33 18.5" fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="150" y="256" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540">CISA&#x27;s SCuBA tools</text>
+<text x="560" y="255" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="500" fill="#1f2a44">Microsoft 365 and Google Workspace</text>
+<text x="1030" y="255" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="500" fill="#b01616">Azure, the network, virtual servers</text>
+</g>
+<g id="zero-trust-assessment" data-name="zero-trust-assessment">
+<rect x="35" y="314" width="1466" height="105" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="313.5" width="1464" height="103.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="312" width="1464" height="102" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-bars-1" data-fmw-original="fmw:color:bars" transform="translate(65 332) scale(1.29)"><rect x="3" y="29" width="11.5" height="15" rx="2" fill="url(#ci-slate)"/><rect x="18.2" y="18" width="11.5" height="26" rx="2" fill="url(#ci-slate)"/><rect x="33.4" y="5" width="11.5" height="39" rx="2" fill="url(#ci-slate)"/></g>
+<text x="150" y="372" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">Zero Trust Assessment</text>
+<text x="560" y="371" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="500" fill="#1f2a44">The Microsoft cloud</text>
+<text x="1030" y="371" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="500" fill="#b01616">Other clouds, the network, virtual servers</text>
+</g>
+<g id="aws-security-hub" data-name="aws-security-hub">
+<rect x="35" y="430" width="1466" height="105" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="429.5" width="1464" height="103.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="428" width="1464" height="102" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(65 448) scale(1.29)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-slate)"/></g>
+<text x="150" y="488" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">AWS Security Hub</text>
+<text x="560" y="487" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="500" fill="#1f2a44">Some controls on AWS</text>
+<text x="1030" y="487" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="500" fill="#b01616">Anything checked by hand, or outside AWS</text>
+</g>
+<g id="azure-policy" data-name="azure-policy">
+<rect x="35" y="546" width="1466" height="105" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="545.5" width="1464" height="103.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="544" width="1464" height="102" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(65 564) scale(1.29)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-slate)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="150" y="604" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">Azure Policy</text>
+<text x="560" y="603" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="500" fill="#1f2a44">Azure, and only part of the picture</text>
+<text x="1030" y="603" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="500" fill="#b01616">Anything outside Azure</text>
+</g>
+<g id="vmware-hardening-guides" data-name="vmware-hardening-guides">
+<rect x="35" y="662" width="1466" height="105" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="661.5" width="1464" height="103.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="660" width="1464" height="102" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(59.32 674.32) scale(3.05660)" fill="url(#ci-slate)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text x="150" y="720" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f">VMware hardening guides</text>
+<text x="560" y="719" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="500" fill="#1f2a44">Host and vCenter settings</text>
+<text x="1030" y="719" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.62" font-weight="500" fill="#b01616">Your own setup may differ</text>
+</g>
+<g id="heads" data-name="heads">
+<text x="150" y="176" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#5b6f8c">Tool</text>
+<text x="560" y="176" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#0a7a4b">Can see</text>
+<text x="1030" y="176" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#c81e1e">Cannot see</text>
+</g>
+<g id="your-agency-36-792" data-name="your-agency-36-792">
+<rect x="35" y="794" width="1466" height="143" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="793.5" width="1464" height="141.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="792" width="1464" height="140" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-building-1" data-fmw-original="fmw:color:building" transform="translate(56 814) scale(1.88)"><rect x="8" y="3" width="32" height="42" rx="3" fill="url(#ci-purple)"/><rect x="13.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="9" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="17.5" width="5" height="5" rx="0.8" fill="#fff"/><rect x="13.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="21.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><rect x="29.5" y="26" width="5" height="5" rx="0.8" fill="#fff"/><path d="M20 45V36.5A1.5 1.5 0 0 1 21.5 35H26.5A1.5 1.5 0 0 1 28 36.5V45Z" fill="#fff"/></g>
+<text x="164" y="826" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#6a35e0">Only one sees it all</text>
+<text x="164" y="856" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="33.6" font-weight="700" fill="#5a1fcf">Your agency</text>
+<text x="164" y="893" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44">One inventory, one set of controls, one owner</text>
+</g>
+</svg>
