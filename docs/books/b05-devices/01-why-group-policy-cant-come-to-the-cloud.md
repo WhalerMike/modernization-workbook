@@ -121,7 +121,7 @@ The organizations that feel these gaps first and hardest are the ones trying to 
 
 ## How the move actually goes
 
-In the program's experience, progress is real but slow and uneven, especially for large and regulated estates. The pattern it plans for is this:
+The workbook expects progress to be real but slow and uneven, especially for large and regulated estates. The pattern it plans for is this:
 
 - **Phased and multi-year.** Estates with hundreds or thousands of GPOs, legacy applications and intricate OU structures move in waves, with recurring weekly or monthly migration work rather than a cutover. GPO rationalization and cleanup usually come before migration, not after.
 - **A long co-management or hybrid period.** Many organizations stay there longer than planned, because unmapped settings, application dependencies and testing load accumulate.

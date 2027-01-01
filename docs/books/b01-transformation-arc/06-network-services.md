@@ -28,7 +28,7 @@ Why DNS, DHCP and IP address management form one surface and move together. How 
 
 ## The services claim
 
-DNS, DHCP and IP address management are the services organizations most often defer when they modernize Active Directory, on the theory that because they still work they don't need to move. In the program's experience, AD-integrated DNS, AD-authorized DHCP and informal IPAM are frequent sources of post-migration governance regression: fine from the outside, quietly broken inside.
+DNS, DHCP and IP address management are the services organizations most often defer when they modernize Active Directory, on the theory that because they still work they don't need to move. The workbook treats AD-integrated DNS, AD-authorized DHCP and informal IPAM as likely sources of post-migration governance regression: fine from the outside, quietly broken inside.
 
 ![IPAM is the authority for the address space; DNS and DHCP derive their records from it, across on-premises and Azure.](../../images/diagrams/b01-transformation-arc/art/ch06-ipam-authority.png){#fig-ch06-ipam-authority fig-alt="Top left, a red panel shows the legacy services: AD-integrated DNS, AD-authorized DHCP and a spreadsheet IPAM. A dashed arrow labeled replaced by leads to a purple panel, governed IPAM, the single source of truth for address ranges, owners and reservations. Two arrows lead down to DNS, which includes the governed on-premises authority, Azure DNS Private Resolver as the bridge and Azure private DNS zones, and to DHCP, which includes governed on-premises DHCP and Azure platform DHCP inside virtual networks. A dashed line below them says that any disagreement between IPAM and DNS or DHCP is hierarchy drift."}
 
