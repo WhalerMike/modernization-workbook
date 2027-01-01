@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="540" viewBox="0 0 1536 540" role="img" aria-labelledby="figure-title figure-desc">
 <title id="figure-title">Six DHCP options to keep under control</title>
-<desc id="figure-desc">Six DHCP options that quietly change where a device sends its traffic. Option 6, DNS servers: which resolver the device uses. Option 15, domain name: what a short name means. Option 119, search list: where short names are tried, in order. Option 81, client name: who writes the DNS record. Option 82, relay info: which switch port the device is on. Option 252, web proxy file: with the wrong value, the proxy is skipped.</desc>
+<desc id="figure-desc">Six DHCP options that shape how a device joins the network. Option 6, DNS servers: which resolver the device uses. Option 15, domain name: what a short name means. Option 119, search list: where short names are tried, in order. Option 81, client name: who writes the DNS record. Option 82, relay info: which switch port the device is on. Option 252, web proxy file: with the wrong value, the proxy is skipped.</desc>
 <metadata id="figure-record">
   <fmw:id>b08-ddi/ch05-dhcp-options</fmw:id>
   <fmw:status>draft</fmw:status>
