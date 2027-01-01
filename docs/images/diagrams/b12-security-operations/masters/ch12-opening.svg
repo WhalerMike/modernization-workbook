@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Evidence, Metrics and Continuous Monitoring: A number is only good if someone else can get it, too. Part 1, Collect: One form. Every system sends; Same name, same time. Part 2, Count: With care. Passed; Failed; Skipped (Show it, too). Part 3, Show how: Not just a chart. Save the records; Save the steps. Part 4, Decide: Then do it again. Fix it, or accept it; Every month. Numbers that fool you: New flaws make &quot;on time&quot; look better; Many rules, all on one thing; Skip the bad tests, score 100. Do not show the chart. Show how you made it.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch12-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/12-evidence-metrics-and-continuous-monitoring.md</fmw:used-in>

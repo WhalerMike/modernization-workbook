@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Vulnerability Management: Which flaw, on which machine, and did we beat the clock? Part 1, Find it: Every day. Look from inside (Defender); Look from outside (CISA scans you). Part 2, Set the clock: Four questions. Can the internet reach it?; Is it used in attacks?; Can it run by itself?; Does it give full control? Part 3, Fix it: On time. Patch it; Was someone already in? Part 4, Prove it: Look again. It is gone; And it was on time. Be careful: Count from the first day (Do not restart it); A high score is not always first; Do not block CISA&#x27;s scan. BOD 26-04 sets the clock now. It replaced BOD 22-01 on June 10, 2026.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch06-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/06-vulnerability-management.md</fmw:used-in>

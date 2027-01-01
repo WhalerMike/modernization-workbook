@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Cloud-Native Posture: Your server can be patched, and your storage can be open to the world. Part 1, What a scan misses: Around the server. Storage open to all; Too many rights; A container with full control. Part 2, What to use: A posture tool. Use the one you own first; Check the FedRAMP list; One for each cloud. Part 3, Containers are different: Replace, do not patch. Build a new one; Stop bad ones at the gate. Part 4, Same queue: Same form. One list of findings; Tied to a control. Five ways to look at one cloud: Settings; Flaws; Who can reach it; Rights; Code. Check the cloud, not just what runs in it.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch08-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/08-cloud-native-posture.md</fmw:used-in>

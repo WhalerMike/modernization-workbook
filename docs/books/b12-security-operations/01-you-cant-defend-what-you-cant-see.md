@@ -22,6 +22,8 @@ lifecycle_review: 2027-04-01
 The question Book 12 answers and the case in one paragraph. Why a log warehouse isn't a detection engine, and what NIST SP 800-53 and OMB M-26-14 say about the difference. The six planes that must emit telemetry, mapped to the activities M-26-14's minimum baseline requires logs to support. Four ways a coverage gap stays silent, with the vendor documentation that shows each one. The federal drivers, each read from the source: M-26-14, BOD 25-01 and its reporting path through CISA's Comprehensive Log Aggregation Warehouse, BOD 23-01, CDM and the FedRAMP 20x indicators.
 :::
 
+![The chapter on one page.](../../images/diagrams/b12-security-operations/art/ch01-opening.png){#fig-ch01-opening fig-alt="Chapter overview. You Can't Defend What You Can't See: No alerts can mean two things. All is well, or no one is looking. Part 1, Six places must talk: Send their logs. Identity; Cloud platform; Microsoft 365; Endpoints; Network; Data. Part 2, How they go quiet: No alarm goes off. Never connected; Connected, but empty; Stored, and never read; Turned off on purpose. Part 3, What to do: Start from your list. Who should be sending?; Who did?; A rule reads each one. The rule now: OMB M-26-14; Your score is your lowest part; Storing is not enough (Someone must act on it). Keeping logs is not the same as watching them."}
+
 ## The question this book answers
 
 Book 12 asks one question: why can't you defend what you can't see? The answer sounds obvious, and most agencies would say they already act on it. They run a SIEM, they pay for log storage, and they can show an auditor a dashboard with millions of events a day. The trouble is that each of those things measures what arrived. None of them measures what didn't.

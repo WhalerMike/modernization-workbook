@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Who Runs Security Operations: It is more than the SOC. Part 1, They decide: And answer for it. CIO (The money); CISO (What to log); Authorizing official (The risk of a gap). Part 2, They keep logs coming: Each platform team. Identity; Cloud; Endpoints; Network and DNS. Part 3, They watch: Day and night. The SOC (Is it an incident?); Security engineering (Builds the rules). Part 4, They check: From outside. Records officer (How long to keep it); Privacy office; Assessors (Not the SOC). No one may hide their own tracks: Deleting logs takes two people; If logs stop, that is an incident; You have one hour to tell CISA. One log, three choices, three people. What to log, how to send it, where it goes.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch10-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/10-who-runs-security-operations.md</fmw:used-in>

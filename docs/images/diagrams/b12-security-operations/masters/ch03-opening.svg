@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Identity Telemetry from Entra ID: Attackers start with a sign-in. Keep the record. Part 1, What Entra records: Many kinds. People signing in; Apps signing in; Role changes; Risky sign-ins. Part 2, Send it out: One setting. Keep that setting in code; To your own log store; Then to security. Part 3, Keep it: Long enough. 6 months to search; 1 year to get back. Part 4, Be careful with it: It is about people. Few may read it; Delete it on time. Check it every day: Missing (It never started); Gone quiet (It stopped, and that is worse). Entra ID keeps it about 30 days. Then it is gone. Unless you send it somewhere.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch03-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/03-identity-telemetry.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Data Protection and Classification: The right person. A good laptop. The wrong file. Part 1, What is it? Look it up. The CUI Registry decides (Not you); Not controlled, Basic, or Specified. Part 2, Put a label on it: It stays with the file. A person does it; Or a rule does it; It can lock the file. Part 3, Three places obey it: Everywhere it goes. Microsoft 365; The laptop; The web gateway. Turn it on slowly: Watch; Warn people; Look at the mistakes; Then block. &quot;Our own key&quot;: It can mean three things (Say which one); Customer Key must never expire. The checks look at the road. A label tells them about the load.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch09-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/09-data-protection-and-classification.md</fmw:used-in>

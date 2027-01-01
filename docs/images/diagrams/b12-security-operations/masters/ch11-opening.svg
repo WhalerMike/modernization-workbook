@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Detection Engineering and Response Automation: A rule has to earn its place. So does a robot. Part 1, Write a rule: Like code. Keep it in the library; Say why you need it. Part 2, Try it: Before you trust it. On old data; On a known bad example; Alert only, at first. Part 3, Use it: It opens tickets. Count the false alarms; Look again each quarter. Part 4, Let machines help: Step by step. Gather the facts; Get the fix ready; A person says go. Two parts of an answer: The tools (Can you find it and stop it?); The plan (Who do you call?); Stolen account? (Lock AD first, then the cloud). Practice the tools and the plan together.</desc>
 <metadata id="figure-record">
   <fmw:id>b12-security-operations/ch11-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/books/b12-security-operations/11-detection-engineering-and-response.md</fmw:used-in>
