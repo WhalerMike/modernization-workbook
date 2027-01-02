@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 00"
 series-order: 3
 review-status: approved
-reviewed-sha256: 2fb924ce44eea264b34e96b1eb3efacc355356ba0995cfc85abf00bd3e5f5cd8
-last-reviewed: 2026-12-03
+reviewed-sha256: 39c2d8cee0fb5abf2e5adae9c7a2bc563aca7a07f7edb7881ff7824f236c9ad9
+last-reviewed: 2027-01-01
 ---
 # Module 3: The interface check {.unnumbered}
 
 *Part of the [Platform Host learning path](index.md). The guide's [Step 8](../../books/guides/platform-host-implementation.md#step-8), items 1 to 5. About 45 minutes.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-ph-03-opening.png){#fig-tr-ph-03-opening fig-alt="Twelve Checks, Three Answers: Module 3. It only looks. It never changes the server. Pass: It matches the list. Finding: Something is not on the list (Open a ticket). Not checked: We could not look (This is not a pass). Sometimes nobody did anything: The backup just stopped. So look every day."}
 
 ## Introduction (3 minutes)
 

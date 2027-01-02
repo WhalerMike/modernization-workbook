@@ -4,7 +4,8 @@
 <desc id="figure-desc">Six Steps, in This Order. Get approval: Write down who, what and how often. Use a clean PC: With the right version. Say yes one time: Then use an account that only reads. Connect: To your own cloud. Check the name. Run it: It can take many hours. Seal the result: Before anyone opens it. Did you connect to the right place? Look at the tenant and the cloud before you run it.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-zta-02-six-steps</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/zero-trust-assessment/02-running-the-assessment-safely.md</fmw:used-in>

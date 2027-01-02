@@ -4,7 +4,8 @@
 <desc id="figure-desc">Is the Test Fair? Module 3. Four things to measure. Four ways to fool yourself. How many PCs does it cover? Count against your own list, not the tool&#x27;s. What does it catch? If it missed one, write that down too. How much work is it? Did they really open both tools? What does it cost? All the years, not just the first. A tool that only watches cannot show you how it stops things: So you are testing what it sees, and nothing more.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-sts-03-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/security-tool-selection/03-the-side-by-side-pilot.md</fmw:used-in>

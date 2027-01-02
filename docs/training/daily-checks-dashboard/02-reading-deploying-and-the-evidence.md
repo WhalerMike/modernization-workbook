@@ -7,14 +7,16 @@ research-type: training module
 research-book: "Book 15"
 series-order: 2
 review-status: approved
-reviewed-sha256: 219b43b582fb27b6d8f75794095c8ff5a5ea8799cec02f7db98ba95b01cb1aab
-last-reviewed: 2026-12-02
+reviewed-sha256: 9b5976f0a70736ef95c188cf6c3a1f78463b8ff1a00da5cf3e5634daf2f8cf30
+last-reviewed: 2027-01-01
 ---
 # Module 2: Reading it, deploying it and keeping the evidence {.unnumbered}
 
 *Part of the [Daily Checks Dashboard learning path](index.md). Guide [Steps 3](../../books/guides/daily-checks-dashboard-implementation.md#step-3) to [6](../../books/guides/daily-checks-dashboard-implementation.md#step-6). About 40 minutes, plus Lab 2.*
 
 **Watch:** the narrated deck for this module (about 5 minutes, captions): [▶ Watch](../../presentations/watch.html?v=Training_DC_Module_2_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_DC_Module_2_Narrated.mp4) · [Deck source](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-dc-module-2) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-dc-module-2/Training_DC_Module_2_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-dc-module-2/Training_DC_Module_2_Narrated.vtt). The deck files join the next edition.
+
+![The module in one picture.](../../images/diagrams/training/art/tr-dc-02-opening.png){#fig-tr-dc-02-opening fig-alt="Five Words on the Page: Module 2. Learn what each one wants from you. ATTENTION: Something is there (Look now). CLEAR: Nothing is there, and the logs are new (Go on). STALE: The logs are old (Do not trust it). NO DATA: There is nothing to read (Find out why). LINK-OUT: It is in another portal (Click the link). Empty and old is not CLEAR: It is STALE. Nobody sent anything."}
 
 ## Introduction (3 minutes) {#dc-m2-intro}
 
@@ -46,7 +48,7 @@ After this module, you'll be able to:
 
 Read the guide's [Step 5](../../books/guides/daily-checks-dashboard-implementation.md#step-5) and [Chapter 03](../../project-plans/developer-workbooks/daily-checks/03-what-each-tab-would-show.md)'s *The code*. Telemetry completeness comes first, because every other tab depends on its sources. A tab with no rows has only proved its query returned nothing: if its source has gone quiet, the renderer shows STALE, and so should the operator's reading. A missed probe shows yesterday's verdict, so its tab is STALE too. A synchronization server or domain controller that stops sending isn't an empty list: it is a row with an old heartbeat, flagged. The replication probe needs Enterprise Admins or equivalent to read replication, so it runs only on a Tier 0 host, or not at all ([Chapter 04](../../project-plans/developer-workbooks/daily-checks/04-deploying-to-test-and-production.md#the-replication-probe-where-the-tier-0-owner-approves-it)). Each finding becomes a task; the workbook never closes one.
 
-![Why an empty tab isn't a quiet night, from Book 12, Chapter 01: four ways a telemetry gap produces no signal, and the one check that finds all of them, comparing what is expected to emit with what arrives.](../../images/diagrams/b12-security-operations/svg/ch01-silent-gaps.svg){#fig-ch01-silent-gaps fig-alt="Four numbered red cards in a row across the top, grouped as gaps that raise no alarm. One, never connected: resource logs aren't collected until a diagnostic setting exists, so the source never sends anything. Two, connected but not flowing: a connector status can show a collection rule exists while no data arrives. Three, collected but not analyzed: data in a retention-only tier generates no alerts. Four, tampered or turned off: disabling or altering logging is documented attacker behavior. All four point down to one violet card, coverage check: expected emitters from the asset inventory, compared with what actually arrives, per plane and per asset. Below it, a green card: the gap becomes a finding, owned, tracked and closed."}
+![Why an empty tab isn't a quiet night, from Book 12, Chapter 01: four ways a telemetry gap produces no signal, and the one check that finds all of them, comparing what is expected to emit with what arrives.](../../images/diagrams/b12-security-operations/art/ch01-silent-gaps.png){#fig-ch01-silent-gaps fig-alt="Four ways a telemetry gap stays silent; none of them sets off an alarm. One, never connected: nobody turned the log on. Two, connected but empty: the light is green and no data comes. Three, stored and never read: no rule looks at it. Four, turned off on purpose, which attackers do. One check finds all four: compare what should arrive with what did, starting from your asset list and not from the dashboard. Each gap becomes a finding with an owner and a date."}
 
 ## Unit 2: Deploying it (10 minutes) {#dc-m2-deploying}
 

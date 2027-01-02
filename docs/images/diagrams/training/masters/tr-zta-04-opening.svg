@@ -4,7 +4,8 @@
 <desc id="figure-desc">It Is Gone From the List. Is It Fixed? Module 4. Maybe. Or maybe nobody looked this time. It is fixed: The test ran, and it passed. Good. Close it. Nobody looked: The test did not run. The connection was lost; The problem may still be there. The tool got a new version? Then the tests may be different too. Be careful when you compare.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-zta-04-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/zero-trust-assessment/04-reconcile-re-run-and-keep-the-evidence.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. One Server, Built From a List: Four modules, about 3 hours. Part 1, Read the list: Module 1. What may it talk to? Part 2, Build it: Module 2. On a test server first. Part 3, Check it: Module 3. Is it still on the list? Part 4, Keep it: Module 4. Save it each night; Check it each day. What lives on this server? The one true copy (Of the rules, the code and the settings). If it is not on the list, it is a problem.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-ph-path</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/platform-host/index.md</fmw:used-in>

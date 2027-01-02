@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Which Tool? Test Them and See: Five modules, about 3 hours of reading. Part 1, Look: Module 1. What do we own?; What do we need? Part 2, Test: Modules 2 and 3. A short list; Both tools, same test. Part 3, Choose: Module 4. Write down why. Part 4, Change: Module 5. New one in, old one out. This path does not pick a product for you: It shows you how to find out. You may already own the answer. Or you may not. Test it.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-sts-path</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/security-tool-selection/index.md</fmw:used-in>

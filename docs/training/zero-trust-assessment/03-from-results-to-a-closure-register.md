@@ -7,14 +7,16 @@ research-type: training module
 research-book: "Book 11"
 series-order: 3
 review-status: approved
-reviewed-sha256: 878eba613f556af358779fe3ee619c762ac1662b44003787764c30fccf124867
-last-reviewed: 2026-12-02
+reviewed-sha256: 7c9c4c70c24a2ff1bca0700d8405fc09cccdb88a2ad161fff344b0eb0b4412ec
+last-reviewed: 2027-01-01
 ---
 # Module 3: From results to a closure register {.unnumbered}
 
 *Part of the [Zero Trust Assessment learning path](index.md). Guide [Step 7](../../books/guides/zero-trust-assessment-implementation.md#zta-step-7) and [Step 8](../../books/guides/zero-trust-assessment-implementation.md#zta-step-8). About 55 minutes.*
 
 **Watch:** the narrated deck for this module (about 12 minutes, captions): [▶ Watch](../../presentations/watch.html?v=Training_ZTA_Module_3_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_ZTA_Module_3_Narrated.mp4) · [Deck source](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-zta-module-3) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-zta-module-3/Training_ZTA_Module_3_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-zta-module-3/Training_ZTA_Module_3_Narrated.vtt). The deck files join the next edition.
+
+![The module in one picture.](../../images/diagrams/training/art/tr-zta-03-opening.png){#fig-tr-zta-03-opening fig-alt="'17 Failed.' Who Does What? Module 3. Nobody can fix a number. Step 1, Is it real? Or did the test not run? Step 2, Who owns it? One name. Step 3, How do we fix it? It points to a page. Step 4, What goes first? A person says why. We cannot fix this one now? Someone with the right to say so says yes. Until a date. Seventeen is an example. An exception with an expiry is the CISO's. One without is a standing risk acceptance for the authorizing official."}
 
 ## Introduction (3 minutes)
 
@@ -56,7 +58,9 @@ Read the guide's [Step 8](../../books/guides/zero-trust-assessment-implementatio
 - **Weighing.** The default priority is severity divided by effort, in buckets P1 to P4. The owner then weighs exploitability, blast radius, exposure, compensating controls, effort and dependency order, and writes why.
 - **Exceptions.** An exception with an expiry is the CISO's; one without is a standing risk acceptance for the authorizing official. The kit marks each one a governed exception, a lapsed acceptance or a wrong approver.
 
-![Where each register row goes, from Book 11, Chapter 08: every finding gets one of three responses, a configuration change, architectural work or a risk acceptance, and each ends in an owner and a date.](../../images/diagrams/b11-zero-trust/svg/ch08-finding-triage.svg){#fig-ch08-finding-triage fig-alt="A slate card at the top, a finding from ScubaGear or the Zero Trust Assessment, leads to an amber decision card: can it be closed by a setting change today without breaking a dependency? Three arrows lead from the decision to three response cards. A green card, configuration change, closes now through normal change control. A blue card, architectural work, goes to the layer the finding depends on, with an owner and a target date. A violet card, risk acceptance, is documented, dated and owned by the authorizing official and marked Omitted with a rationale in the tool output. All three response cards lead to a green card at the bottom: the next assessment confirms the finding closed, or shows it still open and aging."}
+![Where each register row goes, from Book 11, Chapter 08: every finding gets one of three responses, a configuration change, architectural work or a risk acceptance, and each ends in an owner and a date.](../../images/diagrams/b11-zero-trust/art/ch08-finding-triage.png){#fig-ch08-finding-triage fig-alt="Every finding goes one of three ways, and no finding stays without an answer. Ask of a finding from ScubaGear or the Zero Trust Assessment: can a setting fix it today and break nothing? If yes, change the setting through normal change control. If no because something is missing, build what is missing, with an owner and a date. If no because we need it this way for now, accept the risk: the authorizing official signs with a review date, and it shows as Omitted with a reason. Then test again: it is closed, or it is still open and getting older."}
+
+![How a finding gets to closure.](../../images/diagrams/guides/art/zta-impl-finding-to-done.png){#fig-zta-impl-finding-to-done fig-alt="From Finding to Done: Nobody's problem never gets fixed. Step 1, A finding: From the report. Step 2, An owner: By name, not 'the team' Step 3, A fix: Or a signed reason. Step 4, Test it again: Then close it. Two tools found the same thing? Fix it once. Count it once."}
 
 ## Exercise: Lab 1, fixtures, no tenant (25 minutes) {#zta-lab-1}
 You normalize and register two fictional runs of a Contoso tenant, two weeks apart.

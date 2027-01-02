@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 09"
 series-order: 3
 review-status: approved
-reviewed-sha256: e0ad28c9fc1d80d49f5c4065191db00f0fef4175d487827d5c25e2e289650793
-last-reviewed: 2026-12-02
+reviewed-sha256: 5e657c0bb4f8e93fded568e51bf4f026efffb0be6998149417d90e04234492cf
+last-reviewed: 2027-01-01
 ---
 # Module 3: The hunt, hardening and logs off the box {.unnumbered}
 
 *Part of the [SD-WAN governor learning path](index.md). The guide's [Gate 0](../../books/guides/cisco-sdwan-implementation.md#what-the-directive-requires) hunt checklist, [Hardening](../../books/guides/cisco-sdwan-implementation.md#hardening) and [Getting logs off the box](../../books/guides/cisco-sdwan-implementation.md#getting-logs-off-the-box). About 45 minutes, plus Lab 2.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-sdw-03-opening.png){#fig-tr-sdw-03-opening fig-alt="You Fixed the Lock. Who Is Already Inside? Module 3. Someone may have come in before the fix. Step 1, Ask the system: 'Who is on this network?' Step 2, Read your own list: What did we build? Step 3, Compare: Is there one we did not build? Step 4, Who is this? It may look real. Keep the logs somewhere else: A thief can erase the ones on the box. Someone had the top password? Do not clean it. Build it again."}
 
 ## Introduction (3 minutes)
 

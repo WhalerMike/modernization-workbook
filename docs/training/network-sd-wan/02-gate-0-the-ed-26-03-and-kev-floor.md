@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 09"
 series-order: 2
 review-status: approved
-reviewed-sha256: 7c8e0180514bdc754379abca248d8bf1d1bd6fc8bf3edc0ec2e290ee80ab8ffc
-last-reviewed: 2026-12-02
+reviewed-sha256: a7c64bf36e867ae479705be3b6c78416744322091156d2d7086a10942ed3642e
+last-reviewed: 2027-01-01
 ---
 # Module 2: Gate 0: the ED 26-03 and KEV floor {.unnumbered}
 
 *Part of the [SD-WAN governor learning path](index.md). The guide's [Gate 0](../../books/guides/cisco-sdwan-implementation.md#gate-0-emergency-directive-26-03-and-the-kev-floor), and [Book 09, Chapter 13](../../books/b09-network/13-sequencing-cost-and-evidence.md#the-decision-sequence)'s step zero. About 50 minutes, plus Lab 2.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-sdw-02-opening.png){#fig-tr-sdw-02-opening fig-alt="Is It Safe to Turn On? Module 2. Ask before every big step. A script gives one of three answers. Pass: It has the fix (Go on). Fail: It does not, or it is too old to get one (Stop). Confirm: Cisco's list does not say (Stop, and ask Cisco). Ask again: After each update. And each time a new hole is found."}
 
 ## Introduction (3 minutes)
 
@@ -53,6 +55,8 @@ Read the guide's [What the directive requires](../../books/guides/cisco-sdwan-im
 6. **Report** to CISA.
 
 The deadlines are past. The workbook recommends that a new deployment perform the same sequence anyway, because it's the best published definition of a clean control plane. The guide turns it into [six gate lines](../../books/guides/cisco-sdwan-implementation.md#the-gate-as-a-checklist); this module covers lines 1 and 2, the inventory and the floor, and Module 3 covers the hunt, the logs and the hardening.
+
+![The order of Gate 0, after Emergency Directive 26-03.](../../images/diagrams/guides/art/sdwan-impl-broken-lock.png){#fig-sdwan-impl-broken-lock fig-alt="Do Not Build on a Broken Lock: Do these in order. Step 1, List it: Every part you have. Step 2, Save the logs: Before you change anything. Step 3, Patch it: To the fixed version. Step 4, Hunt: Did someone get in? Step 5, Harden and report: Then build. Why save the logs first? A patch can wipe out the signs of a break-in. The order follows CISA Emergency Directive 26-03."}
 
 ## Unit 2: The floor, and the rule behind it (12 minutes)
 

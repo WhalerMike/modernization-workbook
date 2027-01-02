@@ -4,7 +4,8 @@
 <desc id="figure-desc">Do Not Start With a Demo: Module 1. Every tool looks good in a demo. Step 1, What do we own? Is it turned on? Step 2, What must it do? One line for each thing. Step 3, How will we test it? And what is a pass? Step 4, Now look at tools: Not before. Only one tool can pass your list? Then you wrote down a tool, not a need.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-sts-01-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/security-tool-selection/01-owned-tools-and-the-requirement.md</fmw:used-in>

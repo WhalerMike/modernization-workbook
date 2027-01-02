@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Twelve Checks, One Page: Two modules, about 1 hour 20 minutes. Part 1, Before: Today. Many portals, every morning. Part 2, Put it together: Module 1. One tab for each check. Part 3, Read it right: Module 2. Is it quiet, or is it broken? The page is an Azure Monitor workbook: It only shows you things (It is not your proof). An empty box can be good news. Or no news at all.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-dc-path</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/daily-checks-dashboard/index.md</fmw:used-in>

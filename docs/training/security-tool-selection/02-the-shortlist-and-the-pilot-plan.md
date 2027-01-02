@@ -12,6 +12,8 @@ last-reviewed: 2026-12-15
 
 *Part of the [Security Tool Selection learning path](index.md). Guide [Step 3](../../books/guides/security-tool-selection-implementation.md#step-3-shortlist-and-check-authorization) and [Step 4](../../books/guides/security-tool-selection-implementation.md#step-4-plan-the-pilot). About 35 minutes, plus Lab 1 and Lab 2.*
 
+![The module in one picture.](../../images/diagrams/training/art/tr-sts-02-opening.png){#fig-tr-sts-02-opening fig-alt="May We Even Use It? Module 2. Check this first. Then do the test. Step 1, Look it up: In the FedRAMP Marketplace. Step 2, Is it the same one? The sales one may be different. Step 3, Write the test rules: And lock them. Step 4, Start the test: Now, not before. Someone changed the pass mark later? It will show."}
+
 ## Introduction (2 minutes) {#sts-m2-introduction}
 
 A pilot costs weeks of analyst time. Two checks protect that time. The first makes sure the agency could buy and use each candidate. The second makes sure the rules of the test are fixed before anyone sees a result.

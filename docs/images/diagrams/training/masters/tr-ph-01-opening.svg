@@ -4,7 +4,8 @@
 <desc id="figure-desc">Write the List First: Module 1. Then build the server to match. How it often goes: Build it. Forget it. One person knows how; An assessor finds the open doors. How we do it: List it. Then build it. Every door is written down; Every program is checked first. You need eleven things from five teams: Ask for them all at once, before you start.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-ph-01-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/platform-host/01-one-host-built-from-a-list.md</fmw:used-in>

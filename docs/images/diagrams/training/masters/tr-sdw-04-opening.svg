@@ -4,7 +4,8 @@
 <desc id="figure-desc">Two Kinds of Traffic: Module 4. A phone call cannot wait. A backup can. It cannot wait: The quick road. A phone call; Signing in. It can wait: The big road. Backups; Updates. Both roads have the same guard: No road is the easy way out. Change a few offices at a time: And know when to go back.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-sdw-04-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/network-sd-wan/04-path-classes-change-rings-and-the-evidence.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Have You Ever Put the Backup Back? Module 4. If not, you do not know that it works. Step 1, Save it each night: And send it away. Step 2, Put it on the spare server: By hand, step by step. Step 3, Use a clock: Our goal is 4 hours. Step 4, Write it down: Do it again each year. Each day&#x27;s check is sealed to the one before: If someone changes an old one, it shows. The server is the platform host. The yearly test is the least; test again after each Gitea upgrade.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-ph-04-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/platform-host/04-evidence-backup-and-the-daily-run.md</fmw:used-in>

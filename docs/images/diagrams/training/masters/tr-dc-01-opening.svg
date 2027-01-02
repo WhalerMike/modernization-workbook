@@ -4,7 +4,8 @@
 <desc id="figure-desc">Twelve Checks Every Morning: Module 1. Most can go on one page. Some cannot. On the page: The log is in our workspace. Open the tab; Read the answer. Just a link: The data is somewhere else. Click the link; Look over there. Look at the first tab first: It tells you if the logs are still coming.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-dc-01-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/daily-checks-dashboard/01-one-workbook-one-tab-per-check.md</fmw:used-in>

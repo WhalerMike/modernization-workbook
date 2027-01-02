@@ -7,14 +7,16 @@ research-type: training module
 research-book: "Book 11"
 series-order: 1
 review-status: approved
-reviewed-sha256: 0bb2a5df30341b193ffd94ca0f69833090ad9009d956de4511a02b70147b63d4
-last-reviewed: 2026-12-02
+reviewed-sha256: 5b954bb3f9aad5c1507d717daf606a9b84666ec27d01a3339b3b9097aa36a482
+last-reviewed: 2027-01-01
 ---
 # Module 1: Evidence, not a verdict {.unnumbered}
 
 *Part of the [Zero Trust Assessment learning path](index.md). Guide [Step 1](../../books/guides/zero-trust-assessment-implementation.md#zta-step-1) and [Step 6](../../books/guides/zero-trust-assessment-implementation.md#zta-step-6). About 40 minutes.*
 
 **Watch:** the narrated deck for this module (about 12 minutes, captions): [▶ Watch](../../presentations/watch.html?v=Training_ZTA_Module_1_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_ZTA_Module_1_Narrated.mp4) · [Deck source](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-zta-module-1) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-zta-module-1/Training_ZTA_Module_1_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-zta-module-1/Training_ZTA_Module_1_Narrated.vtt). The deck files join the next edition.
+
+![The module in one picture.](../../images/diagrams/training/art/tr-zta-01-opening.png){#fig-tr-zta-01-opening fig-alt="A Test Is Not a Grade: Module 1. It tells you how things were on one day. What it is: A look at your settings. On one day; A person decides what to do. What it is not: Four things. A grade; ScubaGear. You still need that one; A product with support; An alarm. 'Skipped' does not mean 'failed': It does not mean 'passed' either. Find out why."}
 
 ## Introduction (3 minutes)
 
@@ -57,7 +59,7 @@ Read Book 11, [Chapter 05](../../books/b11-zero-trust/05-two-assessment-tools.md
 
 The decision record in the guide's [template](../../books/guides/zero-trust-assessment-implementation.md#zta-decision-record) writes each of these down, with the scope, the run account, the cadence and the pinned version.
 
-![Evidence, not a verdict, from Book 11, Chapter 01: assessment tools feed a control-level reconciliation against one asset and identity record, and the agency, not any tool, owns the resulting posture.](../../images/diagrams/b11-zero-trust/svg/ch01-evidence-not-verdict.svg){#fig-ch01-evidence-not-verdict fig-alt="Left to right. Three input cards: a blue Compliance card, ScubaGear, Microsoft 365 against the SCuBA baselines BOD 25-01 names; a blue Maturity card, Zero Trust Assessment, Microsoft's tenant checks for Entra, Intune, Azure networks and Purview; and a slate Everything else card, Other native tools, for other clouds, network and hypervisors, each seeing only its own platform. All three point to a violet card, Reconcile at the control level: map findings to SP 800-53 controls and resolve every finding to the one asset and identity record. That points to a green card, Agency-owned posture: the verdict, which no single tool or tenant score can issue."}
+![Evidence, not a verdict, from Book 11, Chapter 01: assessment tools feed a control-level reconciliation against one asset and identity record, and the agency, not any tool, owns the resulting posture.](../../images/diagrams/b11-zero-trust/art/ch01-evidence-not-verdict.png){#fig-ch01-evidence-not-verdict fig-alt="Tools bring evidence and you give the verdict, because no tool can see the whole agency. ScubaGear answers compliance: Microsoft 365 against CISA's baseline. The Zero Trust Assessment answers maturity: the Microsoft cloud against Microsoft's guidance. Other tools cover other clouds, the network and virtual servers. Match them up by tying each finding to a control and to one asset and identity record. Then the agency owns the answer, and not a tool. A good score from a provider covers that provider only."}
 
 ## Unit 2: Reading the report (8 minutes)
 
@@ -79,6 +81,8 @@ A pillar owner reads their tab with those filters and notes every Investigate, S
 ## Unit 3: Why skipped isn't failed (6 minutes)
 
 Read Book 11, [Chapter 10, A normalized result taxonomy](../../books/b11-zero-trust/10-evidence-not-verdicts.md#a-normalized-result-taxonomy). The program records every result twice: the tool's value, unchanged, and one of seven normalized results. A test skipped for a missing license is a licensing decision; one skipped because a service wasn't connected is a gap in the run; neither is a failed control, and neither is a pass. Investigate counts as a finding until a person reviews it.
+
+![Why a skipped test isn't a failed one.](../../images/diagrams/guides/art/zta-impl-skipped.png){#fig-zta-impl-skipped fig-alt="'Skipped' Is Not 'Failed': Read the word before you count. Passed: It looked, and it was fine. Failed: It looked, and it was not. Investigate: A person has to look. Skipped: It could not look. Maybe you do not have the license. Write down why it was skipped: Then it is a decision, not a gap. The tool has six statuses; the four here are the ones people mix up."}
 
 ## Exercise: Lab 1, fixtures, no tenant (12 minutes) {#zta-lab-1}
 You read a fictional export the way the kit does, and sort its statuses. The export is `tests/fixtures/run-2026-10-27`: a fictional Contoso tenant, in the shape release 3.1.0 writes.

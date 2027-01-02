@@ -4,7 +4,8 @@
 <desc id="figure-desc">Is It Safe to Turn On? Module 2. Ask before every big step. A script gives one of three answers. Pass: It has the fix (Go on). Fail: It does not, or it is too old to get one (Stop). Confirm: Cisco&#x27;s list does not say (Stop, and ask Cisco). Ask again: After each update. And each time a new hole is found.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-sdw-02-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/network-sd-wan/02-gate-0-the-ed-26-03-and-kev-floor.md</fmw:used-in>

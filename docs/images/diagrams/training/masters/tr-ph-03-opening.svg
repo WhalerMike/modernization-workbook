@@ -4,7 +4,8 @@
 <desc id="figure-desc">Twelve Checks, Three Answers: Module 3. It only looks. It never changes the server. Pass: It matches the list. Finding: Something is not on the list (Open a ticket). Not checked: We could not look (This is not a pass). Sometimes nobody did anything: The backup just stopped. So look every day.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-ph-03-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/platform-host/03-the-interface-check.md</fmw:used-in>
