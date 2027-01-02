@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 57ffa3d9deb1323d40c7cec302f8ee1079febff8f8b31ed805566e47fba8f6e0
-last-reviewed: 2027-01-01
+reviewed-sha256: f25cbe6553ea513640d73ff21b48584af214aaa0684661c2e5e50f7733cc08ee
+last-reviewed: 2027-01-02
 ---
 # Chapter 03 — Joiner Workflows as Code and the Temporary Access Pass Bridge
 
@@ -527,7 +527,7 @@ To run this read-only assessment for real, outside the lab, see [Assessments you
 | Other task IDs the files use | Request user access package assignment `c1ec1e76-…`; Disable `1dfdfcc7-…`; Revoke all refresh tokens `509589a4-…`; Delete user `8d18588d-…`; Remove access package assignment `4a0b64f2-…`; Send email to notify manager of user move `aab41899-…`; Remove all access package assignments for user `42ae2956-…` | — | [^hw03-tasks] |
 | Tasks per workflow | 25 | — | [^hw03-limits-svc] |
 | Execution limits | Tenant or per workflow, percentage or count, quarantine on a scheduled run; on-demand runs aren't limited; a workflow limit "isn't currently reflected in the API" | GA | [^hw03-limits] |
-| Catch-up window | A scheduled workflow processes a user up to three days after the trigger date | — | [^hw03-catchup] |
+| Catch-up window | None in new time-based workflows; workflows created before Microsoft's change process a user up to three days after the trigger date | — | [^hw03-catchup] |
 | List userProcessingResults | `LifecycleWorkflows-Reports.Read.All`; Global Reader or Lifecycle Workflows Administrator | v1.0 | [^hw03-upr] |
 | List access package assignments | `EntitlementManagement.Read.All` | v1.0 | [^hw03-assignments] |
 | Lifecycle Workflows, entitlement management | Entra ID Governance, available in GCC | GA | [^hw03-availability] |
@@ -616,7 +616,7 @@ Accounts still on a pass after the agreed window, when the card should have been
 [^hw03-limits]: Microsoft Learn, "Configure execution limits and quarantine for Lifecycle Workflows," <https://learn.microsoft.com/entra/id-governance/lifecycle-workflow-execution-limits> (read November 1, 2026).
 [^hw03-limits-svc]: Microsoft Learn, "Microsoft Entra ID Governance service limits," Lifecycle Workflows, <https://learn.microsoft.com/entra/id-governance/governance-service-limits> (read November 1, 2026; carried from the HR-driven identity implementation guide's verification log).
 [^hw03-lic]: Microsoft Learn, "Microsoft Entra ID Governance licensing fundamentals," <https://learn.microsoft.com/entra/id-governance/licensing-fundamentals> (read November 1, 2026; carried from the HR-driven identity implementation guide's verification log).
-[^hw03-catchup]: Microsoft Learn, "Lifecycle workflows execution conditions and scheduling," Lifecycle workflow catch-up window, <https://learn.microsoft.com/entra/id-governance/lifecycle-workflow-execution-conditions> (read November 1, 2026).
+[^hw03-catchup]: Microsoft Learn, "Lifecycle workflows execution conditions and scheduling," Lifecycle workflow catch-up window, <https://learn.microsoft.com/entra/id-governance/lifecycle-workflow-execution-conditions> (read January 2, 2027).
 [^hw03-upr]: Microsoft Learn, "List userProcessingResults," <https://learn.microsoft.com/graph/api/identitygovernance-workflow-list-userprocessingresults?view=graph-rest-1.0> (read November 1, 2026).
 [^hw03-assignments]: Microsoft Learn, "View, add, and remove assignments for an access package in entitlement management," view assignments programmatically, <https://learn.microsoft.com/entra/id-governance/entitlement-management-access-package-assignments> (read November 1, 2026).
 [^hw03-availability]: Microsoft Learn, "Microsoft Entra feature availability," <https://learn.microsoft.com/entra/identity/authentication/feature-availability> (read November 1, 2026; carried from the HR-driven identity implementation guide's verification log).

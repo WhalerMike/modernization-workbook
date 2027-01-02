@@ -130,7 +130,7 @@ Names, capabilities and license tiers below were checked on October 20, 2026. Li
 | Microsoft Sentinel | SIEM for long-term retention and correlation of Entra, Defender for Identity and AD security events. | Detects threats. Doesn't compare configuration against a desired state. Sentinel won't be supported in the Azure portal after March 31, 2027, only in the Defender portal.[^c06-sentinel] | Billed as part of the agency's Azure bill.[^c06-sentinel-cost] |
 | Microsoft Secure Score and the Zero Trust Assessment | Secure Score ranks recommended actions across identity, devices and apps.[^c06-securescore][^c06-identity-securescore] The Zero Trust Assessment is an open-source, read-only PowerShell module that tests hundreds of tenant configuration items across Entra, Intune and other services and produces a local report.[^c06-zta] | Both describe the cloud tenant, not the AD source. The assessment's first run needs Global Administrator consent. Later runs need Global Reader and the other reader-level roles listed in its prerequisites.[^c06-zta] | Defender for Identity assessments in Secure Score need a Defender for Identity license.[^c06-mdi-posture] The Zero Trust Assessment is open source.[^c06-zta] |
 | CISA ScubaGear | Assesses a Microsoft 365 tenant, including Entra ID, against CISA's SCuBA baselines and writes HTML, JSON and CSV results.[^c06-scubagear] BOD 25-01 requires agencies to deploy CISA's SCuBA assessment tools and report results.[^c06-bod2501] | Tenant configuration only. | Open source, published by CISA.[^c06-scubagear] |
-| Azure Migrate | Discovers and assesses servers, databases and web apps for migration to Azure.[^c06-azmigrate] | No AD forest, GPO, OU, DNS, PKI or trust analysis. Microsoft still points to the MAP Toolkit for Windows OS migration planning and software usage tracking.[^c06-azmigrate] | Part of Azure. Microsoft charges no tool fee for migration during the first 180 days of a VM's replication.[^c06-azmigrate] |
+| Azure Catalyst (formerly Azure Migrate) | Discovers and assesses servers, databases and web apps for migration to Azure.[^c06-azmigrate] | No AD forest, GPO, OU, DNS, PKI or trust analysis. Microsoft still points to the MAP Toolkit for Windows OS migration planning and software usage tracking.[^c06-azmigrate] | Part of Azure. Microsoft charges no tool fee for migration during the first 180 days of a VM's replication.[^c06-azmigrate] |
 | Active Directory Migration Tool (ADMT) | Moves users, groups and computers between AD domains and forests, with SID history and password migration. | Doesn't move anything to Entra ID. Microsoft has deprecated the ADMT 3.2 code base, stopped development, and provides no security or bug fixes. It hasn't been updated for Windows Server 2012 R2 or later, and Microsoft says to use it at your own risk.[^c06-admt] | Free download.[^c06-admt] |
 | Microsoft Entra Health monitoring | Tenant-level signals and anomaly alerts for MFA, Conditional Access and device-compliance sign-ins, plus monthly SLA attainment.[^c06-entra-health] | Cloud-side only, and scenario monitoring and alerts are still in preview.[^c06-entra-health] | Viewing the signals requires Entra ID P1 or P2.[^c06-entra-licensing] |
 | FastTrack | Remote deployment guidance from Microsoft, including Entra Connect, Cloud Sync, authentication methods and hybrid identity.[^c06-fasttrack] | Guidance only. No discovery, inventory or artifacts. | Tenants with 150 or more licenses from eligible plans.[^c06-fasttrack] |
@@ -146,7 +146,7 @@ The matrix maps each assessment domain the program covers to the native tools th
 | GPO inventory and settings | Partial | Group Policy analytics (Windows MDM subset, OU-linked flag, conflict check at migration); Policy Analyzer (baseline comparison, redundancy and inconsistency across a set); Defender for Identity (Group Policy posture) | Full inventory including server GPOs, link scope, WMI filters and migration status over time |
 | DNS zones and records | None | AD and DNS PowerShell modules (raw) | Zone, record, scavenging and SRV assessment |
 | PKI and AD CS | Partial | Defender for Identity certificate assessments (template misconfigurations such as ESC1 through ESC4 and ESC15; CA assessments with an AD CS sensor)[^c06-mdi-certs] | Operational PKI health (CRL, AIA, OCSP) and migration readiness |
-| Computer objects | Partial | Azure Migrate (server discovery); Defender for Identity (stale entities) | AD-specific attributes: delegation, SPNs, group membership, LAPS |
+| Computer objects | Partial | Azure Catalyst (server discovery); Defender for Identity (stale entities) | AD-specific attributes: delegation, SPNs, group membership, LAPS |
 | Users and groups | Partial | Defender for Identity (accounts posture); Entra Connect or Cloud Sync (sync state) | Complete governance inventory: nesting, service-account classification, ownership |
 | Trusts | None | AD PowerShell (raw) | Direction, type, SID filtering, selective authentication |
 | ACLs and dangerous delegation | Partial | Defender for Identity (selected dangerous permissions) | A complete delegation audit |
@@ -160,7 +160,7 @@ The source analysis gave headline coverage figures for the native tools (about 3
 
 | Category | Native strength | Who owns the gap |
 |---|---|---|
-| Server discovery | Strong for hardware and VM inventory | Consume Azure Migrate. The program adds AD attributes. |
+| Server discovery | Strong for hardware and VM inventory | Consume Azure Catalyst. The program adds AD attributes. |
 | Group Policy | Partial: client MDM subset and baseline comparison | The program builds the full inventory, including server GPOs and link scope |
 | Security posture | Strong for detection and posture recommendations | Consume Defender for Identity. The program adds correlation. |
 | Cloud tenant configuration | Strong | Consume ScubaGear and the Zero Trust Assessment |
@@ -175,7 +175,7 @@ The source analysis gave headline coverage figures for the native tools (about 3
 
 | Domain | Decision | Why |
 |---|---|---|
-| Server inventory | Consume Azure Migrate exports | Better at hardware and VM discovery than anything the program would write |
+| Server inventory | Consume Azure Catalyst exports | Better at hardware and VM discovery than anything the program would write |
 | GPO MDM readiness | Consume Group Policy analytics exports | Microsoft maintains the setting-to-CSP mapping and updates it automatically |
 | Identity security posture | Consume Defender for Identity findings | Agencies with E5 or G5 licensing already have it, and it covers AD CS and Group Policy posture |
 | Security baselines | Consume Policy Analyzer output | Free, maintained, authoritative |
@@ -196,7 +196,7 @@ The program's import adapters (the `FMPImportAdapters` PowerShell module, specif
 
 | Function | Consumes | Produces |
 |---|---|---|
-| `Import-FMPAzureMigrateReport` | Azure Migrate assessment export | Computer inventory |
+| `Import-FMPAzureMigrateReport` | Azure Catalyst (formerly Azure Migrate) assessment export | Computer inventory |
 | `Import-FMPGPOAnalyticsReport` | Intune Group Policy analytics export | GPO migration tracker |
 | `Import-FMPDefenderFindings` | Defender for Identity Secure Score export | Security assessment overlay |
 | `Import-FMPSCuBAReport` | ScubaGear output | Conformance evidence |
@@ -255,7 +255,7 @@ Put the two halves together and a pattern appears. Every native tool in this cha
 [^c06-securescore]: Microsoft Learn, "Assess your security posture with Microsoft Secure Score," <https://learn.microsoft.com/defender-xdr/microsoft-secure-score-improvement-actions> (accessed Oct 20, 2026).
 [^c06-zta]: Microsoft Learn, "What is the Zero Trust Assessment?," <https://learn.microsoft.com/security/zero-trust/assessment/overview>; and "Get started with the Zero Trust Assessment," <https://learn.microsoft.com/security/zero-trust/assessment/get-started> (both accessed Oct 20, 2026).
 [^c06-scubagear]: Cybersecurity and Infrastructure Security Agency, "ScubaGear," GitHub repository, <https://github.com/cisagov/ScubaGear> (accessed Oct 20, 2026).
-[^c06-azmigrate]: Microsoft Learn, "Azure Migrate: Common questions," <https://learn.microsoft.com/azure/migrate/resources-faq> (accessed Oct 20, 2026).
+[^c06-azmigrate]: Microsoft Learn, "Azure Catalyst: Common questions," <https://learn.microsoft.com/azure/migrate/resources-faq> (accessed Jan 2, 2027; Azure Migrate was renamed Azure Catalyst in November 2026).
 [^c06-admt]: Microsoft Learn, "Support policy and known issues for Active Directory Migration Tool," <https://learn.microsoft.com/troubleshoot/windows-server/active-directory/support-policy-and-known-issues-for-admt> (accessed Oct 20, 2026).
 [^c06-entra-health]: Microsoft Learn, "What is Microsoft Entra Health monitoring?," <https://learn.microsoft.com/entra/identity/monitoring-health/concept-microsoft-entra-health> (accessed Oct 20, 2026).
 [^c06-entra-licensing]: Microsoft Learn, "Microsoft Entra licensing," <https://learn.microsoft.com/entra/fundamentals/licensing> (accessed Oct 20, 2026).

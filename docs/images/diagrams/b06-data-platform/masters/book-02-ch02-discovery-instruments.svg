@@ -1,13 +1,13 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="772" viewBox="0 0 1536 772" role="img" aria-labelledby="figure-title figure-desc">
 <title id="figure-title">Three ways to find every instance</title>
-<desc id="figure-desc">Three discovery instruments on the left: Find-DbaInstance from dbatools, which sweeps the network and directory; a forest-wide setspn query for MSSQLSvc names; and Microsoft assessment tools, Azure Migrate and the SSMS migration component. All three feed one estate inventory that is re-run rather than kept as a snapshot and that holds version, edition, build and host OS, domain state, the engine service account, and facts about each database. The inventory then feeds rationalization in Chapter 05.</desc>
+<desc id="figure-desc">Three discovery instruments on the left: Find-DbaInstance from dbatools, which sweeps the network and directory; a forest-wide setspn query for MSSQLSvc names; and Microsoft assessment tools, Azure Catalyst and the SSMS migration component. All three feed one estate inventory that is re-run rather than kept as a snapshot and that holds version, edition, build and host OS, domain state, the engine service account, and facts about each database. The inventory then feeds rationalization in Chapter 05.</desc>
 <metadata id="figure-record">
   <fmw:id>b06-data-platform/book-02-ch02-discovery-instruments</fmw:id>
   <fmw:status>approved</fmw:status>
-  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
-  <fmw:version>1</fmw:version>
-  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:approved-by>Michael F. Stratton, January 2, 2027</fmw:approved-by>
+  <fmw:version>2</fmw:version>
+  <fmw:updated>2027-01-02</fmw:updated>
   <fmw:used-in>docs/books/b06-data-platform/04-the-estate-inventory.md</fmw:used-in>
   <fmw:source>docs/books/b06-data-platform/04-the-estate-inventory.md</fmw:source>
   <fmw:source>docs/images/sql-server/diagrams/svg/book-02-ch02-discovery-instruments.svg (the diagram it replaces)</fmw:source>
@@ -48,7 +48,7 @@
 <rect x="36" y="554" width="600" height="186" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
 <g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(56 576) scale(1.58)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-slate)"/></g>
 <text x="150" y="588" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="18.9" font-weight="600" fill="#5b6f8c">Microsoft assessment tools</text>
-<text x="150" y="618" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#33475f">Azure Migrate and SSMS migration</text>
+<text x="150" y="618" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#33475f">Azure Catalyst and SSMS migration</text>
 <circle cx="157.25" cy="645.07" r="3.57" fill="#5b6f8c"/>
 <text x="171.95" y="652" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="400" fill="#1f2a44">Resource use and dependencies at fleet scale</text>
 <circle cx="157.25" cy="678.25" r="3.57" fill="#5b6f8c"/>

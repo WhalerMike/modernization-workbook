@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 3329d215bd01c68d9b8835d5f7c3fd96b8324b7705f5cb74fc824b638152161a
-last-reviewed: 2027-01-01
+reviewed-sha256: b09b21bef126450d97d5915a53ad9a513912c461c162e06d5e13302b41bf0505
+last-reviewed: 2027-01-02
 ---
 # Chapter 01 — The Notice Record and Azure Service Health
 
@@ -469,4 +469,4 @@ KSIs are FedRAMP 20x indicators for cloud service providers. The KSI column name
 [^pn01-alert-types]: Microsoft Learn, "Monitor Azure App Service," types of alerts ("Resource Health alerts and Service Health alerts are activity log alerts"), <https://learn.microsoft.com/azure/app-service/monitor-app-service#alerts>, and the Azure CLI reference for `az monitor activity-log alert list`, <https://learn.microsoft.com/cli/azure/monitor/activity-log/alert> (read November 9, 2026).
 [^pn01-gov-cli]: Microsoft Learn, "Azure CLI endpoints," <https://learn.microsoft.com/cli/azure/azure-cli-endpoints> (read November 9, 2026).
 [^pn01-oscal]: National Institute of Standards and Technology, SP 800-53 Rev. 5 OSCAL catalog, release 5.2.0, <https://github.com/usnistgov/oscal-content/blob/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json> (read November 9, 2026).
-[^pn01-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/providers/20x/key-security-indicators/> (read November 9, 2026).
+[^pn01-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/reference/key-security-indicators/> (read November 9, 2026).

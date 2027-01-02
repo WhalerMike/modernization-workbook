@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: a3a5821df26fcef4aa776e90cfcec4e95bdeb427851d962e0d3d9f946af79c5c
-last-reviewed: 2027-01-01
+reviewed-sha256: d0ec2188d1bc7e784f9fa680430cae25379efeb832157d1ed1ebccee520f0701
+last-reviewed: 2027-01-02
 ---
 # Chapter 02 — Microsoft 365 Message Center and Service Health
 
@@ -377,4 +377,4 @@ KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines it
 [^pn02-deployments]: Microsoft Learn, "National cloud deployments," <https://learn.microsoft.com/graph/deployments> (read November 9, 2026).
 [^pn02-roles]: Microsoft Learn, "About admin roles in the Microsoft 365 admin center," <https://learn.microsoft.com/microsoft-365/admin/add-users/about-admin-roles> (read November 9, 2026).
 [^pn02-oscal]: National Institute of Standards and Technology, SP 800-53 Rev. 5 OSCAL catalog, release 5.2.0, <https://github.com/usnistgov/oscal-content/blob/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json> (read November 9, 2026).
-[^pn02-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/providers/20x/key-security-indicators/> (read November 9, 2026).
+[^pn02-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/reference/key-security-indicators/> (read November 9, 2026).

@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 13fad255f1671be10f3692adad400fcb09ce6868cbbdaa592ae47f084659ed51
-last-reviewed: 2027-01-01
+reviewed-sha256: e358f1a041e190588392091b92a0f27f81013f670079261c82beb2321e0cac67
+last-reviewed: 2027-01-02
 ---
 # Chapter 04 — AWS Health
 
@@ -379,4 +379,4 @@ KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines it
 [^pn04-eb]: AWS, Amazon EventBridge events reference, AWS Health, <https://docs.aws.amazon.com/eventbridge/latest/ref/events-ref-health.html> (read November 9, 2026).
 [^pn04-cli]: AWS, AWS CLI User Guide, "IAM examples using AWS CLI," <https://docs.aws.amazon.com/cli/latest/userguide/cli_iam_code_examples.html>, and AWS CLI reference, `sts get-caller-identity`, <https://docs.aws.amazon.com/cli/latest/reference/sts/get-caller-identity.html> (read November 9, 2026).
 [^pn04-oscal]: National Institute of Standards and Technology, SP 800-53 Rev. 5 OSCAL catalog, release 5.2.0, <https://github.com/usnistgov/oscal-content/blob/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json> (read November 9, 2026).
-[^pn04-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/providers/20x/key-security-indicators/> (read November 9, 2026).
+[^pn04-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/reference/key-security-indicators/> (read November 9, 2026).

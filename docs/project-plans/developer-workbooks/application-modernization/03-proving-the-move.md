@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 7fe0bcfe7deef920ff1297226c6dc8e09fcd50c539551643846e331a7c4253ed
-last-reviewed: 2027-01-01
+reviewed-sha256: 9832727f58534e033b8b10cc8daa1ed800bd27030d8625175305a903893ff6c6
+last-reviewed: 2027-01-02
 ---
 # Chapter 03 — Proving the Move
 
@@ -337,4 +337,4 @@ KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines it
 
 [^am03-fips180]: National Institute of Standards and Technology, FIPS 180-4, *Secure Hash Standard (SHS)*, August 2015 (its Explanation lists SHA-1, SHA-224, SHA-256, SHA-384, SHA-512, SHA-512/224 and SHA-512/256), <https://csrc.nist.gov/pubs/fips/180-4/upd1/final> and <https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.180-4.pdf> (read November 24, 2026).
 [^am03-oscal]: National Institute of Standards and Technology, SP 800-53 Rev. 5 OSCAL catalog, release 5.2.0, <https://github.com/usnistgov/oscal-content/blob/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json> (accessed Nov 11, 2026; carried from Book 18, Appendix A).
-[^am03-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/providers/20x/key-security-indicators/> (read November 9, 2026; carried from *Building Provider Notices*).
+[^am03-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/reference/key-security-indicators/> (read November 9, 2026; carried from *Building Provider Notices*).

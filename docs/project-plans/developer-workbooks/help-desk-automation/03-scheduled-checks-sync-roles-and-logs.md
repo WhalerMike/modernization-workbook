@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-27
 review-status: approved
-reviewed-sha256: 6107287f74e30e50aea7de8e347d13707c93d78da56696290a275ce7e3422bf6
-last-reviewed: 2027-01-01
+reviewed-sha256: c9fa4ef04040931eb22147f7b6d9f2c7ab16d38860ff9916faef16e5a2433423
+last-reviewed: 2027-01-02
 ---
 # Chapter 03 — Scheduled Checks: Synchronization, Roles and Log Forwarding
 
@@ -438,4 +438,4 @@ KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines it
 [^ht03-arg]: Microsoft Learn, "Overview of Azure Resource Graph," <https://learn.microsoft.com/azure/governance/resource-graph/overview> (read November 27, 2026; carried from the kit's `config/calls.json`).
 [^ht03-law]: Microsoft Learn, "Azure Monitor Log Analytics API overview," <https://learn.microsoft.com/azure/azure-monitor/logs/api/overview> (read November 27, 2026; carried from the kit's `config/calls.json`).
 [^ht03-oscal]: National Institute of Standards and Technology, SP 800-53 Rev. 5 OSCAL catalog, release 5.2.0, <https://github.com/usnistgov/oscal-content/blob/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json> (read November 9, 2026; carried from *Building Provider Notices*).
-[^ht03-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/providers/20x/key-security-indicators/> (read November 9, 2026; carried from *Building Provider Notices*).
+[^ht03-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/reference/key-security-indicators/> (read November 9, 2026; carried from *Building Provider Notices*).

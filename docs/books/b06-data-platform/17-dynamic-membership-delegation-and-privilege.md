@@ -140,7 +140,7 @@ The list names services, not features; confirm dynamic groups, administrative un
 
 **Keep previews out of the production access path.** Entra ID previews are offered under the preview terms in Microsoft's Product Terms for online services; public previews may have limited support, normal service level agreements don't apply, and a preview can be cancelled before it reaches general availability.[^c17-preview] Microsoft describes the `memberOf` operator, for example, as a preview not intended for production use.[^c17-memberof] For a Moderate system, that rules out:
 
-- the `memberOf` dynamic-rule operator (a preview that ended on November 3, 2026; remove any remaining use; see [Chapter 16](16-groups-roles-and-membership.md));
+- the `memberOf` dynamic-rule operator (its first preview ended on November 3, 2026, and its replacement, MemberOf Next, is in preview; remove any remaining use; see [Chapter 16](16-groups-roles-and-membership.md));
 - preview user properties in membership rules, such as `employeeHireDate`;[^c17-dyn]
 - any PIM, access-review or provisioning capability that the Entra admin center or Microsoft Learn still marks as preview.
 
@@ -193,5 +193,5 @@ Treat any feature not verifiable at feature level as unconfirmed until the agenc
 [^c17-scope]: Microsoft Learn, "Azure, Dynamics 365, Microsoft 365, and Power Platform services compliance scope," section "Azure public services by audit scope," <https://learn.microsoft.com/azure/azure-government/compliance/azure-services-in-fedramp-auditscope> (accessed Oct 20, 2026).
 [^c17-fedramp-entra]: Microsoft Learn, "Configure Microsoft Entra ID to meet FedRAMP High Impact level," <https://learn.microsoft.com/entra/standards/configure-for-fedramp-high-impact> (accessed Oct 20, 2026).
 [^c17-preview]: Microsoft Learn, "Microsoft Entra ID preview program information," <https://learn.microsoft.com/entra/fundamentals/licensing-preview-terms> (accessed Oct 20, 2026).
-[^c17-memberof]: Microsoft Learn, "Configure dynamic membership groups with the memberOf operator in the Entra Admin Center (preview)," <https://learn.microsoft.com/entra/identity/users/groups-dynamic-rule-member-of> (accessed Oct 20, 2026).
+[^c17-memberof]: Microsoft Learn, "Deprecated memberOf preview for dynamic membership groups," <https://learn.microsoft.com/entra/identity/users/groups-dynamic-rule-member-of> (accessed Oct 20, 2026).
 [^c17-mi]: Microsoft Learn, "Managed identity for SQL Server enabled by Azure Arc," section "Limitations," <https://learn.microsoft.com/sql/sql-server/azure-arc/managed-identity> (accessed Oct 20, 2026).

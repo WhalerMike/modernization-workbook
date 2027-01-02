@@ -1,6 +1,6 @@
 ---
 title: "Runbook R02 — Estate Discovery & the Consolidation Gate"
-description: "How to assess and consolidate a twenty-year SQL Server estate before any login is touched: the discovery the audit family provides (Spec3-D1.8 instance enumeration, the Spec1-D1.5 MSSQLSvc SPN trail), the broader Find-DbaInstance, setspn and Azure Migrate sweep, the three rationalization lenses, and New-FMPEstateInventory, which fuses the sources into one deduplicated inventory and applies the retain / consolidate / retire gate. Discovery is read-only; consolidation execution is review-required."
+description: "How to assess and consolidate a twenty-year SQL Server estate before any login is touched: the discovery the audit family provides (Spec3-D1.8 instance enumeration, the Spec1-D1.5 MSSQLSvc SPN trail), the broader Find-DbaInstance, setspn and Azure Catalyst sweep, the three rationalization lenses, and New-FMPEstateInventory, which fuses the sources into one deduplicated inventory and applies the retain / consolidate / retire gate. Discovery is read-only; consolidation execution is review-required."
 doc-type: workbook-chapter
 audience: [Technical, Customer]
 family: b06-data-platform
@@ -76,9 +76,9 @@ setspn -T * -F -Q MSSQLSvc/* > .\output\estate-spn-trail.txt
 
 The `setspn` query modifiers are `-F` (query at forest rather than domain level), `-T` (the target domain or forest, with `*` meaning the current one) and `-Q` (query for existing SPNs).[^r02-setspn]
 
-Microsoft's migration-assessment tooling is the third instrument. Azure Migrate's discovery and assessment tool and the migration assessment in SQL Server enabled by Azure Arc capture workload, dependency and compatibility data the first two can't, and they're useful here for what they reveal about the estate regardless of any decision to land on Azure.[^r02-azure-migrate][^r02-ads] The Data Migration Assistant that older guidance names was retired on July 16, 2025, so don't plan around it.[^r02-dma]
+Microsoft's migration-assessment tooling is the third instrument. The discovery and assessment tool in Azure Catalyst (formerly Azure Migrate) and the migration assessment in SQL Server enabled by Azure Arc capture workload, dependency and compatibility data the first two can't, and they're useful here for what they reveal about the estate regardless of any decision to land on Azure.[^r02-azure-migrate][^r02-ads] The Data Migration Assistant that older guidance names was retired on July 16, 2025, so don't plan around it.[^r02-dma]
 
-Azure Migrate's appliance reaches each server with credentials you add to it, and it needs two kinds:
+Azure Catalyst's appliance reaches each server with credentials you add to it, and it needs two kinds:
 
 - **A Windows credential for the servers.** Either an account with administrator rights on each server, or a least-privileged account in the Remote Management Users, Performance Monitor Users and Performance Log Users groups. If User Account Control filtering still hides data, the least-privileged account also needs permissions on the CIMV2 namespace. The appliance connects over WinRM on TCP 5986, falling back to 5985 when HTTPS isn't set up on the server. Agentless dependency analysis needs an account with administrator permissions.[^r02-migrate-physical][^r02-migrate-matrix]
 - **A SQL Server credential for each instance.** Either a sysadmin login, which Microsoft offers "for simplicity," or a custom low-privilege login. Microsoft's script for that login grants `VIEW SERVER STATE`, `VIEW ANY DEFINITION` and `VIEW DATABASE STATE`; `EXECUTE` on `sys.xp_instance_regread` and `sys.xp_regenumkeys`; `SELECT` on named `msdb` job, maintenance-plan and Database Mail tables; and a user in every database except `tempdb` and `model`.[^r02-migrate-matrix] Microsoft's provisioning utility creates that login for you, but it needs a sysadmin credential on every instance to do so.[^r02-migrate-least]
@@ -135,17 +135,17 @@ Read access to Active Directory finds candidates; it doesn't complete this inven
 | Depth | What it gives | What it needs beyond read access to Active Directory |
 |---|---|---|
 | **A: Directory** | Candidate hosts and instances from SPNs and directory objects; duplicate and orphaned SPNs | Nothing. The SQL Server Browser probe on UDP 1434 needs no account, only a network path; it catches Express and other instances that registered no SPN |
-| **B: Host** | The instances installed, and the account each SQL Server service runs as | Local administrator on each host by default. Only Administrators have the WMI namespace's Remote Enable permission and DCOM remote access by default,[^r02-wmi-remote] and remote users who aren't administrators get no rights on service objects, so a service list read with a lesser account can come back silently empty.[^r02-scm-rights] Least-privilege alternatives: the Azure Migrate groups above, or a Just Enough Administration (JEA) endpoint that exposes only the service and registry reads, run as a virtual account or a group managed service account.[^r02-jea] WinRM (TCP 5985 or 5986) or RPC open from the assessment host |
-| **C: Instance** | Version, edition, authentication mode, every login, databases, last use, linked servers, jobs | A Windows login on each instance with the read permissions in the Start Kit callout above (Azure Migrate's script adds `xp_instance_regread`, the `msdb` reads and a user per database). `CONNECT ANY DATABASE` only if per-database reads are in scope. Never sysadmin and never `ALTER ANY LOGIN`; a sysadmin creates the login once. The instance's TCP port open from the assessment host |
+| **B: Host** | The instances installed, and the account each SQL Server service runs as | Local administrator on each host by default. Only Administrators have the WMI namespace's Remote Enable permission and DCOM remote access by default,[^r02-wmi-remote] and remote users who aren't administrators get no rights on service objects, so a service list read with a lesser account can come back silently empty.[^r02-scm-rights] Least-privilege alternatives: the Azure Catalyst groups above, or a Just Enough Administration (JEA) endpoint that exposes only the service and registry reads, run as a virtual account or a group managed service account.[^r02-jea] WinRM (TCP 5985 or 5986) or RPC open from the assessment host |
+| **C: Instance** | Version, edition, authentication mode, every login, databases, last use, linked servers, jobs | A Windows login on each instance with the read permissions in the Start Kit callout above (Azure Catalyst's script adds `xp_instance_regread`, the `msdb` reads and a user per database). `CONNECT ANY DATABASE` only if per-database reads are in scope. Never sysadmin and never `ALTER ANY LOGIN`; a sysadmin creates the login once. The instance's TCP port open from the assessment host |
 | **D: Azure Arc** (optional) | A continuous inventory in Azure and Arc's migration assessment | A local administrator to install the agent, the Azure onboarding roles, and the Azure extension for SQL Server's own grants, which include writes in `msdb` ([Runbook R04](r04-arc-deployment-and-managed-identity.md#the-extensions-own-rights-on-the-instance)). Azure Reader to view it ([Chapter 13](13-who-owns-the-data-platform.md#permissions-for-each-team)) |
 
-Run every depth under one dedicated discovery identity per forest, with no other elevated memberships. Use a group managed service account for scheduled runs, such as the Start Kit on a schedule and the [Runbook R09](r09-continuous-monitoring-and-closure.md) audit, so that no password is stored. Use a dedicated domain account with a vaulted, rotated password where a tool needs a typed credential, as Azure Migrate does. Add the Depth B and C rights for the assessment window only, and record each grant and its removal.
+Run every depth under one dedicated discovery identity per forest, with no other elevated memberships. Use a group managed service account for scheduled runs, such as the Start Kit on a schedule and the [Runbook R09](r09-continuous-monitoring-and-closure.md) audit, so that no password is stored. Use a dedicated domain account with a vaulted, rotated password where a tool needs a typed credential, as Azure Catalyst does. Add the Depth B and C rights for the assessment window only, and record each grant and its removal.
 
 | Requirement | What this design does | Evidence the ISSO keeps |
 |---|---|---|
 | NIST SP 800-53 AC-6, Least Privilege | One dedicated identity holding only the rights each depth needs; granular SQL Server read permissions instead of sysadmin; host access through least-privileged groups or JEA, time-bound | The grant and removal records; each instance's `fn_my_permissions` output for the discovery login |
 | NIST SP 800-53 CM-8, System Component Inventory, and CM-8(1) | A fused inventory that counts each instance once and records which sources saw it, re-run after installations and removals | `SqlEstate.json` from each run, with its run record and file hashes |
-| NIST SP 800-53 IA-5, Authenticator Management | A gMSA for scheduled runs; Windows authentication instead of a SQL Server login; a vaulted, rotated password where a typed credential can't be avoided | The gMSA's retriever list; the vault record for the Azure Migrate account |
+| NIST SP 800-53 IA-5, Authenticator Management | A gMSA for scheduled runs; Windows authentication instead of a SQL Server login; a vaulted, rotated password where a typed credential can't be avoided | The gMSA's retriever list; the vault record for the Azure Catalyst account |
 
 These rows support the controls named; they don't by themselves satisfy them. The organization still sets the controls' parameters, policy and procedures, and the assessor decides whether each is satisfied.
 
@@ -173,7 +173,7 @@ $r.result.forestGap.gapList | Export-Csv D:\Assessment\sql\sql-not-in-arc.csv -N
 
 The result sorts every host into one category: `notInArc` (the gap list), `arcWithoutSqlResource`, `inArc`, `arcNotInDirectory` and `excludedStale`. A stale, disabled or missing computer object isn't counted as a gap: retire the object or fix the record instead.
 
-The comparison is only as complete as its directory half. An instance whose service account couldn't register an SPN has none: Kerberos isn't used, and its connections fall back to NTLM.[^r02-sql-spn] A server outside the domain has no directory object at all. Two things narrow that blind spot. The SQL Browser probe and the 1b sweep (`Find-DbaInstance`, Azure Migrate) find instances that registered no SPN. And Arc reports, under `arcNotInDirectory`, the onboarded SQL Servers the directory didn't show. An `inForest` server there is domain-joined but was missed; check its service account's SPN. A `notInForest` server is a workgroup server or belongs to another forest.
+The comparison is only as complete as its directory half. An instance whose service account couldn't register an SPN has none: Kerberos isn't used, and its connections fall back to NTLM.[^r02-sql-spn] A server outside the domain has no directory object at all. Two things narrow that blind spot. The SQL Browser probe and the 1b sweep (`Find-DbaInstance`, Azure Catalyst) find instances that registered no SPN. And Arc reports, under `arcNotInDirectory`, the onboarded SQL Servers the directory didn't show. An `inForest` server there is domain-joined but was missed; check its service account's SPN. A `notInForest` server is a workgroup server or belongs to another forest.
 
 | Requirement | What this step does | Evidence the ISSO keeps |
 |---|---|---|
@@ -227,7 +227,7 @@ LEFT JOIN sys.linked_logins AS ll ON ll.server_id = s.server_id
 WHERE   s.is_linked = 1;
 ```
 
-`uses_self_credential = 1` means the session passes its own credentials to the linked server; `0` means a stored remote login (`remote_name`) is used, with a password that SQL Server stores but doesn't expose.[^r02-linked-logins] Cross-reference the `LinkedServers` array from the [Runbook R03](r03-the-authentication-audit.md) audit, the SQL Server Agent job inventory, the replication configuration and the SSIS, SSRS and SSAS footprint. Azure Migrate dependency analysis and the Arc migration assessment supplement the in-engine views. This lens is also the bridge to [Runbook R08](r08-application-chain-and-connection-strings.md): the upstream LDAP-bound applications it surfaces are exactly what `Spec3-D1.9` inventories there.
+`uses_self_credential = 1` means the session passes its own credentials to the linked server; `0` means a stored remote login (`remote_name`) is used, with a password that SQL Server stores but doesn't expose.[^r02-linked-logins] Cross-reference the `LinkedServers` array from the [Runbook R03](r03-the-authentication-audit.md) audit, the SQL Server Agent job inventory, the replication configuration and the SSIS, SSRS and SSAS footprint. Azure Catalyst dependency analysis and the Arc migration assessment supplement the in-engine views. This lens is also the bridge to [Runbook R08](r08-application-chain-and-connection-strings.md): the upstream LDAP-bound applications it surfaces are exactly what `Spec3-D1.9` inventories there.
 
 ## Step 3 — The retain / consolidate / retire decision (the gate)
 
@@ -267,7 +267,7 @@ Every script and query in this runbook reads; none changes a security posture. `
 
 [^r02-setspn]: Microsoft Learn, "setspn," <https://learn.microsoft.com/windows-server/administration/windows-commands/setspn> (accessed Oct 20, 2026).
 
-[^r02-azure-migrate]: Microsoft Learn, "What is Azure Migrate?," integrated tools, <https://learn.microsoft.com/azure/migrate/migrate-services-overview> (accessed Oct 20, 2026).
+[^r02-azure-migrate]: Microsoft Learn, "What is Azure Catalyst (formerly Azure Migrate)?," integrated tools, <https://learn.microsoft.com/azure/migrate/migrate-services-overview> (accessed Oct 20, 2026).
 
 [^r02-ads]: Microsoft Learn, "What's happening with Azure Data Studio," SQL Server assessment replaced by migration assessment with SQL Server enabled by Azure Arc, <https://learn.microsoft.com/sql/tools/whats-happening-azure-data-studio> (accessed Oct 20, 2026).
 
@@ -285,9 +285,9 @@ Every script and query in this runbook reads; none changes a security posture. `
 
 [^r02-server-roles]: Microsoft Learn, "Server-level roles," fixed server-level roles introduced in SQL Server 2022, <https://learn.microsoft.com/sql/relational-databases/security/authentication-access/server-level-roles> (accessed Nov 13, 2026).
 
-[^r02-migrate-physical]: Microsoft Learn, "Discover physical servers with Azure Migrate discovery and assessment," prepare Windows server and add server details, <https://learn.microsoft.com/azure/migrate/tutorial-discover-physical> (accessed Nov 13, 2026).
+[^r02-migrate-physical]: Microsoft Learn, "Discover physical servers and servers running in AWS and GCP" (Azure Catalyst), prepare Windows server and add server details, <https://learn.microsoft.com/azure/migrate/tutorial-discover-physical> (accessed Nov 13, 2026).
 
-[^r02-migrate-matrix]: Microsoft Learn, "Support for physical discovery and assessment in Azure Migrate and Modernize," port access, SQL Server instance and database discovery requirements, configure the custom login for SQL Server discovery, and dependency analysis requirements, <https://learn.microsoft.com/azure/migrate/migrate-support-matrix-physical> (accessed Nov 13, 2026).
+[^r02-migrate-matrix]: Microsoft Learn, "Support matrix for physical server discovery and assessment" (Azure Catalyst), port access, SQL Server instance and database discovery requirements, configure the custom login for SQL Server discovery, and dependency analysis requirements, <https://learn.microsoft.com/azure/migrate/migrate-support-matrix-physical> (accessed Nov 13, 2026).
 
 [^r02-migrate-least]: Microsoft Learn, "Create a custom account with minimal metadata for discovery and assessment," prerequisites, <https://learn.microsoft.com/azure/migrate/least-privilege-credentials> (accessed Nov 13, 2026).
 
@@ -305,4 +305,4 @@ Every script and query in this runbook reads; none changes a security posture. `
 
 [^r02-sql-spn]: Microsoft Learn, "Register a Service Principal Name for Kerberos connections," <https://learn.microsoft.com/sql/database-engine/configure-windows/register-a-service-principal-name-for-kerberos-connections> (accessed Nov 25, 2026). Automatic registration works under a built-in account, a virtual account, a managed service account or an account with permission to register an SPN; otherwise the SPN isn't registered, Kerberos isn't used, and authentication uses NTLM.
 
-[^r02-ksi-piy]: FedRAMP, "Policy and Inventory," Key Security Indicators, *Consolidated Rules for 2026* (KSI-PIY-GIV), <https://fedramp.gov/2026/providers/20x/key-security-indicators/policy-and-inventory/> (accessed Nov 25, 2026). KSIs bind cloud providers, not the agency's own system.
+[^r02-ksi-piy]: FedRAMP, "Policy and Inventory," Key Security Indicators, *Consolidated Rules for 2026* (KSI-PIY-GIV), <https://www.fedramp.gov/2026/reference/key-security-indicators/#policy-and-inventory> (accessed Nov 25, 2026). KSIs bind cloud providers, not the agency's own system.

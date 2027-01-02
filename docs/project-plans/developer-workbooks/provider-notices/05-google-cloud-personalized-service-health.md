@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: a904d8fbc83f8a7e7031f46c2732bbb34bd34be88836889e635aab5469e81479
-last-reviewed: 2027-01-01
+reviewed-sha256: 4005dd39e1d2e92e33619174f623a961f2bb8a7e1d95dbd8c1c07b0810ce8db7
+last-reviewed: 2027-01-02
 ---
 # Chapter 05 — Google Cloud Personalized Service Health
 
@@ -354,4 +354,4 @@ KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines it
 [^pn05-aw]: Google Cloud, Assured Workloads, "Supported products," <https://docs.cloud.google.com/assured-workloads/docs/supported-products> (read November 9, 2026).
 [^pn05-auth]: Google Cloud, gcloud reference, `gcloud auth login`, <https://docs.cloud.google.com/sdk/gcloud/reference/auth/login>, and `gcloud projects remove-iam-policy-binding`, <https://docs.cloud.google.com/sdk/gcloud/reference/projects/remove-iam-policy-binding> (read November 9, 2026).
 [^pn05-oscal]: National Institute of Standards and Technology, SP 800-53 Rev. 5 OSCAL catalog, release 5.2.0, <https://github.com/usnistgov/oscal-content/blob/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json> (read November 9, 2026).
-[^pn05-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/providers/20x/key-security-indicators/> (read November 9, 2026).
+[^pn05-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/reference/key-security-indicators/> (read November 9, 2026).

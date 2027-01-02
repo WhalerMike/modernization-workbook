@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: f5c87d9fd1f34c757049433b15df4857a2793e45bb98041ab5f7c95c1b2ea11e
-last-reviewed: 2027-01-01
+reviewed-sha256: a68012efec82a6406958fa654a368416ee0cc0c676dc693e2925933faa464fd3
+last-reviewed: 2027-01-02
 ---
 # Chapter 03 — Oracle Cloud Infrastructure Announcements
 
@@ -354,4 +354,4 @@ KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines it
 [^pn03-install]: Oracle, "Installing the CLI" (`oci setup config`; verifying with `oci --version`), <https://docs.oracle.com/en-us/iaas/Content/API/SDKDocs/cliinstall.htm> (read November 9, 2026).
 [^pn03-iam-cli]: Oracle, OCI CLI command reference, `oci iam policy create`, <https://docs.oracle.com/en-us/iaas/tools/oci-cli/latest/oci_cli_docs/cmdref/iam/policy/create.html>, and `oci iam policy delete`, <https://docs.oracle.com/en-us/iaas/tools/oci-cli/latest/oci_cli_docs/cmdref/iam/policy/delete.html> (read November 9, 2026).
 [^pn03-oscal]: National Institute of Standards and Technology, SP 800-53 Rev. 5 OSCAL catalog, release 5.2.0, <https://github.com/usnistgov/oscal-content/blob/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json> (read November 9, 2026).
-[^pn03-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/providers/20x/key-security-indicators/> (read November 9, 2026).
+[^pn03-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/reference/key-security-indicators/> (read November 9, 2026).

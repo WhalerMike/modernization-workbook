@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-27
 review-status: approved
-reviewed-sha256: 356dc2bd57faca677a8557503062afbeb24400601433a4543ad1e249f163532f
-last-reviewed: 2027-01-01
+reviewed-sha256: fd1f463526e545f787e994c04d7f92414b1ca7e76634001bebeaeff625b9e147
+last-reviewed: 2027-01-02
 ---
 # Chapter 02 — The Consent Request Review
 
@@ -363,4 +363,4 @@ KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines it
 [^ht02-user-list]: Microsoft Learn, "List userConsentRequests," <https://learn.microsoft.com/graph/api/appconsentrequest-list-userconsentrequests?view=graph-rest-1.0> (read November 27, 2026; carried from the kit's `config/calls.json`).
 [^ht02-workflow]: Microsoft Learn, "Configure the admin consent workflow" (prerequisites; reviewers; email notifications; "Consent request expires after (days)"), <https://learn.microsoft.com/entra/identity/enterprise-apps/configure-admin-consent-workflow> (read November 27, 2026).
 [^ht02-oscal]: National Institute of Standards and Technology, SP 800-53 Rev. 5 OSCAL catalog, release 5.2.0, <https://github.com/usnistgov/oscal-content/blob/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json> (read November 9, 2026; carried from *Building Provider Notices*).
-[^ht02-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/providers/20x/key-security-indicators/> (read November 9, 2026; carried from *Building Provider Notices*).
+[^ht02-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/reference/key-security-indicators/> (read November 9, 2026; carried from *Building Provider Notices*).

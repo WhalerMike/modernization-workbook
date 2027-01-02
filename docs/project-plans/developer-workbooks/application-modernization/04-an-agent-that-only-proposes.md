@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 52519624963d753a4674e7d697a4e6648a1607f91be77bf3d7e5ef094ac72d36
-last-reviewed: 2027-01-01
+reviewed-sha256: f63b18b37e5fbf1bb6e394a27c474993015b9be11c9c3aaf4c2c629e773b42fd
+last-reviewed: 2027-01-02
 ---
 # Chapter 04 — An Agent That Only Proposes
 
@@ -333,4 +333,4 @@ KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines it
 [^am04-owasp]: OWASP GenAI Security Project, "LLM06:2025 Excessive Agency," Prevention and Mitigation Strategies, <https://genai.owasp.org/llmrisk/llm062025-excessive-agency/> (accessed Oct 28, 2026; carried from Book 18, Chapter 05).
 [^am04-m2521]: Office of Management and Budget, M-25-21, *Accelerating Federal Use of AI through Innovation, Governance, and Public Trust*, April 3, 2025, Section 4(b)(v) and footnote 22, <https://www.whitehouse.gov/wp-content/uploads/2025/02/M-25-21-Accelerating-Federal-Use-of-AI-through-Innovation-Governance-and-Public-Trust.pdf> (accessed Oct 28, 2026; carried from Book 18, Chapter 05).
 [^am04-oscal]: National Institute of Standards and Technology, SP 800-53 Rev. 5 OSCAL catalog, release 5.2.0, <https://github.com/usnistgov/oscal-content/blob/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json> (accessed Nov 11, 2026; carried from Book 18, Appendix A).
-[^am04-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/providers/20x/key-security-indicators/> (read November 9, 2026; carried from *Building Provider Notices*).
+[^am04-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/reference/key-security-indicators/> (read November 9, 2026; carried from *Building Provider Notices*).

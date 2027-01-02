@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 009f91e18c36c7856d8a6c57c06085e99c4a645e58fd944bd8d17c52f65efa75
-last-reviewed: 2027-01-01
+reviewed-sha256: 249ab27039060d51a001b54b1264ff12cf573cb808a5cee38d6172cd9ff1f922
+last-reviewed: 2027-01-02
 ---
 # Chapter 08 — Deploying to Test and Production
 
@@ -640,4 +640,4 @@ Not yet specified: the ServiceNow endpoint's shape; registering a task under a g
 [^pn08-aws-process]: AWS, AWS CLI User Guide, "Sourcing credentials with an external process" (`credential_process`; quote a Windows path with spaces; no environment variables or `~` in the path), <https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-sourcing-external.html> (read November 25, 2026).
 [^pn08-aws-env]: AWS, AWS CLI User Guide, "Environment variables" (`AWS_CONFIG_FILE`), <https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-envvars.html> (read November 25, 2026).
 [^pn08-oscal]: National Institute of Standards and Technology, SP 800-53 Rev. 5 OSCAL catalog, release 5.2.0, <https://github.com/usnistgov/oscal-content/blob/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json> (read November 9, 2026).
-[^pn08-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/providers/20x/key-security-indicators/> (read November 9, 2026).
+[^pn08-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/reference/key-security-indicators/> (read November 9, 2026).
