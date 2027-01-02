@@ -10,8 +10,9 @@ status: draft
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-06-16
-review-status: pending
-last-reviewed: 2026-12-16
+review-status: approved
+reviewed-sha256: 8253d9fa7f3515db551ada66f85cf0f1e25f701fe9f36e7baa375a857f89e3fe
+last-reviewed: 2027-01-01
 ---
 # Chapter 03 — Proving Delivery
 

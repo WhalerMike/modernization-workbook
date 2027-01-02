@@ -10,8 +10,9 @@ status: draft
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-06-15
-review-status: pending
-last-reviewed: 2026-12-15
+review-status: approved
+reviewed-sha256: 25d15ecfe5392c407cde8b58bb250817f4e15224db16c521a91c118057b28b4f
+last-reviewed: 2027-01-01
 ---
 # Chapter 04 — Coverage Against the Inventory
 

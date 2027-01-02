@@ -5,8 +5,9 @@ doc-type: training-module
 research-status: draft
 research-type: training module
 series-order: 5
-review-status: pending
-last-reviewed: 2026-12-16
+review-status: approved
+reviewed-sha256: 12ed295c556c4cd98d489436e2267b50350d8cf4eb84988d0ae0b827ade23b39
+last-reviewed: 2027-01-01
 ---
 # Module 5: The monthly run and its evidence {.unnumbered}
 

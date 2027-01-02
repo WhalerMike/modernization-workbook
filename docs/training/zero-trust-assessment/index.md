@@ -17,8 +17,8 @@ listing:
     sort-ui: false
     filter-ui: false
 review-status: approved
-reviewed-sha256: 79762f211f3669819cb849647f4ec36d88bf316390753a5d424def55c9a56afd
-last-reviewed: 2026-12-02
+reviewed-sha256: ec018cb6b1f93e7cb9bf94237c18dec361a3389aacd95ad14d6f93469d55fee4
+last-reviewed: 2027-01-01
 ---
 # Learning path: The Zero Trust Assessment as Evidence {.unnumbered}
 

@@ -15,8 +15,9 @@ listing:
     sort: "series-order asc"
     sort-ui: false
     filter-ui: false
-review-status: pending
-last-reviewed: 2026-12-16
+review-status: approved
+reviewed-sha256: 2f76a2fcfcb4646275a463c9678491f8c047ceec7ed1f29c881ee45146255177
+last-reviewed: 2027-01-01
 ---
 # Learning path: Microsoft Sentinel {.unnumbered}
 

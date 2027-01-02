@@ -19,7 +19,7 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: e54a4174a76a25b77fa8c7bba96fcebd7083356a7dc4b502128ac9fa39bcd598
+reviewed-sha256: 388562a1b7884b2c6c6082b4990b757fc1ff19034ffa5e02aba1565524f599a2
 last-reviewed: 2027-01-01
 ---
 # Building SQL Server Identity {.unnumbered}
@@ -29,8 +29,8 @@ last-reviewed: 2027-01-01
 ![The workbook in one picture.](../../../images/diagrams/workbooks/art/dw-sql-path.png){#fig-dw-sql-path fig-alt="Chapter overview. Build It for Every Database: Ten chapters. One database at a time. Part 1, Look: Chapters 1 and 2. Keep it, or not?; Who can get in? Part 2, Change: Chapters 3 and 4. Give it a cloud ID; New login, then old one off. Part 3, The rest: Chapters 5 to 8. Groups, and old sign-ins; Apps; Certificates. Part 4, Prove it: Chapters 9 and 10. Is it still right?; Test, then production. What you run: It reads, and writes you a plan (A person reads the plan before anything changes). Count them all first. Then decide."}
 
 ::: {.callout-important appearance="default"}
-## Status: draft, awaiting review
-All ten chapters are written and wait for the editor's review. Every external claim carries a note and a read date against Microsoft Learn or a workbook page, and each chapter keeps its verification log in the repository. The code is illustrative: its 90 tests pass against a fictional estate's fixtures, but it hasn't been run against a live SQL Server, domain or subscription, and no Lab 2 has been run by the authors. Chapter 10, the deployment runbook, hasn't been run against a live instance. The narrated chapter tours and a story deck are planned, not yet built.
+## Status: approved
+All ten chapters are written and approved. An approved page that changes goes back on the weekly source watch issue's list for review. Every external claim carries a note and a read date against Microsoft Learn or a workbook page, and each chapter keeps its verification log in the repository. The code is illustrative: its 90 tests pass against a fictional estate's fixtures, but it hasn't been run against a live SQL Server, domain or subscription, and no Lab 2 has been run by the authors. Chapter 10, the deployment runbook, hasn't been run against a live instance. The narrated chapter tours and a story deck are planned, not yet built.
 :::
 
 [Book 06](../../../books/b06-data-platform/index.md) explains why SQL Server's inheritance of Windows authentication has to end and what the destination is: every instance on Microsoft Entra authentication through Azure Arc, NTLM gone, SQL logins refused, and a closure record that shows it. Its ten runbooks, R01 to R10, are the step-by-step guide. They name the program's own scripts, which aren't in this repository. Book 06 doesn't give anyone software that runs those steps on their own estate: a classifier for the consolidation gate, an audit that reads the logins and says what each finding means, a check that joins the audit to Arc, a login plan that writes reviewable T-SQL, a judge for the parallel run, and the closure record kept as data.

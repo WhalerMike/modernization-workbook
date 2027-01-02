@@ -10,8 +10,9 @@ status: draft
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-06-16
-review-status: pending
-last-reviewed: 2026-12-16
+review-status: approved
+reviewed-sha256: 653a461ea18c993793c0046d955d93258852d72aa5817c84f11f54b547f750af
+last-reviewed: 2027-01-01
 ---
 # Chapter 01 — What the Workspace Holds
 

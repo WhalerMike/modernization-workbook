@@ -5,8 +5,9 @@ doc-type: training-module
 research-status: draft
 research-type: training module
 series-order: 3
-review-status: pending
-last-reviewed: 2026-12-16
+review-status: approved
+reviewed-sha256: e655989f4f5ee5290227589aad40d00607f47ea0414d34a2d2a34fb23043f85a
+last-reviewed: 2027-01-01
 ---
 # Module 3: Rules as code {.unnumbered}
 

@@ -5,8 +5,9 @@ doc-type: training-module
 research-status: draft
 research-type: training module
 series-order: 2
-review-status: pending
-last-reviewed: 2026-12-16
+review-status: approved
+reviewed-sha256: d4d733ee3ca53c7d56dac418822a1b9a8e65116b75b0451738e5b07fb5e2a3e1
+last-reviewed: 2027-01-01
 ---
 # Module 2: Delivery and retention {.unnumbered}
 

@@ -18,8 +18,9 @@ listing:
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-06-15
-review-status: pending
-last-reviewed: 2026-12-15
+review-status: approved
+reviewed-sha256: d9b9d793526b8d86f83d95cb2f79ea13543ec009778a034d9657209efeb9db17
+last-reviewed: 2027-01-01
 ---
 # Building Security Tool Selection {.unnumbered}
 
@@ -28,8 +29,8 @@ last-reviewed: 2026-12-15
 ![The workbook in one picture.](../../../images/diagrams/workbooks/art/dw-sts-path.png){#fig-dw-sts-path fig-alt="Chapter overview. A Choice Others Can Check: Nine chapters. The code checks the facts. People choose. Part 1, Before: Chapters 1 to 3. What do we own?; What do we need?; May we use it? Part 2, Test: Chapters 4 and 5. How many PCs?; What did it catch? Part 3, Choose: Chapters 6 and 7. Write it down; Change over. Part 4, After: Chapters 8 and 9. Is it still right?; Test, then production. Every chapter has two labs: Lab 1 (One made-up agency picks a tool); Lab 2 (Your own test, or your own choice). No chapter tells you which tool to buy."}
 
 ::: {.callout-important appearance="default"}
-## Status: draft
-All nine chapters are written and wait for the editor's review. The code is illustrative. Its tests pass on fictional files, and it hasn't been run in a live tenant. Microsoft and FedRAMP facts were checked on December 15, 2026, and the verification log is in the repository.
+## Status: approved
+All nine chapters are written and approved. An approved page that changes goes back on the weekly source watch issue's list for review. The code is illustrative. Its tests pass on fictional files, and it hasn't been run in a live tenant. Microsoft and FedRAMP facts were checked on December 15, 2026, and the verification log is in the repository.
 :::
 
 The [security tool selection guide](../../../books/guides/security-tool-selection-implementation.md) gives an agency eight gates for choosing between a security tool it already owns and a specialist product. Each gate has a check that a person can do by hand.

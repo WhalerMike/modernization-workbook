@@ -10,8 +10,9 @@ status: draft
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-06-15
-review-status: pending
-last-reviewed: 2026-12-15
+review-status: approved
+reviewed-sha256: 3cecef0e6cf75ba6edcd64b98f9451453961c01ce222c6ab023f4aab71c6ac89
+last-reviewed: 2027-01-01
 ---
 # Chapter 01 — What the Agency Owns
 

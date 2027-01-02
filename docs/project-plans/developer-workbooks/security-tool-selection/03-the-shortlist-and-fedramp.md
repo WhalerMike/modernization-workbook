@@ -10,8 +10,9 @@ status: draft
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-06-15
-review-status: pending
-last-reviewed: 2026-12-15
+review-status: approved
+reviewed-sha256: 078768fd460ed10cbd2c6dff688337e65e924045cf5c6505572d7fe8fb15fd05
+last-reviewed: 2027-01-01
 ---
 # Chapter 03 — The Shortlist and FedRAMP
 

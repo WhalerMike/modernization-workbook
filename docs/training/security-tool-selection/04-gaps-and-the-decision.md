@@ -5,8 +5,9 @@ doc-type: training-module
 research-status: draft
 research-type: training module
 series-order: 4
-review-status: pending
-last-reviewed: 2026-12-15
+review-status: approved
+reviewed-sha256: b642088b2a4d62c50e162ab0d263cca5dc3ac15f86f384496f83eca6c348f122
+last-reviewed: 2027-01-01
 ---
 # Module 4: Gaps and the decision {.unnumbered}
 

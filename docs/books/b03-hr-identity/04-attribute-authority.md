@@ -94,9 +94,9 @@ The map has one rule with no exceptions: **corrections flow upstream.** When a t
 
 IA-4 requires managing identifiers by receiving authorization to assign them, selecting and assigning them to the intended entity, and **preventing their reuse** for a defined period.[^c04-nist-80053] The enterprise discipline this architecture implements is stricter and simpler: **one governed person record, explicit affiliation records, and stable correlation keys appropriate to each lifecycle.**
 
-That takes more than one identifier, because each layer has its own lifecycle:
-
 ![Layered identifiers: one enterprise person key the agency controls, with source, affiliation, directory and credential keys mapped to it.](../../images/diagrams/b03-hr-identity/art/ch04-identifier-layers.png){fig-alt="One enterprise person key sits on top. It never changes once assigned, it is set by the agency's identifier decision, and it is often an existing ID such as a Mainframe PIN. Four keys map to it. The source person key changes with the source, and is Oracle PersonNumber today. The affiliation key covers one employment, contract or appointment. The directory object ID belongs to one account. Credential identifiers belong to one authenticator: PIV FASC-N or card UUID, and certificate SKI."}
+
+That takes more than one identifier, because each layer has its own lifecycle:
 
 | Key | Identifies | Assigned by | Changes when |
 |---|---|---|---|

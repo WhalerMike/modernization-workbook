@@ -10,8 +10,9 @@ status: draft
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-06-15
-review-status: pending
-last-reviewed: 2026-12-15
+review-status: approved
+reviewed-sha256: 84005835e66e565c5dfee530b15d5db7aab508fdef6a1b5a72edf4a3c5663ac3
+last-reviewed: 2027-01-01
 ---
 # Chapter 07 — The Change and the Retirement
 

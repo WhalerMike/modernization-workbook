@@ -15,8 +15,9 @@ listing:
     sort: "series-order asc"
     sort-ui: false
     filter-ui: false
-review-status: pending
-last-reviewed: 2026-12-15
+review-status: approved
+reviewed-sha256: 0d56d8cb9186827283f09a8e5868ff2786a2bd53e286225e1d4b29fbec32d77e
+last-reviewed: 2027-01-01
 ---
 # Learning path: Security Tool Selection {.unnumbered}
 

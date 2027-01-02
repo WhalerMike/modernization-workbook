@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 11"
 series-order: 2
 review-status: approved
-reviewed-sha256: 806a09e6200b4d3d86d5ddb1699c90de0951fe0c7efecb4b89053be084dc21ed
-last-reviewed: 2026-11-22
+reviewed-sha256: 81e415346a37e3d53cd8a4377889a4f688210105105e4bb5214003fc986776d3
+last-reviewed: 2027-01-01
 ---
 # Module 2: Running the assessment safely {.unnumbered}
 

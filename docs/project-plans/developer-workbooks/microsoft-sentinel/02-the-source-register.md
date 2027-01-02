@@ -10,8 +10,9 @@ status: draft
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-06-16
-review-status: pending
-last-reviewed: 2026-12-16
+review-status: approved
+reviewed-sha256: d59d1a4eda901842af27f2445e8aa40b59830a0f5f98923e09fdf2ac4b52f890
+last-reviewed: 2027-01-01
 ---
 # Chapter 02 — The Source Register
 

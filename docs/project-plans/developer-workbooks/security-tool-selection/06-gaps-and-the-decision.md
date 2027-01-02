@@ -10,8 +10,9 @@ status: draft
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-06-15
-review-status: pending
-last-reviewed: 2026-12-15
+review-status: approved
+reviewed-sha256: 90a89ad4029199fae55f8a7a0e4a698631977083ef5475103e178f093cb8079f
+last-reviewed: 2027-01-01
 ---
 # Chapter 06 — Gaps and the Decision
 

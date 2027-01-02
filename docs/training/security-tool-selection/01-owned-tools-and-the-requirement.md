@@ -5,8 +5,9 @@ doc-type: training-module
 research-status: draft
 research-type: training module
 series-order: 1
-review-status: pending
-last-reviewed: 2026-12-15
+review-status: approved
+reviewed-sha256: f3debb4b8490ac6dd82682438b9d74db1d38c3792943713c1d22ce18a5be3711
+last-reviewed: 2027-01-01
 ---
 # Module 1: Owned tools and the requirement {.unnumbered}
 

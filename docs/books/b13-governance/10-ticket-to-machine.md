@@ -93,9 +93,9 @@ An operation class, a kind of operation such as restoring a group rule, qualifie
 5. **The result can be verified.** A re-read can confirm the object now matches the record.
 6. **The class isn't on the permanent-L3 list.** Tenant-wide role changes, Conditional Access enforcement changes, bulk device-state changes and network policy that touches thousands of endpoints stay at gated actuation whatever the program's maturity ([Book 01, Chapter 11](../b01-transformation-arc/11-analysis-plan-delivery.md#how-far-automation-may-go)). A domain book can add permanent classes of its own: [Book 12, Chapter 11](../b12-security-operations/11-detection-engineering-and-response.md#the-response-ladder) keeps isolating a server and disabling a privileged or emergency-access account at L3 or below.
 
-The tests decide whether a machine executes. The ladder decides whether a human approves each instance first. Examples, all illustrative:
-
 ![The six tests an operation must pass before a machine may run it.](../../images/diagrams/b13-governance/art/ch10-six-questions.png){#fig-ch10-six-questions fig-alt="May a machine fix this? Six questions, and all six must be yes. One: can it reach it, is there a way in for a program? Two: is there one right answer, which comes from the record? Three: is it small, one thing or a fixed list? Four: is there a way back if it goes wrong? Five: can we look again to see that it worked? Six: is it off the always-ask list? Always ask a person about tenant-wide roles, Conditional Access sign-in rules, network policy for thousands of endpoints and many devices at once, however good the machine gets."}
+
+The tests decide whether a machine executes. The ladder decides whether a human approves each instance first. Examples, all illustrative:
 
 | Operation class | Qualifies for a machine? | Default ceiling | Notes |
 |---|---|---|---|

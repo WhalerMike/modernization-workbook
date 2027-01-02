@@ -102,9 +102,9 @@ Each endpoint belongs to one provisioning app, and an agency with several source
 
 ## Two landing zones
 
-The same HR feed can land in two places, separately or at the same time — and which one a population uses changes as the agency moves from Active Directory to Entra ID:
-
 ![Two landing patterns across the Entra ID migration: while AD holds the object SOA, HR lands users in AD and they sync to Entra ID; once a population's object SOA moves to the cloud, HR lands users in Entra ID and any AD account an application still needs is provisioned from Entra ID.](../../images/diagrams/b03-hr-identity/art/ch05-two-patterns.png){fig-alt="Two framed rows. While Active Directory holds the object source of authority: HR, in Core HCM, sends to Active Directory, where the provisioning agent writes the user, and Entra ID is synced from AD. After the object source of authority moves to the cloud: HR sends to Entra ID, which manages the user, and Active Directory gets the account only where applications still need it, provisioned from Entra ID."}
+
+The same HR feed can land in two places, separately or at the same time — and which one a population uses changes as the agency moves from Active Directory to Entra ID:
 
 - **API-driven inbound provisioning to Microsoft Entra ID** creates cloud-only users directly.
 - **API-driven inbound provisioning to on-premises Active Directory** delivers the same payloads through the Microsoft Entra provisioning agent, which writes to AD DS from inside the agency network; Entra Connect Sync or Cloud Sync then projects the user to the cloud.[^c05-api-concepts][^c05-oracle-tutorial][^c05-automate-intro]

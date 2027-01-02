@@ -10,8 +10,9 @@ status: draft
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-06-16
-review-status: pending
-last-reviewed: 2026-12-16
+review-status: approved
+reviewed-sha256: 56a20228a2c2b6a8db1301cefcf0f219126b0f19044aa23f1be4e4142790fec8
+last-reviewed: 2027-01-01
 ---
 # Chapter 08 — Operating and Evidence
 

@@ -154,9 +154,9 @@ A **Temporary Access Pass** closes that gap. It is a time-limited passcode, for 
 - **Expiry doesn't end the session.** Tokens issued during a pass sign-in are capped at the pass's expiry when issued, but expiry doesn't invalidate sessions already established; sign-in frequency in Conditional Access governs how long access lasts.[^c04-tap]
 - **Limits.** A pass can't be used with the NPS extension or the AD FS adapter, and can't be issued to external guests.[^c04-tap]
 
-The program's recovery sequence, executed by an Authentication Administrator scoped to the user's unit against a supervisor-approved ticket:
-
 ![Recovering a user who has lost every sign-in method.](../../images/diagrams/b15-day2-operations/art/ch04-lost-every-method.png){#fig-ch04-lost-every-method fig-alt="They Lost Every Way to Sign In: Here is how to get them back in, safely. Step 1, Check who it is: In person, or on a watched video call. Step 2, Sign them out: Everywhere, right now. Step 3, Remove what was lost: The old phone, app or key. Step 4, Give a short pass: It works once, for a short time. Step 5, They set up a new one: Within 10 minutes. Never turn off MFA to help someone: The pass does the job. There is no need to open the door. The pass is a Temporary Access Pass. The 10 minutes applies to a one-time pass used to register a passwordless method."}
+
+The program's recovery sequence, executed by an Authentication Administrator scoped to the user's unit against a supervisor-approved ticket:
 
 1. Re-proof the user and run the target check above.
 2. Revoke the user's sessions.

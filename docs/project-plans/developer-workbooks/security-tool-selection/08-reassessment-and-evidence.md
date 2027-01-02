@@ -10,8 +10,9 @@ status: draft
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-06-15
-review-status: pending
-last-reviewed: 2026-12-15
+review-status: approved
+reviewed-sha256: fac07601e47d6f878b26007833c36ec2f6cac56e70ba91eabfd3b324eb3843c6
+last-reviewed: 2027-01-01
 ---
 # Chapter 08 — Reassessment and Evidence
 

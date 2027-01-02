@@ -5,8 +5,9 @@ doc-type: training-module
 research-status: draft
 research-type: training module
 series-order: 1
-review-status: pending
-last-reviewed: 2026-12-16
+review-status: approved
+reviewed-sha256: 3c8ab370045838b6050a69332d2c3fe06604072106557e8ef3917c99bf2582a6
+last-reviewed: 2027-01-01
 ---
 # Module 1: What exists, and what should {.unnumbered}
 

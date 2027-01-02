@@ -10,8 +10,9 @@ status: draft
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-06-16
-review-status: pending
-last-reviewed: 2026-12-16
+review-status: approved
+reviewed-sha256: 53d18edbbba7260dc2b6527d13df80a12eea0a5c4b318a7b6bf5ff5001e1e638
+last-reviewed: 2027-01-01
 ---
 # Chapter 04 — Retention and Tiers
 

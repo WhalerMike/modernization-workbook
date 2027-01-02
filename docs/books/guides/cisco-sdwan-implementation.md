@@ -10,8 +10,8 @@ date-modified: 2026-10-29
 aliases:
   - /docs/research/cisco-sdwan-implementation.html
 review-status: approved
-reviewed-sha256: 8752d2743d303518b569b984e03a2b833cc004234e79fd774ccf3b009ef66856
-last-reviewed: 2026-12-02
+reviewed-sha256: 11cc4a7410d72199a398232469cb229483f58462d786ea00bb5678bd0abb822d
+last-reviewed: 2027-01-01
 ---
 # Building Book 09's SD-WAN Design on Cisco Catalyst SD-WAN {.unnumbered}
 

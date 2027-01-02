@@ -5,8 +5,9 @@ doc-type: training-module
 research-status: draft
 research-type: training module
 series-order: 5
-review-status: pending
-last-reviewed: 2026-12-15
+review-status: approved
+reviewed-sha256: 9c014ffffa9b0a4d5ddb1f449bef5b01eeceadbba673d696ccf45a976801a337
+last-reviewed: 2027-01-01
 ---
 # Module 5: Change, retirement and evidence {.unnumbered}
 

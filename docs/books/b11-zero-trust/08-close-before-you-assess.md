@@ -85,9 +85,9 @@ Only once these layers exist does "remediate deviations" become a bounded task t
 
 ## Route every finding to one of three responses
 
-Not every finding waits for architecture. The program routes each current ScubaGear and Zero Trust Assessment finding to exactly one response, and records which:
-
 ![Every finding goes to one of three responses, and each response ends in an owner and a date.](../../images/diagrams/b11-zero-trust/art/ch08-finding-triage.png){#fig-ch08-finding-triage fig-alt="Every finding goes one of three ways, and no finding stays without an answer. Ask of a finding from ScubaGear or the Zero Trust Assessment: can a setting fix it today and break nothing? If yes, change the setting through normal change control. If no because something is missing, build what is missing, with an owner and a date. If no because we need it this way for now, accept the risk: the authorizing official signs with a review date, and it shows as Omitted with a reason. Then test again: it is closed, or it is still open and getting older."}
+
+Not every finding waits for architecture. The program routes each current ScubaGear and Zero Trust Assessment finding to exactly one response, and records which:
 
 | Response | When | What it produces |
 |---|---|---|

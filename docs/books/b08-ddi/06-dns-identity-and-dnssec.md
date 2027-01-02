@@ -61,9 +61,9 @@ The conclusion is that PKI trust in a hybrid multi-cloud estate depends on DNS c
 
 Agencies that run applications in several regions sometimes need to scope trust geographically, for data residency or containment. The question usually starts with a mid-label wildcard such as `application.*.agency.example`. It doesn't work. RFC 9525 (November 2023, which obsoletes RFC 6125 of March 2011) allows a wildcard in a certificate's DNS name only as the complete leftmost label, allows only one, and makes it match exactly one label; any other form "is invalid and MUST be ignored."[^c06-rfc9525] The whitepaper also traced the history through the CA/Browser Forum's 2012 rules and named specific TLS libraries that reject such certificates; those details weren't verified and have been removed, since RFC 9525 settles the point.
 
-The one-label rule has a consequence that is easy to miss: DNS wildcards can match more than one label, but certificate wildcards can't. A DNS record `*.api.agency.example` answers for `v2.payments.api.agency.example`; a certificate for `*.api.agency.example` doesn't cover it.[^c06-rfc9525] Geographic scoping therefore uses three layers:
-
 ![A DNS wildcard reaches further than a certificate wildcard.](../../images/diagrams/b08-ddi/art/ch06-wildcard-rule.png){#fig-ch06-wildcard-rule fig-alt="A DNS wildcard reaches further than a certificate wildcard. For *.api.agency.example, the name payments.api.agency.example is answered by the DNS record and covered by the certificate. The name v2.payments.api.agency.example is answered by the DNS record but not covered by the certificate. The star goes first and only once: application.*.agency.example is not valid in a certificate."}
+
+The one-label rule has a consequence that is easy to miss: DNS wildcards can match more than one label, but certificate wildcards can't. A DNS record `*.api.agency.example` answers for `v2.payments.api.agency.example`; a certificate for `*.api.agency.example` doesn't cover it.[^c06-rfc9525] Geographic scoping therefore uses three layers:
 
 | Layer | Mechanism | How it's enforced | Split-brain exposure |
 |---|---|---|---|

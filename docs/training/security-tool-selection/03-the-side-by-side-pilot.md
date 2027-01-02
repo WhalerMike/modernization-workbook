@@ -5,8 +5,9 @@ doc-type: training-module
 research-status: draft
 research-type: training module
 series-order: 3
-review-status: pending
-last-reviewed: 2026-12-15
+review-status: approved
+reviewed-sha256: f886793d765dc9eb610f0abb606d3651a9cdc1ac9ee91807a850e96c5039c127
+last-reviewed: 2027-01-01
 ---
 # Module 3: The side-by-side pilot {.unnumbered}
 

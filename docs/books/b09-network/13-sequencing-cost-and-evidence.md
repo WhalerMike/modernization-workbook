@@ -207,9 +207,9 @@ Under OMB M-26-14, the transport question is now also a logging-maturity questio
 
 ## How to confirm or refute the case
 
-When funding becomes possible, the number that survives a budget examiner is a measurement. The direct test is a **paired-branch study**, run around a migration wave or a device deployment:
-
 ![The paired-branch study: two comparable branches instrumented for 30 days, a change at one, 30 more days, and the effect size as the difference in differences.](../../images/diagrams/b09-network/art/ch13-paired-branch.png){#fig-ch13-paired-branch fig-alt="Prove it with two branches, because your own numbers survive a budget review. Step 1, pick two branches that are alike: same size and same applications. Step 2, measure both for 30 days. Step 3, add the branch edge at one and change nothing at the other. Step 4, measure both for 30 more days. Step 5, the difference is your answer, after you take away the difference that was there at the start. Measure path problems, server load, new connections, sign-ins, cache hits and help desk tickets."}
+
+When funding becomes possible, the number that survives a budget examiner is a measurement. The direct test is a **paired-branch study**, run around a migration wave or a device deployment:
 
 1. Select two branches with comparable user counts and application mix.
 2. Instrument both for 30 days: WAN path events, application server CPU and new-connection rate, identity provider authentication volume, database cache hit ratio, and help desk tickets tagged by application.

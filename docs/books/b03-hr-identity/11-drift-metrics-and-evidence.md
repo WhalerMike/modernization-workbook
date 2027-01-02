@@ -47,9 +47,9 @@ These metrics are also what CA-7 asks for. Continuous monitoring requires the or
 
 ## Drift between HR and the directory
 
-Drift is any difference between what the HR record says and what the directory holds. Each class has a detection signal and a default severity:
-
 ![Drift and evidence: a scheduled comparison of the HR record with the directories finds each drift class; findings are closed at the right end, and every step leaves evidence.](../../images/diagrams/b03-hr-identity/art/ch11-drift-evidence-loop.png){#fig-ch11-drift-evidence-loop fig-alt="The HR record says what should be true. The directories and applications show what is true. A scheduled comparison of the two finds missing, stale, orphan, attribute, write and credential drift. Each finding is closed at the right end: fix the record or the rule, never the copy. The comparison and the fix both leave evidence: provenance, workflow runs, findings and metrics."}
+
+Drift is any difference between what the HR record says and what the directory holds. Each class has a detection signal and a default severity:
 
 | Drift class | Example | Detection signal | Severity |
 |---|---|---|---|

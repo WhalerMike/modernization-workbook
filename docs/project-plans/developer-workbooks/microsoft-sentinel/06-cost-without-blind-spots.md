@@ -10,8 +10,9 @@ status: draft
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-06-16
-review-status: pending
-last-reviewed: 2026-12-16
+review-status: approved
+reviewed-sha256: 0803653fac741f60394cc8bc7c6106fa6cea3b9a5aaa741c625b890c9fc07ceb
+last-reviewed: 2027-01-01
 ---
 # Chapter 06 — Cost Without Blind Spots
 

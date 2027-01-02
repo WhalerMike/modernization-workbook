@@ -19,7 +19,7 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-27
 review-status: approved
-reviewed-sha256: d62f6fcbd61ca7601729ce46ed32a38e52ccd181fba20124a035fd7b3d71fca2
+reviewed-sha256: da260fd206e721e4c97f4acdd7dcee3c93913495a04815cdd8d0659e78de18d3
 last-reviewed: 2027-01-01
 ---
 # Building Help Desk Automation {.unnumbered}
@@ -29,8 +29,8 @@ last-reviewed: 2027-01-01
 ![The workbook in one picture.](../../../images/diagrams/workbooks/art/dw-hd-path.png){#fig-dw-hd-path fig-alt="Chapter overview. Build a Help Desk That Cannot Be Fooled: Six chapters. Part 1, The form: Chapter 1. Pick from a list. Part 2, Just look: Chapters 2 and 3. Who wants which app?; Three morning checks. Part 3, Do the work: Chapters 4 and 5. Get a yes; Then the machine works. Part 4, Go live: Chapter 6. Test, then production. Almost every chapter has two labs: Lab 1 (On your laptop, with made-up people); Lab 2 (In a test system). You choose. You do not write commands."}
 
 ::: {.callout-important appearance="default"}
-## Status: pending review
-All six chapters are written and wait for the owner's review. Chapter 06, the deployment runbook, hasn't been run against a live tenant. Every external claim was checked against the vendor's own documentation (Microsoft Learn for Microsoft Entra ID, Microsoft Graph, Azure and Windows Server; SailPoint's published API specification; ServiceNow's documentation through *Building Ticket-to-Machine*), NIST's OSCAL catalog or fedramp.gov, and each chapter keeps its verification log in the repository. The code is illustrative. Its tests pass against fictional fixtures; it has not been run against a production tenant.
+## Status: approved
+All six chapters are written and approved. An approved page that changes goes back on the weekly source watch issue's list for review. Chapter 06, the deployment runbook, hasn't been run against a live tenant. Every external claim was checked against the vendor's own documentation (Microsoft Learn for Microsoft Entra ID, Microsoft Graph, Azure and Windows Server; SailPoint's published API specification; ServiceNow's documentation through *Building Ticket-to-Machine*), NIST's OSCAL catalog or fedramp.gov, and each chapter keeps its verification log in the repository. The code is illustrative. Its tests pass against fictional fixtures; it has not been run against a production tenant.
 :::
 
 [Book 15, Chapter 12](../../../books/b15-day2-operations/12-the-day-two-runbook.md) takes eight everyday help desk and audit tasks as they arrive at many service desks (by email, under standing administrator rights, closed with a reply) and rewrites each as a governed procedure. It says what each task must prove and which controls it supports. It doesn't build the software that does the work.

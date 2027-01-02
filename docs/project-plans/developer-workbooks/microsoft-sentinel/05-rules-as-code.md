@@ -10,8 +10,9 @@ status: draft
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-06-16
-review-status: pending
-last-reviewed: 2026-12-16
+review-status: approved
+reviewed-sha256: becd333c82264014d226838ee538968f1c9fc0137811f936dc2c993ee631e61e
+last-reviewed: 2027-01-01
 ---
 # Chapter 05 — Rules as Code
 

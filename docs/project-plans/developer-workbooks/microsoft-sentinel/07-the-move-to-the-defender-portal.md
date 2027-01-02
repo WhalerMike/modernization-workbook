@@ -10,8 +10,9 @@ status: draft
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-06-16
-review-status: pending
-last-reviewed: 2026-12-16
+review-status: approved
+reviewed-sha256: c340270a4993f9bd4fb5f0d87ab8d12d337ce3bab4326f6096513b077227c606
+last-reviewed: 2027-01-01
 ---
 # Chapter 07 — The Move to the Defender Portal
 

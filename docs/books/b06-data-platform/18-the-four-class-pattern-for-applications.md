@@ -49,9 +49,9 @@ The four classes describe only one axis: how users authenticate to the applicati
 - **Vendor support.** For commercial software, does the vendor support Entra authentication to SQL Server, and in which release?
 - **Client platform.** Does the operating system or runtime the application runs on offer an Entra-capable driver?
 
-These answers place each application in one of four database-axis columns: **A**, configuration only (connection-string change); **B**, code change; **C**, vendor-dependent; **D**, no Entra path today. Reading the two axes together gives the outcome for the host instance:
-
 ![Where an application lands on both axes, and what that means for its host instance.](../../images/diagrams/b06-data-platform/art/book-08-ch01-two-axis-matrix.png){fig-alt="Matrix with user sign-in class as rows (OIDC, SAML, App Proxy, Entra Domain Services) and database-connection capability as columns (configuration only, code change, vendor-dependent, no Entra path). OIDC and SAML with configuration-only move now; code change is scheduled; vendor-dependent gets a dated exception; no Entra path means exception or retire. Entra Domain Services blocks the instance in every column."}
+
+These answers place each application in one of four database-axis columns: **A**, configuration only (connection-string change); **B**, code change; **C**, vendor-dependent; **D**, no Entra path today. Reading the two axes together gives the outcome for the host instance:
 
 The application audit collects the user-axis data; the database-axis data comes from the driver inventory, the code owner and the vendor. Every cell outside A carries an owner, an effort band and a dated exception in the exception registry.
 

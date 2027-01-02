@@ -5,8 +5,9 @@ doc-type: training-module
 research-status: draft
 research-type: training module
 series-order: 2
-review-status: pending
-last-reviewed: 2026-12-15
+review-status: approved
+reviewed-sha256: 47b43566a9d3c5d8ff2f3eaf816d1f8f8023e13707b3dc2676ee4114d98e48b4
+last-reviewed: 2027-01-01
 ---
 # Module 2: The shortlist and the pilot plan {.unnumbered}
 

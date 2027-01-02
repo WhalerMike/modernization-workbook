@@ -10,8 +10,9 @@ status: draft
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-06-15
-review-status: pending
-last-reviewed: 2026-12-15
+review-status: approved
+reviewed-sha256: ab170f1131c5b910b45216873886f080d7696136666141340a660ee7efc2be80
+last-reviewed: 2027-01-01
 ---
 # Chapter 02 — The Requirement and the Pilot Plan
 

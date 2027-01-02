@@ -47,9 +47,9 @@ Each fragment is *locally* maintained and *globally* wrong. The regional OU tree
 
 The measurable consequence is the orphaned account: an enabled credential whose human justification has ended. Every audit finds them; every remediation sweep removes a batch; every year they return — because sweeps treat the symptom. An orphaned account is not an administrator's mistake. It is the *structurally guaranteed output* of an architecture in which the system that knows a person left (HR) and the systems that must act on it (directory, applications, badge, VPN, database) share no event channel. The information exists on day zero; it arrives — by ticket, by email, by quarterly review, or by audit finding — days to months later, or never. No amount of process discipline closes a gap whose cause is the absence of a wire.
 
-The anatomy is worth one concrete timeline, because it shows *where the information is* at every point during the gap:
-
 ![The orphan timeline: HR records the separation on day −14; the other systems learn it by accident, and the last account is found by a penetration test on day +180.](../../images/diagrams/b03-hr-identity/art/ch02-orphan-timeline.png){#fig-ch02-orphan-timeline fig-alt="A timeline. Day minus 14: HR records the separation, and no other system is listening. Day 0: the separation takes effect, with the account, the application logins and the badge all still live. Day plus 3: a ticket disables the directory account, and nine application accounts stay enabled. Day plus 45: a review flags two of them, and nobody owns the other seven. Day plus 180: a penetration test signs in with one, and the gap is now an incident."}
+
+The anatomy is worth one concrete timeline, because it shows *where the information is* at every point during the gap:
 
 | Day | What the HR System Knows | What the Fragments Know | Exposure |
 |---|---|---|---|

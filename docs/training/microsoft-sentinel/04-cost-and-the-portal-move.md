@@ -5,8 +5,9 @@ doc-type: training-module
 research-status: draft
 research-type: training module
 series-order: 4
-review-status: pending
-last-reviewed: 2026-12-16
+review-status: approved
+reviewed-sha256: 13a7008bb0596511d4e395a155f2a2602154fb7fba75b3ac981a164a6e61f114
+last-reviewed: 2027-01-01
 ---
 # Module 4: Cost and the portal move {.unnumbered}
 

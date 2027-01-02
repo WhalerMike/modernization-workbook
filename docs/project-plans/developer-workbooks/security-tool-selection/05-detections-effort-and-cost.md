@@ -10,8 +10,9 @@ status: draft
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-06-15
-review-status: pending
-last-reviewed: 2026-12-15
+review-status: approved
+reviewed-sha256: 4cf7b8ad98d72a3c963f1ab667893bf5b00310457da2896f8a4059680ca1de3e
+last-reviewed: 2027-01-01
 ---
 # Chapter 05 — Detections, Effort and Cost
 
