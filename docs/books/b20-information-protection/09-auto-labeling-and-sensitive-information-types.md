@@ -12,8 +12,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: b9d6310d7ed0b3a2502b5b0b1e95fbce9844f6cc0626ddfa8bfdf38cd6784bca
-last-reviewed: 2026-12-02
+reviewed-sha256: 90f82b01f456ccb263fd15295c5e5e44c8ca14da1d55159a1640445054798d3d
+last-reviewed: 2027-01-01
 ---
 # Chapter 09 — Auto-Labeling and Sensitive Information Types
 

@@ -12,8 +12,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 2a184015f45976c83dac1ebec85079efd94f76fb1979021cba91f4432625bf20
-last-reviewed: 2026-12-02
+reviewed-sha256: e468c29871cb11ff623856ff3558dbb491adbdb58f02002d6e77f5e9c1500fc9
+last-reviewed: 2027-01-01
 ---
 # Chapter 11 — AI Data Security
 

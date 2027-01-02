@@ -7,8 +7,8 @@ research-type: reference
 research-book: "Books 00–19"
 date-modified: 2026-11-08
 review-status: approved
-reviewed-sha256: f52005eba7aae7aa69d60b2fdb55d7221758858dd80790b7ae92998625f78fac
-last-reviewed: 2026-11-27
+reviewed-sha256: b56412865a5f33c71769b9509b0c2d2f57154eaa4fb3927cfa62e70925deeca9
+last-reviewed: 2027-01-01
 ---
 # RMF Map {.unnumbered}
 

@@ -12,8 +12,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 053688065f0965ebb6f19bab6a9085b073608173fdf845de7b0521bcb87e1579
-last-reviewed: 2026-12-02
+reviewed-sha256: b9983267a9dc8812006b9675ecc829d3ee67e6f4fba47914d9be56f4903f9c35
+last-reviewed: 2027-01-01
 ---
 # Chapter 06 — Exchange Message Encryption
 

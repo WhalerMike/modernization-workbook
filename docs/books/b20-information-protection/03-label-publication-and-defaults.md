@@ -12,8 +12,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 28e7e8fe109e00402d948d96f13495d3f91ac9ffcfead0de5dcfacafe32ef3e1
-last-reviewed: 2026-12-02
+reviewed-sha256: 669c9c9976eead53e4c94a96088340e243c5fe19381d6d5f3d9b1c887111ed1f
+last-reviewed: 2027-01-01
 ---
 # Chapter 03 — Label Publication and Defaults
 

@@ -12,8 +12,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: e933edf78f692650ad23e48bbee2ac6b3461c9364b1ce030327c7559abeddef2
-last-reviewed: 2026-12-02
+reviewed-sha256: 8723acba3027c6479f5535bd83e40d8cd8d045123b60bc9b0f065ad6852e98ee
+last-reviewed: 2027-01-01
 ---
 # Chapter 10 — Audit, Insider Risk and Communication Compliance
 

@@ -12,8 +12,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 3d0e023604494b8cbc21832a5443db4ad00c82d6c05208998f063b00d43dc0e1
-last-reviewed: 2026-12-02
+reviewed-sha256: 90938e7195a1072dfd67954f195d13a176882e0823322ffcca7afa848ce7f790
+last-reviewed: 2027-01-01
 ---
 # Chapter 07 — SharePoint and OneDrive
 

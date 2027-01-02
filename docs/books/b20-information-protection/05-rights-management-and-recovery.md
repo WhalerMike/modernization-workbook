@@ -12,8 +12,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 1636591d2d4ac78ff3804a3a979b9f0a699879096fef748d609f2e847b594b18
-last-reviewed: 2026-12-02
+reviewed-sha256: 9da53a1c980c94d96c353dce16facad97c533ea38893bafab94a2765678212ed
+last-reviewed: 2027-01-01
 ---
 # Chapter 05 — Rights Management and Recovery
 
