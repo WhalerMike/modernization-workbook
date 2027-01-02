@@ -111,6 +111,13 @@ A production version would add what the example leaves out on purpose: authentic
 
 [Chapter 09](09-togaf-and-zachman.md) places these artifacts, and the rest of the book, in TOGAF's phases and Zachman's cells.
 
+## Key takeaways
+
+1. A small, tested example makes the architecture easier to trust.
+2. The service, the migration tool and the agent each show one pattern in code.
+3. The agent proposes, and a person decides.
+4. All the data is synthetic, and the example hasn't been run against a real legacy database or in production.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 07 — Who Governs the Architecture](07-who-governs-the-architecture.md) · [Book index](index.md) · [Next: Chapter 09 — Mapping the Work to TOGAF and Zachman →](09-togaf-and-zachman.md)
