@@ -4,7 +4,8 @@
 <desc id="figure-desc">Use the Cloud&#x27;s Own Helper First: Each cloud has one that answers &quot;where is this name?&quot; Start here: The one in the cloud. The cloud runs it; It sends our names to us. Only with a reason: Your own DNS server in the cloud. What can the helper not do?; Who owns this one?; When will it go away? Do not let it become its own little island: Its settings must come from the same place as all the others. The helpers are the Route 53 VPC Resolver, the Azure DNS Private Resolver and the Oracle Cloud VCN resolver.</desc>
 <metadata id="figure-record">
   <fmw:id>site/st-clouddns-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/evaluations/cloud-dns-resolvers-infoblox-bind.md</fmw:used-in>

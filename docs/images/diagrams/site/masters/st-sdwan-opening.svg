@@ -4,7 +4,8 @@
 <desc id="figure-desc">Keep Cisco, but With Conditions: What we found when we compared them. Why stay: It fits best. It meets the most of our needs; The plan is already made; It can run here or in the cloud. Why be careful: It has been attacked. CISA gave emergency orders; Lock the controller away; Send its logs somewhere else. We did not compare the prices: Ask for them before you decide. This is the workbook&#x27;s recommendation for its sample program, not a finding about every agency.</desc>
 <metadata id="figure-record">
   <fmw:id>site/st-sdwan-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/evaluations/sdwan-platform-deep-dive.md</fmw:used-in>

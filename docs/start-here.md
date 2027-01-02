@@ -11,6 +11,8 @@ New to the workbook? Start with this briefing of about 7 minutes. It makes one c
 
 **What "the program" means.** Throughout the workbook, "the program" is the modernization program an agency runs when it adopts the workbook. The books describe it through a model, the Federal Modernization Program, whose charter is in [Book 00, Chapter 03](books/b00-orientation/03-the-charter.md). It is an illustration, not a real agency's program, and its choices are the workbook's recommendations, which your agency can follow or change. The kits name their commands and files after it with the prefix FMP (Federal Modernization Program); the site itself is the Federal Modernization Workbook, FMW. The [Glossary](reference/glossary.md) defines these and the workbook's other terms.
 
+![The first step in one picture.](images/diagrams/site/art/st-start-opening.png){#fig-st-start-opening fig-alt="Start With Who People Are: Not with servers. Not with a new tool. Step 1, Say yes to four weeks: You do not have to buy anything. Step 2, See what you have: A list, an owner and a date. Step 3, Four more weeks: Build the base. Step 4, Is it done? The numbers tell you. Why now? Some dates are set by others. They will not move for you. Why identity first? Everything else asks the same question: who are you? The four weeks are Phase 0, which ends at Gate G0. The next four lead to Gate G1, Foundation Complete."}
+
 ## Watch
 
 ```{=html}

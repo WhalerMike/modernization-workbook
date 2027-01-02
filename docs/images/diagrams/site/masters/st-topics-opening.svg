@@ -4,7 +4,8 @@
 <desc id="figure-desc">Everything About One Thing: Pick a topic. Then read down the page. Step 1, Understand: The books. Step 2, Plan and build: Plans, guides and code. Step 3, Learn and watch: Training and videos. Step 4, Download: Take it with you. Step 5, Prove it: What to show. Something is missing? Each page says what we do not have yet.</desc>
 <metadata id="figure-record">
   <fmw:id>site/st-topics-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/topics/index.md</fmw:used-in>

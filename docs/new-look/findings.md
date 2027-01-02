@@ -11,6 +11,8 @@ hide-description: true
 
 An assessment says what is wrong; this page says where each finding gets fixed. Two of the workbook's kits route every finding they raise to the page that remediates it, the owner, and the evidence that shows the finding is ready for closure. The kits print the same routes in their own reports. A route says where the work lives, not that a page closes anything: the owner and the assessor decide closure. This is a step in the [Common task](tasks.md#ad-readiness) for assessing Active Directory retirement readiness.
 
+![From a finding to its fix.](../images/diagrams/site/art/st-findings-opening.png){#fig-st-findings-opening fig-alt="You Found a Problem. Now What? Every problem has a page that tells you how to fix it. Step 1, Find its name: In the first column. Step 2, Go to the page: It has the steps. Step 3, Who owns it? It says which role. Step 4, Can you close it? It says what to show. This page shows you the way: It does not close anything. The owner and the assessor do that."}
+
 ## The Start Kit: Active Directory retirement readiness {#start-kit}
 
 The [Start Kit](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/start-kit/README.md)'s result assessment raises 18 rules. Its `ResultFindings.csv` and `ResultAssessment.md` carry each route (`config/finding-routes.json`). *Nearest page* marks a rule no page gives exact steps for; the route's note says why.

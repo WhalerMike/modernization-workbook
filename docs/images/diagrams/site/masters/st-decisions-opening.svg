@@ -4,7 +4,8 @@
 <desc id="figure-desc">Why Did We Say That? Look up any piece of advice in this workbook. Step 1, The question: What did we have to choose? Step 2, The choices: What else was there? Step 3, Our pick, and why: Here are the reasons. Step 4, You decide: It is your agency. Who chose this? A federal rule, Microsoft, or just us. Each one says which.</desc>
 <metadata id="figure-record">
   <fmw:id>site/st-decisions-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/about/decision-register.md</fmw:used-in>

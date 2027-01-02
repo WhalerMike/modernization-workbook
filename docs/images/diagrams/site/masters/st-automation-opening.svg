@@ -4,7 +4,8 @@
 <desc id="figure-desc">Let a Script Ask Microsoft: It can ask the same question every day, and it does not get tired. Entra: Who can get in? Intune: Are the PCs safe? Azure Arc: Are the servers safe? First, learn four things: Where to ask. How to sign in. What rights to have. How to read all the pages. Let it read. Do not let it change things. A small key does less harm if it is stolen.</desc>
 <metadata id="figure-record">
   <fmw:id>site/st-automation-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/topics/microsoft-automation.md</fmw:used-in>

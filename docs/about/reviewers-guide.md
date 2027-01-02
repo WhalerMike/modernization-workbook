@@ -11,6 +11,8 @@ The workbook is written by a small team, and the same people write and check mos
 
 You don't need to review everything. One chapter, one lab, or one recommendation you know well is worth checking. The two things we most want to hear are a fact that doesn't match its source and a design choice you think is wrong.
 
+![What we ask reviewers to check.](../images/diagrams/site/art/st-reviewers-opening.png){#fig-st-reviewers-opening fig-alt="Help Us Find Mistakes: One page is enough. Pick one you know well. Is the fact right? Open the source. Does it say the same thing?; Is it still true today? Is the idea good? It is only our advice. Would it work for you?; Is there a better way? Did one word change on a page? Then the editor has to read it again. Tell us what you think is wrong: That is the thing we most want to hear."}
+
 ## What the review gate is {#review-gate}
 
 Some pages publish before they are finished, so readers can use them and comment, but they are held behind a **review gate** until the workbook's editor has read them. The gate is a script, [`scripts/source_watch/review_gate.py`](https://github.com/WhalerMike/modernization-workbook/blob/main/scripts/source_watch/review_gate.py), and a few fields in each gated page's front matter:

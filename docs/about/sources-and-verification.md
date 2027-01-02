@@ -9,6 +9,8 @@ doc-type: section-landing
 
 Every external fact in the workbook carries an endnote to a primary source. That is the visible part of the method, and it is easy to over-read. An endnote shows that a source exists and that someone pointed to it. It doesn't show that the sentence says what the source says, that the conclusion follows from it, or that the source still says it today. The rest of the method exists to close those gaps, and this page describes each part as it is actually practiced, including where it stops.
 
+![How a fact is checked.](../images/diagrams/site/art/st-sources-opening.png){#fig-st-sources-opening fig-alt="How Do We Know? What happens to a fact before you read it. Step 1, Go to the source: Microsoft, NIST, or the law itself. Step 2, Read it: And write down the day. Step 3, Keep a log: Is it true? Who says so? Step 4, Look again each week: Did the source change? Step 5, Say what we do not know: We write that down too. Is it our idea, and not a rule? Then we say that it is our idea."}
+
 ## Primary sources only
 
 A claim about a product is checked against the vendor's own documentation: Microsoft Learn, Oracle's documentation, the product's admin guide. A claim about federal policy is checked against the issuing body: OMB memoranda, NIST publications, CISA directives, FedRAMP's rules, the Federal Acquisition Regulation, the *Federal Register*, an agency's own published privacy assessment or inspector general report. Press coverage, blog posts, analyst summaries and other secondary accounts aren't cited. When the only source for a fact is secondary, the fact is left out and, on research pages, listed as not verified.

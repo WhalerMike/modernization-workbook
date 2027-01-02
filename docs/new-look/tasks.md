@@ -11,6 +11,8 @@ hide-description: true
 
 Pick the question you're asking. Each answer is a page the workbook already has; nothing here is new content, only an order through it. The [plan on the home page](index.md#browse) gives the order for the whole program; these are the jobs people most often start with.
 
+![Seven ways in.](../images/diagrams/site/art/st-tasks-opening.png){#fig-st-tasks-opening fig-alt="What Do You Want to Do? Pick one. You will get a short list of pages, in order. Understand: Why now? Plan: What comes first? Design: What will it look like? Assess: Where are we today? Build: What are the steps? Practice: Can I try it first? Run it: Every day. There is nothing new on this page: It only puts the right pages in the right order."}
+
 ::: {.nl-doors}
 - [**Understand**](../start-here.md) <span class="nl-door-ask">What is this, and why now?</span>
 - [**Plan**](index.md#browse) <span class="nl-door-ask">In what order, and who decides?</span>

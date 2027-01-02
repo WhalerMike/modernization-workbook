@@ -32,6 +32,8 @@ Every product, program and policy fact was checked against primary sources on Oc
 | 6. Recommendation | A phased path, the source swap, the attribute mapping, and the decisions with owners |
 | Close | Questions to ask, what couldn't be verified, status, and source notes |
 
+![The recommendation in one picture.](../images/diagrams/site/art/st-contractors-opening.png){#fig-st-contractors-opening fig-alt="Who Keeps the List of Contractors? Oracle can hold them. Should it? Now: your own list: You control it. It knows the contract; It knows the last day; You can start today. Later, maybe: Oracle: Ask these first. Is it in scope?; What will it cost?; Do the privacy papers cover it? In Oracle, the end date turns nothing off: Your own pipe has to do that, with either list."}
+
 ## What the research found
 
 - **Oracle can hold contractors as a full worker type.** The contingent worker is "a nonemployee, for example, contract worker or temporary worker," one of Oracle's fixed worker types alongside employee, nonworker and pending worker.[^cw-ora-wr] It uses the same assignment resource as an employee: department, job, position, location, managers and business unit.[^cw-ora-rest-asg] The same Atom feeds fire for it.[^cw-ora-feeds]

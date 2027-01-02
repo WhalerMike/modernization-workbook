@@ -11,7 +11,7 @@
     <li class="nl-card nl-type-learning-path">
       <p class="nl-card-title" role="heading" aria-level="3"><a href="../training/defender-xdr/index.html">Defender XDR Engineering and Operations</a></p>
       <p class="nl-card-desc">Five modules: architecture, access and onboarding; prevention and Attack Surface Reduction; exposure and incidents; hunting, detections as code and identity signals; and automation, operations and evidence, each with a lab in your own…</p>
-      <ul class="nl-card-meta" aria-label="Details"><li>5 modules</li><li>About 1 hr 1 min reading</li><li>1 hr 1 min of video</li></ul>
+      <ul class="nl-card-meta" aria-label="Details"><li>5 modules</li><li>About 1 hr 3 min reading</li><li>1 hr 1 min of video</li></ul>
     </li>
     <li class="nl-card nl-type-learning-path">
       <p class="nl-card-title" role="heading" aria-level="3"><a href="../training/non-person-identity/index.html">Non-Person Identity in Microsoft Entra ID</a></p>

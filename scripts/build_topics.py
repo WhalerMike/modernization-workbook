@@ -394,6 +394,7 @@ def index_page(topics: list[dict], folded: list[dict]) -> str:
         "the downloads and the evidence. Every page that belongs to a topic shows a link to its hub "
         "under its title.",
         "",
+        *image({"id": "index", "image": "site/st-topics-opening"}),
         "Each row shows what a topic has. A cell that says **gap** is something readers need and the "
         "workbook doesn't have yet; **not needed** is a deliberate absence. [What each topic lacks](#gaps) "
         "gives the reason for each.",

@@ -17,6 +17,8 @@ The [Reviewers' Guide](reviewers-guide.md) explains how to check an entry and ho
 
 There are **193** workbook entries: 182 recommended (9 of them not yet run), 0 challenged, 11 superseded (1 of them in part) and 0 proposed. 84 of the entries are editorial. Below them are the **109** decision points the sample project plans leave to the agency that adopts them.
 
+![What each entry tells you.](../images/diagrams/site/art/st-decisions-opening.png){#fig-st-decisions-opening fig-alt="Why Did We Say That? Look up any piece of advice in this workbook. Step 1, The question: What did we have to choose? Step 2, The choices: What else was there? Step 3, Our pick, and why: Here are the reasons. Step 4, You decide: It is your agency. Who chose this? A federal rule, Microsoft, or just us. Each one says which."}
+
 ::: {.callout-note}
 ## How to read the basis
 - **External requirement:** a federal requirement chose for us: a statute, an OMB memorandum, a CISA directive, a NIST publication or FedRAMP's rules. The requirement isn't optional for an agency, even though the workbook's reading of it is a recommendation. Disagree with the reading, not the requirement.

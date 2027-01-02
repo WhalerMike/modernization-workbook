@@ -252,6 +252,7 @@ topics:
         chapters already sequence the work, and it runs inside day-two operations (Book 15).
 
   - id: help-desk-automation
+    image: site/st-helpdesk-opening
     title: Help Desk Automation
     subject: help desk automation
     workbook: ht
@@ -609,6 +610,7 @@ topics:
         zone it hardens is Book 10's; a project plan would repeat the guide.
 
   - id: microsoft-automation
+    image: site/st-automation-opening
     title: Microsoft Automation
     subject: Microsoft automation
     learning_path:

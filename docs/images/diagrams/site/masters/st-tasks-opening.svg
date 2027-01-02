@@ -4,7 +4,8 @@
 <desc id="figure-desc">What Do You Want to Do? Pick one. You will get a short list of pages, in order. Understand: Why now? Plan: What comes first? Design: What will it look like? Assess: Where are we today? Build: What are the steps? Practice: Can I try it first? Run it: Every day. There is nothing new on this page: It only puts the right pages in the right order.</desc>
 <metadata id="figure-record">
   <fmw:id>site/st-tasks-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/new-look/tasks.md</fmw:used-in>

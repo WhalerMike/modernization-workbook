@@ -4,7 +4,8 @@
 <desc id="figure-desc">No Rule Says &quot;Buy Infoblox&quot;: The rules say what you must be able to do. What it does well: It was made for this. It runs names and addresses together; It has a hardening list; Each division can get its part. What to ask about: On October 22, 2026. Its crypto approval had ended; Its cloud part is Moderate only; It had serious holes to patch. Look again on the day you decide: These facts change. The crypto approval is the FIPS 140 certificate: its 140-2 certificates went historical on September 22, 2026, and its 140-3 modules were in review. The hardening list is the published STIG for NIOS 9.x.</desc>
 <metadata id="figure-record">
   <fmw:id>site/st-infoblox-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/evaluations/infoblox-ddi-federal.md</fmw:used-in>

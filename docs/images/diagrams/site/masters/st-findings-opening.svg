@@ -4,7 +4,8 @@
 <desc id="figure-desc">You Found a Problem. Now What? Every problem has a page that tells you how to fix it. Step 1, Find its name: In the first column. Step 2, Go to the page: It has the steps. Step 3, Who owns it? It says which role. Step 4, Can you close it? It says what to show. This page shows you the way: It does not close anything. The owner and the assessor do that.</desc>
 <metadata id="figure-record">
   <fmw:id>site/st-findings-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/new-look/findings.md</fmw:used-in>

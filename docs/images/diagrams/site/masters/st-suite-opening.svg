@@ -4,7 +4,8 @@
 <desc id="figure-desc">One Box of Tools, or the Best of Each? Many agencies have some of both. Step 1, What do we own? Is it turned on? Step 2, What do we need? Write it first. Step 3, Test what we own: On our own PCs. Step 4, What is missing? Write down each gap. Step 5, Add one tool for the gap: Then drop what is double. Do not drop a tool that works: Just because a new license has one too.</desc>
 <metadata id="figure-record">
   <fmw:id>site/st-suite-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/evaluations/microsoft-security-suite-or-specialists.md</fmw:used-in>

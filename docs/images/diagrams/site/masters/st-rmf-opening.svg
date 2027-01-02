@@ -4,7 +4,8 @@
 <desc id="figure-desc">Seven Steps, and Then Around Again: Where does this workbook help with each one? Prepare: Who does what? Categorize: How bad if it breaks? Select: Which controls? Implement: Put them in. Assess: Do they work? Authorize: A person says yes. Monitor: Keep looking. A big change? It can send you back to an earlier step. These are the seven steps of the NIST Risk Management Framework.</desc>
 <metadata id="figure-record">
   <fmw:id>site/st-rmf-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/reference/rmf-map.md</fmw:used-in>
