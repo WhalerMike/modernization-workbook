@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="772" viewBox="0 0 1536 772" role="img" aria-labelledby="figure-title figure-desc">
 <title id="figure-title">The New Password Goes by Another Road</title>
-<desc id="figure-desc">The New Password Goes by Another Road: Module 5. Not in the email. Not in the ticket notes. Step 1, Every five minutes: A machine looks for work. Step 2, It asks SailPoint again: Is it still a yes? Step 3, It makes a new password: You must change it right away. Step 4, The desk reads it to you: On the phone, for example. After two hours it is erased: From the one box that held it. The person is an administrator? The machine will not touch it. A person must do that one.</desc>
+<desc id="figure-desc">The New Password Goes by Another Road: Module 5. Not in the email. Not in the ticket notes. Step 1, Every five minutes: A machine looks for work. Step 2, It asks SailPoint again: Is it still a yes? Step 3, It makes a new password: Then you change it. Step 4, The desk reads it to you: On the phone, for example. After two hours it is erased: From the one box that held it. The person is an administrator? The machine will not touch it. A person must do that one.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-hd-05-opening</fmw:id>
   <fmw:status>draft</fmw:status>
@@ -44,7 +44,7 @@
 <text x="824" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">3</text>
 <g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(901.07 177.57) scale(3.40170)" fill="url(#ci-purple)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
 <text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" text-anchor="middle"><tspan x="955.5" y="328" font-weight="700" fill="#5a1fcf">It makes a new</tspan><tspan x="955.5" y="360.2" font-weight="700" fill="#5a1fcf">password</tspan></text>
-<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" text-anchor="middle"><tspan x="955.5" y="402.4" font-weight="400" fill="#1f2a44">You must change it right</tspan><tspan x="955.5" y="432.48" font-weight="400" fill="#1f2a44">away</tspan></text>
+<text x="955.5" y="402.4" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44" text-anchor="middle">Then you change it</text>
 </g>
 <g id="the-desk-reads-it-to-you-134" data-name="the-desk-reads-it-to-you-134">
 <rect x="1160" y="136" width="341" height="313" rx="12" fill="#0b2a5b" opacity=".05"/>
