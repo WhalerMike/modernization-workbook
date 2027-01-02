@@ -456,6 +456,14 @@ The paths share the observe-before-change rule and the evidence requirement. The
 - Treating domain unjoin as a side effect of onboarding instead of a sequenced decision.
 - Incomplete attribute population lets devices fall outside policy scope, which the endpoint charter lists as a key risk ([endpoint and device project charter](https://github.com/WhalerMike/modernization-workbook/blob/main/docs/projects/endpoint-device-charter.md)).
 
+## Key takeaways
+
+1. All three paths end at the same device configuration. They differ in who holds the decision record and when it starts.
+2. Observe before you change anything, whichever path you take.
+3. When the same setting is in both Group Policy and Intune, Group Policy wins by default.
+4. Conditional Access can't block on-premises NTLM. Windows policies have to.
+5. Never put an onboarding secret in plain text in a startup script.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 04 — Intune-First Onboarding](04-intune-first-onboarding.md) · [Book index](index.md) · [Next: Chapter 06 — Who Owns the Endpoint →](06-who-owns-the-endpoint.md)

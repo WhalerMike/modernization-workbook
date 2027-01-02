@@ -141,6 +141,13 @@ Intune Multi Admin Approval lets an agency require a second administrator to app
 | Change history is the GPO version number | Intune and Azure audit logs, Multi Admin Approval records, and on the governed path the approval reference |
 | Retirement is deleting the computer object | Retire or wipe, then disable, then delete, with key backup checked first |
 
+## Key takeaways
+
+1. Group Policy let whoever could edit a GPO decide for every computer in an OU. Intune and Arc split that power across three role systems.
+2. Deciding, doing and advising are separate, and each decision has one decider.
+3. The sponsor and CIO decide when devices leave the domain, because that ends the fallback every team relies on.
+4. A console role says what someone can do. It doesn't say what they're entitled to decide.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 05 — The Governed, Manual and Retrofit Paths](05-the-governed-manual-and-retrofit-paths.md) · [Book index](index.md) · [Next: Chapter 07 — The GPO Sunset Program →](07-the-gpo-sunset-program.md)

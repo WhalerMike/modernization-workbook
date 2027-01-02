@@ -244,6 +244,14 @@ These principles govern every step above.
 7. **Exceptions expire.** A setting with no modern home is an exception with an owner and a review date, not a permanent GPO.
 8. **Measure the retired surface.** Success is GPOs and links retired with evidence, not the number of settings migrated.
 
+## Key takeaways
+
+1. The goal is to retire the legacy policy surface, not to reproduce it.
+2. Inventory first. Nothing is translated or retired until it's in the inventory.
+3. Every setting gets a disposition: migrate, replace, retire or exception.
+4. Move populations, not settings, starting with a representative pilot.
+5. Freeze a GPO once it's inventoried, and treat unlinking it as a gated production change.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 06 — Who Owns the Endpoint](06-who-owns-the-endpoint.md) · [Book index](index.md) · [Next: Chapter 08 — GPO to Intune Policy Migration →](08-gpo-to-intune-policy-migration.md)
