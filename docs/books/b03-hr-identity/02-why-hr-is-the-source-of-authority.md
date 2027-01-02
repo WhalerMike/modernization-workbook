@@ -126,6 +126,14 @@ Identity architecture supplies everything that turns that origin into access:
 
 The identity architecture doesn't depend on the platform being Oracle Fusion Cloud HCM. It depends on the HR system remaining the authoritative source and on the records being normalizable to the governed workforce identity model. Neither half is sufficient alone.
 
+## Key takeaways
+
+1. A signed token proves who issued the claims. It can't prove they describe a current employee in a current role.
+2. Access decisions now rest on those claims, so a stale HR fact becomes a wrong access decision.
+3. Cleaning up the directory gives a correct snapshot, and then it decays, because no source has been named.
+4. HR-driven provisioning makes the HR system the starting point for digital identities.
+5. HR supplies the facts. The identity architecture still has to supply the credentials, the access and the evidence.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 01 — Overview and Applicability](01-overview-and-applicability.md) · [Book index](index.md) · [Next: Chapter 03 — Federal HR 2.0 and the Core HCM Platform →](03-federal-hr-2-0.md)

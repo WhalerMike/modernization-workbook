@@ -168,6 +168,13 @@ Most of these failures have the same root: in a ticket-driven estate, whoever ca
 
 ![HR records the exit, IT disables the account, the PIV office revokes the card, and nobody owns completion.](../../images/diagrams/b03-hr-identity/art/ch07-nobody-owns-completion.png){#fig-ch07-nobody-owns-completion fig-alt="A leaver owned in pieces. HR records the separation: done. IT disables the account: done. The PIV office revokes the card: done. Nobody confirms that everything finished. The fix is one owner for the whole path: security owns the leaver from end to end, and every step is reconciled and measured."}
 
+## Key takeaways
+
+1. HR-driven identity is an organizational change before it's a technical one.
+2. Each attribute has one owner who can fix it, and each decision has exactly one decider.
+3. The data architect keeps the model consistent but owns none of the values in it.
+4. Under tickets, whoever can make a change ends up owning the data. HR-driven identity reverses that.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 06 — The Canonical Workforce Identity Model](06-canonical-attribute-schema.md) · [Book index](index.md) · [Next: Chapter 08 — Joiner, Mover, Leaver →](08-joiner-mover-leaver.md)

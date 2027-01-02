@@ -223,6 +223,13 @@ A dynamic membership rule moves the access decision to whoever can write the att
 Book 06, [Chapter 16](../b06-data-platform/16-groups-roles-and-membership.md) and [Chapter 17](../b06-data-platform/17-dynamic-membership-delegation-and-privilege.md) apply the same attribute-to-access discipline to SQL Server logins and database roles. [Book 02, Chapter 09 — Building the Entra ID Target](../b02-identity/09-building-the-entra-target.md) and the Conditional Access library link here rather than carrying their own attribute map; the device groups in [Book 05, Chapter 08](../b05-devices/08-gpo-to-intune-policy-migration.md) use the device map above.
 
 
+## Key takeaways
+
+1. The durable contract is OPM's standard personnel data, not the vendor's field names.
+2. Use a native Entra attribute wherever one exists, and a small set of coded extension attributes for access.
+3. Contractors aren't in the federal HR platform, so their authoritative source has to be designed separately.
+4. Whoever can write an attribute that a rule reads controls the access that rule grants. Limit the writers.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 05 — Provisioning Services](05-the-provisioning-pipeline.md) · [Book index](index.md) · [Next: Chapter 07 — Who Owns Workforce Identity →](07-who-owns-workforce-identity.md)

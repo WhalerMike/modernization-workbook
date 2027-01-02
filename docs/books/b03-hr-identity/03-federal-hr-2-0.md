@@ -106,6 +106,13 @@ No OPM document mandates or specifies how the platform integrates with the agenc
 
 ![OPM's identity requirements point into the platform; the feed out to your directory is yours to propose.](../../images/diagrams/b03-hr-identity/art/ch03-in-and-out.png){#fig-ch03-in-and-out fig-alt="Core HCM in the middle, with identity flowing two ways. In: users sign in through OPM's identity provider and are provisioned by SCIM 2.0 from the Government's identity provider; the solicitation requires this. Out: Core HCM feeding the agency's own directory appears only as a sample interconnection, with no protocol, product or directory named. The agency proposes it to the Core HCM Steering Committee."}
 
+## Key takeaways
+
+1. Federal HR 2.0 isn't the identity project. It's the opening for one, because the HR side is being rebuilt anyway.
+2. Agencies don't choose whether to take part. They do choose whether identity rides along.
+3. OPM doesn't specify how the platform connects to an agency's own directory, so the agency has to propose it.
+4. The program facts and wave dates change. Check them when the work starts.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 02 — Why HR Is the Source of Authority](02-why-hr-is-the-source-of-authority.md) · [Book index](index.md) · [Next: Chapter 04 — Attribute Authority →](04-attribute-authority.md)

@@ -134,6 +134,14 @@ The HR system is a Privacy Act system of records, and moving its data into a dir
 - **Corrections flow upstream.** A wrong value is fixed in the HR record or in the mapping rule, never in the directory.
 - **Every event produces a provenance record.** No record, no verifiable outcome.
 
+## Key takeaways
+
+1. Every attribute has exactly one authoritative system. Everywhere else, its value is derived.
+2. Effective dates let the program act on a change when it takes effect, not after someone reports it.
+3. Use one person key across systems, and manage identifiers so that they aren't reused.
+4. Moving HR data into a directory needs a Privacy Act disclosure basis, like any other use of it.
+5. Writeback carries only the values the identity platform owns. It never touches an HR fact.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 03 — Federal HR 2.0 and the Core HCM Platform](03-federal-hr-2-0.md) · [Book index](index.md) · [Next: Chapter 05 — Provisioning Services →](05-the-provisioning-pipeline.md)

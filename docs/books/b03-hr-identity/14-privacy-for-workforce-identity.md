@@ -225,6 +225,14 @@ Run it before a change reaches the pipeline's change control (Chapter 12, Phase 
 - [ ] Is the PIA updated for the new sharing, and the integration register row written? *(Privacy office)*
 - [ ] Does the recipient keep the data after the worker leaves, and for how long? *(Application owner, records officer)*
 
+## Key takeaways
+
+1. Every attribute the pipeline copies is a use of a personnel record, so design for privacy from the first mapping.
+2. Check whether an existing system-of-records notice covers the flow, and which changes reopen the privacy impact assessment.
+3. Copy only the attributes that a named rule or workflow reads.
+4. Sending data to an outside system may be a disclosure. The answer depends on who operates it.
+5. Corrections go through HR, not the directory.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 13 — Reference Deployment (Illustrative)](13-reference-deployment.md) · [Book index](index.md) · [Next: Chapter 15 — External Partner Identity →](15-external-partner-identity.md)

@@ -167,6 +167,14 @@ Phases 1 and 2 produce no visible change for end users, which is exactly why est
 
 : Open verification register {.striped .hover}
 
+## Key takeaways
+
+1. Designate the source, prove the pipeline, automate the lifecycle, and then derive access.
+2. Reconcile every mismatch after the first full sync, before turning on delta feeds.
+3. Automate leavers first, because that's where the risk and the evidence value are.
+4. The early phases show users nothing new. Skipping them means automating against data nobody has checked.
+5. Each population cuts over as it moves to Entra ID, and its ticket path closes then.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 11 — Drift, Metrics and Evidence](11-drift-metrics-and-evidence.md) · [Book index](index.md) · [Next: Chapter 13 — Reference Deployment (Illustrative) →](13-reference-deployment.md)

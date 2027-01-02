@@ -86,6 +86,13 @@ The schema, the code lists, the workflows, the rules and the evidence belong to 
 
 [Book 02 — Identity & Directory](../b02-identity/index.md), and in particular [Chapter 09 — Building the Entra ID Target](../b02-identity/09-building-the-entra-target.md), covers directory migration, the companion dimension to inbound provisioning. An agency usually runs both programs at once.
 
+## Key takeaways
+
+1. This is an illustration of the book run end to end, not a report on a real agency.
+2. The Core HCM interconnection's go-live is the deadline for the identity feed.
+3. After Phase 4, the agency can hand an assessor its evidence package at any time.
+4. The schema, code lists, workflows, rules and evidence belong to the agency, not to the integrator.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 12 — Execution Plan](12-execution-plan.md) · [Book index](index.md) · [Next: Chapter 14 — Privacy for Workforce Identity →](14-privacy-for-workforce-identity.md)

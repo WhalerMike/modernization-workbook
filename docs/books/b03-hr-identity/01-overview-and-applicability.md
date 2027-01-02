@@ -159,6 +159,14 @@ That is the HR track's share of the migration's goal: every person, device, serv
 
 In the program's mapping, these are the HR track's contribution to NIST SP 800-53 AC-2, PS-4, PS-5 and IA-4; [Chapter 11](11-drift-metrics-and-evidence.md#control-support-nist-sp-800-53-rev.-5) sets out what the architecture supplies to each and what the agency still has to.
 
+## Key takeaways
+
+1. This book isn't about implementing the federal HR platform. It's about using that change to start HR-driven identity.
+2. HR is authoritative for employment facts. The identity platform is authoritative for credentials, sessions and directory objects.
+3. Automation magnifies the quality of its inputs, so business authority comes before automation.
+4. No OPM document requires or specifies integration with the agency's own Entra ID directory. The agency has to propose it.
+5. Success means tracing a person from a personnel action to their accounts, devices, access and evidence.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Book 03 — HR-Driven Identity](index.md) · [Book index](index.md) · [Next: Chapter 02 — Why HR Is the Source of Authority →](02-why-hr-is-the-source-of-authority.md)
