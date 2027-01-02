@@ -164,7 +164,7 @@ The chapters that follow turn each prerequisite into specific work, and each poi
 
 For budget readers, the cost drivers are licensing, a small platform build ([Chapter 03](03-platform-foundation.md)) and, above all, staff time for the inventory and rollout, phased as in [Chapter 12](12-migration-roadmap.md). Licensing is mostly tiers the agency may already hold: features such as dynamic membership groups require Microsoft Entra ID P1, governance features sit in Microsoft Entra ID Governance, and device management needs Intune.[^c01-licensing] [Chapter 09](09-who-leads-the-transformation.md) sets out who leads, decides and does the work, and the questions a sponsor should ask each month.
 
-## The bottom line
+## Key takeaways {#the-bottom-line}
 
 The technology exists. Modernization is hard because **each new requirement assumes a foundation that was never built.** Zero Trust assumes governed identity, governed identity assumes a clean directory, and a clean directory assumes someone owns it.
 

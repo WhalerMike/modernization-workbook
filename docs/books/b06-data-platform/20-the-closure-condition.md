@@ -97,7 +97,7 @@ In the transformed posture, the baseline is Entra-authenticated connections only
 
 An NTLM event means one of three things: an instance has acquired a new Windows login, which the compliance monitoring should already have detected; an instance was not included in the original audit scope, a discovery gap; or a novel connection pattern has appeared that the migration plan did not anticipate. All three require investigation. The combination of continuous-compliance structural monitoring and behavioral monitoring from these sources is the two-layer governance instrument that maintains the transformed posture continuously after the migration is complete.
 
-## What this chapter establishes
+## Key takeaways {#what-this-chapter-establishes}
 
 1. Closure is the Entra-exclusive operational posture: five evidenced conditions holding at once on every production instance, recorded in the one field set this chapter defines.
 2. The scheduled audit is the instrument, and the per-instance compliance record is the evidence; the per-instance proof of Entra sign-in comes from the instance's own audit, because the token audience is shared.

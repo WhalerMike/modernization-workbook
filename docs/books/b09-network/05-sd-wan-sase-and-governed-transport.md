@@ -516,7 +516,7 @@ Two standing directives govern the fleet in normal times. BOD 26-02 (February 5,
 None of this argues against SD-WAN. The branch already has a router with a management plane; the replacement adds telemetry and auditable policy the incumbent lacks. It does mean the order of operations in [Chapter 13](13-sequencing-cost-and-evidence.md) has a step zero: bring the governor under vulnerability management, privileged-access control and logging before it carries production traffic, because once it does, it is the most consequential network device the agency owns.
 
 ::: {.callout-note}
-## What this chapter establishes
+## Key takeaways {#what-this-chapter-establishes}
 - SD-WAN's lean and bulk path classes mirror the data layer's strong and eventual consistency split; aligning them gives the best synchronization physics permits.
 - SD-WAN recovers route inflation and, more importantly, shrinks the tail with FEC, packet duplication and fast failover, and keeps bulk transfers off the commit path. It reaches the floor; it never goes below it.
 - At the branch, TIC 3.0's policy enforcement parity makes the steering policy a security control: every path class must land on enforcement of equal strength.

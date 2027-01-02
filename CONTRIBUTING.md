@@ -95,6 +95,7 @@ Until it is reviewed and proved, a page carries `research-status` (`draft`, `in 
 
 - **Status notice.** When a page is added to a baseline book, the book's status notice names it as added after the baseline and a draft until the next one, as [Book 15](docs/books/b15-day2-operations/index.md)'s does.
 - **Checking dates.** A book says when its claims were *first* checked and that later additions and checks are dated in the notes, so the sentence stays true as sources are re-read.
+- **Closing section.** A chapter ends with "Key takeaways": a few numbered points that restate what the chapter says and add nothing new. A chapter on who owns the work may end with "What changes, in one table" instead. Book 19 and the Book 06 runbooks keep their own templates. Chapters written before January 2027 are being brought up to this one book at a time.
 - **The program has no experience.** The [program](docs/books/b00-orientation/02-how-to-use-this-workbook.md#the-program) is a model, so nothing is "the program's experience". Write what the workbook recommends, expects or judges, or cite a source.
 - **Callout titles in Word.** A callout's title is bold text in the Word files, not a heading, so it stays out of the contents list. A chapter's closing section keeps its heading. `scripts/bundle-filter.lua` does this; a page needs nothing.
 

@@ -246,7 +246,7 @@ Every device and server needs exactly one record of its attributes, whichever to
 
 The coverage tiers are how the inventory supports CM-8: it includes every component and counts none twice ([Chapter 10](10-operating-and-evidencing-the-fleet.md#reporting-and-the-evidence-an-assessor-reads)). A device that belongs to no coverage tier is a finding.
 
-## What this chapter establishes
+## Key takeaways {#what-this-chapter-establishes}
 
 1. Every fact about a device has one authoritative origin. Procurement owns the business facts; Entra ID, Intune, Autopilot, Arc and Defender each own a slice of the technical state.
 2. Derived pointers (tags, groups, categories, compliance flags) must be explainable from their origin, and drift is fixed at the origin.

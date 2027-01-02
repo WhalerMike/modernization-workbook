@@ -78,7 +78,9 @@ The value of the chain is that one credential code path works unchanged across e
 
 `Active Directory Default` is convenient in development. In production, Microsoft recommends naming the credential explicitly (`Authentication=Active Directory Managed Identity`, or `ManagedIdentityCredential` in code), because walking the whole chain is slower and harder to debug, and its result can change if someone sets environment variables on the host.[^c19-chain][^c19-sqlclient] Setting the `AZURE_TOKEN_CREDENTIALS` environment variable to `prod`, or to a single credential name, narrows the chain where code can't change.[^c19-chain] The result is that the connection-string change is a net reduction in complexity for .NET applications: one keyword replaces an entire credential-management system. This is the workload-identity model from [Chapter 11](11-three-principal-types.md): the application authenticates as itself through a managed identity, with no human credential and no stored secret anywhere in the path.
 
-::: {.callout-note title="What this chapter establishes"}
+::: {.callout-note}
+## Key takeaways
+
 1. The connection-string change replaces Integrated Security or SQL Authentication with an Entra authentication mode, and the stored credential disappears; on an Arc host, who can request the server's token becomes the control to govern.
 2. Each driver family supports managed identity and service principals from a specific version; Entra password authentication is deprecated everywhere.
 3. The change is gated on an existing Entra login, the right database role and a tested change in a production-equivalent environment. In production, name a specific mode such as `Active Directory Managed Identity`; `Active Directory Default` walks a credential chain.

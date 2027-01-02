@@ -183,7 +183,9 @@ The model rests on decisions other books have already made. [Book 13, Chapter 10
 - **Some surfaces stay manual for a long time.** Where no integration action or connector can reach a system, the work is a declared, approved, recorded session, as [Book 13, Chapter 10](../b13-governance/10-ticket-to-machine.md#when-no-machine-can-reach-the-surface) describes. That makes the gap visible and bounded, not cheap.
 - **The platform's own products move.** ServiceNow's applications, certification status and integration actions change by release. Treat every product statement in this book as a dated observation and check it before it informs a plan.
 
-## What leadership should take from this
+## Key takeaways {#what-leadership-should-take-from-this}
+
+*For leadership:*
 
 1. **Measure compliance where the changes happen.** Most changes to identity and configuration are day-two requests. A monitoring strategy that can't see them is monitoring a different system from the one in production.
 2. **Fund the third layer.** A designed and deployed control still decays without an owner, a gate, a clock and an evidence feed. That operating capability is the real cost of staying compliant, and it is mostly automation, not headcount.

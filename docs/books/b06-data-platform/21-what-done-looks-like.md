@@ -62,7 +62,7 @@ Read as a consequence, the date reorganizes the schedule. If 2027-04-01 is when 
 
 This reading also gives the exception long tail its proper weight. An instance that can't reach Entra OAuth before the block but can negotiate Kerberos must carry a documented exception with Certificate-Based Authentication as the authorized interim posture ([Chapter 22](22-where-sql-server-touches-adcs.md)), and that exception's sunset date must be reconciled against the block rather than against any softer internal milestone. Because the certificate secures only the user's sign-in, an excepted connection survives the block only if it then negotiates Kerberos. The program has fixed the block date; the schedule must bend to it, not the other way around. When the migration is complete, the audit has validated the posture continuously, and the six artifact sets are live and satisfying, the 2027-04-01 block arrives as a non-event, which is exactly what done is supposed to feel like.
 
-## What this chapter establishes
+## Key takeaways {#what-this-chapter-establishes}
 
 1. Six evidence sets close the transformation, and each is a live output of continuous monitoring.
 2. They must hold across a defined validation period, not be assembled once.

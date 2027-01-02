@@ -301,7 +301,7 @@ The SAOP duties are A-130's.[^c08-a130] [Chapter 10](10-who-owns-compliance.md) 
 
 Privacy closes through documents, not technology. Labels and DLP enforce the purposes and categories the documents define, but no classifier can supply the statutory authority or publish the notice the Privacy Act requires. The program says so plainly, for the same reason it says it about supply chain controls in [Chapter 07](07-supply-chain-risk-management.md).
 
-## What to take from this chapter
+## Key takeaways {#what-to-take-from-this-chapter}
 
 1. The privacy baseline applies whatever the impact level, and FedRAMP certification doesn't close it: the PT controls are the agency's.
 2. PT-1 is policy and procedures; the privacy program plan is PM-18. PT-6 and PT-8 carry the Privacy Act's publication and matching rules and belong in every privacy review.

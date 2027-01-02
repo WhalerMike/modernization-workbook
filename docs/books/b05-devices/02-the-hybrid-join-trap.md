@@ -122,7 +122,7 @@ The end state matches the ungoverned flip. The difference is that each of the 50
 3. Name the wave owner who holds the plan, the approvals and the rollback. [Chapter 06](06-who-owns-the-endpoint.md) sets out who that is.
 4. Run the first wave in report-only mode, scoped by organizational attributes, and gate the move to enforcement on coverage data.
 
-## What this chapter establishes
+## Key takeaways {#what-this-chapter-establishes}
 
 1. Hybrid join of an existing domain-joined fleet is close to a tenant-wide switch: a sync-scope change and an SCP, after which devices register themselves with no per-device gate.
 2. Microsoft recommends Entra join for new and reset devices and hybrid join only as a low-impact step for existing domain-joined devices, never as the end state; converting a hybrid-joined device later requires a reset.

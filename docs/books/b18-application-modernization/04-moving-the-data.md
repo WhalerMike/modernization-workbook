@@ -158,7 +158,9 @@ A new engine, hosting location or administration model can change a system of re
 - **Validation proves equivalence, not correctness.** Three matching checks show the target holds what the source held. If the source held wrong data, the target now holds the same wrong data. Data-quality remediation is a separate decision, and doing it during the move makes reconciliation harder.
 - **Procedural logic is the long pole.** Row movement is predictable. Converting and testing thousands of stored procedures isn't, and the conversion tools' assessment reports are the best early estimate of that effort.
 
-## What leadership should take from this
+## Key takeaways {#what-leadership-should-take-from-this}
+
+*For leadership:*
 
 1. **Ask for the three results.** Before any cut-over, ask to see row counts, a checksum and a reconciliation of totals the business recognizes, for the final state, with every mismatch explained.
 2. **Forbid dual writes.** Coexistence runs through change data capture or delta loads with one writer per table. A plan that has the application write to both databases is a plan for drift.

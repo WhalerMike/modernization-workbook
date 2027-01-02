@@ -154,7 +154,7 @@ None of the principles waits on a procurement. Each maps to a decision an agency
 Each is a structural step that compounds. Together they are the governance capability the maturity model describes and no vendor sells.
 
 ::: {.callout-note}
-## What this chapter establishes
+## Key takeaways {#what-this-chapter-establishes}
 1. CISA's model defines maturity as five pillars operated through three cross-cutting capabilities. Its Advanced and Optimal criteria are cross-pillar, so another per-pillar tool doesn't move a program past the stall below Advanced.
 2. Identity is the root namespace the other pillars resolve through, but it is not self-authenticating. It must be continuously re-evaluated and defended as the highest-value target.
 3. Privileged identity needs time-boxed, verified access, with emergency accounts governed and tested rather than left as exceptions.

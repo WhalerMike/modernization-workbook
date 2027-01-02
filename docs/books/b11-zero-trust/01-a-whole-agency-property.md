@@ -145,7 +145,7 @@ One figure in the workbook's recommended design is a target, not a measurement. 
 - **[Appendix A](appendix-a-requirements-mapping.md)**: requirements mapped to pillars, controls and books.
 
 ::: {.callout-note}
-## What this chapter establishes
+## Key takeaways {#what-this-chapter-establishes}
 1. Federal Zero Trust guidance is written for the enterprise: CISA's model, M-22-09 and SP 800-207 all describe agency-wide identity, inventory and policy, and none is scoped to a product or tenant.
 2. Separately run network, cloud and virtualization assessments are three partial results. They become one score only when all three resolve to one naming and identity plane, and that plane then has to be defended as a high-value target.
 3. The most consequential incidents sat where no single platform's tool was looking; in the 2023 email intrusion, the agency's own evidence caught what the provider didn't.

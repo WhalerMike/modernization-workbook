@@ -284,7 +284,9 @@ Triage produces decisions; capital planning funds them. The two have to connect,
 - **Scores are only as good as the inventory.** GAO notes that the extent of legacy IT across the government is unknown.[^c02-gao25] Many agencies will find their inventory is the first thing triage fixes.
 - **Vendor lists are written for cloud migration.** AWS's and Microsoft's strategies describe moving workloads into their clouds. The dispositions here are about the application's future regardless of where it runs, and an agency should read vendor guidance with that difference in mind.
 
-## What leadership should take from this
+## Key takeaways {#what-leadership-should-take-from-this}
+
+*For leadership:*
 
 1. **Approve the rubric, not each decision.** Leadership's job is to agree the criteria, weights and rules once, and then to rule on the contested cases rule 7 sends up.
 2. **Expect most early savings from retire and retain.** They need decisions and owners, not engineering. Fund the decommissioning work that makes retirements real.

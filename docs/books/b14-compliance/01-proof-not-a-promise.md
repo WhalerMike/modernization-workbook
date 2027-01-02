@@ -157,7 +157,9 @@ Four limits keep this chapter's argument in proportion.
 - **Proof doesn't remove judgment.** A record can show that a control ran and what it found. Whether the remaining risk is acceptable is still the authorizing official's decision, and no evidence pipeline makes it for them.
 - **The workbook's recommended design isn't the only way to produce proof.** The four properties above can be met with many tools. What matters is that the evidence comes from the systems, stays current and can be checked again, not which product emits it.
 
-## What leadership should take from this
+## Key takeaways {#what-leadership-should-take-from-this}
+
+*For leadership:*
 
 1. **Ask who owes the proof before asking whether it exists.** Provider evidence is reused; agency evidence is produced. Mixing them up either duplicates the provider's work or leaves the agency's side unproven.
 2. **Treat "Moderate" as a commitment of a known size.** It means a categorization, a high-water mark and a tailored baseline of a few hundred controls and enhancements, every one of which the authorizing official is accepting on the evidence.

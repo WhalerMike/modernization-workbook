@@ -318,7 +318,7 @@ OMB M-21-07 sets IPv6-only targets for IP-enabled assets on federal networks: at
 Cloud resolvers lag here. The Azure DNS Private Resolver cannot use IPv6-enabled subnets,[^c07-azpr] so its endpoints sit in IPv4 subnets even in a network that is otherwise dual-stack. Split-brain risk rises in dual-stack environments when IPv4 and IPv6 resolution paths are managed separately; a single policy plane reduces it.
 
 ::: {.callout-note}
-## What this chapter establishes
+## Key takeaways {#what-this-chapter-establishes}
 1. Every origin must forward each Azure service's public zone to a resolution point linked to the `privatelink` zone, or private endpoints fall back silently to public addresses.
 2. The Private Resolver is a forwarding bridge, not an authority: dedicated subnets, static inbound addresses, no ruleset loops, no mixed DNS server lists, and a resolver per region.
 3. The enterprise IPAM is the authority for address blocks; integration depth differs by platform and is absent in AWS GovCloud.

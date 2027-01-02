@@ -454,7 +454,7 @@ The charter left the sponsor and lead "to be named" and asked only that supply c
 4. **Remediate and gate.** Track at least one finding to closure under its deadline; turn on the provisioning gate for new software as a service.
 5. **Evidence.** Sign and store SBOMs, reports and statements; reach Build L2, then L3; put contract clauses into the next acquisitions.
 
-## What to take from this chapter
+## Key takeaways {#what-to-take-from-this-chapter}
 
 1. The SR family closes through governance artifacts: policy, plans, contracts, supplier records, SBOMs, vulnerability reports and exploitability statements. SR-1, SR-2, SR-3, SR-5 and SR-8 are in every NIST baseline.
 2. M-26-05 rescinded M-22-18 and M-23-16 on January 23, 2026. The software and hardware inventory is still required; attestations and SBOMs are agency choices made through contract terms, and for cloud platforms the SBOM to ask for is the runtime production environment.

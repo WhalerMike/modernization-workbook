@@ -266,7 +266,7 @@ The program's ACME server is CyberArk Certificate Manager's ACME service. CyberA
 
 
 ::: {.callout-note}
-## What this chapter establishes
+## Key takeaways {#what-this-chapter-establishes}
 1. A single policy plane must still give each division scoped autonomy, with one audit trail, and any DNS left on Windows or Azure needs the same discipline.
 2. Every change, human or automated, goes through the same API, roles and scopes.
 3. The plane, and every resolver and DHCP server still running, must produce the query, lease, change and inventory evidence that M-26-14, FedRAMP and Zero Trust reporting require, at the required retention.

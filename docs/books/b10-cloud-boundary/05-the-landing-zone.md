@@ -304,7 +304,7 @@ These are design positions, not vendor facts. Their purpose is to make the bound
 
 A landing zone enforces structure. It doesn't authorize anything. NIST defines the authorization boundary as all components of an information system to be authorized for operation by an authorizing official, excluding separately authorized systems it connects to,[^c05-sp80037] and FedRAMP's 2026 rules are explicit that "each agency still authorizes its own federal information systems" and that the agency's system security plan focuses on "what the agency implements, configures, operates, or inherits."[^c05-fedramp-use] The landing zone is a large part of what the agency implements and configures, and its policy assignments, compliance reports and exemptions are evidence. But Azure Policy's own documentation calls its compliance view partial, and AWS says the same of its accelerator. The authorizing official still decides; the landing zone makes the decision checkable. [Chapter 11](11-the-authorization-package.md) covers how this evidence enters the package.
 
-## What this chapter establishes
+## Key takeaways {#what-this-chapter-establishes}
 
 1. A landing zone is a platform landing zone plus workload landing zones, and in Azure each workload landing zone is a subscription placed in a management group that carries its policy.
 2. Every boundary decision has a mechanism: the cloud and tenant choice, Allowed locations, allowed resource types checked against Microsoft's audit-scope list, the FedRAMP regulatory compliance initiative in audit mode, and exemptions with an expiry.

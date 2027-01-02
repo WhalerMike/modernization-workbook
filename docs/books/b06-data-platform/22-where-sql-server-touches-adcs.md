@@ -106,7 +106,7 @@ Test one more requirement before the CAPI driver renews SQL Server's certificate
 The CAPI driver doesn't document re-pointing SQL Server's configured certificate thumbprint, so a renewal either needs a post-install step (an Adaptable driver or a script) or relies on SQL Server selecting the certificate itself when no thumbprint is set (inference).[^clm-capi]
 
 
-## What this chapter establishes
+## Key takeaways {#what-this-chapter-establishes}
 
 1. SQL Server can depend on AD CS in three places: the TLS server certificate, certificates behind type-C logins and endpoints, and the certificate-based interim posture, where the dependency is usually the domain controller certificates rather than the PIV card.
 2. Microsoft Cloud PKI issues only to Intune-enrolled devices, which excludes Windows Server, so Book 07 assigns the server-certificate issuer to the retained AD CS hierarchy.

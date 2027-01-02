@@ -161,7 +161,7 @@ The response is to settle the record before the change: state the attribute mode
 - **Automation comes in phases.** NIST's own transition guidance expects a period in which automated evidence and manual assessment coexist.[^c01-sp80037] A program that is partly automated is on the path, not off it.
 
 ::: {.callout-note}
-## What this chapter establishes
+## Key takeaways {#what-this-chapter-establishes}
 1. Governance fails for structural reasons: fragmented identity context, uncorrelated telemetry, point-in-time evidence and tool-shaped policy. Each fix sits beneath the tools.
 2. Point-in-time packages describe one day of an estate that changes constantly. Adding checkboxes makes reporting heavier without touching the change.
 3. Federal guidance already points the other way: FISMA's annual floor with automated testing, SP 800-137's ongoing awareness, CA-7, SP 800-37's Task M-6 and A-130's transition to ongoing authorization. NIST says that transition isn't practical without substantial automation.

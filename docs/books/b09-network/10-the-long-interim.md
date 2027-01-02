@@ -177,7 +177,7 @@ The interval is easier to defend when the plan states its position plainly:
 - **Instrument a sample of branches before the next migration wave.** The baseline can't be reconstructed afterward, and it costs staff time rather than capital. [Chapter 13](13-sequencing-cost-and-evidence.md) gives the measurements and the paired-branch study.
 
 ::: {.callout-note}
-## What this chapter establishes
+## Key takeaways {#what-this-chapter-establishes}
 1. The branch-edge policy layer feeding a cloud-delivered security stack is the residual architecture: the legacy vehicles expired, the hairpin is what policy moved away from, a new access point is a heavy commitment, VPN backhaul is a hairpin, and private cloud connectivity covers one provider and not the branch.
 2. ExpressRoute for Microsoft 365 is no longer recommended, can't carry all Microsoft 365 traffic, may still be advertising prefixes on pre-August-2017 circuits, and has an undocumented GCC arrangement to confirm in writing.
 3. The scarcity is in the product category, not the functions; five of six are obtainable, at least in part, before an award.

@@ -343,7 +343,9 @@ Commercial and GCC tenants use Microsoft Entra ID in the commercial cloud.[^c03-
 - **The publishing commands are illustrative.** The application proxy installer parameter and the read-only inventory commands follow Microsoft's published samples and pages; they were not run against a tenant for this book, and the partner products were not tested.
 - **Not every application fits.** Packaged commercial software, mainframe workloads that are being retained and small applications that are simpler to replace whole won't take this shape, and shouldn't be forced to.
 
-## What leadership should take from this
+## Key takeaways {#what-leadership-should-take-from-this}
+
+*For leadership:*
 
 1. **Approve one target, and a way to change it.** The value is in everyone using the same stack; the risk is in the stack aging. Give the chief architect, through the architecture review board, both the list and the duty to keep it current.
 2. **Fund the upgrade cadence.** Recent Spring Boot generations get about thirteen months of open-source support, and Node.js and Kubernetes move on clocks of their own. Budget for platform upgrades as recurring work, or the modernized portfolio becomes the next legacy one.

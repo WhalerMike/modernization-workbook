@@ -365,7 +365,7 @@ A finding this page addresses is ready for closure when every applicable state h
 - [ ] **Assessor-ready artifact:** the SC-20 and SC-21 entries in [Appendix B](appendix-b-requirements-mapping.md), traceable to the four above
 
 ::: {.callout-note}
-## What this chapter establishes
+## Key takeaways {#what-this-chapter-establishes}
 1. DNS identity is the first link in the trust chain for certificates, FQDN-based policy and tokens; under split-brain, PKI and access failures are DNS failures in disguise.
 2. Token-based authentication changes the DNS surface rather than shrinking it: national-cloud sign-in endpoints, SANs and revocation endpoints must all resolve consistently from every origin.
 3. Certificate wildcards match one label and DNS wildcards can match many; name constraints are the only cryptographic geographic scope, and client support for them must be tested.

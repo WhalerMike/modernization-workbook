@@ -173,7 +173,7 @@ The two decisions have to be made in the right order, because the order decides 
 Doing these out of order, and above all lighting up fast connections before the security layer is live, is the most common and most costly mistake in branch modernization. Chapter 13 turns this sequence into a decision plan with cost and evidence ([Chapter 13 — Sequencing, Cost and Evidence](13-sequencing-cost-and-evidence.md)); Chapter 10 covers the posture for agencies where neither SD-WAN nor a TIC 3.0 use case is close ([Chapter 10 — The Long Interim](10-the-long-interim.md)).
 
 ::: {.callout-note}
-## What this chapter establishes
+## Key takeaways {#what-this-chapter-establishes}
 1. Transport is a physics decision and control is a compliance decision; "SD-WAN versus DIA" sets them against each other when they answer different questions.
 2. DIA solves the geographic hairpin and satisfies none of the protection controls; bare local breakout turns the branch into an external boundary nobody governs, a compliance regression with better latency.
 3. A branch with DIA and SASE but no branch-edge layer has inspection without transport governance: no path selection, application awareness, queue management, multi-circuit use or per-application telemetry.

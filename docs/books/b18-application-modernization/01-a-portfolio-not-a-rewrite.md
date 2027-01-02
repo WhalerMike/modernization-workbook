@@ -125,7 +125,9 @@ The rest of the book is written for two readers at once. Solution architects nee
 - **Not every rewrite fails.** A small, well-understood application with few integrations can be rebuilt and switched over in one step; Chapter 03 notes when the incremental pattern doesn't fit. The argument is against making the whole-system rewrite the default.
 - **The six dispositions are the program's vocabulary.** Federal policy requires a disposition for legacy systems and an architecture with a transition plan. It doesn't prescribe these six names, and an agency that already uses the AWS or Microsoft list can map one to the other.
 
-## What leadership should take from this
+## Key takeaways {#what-leadership-should-take-from-this}
+
+*For leadership:*
 
 1. **Ask for the inventory before the program.** The first deliverable of any modernization effort is a list of applications with an owner and a proposed disposition for each, not a target-state design.
 2. **Fund decisions as well as projects.** Retiring and retaining on purpose are the cheapest modernization moves available, and they need a decision process, not an engineering budget.

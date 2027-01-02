@@ -121,7 +121,7 @@ Second, it is the same problem on every boundary. GCC is the worked example, but
 The payoff shows up in the authorization package. In the approach the workbook recommends, every boundary the system crosses is named, modeled and monitored for drift. The boundary appears in the system security plan with a disposition along each of the four dimensions. Compensating mechanisms are documented per dimension rather than as generic mitigations. A drift finding cites the boundary it crossed (for example, `DRIFT-PROVENANCE @ gcc-moderate-edge`), which makes remediation scope explicit. [Chapter 11](11-the-authorization-package.md) shows the package structure, and [Chapter 08](08-who-owns-the-boundary.md) assigns who keeps the boundary record current.
 
 ::: {.callout-note}
-## What this chapter establishes
+## Key takeaways {#what-this-chapter-establishes}
 1. What a boundary removes stays invisible because surfaces are shared, exclusions are scattered one per page, features change, and missing signals fail quietly.
 2. The widely repeated five-feature GCC example is mostly wrong: one feature is a documented GCC gap, three aren't documented GCC gaps, and one is an Azure service decided by a different boundary.
 3. The program models what changes across any boundary along four dimensions (telemetry fidelity, identity authority, enforcement responsibility, provenance classification), each tied to a drift class; detection for two of them is still design only.

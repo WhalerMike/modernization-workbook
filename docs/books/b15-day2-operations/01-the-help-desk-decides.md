@@ -129,7 +129,9 @@ None of these is visible on the day. Each shows up later as an unexplained privi
 - **High friction has a cost.** In-person or live-video verification is slow and expensive at scale. The workbook's recommended design spends that friction where the account's risk justifies it, chiefly privileged and sensitive accounts, rather than on every reset.
 - **Hybrid estates stay hybrid for years.** Many day-two tasks touch both Active Directory and Entra ID until the directory is retired, and the help desk has to be trained and scoped for both.
 
-## What leadership should take from this
+## Key takeaways {#what-leadership-should-take-from-this}
+
+*For leadership:*
 
 1. **Judge the modernization on day two.** Ask how a reset, an unlock, a joiner and a leaver run under the new model before calling a wave complete.
 2. **Treat the authenticator reset as an account transfer.** Put the verification procedure under the CISO, put the most friction on the most sensitive accounts, and alert on every reset.
