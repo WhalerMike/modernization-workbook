@@ -19,14 +19,14 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: e92a8b02a8e431526ad441c8d89a22661c50ada19522c36d7cb13ee992cdf896
+reviewed-sha256: 7300ab339b632fdb3d20f0e1d811094187925b085c0ff49d4234110058eff3d2
 last-reviewed: 2027-01-01
 ---
 # Building Privileged Access {.unnumbered}
 
 *A developer workbook for the Privileged Access & Administrative Identity project*
 
-![The workbook in one picture.](../../../images/diagrams/workbooks/art/dw-pa-path.png){#fig-dw-pa-path fig-alt="Chapter overview. Build It So Nobody Is Locked Out: Nine chapters. The order matters. Part 1, Look: Chapters 1 and 2. Who has power now?; Emergency accounts first. Part 2, Set the gate: Chapters 3 and 4. A strong sign-in; Ask, and get a yes. Part 3, Cover it all: Chapters 5 to 7. Groups; Azure; Ask again each month or quarter. Part 4, Prove it: Chapters 8 and 9. Every use, on record; Test, then production. Every chapter has two labs: Lab 1 (On your laptop, with no tenant); Lab 2 (In a test tenant). Emergency accounts first. Then everything else."}
+![The workbook in one picture.](../../../images/diagrams/workbooks/art/dw-pa-path.png){#fig-dw-pa-path fig-alt="Chapter overview. Build It So Nobody Is Locked Out: Nine chapters. The order matters. Part 1, Look: Chapters 1 and 2. Who has power now?; Emergency accounts first. Part 2, Set the gate: Chapters 3 and 4. A strong sign-in; Ask, and get a yes. Part 3, Cover it all: Chapters 5 to 7. Groups; Azure; Ask again each month or quarter. Part 4, Prove it: Chapters 8 and 9. Every use, on record; Test, then production. Almost every chapter has two labs: Lab 1 (On your laptop, with no tenant); Lab 2 (In a test tenant). Emergency accounts first. Then everything else."}
 
 ::: {.callout-important appearance="default"}
 ## Status: approved

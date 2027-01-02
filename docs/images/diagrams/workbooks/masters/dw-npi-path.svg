@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="788" viewBox="0 0 1536 788" role="img" aria-labelledby="figure-title figure-desc">
 <title id="figure-title">Build It for Accounts That Are Not People</title>
-<desc id="figure-desc">Chapter overview. Build It for Accounts That Are Not People: Thirteen chapters. Part 1, Find and own: Chapters 1 to 3. One list of them all; Who owns it?; Keep, change or stop? Part 2, No more passwords: Chapters 4 to 6. Certificates; Cloud IDs; Old servers. Part 3, Less power: Chapters 7 to 9. Only what it needs; Only from this place; AI agents too. Part 4, Keep it: Chapters 10 to 13. Proof, and go live; One standard; AWS and Oracle too. Every chapter has two labs: Lab 1 (On your laptop, with no tenant); Lab 2 (In a test system). You cannot fix what is not on the list.</desc>
+<desc id="figure-desc">Chapter overview. Build It for Accounts That Are Not People: Thirteen chapters. Part 1, Find and own: Chapters 1 to 3. One list of them all; Who owns it?; Keep, change or stop? Part 2, No more passwords: Chapters 4 to 6. Certificates; Cloud IDs; Old servers. Part 3, Less power: Chapters 7 to 9. Only what it needs; Only from this place; AI agents too. Part 4, Keep it: Chapters 10 to 13. Proof, and go live; One standard; AWS and Oracle too. Almost every chapter has two labs: Lab 1 (On your laptop, with no tenant); Lab 2 (In a test system). You cannot fix what is not on the list.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-npi-path</fmw:id>
   <fmw:status>approved</fmw:status>
   <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
-  <fmw:version>1</fmw:version>
+  <fmw:version>2</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/non-person-identity/index.md</fmw:used-in>
   <fmw:source>docs/project-plans/developer-workbooks/non-person-identity/index.md</fmw:source>
@@ -145,9 +145,9 @@
 <text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="1267" y="437" font-weight="700" fill="#076540">AWS and Oracle</tspan><tspan x="1267" y="464" font-weight="700" fill="#076540">too</tspan></text>
 <text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
 </g>
-<g id="every-chapter-has-two-labs-518" data-name="every-chapter-has-two-labs-518">
+<g id="almost-every-chapter-has-two-labs-518" data-name="almost-every-chapter-has-two-labs-518">
 <rect x="30" y="518" width="1476" height="146" rx="13" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
-<text x="54" y="556" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">Every chapter has two labs</text>
+<text x="54" y="556" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">Almost every chapter has two labs</text>
 </g>
 <g id="lab-1-b0-518" data-name="lab-1-b0-518">
 <rect x="54" y="572" width="707" height="72" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.7"/>

@@ -19,14 +19,14 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: e463dc9e0d206a9036900f158bdc4bcccab796a3b98eeaf89f59b2a0006a59f6
+reviewed-sha256: ac78fcf455a49d2dab1b7df0fd9916fea4056fcef9f8a25da7ba21fcde311c02
 last-reviewed: 2027-01-01
 ---
 # Building Non-Person Identity {.unnumbered}
 
 *A developer workbook for the Non-Person Identity Modernization project*
 
-![The workbook in one picture.](../../../images/diagrams/workbooks/art/dw-npi-path.png){#fig-dw-npi-path fig-alt="Chapter overview. Build It for Accounts That Are Not People: Thirteen chapters. Part 1, Find and own: Chapters 1 to 3. One list of them all; Who owns it?; Keep, change or stop? Part 2, No more passwords: Chapters 4 to 6. Certificates; Cloud IDs; Old servers. Part 3, Less power: Chapters 7 to 9. Only what it needs; Only from this place; AI agents too. Part 4, Keep it: Chapters 10 to 13. Proof, and go live; One standard; AWS and Oracle too. Every chapter has two labs: Lab 1 (On your laptop, with no tenant); Lab 2 (In a test system). You cannot fix what is not on the list."}
+![The workbook in one picture.](../../../images/diagrams/workbooks/art/dw-npi-path.png){#fig-dw-npi-path fig-alt="Chapter overview. Build It for Accounts That Are Not People: Thirteen chapters. Part 1, Find and own: Chapters 1 to 3. One list of them all; Who owns it?; Keep, change or stop? Part 2, No more passwords: Chapters 4 to 6. Certificates; Cloud IDs; Old servers. Part 3, Less power: Chapters 7 to 9. Only what it needs; Only from this place; AI agents too. Part 4, Keep it: Chapters 10 to 13. Proof, and go live; One standard; AWS and Oracle too. Almost every chapter has two labs: Lab 1 (On your laptop, with no tenant); Lab 2 (In a test system). You cannot fix what is not on the list."}
 
 ::: {.callout-important appearance="default"}
 ## Status: approved, not yet run against a live tenant

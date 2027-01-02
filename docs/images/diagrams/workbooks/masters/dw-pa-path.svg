@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="788" viewBox="0 0 1536 788" role="img" aria-labelledby="figure-title figure-desc">
 <title id="figure-title">Build It So Nobody Is Locked Out</title>
-<desc id="figure-desc">Chapter overview. Build It So Nobody Is Locked Out: Nine chapters. The order matters. Part 1, Look: Chapters 1 and 2. Who has power now?; Emergency accounts first. Part 2, Set the gate: Chapters 3 and 4. A strong sign-in; Ask, and get a yes. Part 3, Cover it all: Chapters 5 to 7. Groups; Azure; Ask again each month or quarter. Part 4, Prove it: Chapters 8 and 9. Every use, on record; Test, then production. Every chapter has two labs: Lab 1 (On your laptop, with no tenant); Lab 2 (In a test tenant). Emergency accounts first. Then everything else.</desc>
+<desc id="figure-desc">Chapter overview. Build It So Nobody Is Locked Out: Nine chapters. The order matters. Part 1, Look: Chapters 1 and 2. Who has power now?; Emergency accounts first. Part 2, Set the gate: Chapters 3 and 4. A strong sign-in; Ask, and get a yes. Part 3, Cover it all: Chapters 5 to 7. Groups; Azure; Ask again each month or quarter. Part 4, Prove it: Chapters 8 and 9. Every use, on record; Test, then production. Almost every chapter has two labs: Lab 1 (On your laptop, with no tenant); Lab 2 (In a test tenant). Emergency accounts first. Then everything else.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-pa-path</fmw:id>
   <fmw:status>approved</fmw:status>
   <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
-  <fmw:version>1</fmw:version>
+  <fmw:version>2</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/privileged-access/index.md</fmw:used-in>
   <fmw:source>docs/project-plans/developer-workbooks/privileged-access/index.md</fmw:source>
@@ -127,9 +127,9 @@
 <text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="1267" y="416" font-weight="700" fill="#076540">Test, then</tspan><tspan x="1267" y="443" font-weight="700" fill="#076540">production</tspan></text>
 <text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
 </g>
-<g id="every-chapter-has-two-labs-518" data-name="every-chapter-has-two-labs-518">
+<g id="almost-every-chapter-has-two-labs-518" data-name="almost-every-chapter-has-two-labs-518">
 <rect x="30" y="518" width="1476" height="146" rx="13" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
-<text x="54" y="556" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">Every chapter has two labs</text>
+<text x="54" y="556" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">Almost every chapter has two labs</text>
 </g>
 <g id="lab-1-b0-518" data-name="lab-1-b0-518">
 <rect x="54" y="572" width="707" height="72" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.7"/>
