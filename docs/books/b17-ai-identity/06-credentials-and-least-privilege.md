@@ -343,6 +343,14 @@ The Conditional Access rows for GCC need care. Microsoft's Agent 365 service des
 None of this book's certificates is renewed by the CLM platform. Agent and service-principal certificates aren't one of Book 07's classes; the 180-day certificate cap in the program's application management policy governs them, and the platform at most places the certificate in Key Vault (inference).[^clm-drivers]
 
 
+## Key takeaways
+
+1. An agent can't be asked for a second factor, so decide what it may do before it asks.
+2. An agent identity holds no credential of its own. Protect the blueprint that does, and keep stored secrets out of production.
+3. No AI identity holds a standing privileged role.
+4. An agent's reach is the sum of the tools it can call, so limit the tools.
+5. Rely on the program's own classification. The vendor's block list changes.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 05 — Owners, Sponsors and the AI Identity Lifecycle](05-owners-sponsors-and-lifecycle.md) · [Book index](index.md) · [Next: Chapter 07 — Monitoring, Drift and Shadow AI →](07-monitoring-drift-and-shadow-ai.md)

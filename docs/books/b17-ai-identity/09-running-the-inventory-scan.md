@@ -324,6 +324,14 @@ That gap, between what the inventory records and what the credential surface act
 | Retired AI drops out of the inventory and out of view | Retirement starts the leaver process, and an entry that disappears without retiring is a finding |
 | A central scan is described as CDM for AI | CDM's split of central view and agency remediation applies; its tooling doesn't, and the credential gap stays with the agency |
 
+## Key takeaways
+
+1. The scan is cheap because it reads answers the agency has already given.
+2. Record which inventory was read and what was missing from it.
+3. Some checks run on the inventory alone. Others need the directory, and only the agency can run those.
+4. Every finding goes to an owner, and it closes only when someone observes the fix.
+5. Compare each year's inventory with the last. Each kind of change has its own consequence.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 08 — Who Owns AI Identity Governance](08-who-owns-ai-identity.md) · [Book index](index.md) · [Next: Chapter 10 — Evidence and Authorization for AI Systems →](10-evidence-and-authorization.md)

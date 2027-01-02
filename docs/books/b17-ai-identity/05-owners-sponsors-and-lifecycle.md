@@ -267,6 +267,13 @@ Where an agent feature isn't available in GCC, and for agents built on ordinary 
 4. **Ephemeral agents strain the record.** An agent that exists for minutes can't have a meaningful inventory entry of its own. The program records the blueprint and its sponsor as the governed unit for such agents and requires the blueprint, not each instance, to carry the use case.
 5. **GCC lags commercial.** Until Microsoft publishes GCC availability for an agent feature, agencies run that part of the lifecycle on application objects and a ticket, which is weaker and should be stated as such in the authorization package.
 
+## Key takeaways
+
+1. An AI agent has no hire or separation date, so its lifecycle has to hang from a person who does.
+2. Separate the technical owner from the sponsor who answers for the agent's purpose.
+3. When a sponsor moves or leaves, that event has to reach the agent.
+4. The platform features are new and still changing, so check them before relying on them.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 04 — Kinds of AI Identity: Workloads, Agents and Delegated Access](04-kinds-of-ai-identity.md) · [Book index](index.md) · [Next: Chapter 06 — Credentials, Least Privilege and Access Policy for AI →](06-credentials-and-least-privilege.md)

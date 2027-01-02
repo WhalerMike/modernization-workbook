@@ -217,6 +217,14 @@ Until an overlay is final, the workbook's recommended position is the one SP 800
 | Waivers and pilots are standing exceptions | Each is a governed exception with an expiry |
 | Wait for the AI overlays | Tailor the baseline now; compare with the overlay when it's final |
 
+## Key takeaways
+
+1. AI systems go through the same authorization as any other system. There's no separate one for AI.
+2. Find out whose boundary the AI runs in first, because that decides which package carries its evidence.
+3. The package has to show who the system is when it signs in and who answers for it.
+4. For high-impact AI, the required practices also produce evidence the package can use.
+5. NIST's overlays for AI systems aren't ready to adopt yet.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 09 — Running the Inventory Scan, Agency and Central](09-running-the-inventory-scan.md) · [Book index](index.md) · [Next: Appendix A — Requirements Mapping: AI Rules to Identity Controls →](appendix-a-requirements-mapping.md)
