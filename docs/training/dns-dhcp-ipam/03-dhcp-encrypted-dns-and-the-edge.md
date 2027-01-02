@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 08"
 series-order: 3
 review-status: approved
-reviewed-sha256: e03aafb335b5e3f31f8a33e5ac53ffbbd20718288ef7534ff91fa6417e229daf
-last-reviewed: 2026-12-02
+reviewed-sha256: a9b522ba33d01be6963386e2c30d23dcf14f676bf65308e1e17e4fd8f424a3ea
+last-reviewed: 2027-01-01
 ---
 # Module 3: DHCP, encrypted DNS and the edge {.unnumbered}
 
 *Part of the [DNS, DHCP and IPAM learning path](index.md). Book 08, [Chapter 05](../../books/b08-ddi/05-edge-interception-and-bypass.md) and [Chapter 04, Secure dynamic updates and the DHCP server](../../books/b08-ddi/04-active-directory-dns-departure.md#secure-dynamic-updates-and-the-dhcp-server). About 55 minutes.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-dns-03-opening.png){#fig-tr-dns-03-opening fig-alt="Who Does Your PC Ask? Module 3. Everything we set up is no good if it asks someone else. Step 1, A PC joins the network: 'Who do I ask for names?' Step 2, Our server answers: 'Ask us' Step 3, Or a stranger answers: 'Ask me' Step 4, Now he picks where you go: For the whole room. Some browsers ask by a hidden road: Set that on the PC. The network cannot always see it."}
 
 ## Introduction (3 minutes) {#ddi-m3-introduction}
 

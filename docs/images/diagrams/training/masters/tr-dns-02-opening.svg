@@ -4,7 +4,8 @@
 <desc id="figure-desc">It Is Not One Move: Module 2. Each part goes its own way. Our normal names: Move them, one zone at a time. Where are the domain controllers? Leave this until the last one is gone (Last). PCs that write their own name: Something else must write it now. &quot;For that name, ask over there&quot;: Does anyone still need it? Azure&#x27;s private DNS cannot hold the domain controllers&#x27; names: They write those names themselves, and it does not listen. These are the zones, the locator records, the dynamic registrations and the conditional forwarders. A few more parts are in the module&#x27;s table.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-dns-02-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/dns-dhcp-ipam/02-the-active-directory-dns-departure.md</fmw:used-in>

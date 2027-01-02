@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 15"
 series-order: 8
 review-status: approved
-reviewed-sha256: e2c0100144d39fefd962cb8d1fdf6b4fd397f1d64b704e6ee409f4d7add3ccdb
-last-reviewed: 2026-12-02
+reviewed-sha256: babf6bbd90c484a57842756f6e494b1f86ac2a9877b3de01f42ef5c0b299c763
+last-reviewed: 2027-01-01
 ---
 # Module 8: Digest, evidence and go/no-go {.unnumbered}
 
@@ -17,6 +17,8 @@ last-reviewed: 2026-12-02
 **Watch:** the narrated deck for this module (about 14 minutes, captions): [▶ Watch](../../presentations/watch.html?v=Training_PN_Module_8_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_PN_Module_8_Narrated.mp4) · [Deck source](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-pn-module-8) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-pn-module-8/Training_PN_Module_8_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-pn-module-8/Training_PN_Module_8_Narrated.vtt). The deck files join the next edition.
 
 **Also:** the chapter's narrated tour, about 12 minutes: [▶ Watch](../../presentations/watch.html?v=DW_PN_07_Weekly_Digest_Evidence_Narrated).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-pn-08-opening.png){#fig-tr-pn-08-opening fig-alt="Once a Week, on One Page: Module 8. So nobody has to go and look. Step 1, Write the weekly note: What is new? What is due? Step 2, Talk about it: In a meeting you already have. Step 3, Keep a copy: With a fingerprint. Step 4, Ready to go live? The list says yes or no. No note this week? It may mean no news. Or it may mean the tool stopped. Check."}
 
 ## Introduction (3 minutes)
 
@@ -66,7 +68,7 @@ Read:
 - The runbook's [Promotion go/no-go criteria](../../project-plans/developer-workbooks/provider-notices/08-deploying-to-test-and-production.md#promotion-gono-go-criteria): seven rows, from the stage's evidence to the known gaps recorded with the ISSO.
 - The workbook's [Dangers](../../project-plans/developer-workbooks/provider-notices/07-the-weekly-digest-and-evidence.md#dangers): a run that stops silently, a file edited later, a record removed, and a pass read as a control decision.
 
-![The pattern the evidence records follow, from Book 13, Chapter 07: state is captured read-only, recorded with its provenance, sealed by hash and assembled for the package, so an assessor can re-run the check and compare.](../../images/diagrams/b13-governance/svg/ch07-evidence-chain.svg){#fig-ch07-evidence-chain fig-alt="Four numbered cards from top to bottom. Stage 1, slate, capture: an adapter reads a platform's native state, read-only, and records when and how. Stage 2, blue, normalize: each observation becomes a claim in the common record, wrapped in the provenance envelope with issuer, source classification, method, transformation chain and lineage hash. Stage 3, violet, assemble and seal: claims for one window are bundled, validated against the schema and sealed with a bundle hash computed over the claim hashes. Stage 4, green, emit: the sealed bundle produces the package artifacts, the system security plan entries, assessment results, plan of action and milestones items and component definitions. Beside the chain, an amber card labeled attestation, people sign for rules, decisions and risk acceptance, points with a dashed arrow to the package. A dashed violet arrow labeled assessor re-runs and compares hashes runs from the emit stage back up to the capture stage."}
+![The pattern the evidence records follow, from Book 13, Chapter 07: state is captured read-only, recorded with its provenance, sealed by hash and assembled for the package, so an assessor can re-run the check and compare.](../../images/diagrams/b13-governance/art/ch07-evidence-chain.png){#fig-ch07-evidence-chain fig-alt="From a setting to a signed package: four steps, and anyone can walk them again. One, read it: look at the system, change nothing and note the time. Two, label it: where it came from and how, in the provenance envelope. Three, seal it: put one period together and lock it with a hash. Four, use it: the sealed bundle fills the system security plan, the assessment results, the component definition and the plan of action and milestones. An assessor walks the same steps and compares. People still sign, for what a machine cannot decide: the rules, the decisions and the risk."}
 
 ## Exercise: Lab 1, fixtures, no tenant (25 minutes)
 

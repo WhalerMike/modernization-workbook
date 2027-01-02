@@ -4,7 +4,8 @@
 <desc id="figure-desc">Closed Is Not the Same as Fixed: Module 6. Only a second look can close it. What often happens: Someone clicks &quot;Closed&quot;. Nobody looked; It may still be wrong. What should happen: &quot;Closed&quot; means &quot;please look&quot;. A reader checks the system; Right? Now it closes; Wrong? It opens again. It looked too soon? It waits, and looks again. Old data is not an answer.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-ttm-06-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/ticket-to-machine/06-actuation-and-the-re-read.md</fmw:used-in>

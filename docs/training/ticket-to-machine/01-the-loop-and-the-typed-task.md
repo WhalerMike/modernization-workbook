@@ -8,14 +8,16 @@ research-book: "Books 13, 15"
 series-order: 1
 date-modified: 2026-11-01
 review-status: approved
-reviewed-sha256: d9373bfb5c1252321190a7e3eaed8a34129bd53ba6a935aff7ffd30e5dd1f92d
-last-reviewed: 2026-12-02
+reviewed-sha256: a505c4df7b2396de98559fb5c51f2d712df4e12cedf8ea4e91a936ec46fd8852
+last-reviewed: 2027-01-01
 ---
 # Ticket-to-Machine, Module 1: The Loop and the Typed Task {.unnumbered}
 
 **Learning path:** [Ticket-to-Machine on ServiceNow and SailPoint](index.md) · Module 1 of 7 · 50 minutes · Guide [Gate 4](../../books/guides/ttm-servicenow-sailpoint.md#step-4-open-the-front-door) · Workbook [Chapter 01](../../project-plans/developer-workbooks/ticket-to-machine/01-the-loop-and-the-typed-task.md)
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_TTM_Module_1.pptx) · [▶ Watch](../../presentations/watch.html?v=Training_TTM_Module_1_Narrated) (about 14 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_TTM_Module_1_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-ttm-module-1/Training_TTM_Module_1_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-ttm-module-1/Training_TTM_Module_1_Narrated.vtt).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-ttm-01-opening.png){#fig-tr-ttm-01-opening fig-alt="Five Steps, Around and Around: Module 1. The whole idea on one page. Step 1, Test: Look at the systems. Step 2, Find what is off: It does not match the record. Step 3, Open a task: With an owner and a clock. Step 4, Fix it: A machine, if it can. Step 5, Look again: Then close, with proof. A task must say what 'right' looks like: If it does not, nobody can check it."}
 
 ## Unit 1: Introduction
 
@@ -51,7 +53,7 @@ The loop has five steps: test, detect drift, raise a typed task, actuate on the 
 
 As you read, note which step has no code in Pass 1. You'll meet it again in Module 6.
 
-![The loop on ServiceNow and SailPoint, from the guide: SailPoint governs and provisions, ServiceNow is the front door and the record, and a re-read, not the ticket status, closes the task.](../../images/diagrams/b13-governance/svg/ttm-snow-sailpoint.svg){#fig-ttm-snow-sailpoint fig-alt="Diagram. Core HCM, the source of authority where HR corrects facts, feeds SailPoint Identity Security Cloud by aggregation. SailPoint (identity governance: aggregates HR and runs lifecycle states, access requests and certifications, and native change detection) exchanges tickets and requests with ServiceNow (the front door and record: catalog, cases and change records, approvals per authority class, one closure record). SailPoint provisions Entra ID and AD through connectors; ServiceNow reaches Entra through its Entra spoke for A0 and A1 tasks. Entra and AD lead to a re-read on the next aggregation or a native-change event, not ticket status, and the evidence closes the ServiceNow record. A dashed red line from SailPoint leads to a declared exception: a disconnected application handled by a Service Desk ticket, a recorded session and an end date."}
+![The loop on ServiceNow and SailPoint, from the guide: SailPoint governs and provisions, ServiceNow is the front door and the record, and a re-read, not the ticket status, closes the task.](../../images/diagrams/guides/art/ttm-snow-who-does-what.png){#fig-ttm-snow-sailpoint fig-alt="Who Does What? One loop, from HR and back. Step 1, HR: Has the true facts. Step 2, SailPoint: Compares, and makes the change. Step 3, Entra ID and AD: The account changes. Step 4, Look again: Is it right now? Step 5, ServiceNow: Closes the record. Requests start in ServiceNow too: It asks for a yes, then hands the work to SailPoint. No connection to an app? A person does it by hand, writes it down, and it has an end date. ServiceNow also has its own connection to Entra for simple, low-risk tasks."}
 
 ## Unit 3: The identity finding and its contract
 

@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 15"
 series-order: 3
 review-status: approved
-reviewed-sha256: 2d4dd92e512cc82aaa0da97b81f053a5d68b69e599e47f11a74866a544863363
-last-reviewed: 2026-12-02
+reviewed-sha256: bc61ff88a7013ac85af1d0e2ac234bdf07980bcc938df2deafccc8780c4b0df2
+last-reviewed: 2027-01-01
 ---
 # Module 3: Microsoft 365 Message center {.unnumbered}
 
@@ -17,6 +17,8 @@ last-reviewed: 2026-12-02
 **Watch:** the narrated deck for this module (about 13 minutes, captions): [▶ Watch](../../presentations/watch.html?v=Training_PN_Module_3_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_PN_Module_3_Narrated.mp4) · [Deck source](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-pn-module-3) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-pn-module-3/Training_PN_Module_3_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-pn-module-3/Training_PN_Module_3_Narrated.vtt). The deck files join the next edition.
 
 **Also:** the chapter's narrated tour, about 11 minutes: [▶ Watch](../../presentations/watch.html?v=DW_PN_02_M365_Message_Center_Service_Health_Narrated).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-pn-03-opening.png){#fig-tr-pn-03-opening fig-alt="Microsoft 365: Look for 'Act By': Module 3. Most posts do not have one. Step 1, Read all the posts: And the service issues. Step 2, Does it say 'act by'? Microsoft set this date. Step 3, No date, but it looks important? Our rule marks it. Step 4, Keep the two apart: Their date, or our guess. Each administrator sees their own view: One person's 'I read it' does not help anyone else."}
 
 ## Introduction (3 minutes)
 

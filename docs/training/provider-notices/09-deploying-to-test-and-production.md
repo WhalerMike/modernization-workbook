@@ -7,7 +7,7 @@ research-type: training module
 research-book: "Book 15"
 series-order: 9
 review-status: approved
-reviewed-sha256: 1cb244ccb6bf96693164fd69c0ac5c05a6b963b9a888a600a7629478d89f790a
+reviewed-sha256: 2e3d6f7a48409197bedbec73ce5ce223c4ec32001639913611304cac35fe0641
 last-reviewed: 2027-01-01
 ---
 # Module 9: Deploying to test and production (optional) {.unnumbered}
@@ -22,6 +22,8 @@ last-reviewed: 2027-01-01
 ## Chapter 08 is approved, not run against a live tenant
 Chapter 08 is approved, but **nobody has run its runbook against a live tenant, account, tenancy or project** ([status](../../project-plans/developer-workbooks/provider-notices/08-deploying-to-test-and-production.md#status-a-runbook-nobody-has-run-against-a-live-tenant)). Its deploy scripts have been run only in fixture mode, against a fictional test and production environment, and that dry-run output is real. Every live result in the chapter is labeled **Expected**. This module's Lab 1 runs only the dry run.
 :::
+
+![The module in one picture.](../../images/diagrams/training/art/tr-pn-09-opening.png){#fig-tr-pn-09-opening fig-alt="Practice, Then Turn It On: Module 9. This one is for the people who will run it. Step 1, Fill in your settings: For test, and for production. Step 2, Practice on a laptop: With made-up notices. Step 3, Read the real ones: In test. Step 4, Turn it on: When the list says 'go' It makes only one change in a cloud: The Azure alarm rule. And only after someone says yes."}
 
 ## Introduction (3 minutes)
 

@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 15"
 series-order: 6
 review-status: approved
-reviewed-sha256: 4d1ca3794b7cf84a71884aab9dd4c01530699e74db1a43948324c788729b735a
-last-reviewed: 2026-12-02
+reviewed-sha256: bfb24e997d785311a68738a9285aa35b4483db21e1bc44bd2414b6d408faa032
+last-reviewed: 2027-01-01
 ---
 # Module 6: Google incidents and the maintenance gap {.unnumbered}
 
@@ -17,6 +17,8 @@ last-reviewed: 2026-12-02
 **Watch:** the narrated deck for this module (about 12 minutes, captions): [▶ Watch](../../presentations/watch.html?v=Training_PN_Module_6_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_PN_Module_6_Narrated.mp4) · [Deck source](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-pn-module-6) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-pn-module-6/Training_PN_Module_6_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-pn-module-6/Training_PN_Module_6_Narrated.vtt). The deck files join the next edition.
 
 **Also:** the chapter's narrated tour, about 11 minutes: [▶ Watch](../../presentations/watch.html?v=DW_PN_05_Google_Personalized_Service_Health_Narrated).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-pn-06-opening.png){#fig-tr-pn-06-opening fig-alt="Google: Some News Never Comes This Way: Module 6. Write down what you cannot see. It tells you: When something is broken. Which product; Which place. It does not tell you: Other kinds of news. Planned work; Security news; These come by email. A gap you wrote down is a fact: A gap nobody knows about is a surprise."}
 
 ## Introduction (3 minutes)
 

@@ -8,14 +8,16 @@ research-book: "Books 13, 15"
 series-order: 3
 date-modified: 2026-11-01
 review-status: approved
-reviewed-sha256: 837cf284f51b5c3d79bafb6ba327cfc27b1d8c27d5ed0d131e130d02b609e8b5
-last-reviewed: 2026-12-02
+reviewed-sha256: 1d1e314058cd79d3fca8170629d24eb9917b91c50c0ffe3797a3ef9753986cef
+last-reviewed: 2027-01-01
 ---
 # Ticket-to-Machine, Module 3: One Writer per Attribute {.unnumbered}
 
 **Learning path:** [Ticket-to-Machine on ServiceNow and SailPoint](index.md) · Module 3 of 7 · 40 minutes · Guide [Gate 2](../../books/guides/ttm-servicenow-sailpoint.md#step-2-decide-the-writers-and-the-approvers) · Workbook [Chapter 08](../../project-plans/developer-workbooks/ticket-to-machine/08-one-writer-per-attribute.md)
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_TTM_Module_3.pptx) · [▶ Watch](../../presentations/watch.html?v=Training_TTM_Module_3_Narrated) (about 14 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_TTM_Module_3_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-ttm-module-3/Training_TTM_Module_3_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-ttm-module-3/Training_TTM_Module_3_Narrated.vtt).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-ttm-03-opening.png){#fig-tr-ttm-03-opening fig-alt="It Was Fixed Yesterday. It Is Wrong Again. Module 3. Two writers, one field. Step 1, HR's pipe writes: 'Finance' Step 2, SailPoint writes: 'Budget' Step 3, HR's pipe writes: 'Finance' Step 4, It never ends: Each one thinks it is right. Pick one writer, on paper: Before you connect anything. Then a small tool checks it. The field is department. The values are made up."}
 
 ## Unit 1: Introduction
 
@@ -49,7 +51,7 @@ Used as shipped, the two products fall short of the loop in four places. Gate 2 
 - The guide's [Gate 2](../../books/guides/ttm-servicenow-sailpoint.md#step-2-decide-the-writers-and-the-approvers): the two writer patterns, the approver-per-class example and the lane table.
 - [Book 13, Appendix B: operation classes and their lanes](../../books/b13-governance/appendix-b-ticket-to-machine-reference.md#change-classes-and-their-lanes), for the lanes the table maps onto the products.
 
-![One writer per attribute, from Book 03, Chapter 07: HR owns each person's value, the provisioning service is the only writer, consumers only read, and corrections flow back to the owner.](../../images/diagrams/b03-hr-identity/svg/ch07-attribute-ownership-chain.svg){#fig-ch07-attribute-ownership-chain fig-alt="Five cards from left to right joined by arrows. Amber: OPM standard, defines the element and its codes. Amber: HR, owns each person's value and its quality. Blue: data architect, stewards one name, one definition and one owner. Blue: provisioning service, the only writer to Entra ID and AD. Green: consumers, which read the value in rules, access packages and Conditional Access. A red dashed arrow labelled corrections flow upstream runs from the consumers back to HR."}
+![One writer per attribute, from Book 03, Chapter 07: HR owns each person's value, the provisioning service is the only writer, consumers only read, and corrections flow back to the owner.](../../images/diagrams/b03-hr-identity/art/ch07-attribute-ownership-chain.png){#fig-ch07-attribute-ownership-chain fig-alt="Five steps for one attribute. The OPM standard defines the element and its codes. HR owns each person's value and its quality. The data architect stewards one name, one definition and one owner. The provisioning service is the only writer to Entra ID and AD. Consumers read the value in rules, access packages and Conditional Access. Corrections flow upstream, from the consumers back to HR."}
 
 ## Unit 3: Checking for two writers
 
@@ -59,6 +61,8 @@ The guide's [Validate (G2)](../../books/guides/ttm-servicenow-sailpoint.md#valid
 
 - [Chapter 08: why this is a build, and why now](../../project-plans/developer-workbooks/ticket-to-machine/08-one-writer-per-attribute.md#why-this-is-a-build-and-why-now).
 - [Chapter 08: what this chapter adds](../../project-plans/developer-workbooks/ticket-to-machine/08-one-writer-per-attribute.md#what-this-chapter-adds), for how flow types and usage types become Finding, Warn and Info, and why the alias list is a reviewed input.
+
+![Two writers can change an account, so each field gets one.](../../images/diagrams/guides/art/ttm-snow-two-doors.png){#fig-ttm-snow-two-doors fig-alt="Two Doors Into the Same Room: Both can change an account. Door 1: Entra, from HR. Name, job, manager. Door 2: SailPoint. Groups and access. Never let both write the same field: They will undo each other. Give each field one writer. The split shown is an example. The agency decides which door writes each field."}
 
 ## Unit 4: Exercise: Lab 1 (fixtures, no tenant)
 

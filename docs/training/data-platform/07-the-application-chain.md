@@ -8,14 +8,16 @@ research-book: "Book 06"
 series-order: 7
 date-modified: 2026-11-25
 review-status: approved
-reviewed-sha256: 0437f119aac39596d4dd7470f187fb2129b4a4fd8445703975691f1c97f20dd8
-last-reviewed: 2026-12-02
+reviewed-sha256: d87ea800e4fdd4c0c49d0ddeaabbf1c7aa1c7d9b2dd65c2e9b7305efd7ef9bba
+last-reviewed: 2027-01-01
 ---
 # Data Platform, Module 7: The Application Chain {.unnumbered}
 
 **Learning path:** [Data Platform and SQL Server Identity](index.md) · Module 7 of 10 · 50 minutes · Runbook [R08](../../books/b06-data-platform/r08-application-chain-and-connection-strings.md) · Workbook [Chapter 07](../../project-plans/developer-workbooks/sql-server-identity/07-the-application-chain.md)
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-dp-module-7) · [▶ Watch](../../presentations/watch.html?v=Training_DP_Module_7_Narrated) (about 12 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_DP_Module_7_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-dp-module-7/Training_DP_Module_7_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-dp-module-7/Training_DP_Module_7_Narrated.vtt).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-dp-07-opening.png){#fig-tr-dp-07-opening fig-alt="There Is a Password in That File: Module 7. How each app connects. Step 1, Find the line: Each app has one. Step 2, Is there a password in it? Or an old account? Step 3, Change one word: 'Use your own ID' Step 4, No password left: Nothing to steal. First, three things must be ready: Look at the list. Then change the line."}
 
 ## Unit 1: Introduction
 

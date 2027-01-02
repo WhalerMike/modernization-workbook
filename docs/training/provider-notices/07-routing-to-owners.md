@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Books 13, 15"
 series-order: 7
 review-status: approved
-reviewed-sha256: c709000893958aba403d2e49c76d671ddf9d83290fd2132377dfeac2816141aa
-last-reviewed: 2026-12-02
+reviewed-sha256: 59c2c65d2db52e66d3970da0ea946d4a44fe61e2d98754189be6d967bad3e1a1
+last-reviewed: 2027-01-01
 ---
 # Module 7: Routing to owners {.unnumbered}
 
@@ -17,6 +17,8 @@ last-reviewed: 2026-12-02
 **Watch:** the narrated deck for this module (about 14 minutes, captions): [▶ Watch](../../presentations/watch.html?v=Training_PN_Module_7_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_PN_Module_7_Narrated.mp4) · [Deck source](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-pn-module-7) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-pn-module-7/Training_PN_Module_7_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-pn-module-7/Training_PN_Module_7_Narrated.vtt). The deck files join the next edition.
 
 **Also:** the chapter's narrated tour, about 13 minutes: [▶ Watch](../../presentations/watch.html?v=DW_PN_06_Routing_Owners_TTM_Tasks_Narrated).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-pn-07-opening.png){#fig-tr-pn-07-opening fig-alt="Give Each One an Owner: Module 7. The rules go in order. Step 1, A notice comes in: What kind is it? Step 2, Security? Going away? Always a task. Step 3, Does it ask us to act? A task too. Step 4, All the rest: The weekly note. Run it twice: The second time, nothing new should happen."}
 
 ## Introduction (3 minutes)
 
@@ -58,7 +60,7 @@ Read:
 - Book 15's [From notice to task to closure](../../books/b15-day2-operations/14-provider-notices.md#from-notice-to-task-to-closure): rules tried in order, a task is a typed task, close on the re-read, changes go through change control.
 - The guide's [Step 6](../../books/guides/provider-notices-implementation.md#step-6-route-notices-to-owners): write the routing at work, check it, route as a dry run, and send only once the endpoint exists. Then its Interim path and the Validate (G6) callout: every security advisory and retirement routes to a task, and a second run on the same collection writes no payload.
 
-![The front door the router feeds, from Book 15, Chapter 03: every source of work, machine-raised tickets included, lands in one triage queue and is routed by the authority the task needs.](../../images/diagrams/b15-day2-operations/svg/ch03-one-front-door.svg){#fig-ch03-one-front-door fig-alt="A top-to-bottom flow. Three source cards sit in a row at the top: a slate card for self-service catalog items, a slate card for the redirected team mailbox, where a transport rule sends team mail to the ITSM inbound address, and a violet card for machine-raised tickets, meaning IGA requests the connector can't fulfil and monitoring alerts. All three lead into a wide slate front-door card: one triage queue with the assignee blank, where email filters drop loops and junk and a reroute rule pulls back anything assigned straight to cloud services. That leads to a wide amber triage card: classify by the authority the task needs, not by who received it; mail claiming to be from Microsoft is A3, escalate only, verified in the audit log. Triage branches three ways: a blue card for A0 and A1, the ITSM pipeline, where a manager approves and a connector action or help desk task executes; a violet card for A2 and A3, the IGA pipeline, where the owner approves, the IGO approves A3, and a connector or residual task executes; and a red card for out of scope, escalate, covering Conditional Access, directory roles and service principals."}
+![The front door the router feeds, from Book 15, Chapter 03: every source of work, machine-raised tickets included, lands in one triage queue and is routed by the authority the task needs.](../../images/diagrams/b15-day2-operations/art/ch03-one-front-door.png){#fig-ch03-one-front-door fig-alt="One Front Door: Every request lands in the same line. The web form: People fill it in. The old mailbox: It feeds the service desk. The machines: Alerts and leftover work. One line, one question: What kind of 'yes' does this need? Not who asked, and not who is shouting. Simple: The help desk does it. Needs an owner: The access team runs it. Not for us: Security or engineering. Simple requests are classes A0 and A1, in the ITSM pipeline. Requests that need an owner are A2 and A3, in the identity governance pipeline. The rest, such as Conditional Access and directory roles, are out of scope for the help desk."}
 
 ## Unit 2: The router (12 minutes)
 
@@ -68,6 +70,8 @@ Read the workbook chapter in this order:
 - [The routing file](../../project-plans/developer-workbooks/provider-notices/06-routing-to-owners-and-ticket-to-machine-tasks.md#the-routing-file), [The payload](../../project-plans/developer-workbooks/provider-notices/06-routing-to-owners-and-ticket-to-machine-tasks.md#the-payload) and [Runs and state](../../project-plans/developer-workbooks/provider-notices/06-routing-to-owners-and-ticket-to-machine-tasks.md#runs-and-state).
 - [Dangers](../../project-plans/developer-workbooks/provider-notices/06-routing-to-owners-and-ticket-to-machine-tasks.md#dangers).
 - The kit's [Copilot prompts](https://github.com/WhalerMike/modernization-workbook/blob/main/examples/provider-notices/copilot-prompts.md): how the agency drafts and reviews its own routing at work, in Microsoft 365 Copilot Chat.
+
+![Why a notice needs an owner and not only an email.](../../images/diagrams/guides/art/notices-impl-one-email.png){#fig-notices-impl-one-email fig-alt="One Email to One Person: Is not a plan. Step 1, The provider sends an email: 'This ends in March' Step 2, To one person: Who set it up years ago. Step 3, They changed jobs: Nobody reads it. Step 4, March comes: It stops working. Collect it from the source, and give it to a team: Then it does not matter who left. The dates are made up."}
 
 ## Exercise: Lab 1, fixtures, no tenant (25 minutes)
 

@@ -4,7 +4,8 @@
 <desc id="figure-desc">What Names Do We Have? Module 1. Nobody can see it all on one screen. Step 1, Read every server: Names and addresses. Step 2, One did not answer? Find out why. Step 3, Look for old ones: And the same one twice. Step 4, Now you have a map: Plan from this, not from memory. When a name is wrong, it does not look like a name problem: It looks like a sign-in problem, or a slow app.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-dns-01-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/dns-dhcp-ipam/01-read-the-naming-plane.md</fmw:used-in>

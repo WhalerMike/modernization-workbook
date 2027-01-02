@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 15"
 series-order: 5
 review-status: approved
-reviewed-sha256: 648e4a4733ddef042fd8e19fa69a384554fae73ee474d0e77262922837a29073
-last-reviewed: 2026-12-02
+reviewed-sha256: 893e33927d845d1d195b4564c6e9eb2a375b6893d491b6889fa7586a3ad031ce
+last-reviewed: 2027-01-01
 ---
 # Module 5: AWS Health and the support plan {.unnumbered}
 
@@ -17,6 +17,8 @@ last-reviewed: 2026-12-02
 **Watch:** the narrated deck for this module (about 13 minutes, captions): [▶ Watch](../../presentations/watch.html?v=Training_PN_Module_5_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_PN_Module_5_Narrated.mp4) · [Deck source](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-pn-module-5) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-pn-module-5/Training_PN_Module_5_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-pn-module-5/Training_PN_Module_5_Narrated.vtt). The deck files join the next edition.
 
 **Also:** the chapter's narrated tour, about 12 minutes: [▶ Watch](../../presentations/watch.html?v=DW_PN_04_AWS_Health_Narrated).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-pn-05-opening.png){#fig-tr-pn-05-opening fig-alt="AWS: Check Your Support Plan First: Module 5. Without the right one, the door is closed. Step 1, Check the plan: Does it let us read this? Step 2, Three small rights: Only to read. Step 3, Read the notices: For each account. Step 4, Sort them: Theirs, and our guess. AWS only keeps them for 90 days: Read them each week, and keep your own copy."}
 
 ## Introduction (3 minutes)
 

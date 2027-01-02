@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Every Database Asks AD Who You Are: Ten modules, about 8 hours 45 minutes with the first labs. Part 1, Look: Modules 1 and 2. Which ones do we keep?; How do people get in? Part 2, Change: Modules 3 to 5. Give the server a cloud ID; New logins beside the old; End the old way, NTLM. Part 3, The rest: Modules 6 to 8. Groups; Apps; Certificates. Part 4, Prove: Modules 9 and 10. Is it still right?; Put it in place for real. One database at a time: And always with a way back. Do not fix a database you are about to throw away.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-dp-path</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/data-platform/index.md</fmw:used-in>

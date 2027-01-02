@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 15"
 series-order: 2
 review-status: approved
-reviewed-sha256: 62c8a984f34a682e4620c8a09028099a60f2ae4422442b8314ad56d8c7886dc8
-last-reviewed: 2026-12-02
+reviewed-sha256: e473db27c08a6b6ae2d24c0a67c88e9cb1d658a77182025125ce8868e64a9528
+last-reviewed: 2027-01-01
 ---
 # Module 2: Azure Service Health and alerts {.unnumbered}
 
@@ -17,6 +17,8 @@ last-reviewed: 2026-12-02
 **Watch:** the narrated deck for this module (about 14 minutes, captions): [▶ Watch](../../presentations/watch.html?v=Training_PN_Module_2_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_PN_Module_2_Narrated.mp4) · [Deck source](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-pn-module-2) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-pn-module-2/Training_PN_Module_2_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-pn-module-2/Training_PN_Module_2_Narrated.vtt). The deck files join the next edition.
 
 **Also:** the chapter's narrated tour, about 12 minutes: [▶ Watch](../../presentations/watch.html?v=DW_PN_01_Notice_Record_Azure_Service_Health_Narrated).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-pn-02-opening.png){#fig-tr-pn-02-opening fig-alt="Azure: Nobody Calls You: Module 2. Unless you set the alarm. Step 1, Azure posts it: In Service Health. Step 2, We read it: Once a week or more. Step 3, Set an alarm everywhere: One rule does it for all. Step 4, Someone says yes: Then the rule goes in. A new subscription has no alarm: Unless a rule puts one there."}
 
 ## Introduction (3 minutes)
 

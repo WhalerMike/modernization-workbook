@@ -4,7 +4,8 @@
 <desc id="figure-desc">How Far Off Are We Today? Module 4. Count first. Fix second. Step 1, Ask HR: Who works here? Step 2, Ask the directory: Who has an account? Step 3, Line them up: By employee number. Step 4, Write down the number: This is where you start. Two counts that looked at different things: Cannot be compared. The tool will say no.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-ttm-04-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/ticket-to-machine/04-sources-and-starting-drift.md</fmw:used-in>

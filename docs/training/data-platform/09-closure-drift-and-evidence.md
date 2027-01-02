@@ -8,14 +8,16 @@ research-book: "Book 06"
 series-order: 9
 date-modified: 2026-11-25
 review-status: approved
-reviewed-sha256: 38cf66df01525f63e4319db4d33abceb5d810fad4621176a85e3f4c1d8782d9a
-last-reviewed: 2026-12-02
+reviewed-sha256: 14f20568855d65e7257e362f449adb4fe68e324b19f837d43011aa29712253ee
+last-reviewed: 2027-01-01
 ---
 # Data Platform, Module 9: Closure, Drift and Evidence {.unnumbered}
 
 **Learning path:** [Data Platform and SQL Server Identity](index.md) · Module 9 of 10 · 55 minutes · Runbook [R09](../../books/b06-data-platform/r09-continuous-monitoring-and-closure.md) · Workbook [Chapter 09](../../project-plans/developer-workbooks/sql-server-identity/09-closure-drift-and-evidence.md)
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-dp-module-9) · [▶ Watch](../../presentations/watch.html?v=Training_DP_Module_9_Narrated) (about 12 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_DP_Module_9_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-dp-module-9/Training_DP_Module_9_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-dp-module-9/Training_DP_Module_9_Narrated.vtt).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-dp-09-opening.png){#fig-tr-dp-09-opening fig-alt="Is It Still Right? Module 9. One click can undo months of work. Step 1, Five things must be true: All at once. Step 2, Look on a schedule: Not just one time. Step 3, Someone made an old login: It slipped back. Step 4, Fix it, and write it down: The assessor decides. The best we can say is 'ready for the assessor': We never say 'closed'"}
 
 ## Unit 1: Introduction
 

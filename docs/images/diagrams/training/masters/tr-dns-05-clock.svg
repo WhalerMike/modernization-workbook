@@ -4,7 +4,8 @@
 <desc id="figure-desc">One Bad Check Starts the Clock Again: You need enough good days in a row. Step 1, Day 1: Good. Step 2, Day 2: Good. Step 3, Day 3: It failed. Step 4, Back to day 1: Fix it. Count again. No check at all counts as a bad one: If nobody looked, we do not know.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-dns-05-clock</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/dns-dhcp-ipam/05-move-authority-zone-by-zone.md</fmw:used-in>

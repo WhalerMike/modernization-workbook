@@ -8,14 +8,16 @@ research-book: "Book 06"
 series-order: 3
 date-modified: 2026-11-25
 review-status: approved
-reviewed-sha256: c915de9a6ad3a82b57cbca040e9aa9b68cdb42235caef4c1c30185c1a531093d
-last-reviewed: 2026-12-02
+reviewed-sha256: 2f82bebdaa32503e197dfe76387e2ef991aba8f9f002e48b43688e90a9199494
+last-reviewed: 2027-01-01
 ---
 # Data Platform, Module 3: Arc and the Engine's Identity {.unnumbered}
 
 **Learning path:** [Data Platform and SQL Server Identity](index.md) · Module 3 of 10 · 55 minutes · Runbook [R04](../../books/b06-data-platform/r04-arc-deployment-and-managed-identity.md) · Workbook [Chapter 03](../../project-plans/developer-workbooks/sql-server-identity/03-arc-and-the-engines-identity.md)
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-dp-module-3) · [▶ Watch](../../presentations/watch.html?v=Training_DP_Module_3_Narrated) (about 12 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_DP_Module_3_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-dp-module-3/Training_DP_Module_3_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-dp-module-3/Training_DP_Module_3_Narrated.vtt).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-dp-03-opening.png){#fig-tr-dp-03-opening fig-alt="Give the Server a Cloud ID: Module 3. No ID, no cloud sign-in. Step 1, Connect it to Azure Arc: The server stays where it is. Step 2, It gets an ID: Azure looks after it. Step 3, Turn it on for the database: It is off at first. Step 4, Check it: Then move the logins. You do not have to wait: People can sign in to the database this way before they can sign in to the server this way."}
 
 ## Unit 1: Introduction
 

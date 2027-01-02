@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. &quot;Done&quot; Is Not Enough: Seven modules, and all of them run on a laptop. Part 1, Learn the loop: Modules 1 and 2. The five steps; Who may do what? Part 2, Get ready: Modules 3 and 4. One writer for each fact; How far off are we today? Part 3, Do the work: Modules 5 and 6. A problem becomes a task; Look again before you close. Part 4, Prove it: Module 7. A package for the security officer. Two products are used as the example: ServiceNow (The front door and the record); SailPoint (Who has access to what). A task closes when the system is right. Not when someone types &quot;done.&quot;</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-ttm-path</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/ticket-to-machine/index.md</fmw:used-in>

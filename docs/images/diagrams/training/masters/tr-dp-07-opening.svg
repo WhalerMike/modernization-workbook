@@ -4,7 +4,8 @@
 <desc id="figure-desc">There Is a Password in That File: Module 7. How each app connects. Step 1, Find the line: Each app has one. Step 2, Is there a password in it? Or an old account? Step 3, Change one word: &quot;Use your own ID&quot; Step 4, No password left: Nothing to steal. First, three things must be ready: Look at the list. Then change the line.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-dp-07-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/data-platform/07-the-application-chain.md</fmw:used-in>

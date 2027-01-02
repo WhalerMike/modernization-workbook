@@ -4,7 +4,8 @@
 <desc id="figure-desc">Give the Server a Cloud ID: Module 3. No ID, no cloud sign-in. Step 1, Connect it to Azure Arc: The server stays where it is. Step 2, It gets an ID: Azure looks after it. Step 3, Turn it on for the database: It is off at first. Step 4, Check it: Then move the logins. You do not have to wait: People can sign in to the database this way before they can sign in to the server this way.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-dp-03-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/data-platform/03-arc-and-the-engines-identity.md</fmw:used-in>

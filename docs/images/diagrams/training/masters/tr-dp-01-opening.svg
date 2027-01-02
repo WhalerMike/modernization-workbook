@@ -4,7 +4,8 @@
 <desc id="figure-desc">Which Ones Do We Keep? Module 1. Twenty years of databases. Not all of them matter. Step 1, Does anyone use it? No visits in 400 days? Step 2, Is it too old? It may not work with the cloud. Step 3, Who needs it? What breaks without it? Step 4, Keep, join or retire: The owner decides. Could not read one? Do not guess. Put it on the &quot;look again&quot; list.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-dp-01-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/data-platform/01-the-estate-and-the-consolidation-gate.md</fmw:used-in>

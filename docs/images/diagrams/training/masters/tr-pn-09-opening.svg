@@ -4,7 +4,8 @@
 <desc id="figure-desc">Practice, Then Turn It On: Module 9. This one is for the people who will run it. Step 1, Fill in your settings: For test, and for production. Step 2, Practice on a laptop: With made-up notices. Step 3, Read the real ones: In test. Step 4, Turn it on: When the list says &quot;go&quot; It makes only one change in a cloud: The Azure alarm rule. And only after someone says yes.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-pn-09-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/provider-notices/09-deploying-to-test-and-production.md</fmw:used-in>
