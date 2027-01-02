@@ -147,6 +147,14 @@ Whatever the answer, a higher class is a different axis from feature availabilit
 
 [Chapter 11](11-the-authorization-package.md) shows where each output lands in the authorization package.
 
+## Key takeaways
+
+1. Start with a register of excluded features, each with a citation, not with a perimeter.
+2. Probe the tenant to find out what actually works.
+3. An in-boundary equivalent does part of what the missing feature did, so say what it doesn't cover.
+4. Documented exceptions come in two kinds, with different owners.
+5. Raising the certification class doesn't restore an excluded feature.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 08 — Who Owns the Boundary](08-who-owns-the-boundary.md) · [Book index](index.md) · [Next: Chapter 10 — Alternative Collaboration Paths →](10-alternative-collaboration-paths.md)

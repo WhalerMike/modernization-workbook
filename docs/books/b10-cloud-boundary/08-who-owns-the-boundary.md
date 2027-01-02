@@ -168,6 +168,13 @@ Two notes. FedRAMP's guidance for packages hosted in USDA Connect says the agenc
 | The contract is a licensing matter | The SKU and the shared responsibility split are boundary decisions, written into the order by the contracting officer |
 | Asking the provider for more is a negotiation | Only the agency head or a delegate can require more than FedRAMP does, and FedRAMP is notified |
 
+## Key takeaways
+
+1. A cloud boundary has more owners than anything else in the workbook.
+2. The authorizing official decides the agency's boundary. Others do the work of drawing and keeping it.
+3. Inside the agency, the "customer" is at least two teams: the platform team and the workload team.
+4. Give every dimension of the boundary an owner, or a crossing can change it without anyone noticing.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 07 — The Landing Zone Front Door](07-the-front-door.md) · [Book index](index.md) · [Next: Chapter 09 — In-Boundary Equivalents and Documented Exceptions →](09-equivalents-and-exceptions.md)

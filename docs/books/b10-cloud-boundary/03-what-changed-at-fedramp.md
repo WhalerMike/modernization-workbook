@@ -172,6 +172,14 @@ The program draws five working conclusions from the rules. They are the workbook
 
 [Chapter 04](04-gcc-and-the-feature-gap.md) shows why the first of these matters for Microsoft 365 GCC in particular, and [Chapter 09](09-equivalents-and-exceptions.md) turns the second, third and fourth into an agency playbook. The explainer [Federal HR 2.0 Across Agencies and Boundaries](../explainers/hr2-shared-governance-fedramp-boundary.md) applies the rules to one Rev5 platform, the HR 2.0 Core HCM service, including when its scope has to become public.
 
+## Key takeaways
+
+1. FedRAMP's 2026 rules describe a cloud service by its obligations and its assessment scope, not by a perimeter.
+2. Scope turns on which resources are likely to handle federal customer data, not on topology.
+3. Most significant changes now come as a notice, not an approval. A change of certification class still needs a new assessment.
+4. Certification data comes to agencies as a feed through a trust center, so someone has to read it.
+5. Stop calling the provider's service "the boundary." The agency's system has its own.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 02 — The Invisible Boundary](02-the-invisible-boundary.md) · [Book index](index.md) · [Next: Chapter 04 — GCC and the Commercial Feature Gap →](04-gcc-and-the-feature-gap.md)

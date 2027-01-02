@@ -167,6 +167,14 @@ An agency will hold packages in more than one form for several years. Providers 
 | Provider change notices are informational | Each is reviewed against the boundary record, and the authorizing official decides whether it is a significant change |
 | The package is refreshed every three years | The probe, drift findings and provider data keep it current, in machine-readable form |
 
+## Key takeaways
+
+1. The provider's certification covers the service. The agency's package covers what the agency did with it.
+2. Keep the boundary as one named record that every other part of the package refers to.
+3. Say in each control narrative which pattern it follows, so an assessor can follow it.
+4. Boundaries move after signing, so review provider changes and your own on a schedule.
+5. Plan to hold packages in more than one form for several years.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 10 — Alternative Collaboration Paths](10-alternative-collaboration-paths.md) · [Book index](index.md) · [Next: Appendix A — What to Ask a Cloud Provider For →](appendix-a-what-to-ask-for.md)
