@@ -58,7 +58,9 @@ project:
     - "docs/images/covers/*.svg"
     # Every drawn diagram, linked or not: when a corrected image replaces one
     # (WD-006), its page stops linking the SVG, and its published address must stay.
-    - "docs/images/diagrams/*/svg/*.svg"
+    # The leading slash limits it to this folder. Without it, Quarto also matches
+    # the same path under archive/ and publishes the archived diagrams.
+    - "/docs/images/diagrams/*/svg/*.svg"
     - "docs/images/sql-server/diagrams/svg/*.svg"
     # Caption tracks and the manifest for the in-browser video players
     # (docs/presentations/watch.md, assets/fmw-video.lua). The MP4s stream
