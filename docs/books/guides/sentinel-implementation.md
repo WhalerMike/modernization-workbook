@@ -11,8 +11,9 @@ lifecycle_review: 2027-04-01
 research-status: draft
 research-type: implementation guide
 research-book: "Book 12"
-review-status: pending
-last-reviewed: 2026-12-16
+review-status: approved
+reviewed-sha256: 7527530503a85df705a3f1758f9fd22ec969aeefdfd8489dfcf466ec4c8bb2c3
+last-reviewed: 2027-01-01
 ---
 # Microsoft Sentinel: An Implementation Guide
 

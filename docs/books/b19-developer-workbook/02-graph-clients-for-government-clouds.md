@@ -14,8 +14,8 @@ lifecycle_review: 2027-04-01
 aliases:
   - /docs/project-plans/developer-workbooks/attribute-driven-migration/02-graph-clients-for-government-clouds.html
 review-status: approved
-reviewed-sha256: 23948b4e730fffae9f380eeef91cef8bc0b8049cd889a948db847ac0d17de380
-last-reviewed: 2026-12-02
+reviewed-sha256: 231c5c6187a6c6ca77e389a8358ab7ec9717e6642fd2ec3396c2b73f5aaa49c6
+last-reviewed: 2027-01-01
 ---
 # Chapter 02 — Graph Clients for GCC
 

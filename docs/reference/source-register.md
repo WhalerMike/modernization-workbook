@@ -6,10 +6,9 @@ doc-type: reference
 fmw-eyebrow: "Reference"
 date-modified: 2026-12-10
 review-status: approved
-reviewed-sha256: ea40fe22b178667d4767e8873896568e8919cce024228e9dc5da4a4a02dfb710
-last-reviewed: 2026-12-10
+reviewed-sha256: ab119acf1ba9f354405fbf0284a04edb2ab7577f755b39e6d99ebc7fce635108
+last-reviewed: 2027-01-01
 ---
-
 # Source Register {.unnumbered}
 
 <!-- Generated from data/source-register.json by scripts/source_watch/register.py. Don't edit this page. -->

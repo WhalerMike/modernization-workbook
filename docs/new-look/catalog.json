@@ -1873,7 +1873,7 @@
    "topics": [
     "Microsoft Sentinel"
    ],
-   "status": "Draft",
+   "status": "Approved",
    "family": "sentinel",
    "featured": false,
    "subjects": [
@@ -1910,7 +1910,7 @@
     "DNS, DHCP and IPAM",
     "Network and SD-WAN"
    ],
-   "status": "Not tracked",
+   "status": "Approved",
    "family": "network-diagnostics",
    "featured": false,
    "subjects": [
@@ -2120,7 +2120,7 @@
    "topics": [
     "Security Tool Selection"
    ],
-   "status": "Draft",
+   "status": "Approved",
    "family": "security-tool-selection",
    "featured": false,
    "subjects": [

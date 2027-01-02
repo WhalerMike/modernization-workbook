@@ -12,7 +12,9 @@ lifecycle_review: 2027-06-01
 research-status: draft
 research-type: implementation guide
 research-book: "Books 08, 09"
-last-reviewed: 2026-12-24
+review-status: approved
+reviewed-sha256: 6c4b8ed29b075caf70bfb78cd82c6813cfce508ad6293581a975e149fa93eb24
+last-reviewed: 2027-01-01
 ---
 # Network Path Diagnostics: Evidence Before Cause {.unnumbered}
 
