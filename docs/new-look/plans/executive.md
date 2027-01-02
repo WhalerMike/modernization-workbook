@@ -18,10 +18,10 @@ hide-description: true
 
 ## Week 2: why, and why now
 
-- [Book 00 — Orientation & Program](../../books/b00-orientation/index.md) (Book, 14 chapters, about 5 hr 4 min). Why modernize, and why now: the case for one governed program, how the workbook is organized, and the program's charter, principles, plan, projects and decision rights.
+- [Book 00 — Orientation & Program](../../books/b00-orientation/index.md) (Book, 14 chapters, about 5 hr 6 min). Why modernize, and why now: the case for one governed program, how the workbook is organized, and the program's charter, principles, plan, projects and decision rights.
 - [The One-Page Ask](../../books/guides/one-page-ask.md) (Companion guide, about 4 min). A fill-in page for the meeting where leadership approves the pre-flight.
 
-*Milestone 2: about 5 hr 8 min.*
+*Milestone 2: about 5 hr 10 min.*
 
 ## Week 3: the hard parts
 
@@ -29,5 +29,5 @@ hide-description: true
 
 *Milestone 3: about 4 hr 38 min.*
 
-**Whole plan:** about 9 hr 59 min of reading and video, plus the labs.
+**Whole plan:** about 10 hr 1 min of reading and video, plus the labs.
 
