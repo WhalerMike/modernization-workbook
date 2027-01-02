@@ -350,6 +350,14 @@ The control-by-control treatment, including the incident-response controls, is i
 Book 07 gives security operations the certificate alerts ([Chapter 05](../b07-pki/05-who-owns-the-certificate-estate.md)), so the CLM platform is a SIEM source like any other. Its syslog channel sends BSD, CEF or JSON over TCP with TLS, From release 26.2 the receiving collector's certificate must carry the channel's Host value exactly as configured: a DNS-name subject alternative name for a host name, an IP-address one for an address. Earlier releases checked the IP address the Host resolved to, so a certificate with only that IP address, which worked before, fails after an upgrade when the Host is a name.[^clm-syslog]
 
 
+## Key takeaways
+
+1. Stored logs are a record. The control is the rule that fires, the incident it opens and the closure someone can show.
+2. AU-6 asks for review, analysis and reporting, so storage alone doesn't meet it.
+3. An assessor wants the whole chain, from detection to response, for a real event.
+4. A connector that stops silently is worse than one that was never set up, so check that data still arrives.
+5. Decide how Sentinel and Defender XDR share the work, or the team triages everything twice.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 04 — Azure Platform and Microsoft 365 Audit Telemetry](04-platform-and-m365-telemetry.md) · [Book index](index.md) · [Next: Chapter 06 — Vulnerability Management →](06-vulnerability-management.md)

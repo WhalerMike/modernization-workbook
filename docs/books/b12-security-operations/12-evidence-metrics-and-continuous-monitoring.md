@@ -331,6 +331,14 @@ The metric set reaches each role on its own cadence. The frequencies are the wor
 | FedRAMP KSIs are the agency's pipeline | KSIs bind providers; the agency uses them as vocabulary and reviews providers' quarterly reports |
 | A finding closes when the ticket does | A finding closes on re-test evidence, or is carried by the authorizing official with an end date |
 
+## Key takeaways
+
+1. Continuous monitoring is a pipeline that keeps producing evidence, not a claim that monitoring happens.
+2. An assessor examines, interviews and tests, so prepare for all three.
+3. Start the metrics from the federal logging maturity model.
+4. Which storage tier holds the data decides what a retention number means.
+5. A finding closes only when the thing is fixed, with proof.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 11 — Detection Engineering and Response Automation](11-detection-engineering-and-response.md) · [Book index](index.md) · [Next: Appendix A — Requirements Mapping →](appendix-a-requirements-mapping.md)

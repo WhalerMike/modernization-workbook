@@ -436,6 +436,14 @@ Carry these into every assessment. The library and the playbooks do not claim pa
 
 The incident records, rule inventory and playbook run history these controls produce feed the evidence pipeline and metrics of [Chapter 12](12-evidence-metrics-and-continuous-monitoring.md).
 
+## Key takeaways
+
+1. Detection without a response shortens the time to know, not the time to contain.
+2. Keep detection rules as code, and test each one before it goes live.
+3. Match the response to the confidence of the detection, and gate the actions that could cause an outage.
+4. The incident response plan is assessed separately from the tools.
+5. In-boundary rules don't claim to equal what they replace.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 10 — Who Runs Security Operations](10-who-runs-security-operations.md) · [Book index](index.md) · [Next: Chapter 12 — Evidence, Metrics and Continuous Monitoring →](12-evidence-metrics-and-continuous-monitoring.md)

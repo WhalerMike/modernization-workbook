@@ -488,6 +488,14 @@ A finding this page addresses is ready for closure when every applicable state h
 
 All three emission paths now land in one workspace, with one verification loop and retention set to the baseline. [Chapter 05](05-from-log-warehouse-to-detection.md) turns these tables into detections, and [Chapter 12](12-evidence-metrics-and-continuous-monitoring.md) turns the coverage and liveness checks into continuous-monitoring evidence. The control-level detail for SIEM and detection is in [Vol III Book 06](https://github.com/WhalerMike/modernization-workbook/blob/main/docs/compliance/Vol_III_Book_06_SIEM_XDR_Detection.md).
 
+## Key takeaways
+
+1. The activity log shows what was done to a resource. Only resource logs show what was done inside it.
+2. Resource logs aren't collected by default. Use Azure Policy so that new resources send them too.
+3. Check that Microsoft 365 auditing is on, in Exchange Online PowerShell, and don't assume it.
+4. GCC has its own host for the Management Activity API.
+5. Audit retention follows each user's license, not the tenant's.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 03 — Identity Telemetry from Entra ID](03-identity-telemetry.md) · [Book index](index.md) · [Next: Chapter 05 — From Log Warehouse to Detection: SIEM and XDR →](05-from-log-warehouse-to-detection.md)
