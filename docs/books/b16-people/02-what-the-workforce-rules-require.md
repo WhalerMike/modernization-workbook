@@ -193,6 +193,13 @@ Three common claims go further than the sources do.
 | "The rules require certification" | Certification as evidence of competence; a per-role definition of "qualified" set as program design where it helps |
 | OPM's 2004 audience categories read literally | The categories mapped to today's roles, with non-cyber roles covered by awareness and role-based modules |
 
+## Key takeaways
+
+1. Federal law asks the agency to know which positions do cyber work and to train the people in them.
+2. OPM's rule sets training by audience, so one course for everyone doesn't meet it.
+3. The NICE Framework gives a shared vocabulary for the work and for coding positions.
+4. No civilian source here requires an employee to hold a particular industry certification.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 01 — People, Not Tools, Close the Gap](01-people-close-the-gap.md) · [Book index](index.md) · [Next: Chapter 03 — The Compliance Track →](03-the-compliance-track.md)

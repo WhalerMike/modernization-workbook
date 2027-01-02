@@ -328,6 +328,14 @@ The training changes as fast as the products do. Microsoft renamed Azure AD, put
 | Waves on fixed dates | Waves on date ranges, held when registration, training completion or ticket volume misses its threshold |
 | Accessibility checked after launch | Section 508 conformance designed in, reviewed by the 508 program manager, with alternative sign-in methods offered up front |
 
+## Key takeaways
+
+1. Every user will sign in differently, so the agency should teach them before the change does.
+2. Users keep their mail, their files and most of their applications. How they prove who they are changes.
+3. Tell users what the help desk will never ask, because attackers pose as the help desk.
+4. Make reporting easy. It's what makes users part of the defense.
+5. Every module has to be accessible, and it has to change when the products do.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 06 — Vendor Training and Lab Environments](06-vendor-training-and-labs.md) · [Book index](index.md) · [Next: Chapter 08 — Who Owns Workforce Readiness →](08-who-owns-workforce-readiness.md)

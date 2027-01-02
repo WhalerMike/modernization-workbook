@@ -150,6 +150,14 @@ The book after this one, [Book 17, AI Identity Governance](../b17-ai-identity/in
 | The tool is the control | The tool enforces the rule; a trained person makes the decision the rule depends on |
 | Training owned by the training office alone | The training lead owns the curriculum, and each gate's approver signs for training readiness ([Chapter 08](08-who-owns-workforce-readiness.md)) |
 
+## Key takeaways
+
+1. Tools enforce the controls, and people keep them.
+2. Each book moves a decision from one person to another, and that change has to be taught.
+3. Education builds the mental model. Training teaches the work. Education comes first.
+4. Leaving training to the end costs more than starting it early.
+5. Training belongs in each gate's readiness check, and it's a control with evidence of its own.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Book index](index.md) · [Next: Chapter 02 — What Federal Workforce Rules Require →](02-what-the-workforce-rules-require.md)

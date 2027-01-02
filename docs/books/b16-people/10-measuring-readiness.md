@@ -153,6 +153,14 @@ Every threshold in this chapter is the workbook's recommended design, offered as
 | Training evidence and readiness reporting built separately | One record from the same sources, serving AT-4 evidence and the gate decision |
 | Targets copied from another program | Baselines from the pilot, adjusted wave by wave, with unmeasured targets labeled as such |
 
+## Key takeaways
+
+1. Completing a course isn't the same as being able to do the job.
+2. Measure competence where a role carries risk.
+3. Use signals from outside the training system, such as help desk trends and sign-in method registration.
+4. Workforce readiness is one of the criteria at every gate.
+5. The targets are starting points. Replace them after the pilot.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 09 — Building and Running the Curriculum](09-building-and-running-the-curriculum.md) · [Book index](index.md) · [Next: Appendix A — The Curriculum Map: Role, Book and Track →](appendix-a-curriculum-map.md)

@@ -152,6 +152,14 @@ Whatever the tier, every lab closes in four steps. The learner places the artifa
 - **Vendors not verified were removed.** The earlier catalog also listed training from Juniper, Netskope, Splunk, Elastic, SANS, ISC2, Tenable, Qualys, OpenSSF, the Linux Foundation, ISACA and IAPP. Certification bodies are covered in [Chapter 05](05-assessment-and-certification.md#industry-certifications). The others weren't checked for this chapter and were left out; an agency that runs those products can add them after checking each on the vendor's own site.
 - **No lab command depends on a program-specific tool.** The earlier catalog ended every lab with a command for one specific evidence tool. This chapter describes the step by what it does, so it holds whatever tooling the agency uses.
 
+## Key takeaways
+
+1. The books teach what to do and why, vendors teach their products, and labs give people a safe place to practice.
+2. A vendor course earns its place by mapping to a procedure in the books.
+3. Use the free federal sources first.
+4. A commercial sandbox doesn't show how a feature behaves in a government cloud.
+5. Every lab ends with its evidence filed and the check run again.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 05 — Assessment and Certification](05-assessment-and-certification.md) · [Book index](index.md) · [Next: Chapter 07 — End-User Training for the Modernized Estate →](07-end-user-training.md)

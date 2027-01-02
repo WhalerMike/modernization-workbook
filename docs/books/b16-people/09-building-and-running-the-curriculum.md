@@ -208,6 +208,14 @@ In steady state the curriculum settles into a cycle, by design: refresh training
 | AD-era courses left in the catalog after AD retires | Retired with the system, at G5 |
 | Completions kept wherever the course ran | One system of record, assigned from the roster, with course versions and assessment results |
 
+## Key takeaways
+
+1. Tie the curriculum to the roadmap, so training arrives just before people need it.
+2. Each gate lists who has to be trained before it opens.
+3. Every wave runs the same training cycle, timed against its enforcement date.
+4. Build instructors inside the program, because a few experts can't reach every division.
+5. When a book changes, the module that teaches it changes too.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 08 — Who Owns Workforce Readiness](08-who-owns-workforce-readiness.md) · [Book index](index.md) · [Next: Chapter 10 — Measuring Readiness and Evidencing It →](10-measuring-readiness.md)

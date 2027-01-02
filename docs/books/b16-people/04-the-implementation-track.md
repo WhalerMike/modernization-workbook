@@ -269,6 +269,13 @@ Each course page on Microsoft Learn carries the self-paced modules for its exam 
 The CLM platform owner is a role Book 07 assigns ([Chapter 05](../b07-pki/05-who-owns-the-certificate-estate.md)); the implementation track can add a server-certificate lab that renews a certificate through the platform and installs it with a driver ([Book 07, Appendix C](../b07-pki/appendix-c-anatomy-of-the-clm-platform.md)).
 
 
+## Key takeaways
+
+1. A build is finished when it works and its evidence has landed where an assessor can read it.
+2. Every engineer takes the foundations module and the modules for their own work.
+3. Some modules depend on others: address first, then identity, then transport, then data.
+4. The capstone carries one module from start to finish, evidence included.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 03 — The Compliance Track](03-the-compliance-track.md) · [Book index](index.md) · [Next: Chapter 05 — Assessment and Certification →](05-assessment-and-certification.md)

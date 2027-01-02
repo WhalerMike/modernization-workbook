@@ -182,6 +182,14 @@ Two uses follow, both the workbook's recommended design. First, an industry cert
 
 "Not yet" is deliberate. A capstone that doesn't pass goes back with the scored sheet and is resubmitted; the record shows both attempts, so the agency can see where its curriculum, not just its candidates, needs work. [Chapter 09](09-building-and-running-the-curriculum.md) uses those results to revise the curriculum.
 
+## Key takeaways
+
+1. The program certifies what a person can show, not what they attended.
+2. One four-level scale applies to every rubric.
+3. The compliance capstone covers all eight areas. The implementation capstone covers one in depth.
+4. "Not yet" sends the work back with its score sheet, and both attempts stay on record.
+5. The recommended credentials expire after 12 months.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 04 — The Implementation Track](04-the-implementation-track.md) · [Book index](index.md) · [Next: Chapter 06 — Vendor Training and Lab Environments →](06-vendor-training-and-labs.md)
