@@ -360,6 +360,14 @@ A finding this page addresses is ready for closure when every applicable state h
 5. **Telemetry has a ceiling.** What reaches the SIEM is bounded by what the cloud boundary lets the tenant see.
 6. **The vendor's path changes.** Tutorials, gallery entries and risk scores change continuously; the observation that the vendor path never asks the authorization question should be re-checked, not assumed.
 
+## Key takeaways
+
+1. Connecting an outside service takes minutes, so ask the authorization question before anyone configures it.
+2. The gate has to be the agency's own. The application gallery shows every commercial app, whether or not the agency may use it.
+3. Restricting consent controls who can approve an application, not whether the service is authorized.
+4. Record the verdict first. One collected afterward is a rationalization.
+5. Count the integrations you already have, and review them on a schedule.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 05 — The Service Catalogs: ITSM and Teams Telephony](05-the-service-catalogs.md) · [Book index](index.md) · [Next: Chapter 07 — The CMDB and Asset Identity →](07-the-cmdb-and-asset-identity.md)

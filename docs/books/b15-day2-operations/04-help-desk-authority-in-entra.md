@@ -298,6 +298,14 @@ A finding this page addresses is ready for closure when every applicable state h
 - **Attack chain interrupted:** a social-engineering call to the help desk that ends in a reset or a new method for the caller (Initial Access, Credential Access), and one technician's account used to take over others (Privilege Escalation, Lateral Movement)
 :::
 
+## Key takeaways
+
+1. The role the help desk holds should decide whose account it can change, not the caller on the line.
+2. Scope help desk roles to an administrative unit, and hold them as eligible.
+3. Prove who the person is before any credential action, because the help desk is a common target.
+4. Any task that could hand over an identity needs a second approver.
+5. Every action leaves a ticket and an audit record that can be joined.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 03 — Intake, Triage and Routing](03-intake-triage-and-routing.md) · [Book index](index.md) · [Next: Chapter 05 — The Service Catalogs: ITSM and Teams Telephony →](05-the-service-catalogs.md)

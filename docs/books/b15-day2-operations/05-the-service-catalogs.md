@@ -246,6 +246,13 @@ The catalog only works if the roles behind it stay separate. The workbook's reco
 - Teams baseline coverage depends on the assessment tool's Teams checks.
 - The approval gates and the five-verb checks are the workbook's recommended design. They are a defensible reading of SP 800-53, not the only one, and an agency's authorizing official may set different gates.
 
+## Key takeaways
+
+1. Every routine change arrives as a typed request, gets an approval and leaves evidence.
+2. Every identity change is one of five verbs: add, move, change, delete or reset.
+3. Telephony follows the same path, and it carries emergency address duties as well.
+4. The emergency address check is only as good as the building data behind it.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 04 — Help Desk Authority in Entra ID](04-help-desk-authority-in-entra.md) · [Book index](index.md) · [Next: Chapter 06 — SaaS Integration Governance →](06-saas-integration-governance.md)

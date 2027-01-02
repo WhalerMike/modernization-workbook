@@ -515,6 +515,14 @@ As with the compliance application, the agency should use what its platforms shi
 | Human-only closures disappear into the totals | They are counted, reviewed weekly and either evidenced or reopened |
 | SI-6 is claimed because the harnesses look like it | At Moderate the harnesses are presented as CA-2 and CA-7 evidence; SI-6 is High-only |
 
+## Key takeaways
+
+1. Each step in the runbook leaves proof, and something checks on a schedule that the automation really ran.
+2. Resetting someone's authenticator is the highest-risk task on the desk. Never do it on an emailed request alone.
+3. Never run a command pasted from a request.
+4. Daily work produces most of the evidence. The longer cycles check that it still means what it says.
+5. Most of the frequencies are recommendations. The agency sets its own.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 11 — Attestation, Evidence and the Compliance Application](11-attestation-and-the-compliance-app.md) · [Book index](index.md) · [Next: Chapter 13 — Building Day-Two Automation In-House →](13-building-day-two-automation-in-house.md)
