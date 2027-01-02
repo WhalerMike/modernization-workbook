@@ -4,7 +4,8 @@
 <desc id="figure-desc">Is This Address Really Protected? Chapter 3. &quot;Yes&quot; is not enough. Follow it to the end. It reads: Each public address. And the network behind it. It checks: Is it in the plan?. Does it send logs?; Will an alarm go off? You get: A true number. How many of them are safe. There is an alarm, but it is turned off: That counts as no alarm. The protection is Azure DDoS Protection.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-azs-03-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/azure-security/03-ddos-protection.md</fmw:used-in>

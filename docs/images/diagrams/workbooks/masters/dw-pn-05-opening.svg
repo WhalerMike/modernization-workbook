@@ -4,7 +4,8 @@
 <desc id="figure-desc">Say What You Cannot See: Chapter 5. Google tells us about problems, and nothing else. It reads: Google&#x27;s problem list. For one project, or for all. It checks: What is missing?. No planned work; No security news here. You get: Records, and a gap list. The security officer gets both. No news from Google? It may be planned work that this tool cannot see.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-pn-05-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/provider-notices/05-google-cloud-personalized-service-health.md</fmw:used-in>

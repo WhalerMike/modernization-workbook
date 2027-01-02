@@ -4,7 +4,8 @@
 <desc id="figure-desc">One Cloud at a Time: Chapter 8. Do not turn on all five at once. Step 1, Is it ready? A check that only reads. Step 2, Turn on one cloud: Look at it. Then the next. Step 3, Pretend to send: For a week. Step 4, Now send: After someone says yes. Do not send anything on the first day: Or people get a hundred tasks, and stop reading them. A hundred is an example.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-pn-08-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/provider-notices/08-deploying-to-test-and-production.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">You Made a Private Door. Is It Used? Chapter 7. And did you close the public one? It reads: Each private door. Key Vault, for example. It checks: Three questions. Is there a door?; Does the name lead to it?; Is the public one closed? You get: What is still open. And what each vault is missing. The name still leads to the public door: Then people walk past your private one. The private door is a private endpoint. The name is its DNS record.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-azs-07-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/azure-security/07-private-link-dns-and-key-vault.md</fmw:used-in>

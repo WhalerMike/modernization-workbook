@@ -4,7 +4,8 @@
 <desc id="figure-desc">Which PCs Are Missing? Chapter 2. Defender cannot tell you. It has never met them. It reads: Two lists. Every PC we own; Every PC in Defender. It checks: Put them side by side. Is it in?; Is it awake?; Is it allowed to be out? You get: A ticket for each bad one. With an owner. Do not count with Defender&#x27;s own list: It will always say that you are doing well.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-xdr-02-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/defender-xdr/02-onboarding-coverage-and-sensor-health.md</fmw:used-in>

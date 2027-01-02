@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 6cbdb1df2f42300eafcf1319b59cb026ded21403ef074fa27fb0af6ae617c91f
-last-reviewed: 2026-11-18
+reviewed-sha256: 50c4144d33313e7235812551b177e6a9ce3aeffc438c73c456b76b32fe320df5
+last-reviewed: 2027-01-01
 ---
 # Chapter 07 — The Weekly Digest and Evidence
 
@@ -33,6 +33,8 @@ The digest and the evidence chain behind the guide's [G7 Digest and evidence](..
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-pn-07-opening.png){#fig-dw-pn-07-opening fig-alt="One Week, Two Readers: Chapter 7. Both read from the same run. It reads: A week of runs. What came in; What we sent. One page: For people who act. A weekly note in five parts. One folder: For people who check. Sealed records; Nobody can change one quietly. The weekly run stopped, and no one saw: So a missing week must show."}
 
 ## Goal and audience
 

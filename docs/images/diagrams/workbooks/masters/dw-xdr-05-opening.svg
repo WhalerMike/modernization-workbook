@@ -4,7 +4,8 @@
 <desc id="figure-desc">Who Has This One? Chapter 5. A hole with no owner stays open. It reads: Weak spots and attacks. On every PC. It checks: Is there a name on it?. How long has it waited?; Was it late? You get: Each one goes to someone. And the late ones. One tool is not in GCC: Write that down. Do not say &quot;all clear.&quot; The tool is Microsoft Security Exposure Management.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-xdr-05-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/defender-xdr/05-exposure-and-incidents.md</fmw:used-in>

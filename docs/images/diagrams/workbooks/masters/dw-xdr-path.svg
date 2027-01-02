@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Is Defender Doing What We Decided? Nine chapters of checks. The code only reads. Part 1, Start: Chapters 1 and 2. Who can look?; Is every PC in? Part 2, Stop attacks: Chapters 3 and 4. Is it on?; Watch, warn, block. Part 3, Act: Chapters 5 to 7. Who has this one?; Our own alarms; What may it do alone? Part 4, Prove it: Chapters 8 and 9. Each month; Test, then production. Almost every chapter has two labs: Lab 1 (On your laptop, with made-up PCs); Lab 2 (In a test tenant). A setting in the portal protects nobody. A setting on the PC does.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-xdr-path</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/defender-xdr/index.md</fmw:used-in>

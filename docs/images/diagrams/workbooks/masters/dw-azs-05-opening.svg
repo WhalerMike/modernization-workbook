@@ -4,7 +4,8 @@
 <desc id="figure-desc">Can They Walk Around the Front Door? Chapter 5. Your server must say no to everyone else. It reads: Each server in the back. Who can reach it? It checks: Only our Front Door?. The tag says: a Front Door; The header says: ours. You get: The open ones. And what to test by hand. Anyone can have a Front Door: So check for yours, by its ID. The tag is the AzureFrontDoor.Backend service tag. The header is X-Azure-FDID.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-azs-05-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/azure-security/05-front-door-application-gateway-and-the-origin.md</fmw:used-in>

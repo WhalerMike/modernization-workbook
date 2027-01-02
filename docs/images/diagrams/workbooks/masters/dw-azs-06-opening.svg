@@ -4,7 +4,8 @@
 <desc id="figure-desc">Does the Traffic Go Past the Guard? Chapter 6. A guard on an empty road stops nobody. It reads: The roads, and the firewall. One road for each network. It checks: Two questions. Does the road go to the guard?; Does the guard say no? You get: How many go past it. And a change to read first. The map says one thing: The real road may be different. Test it on a running machine.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-azs-06-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/azure-security/06-azure-firewall-and-egress.md</fmw:used-in>

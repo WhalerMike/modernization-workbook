@@ -4,7 +4,8 @@
 <desc id="figure-desc">It Reads Each Week. It Writes Once. Chapter 9. Be careful with the one write. Step 1, Give it read rights: That is all it needs. Step 2, Run it in test: Keep the proof. Step 3, The one write: It has a fingerprint. Step 4, Each week, in production: Someone reads it. The plan changed after someone said yes? The fingerprint is different. It will not run.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-azs-09-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/azure-security/09-deploying-to-test-and-production.md</fmw:used-in>

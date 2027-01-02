@@ -4,7 +4,8 @@
 <desc id="figure-desc">Four Words for Every Database: Chapter 1. Keep. Join. Retire. Look again. It reads: Every database we found. Who uses it? How old is it? It checks: The rules. Is anything in the way?; Do we know enough? You get: One word, and a reason. And a sealed file. It looks like nobody uses it: Maybe it just started again yesterday. Check first. A restart clears the usage counters.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-sql-01-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/sql-server-identity/01-the-estate-and-the-consolidation-gate.md</fmw:used-in>

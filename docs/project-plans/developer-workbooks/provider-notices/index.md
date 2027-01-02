@@ -19,12 +19,14 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: f6d04965f2a163e072939a0bff69887a73f9644a9fbacae41505befc02722575
-last-reviewed: 2026-12-02
+reviewed-sha256: f40b3209107bdac8234ea77ce51b55dea83adc962b15f6a79c5848d0eb5e4510
+last-reviewed: 2027-01-01
 ---
 # Building Provider Notices {.unnumbered}
 
 *A developer workbook for the provider notices implementation guide*
+
+![The workbook in one picture.](../../../images/diagrams/workbooks/art/dw-pn-path.png){#fig-dw-pn-path fig-alt="Chapter overview. Build One Inbox for Five Clouds: Eight chapters. Part 1, Collect: Chapters 1 to 5. Azure and Microsoft 365; Oracle and AWS; Google. Part 2, Send: Chapter 6. Each one gets an owner. Part 3, Show: Chapter 7. A weekly note, and proof. Part 4, Go live: Chapter 8. Test, then production. Every notice becomes the same kind of record: What, when, who (So one tool can read them all). Read it from the cloud itself. Not from an email."}
 
 ::: {.callout-important appearance="default"}
 ## Status: approved

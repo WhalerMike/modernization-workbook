@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 11731726283dece5eaa995c090e8c0a6f41a2a67b6179be1789633d4e9d63fe4
-last-reviewed: 2026-12-02
+reviewed-sha256: 922288ff262f5d0a12b170903d3d3a466de4f281481fcc8064f3a1879ed0c9e0
+last-reviewed: 2027-01-01
 ---
 # Chapter 02 — The Public Exposure Register
 
@@ -33,6 +33,8 @@ The code behind the guide's [Step 2, the public exposure inventory](../../../boo
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-azs-02-opening.png){#fig-dw-azs-02-opening fig-alt="What Can the Internet See? Chapter 2. And who put it there? It reads: Everything with a public door. This week, and last week. It checks: What is new?. Who owns it?; Is it guarded? You get: One row for each door. No owner? It gets a flag. This list would help a thief: Do not put it where others can read it."}
 
 ## Goal and audience
 

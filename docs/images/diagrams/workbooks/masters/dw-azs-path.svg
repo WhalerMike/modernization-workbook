@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Read Azure Every Week: Nine chapters. The code looks. It almost never changes anything. Part 1, Look: Chapters 1 and 2. Is the base right?; What can the internet see? Part 2, Guard the front: Chapters 3 to 5. Floods; Bad requests; The back door. Part 3, Guard the inside: Chapters 6 and 7. What goes out; Private doors and keys. Part 4, Keep it: Chapters 8 and 9. What is different?; Test, then production. The code writes one thing in Azure: One set of rules, only watching (And only after someone says yes). If nobody reads it back, it is only a wish.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-azs-path</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/azure-security/index.md</fmw:used-in>

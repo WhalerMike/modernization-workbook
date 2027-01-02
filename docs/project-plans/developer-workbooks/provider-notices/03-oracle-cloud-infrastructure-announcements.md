@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 17feb7683d37a19968d510dd0d6aaf57dc654576115f0257f84fdda3d08c91c4
-last-reviewed: 2026-11-18
+reviewed-sha256: f5c87d9fd1f34c757049433b15df4857a2793e45bb98041ab5f7c95c1b2ea11e
+last-reviewed: 2027-01-01
 ---
 # Chapter 03 — Oracle Cloud Infrastructure Announcements
 
@@ -33,6 +33,8 @@ The OCI collector behind the guide's [G3 Oracle Cloud Infrastructure](../../../b
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-pn-03-opening.png){#fig-dw-pn-03-opening fig-alt="Only the Last One in the Chain: Chapter 3. Oracle sends a new notice when a plan changes. It reads: Every Oracle notice. And the things it touches. It checks: Is it part of a chain?. Keep the newest; Drop the older ones. You get: One record. With Oracle's own date to act. Does your HR system run there? Tell HR before the work starts, not after."}
 
 ## Goal and audience
 

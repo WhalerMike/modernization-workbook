@@ -4,7 +4,8 @@
 <desc id="figure-desc">Did It Slip Back? Chapter 9. Check it again and again. It reads: Two runs. Before, and now. It checks: Are all the rules true?. What got worse? You get: A record for each database. And a task for each slip. It says &quot;ready for the assessor&quot;: It does not say &quot;closed.&quot; The assessor decides that.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-sql-09-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/sql-server-identity/09-closure-drift-and-evidence.md</fmw:used-in>

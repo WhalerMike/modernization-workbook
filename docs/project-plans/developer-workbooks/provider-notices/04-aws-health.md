@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: e86a2a3c616df43ca550d458e0c1baae713e2b1fe3989e1354b1f1474167da83
-last-reviewed: 2026-11-09
+reviewed-sha256: 13fad255f1671be10f3692adad400fcb09ce6868cbbdaa592ae47f084659ed51
+last-reviewed: 2027-01-01
 ---
 # Chapter 04 — AWS Health
 
@@ -33,6 +33,8 @@ The AWS collector behind the guide's [G4 AWS Health](../../../books/guides/provi
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-pn-04-opening.png){#fig-dw-pn-04-opening fig-alt="Three Rights, and No More: Chapter 4. What AWS needs from you. First: Your support plan. The wrong one? No answers. Then: Three read rights. Not the big ready-made set. You get: What will stop, and when. Ten at a time; AWS says so, or we do. A government account? Ask at the government address, or you get nothing. The ready-made set is the AWSHealthFullAccess policy. The government partition is AWS GovCloud (US)."}
 
 ## Goal and audience
 

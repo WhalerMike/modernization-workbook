@@ -4,7 +4,8 @@
 <desc id="figure-desc">Is It Stopping Them, or Just Counting? Chapter 4. The web firewall has two settings. It reads: Every web firewall. And each site on the internet. It checks: Which setting?. Detect: it only writes it down; Prevent: it stops them. You get: The command to switch. A person runs it. A site with no firewall at all: This check finds those too.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-azs-04-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/azure-security/04-the-web-application-firewall.md</fmw:used-in>

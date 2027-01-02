@@ -4,7 +4,8 @@
 <desc id="figure-desc">What Can the Internet See? Chapter 2. And who put it there? It reads: Everything with a public door. This week, and last week. It checks: What is new?. Who owns it?; Is it guarded? You get: One row for each door. No owner? It gets a flag. This list would help a thief: Do not put it where others can read it.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-azs-02-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/azure-security/02-the-public-exposure-register.md</fmw:used-in>

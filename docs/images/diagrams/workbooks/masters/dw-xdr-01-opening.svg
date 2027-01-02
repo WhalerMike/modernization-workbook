@@ -4,7 +4,8 @@
 <desc id="figure-desc">Who May Look Inside Defender? Chapter 1. Check the door before you go in. It reads: Who has which role. And the role plan. It checks: Is it the same?. Did someone add a right?; Is this the right tenant? You get: What does not match. And what each chapter needs. The code can only read: If someone adds a write, a test stops it.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-xdr-01-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/defender-xdr/01-access-and-the-graph-read-path.md</fmw:used-in>

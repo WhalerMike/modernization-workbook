@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 813939afb4c8602063066a5bdda3eb3c42f1cc500606c80dab7123cf9a51eae3
-last-reviewed: 2026-11-18
+reviewed-sha256: a904d8fbc83f8a7e7031f46c2732bbb34bd34be88836889e635aab5469e81479
+last-reviewed: 2027-01-01
 ---
 # Chapter 05 — Google Cloud Personalized Service Health
 
@@ -33,6 +33,8 @@ The Google Cloud collector behind the guide's [G5 Google Cloud](../../../books/g
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-pn-05-opening.png){#fig-dw-pn-05-opening fig-alt="Say What You Cannot See: Chapter 5. Google tells us about problems, and nothing else. It reads: Google's problem list. For one project, or for all. It checks: What is missing?. No planned work; No security news here. You get: Records, and a gap list. The security officer gets both. No news from Google? It may be planned work that this tool cannot see."}
 
 ## Goal and audience
 

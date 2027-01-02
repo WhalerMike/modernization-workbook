@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Build One Inbox for Five Clouds: Eight chapters. Part 1, Collect: Chapters 1 to 5. Azure and Microsoft 365; Oracle and AWS; Google. Part 2, Send: Chapter 6. Each one gets an owner. Part 3, Show: Chapter 7. A weekly note, and proof. Part 4, Go live: Chapter 8. Test, then production. Every notice becomes the same kind of record: What, when, who (So one tool can read them all). Read it from the cloud itself. Not from an email.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-pn-path</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/provider-notices/index.md</fmw:used-in>

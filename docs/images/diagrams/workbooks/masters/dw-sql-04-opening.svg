@@ -4,7 +4,8 @@
 <desc id="figure-desc">Is It Safe to Turn the Old One Off? Chapter 4. Silence is not a yes. It reads: Old login, new login. Which one takes its place? It checks: Did the new one work?. Did we see it sign in?; Is the old one quiet? You get: The commands to run. You read each line first. Turning it off does not throw anyone out: People who are signed in stay in.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-sql-04-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/sql-server-identity/04-entra-logins-and-the-parallel-run.md</fmw:used-in>

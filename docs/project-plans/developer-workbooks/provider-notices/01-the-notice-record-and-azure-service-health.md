@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 4a1359fd6c60e9e16fa1b90f35ea37e3ac936803fb73e16c87f50a11becaad32
-last-reviewed: 2026-11-18
+reviewed-sha256: 3329d215bd01c68d9b8835d5f7c3fd96b8324b7705f5cb74fc824b638152161a
+last-reviewed: 2027-01-01
 ---
 # Chapter 01 — The Notice Record and Azure Service Health
 
@@ -33,6 +33,8 @@ The record every notice becomes, and the Azure collector that fills it, behind t
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-pn-01-opening.png){#fig-dw-pn-01-opening fig-alt="One Shape for Every Notice: Chapter 1. Start with Azure. It reads: Azure Service Health. For every subscription. It checks: What kind is it?. Must someone act?; By what day?; Who says so? You get: One record for each. The same for all five clouds. One problem, twenty subscriptions: Count it one time, not twenty. Twenty is an example."}
 
 ## Goal and audience
 
