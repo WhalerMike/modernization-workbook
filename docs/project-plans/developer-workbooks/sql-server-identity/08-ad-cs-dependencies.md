@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 834d6951b12e3e073c0046a630cb8e8160a692edd019bcde893bcb03e1d34dcf
-last-reviewed: 2026-12-02
+reviewed-sha256: a7d79963661cc09789a085468d97a2af515f637b3577e37330f69150e418331a
+last-reviewed: 2027-01-01
 ---
 # Chapter 08 — AD CS Dependencies
 
@@ -22,6 +22,8 @@ last-reviewed: 2026-12-02
 ## In this chapter
 The code behind [Book 06, Chapter 22](../../../books/b06-data-platform/22-where-sql-server-touches-adcs.md) and [Runbook R10](../../../books/b06-data-platform/r10-certificate-discovery-for-adcs.md). [Book 07](../../../books/b07-pki/index.md) owns the decision: which issuer serves which certificate, and the lifecycle platform that renews them ([Chapter 04](../../../books/b07-pki/04-the-target-pki.md#the-issuer-decision-for-internal-server-certificates)). This chapter doesn't restate it. It reads R10's inventory and says, for each certificate, its class, whether an enterprise AD CS CA issued it, and how long it has left. Lab 1 runs on the kit's five fictional certificates. Lab 2 runs R10's reads on one test instance and its host, saves them in the fixture's shape by hand, and changes nothing.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sql-08-opening.png){#fig-dw-sql-08-opening fig-alt="What Did the Old Server Sign? Chapter 8. Find out before you turn it off. It reads: Every certificate. That a database uses. It checks: Who signed it?. When does it end?; What is it for? You get: What to do with each one. For the certificate team. It says 'none': The database may still be using one. Look again. An empty registry value means SQL Server picks a certificate by itself or makes one."}
 
 ## Goal and audience
 

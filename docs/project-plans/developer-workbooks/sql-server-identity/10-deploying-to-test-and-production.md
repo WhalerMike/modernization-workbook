@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 29963079d7f2acd4024ac6289fea0df9cca96a05756e0263d802ff992dc4bad0
-last-reviewed: 2026-11-25
+reviewed-sha256: 1b0438c72103e2e0ad9749918c63bc2bc7b48cf5dbb55c7f09c9d861a5919243
+last-reviewed: 2027-01-01
 ---
 # Chapter 10 — Deploying to Test and Production
 
@@ -27,6 +27,8 @@ The runbook that takes one instance's login migration from plan to production: s
 ## Not run against a live instance
 Every command below has been run as a dry run on the kit's example settings (`deploy/settings.test.example.json` and `deploy/settings.production.example.json`), and by the kit's Pester tests. None has been run with `-Apply` against a live instance. The output shown is from those dry runs on November 24, 2026; the dates inside it are the fixtures'. Run the test stage first, read every file you approve, and keep the evidence.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sql-10-opening.png){#fig-dw-sql-10-opening fig-alt="One Database, From Start to End: Chapter 10. The same commands in test and in production. Step 1, Make the plan: Seal it. Step 2, Add new logins: Next to the old ones. Step 3, Use both: Watch. Step 4, Old ones off: Wait 30 days. Step 5, Go or no go? Then the next one. Keep one emergency way in: In case the new way does not work."}
 
 ## Before you start
 

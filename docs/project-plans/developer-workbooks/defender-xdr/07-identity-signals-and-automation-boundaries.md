@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 3154c3f3e550b219cb193baf465fc1851397f08625996b99d7eaff69c1b24c90
-last-reviewed: 2026-12-02
+reviewed-sha256: d32e98cfcb18bd2c8e59dfade55186038fc7ed614372c84285daedf18a6f0a67
+last-reviewed: 2027-01-01
 ---
 # Chapter 07 — Identity Signals and Automation Boundaries
 
@@ -33,6 +33,8 @@ The code behind the guide's [G8 Identity and cloud-app signals](../../../books/g
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-xdr-07-opening.png){#fig-dw-xdr-07-opening fig-alt="What May It Do by Itself? Chapter 7. Someone decided this. Do the settings agree? It reads: What Defender may do alone. For PCs; For servers. It checks: What did we decide?. Who may it never touch?; Who said so? You get: Where they are different. And sensors that went quiet. It turned off your emergency account: Put that account on the 'never' list first. The function is automatic attack disruption. Emergency access accounts are excluded from it."}
 
 ## Goal and audience
 

@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 77413475467af7bdf0795e3094e38a527ed6088c7bc0f5e0142479bb02c9fa3b
-last-reviewed: 2026-12-02
+reviewed-sha256: ee45820871038a123c59cffdf62adb014eab486157ee622f009289fb9ab76469
+last-reviewed: 2027-01-01
 ---
 # Chapter 04 — Attack Surface Reduction: Audit, Warn, Block
 
@@ -33,6 +33,8 @@ The code behind the guide's [G4 Attack Surface Reduction](../../../books/guides/
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-xdr-04-opening.png){#fig-dw-xdr-04-opening fig-alt="Which Rule Can Move This Week? Chapter 4. From watch, to warn, to block. It reads: What each rule caught. In each group of PCs. It checks: Is it ready to move?. Would it stop good work?; Can this rule warn? You get: The next setting. Ready to copy; For someone to approve. Do not move it because it is Monday: Move it because it is ready. The rules are attack surface reduction rules. Some rules have no warn mode."}
 
 ## Goal and audience
 

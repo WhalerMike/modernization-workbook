@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: da4864fc39b3d592958e97ef7f989141b0963dcae6e0083658d770afd0076b99
-last-reviewed: 2026-12-02
+reviewed-sha256: 1b17f4a90ad8305ffbb3702a788284334b7826a945b814bc942d71a9f6d25a55
+last-reviewed: 2027-01-01
 ---
 # Chapter 01 — Access and the Graph Read Path
 
@@ -33,6 +33,8 @@ The code behind the guide's [G1 Service architecture and access](../../../books/
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-xdr-01-opening.png){#fig-dw-xdr-01-opening fig-alt="Who May Look Inside Defender? Chapter 1. Check the door before you go in. It reads: Who has which role. And the role plan. It checks: Is it the same?. Did someone add a right?; Is this the right tenant? You get: What does not match. And what each chapter needs. The code can only read: If someone adds a write, a test stops it."}
 
 ## Goal and audience
 

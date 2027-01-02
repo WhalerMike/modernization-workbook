@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: cffaaca347553ea38174e4a52870a73f93c80af6b1912086ec08059375a9f6ee
-last-reviewed: 2026-12-02
+reviewed-sha256: c3f5bed35992efcf16338cb6e20036041085319ea8aab45d1c74bf1b3701d2d3
+last-reviewed: 2027-01-01
 ---
 # Chapter 02 — The Authentication Audit
 
@@ -22,6 +22,8 @@ last-reviewed: 2026-12-02
 ## In this chapter
 The code behind [Runbook R03](../../../books/b06-data-platform/r03-the-authentication-audit.md) and the audit [Book 06, Chapter 07](../../../books/b06-data-platform/07-the-authentication-audit.md) describes, read as [Chapter 08](../../../books/b06-data-platform/08-reading-the-audit.md) says. You start with the catalog views and server properties Learn documents, then read `Get-SqlLoginCensus` and `Get-SqlAuthFinding`. Lab 1 audits a fictional snapshot of four instances, reads the manifest and reruns the audit thirty days later. Lab 2 reads a test instance with the kit's SELECT-only exporter and audits it. The engine's service account is reported here; converting it isn't this chapter's work.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sql-02-opening.png){#fig-dw-sql-02-opening fig-alt="Who Can Get In, and How? Chapter 2. Ask each database we keep. It reads: Every login. With a password?; From Windows? It checks: What must be fixed first?. The worst one on top. You get: A list for each database. Run it again in 30 days. You see only what you may see: If your login is too small, the list is too short."}
 
 ## Goal and audience
 

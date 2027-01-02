@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 398f872cc8cca61f9233caaad72419c7ef3ce9b4a0fa915190fd34d9ac2856e3
-last-reviewed: 2026-12-02
+reviewed-sha256: bc87175bf6bdfda0db19e7bce43bf4592a1cbd5a4f369850d540ed9e32b7bc67
+last-reviewed: 2027-01-01
 ---
 # Chapter 06 — NTLM and the SPNs
 
@@ -22,6 +22,8 @@ last-reviewed: 2026-12-02
 ## In this chapter
 The code behind [Book 06, Chapter 14](../../../books/b06-data-platform/14-ntlm-and-the-patterns-that-generate-it.md)'s connection patterns, the discovery phase of [Chapter 15](../../../books/b06-data-platform/15-the-three-phases-of-ntlm-elimination.md), and [Runbook R06](../../../books/b06-data-platform/r06-ntlm-detection-and-remediation.md). You start with what Learn gives you: the SPN formats, the table of what happens for each SPN state, and `setspn`. Then you read the kit's NTLM audit and the fix file it writes. Lab 1 runs it on the fictional estate's day-1 and day-30 snapshots. Lab 2 queries a test domain's SPNs read-only, snapshots a test instance, runs the audit, and shows the SPN fix as a change with its back-out.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sql-06-opening.png){#fig-dw-sql-06-opening fig-alt="Why Is It Still NTLM? Chapter 6. Find each one, and the reason. It reads: Every connection. On day 1, and day 30. It checks: Is the name right?. Missing?; There twice?; On the wrong account? You get: One line to fix each name. A person runs it, later. Do not run the file all at once: Read each line. One wrong name can stop a program. The name is the service principal name, SPN."}
 
 ## Goal and audience
 

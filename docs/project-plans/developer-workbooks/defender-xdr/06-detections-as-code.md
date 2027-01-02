@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 36fc6762df7030448c2e4d7af505986504e3214ea113082137b6d7e1a24d6d57
-last-reviewed: 2026-12-02
+reviewed-sha256: bae4c527198fc32ca06f0a0259980f1349bbc5bc1f7097a2b861fc1451730258
+last-reviewed: 2027-01-01
 ---
 # Chapter 06 — Detections as Code
 
@@ -33,6 +33,8 @@ The code behind the guide's [G7 Advanced hunting and detections as code](../../.
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-xdr-06-opening.png){#fig-dw-xdr-06-opening fig-alt="Does Your Alarm Ring? Chapter 6. Test it with something bad, and something good. It reads: Your alarms, as files. Someone read each one. It checks: Two tests. Bad thing: it must ring; Good thing: it must not. You get: A plan to sign. With a fingerprint. An alarm someone made in the portal: Nobody checked it. Find it, and put it in a file."}
 
 ## Goal and audience
 

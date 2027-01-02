@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 3ea58631c6caa6f8a896ec1bc675fe8af4e27287424f847f8ed9d63d9007621b
-last-reviewed: 2026-12-02
+reviewed-sha256: 47643f23e7e3be045a6d7d63e5b502f7bdf328faa91b707bebb34e12e27d7c73
+last-reviewed: 2027-01-01
 ---
 # Chapter 05 — Groups, Roles and the Perimeter
 
@@ -22,6 +22,8 @@ last-reviewed: 2026-12-02
 ## In this chapter
 The code behind [Book 06, Chapter 16](../../../books/b06-data-platform/16-groups-roles-and-membership.md)'s four group patterns, [Chapter 17](../../../books/b06-data-platform/17-dynamic-membership-delegation-and-privilege.md)'s rules for dynamic membership and privilege, and Phase 1 of [Runbook R07](../../../books/b06-data-platform/r07-groups-aus-and-the-conditional-access-perimeter.md). You start with what Learn gives you: dynamic membership rules, the Graph group properties, PIM for Groups and Conditional Access for SQL sign-ins. Then you read the kit's group map. Lab 1 maps the fictional estate's five groups and shows the guard on a privileged dynamic group. Lab 2 lists a test tenant's groups with Microsoft Graph PowerShell, read-only, and compares them with the map.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sql-05-opening.png){#fig-dw-sql-05-opening fig-alt="What Takes the Place of This Group? Chapter 5. And who keeps it right? It reads: Every old group. That can open a database. It checks: What kind is it?. A rule can fill it; Or a person must ask. You get: The new group for each. One group, one job. A group with a lot of power: Never let a rule fill it."}
 
 ## Goal and audience
 

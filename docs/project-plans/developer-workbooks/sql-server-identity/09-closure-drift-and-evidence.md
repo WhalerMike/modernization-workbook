@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: b67d7f9b5d0831b30d282a3f018ac817c1a946cf678fa8b8f950b7e5b6b31c4b
-last-reviewed: 2026-12-02
+reviewed-sha256: 3e947640e5d58ae36cd1e4d47f5b7ecc05ac0577d4f506aaded3480a9f37c742
+last-reviewed: 2027-01-01
 ---
 # Chapter 09 — Closure, Drift and Evidence
 
@@ -22,6 +22,8 @@ last-reviewed: 2026-12-02
 ## In this chapter
 The code behind [Book 06, Chapter 20](../../../books/b06-data-platform/20-the-closure-condition.md), [Chapter 21](../../../books/b06-data-platform/21-what-done-looks-like.md) and [Runbook R09](../../../books/b06-data-platform/r09-continuous-monitoring-and-closure.md). You start with what Microsoft documents about the settings the conditions read. Then you read `Get-SqlClosureRecord`, which projects one audit run onto Chapter 20's field set, and `Compare-SqlAuditRun`, which compares two runs. Lab 1 runs both on the day-1 and day-30 fixtures. Lab 2 schedules the audit snapshot, the closure record and the drift check against one test instance, with removing the schedule as the back-out.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sql-09-opening.png){#fig-dw-sql-09-opening fig-alt="Did It Slip Back? Chapter 9. Check it again and again. It reads: Two runs. Before, and now. It checks: Are all the rules true?. What got worse? You get: A record for each database. And a task for each slip. It says 'ready for the assessor': It does not say 'closed.' The assessor decides that."}
 
 ## Goal and audience
 

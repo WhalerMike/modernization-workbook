@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: b616e013ab68f64d10f109a621f9a0e0c9092a1903c1c0c2ee08064ccccf3abc
-last-reviewed: 2026-12-02
+reviewed-sha256: 0329b759b43aa4f468299967246b167f9b59c7b6d1ac16b6afce4983eb40be4a
+last-reviewed: 2027-01-01
 ---
 # Chapter 03 — Prevention Through Audit
 
@@ -33,6 +33,8 @@ The code behind the guide's [G3 Endpoint prevention](../../../books/guides/defen
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-xdr-03-opening.png){#fig-dw-xdr-03-opening fig-alt="Ask the PC, Not the Portal: Chapter 3. The portal says what you wanted. The PC says what you have. It reads: The settings on each PC. Read on the PC itself. It checks: Where should it be?. Only watching?; Or stopping things? You get: The PCs that are behind. Group by group. No answer from a PC? Do not count it as good."}
 
 ## Goal and audience
 

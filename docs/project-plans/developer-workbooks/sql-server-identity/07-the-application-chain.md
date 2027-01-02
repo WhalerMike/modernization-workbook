@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 974005096e748156f5ebd41d5e54f31039603a0da1fb13415292f64518c95149
-last-reviewed: 2026-12-02
+reviewed-sha256: deaa152d3fc7ad694a280eca315088de50706a208cbd4584b3ad83d6f1cd8892
+last-reviewed: 2027-01-01
 ---
 # Chapter 07 — The Application Chain
 
@@ -22,6 +22,8 @@ last-reviewed: 2026-12-02
 ## In this chapter
 The code behind [Book 06, Chapter 18](../../../books/b06-data-platform/18-the-four-class-pattern-for-applications.md), [Chapter 19](../../../books/b06-data-platform/19-connection-string-migration.md) and [Runbook R08](../../../books/b06-data-platform/r08-application-chain-and-connection-strings.md). You start with what Microsoft's driver pages give you: the Entra modes and the release that added each. Then you read `Find-SqlConnectionString`, which scans an application's configuration files, masks every stored password, and places each string on the database axis with a target mode. Lab 1 runs it on the kit's four fictional applications. Lab 2 scans a copy of one test application's configuration, checks the three gates, and changes that one string in a test environment, with the original kept as the way back.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sql-07-opening.png){#fig-dw-sql-07-opening fig-alt="Find the Password in the File: Chapter 7. Then make sure nobody else sees it. It reads: The settings of each app. Old files too. It checks: How does it connect?. With a password?; With Windows? You get: A, B, C, or done. A: change a setting; B: change the code; C: ask the seller. The report must never show the password: It covers each one before it writes."}
 
 ## Goal and audience
 

@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 41798f8aa3d8024c1d068eb2cf90e81c9cca9472aec4c400c94ece38e234786e
-last-reviewed: 2026-12-02
+reviewed-sha256: 2de69926d9063181d502d472f501290a548cb61997ac0587e19099f881deee86
+last-reviewed: 2027-01-01
 ---
 # Chapter 05 — Exposure and Incidents
 
@@ -33,6 +33,8 @@ The code behind the guide's [G5 Exposure management](../../../books/guides/defen
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-xdr-05-opening.png){#fig-dw-xdr-05-opening fig-alt="Who Has This One? Chapter 5. A hole with no owner stays open. It reads: Weak spots and attacks. On every PC. It checks: Is there a name on it?. How long has it waited?; Was it late? You get: Each one goes to someone. And the late ones. One tool is not in GCC: Write that down. Do not say 'all clear.' The tool is Microsoft Security Exposure Management."}
 
 ## Goal and audience
 

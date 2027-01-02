@@ -19,12 +19,14 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: f1db9ac354e793085b291c695d79431e560d53d1cfc57c36d234bb56c059f546
-last-reviewed: 2026-12-02
+reviewed-sha256: e54a4174a76a25b77fa8c7bba96fcebd7083356a7dc4b502128ac9fa39bcd598
+last-reviewed: 2027-01-01
 ---
 # Building SQL Server Identity {.unnumbered}
 
 *A developer workbook for Book 06, Data Platform: SQL Server Identity*
+
+![The workbook in one picture.](../../../images/diagrams/workbooks/art/dw-sql-path.png){#fig-dw-sql-path fig-alt="Chapter overview. Build It for Every Database: Ten chapters. One database at a time. Part 1, Look: Chapters 1 and 2. Keep it, or not?; Who can get in? Part 2, Change: Chapters 3 and 4. Give it a cloud ID; New login, then old one off. Part 3, The rest: Chapters 5 to 8. Groups, and old sign-ins; Apps; Certificates. Part 4, Prove it: Chapters 9 and 10. Is it still right?; Test, then production. What you run: It reads, and writes you a plan (A person reads the plan before anything changes). Count them all first. Then decide."}
 
 ::: {.callout-important appearance="default"}
 ## Status: draft, awaiting review
