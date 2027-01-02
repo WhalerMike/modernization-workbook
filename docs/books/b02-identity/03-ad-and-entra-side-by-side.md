@@ -252,6 +252,14 @@ The directory synchronization row is the one most programs get wrong. While Micr
 
 The languages mostly carry over. The protocols, the cryptography, the session unit, and the policy plane don't. A program that treats the move as swapping one admin tool for another will carry Active Directory's silent failures into the new estate: NTLM fallback that nobody audited, services that work only because a service principal name happens to be missing, and database logins that authenticate outside the directory entirely. Those dependencies don't show up in a user count or a group export. They show up when a domain controller is switched off. [Chapter 04](04-the-hidden-migration-surface.md) lays out where they hide, and [Chapter 05](05-delegation-without-ous.md) takes on the other concept that doesn't carry over: delegation through organizational units.
 
+## Key takeaways
+
+1. Identity has moved from directories and tickets to tokens and APIs.
+2. Active Directory grants access to a security identifier, so every permission that names one needs a plan.
+3. The old Windows protocols are being hardened and retired. Plans built on 2015 defaults misjudge both the risk and the breakage.
+4. Most languages carry over. The protocols, the cryptography, the session unit and the policy plane don't.
+5. Treating the move as a change of admin tool carries the old silent failures into the new estate.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 02 — The Structural Problem](02-the-structural-problem.md) · [Book index](index.md) · [Next: Chapter 04 — The Hidden Migration Surface →](04-the-hidden-migration-surface.md)

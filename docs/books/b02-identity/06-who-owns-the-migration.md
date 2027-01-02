@@ -218,6 +218,12 @@ A few non-Microsoft tools overlap parts of the assessment. The program treats th
 
 Put the two halves together and a pattern appears. Every native tool in this chapter has an owner in the matrix. Defender for Identity findings go to the CISO's organization. Group Policy analytics belongs to identity engineering working with endpoint management. ScubaGear results go to the ISSO's evidence. Entra ID Governance runs under identity engineering, with application owners and managers as reviewers. What no tool has, unless the program assigns it, is an owner for the gaps between them: the OU tree that nobody inventories, the trust nobody documented, and the drift that no single portal can see. That's the work the program builds and keeps, and it's why the governance pipeline needs a named owner as much as any Entra role does. [Chapter 07](07-read-only-discovery.md) starts that work with read-only discovery.
 
+## Key takeaways
+
+1. Active Directory let a few domain administrators own identity by default. The migration has to assign that ownership on purpose.
+2. Microsoft's tools do most of the individual pieces well. None of them connects the pieces into one correlated record.
+3. Every tool needs a named owner, and so does the record that joins their results.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 05 — Delegation Without OUs](05-delegation-without-ous.md) · [Book index](index.md) · [Next: Chapter 07 — Read-Only Discovery →](07-read-only-discovery.md)

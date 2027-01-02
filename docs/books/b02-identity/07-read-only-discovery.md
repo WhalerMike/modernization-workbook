@@ -139,6 +139,13 @@ Read-only queries change nothing, but they aren't invisible, and the output is s
 
 The workbook ships the read-only collectors for this stage as the tested Start Kit ([Appendix B](appendix-b-forest-assessment-module.md)); the assessment tooling kept with the source guide in the repository archive is history only, and shouldn't be reused. Chapter 08 covers the privileged assessment that fills the gaps.
 
+## Key takeaways
+
+1. Start with read-only access. It covers much of what the assessment needs, and nobody has to wait for privileged rights.
+2. Never claim coverage the assessment doesn't have. Record each gap and the narrowest right that would close it.
+3. The delegation request is read-only, specific and time-bound, and it never asks for rights that expose secrets.
+4. Tell security operations before you start, be gentle with the domain controllers, and protect the output as sensitive.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 06 — Who Owns the Migration](06-who-owns-the-migration.md) · [Book index](index.md) · [Next: Chapter 08 — Assessing the Forest →](08-assessing-the-forest.md)

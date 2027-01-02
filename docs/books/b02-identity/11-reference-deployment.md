@@ -182,6 +182,14 @@ A real engagement would measure the things this pattern is built to report:
 
 When engagement data can be released, those measurements replace the illustrative figures in this chapter.
 
+## Key takeaways
+
+1. Run as a governed sequence, the migration produces its authorization evidence as a byproduct.
+2. Discovery output isn't authoritative until it's normalized against one organizational registry.
+3. Each migration step leaves a record of who asked for it, who authorized it and what resulted.
+4. Validation compares the inventories taken before and after the move.
+5. The registry, the schemas and the evidence belong to the agency, not to the integrator.
+
 ## Where to go next
 
 This book ends with identity moved and governed. It doesn't answer where attribution should come from in the first place. In this chapter, Phase 2 resolved two thousand unattributed users by hand, because the HR system of record wasn't connected to identity. [Book 03, HR-Driven Identity](../b03-hr-identity/index.md) picks up at that point. It covers making the HR system the source of authority for workforce attributes, joiner-mover-leaver automation with Lifecycle Workflows, and an illustrative reference deployment of its own. For the SQL Server estate, continue with [Book 06, Data Platform: SQL Server Identity](../b06-data-platform/index.md) and its runbooks (R01 to R10).

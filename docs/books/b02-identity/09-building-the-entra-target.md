@@ -1274,6 +1274,14 @@ Every change made through the wizard is exported automatically to `%ProgramData%
 
 When Connect Sync is retired (Cloud Sync has taken over, or the forest is gone), uninstall it from **Control Panel** > **Uninstall a program** > **Microsoft Entra Connect**, choose **Remove**, and refresh.[^c09-connect-uninstall] Then remove the server, its database and its accounts, so it can't come back as a rogue server.
 
+## Key takeaways
+
+1. Entra ID reverses the old model: what an object says about itself decides which policies apply, not where it sits.
+2. Use Cloud Sync unless you need something only Connect Sync does, and run only one active Connect Sync server in a tenant.
+3. Turn on password hash synchronization everywhere, even where another sign-in method is still in use.
+4. Servers that stay on Connect Sync have a deadline of April 7, 2027 for the supported version and application-based authentication.
+5. Never switch a policy that targets all users from off straight to on. Confirm the emergency accounts can still sign in first.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 08 — Assessing the Forest](08-assessing-the-forest.md) · [Book index](index.md) · [Next: Chapter 10 — Migrating and Governing →](10-migrating-and-governing.md)

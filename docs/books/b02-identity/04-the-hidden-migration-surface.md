@@ -461,6 +461,14 @@ The output is a decision-ready inventory that feeds identity transformation sequ
 There is no single replacement CA. Book 07 keeps AD CS for domain controllers and LDAPS while the domain exists, issues internal server certificates from the retained AD CS through the CLM platform, and moves server issuance to a standalone AD CS issuing CA under the same root after the forest retires ([Book 07, Chapter 04](../b07-pki/04-the-target-pki.md#the-issuer-decision-for-internal-server-certificates)).[^clm-capi]
 
 
+## Key takeaways
+
+1. Eleven types of object depend on Active Directory. A typical plan covers the first five, and the other six are the hidden surface.
+2. Each dependent service gets its own adapter, with discovery, a target, a governed migration and its own validation.
+3. The three critical adapters fail silently, so they're dealt with before any Active Directory infrastructure is decommissioned.
+4. The sync engine finishes last, because it keeps Active Directory in production until every other adapter has moved.
+5. Every service category passes its validation gate before decommissioning is authorized.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 03 — Active Directory and Entra ID, Side by Side](03-ad-and-entra-side-by-side.md) · [Book index](index.md) · [Next: Chapter 05 — Delegation Without OUs →](05-delegation-without-ous.md)

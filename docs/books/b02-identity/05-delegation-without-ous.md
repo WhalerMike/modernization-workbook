@@ -258,6 +258,14 @@ $state | Export-Csv -Path .\au-actual-state.csv -NoTypeInformation
 
 [Chapter 10](10-migrating-and-governing.md) covers how drift findings feed remediation and evidence.
 
+## Key takeaways
+
+1. In Active Directory the OU tree was the delegation model. In Entra ID, scope has to be declared from governed attributes.
+2. Administrative units can't nest, they limit management and not visibility, and only some roles can be scoped to one.
+3. Groups that hold roles must be role-assignable, and a role-assignable group can't be dynamic.
+4. Restricted management is a decision for each unit. It makes a Global Administrator's bypass deliberate and audited, not impossible.
+5. Compare the registry and role matrix with the tenant on a schedule, and classify every difference.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 04 — The Hidden Migration Surface](04-the-hidden-migration-surface.md) · [Book index](index.md) · [Next: Chapter 06 — Who Owns the Migration →](06-who-owns-the-migration.md)
