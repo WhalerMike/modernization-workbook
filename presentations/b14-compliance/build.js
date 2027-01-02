@@ -460,7 +460,7 @@ And generate the package: machine-readable records, a disposition on every faili
 The next step needs no procurement. Fill the product inventory questionnaire against the estate as it is, verify each FedRAMP status on the day you record it, and decide every flag before the security plan is written.
 
 A promise is true on the day it's signed. Proof keeps showing itself. Book 14 has the detail, every claim footnoted. Thank you.`,
-  "Book 14, Chapters 01 (What leadership should take from this), 02 (How the program keeps the clock), 03 (How an agency uses the two together), 10 (The responsibility matrix) and 11 (What the authorizing official should find); Appendix B.");
+  "Book 14, Chapters 01 (Key takeaways), 02 (How the program keeps the clock), 03 (How an agency uses the two together), 10 (The responsibility matrix) and 11 (What the authorizing official should find); Appendix B.");
 }
 
 // ------------------------------------------------------------------ Backup

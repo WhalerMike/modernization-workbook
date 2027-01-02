@@ -248,7 +248,7 @@ One identity record per AI system that holds access, joined to its inventory ent
 Four honest limits sit beside it. It's program design: the controls behind each part are required, the model isn't. Not every AI system holds access; many use cases are analytic models run by people or features acting only through the user, and the record can simply say so. The counts are self-reported and use cases aren't systems. And the products are young, so every product statement here is a dated observation.
 
 The practical order follows from the blast radius: govern agents first, the systems that can act, then work outward to the ones that only answer.`,
-  "Book 17, Chapter 01 — \"What every AI identity needs,\" \"Honest limits,\" \"What leadership should take from this.\"");
+  "Book 17, Chapter 01 — \"What every AI identity needs,\" \"Honest limits,\" \"Key takeaways.\"");
 }
 
 // ================================================================== 6 Rule set

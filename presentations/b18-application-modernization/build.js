@@ -310,7 +310,7 @@ The workbook's recommendations are mainstream, with long support windows and lar
 Versions are a snapshot. Recent Spring Boot generations get about thirteen months of open-source support, so the platform needs a funded upgrade cadence, or the modernized portfolio becomes the next legacy one.
 
 A refactor happens through the strangler fig. A façade routes each request to the legacy application or a new service, functions move one at a time behind the same contract, and rollback stays possible until the legacy objects are removed.`,
-  "Book 18, Chapter 03 — The Target Reference Architecture (The layers and the choices; Services: Java and Spring Boot; Node.js where it fits; API-first with OpenAPI; Replacing incrementally: the strangler fig; Honest limits; What leadership should take from this).");
+  "Book 18, Chapter 03 — The Target Reference Architecture (The layers and the choices; Services: Java and Spring Boot; Node.js where it fits; API-first with OpenAPI; Replacing incrementally: the strangler fig; Honest limits; Key takeaways).");
 }
 
 // ------------------------------------------------------------------ What 3
@@ -341,7 +341,7 @@ So the move is three jobs, each with evidence: convert the schema, move the rows
 The proof is three independent checks: row counts, a checksum over canonicalized rows, and aggregates the business recognizes, computed separately on each side. No single check is enough, because each shares an assumption with what it checks; a checksum taken after a wrong transform agrees perfectly, and both are wrong.
 
 During coexistence, each table has one writer, and changes flow by change data capture or delta loads. Dual writes don't share a transaction, so the two stores drift. Pick the engine with the tools in view: only AWS's tools convert D B two to PostgreSQL.`,
-  "Book 18, Chapter 04 — Moving the Data (opening; Choosing the target engine; Type mapping; The conversion tools, October 2026; Proving that nothing was lost; Coexistence without dual writes; What leadership should take from this).");
+  "Book 18, Chapter 04 — Moving the Data (opening; Choosing the target engine; Type mapping; The conversion tools, October 2026; Proving that nothing was lost; Coexistence without dual writes; Key takeaways).");
 }
 
 // ------------------------------------------------------------------ What 4
@@ -366,7 +366,7 @@ During coexistence, each table has one writer, and changes flow by change data c
 AI fits in four places, ordered by what each can change. An assistive feature or a retrieval answer changes nothing by itself. Code modernization help produces a draft that goes through review and tests. An agent that calls tools can act.
 
 The design can't rely on the model refusing bad instructions; OWASP says there's no fool-proof prevention for prompt injection. So the guardrails sit outside the model: a tool allow-list, a step limit, an audit trail, and no write power. An agent that thinks a record should change files a proposal, and a person approves it.`,
-  "Book 18, Chapter 05 — Generative and Agentic AI in the Architecture (opening; Where AI fits; One provider-neutral model interface; The guardrails an agent needs; Tool protocols: the Model Context Protocol; What leadership should take from this).");
+  "Book 18, Chapter 05 — Generative and Agentic AI in the Architecture (opening; Where AI fits; One provider-neutral model interface; The guardrails an agent needs; Tool protocols: the Model Context Protocol; Key takeaways).");
 }
 
 // ------------------------------------------------------------------ What 5
@@ -432,7 +432,7 @@ And privacy and records come in at design review, not at authorization. A new da
 No federal rule requires an architecture review board, but A-130 and NIST's controls require what one produces. In the program's design, the board reviews and doesn't vote. The chief architect decides standards, patterns and exceptions. The application owner decides the disposition. The authorizing official alone accepts residual risk, and the CIO approves what the agency buys.
 
 There are four gates: disposition, design review, the pull request, and release. Two are meetings, because they need judgment once per application. Two are automation, because they run many times a day on protected branches and a pipeline that keeps its outputs. A program that runs the pull-request gate as a meeting will stall or stop running it. And every gate leaves evidence behind. The four gates belong to an application, and they run inside the five review gates of its system's life cycle that Book 14 sets up for PM-7, concept, design, build, deploy and operate, rather than beside them: disposition sits in concept, design review in design, the pull request in build and release in deploy, while operate has no application gate, because the system's continuous monitoring covers the running application and a re-triage reopens Gate 1. The mapping is the program's design.`,
-  "Book 18, Chapter 07 — Who Governs the Architecture (What federal policy asks for; The architecture review board; Four gates; Git and pipeline practice; How the gates become evidence; Responsibility matrix; What leadership should take from this; How the four gates sit inside the five life-cycle gates); Book 14, Chapter 05 (PM-7 life-cycle gates).");
+  "Book 18, Chapter 07 — Who Governs the Architecture (What federal policy asks for; The architecture review board; Four gates; Git and pipeline practice; How the gates become evidence; Responsibility matrix; Key takeaways; How the four gates sit inside the five life-cycle gates); Book 14, Chapter 05 (PM-7 life-cycle gates).");
 }
 
 // ------------------------------------------------------------------ How 1
@@ -487,7 +487,7 @@ It's honest about its limits. It's illustrative, not production code: synthetic 
 TOGAF's Architecture Development Method tells you the order: the triage is the business baseline, the reference architecture is the target, and the wave plan is the migration plan. Re-triage is change management, which starts the next cycle. Zachman's six-by-six grid tells you whether you've described everything. It isn't a method, and an empty cell is a question, not a defect.
 
 The requirement behind both is the architecture itself. A-130 asks for a baseline, a target and a transition plan, and NIST's controls carry that forward. No federal rule requires either framework. The mappings are the book's own reading, so file its artifacts as they are, and answer the assessor with those three.`,
-  "Book 18, Chapter 09 — Mapping the Work to TOGAF and Zachman (opening; What federal policy requires; The TOGAF Standard today; The Zachman Framework today; Using the mappings; What leadership should take from this).");
+  "Book 18, Chapter 09 — Mapping the Work to TOGAF and Zachman (opening; What federal policy requires; The TOGAF Standard today; The Zachman Framework today; Using the mappings; Key takeaways).");
 }
 
 // ------------------------------------------------------------------ How 3
@@ -557,7 +557,7 @@ And no agent writes to a system of record. Agents propose, people approve, servi
 The next step is small. Score a pilot set of thirty to fifty applications your architects already know, calibrate the rubric against their judgment, and pick a pilot wave with one representative hard case.
 
 Decide application by application. Book 18 has the detail, every claim footnoted. Thank you.`,
-  "Book 18, Chapters 01 (What leadership should take from this), 02 (Calibrating the rubric; What leadership should take from this), 04 (What leadership should take from this), 05 (What leadership should take from this) and 10 (Planning waves); index.");
+  "Book 18, Chapters 01 (Key takeaways), 02 (Calibrating the rubric; Key takeaways), 04 (Key takeaways), 05 (Key takeaways) and 10 (Planning waves); index.");
 }
 
 // ------------------------------------------------------------------ Backup

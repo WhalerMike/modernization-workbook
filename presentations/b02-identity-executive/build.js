@@ -166,7 +166,7 @@ Two labels run through the deck, as they do through the book. The responsibility
 What Book 02 accomplishes: a directory in which placement has become attributes and rules, delegation has moved to administrative units, and every service account has an owner and a target. Of the workbook's four tracks, it carries the directory side of the HR track and the service accounts on the non-person track; where people's attributes come from is Book 03, end-user devices and servers, the Intune and Arc tracks, are Book 05, and AI agents are Book 17.
 
 Every decision slide names the decision, its owner and when it's needed, and the last slide gathers them into one table.`,
-  "Book 02, index; Appendix A; Chapter 01 — Why Identity Matters (The argument in brief); Chapter 06 — Who Owns the Migration (The responsibility matrix).");
+  "Book 02, index; Appendix A; Chapter 01 — Why Identity Matters (Key takeaways); Chapter 06 — Who Owns the Migration (The responsibility matrix).");
 }
 
 // ------------------------------------------------------------------ Why 1
@@ -707,7 +707,7 @@ The CISO names an owner for the governance pipeline before discovery, sets the p
 And the security review board starts read-only discovery in week one, granting elevated access only through a narrow, time-bound request.
 
 None of this is a directory upgrade. Discover what Active Directory encodes, rebuild it explicitly in Entra ID, and prove it survived. Book 02 has the detail, with every claim footnoted. Thank you.`,
-  "Book 02, Chapter 01 (The argument in brief); Chapter 06 — Who Owns the Migration (The responsibility matrix); Chapters 04, 05, 07, 09, 10 and 11 (the decisions on each slide).");
+  "Book 02, Chapter 01 (Key takeaways); Chapter 06 — Who Owns the Migration (The responsibility matrix); Chapters 04, 05, 07, 09, 10 and 11 (the decisions on each slide).");
 }
 
 // ------------------------------------------------------------------ Backup

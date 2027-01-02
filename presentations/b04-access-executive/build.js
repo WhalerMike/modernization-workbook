@@ -171,7 +171,7 @@ I'll take four questions. Why access is a policy decision, and why standing priv
 Two labels run through the deck, as they do through the book. The tiers, durations, cadences and approval chains are program design: a starting posture each agency adapts, not a federal requirement. And product statements are as the book checked them, on October 20, 2026.
 
 Every decision slide names the decision, its owner and when it's needed, and the last slide gathers them into one table.`,
-  "Book 04, index; Chapter 01 — Access Is a Policy Decision (The argument in brief); Chapter 02 — Why Standing Privilege Fails (The argument in brief); Chapter 06 — Who Decides Access (Deciding isn't doing).");
+  "Book 04, index; Chapter 01 — Access Is a Policy Decision (Key takeaways); Chapter 02 — Why Standing Privilege Fails (Key takeaways); Chapter 06 — Who Decides Access (Deciding isn't doing).");
 }
 
 // ------------------------------------------------------------------ Why 1
@@ -722,7 +722,7 @@ The sponsor and CIO fund P2 and Governance licensing for the whole workforce, re
 The identity governance officer narrows the help desk to an assignments-only role, and tiers every application before anyone gets access. The CISO sets the credential rules for new apps, and application owners apply them. Uncompensated exceptions go to the authorizing official, for six months at most. And the repository becomes the only normal path, with every log streamed from day one.
 
 In Zero Trust, every access decision is a policy decision. Writing the policy down, testing it and proving it ran is how an agency knows who can reach what, and why. Book 04 has the detail, with every claim footnoted. Thank you.`,
-  "Book 04, Chapter 01 and Chapter 02 (The argument in brief); Chapter 06 — Who Decides Access (The responsibility matrix); Chapters 07–10; Book 02, Chapter 06 (responsibility matrix).");
+  "Book 04, Chapter 01 and Chapter 02 (Key takeaways); Chapter 06 — Who Decides Access (The responsibility matrix); Chapters 07–10; Book 02, Chapter 06 (responsibility matrix).");
 }
 
 // ------------------------------------------------------------------ Backup

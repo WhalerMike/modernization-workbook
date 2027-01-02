@@ -250,7 +250,7 @@ That's why assessment tools aren't a roadmap. ScubaGear verifies that a Microsof
 The program's sequence, which is design, puts assessment fifth of six: understand root causes, design the closing pattern, implement the mechanisms, govern the plan of action and decision rights, validate with the tools, then authorize on proof.
 
 The decision sits with the CIO and the executive sponsor, who own scope and funding in the program's model: fund the mechanisms that produce records, chiefly authoritative asset identity, cryptographic identity and one evidence contract, before the tools that measure them.`,
-  "Book 14, Chapter 01 (Why every control needs proof; Why assessment tools aren't a roadmap; What leadership should take from this); Chapter 10 (The CIO: scope and funding, the program's model).");
+  "Book 14, Chapter 01 (Why every control needs proof; Why assessment tools aren't a roadmap; Key takeaways); Chapter 10 (The CIO: scope and funding, the program's model).");
 }
 
 // ------------------------------------------------------------------ Why 4

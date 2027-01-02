@@ -12,7 +12,7 @@
 
 ## How it's built
 
-- **Decision-centered.** Fifteen slides end with a bar that states the decision, its owner and when it's needed, taken from the book's decision table and responsibility matrix (Chapter 07), its gate authorities (Chapter 10) and each chapter's "What leadership should take from this" list. Three context slides end with a takeaway instead. The closing slide gathers the decisions into one table.
+- **Decision-centered.** Fifteen slides end with a bar that states the decision, its owner and when it's needed, taken from the book's decision table and responsibility matrix (Chapter 07), its gate authorities (Chapter 10) and each chapter's "Key takeaways" list. Three context slides end with a takeaway instead. The closing slide gathers the decisions into one table.
 - **No configuration or code detail.** No schema mappings, pipeline settings, API definitions or test commands; Chapters 03, 04, 05 and 08 carry those.
 - **The whole book.** A slide for each of the portfolio argument, the six dispositions, the triage rubric, the target architecture, the strangler fig, proving the data, coexistence without dual writes, AI with an owner, compliance by design, privacy and records, the review board, the four gates, the reference implementation, TOGAF and Zachman, the waves and their funding.
 

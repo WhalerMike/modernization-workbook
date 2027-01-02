@@ -329,7 +329,7 @@ The triage record holds the disposition, the six scores and their confidence fla
 Calibration comes first. Before the rubric touches the portfolio, run it on a pilot set of thirty to fifty applications experienced architects already know well, and compare answers. Where they disagree, the weights or thresholds change, not the architects' judgment of those applications. Repeat it after the first wave, when there are real costs for each disposition.
 
 Leadership's job here is narrow and important: approve the rubric, not each decision. Agree the criteria, weights and rules once, then rule on the contested cases rule 7 sends up. And remember that retain isn't a failure; a portfolio where nothing is retained usually hasn't been triaged.`,
-  "Book 18, Chapter 02 — \"Step 3: owner review and the record,\" \"Calibrating the rubric,\" \"What leadership should take from this\"; Chapter 01 — \"A decision is evidence.\"");
+  "Book 18, Chapter 02 — \"Step 3: owner review and the record,\" \"Calibrating the rubric,\" \"Key takeaways\"; Chapter 01 — \"A decision is evidence.\"");
 }
 endModule("Module 1");
 
@@ -399,7 +399,7 @@ Java first. Java 25 is the current long-term support release; the Microsoft Buil
 Spring Boot's windows are shorter, and the table is Spring's own generations data. 4.2 is scheduled for November 2026 with a release candidate out. 4.1, current, loses open-source support July 31, 2027. 4.0 loses it at the end of 2026. And 3.5's open-source support already ended on June 30, 2026, though commercial support runs to 2032. So an application started on 3.5 already depends on commercial support for patches. Each recent generation has had about thirteen months of open-source support, which means a portfolio of Spring services needs an upgrade cadence built into the platform, not left to each project.
 
 Node.js: through version 26, even-numbered releases became LTS and odd ones expired after six months. From 27, one major a year, every one going LTS after six months as Current. Production should run only Active or Maintenance LTS. Node.js 24 entered maintenance on October 20, and 22 reaches end of life April 30, 2027. The leadership point: fund the upgrade cadence, or the modernized portfolio becomes the next legacy one.`,
-  "Book 18, Chapter 03 — \"Services: Java and Spring Boot,\" \"Node.js where it fits,\" \"Honest limits,\" \"What leadership should take from this.\"");
+  "Book 18, Chapter 03 — \"Services: Java and Spring Boot,\" \"Node.js where it fits,\" \"Honest limits,\" \"Key takeaways.\"");
 }
 
 // ================================================================== 12 Contracts and configuration
@@ -547,7 +547,7 @@ AWS's desktop Schema Conversion Tool covers Oracle, both Db2 platforms and SQL S
 Microsoft's SQL Server Migration Assistant comes in Db2 and Oracle editions, both at version 10.6. The Oracle edition's AI-assisted conversion, Copilot, has been generally available since 10.4, using the agency's own Azure OpenAI resource or a Microsoft-managed endpoint with Entra ID sign-in, and Microsoft says generated code must be reviewed, validated and tested. Ora2Pg, open source under GPL version 3, is at 25.0 from April 2025 and has no Db2 source.
 
 Three things shape the plan, and the callout has them. Note especially that AI-assisted options send source code to a model, which puts the endpoint, its region and its authorization inside the migration's boundary. The program treats AI-converted code as a draft a person reviews and validation tests.`,
-  "Book 18, Chapter 04 — \"The conversion tools, October 2026,\" \"Honest limits,\" \"What leadership should take from this.\"");
+  "Book 18, Chapter 04 — \"The conversion tools, October 2026,\" \"Honest limits,\" \"Key takeaways.\"");
 }
 
 // ================================================================== 17 Three checks
@@ -1070,7 +1070,7 @@ Leadership approves the rubric, not each decision: the criteria, weights and rul
 Five things to start on Monday that need no new platform. Build the inventory: an owner and a proposed disposition for every application. Calibrate the rubric on thirty to fifty applications your architects already know. Publish the approved-technology list with supported versions and end-of-support dates, and fail the build on a retired one. Before any cut-over, ask for the three results, row counts, a checksum and a reconciliation of totals the business recognizes, with every mismatch explained. And make it a design standard that no agent writes to a system of record: agents read and propose, people approve, services apply.
 
 The book's argument in one line: decide application by application, build the changed ones on one architecture, prove the data moved, govern the AI, and let the gates write the evidence. Chapters 01 through 10 carry the detail, every claim footnoted and dated. Thank you.`,
-  "Book 18, Chapters 02, 03, 04, 05, 06, 07 and 10, \"What leadership should take from this.\"");
+  "Book 18, Chapters 02, 03, 04, 05, 06, 07 and 10, \"Key takeaways.\"");
 }
 endModule("Module 4");
 

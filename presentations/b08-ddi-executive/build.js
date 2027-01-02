@@ -356,7 +356,7 @@ Second, encrypted DNS from devices and browsers to public resolvers, the bypass 
 Third, rogue DHCP. A rogue server handing out its own resolver can move a whole subnet past every control in one step, and in IPv6 rogue router advertisements can do the same. Active Directory authorization stops a misconfigured Windows server, not a rogue appliance; switch-level snooping and RA Guard do.
 
 The matrix splits deciding from doing on purpose. The DNS/DDI team decides what the edge points at; network engineering configures it; and the CISO decides rogue DHCP detection.`,
-  "Book 08, Chapter 05 — Edge Interception, Encrypted DNS and Rogue DHCP (SD-WAN DNS interception; Encrypted DNS and bypass controls; DHCP option 6 and rogue DHCP; What this chapter establishes); Chapter 08 (Decisions 1 and 2); Chapter 09 (Network engineering; responsibility matrix).");
+  "Book 08, Chapter 05 — Edge Interception, Encrypted DNS and Rogue DHCP (SD-WAN DNS interception; Encrypted DNS and bypass controls; DHCP option 6 and rogue DHCP; Key takeaways); Chapter 08 (Decisions 1 and 2); Chapter 09 (Network engineering; responsibility matrix).");
 }
 
 // ------------------------------------------------------------------ What 3
@@ -411,7 +411,7 @@ The book's answer is that the enterprise IPAM is the authority for address block
 Federation is what turns separate address managers into one inventory, which makes overlap detection, collision-free planning and reporting possible. It's also the address layer of the asset inventory: M-22-09 expects a complete inventory of every device the agency operates, and CISA's maturity model counts cloud network resources, DNS services included. And DDI is where dual-stack and IPv6-only address management happens, against M-21-07 milestones that have now passed.
 
 In the matrix, the address plan and top-level blocks are the DNS/DDI team's decision, and cloud teams allocate from delegated pools. Start with the next cloud network created.`,
-  "Book 08, Chapter 07 — Cloud Private Endpoints, SDN and IPAM Consistency (SDN–IPAM consistency across cloud providers and VMware; IPv6 lifecycle; What this chapter establishes); Chapter 01 (Hybrid cloud IPAM and DHCP); Chapter 09 (responsibility matrix: IPAM rows).");
+  "Book 08, Chapter 07 — Cloud Private Endpoints, SDN and IPAM Consistency (SDN–IPAM consistency across cloud providers and VMware; IPv6 lifecycle; Key takeaways); Chapter 01 (Hybrid cloud IPAM and DHCP); Chapter 09 (responsibility matrix: IPAM rows).");
 }
 
 // ------------------------------------------------------------------ What 5
