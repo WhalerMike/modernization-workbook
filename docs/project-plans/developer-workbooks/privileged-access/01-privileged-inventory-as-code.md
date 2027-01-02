@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: 9f6bef4bf6ec838d010872ad59bea34002563df3cc4cb1ef7e34122f7a7fe9f6
-last-reviewed: 2026-12-02
+reviewed-sha256: c329b3126881b7217450deb78923b94c8f2518c3d4b5e009615d7e2145141863
+last-reviewed: 2027-01-01
 ---
 # Chapter 01 — Privileged Inventory as Code
 
@@ -33,6 +33,8 @@ The read behind the project plan's Gate 0, "standing administrative privilege in
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-pa-01-opening.png){#fig-dw-pa-01-opening fig-alt="Who Has Power Right Now? Chapter 1. Microsoft's sample finds some of them. You need all of them. It reads: Every role. In Entra; In Azure. It checks: How did they get it?. All the time, or on request?; Straight, or by a group? You get: One list, in three levels. With what to fix first. A group is not one person: Look inside. It may hold forty. Forty is an example. The levels are the program's tiers."}
 
 ## Goal and audience
 

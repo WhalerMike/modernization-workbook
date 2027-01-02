@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 939024e49333353bb0f2320888eac2a769928a578fe29f791ac6ab7feb230f09
-last-reviewed: 2026-11-28
+reviewed-sha256: 57ffa3d9deb1323d40c7cec302f8ee1079febff8f8b31ed805566e47fba8f6e0
+last-reviewed: 2027-01-01
 ---
 # Chapter 03 — Joiner Workflows as Code and the Temporary Access Pass Bridge
 
@@ -33,6 +33,8 @@ The code behind the guide's Gate 3, "pre-hire and day-one workflows run with lim
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-hr-03-opening.png){#fig-dw-hr-03-opening fig-alt="Day One Is in a File: Chapter 3. What happens when you start work, written as code. It reads: A file for each job. Before day one; On day one. It checks: Fourteen rules. Is the first pass short?; Is there a limit on how many? You get: One new version. You see it before it goes in. Someone fixed it by hand in the portal? Nobody checked it, and the file does not know. The workflows are Lifecycle Workflows. The first pass is the Temporary Access Pass."}
 
 ## Goal and audience
 

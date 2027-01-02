@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 8b1137d7b23376d6a55863b43bb4e1504e1d9ec24347e661d392e224f1103082
-last-reviewed: 2026-11-18
+reviewed-sha256: 01044ef19a1ec946cda984cf9458093ec05fd02a49eb75a40dcd50516c49c83c
+last-reviewed: 2027-01-01
 ---
 # Chapter 03 — The SailPoint Client and Its Scopes
 
@@ -33,6 +33,8 @@ How the kit's clients authenticate to SailPoint Identity Security Cloud (ISC) an
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-ttm-03-opening.png){#fig-dw-ttm-03-opening fig-alt="Read Only Means Read Only: Chapter 3. The same list, for SailPoint and Microsoft Graph. It reads: The rights an account has. In SailPoint; In Microsoft Graph. It checks: What the code needs. Is there one too many?; Is one missing? You get: The difference. Take away the extra ones. A reader that can also write: Is one more administrator. And nobody knows about it. The comparison is kit_calls.py --granted."}
 
 ## Goal and audience
 

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Who Controls the Group? Chapter 5. If you own the group, you own the role. It reads: One file for the groups. Who may be in it?; Until when? It checks: What is there now. Did someone add a person? You get: Just the changes. You read them first. Nobody in there forever: Every member and owner has an end date. The groups are the PRV role-assignable groups, under PIM for Groups.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-pa-05-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/privileged-access/05-pim-for-groups.md</fmw:used-in>

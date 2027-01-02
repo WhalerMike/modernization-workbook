@@ -4,7 +4,8 @@
 <desc id="figure-desc">One Wrong Letter and It Fails: Chapter 5. Find it today, not on the big day. It reads: A list of changes. From a password; To its own cloud ID. It checks: Is the name just right?. No extra space; No extra slash. You get: Both work for 30 days. Then turn off the old one. Entra says &quot;OK&quot; when you make it: It only fails later, when your program needs it. The name is the subject of a federated identity credential.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-npi-05-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/non-person-identity/05-workload-identity-federation-and-managed-identities.md</fmw:used-in>

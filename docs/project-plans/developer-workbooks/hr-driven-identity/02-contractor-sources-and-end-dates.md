@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 5564b17ad9a7b4aade87a87de2f3e2ffd72e5e48da18721102a06c481e34d859
-last-reviewed: 2026-12-02
+reviewed-sha256: df94e05d1258c0902dbb8974c9a0b94e5299e01387de915c1ca7400e9a7e6d56
+last-reviewed: 2027-01-01
 ---
 # Chapter 02 — Contractor Sources and Enforced End Dates
 
@@ -33,6 +33,8 @@ The code behind the guide's Gate 2 and the plan's decision D-I3 and task I5.2: c
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-hr-02-opening.png){#fig-dw-hr-02-opening fig-alt="When Does the Contractor Leave? Chapter 2. The first date that comes is the one that counts. It reads: Every date we know. The contract ends; The badge ends; The work ends. It checks: Which one is first?. No date? Say no; No sponsor? Say no. You get: One last day. It goes with the account; After it, the account is off. A date in a spreadsheet: Turns nothing off. The dates named are examples of facts that can end an engagement."}
 
 ## Goal and audience
 

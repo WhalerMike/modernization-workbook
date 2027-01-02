@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Build It So Nobody Is Locked Out: Nine chapters. The order matters. Part 1, Look: Chapters 1 and 2. Who has power now?; Emergency accounts first. Part 2, Set the gate: Chapters 3 and 4. A strong sign-in; Ask, and get a yes. Part 3, Cover it all: Chapters 5 to 7. Groups; Azure; Ask again each month or quarter. Part 4, Prove it: Chapters 8 and 9. Every use, on record; Test, then production. Every chapter has two labs: Lab 1 (On your laptop, with no tenant); Lab 2 (In a test tenant). Emergency accounts first. Then everything else.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-pa-path</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/privileged-access/index.md</fmw:used-in>

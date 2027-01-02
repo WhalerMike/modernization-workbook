@@ -4,7 +4,8 @@
 <desc id="figure-desc">In This Order, Nobody Is Locked Out: Chapter 9. Do not change the order. Step 1, Emergency accounts: They work, and no rule blocks them. Step 2, Rules that only watch: Who would be blocked? Step 3, One role: Not all of them. Step 4, Now ask for a yes: Someone must approve. Step 5, The next role: Always with a way back. Which tenant are you in? Test and real look the same. Check before each run.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-pa-09-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/privileged-access/09-deploying-to-test-and-production.md</fmw:used-in>

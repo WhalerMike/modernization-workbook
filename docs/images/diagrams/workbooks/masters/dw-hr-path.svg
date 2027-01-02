@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Build the HR Pipe: Eight chapters. From the first day of work to the last. Part 1, Who writes? Chapters 1 and 2. One writer for each fact; Contractors need an end date. Part 2, Join and move: Chapters 3 and 4. Ready on day one; Change jobs, change access. Part 3, Leave: Chapters 5 and 6. Is the card still good?; How fast are you out? Part 4, Prove it: Chapters 7 and 8. Check it every day; Test, then production. Every chapter has two labs: Lab 1 (On your laptop, with made-up people); Lab 2 (In a test tenant). HR says it once. Every system listens.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-hr-path</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/hr-driven-identity/index.md</fmw:used-in>

@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: ad2bc19133bfd97d8cc2139e8f424a4d7c081155bc28203dddaed5789912c4d8
-last-reviewed: 2026-12-02
+reviewed-sha256: ee0506ef769999010f756663c2379280469cace589196acd76e31f277124cfb3
+last-reviewed: 2027-01-01
 ---
 # Chapter 01 — The Writer Register as Code
 
@@ -33,6 +33,8 @@ The code behind the guide's Gate 1 and the plan's tasks I1.2 and I1.4: one recor
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-hr-01-opening.png){#fig-dw-hr-01-opening fig-alt="Did Anyone Else Write This? Chapter 1. One writer for each fact. The log tells you if it is true. It reads: A list, and the log. Who may write each fact?; Who did write it? It checks: Every write. Was it the right one?; Or someone else? You get: The ones that are wrong. With the name and the time. The log does not last forever: Look before it is gone. The list is the writer register."}
 
 ## Goal and audience
 

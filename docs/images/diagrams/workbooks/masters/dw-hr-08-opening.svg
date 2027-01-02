@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three Made-up Workers Go First: Chapter 8. Nobody real, until this works. Step 1, Is everything ready? A script checks. Step 2, Put it in test: A little at a time. Step 3, Three made-up workers: Start, move and leave. Step 4, Take it back out: Practice it. Step 5, Do it for real: With the same commands. Be careful when you make the group smaller: The system may think that everyone you took out has left. Narrowing a provisioning scoping filter can disable or delete the users it removes.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-hr-08-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/hr-driven-identity/08-deploying-to-test-and-production.md</fmw:used-in>

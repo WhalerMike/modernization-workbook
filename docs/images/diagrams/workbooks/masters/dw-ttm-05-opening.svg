@@ -4,7 +4,8 @@
 <desc id="figure-desc">Four Answers, and One Closes It: Chapter 5. What the second look can say. It reads: The real account. What does it say now? It compares: Is it what we wanted?. Same: close it; Not the same: open it again. Or it waits: Or not yet. Old data: wait; Nothing to check: skip it. Comparing with nothing always &quot;matches&quot;: So a task with no right answer is never closed. The code is reread_verification.py. The four results are verified, mismatch, pending and skipped.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-ttm-05-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/ticket-to-machine/05-the-re-read-rule.md</fmw:used-in>

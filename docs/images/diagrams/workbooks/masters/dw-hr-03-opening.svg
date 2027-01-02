@@ -4,7 +4,8 @@
 <desc id="figure-desc">Day One Is in a File: Chapter 3. What happens when you start work, written as code. It reads: A file for each job. Before day one; On day one. It checks: Fourteen rules. Is the first pass short?; Is there a limit on how many? You get: One new version. You see it before it goes in. Someone fixed it by hand in the portal? Nobody checked it, and the file does not know. The workflows are Lifecycle Workflows. The first pass is the Temporary Access Pass.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-hr-03-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/hr-driven-identity/03-joiner-workflows-as-code.md</fmw:used-in>

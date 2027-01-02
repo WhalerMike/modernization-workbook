@@ -4,7 +4,8 @@
 <desc id="figure-desc">A Stolen Password Works From Anywhere: Chapter 8. Unless you say: only from here. It reads: Where does it run?. The addresses it uses. It checks: Is the rule right?. Each app by name, not by group. You get: First it only watches. Then it blocks; One group at a time. This rule does not cover everything: Managed identities and other people&#x27;s apps are not in it. The rule is Conditional Access for workload identities.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-npi-08-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/non-person-identity/08-conditional-access-for-workload-identities.md</fmw:used-in>

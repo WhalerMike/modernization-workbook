@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 884856221d8ce4e86845d5dad6401cf60db9dca376c87cd54a4267eb79581832
-last-reviewed: 2026-12-02
+reviewed-sha256: feef62bc46f2fafabef67c9deae0dd4a4a798097e03eca9f1c17430711bd43d8
+last-reviewed: 2027-01-01
 ---
 # Chapter 12 — The Managed Service Account Standard
 
@@ -33,6 +33,8 @@ The code half of the [managed service account standard](../../../books/guides/ms
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-npi-12-opening.png){#fig-dw-npi-12-opening fig-alt="Everyone Asks the Same Way: Chapter 12. One way to get a service account. One way to lose it. It reads: A request. Is the name right?; Are there two owners? It checks: Three lists. SailPoint, AD and Defender; Do they agree? You get: Off for 90 days. Nobody missed it?; Then delete it. Someone made one by hand? It shows up, because SailPoint does not know it. The standard covers gMSAs and dMSAs. This chapter writes nothing; Chapter 6 makes the changes."}
 
 ## Goal and audience
 

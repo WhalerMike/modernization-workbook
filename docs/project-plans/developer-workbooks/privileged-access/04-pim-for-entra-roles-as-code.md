@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: 82e0c697607488235ec791f431171c5ce8701bad09e18ddea1faa55572126fee
-last-reviewed: 2026-12-02
+reviewed-sha256: 266e233d810ef74ea0c02e026132afff8c169d0b223ce5efb4b9427e91edfb5a
+last-reviewed: 2027-01-01
 ---
 # Chapter 04 — PIM for Microsoft Entra Roles as Code
 
@@ -33,6 +33,8 @@ The code behind the plan's tasks A1.6, A2.1 and A2.2: "role settings for every t
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-pa-04-opening.png){#fig-dw-pa-04-opening fig-alt="Settings for Each Role: Chapter 4. How long? Who says yes? It is in a file. It reads: What we decided. How many hours?; Who must approve? It checks: What the tenant has. What is different?; Who changed it? You get: They match again. It reads it back to be sure. You need a yes, but nobody can say it? Then you can all be locked out. Name two people first. The settings are Privileged Identity Management role settings for Microsoft Entra roles. Two approvers is the suggested minimum."}
 
 ## Goal and audience
 

@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: 7420a2bdc9f35a6ac394892bc8f06ca008da3ad566581fd738651500464fd270
-last-reviewed: 2026-12-02
+reviewed-sha256: df38fd9bd76720049b3960244dc3d9311e6f8be6c32b97de04abdf051b6b2420
+last-reviewed: 2027-01-01
 ---
 # Chapter 02 — Emergency Access Accounts as Code
 
@@ -33,6 +33,8 @@ The check and the alert behind the plan's tasks A0.4 and A1.1: "existing emergen
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-pa-02-opening.png){#fig-dw-pa-02-opening fig-alt="Will the Emergency Key Work? Chapter 2. Two accounts you hope you never use. It reads: The emergency accounts. Just two. It checks: Are they set up right?. Will any rule block them?; Who else is in the group? You get: An alarm. If anyone ever uses one. You copied the alarm from Microsoft: Did you put your own account IDs in it? The group is the one excluded from the Conditional Access policies."}
 
 ## Goal and audience
 

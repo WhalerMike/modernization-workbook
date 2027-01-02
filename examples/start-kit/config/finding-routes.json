@@ -248,7 +248,7 @@
       "evidence": [
         "docs/books/guides/non-person-identity-implementation.md:317 — High-risk accounts go first: password never expires, or over-privileged",
         "docs/books/guides/non-person-identity-implementation.md:324 — is scheduled in the first conversion wave or retired",
-        "docs/project-plans/developer-workbooks/non-person-identity/01-non-person-identity-inventory-as-code.md:157 — A HIGH-risk identity, with its reasons and candidate target"
+        "docs/project-plans/developer-workbooks/non-person-identity/01-non-person-identity-inventory-as-code.md:159 — A HIGH-risk identity, with its reasons and candidate target"
       ],
       "note": "The inventory's only Finding-severity rule is NPI-INV-01. Findings from the kit's other chapters keep their own rule ID in the title."
     },
@@ -278,7 +278,7 @@
       "confidence": "low",
       "evidence": [
         "docs/books/guides/non-person-identity-implementation.md:679 — Join every SQL application principal to its record in Step 1, and run VK-NPI-02 and VK-NPI-05",
-        "docs/project-plans/developer-workbooks/non-person-identity/01-non-person-identity-inventory-as-code.md:163 — A SQL Server or LDAP-bind account handed to the Data Platform plan"
+        "docs/project-plans/developer-workbooks/non-person-identity/01-non-person-identity-inventory-as-code.md:165 — A SQL Server or LDAP-bind account handed to the Data Platform plan"
       ],
       "note": "NPI-INV-07 is a hand-off note, not a defect. LDAP-bind accounts have no matching section in the guide."
     }

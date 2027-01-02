@@ -4,7 +4,8 @@
 <desc id="figure-desc">Settings for Each Role: Chapter 4. How long? Who says yes? It is in a file. It reads: What we decided. How many hours?; Who must approve? It checks: What the tenant has. What is different?; Who changed it? You get: They match again. It reads it back to be sure. You need a yes, but nobody can say it? Then you can all be locked out. Name two people first. The settings are Privileged Identity Management role settings for Microsoft Entra roles. Two approvers is the suggested minimum.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-pa-04-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/privileged-access/04-pim-for-entra-roles-as-code.md</fmw:used-in>

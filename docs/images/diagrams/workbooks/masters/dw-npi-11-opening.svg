@@ -4,7 +4,8 @@
 <desc id="figure-desc">Ten Pieces, One Order: Chapter 11. Each step can be undone. Step 1, Is it ready? A check that only reads. Step 2, The list and the owners: Nothing breaks. Step 3, The rules: They start small. Step 4, Undo it: Practice in test. Step 5, Now for real: Only the settings file changes. One of these rules has no &quot;only watch&quot; setting: When it is on, it is on. So try it on one app first. That rule is the app management policy.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-npi-11-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/non-person-identity/11-deploying-to-test-and-production.md</fmw:used-in>

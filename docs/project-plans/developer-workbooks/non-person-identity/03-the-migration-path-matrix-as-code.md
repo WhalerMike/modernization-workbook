@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: d1753f0e0c8701d5fe6251078d9682c561b05299fe59ce20b810f201362cd46c
-last-reviewed: 2026-12-02
+reviewed-sha256: 3386314aab55e73cba96494afdba44a813aace00acd31a1ee9351932cc7de3b5
+last-reviewed: 2027-01-01
 ---
 # Chapter 03 — The Migration Path Matrix as Code
 
@@ -33,6 +33,8 @@ The decisions behind the project plan's Gate 2, "every account has a decision." 
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-npi-03-opening.png){#fig-dw-npi-03-opening fig-alt="What Should It Become? Chapter 3. The table gives an idea. The owner decides. You know: What is it today?. Where does it run?; What does it need? It suggests: The table says. A cloud ID?; A managed account?; Or nothing at all? Someone decides: The owner says. Yes, or something else; And by what date. The idea is not the answer: The gate checks for both: an idea, and a name. The table is the migration path matrix."}
 
 ## Goal and audience
 

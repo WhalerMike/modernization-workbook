@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 9a5fefc2f28759cbd6f2027d92e00fc2f0b154f8dbf3133ff6aa25bf4b94cf56
-last-reviewed: 2026-11-18
+reviewed-sha256: 98f5e177d1e2523f792e61834cc69aa90722eb5a8e865b741d64321e7f294016
+last-reviewed: 2027-01-01
 ---
 # Chapter 06 — Drift Reconciliation
 
@@ -33,6 +33,8 @@ The kit's Build 3, the loop's steps 1 and 2: a read-only join of the HR extract,
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-ttm-06-opening.png){#fig-dw-ttm-06-opening fig-alt="Yesterday and Today: Chapter 6. An event tells you what changed. This tells you what is wrong. It reads: HR, Entra and SailPoint. Joined by employee number. It checks: Today against yesterday. What is new?; What is still there?; What is gone? You get: Only the new ones. No repeats each night. It is gone from the list: That does not mean it was fixed. Maybe one check did not run. The code is drift_compare.py."}
 
 ## Goal and audience
 

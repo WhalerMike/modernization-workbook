@@ -4,7 +4,8 @@
 <desc id="figure-desc">Why Can This App Read All Our Mail? Chapter 7. Ask the owner four times a year. It reads: Every right each app has. In Entra; In Azure. It checks: The owner answers. Do you still need it?; Would a smaller one work? You get: Take away the extra. Only after a yes. Do not run Microsoft&#x27;s script on the real tenant: It takes away more than you think. The mail permission is an example of a broad permission.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-npi-07-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/non-person-identity/07-least-privilege-for-service-principals.md</fmw:used-in>

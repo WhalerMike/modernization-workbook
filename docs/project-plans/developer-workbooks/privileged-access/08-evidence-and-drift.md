@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: 581aaf788dee5f7c038ebb2717d6bc655faeb0ad4612e8021b4887f69f87671f
-last-reviewed: 2026-12-02
+reviewed-sha256: f1bbf168fc09dd925436a9f4d74b5567725a75792cbf1578327424eb83250ce4
+last-reviewed: 2027-01-01
 ---
 # Chapter 08 — Evidence and Drift for the ISSO
 
@@ -33,6 +33,8 @@ The evidence behind the project plan's tasks A3.6 and A4.3: "drift every six hou
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-pa-08-opening.png){#fig-dw-pa-08-opening fig-alt="Every Time, With Who Said Yes: Chapter 8. What the security officer reads. It reads: On a schedule. Who has power now?; Who asked for it? It checks: What is different?. Was there a yes?; Was a day missed? You get: A sealed package. Each month; Anyone can check it. It could not read the data: That is not 'all fixed.' Say that it failed. The run compares with the one before."}
 
 ## Goal and audience
 

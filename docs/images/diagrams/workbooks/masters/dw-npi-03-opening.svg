@@ -4,7 +4,8 @@
 <desc id="figure-desc">What Should It Become? Chapter 3. The table gives an idea. The owner decides. You know: What is it today?. Where does it run?; What does it need? It suggests: The table says. A cloud ID?; A managed account?; Or nothing at all? Someone decides: The owner says. Yes, or something else; And by what date. The idea is not the answer: The gate checks for both: an idea, and a name. The table is the migration path matrix.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-npi-03-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/non-person-identity/03-the-migration-path-matrix-as-code.md</fmw:used-in>

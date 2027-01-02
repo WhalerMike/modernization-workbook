@@ -4,7 +4,8 @@
 <desc id="figure-desc">Do You Still Need This? Chapter 7. Someone has to ask, on a set day. It reads: A list of reviews. Top roles: each month; The rest: each quarter. It checks: Who answers?. Not the person themselves; And someone to step in. You get: The answers. Kept as proof; No means it is taken away. Nobody answered about the emergency accounts? Never take those away by themselves. Tier 0 is reviewed monthly; Tier 1, Tier 2 and read-only roles quarterly.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-pa-07-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/privileged-access/07-access-reviews-of-privileged-roles.md</fmw:used-in>

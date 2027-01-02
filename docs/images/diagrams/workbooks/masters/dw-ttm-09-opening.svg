@@ -4,7 +4,8 @@
 <desc id="figure-desc">The Same Steps, Two Times: Chapter 9. First in test. Then for real. Step 1, Put it in test: One step at a time. Step 2, Try a made-up worker: Does it all work? Step 3, Take it back out: Practice this now. Step 4, Go or no go? The list decides. Step 5, Do it for real: Watch it for a week. Only one file is different: Test settings, or real settings. Look twice at which one you have.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-ttm-09-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/ticket-to-machine/09-deploying-to-test-and-production.md</fmw:used-in>

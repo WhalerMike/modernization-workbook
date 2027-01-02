@@ -4,7 +4,8 @@
 <desc id="figure-desc">A Box Nobody Can Open Quietly: Chapter 7. What you hand to the security officer. It reads: Every closed task. This month&#x27;s, from ServiceNow. It checks: Four things on each one. Is there proof?; Was it changed later?; Was it right? On time? You get: One sealed package. With a tool to check it. A record was taken out? The chain breaks, and the check says so. The code is evidence_export.py.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-ttm-07-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/ticket-to-machine/07-evidence-records.md</fmw:used-in>

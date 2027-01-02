@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: bee5e80d3ff90a8ff5872fae482a85a640aadb1cc13ba4960162f27958a1be79
-last-reviewed: 2026-12-08
+reviewed-sha256: e5960b81a5b0fd1f009aa4ee16165b9a5034bf68afafb315110272239d140821
+last-reviewed: 2027-01-01
 ---
 # Chapter 05 — The Re-read Rule
 
@@ -33,6 +33,8 @@ The kit's Build 2, the loop's step 5 and Book 13's fourth clause: a finding clos
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-ttm-05-opening.png){#fig-dw-ttm-05-opening fig-alt="Four Answers, and One Closes It: Chapter 5. What the second look can say. It reads: The real account. What does it say now? It compares: Is it what we wanted?. Same: close it; Not the same: open it again. Or it waits: Or not yet. Old data: wait; Nothing to check: skip it. Comparing with nothing always 'matches': So a task with no right answer is never closed. The code is reread_verification.py. The four results are verified, mismatch, pending and skipped."}
 
 ## Goal and audience
 

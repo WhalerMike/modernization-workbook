@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: e520e0b30f98caee96fcb12260598527b8706e1b0f4425778a45cdcde9dd7631
-last-reviewed: 2026-12-02
+reviewed-sha256: db3dba742a90a8f3b61bca4f947780951e84a6ba30616366fb2fe69a02a562dd
+last-reviewed: 2027-01-01
 ---
 # Chapter 06 — Separation Timing from the Logs
 
@@ -33,6 +33,8 @@ The measurement behind the guide's Gate 6 and plan tasks I4.1, I4.2 and I4.6: th
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-hr-06-opening.png){#fig-dw-hr-06-opening fig-alt="How Fast Were You Locked Out? Chapter 6. Do not say 'we did it.' Say how many minutes. It reads: When you left, and the log. From HR; From Entra. It checks: How long it took. To turn off the account; To cancel the card. You get: A number for each person. And a list of the slow ones. The account is off. Are you still signed in? Check for that too. The measures are separation to block and separation to revocation."}
 
 ## Goal and audience
 

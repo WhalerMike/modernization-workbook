@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 04d4986e2c4fdd3ba417442924b564a29bea5aea74b06f6d6753745312d2bf4c
-last-reviewed: 2026-11-28
+reviewed-sha256: 3879d4d524edcefa756886e35c680c8c42ce15e90af8745dc72fc2a05f26cd3b
+last-reviewed: 2027-01-01
 ---
 # Chapter 07 — Evidence Records for Book 13 and the ISSO
 
@@ -33,6 +33,8 @@ The loop's fifth clause, "emits verified, secured evidence automatically," for i
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-ttm-07-opening.png){#fig-dw-ttm-07-opening fig-alt="A Box Nobody Can Open Quietly: Chapter 7. What you hand to the security officer. It reads: Every closed task. This month's, from ServiceNow. It checks: Four things on each one. Is there proof?; Was it changed later?; Was it right? On time? You get: One sealed package. With a tool to check it. A record was taken out? The chain breaks, and the check says so. The code is evidence_export.py."}
 
 ## Goal and audience
 

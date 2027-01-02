@@ -4,7 +4,8 @@
 <desc id="figure-desc">The Same Rule, for Azure: Chapter 6. But in Azure, each place has its own settings. It reads: Every place in Azure. Subscriptions; Groups of resources. It checks: Who is always an owner?. Three at most. You get: Now they must ask. For a few hours only. Add the new way before you take the old way: Or you take away your own key. Three subscription owners at most is the plan&#x27;s limit.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-pa-06-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/privileged-access/06-pim-for-azure-resources.md</fmw:used-in>

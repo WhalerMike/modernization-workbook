@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 9905515906b43b6da0f77e79489ebfdf6ee667e7459a2042cf93d315f18c9bf5
-last-reviewed: 2026-11-28
+reviewed-sha256: 1d0728a91771e3b0aac00d6d8c4303ba96125cc33fe53fa886ebcb1ff06bcaef
+last-reviewed: 2027-01-01
 ---
 # Chapter 07 — Lifecycle Drift, Metrics and Evidence
 
@@ -33,6 +33,8 @@ The code behind the guide's [Gate 7](../../../books/guides/hr-driven-identity-im
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-hr-07-opening.png){#fig-dw-hr-07-opening fig-alt="Is It Still Working Today? Chapter 7. Look every day. Keep what you find. It reads: HR, Entra and the cards. And what the other chapters found. It checks: Do they all agree?. Who owns the wrong one?; Six numbers to watch. You get: A sealed page each day. It lasts longer than the account. One file did not arrive? That is not a zero. Say that it is missing. The code is lifecycle_drift.py and hr_evidence.py."}
 
 ## Goal and audience
 

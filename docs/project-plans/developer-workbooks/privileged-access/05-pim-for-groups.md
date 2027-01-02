@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: f694be83a53b3553728830e6e9e2109da98ba06e410b1365bd006b7b51ecd2d8
-last-reviewed: 2026-12-02
+reviewed-sha256: f150aa6633d306caa54c314ad720222c0e21b58c1da1dbfc1996811436a8f9f6
+last-reviewed: 2027-01-01
 ---
 # Chapter 05 — PIM for Groups and the PRV Groups
 
@@ -33,6 +33,8 @@ The groups behind the plan's task A2.1, "PRV role-assignable groups hold the eli
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-pa-05-opening.png){#fig-dw-pa-05-opening fig-alt="Who Controls the Group? Chapter 5. If you own the group, you own the role. It reads: One file for the groups. Who may be in it?; Until when? It checks: What is there now. Did someone add a person? You get: Just the changes. You read them first. Nobody in there forever: Every member and owner has an end date. The groups are the PRV role-assignable groups, under PIM for Groups."}
 
 ## Goal and audience
 

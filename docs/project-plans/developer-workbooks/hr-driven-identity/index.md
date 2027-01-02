@@ -19,12 +19,14 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 7c00c296c346cf9bcfc1adc4ff37335c5ab13abf3ece60ddbd74d047a93b4e26
-last-reviewed: 2026-12-02
+reviewed-sha256: 9dd631b8d40cec4df3a9d901dde47be1e3f26aea19bdaab7e66e1b5d287b49b7
+last-reviewed: 2027-01-01
 ---
 # Building HR-Driven Identity {.unnumbered}
 
 *A developer workbook for the Identity Lifecycle & Provisioning project*
+
+![The workbook in one picture.](../../../images/diagrams/workbooks/art/dw-hr-path.png){#fig-dw-hr-path fig-alt="Chapter overview. Build the HR Pipe: Eight chapters. From the first day of work to the last. Part 1, Who writes? Chapters 1 and 2. One writer for each fact; Contractors need an end date. Part 2, Join and move: Chapters 3 and 4. Ready on day one; Change jobs, change access. Part 3, Leave: Chapters 5 and 6. Is the card still good?; How fast are you out? Part 4, Prove it: Chapters 7 and 8. Check it every day; Test, then production. Every chapter has two labs: Lab 1 (On your laptop, with made-up people); Lab 2 (In a test tenant). HR says it once. Every system listens."}
 
 ::: {.callout-important appearance="default"}
 ## Status: approved

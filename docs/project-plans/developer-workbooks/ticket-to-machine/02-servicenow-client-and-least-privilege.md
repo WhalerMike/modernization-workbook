@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 355a94ead2437eb5be1d0f8a3c51e8098f2cfc5b87c464b01217721dd2719837
-last-reviewed: 2026-11-27
+reviewed-sha256: abf797719c9dc870341f24e214191ac32141b3483fbfc91bf52ee4e54fffaa75
+last-reviewed: 2027-01-01
 ---
 # Chapter 02 — The ServiceNow Client and Least Privilege
 
@@ -33,6 +33,8 @@ How the kit's clients authenticate to ServiceNow and page through its tables, an
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-ttm-02-opening.png){#fig-dw-ttm-02-opening fig-alt="What Is Your Code Allowed to Do? Chapter 2. Write down every call to ServiceNow. It reads: A list of calls. Who makes the call?; What right does it need? It checks: The code against the list. Does it call something else?; Then the test fails. You get: The smallest role. That still does the job. 'Just make it an administrator': It works. And it opens every door. The list is config/calls.json."}
 
 ## Goal and audience
 

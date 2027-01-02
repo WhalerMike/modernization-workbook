@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 4308085948dd9580942507e1f81600170905b4c0eb5fa44c972f8fcc25d36a99
-last-reviewed: 2026-12-08
+reviewed-sha256: 45e9cdfb49ee2668d407443b7514de54384de1e430767de57d12f84ab1217157
+last-reviewed: 2027-01-01
 ---
 # Chapter 04 — Drift to a Typed Task
 
@@ -33,6 +33,8 @@ The kit's Build 1, the loop's steps 2 and 3: an ISC event becomes a typed findin
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-ttm-04-opening.png){#fig-dw-ttm-04-opening fig-alt="See the Task Before You Send It: Chapter 4. A SailPoint event turns into a task. It reads: A saved event. Someone changed jobs; Someone got new access. It checks: What would be sent?. The exact message; What was left out? You get: The task you would get. On your laptop; No SailPoint needed. The event had the answer. The message did not. Two gaps like this were found, and fixed. The code is workflow_payload.py."}
 
 ## Goal and audience
 

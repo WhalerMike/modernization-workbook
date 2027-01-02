@@ -4,7 +4,8 @@
 <desc id="figure-desc">See the Task Before You Send It: Chapter 4. A SailPoint event turns into a task. It reads: A saved event. Someone changed jobs; Someone got new access. It checks: What would be sent?. The exact message; What was left out? You get: The task you would get. On your laptop; No SailPoint needed. The event had the answer. The message did not. Two gaps like this were found, and fixed. The code is workflow_payload.py.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-ttm-04-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/ticket-to-machine/04-drift-to-a-typed-task.md</fmw:used-in>

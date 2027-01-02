@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Build It for Accounts That Are Not People: Thirteen chapters. Part 1, Find and own: Chapters 1 to 3. One list of them all; Who owns it?; Keep, change or stop? Part 2, No more passwords: Chapters 4 to 6. Certificates; Cloud IDs; Old servers. Part 3, Less power: Chapters 7 to 9. Only what it needs; Only from this place; AI agents too. Part 4, Keep it: Chapters 10 to 13. Proof, and go live; One standard; AWS and Oracle too. Every chapter has two labs: Lab 1 (On your laptop, with no tenant); Lab 2 (In a test system). You cannot fix what is not on the list.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-npi-path</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/non-person-identity/index.md</fmw:used-in>

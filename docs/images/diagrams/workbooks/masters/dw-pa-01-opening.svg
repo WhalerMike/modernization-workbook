@@ -4,7 +4,8 @@
 <desc id="figure-desc">Who Has Power Right Now? Chapter 1. Microsoft&#x27;s sample finds some of them. You need all of them. It reads: Every role. In Entra; In Azure. It checks: How did they get it?. All the time, or on request?; Straight, or by a group? You get: One list, in three levels. With what to fix first. A group is not one person: Look inside. It may hold forty. Forty is an example. The levels are the program&#x27;s tiers.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-pa-01-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/privileged-access/01-privileged-inventory-as-code.md</fmw:used-in>

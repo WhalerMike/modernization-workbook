@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 5bc2f9c1f392134569127cc7e014226bf605f781e858a125bfe73f3752057705
-last-reviewed: 2026-12-08
+reviewed-sha256: 9014af196a2dee4252b70ce8ecbe458f61f23e003b70d7bd5cc5a6523c3910d2
+last-reviewed: 2027-01-01
 ---
 # Chapter 01 — The Loop and the Typed Task
 
@@ -33,6 +33,8 @@ Where `examples/servicenow-sailpoint` sits in Book 13's five-step loop, and the 
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-ttm-01-opening.png){#fig-dw-ttm-01-opening fig-alt="Is This a Good Task? Chapter 1. Check it on your laptop, before ServiceNow says no. It reads: A finding. What is wrong?; How bad is it?; What should it be? It checks: The same rules as ServiceNow. Is a word spelled wrong?; Can anyone check the answer? You get: Yes, no, or 'we have it'. And the day it is due. No right answer in the task? Then nobody can ever check that it was fixed. The code is finding_contract.py."}
 
 ## Goal and audience
 

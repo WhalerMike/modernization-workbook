@@ -4,7 +4,8 @@
 <desc id="figure-desc">Read Only Means Read Only: Chapter 3. The same list, for SailPoint and Microsoft Graph. It reads: The rights an account has. In SailPoint; In Microsoft Graph. It checks: What the code needs. Is there one too many?; Is one missing? You get: The difference. Take away the extra ones. A reader that can also write: Is one more administrator. And nobody knows about it. The comparison is kit_calls.py --granted.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-ttm-03-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/ticket-to-machine/03-sailpoint-client-and-scopes.md</fmw:used-in>

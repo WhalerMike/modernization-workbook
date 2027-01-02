@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: d586c67ca4b6677b36e1c0e25c1bc35249236b55796cf3cb7da53951d9d64aa8
-last-reviewed: 2026-12-02
+reviewed-sha256: 231af9279f213a17724c69d8efaec00133124a9bdc91b14ae68453194eba2954
+last-reviewed: 2027-01-01
 ---
 # Chapter 10 — Drift and Evidence for the ISSO
 
@@ -33,6 +33,8 @@ The evidence behind the project plan's tasks NP7.1, NP7.2 and NP7.4 and its Gate
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-npi-10-opening.png){#fig-dw-npi-10-opening fig-alt="What Changed Since We Said Yes? Chapter 10. Compare with the list someone approved. It reads: Today's list. And the one we approved. It checks: What is different?. A new password?; No owner now? You get: A sealed record. Who changed it, and when. Nobody approved the first list? Then you are comparing with a guess. The approved list is the baseline."}
 
 ## Goal and audience
 

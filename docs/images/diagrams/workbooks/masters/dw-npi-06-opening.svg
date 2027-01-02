@@ -4,7 +4,8 @@
 <desc id="figure-desc">These Stop When AD Stops: Chapter 6. Every one needs a plan or a date. It reads: Accounts that need AD. gMSA and dMSA; Programs that use Kerberos. It checks: Can it move?. Can this server use the new kind?; Is there a key for it? You get: A plan for each one. It moves, or it has an end date. Do not delete the old account right away: You may need to go back. The key is the KDS root key.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-npi-06-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md</fmw:used-in>

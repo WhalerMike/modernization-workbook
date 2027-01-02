@@ -4,7 +4,8 @@
 <desc id="figure-desc">Is This Card Still Good? Chapter 5. Entra has to get the list of canceled cards. It reads: The lists of canceled cards. One for each card maker. It checks: Can Entra get it?. Is it too big?; Is it too slow?; Is one missing? You get: A yes or no for each. Before it breaks. The list grew too big: Then Entra cannot use it. Fix it before that day. The lists are certificate revocation lists, CRLs, one for each issuing certification authority. What happens when a CRL can&#x27;t be read depends on the tenant&#x27;s CRL validation setting.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-hr-05-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/hr-driven-identity/05-certificate-based-authentication-checks.md</fmw:used-in>

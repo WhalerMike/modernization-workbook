@@ -4,7 +4,8 @@
 <desc id="figure-desc">Nobody Owns This One: Chapter 2. What do we do? Decide once, and write it down. It reads: The list. And the names of the owners. It checks: Is the owner real?. Still works here?; A person, not a guest? You get: A plan. Find an owner; Or turn it off. Do not delete it. Do not turn it off on a guess: Someone reads the plan first. The orphan rule. Unowned identities are disabled, not deleted, under an approved plan.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-npi-02-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/non-person-identity/02-ownership-and-the-orphan-rule.md</fmw:used-in>
