@@ -20,7 +20,7 @@ INTERNAL — NOT FOR PUBLIC DISTRIBUTION
 
 ::: {.aan-warning}
 ## Draft Proposal — Subject to Review
-Developed by the **CSI Team (Cloud Services Infrastructure)**; not yet reviewed or approved by the {{< meta agency.short >}} CIO Office, OIS, or leadership. **Date Code:** 2026-07-21 14:46 ET
+Developed by the **cloud infrastructure team**; not yet reviewed or approved by the {{< meta agency.short >}} CIO Office, OIS, or leadership. **Date Code:** 2026-07-21 14:46 ET
 :::
 
 ::: {.aan-important}
@@ -28,7 +28,7 @@ Developed by the **CSI Team (Cloud Services Infrastructure)**; not yet reviewed 
 :::
 
 ::: {.aan-warning}
-**Phase 2 gates — the kit is not buildable yet.** Three gates precede implementation, per the kit-expansion roadmap: **(1)** the foundation kits (Vol VII, DDI, Day-2) running in sub-production with green ATF; **(2)** Vol I Book 04's HRIT Identity & Org SSOT implemented and providing reliable event data; **(3)** the kit requirements advanced from **Draft v0.9 to a signed-off v1.0** through CSI/OIS workshops. This book records the series home, the control contract, and the design shape so the kit lands into a settled slot when the gates clear — the control closures below are the book's contract, not yet kit-bound.
+**Phase 2 gates — the kit is not buildable yet.** Three gates precede implementation, per the kit-expansion roadmap: **(1)** the foundation kits (Vol VII, DDI, Day-2) running in sub-production with green ATF; **(2)** Vol I Book 04's HRIT Identity & Org SSOT implemented and providing reliable event data; **(3)** the kit requirements advanced from **Draft v0.9 to a signed-off v1.0** through cloud infrastructure/OIS workshops. This book records the series home, the control contract, and the design shape so the kit lands into a settled slot when the gates clear — the control closures below are the book's contract, not yet kit-bound.
 :::
 
 # What This Document Addresses
@@ -166,7 +166,7 @@ Generated from the compliance spine (`federal-compliance-compliance-spine.yml`);
 Draft. The series home decided here (Vol IX Book 06, per the kit-expansion
 roadmap's Phase 2) and the control contract registered in
 `federal-compliance-compliance-spine.yml` are the authoritative artifacts; the underlying
-requirements document remains **Draft v0.9** pending CSI/OIS sign-off. The
+requirements document remains **Draft v0.9** pending cloud infrastructure/OIS sign-off. The
 figure above is authored as committed house-style SVG, rendered to PNG at 3×
 for crisp `.docx` zoom. This book's own DOCX/PPTX derivatives follow on the
 next authoring pass.

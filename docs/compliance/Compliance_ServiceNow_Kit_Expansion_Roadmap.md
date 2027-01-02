@@ -50,7 +50,7 @@ Every kit in the portfolio — existing and proposed — carries the Vol VII dis
    detailed requirements document in the format of
    `Compliance_Identity_Access_Governance_Kit_Requirements.docx` / `Compliance_Series_Requirements.md`
    (overview, scope, FR tables with Req IDs, integration matrix, NFRs, personas,
-   KPIs, dependencies), reviewed by CSI, OIS, and ServiceNow stakeholders.
+   KPIs, dependencies), reviewed by cloud infrastructure, OIS, and ServiceNow stakeholders.
 
 ## 3. Kit Phase 1 — Foundation kits (exist today)
 
@@ -125,7 +125,7 @@ Gates, concretely:
 
 1. **Phase 1 → 2:** foundation kits running in sub-prod with green ATF; HRIT Org SSOT
    (Vol I Book 04) providing reliable data; Identity & Access Governance Kit
-   requirements advanced from Draft v0.9 to a signed-off v1.0 through the CSI/OIS
+   requirements advanced from Draft v0.9 to a signed-off v1.0 through the cloud infrastructure/OIS
    workshops the document itself calls for.
 2. **Phase 2 → 3+:** IAM KSI evidence flowing into Vol VII Book 04; per-candidate
    requirements documents authored and reviewed; sequencing decided against the
@@ -135,7 +135,7 @@ Gates, concretely:
 
 1. Decide the Phase 2 kit's series home (Vol IX Book 06 vs. new volume) and register
    it in `compliance-compliance-spine.yml`.
-2. Advance the Identity & Access Governance Kit requirements doc to v1.0 (CSI/OIS
+2. Advance the Identity & Access Governance Kit requirements doc to v1.0 (cloud infrastructure/OIS
    workshop pass; align with the CR26 Indicator Mapping effort).
 3. Finish the Day-2 Kit's remaining steps (issue #1139: ATF XML export, update-set
    assembly, catalog variable sets) so the Phase 1 → 2 gate is testable.

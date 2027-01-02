@@ -34,7 +34,7 @@ INTERNAL — NOT FOR PUBLIC DISTRIBUTION
 ::: {.aan-warning}
 ## Draft Proposal — Subject to Review
 
-This document is a **draft proposal** developed by the **CSI Team (Cloud Services Infrastructure)**. It has not been reviewed or approved by the {{< meta agency.short >}} CIO Office, the Office of Information Security (OIS), or organizational leadership. All recommendations, vendor selections, control mappings, and workflow designs are subject to revision pending formal review.
+This document is a **draft proposal** developed by the **cloud infrastructure team**. It has not been reviewed or approved by the {{< meta agency.short >}} CIO Office, the Office of Information Security (OIS), or organizational leadership. All recommendations, vendor selections, control mappings, and workflow designs are subject to revision pending formal review.
 
 **Date Code:** 2026-07-19 16:20 ET
 :::
