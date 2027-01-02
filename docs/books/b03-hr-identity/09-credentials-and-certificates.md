@@ -222,6 +222,14 @@ A finding this page addresses is ready for closure when every applicable state h
 The leaver sequence's certificate steps touch PIV and Intune only; the CLM platform holds none of a worker's personal certificates. Book 07 owns the issuer and renewal decisions for every class above ([Chapter 04](../b07-pki/04-the-target-pki.md), [Chapter 05](../b07-pki/05-who-owns-the-certificate-estate.md)). The research explainer [Certificates, Tokens and Keys Across the Hybrid Estate](../explainers/hybrid-credentials.md) follows the PIV card from AD to Entra, including who writes `certificateUserIds` once Entra Connect no longer syncs it.
 
 
+## Key takeaways
+
+1. Disabling or deleting an account doesn't revoke a certificate. Credentials need their own steps.
+2. For a leaver, block logical access first: disable sign-in, then revoke sessions.
+3. Then revoke credentials, devices and access in parallel, and reconcile every result to completion.
+4. Dispose of the directory object last.
+5. Most moves don't touch credentials. A change that reissues the card does.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 08 — Joiner, Mover, Leaver](08-joiner-mover-leaver.md) · [Book index](index.md) · [Next: Chapter 10 — From Attributes to Access →](10-from-attributes-to-access.md)

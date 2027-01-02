@@ -249,7 +249,7 @@ Two corrections to the sources here. EO 14306 doesn't amend EO 14028; its title 
 With Networx and WITS 3 gone, a recommendation to "exit MTIPS" is no longer a contract-vehicle question. The vehicle question has resolved itself; the remaining question is which EIS services the agency has ordered, which [Chapter 09](09-who-owns-the-network.md) assigns to the telecom acquisition owner.
 
 ::: {.callout-note}
-## What this chapter establishes
+## Key takeaways {#what-this-chapter-establishes}
 1. TIC 3.0 is descriptive: four use cases and a catalog of goals, with policy enforcement parity on every path and preserved CISA visibility. There is no SASE use case, and no federal instrument requires SD-WAN or SASE.
 2. Four binding obligations constrain branch equipment anyway: Protective DNS for all egress resolution, BOD 23-02 for management interfaces, BOD 26-02 for end-of-support edge devices (all removed by August 5, 2027), and M-26-15 for post-quantum key exchange on anything terminating TLS or IPsec.
 3. The hardest test is the agency's own control assertions (SC-7, SC-7(4), SC-7(8), SI-4, CA-7, CP-8) at a branch that has become an external boundary. It is an evidence argument.

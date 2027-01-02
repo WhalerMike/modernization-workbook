@@ -65,7 +65,9 @@ Consolidation and the authentication transformation reinforce each other, and th
 
 This is why the consolidation decision gates the authentication migration rather than running alongside it. The retain instances and the consolidation targets are the surface on which Chapters 07 through 22 operate. Everything classified retire or consolidate-source falls away before that work begins, and the forest entanglement falls away with it. The SQL Server engine-authentication decision records this ordering as the governing constraint: assess and consolidate first, so the authentication transformation is spent only on the estate that survives. [Runbook R02](r02-estate-discovery-and-consolidation-gate.md) is the procedure that applies the gate.
 
-::: {.callout-note title="What this chapter establishes"}
+::: {.callout-note}
+## Key takeaways
+
 1. Every instance is classified retain, consolidate-into-target or retire, and only retained instances and consolidation targets enter the migration.
 2. Targets are chosen during the assessment, so authentication is migrated once, in its final shape.
 3. Consolidation is the moment to collapse forest-spanning identity sprawl, which is why the assessment gates everything that follows.

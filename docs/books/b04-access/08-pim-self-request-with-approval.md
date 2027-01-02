@@ -746,6 +746,14 @@ The NIST text behind the AC rows is short: AC-6 requires allowing only the acces
 | Azure PowerShell can't perform protected actions[^c08-protected-actions] | Use Microsoft Graph PowerShell; audit automation first |
 | A protected action whose policy is off or report-only can't be satisfied[^c08-protected-actions-add] | Recover through `aka.ms/MSALProtectedActions` |
 
+## Key takeaways
+
+1. An eligible role is safe only if activating it takes fresh proof, a reason and a second person.
+2. Set up emergency access before you turn on approval. The other order can lock the agency out of its tenant.
+3. Never leave the approver list empty, because the default approvers are the people this design limits.
+4. Whoever can edit Conditional Access can weaken the activation check, so protect that right too.
+5. License continuity is part of the control. If the license lapses, activation stops.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 07 — The Conditional Access Policy Library](07-the-conditional-access-policy-library.md) · [Book index](index.md) · [Next: Chapter 09 — Access Governance: Packages, Reviews and Lifecycle →](09-access-governance.md)

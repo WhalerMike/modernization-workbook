@@ -280,7 +280,7 @@ Control titles are from SP 800-53 Rev. 5, release 5.2.0.[^c06-sp80053] How the e
 - Mirroring isn't federation. Until a cloud lets an external IPAM allocate directly, the mirror and the reconciliation job are a second copy that can lag; monitor sync health.
 - Multi-cloud substitution changes syntax and connectors, not the mechanism, but each substitution has its own boundary status to check.
 
-## What this chapter establishes
+## Key takeaways {#what-this-chapter-establishes}
 
 1. The address plan is the join key: IPAM enumerates what was allocated, and every scan and inventory reconciles against it. It isn't the boundary itself and isn't an asset manager.
 2. In Azure, the enterprise IPAM stays the authority; Virtual Network Manager pools mirror it as static CIDRs, and an Azure Policy deny makes pool allocation mandatory.

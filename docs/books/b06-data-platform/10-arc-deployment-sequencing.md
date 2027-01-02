@@ -83,7 +83,9 @@ A successful token response confirms three things at once: that the managed iden
 
 The Arc-eligibility classification is re-derived on each audit run to reflect the current managed-identity state, so the per-instance compliance record reflects this verification outcome in near real time.
 
-::: {.callout-note title="What this chapter establishes"}
+::: {.callout-note}
+## Key takeaways
+
 1. Enrollment runs in a strict order: egress connectivity, the Connected Machine agent, the SQL extension (deployed automatically), then Entra authentication configured per instance.
 2. SQL Server 2022 and 2025 enable Entra authentication differently, and both need Graph permissions that only a Privileged Role Administrator can grant.
 3. Verification (a token from the local endpoint, a test Entra login, and Category 1 on the next audit) is the gate for login migration; a failed verification is an enrollment problem, resolved before migration starts.

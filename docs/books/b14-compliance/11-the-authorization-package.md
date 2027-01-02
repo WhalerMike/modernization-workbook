@@ -390,6 +390,14 @@ Both are useful to operators. Neither is the assessment. A score measures progre
 | FedRAMP's indicators and VDR rules are agency deliverables | They bind providers; the agency reviews each quarterly report and notifies FedRAMP of serious concerns |
 | BOD 26-04 requires an SBOM submission | BOD 26-04 sets remediation timelines; SBOMs are a contract choice under M-26-05 |
 
+## Key takeaways
+
+1. The package is a set of linked records that stay true only while the evidence behind them is current.
+2. Each part has an OSCAL model, so it can be read by machine and linked to the others.
+3. A package describes one day. Continuous monitoring keeps that day recent.
+4. Agencies set their own authorization periods. No federal rule sets three years.
+5. A vendor's posture score isn't assessment evidence.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 10 — Who Owns Compliance](10-who-owns-compliance.md) · [Book index](index.md) · [Next: Chapter 12 — The Series as a Map: Which Volume and Book Closes Each Control →](12-the-series-as-a-map.md) <!-- claims-ok: the chapter title, kept as written so links and navigation hold; the chapter explains support, not satisfaction -->

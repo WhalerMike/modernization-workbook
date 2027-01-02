@@ -106,7 +106,9 @@ Avoid the password option for Entra linked servers: the Entra username-and-passw
 
 In the program's target architecture, Arc-enabled servers run without a domain join (see [Book 05, Chapter 09](../b05-devices/09-servers-under-azure-arc.md)). An application on an unjoined host has no Kerberos ticket-granting ticket, so a connection string still using Windows Integrated Security falls back to NTLM with local credentials, or fails outright: a new NTLM source the unjoin created. The pattern grows as server unjoin progresses, which is why connection strings should move to managed identity before or alongside application-host unjoin ([Chapter 19](19-connection-string-migration.md)). A host on managed identity generates no NTLM and satisfies both programs.
 
-::: {.callout-note title="What this chapter establishes"}
+::: {.callout-note}
+## Key takeaways
+
 1. NTLM is a protocol, not a setting; no single switch removes it from SQL Server connections. Microsoft has deprecated every version and removed NTLMv1 from current Windows, but the 2027-04-01 date is the program's.
 2. NTLMv1 is blocked early with LAN Manager level 5, which still accepts NTLMv2; NTLMv2 is restricted to documented exception lists, then blocked at the program's 2027-04-01 cutover.
 3. Four patterns generate NTLM at the SQL layer (missing SPNs, unreachable domain controllers, linked-server passthrough and non-domain-joined or same-host clients), and each must be found before it can be fixed. Duplicate or misplaced SPNs fail rather than fall back.

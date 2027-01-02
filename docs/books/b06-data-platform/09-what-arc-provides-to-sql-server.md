@@ -83,7 +83,9 @@ One placement constraint matters for a federal boundary: SQL Server needs access
 
 Arc's effect is often overstated in both directions. A domain-joined client using `Integrated Security=True` against an Arc-enabled instance still negotiates Kerberos or NTLM exactly as described in [Chapter 01](01-what-windows-authentication-actually-is.md), and Arc alone produces no Entra sign-in events for SQL Server connections. Arc converts no login to the external-provider type, disables neither Windows Authentication nor mixed mode,[^c09-auth-mode] and leaves SPN registration untouched. Installing the extension doesn't even turn Entra authentication on: that setting is off by default and is configured per instance.[^c09-arc-sql] Arc provides the capability without activating it; the login migration in [Chapter 11](11-three-principal-types.md) is what changes authentication behavior. Arc is a necessary prerequisite, not the transformation itself.
 
-::: {.callout-note title="What this chapter establishes"}
+::: {.callout-note}
+## Key takeaways
+
 1. Arc gives the server an ARM identity and a system-assigned managed identity whose tokens come from the local endpoint (`localhost:40342`); the instance's Entra identity is an app registration and Key Vault certificate on SQL Server 2022 and the managed identity on SQL Server 2025.
 2. Layer 1 (SQL-engine Entra authentication) is independent of Layer 2 (OS-level Entra sign-in) and must never be blocked on it.
 3. Arc provides the capability but doesn't activate it, and it doesn't replace the Windows account the service runs as; of the alternatives, it's the only one both credential-free and independent of AD. Entra authentication through Arc is available under every SQL Server license type.

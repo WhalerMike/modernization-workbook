@@ -226,7 +226,7 @@ Three further measurements would settle the phase-inversion question in a given 
 An agency that runs these has either evidence or a disproof, and either is worth more than the argument.
 
 ::: {.callout-note}
-## What this chapter establishes
+## Key takeaways {#what-this-chapter-establishes}
 1. The order is fixed by engineering, not mandate: secure the governor, buy the pipe on measured physics, deploy the governor before traffic, decide the boundary change before cutover, handle Microsoft 365 through its own exception, and register the evidence.
 2. Phase inversion is the program's inference, built on documented parts: agencies can't track cloud cost consistently, transport needs weren't understood at migration, and CISA says the hairpin raised cloud cost. Better-evidenced explanations compete with it and must be answered.
 3. The public cost record is thin: no realized EIS savings figure and no federal before-and-after SD-WAN figure. GAO's 206 percent Networx billing increase is the strongest cost-of-delay number available.

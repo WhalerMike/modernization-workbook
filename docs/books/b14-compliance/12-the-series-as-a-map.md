@@ -135,6 +135,13 @@ None of this argues against the program. It argues for writing the remainder dow
 | Volumes read in reading order | The naming and identity floor first; assurance last; build-and-run across all of them |
 | A clean self-assessment means the risk is gone | Six kinds of residual risk remain, written down for the authorizing official to accept or not |
 
+## Key takeaways
+
+1. The compliance volumes and the workbook's books don't line up one to one. Use the map.
+2. "Closes" is the series' claim about a mechanism, not an assessor's finding.
+3. The order you read the volumes in isn't the order the estate needs them in.
+4. Some risk remains after every volume is built, and the authorizing official needs to see it.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 11 — The Authorization Package and Continuous Monitoring](11-the-authorization-package.md) · [Book index](index.md) · [Next: Appendix A — Control Crosswalk →](appendix-a-control-crosswalk.md)

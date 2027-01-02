@@ -610,6 +610,14 @@ Every JSON file is either a root object with an `AssessmentTimestamp` and named 
 11. On recurring runs, compare with the previous baseline using `Compare-FMPAssessments`.
 12. Archive runs past the retention period.
 
+## Key takeaways
+
+1. The inventory is the basis of the migration plan, and its value depends on evidence of when, how and by whom it was taken.
+2. Capture what the OU tree actually encodes, so the new design reproduces intent and not structure.
+3. Every live Group Policy setting moves to Intune, moves somewhere else or is retired. The inventory is what lets someone decide.
+4. AD CS matters twice: systems depend on its certificates, and its misconfigurations are a direct path to taking over the forest.
+5. The assessment output is a map for an attacker. Protect the files and the repository accordingly.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 07 — Read-Only Discovery](07-read-only-discovery.md) · [Book index](index.md) · [Next: Chapter 09 — Building the Entra ID Target →](09-building-the-entra-target.md)

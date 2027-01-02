@@ -58,7 +58,9 @@ The dependency map is also the bridge to [Chapters 18–19](18-the-four-class-pa
 
 No single lens produces the rationalization decision. An instance that's lightly used but load-bearing for a quarterly process isn't a retirement candidate. An out-of-support instance with heavy utilization is an urgent consolidation target, not one to leave alone. A zombie database on an otherwise healthy instance is a local retirement that shrinks the migration surface without touching the host. Together, the three lenses produce a defensible judgment for each instance and each database, and that judgment is the input to the decision [Chapter 06](06-retain-consolidate-retire.md) records.
 
-::: {.callout-note title="What this chapter establishes"}
+::: {.callout-note}
+## Key takeaways
+
 1. Rationalization applies three lenses, utilization, version and end-of-life posture, and dependencies, to every inventoried instance.
 2. Idle instances and zombie databases are retired, which shrinks the migration surface.
 3. Entra logins need SQL Server 2022 or later, so version posture is a primary input, and old engines usually argue for consolidation over in-place upgrade.

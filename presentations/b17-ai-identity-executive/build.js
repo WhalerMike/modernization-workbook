@@ -183,7 +183,7 @@ The consolidated 2025 inventory, as of April 13, 2026, holds 3,611 individually 
 The figure shows the ways in. On behalf of a signed-in user, the user is the token's subject and the agent is the actor. As itself, the agent's own identity is the subject. Both run through the identity provider, where Conditional Access, risk detection and sign-in logs apply. An API key or stored secret bypasses token issuance entirely: no sign-in is evaluated, and the only record of the call is whatever the service keeps.
 
 So the first habit to change, from Chapter 01: count AI identities, not AI projects.`,
-  "Book 17, Chapter 01 — Why AI Agents Need Identities and Owners (From answering to acting; Three ways in; What leadership should take from this); Chapter 03 — The AI Use-Case Inventory as an Identity Source (What the inventory is).");
+  "Book 17, Chapter 01 — Why AI Agents Need Identities and Owners (From answering to acting; Three ways in; Key takeaways); Chapter 03 — The AI Use-Case Inventory as an Identity Source (What the inventory is).");
 }
 
 // ------------------------------------------------------------------ Why 2
@@ -276,7 +276,7 @@ Four limits matter for identity. It creates no AI-specific authorization: the me
 M-25-22 is blunter: any AI system operated as an information system by or on behalf of an agency must receive an authorization to operate before deployment.
 
 So the authorizing official creates no second track, and makes sure the AI system's accounts are inside the boundary already reviewed, before it deploys.`,
-  "Book 17, Chapter 02 — What Federal AI Rules Require, and What They Don't (The rule set in force; M-25-21: what it requires; What M-25-21 doesn't do; M-25-22; The 2026 executive orders; What leadership should take from this, item 1); Chapter 08 (responsibility matrix: authorization to operate).");
+  "Book 17, Chapter 02 — What Federal AI Rules Require, and What They Don't (The rule set in force; M-25-21: what it requires; What M-25-21 doesn't do; M-25-22; The 2026 executive orders; Key takeaways, item 1); Chapter 08 (responsibility matrix: authorization to operate).");
 }
 
 // ------------------------------------------------------------------ What 2
@@ -302,7 +302,7 @@ For those use cases Section 4(b) requires seven practices: pre-deployment testin
 The point for this room: the memo says its risk acceptance is separate from, and doesn't supersede, system authorization. So a high-impact use case needs two decisions before it deploys, often by two different people: the use-case signature and the authorizing official's decision. Where one person holds both roles, they sign twice, on two documents.
 
 The program's design ties both to one record, because both depend on knowing what the system is, who owns it, which accounts it runs as and what those accounts can reach. Three of the practices, monitoring, training and a tested disable, are evidence the identity program produces anyway.`,
-  "Book 17, Chapter 02 — What Federal AI Rules Require, and What They Don't (The seven minimum practices; There is no AI-specific ATO; What leadership should take from this, item 2); Chapter 08 — Who Owns AI Identity Governance (The official who accepts risk for an AI use case); Appendix A.");
+  "Book 17, Chapter 02 — What Federal AI Rules Require, and What They Don't (The seven minimum practices; There is no AI-specific ATO; Key takeaways, item 2); Chapter 08 — Who Owns AI Identity Governance (The official who accepts risk for an AI use case); Appendix A.");
 }
 
 // ------------------------------------------------------------------ What 3
@@ -682,7 +682,7 @@ The CISO sets the requirements: no client secrets in production, no standing pri
 The identity governance officer makes sure no credential is issued before its identity record exists.
 
 None of these needs a new authorization. Every AI system gets an identity, an owner and an end date, inside the process the agency already runs. Book 17 has the detail, with every claim footnoted. Thank you.`,
-  "Book 17, Chapter 01 (What leadership should take from this); Chapter 02 (What leadership should take from this); Chapter 08 — Who Owns AI Identity Governance (The responsibility matrix); Chapter 09 (Step 5); Chapter 10 (What the authorizing official should find).");
+  "Book 17, Chapter 01 (Key takeaways); Chapter 02 (Key takeaways); Chapter 08 — Who Owns AI Identity Governance (The responsibility matrix); Chapter 09 (Step 5); Chapter 10 (What the authorizing official should find).");
 }
 
 // ------------------------------------------------------------------ Backup

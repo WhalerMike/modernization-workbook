@@ -214,7 +214,7 @@ The `disposition` rules are Book 12's. A record is applied only when a later obs
 - **GCC lags commercial.** Several capabilities in this chapter are commercial only. A GCC agency may have to rely on ordinary workload identity telemetry and the identity record for longer.
 - **Preview signals change.** Agent risk, the agent Conditional Access targets and network agent discovery are preview. The program collects them and doesn't build enforcement on them, except for the block on high-risk agent identities that BOD 25-01 requires ([Chapter 06](06-credentials-and-least-privilege.md#enforcing-the-order)).
 
-## What this chapter establishes
+## Key takeaways {#what-this-chapter-establishes}
 
 | Old habit | What replaces it |
 |---|---|

@@ -485,7 +485,7 @@ The earlier drafts mapped classification to `KSI-CNA`. The current Cloud Native 
 
 The control-level depth for this chapter is in two Federal Compliance volumes: [Data Protection: Microsoft Purview and Cryptographic Key Management](https://github.com/WhalerMike/modernization-workbook/blob/main/docs/compliance/Vol_III_Book_05_Data_Protection_Purview.md) and [Data Protection Deployment](https://github.com/WhalerMike/modernization-workbook/blob/main/docs/compliance/Vol_VI_Book_05_Data_Protection_Deployment.md). [Appendix A](appendix-a-requirements-mapping.md) maps the book's core controls.
 
-## What to take from this chapter
+## Key takeaways {#what-to-take-from-this-chapter}
 
 1. Network and identity controls regulate the pipe. Only classification tells any control what the payload is, and a CASB can enforce on it only once the label is there.
 2. The CUI framework has two control levels. Basic or Specified is decided by the authority in the CUI Registry, not by how sensitive the content feels: Privacy Act records are CUI Basic, federal taxpayer information is CUI Specified.

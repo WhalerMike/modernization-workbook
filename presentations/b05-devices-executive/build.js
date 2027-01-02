@@ -171,7 +171,7 @@ I'll take four questions: why Group Policy can't come to the cloud; what a gover
 Two labels run through the deck, as they do through the book. The doctrine, the pillars, the phases and their durations, the rings and the exception rules are program design: a starting posture and planning estimates, not federal requirements. And product statements and dates are as the book checked them, on October 20, 2026.
 
 Every decision slide names the decision, its owner and when it's needed, and the last slide gathers them into one table.`,
-  "Book 05, index; Chapter 01 — Why Group Policy Can't Come to the Cloud (The Why in five sentences); Chapter 02 — The Hybrid Join Trap (What this chapter establishes); Chapter 09 — Servers Under Azure Arc (opening).");
+  "Book 05, index; Chapter 01 — Why Group Policy Can't Come to the Cloud (The Why in five sentences); Chapter 02 — The Hybrid Join Trap (Key takeaways); Chapter 09 — Servers Under Azure Arc (opening).");
 }
 
 // ------------------------------------------------------------------ Tracks: this book is the Intune and Arc tracks
@@ -314,7 +314,7 @@ Since Windows 10 version 1709, when Group Policy and MDM configure the same poli
 Microsoft's on-ramp, Group Policy analytics, imports GPO exports and shows how many settings have an MDM equivalent. It measures the gap; it doesn't close it. Figures like "30 to 60 percent mappable" circulate, but Microsoft publishes no such number; the answer depends on the agency's own GPOs. And Microsoft's own guidance argues against translating at all: identify the mandatory settings, compare them with MDM, and treat the gaps as blockers. The book calls that regenerate, not copy.
 
 So the practical rule: every overlapping setting is written down before Intune policy reaches production, and the GPO copy has a retirement date. Retiring a Group Policy setting is the endpoint engineering lead's decision, with the CISO consulted.`,
-  "Book 05, Chapter 01 (Group Policy analytics measures the gap; Running both is not a safe middle ground; What this chapter establishes, 4); Chapter 06 — Who Owns the Endpoint (responsibility matrix: Group Policy setting retirement).");
+  "Book 05, Chapter 01 (Group Policy analytics measures the gap; Running both is not a safe middle ground; Key takeaways, 4); Chapter 06 — Who Owns the Endpoint (responsibility matrix: Group Policy setting retirement).");
 }
 
 // ------------------------------------------------------------------ Why 3
@@ -403,7 +403,7 @@ The table is that decision. Procurement and the asset record own the business fa
 Two rules carry the model, both program design. No device carries an empty governance attribute once it's enrolled; if nothing can supply one, it carries an explicit "unpositioned" marker. And every derived value, a tag, a group membership, a device category, must be explainable from its origin. If it can't be traced back, it's drift, and it's corrected at the origin, not at the copy.
 
 The second rule breaks most often, when someone edits a category or a tag in the portal to fix a report. Catching that is the drift loop's job.`,
-  "Book 05, Chapter 03 — Where Device and Server Data Lives (opening; The rule; Which system owns which fact; How the records correlate; What this chapter establishes).");
+  "Book 05, Chapter 03 — Where Device and Server Data Lives (opening; The rule; Which system owns which fact; How the records correlate; Key takeaways).");
 }
 
 // ------------------------------------------------------------------ What 2
@@ -710,7 +710,7 @@ Windows Server 2016's end of support is January 12, 2027, and any host that rema
 On the client side, Windows 11 version 23H2 stops receiving updates on November 10, 2026, so the feature update policy targets 25H2 now and the compliance floor rises each year. Windows 10 has been out of support since October 14, 2025; Intune still lets it enroll, but Microsoft no longer guarantees it works, so each remaining device is an exception with an upgrade date. And SQL Server 2014 and 2016 have extended updates until July 2027 and July 2029.
 
 The decision on the 2012 hosts can't wait. Server infrastructure acts now, and the authorizing official accepts the risk of any host that has to stay.`,
-  "Book 05, Chapter 09 — Servers Under Azure Arc (Extended Security Updates; What this chapter establishes, 4); Chapter 10 — Operating and Evidencing the Fleet (Version currency); Chapter 08 (opening scope facts: Windows 10); Chapter 06 (standing exceptions).");
+  "Book 05, Chapter 09 — Servers Under Azure Arc (Extended Security Updates; Key takeaways, 4); Chapter 10 — Operating and Evidencing the Fleet (Version currency); Chapter 08 (opening scope facts: Windows 10); Chapter 06 (standing exceptions).");
 }
 
 // ------------------------------------------------------------------ How 5
@@ -818,7 +818,7 @@ The CISO makes compliance fail closed and sets the grace period, decides how Con
 The authorizing official accepts the rest: devices that can't enroll, standing exceptions reviewed on a schedule, and any Windows Server 2012 host that can't be migrated, upgraded or isolated now.
 
 Group Policy governed by position, and that governance has to be rebuilt on purpose: every device governed from its first day, and every change owned and evidenced. Book 05 has the detail, with every claim footnoted. Thank you.`,
-  "Book 05, Chapter 01 (The Why in five sentences); Chapter 02 (What to do first); Chapter 06 — Who Owns the Endpoint (The responsibility matrix); Chapters 07–10 (What this chapter establishes).");
+  "Book 05, Chapter 01 (The Why in five sentences); Chapter 02 (What to do first); Chapter 06 — Who Owns the Endpoint (The responsibility matrix); Chapters 07–10 (Key takeaways).");
 }
 
 // ------------------------------------------------------------------ Backup

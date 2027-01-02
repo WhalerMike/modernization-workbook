@@ -172,7 +172,7 @@ Export per-application path telemetry and the SD-WAN and SASE decision records (
 ![One check for each of the five design decisions.](../../images/diagrams/b09-network/art/ch08-five-decisions.png){#fig-ch08-five-decisions fig-alt="Five decisions and how to check each one, because each fails quietly if skipped. One, one writer in one region: list every copy and see if any is updated instantly from another region. Two, every application has a path: ask for the written policy and see if the SD-WAN setup matches it. Three, the boundary changes first: compare the dates and see if it was approved before the traffic moved. Four, the controller is guarded: time a patch drill and see if you can list, collect logs and patch in a day. Five, the path leaves proof: pick one hour and one application and show its path and its delay."}
 
 ::: {.callout-note}
-## What this chapter establishes
+## Key takeaways {#what-this-chapter-establishes}
 - One rule unifies the data and network layers: align each flow's consistency class with its transport class.
 - Only authoritative writes and intra-region quorum durability need the lean path, and neither crosses a region synchronously; managed databases document the same split as RPO zero in-region and asynchronous lag across regions.
 - The program's SaaS data plane implements the doctrine: one regional writer, token security inbound and outbound, namespace-keyed derived stores, a dry-run-by-default compliance stamp, and a review trigger instead of pre-emptive sharding. SD-WAN would help only its asynchronous replication until a second synchronous region is required.

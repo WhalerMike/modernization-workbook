@@ -170,6 +170,14 @@ The framing case studies show what this looks like across an engagement. They de
 
 A real engagement would report, with metrics, how often provenance broke during cutover, how many identities passed validation before and after, whether the same person resolves identically across PIV, Entra ID and HR, and what share of access decisions are computed from attributes rather than administered by hand. Those measures are what a releasable case study would have to show. The lessons the patterns carry are already clear: findings must be reusable so that each engagement doesn't start from scratch, and the SQL Server estate and the directory must be governed together because they share one authentication boundary. Evidence then becomes a byproduct of the migration instead of something reconstructed after it.
 
+## Key takeaways
+
+1. The Active Directory hierarchy carries the organization's governance. A flat tenant doesn't inherit it.
+2. Administrative units are the right counterpart to OUs, but they can't nest, so each one needs its own membership and its own role assignments.
+3. Every delegation has to be rebuilt on purpose. Nothing translates it automatically.
+4. Hybrid identity strains where long-lived sessions meet continuous verification.
+5. The migration is a governance event: it moves the identity namespace and every dependency attached to it, not only the users.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 01 — Why Identity Matters](01-why-identity-matters.md) · [Book index](index.md) · [Next: Chapter 03 — Active Directory and Entra ID, Side by Side →](03-ad-and-entra-side-by-side.md)

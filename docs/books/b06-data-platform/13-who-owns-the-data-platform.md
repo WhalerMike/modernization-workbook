@@ -149,6 +149,13 @@ Two consequences follow. First, Azure RBAC on Arc and SQL Server resources is a 
 
 Under Windows authentication, a database grant had one owner because it had one plumbing. In the target, one connection depends on an Entra group the identity team built, a rule the data owner approved, a managed identity whose Graph permissions a Privileged Role Administrator granted, an Arc agent infrastructure keeps healthy, a login the DBAs created and a connection string the application team changed. If any of those owners is missing, the gap shows up as drift in the closure record, or as a help desk call nobody can resolve. That's why the program names the owner of each step before the first login moves, and why [Chapter 14](14-ntlm-and-the-patterns-that-generate-it.md) starts the How part with the NTLM patterns, whose fixes need almost every team in this chapter.
 
+## Key takeaways
+
+1. Once SQL Server trusts Entra ID, database access is decided in several places, so the program has to name who decides what.
+2. No single team can take an instance from verdict to closure.
+3. Permissions sit in SQL Server, Entra ID and Azure, and each team gets the narrowest one it needs.
+4. One connection can depend on work by several teams. The matrix gives each of those decisions one owner.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 12 — What the Engine-Authentication Decision Settles](12-the-engine-authentication-decision.md) · [Book index](index.md) · [Next: Chapter 14 — NTLMv1, NTLMv2 and the Patterns That Generate NTLM →](14-ntlm-and-the-patterns-that-generate-it.md)

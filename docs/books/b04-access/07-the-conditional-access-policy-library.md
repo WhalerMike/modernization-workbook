@@ -587,6 +587,14 @@ The access-related Group Policy settings an assessment finds ([Book 02, Chapter 
 | Drive maps, printers | No Conditional Access equivalent | SharePoint and OneDrive; Universal Print |
 | Firewall, BitLocker, update, antivirus settings | No Conditional Access equivalent | Intune configuration and compliance policies, which CA007 and CA016 then require |
 
+## Key takeaways
+
+1. The library is finished when every sign-in meets a policy that someone owns.
+2. Roll out in waves: foundation, administrators, everyone, risk and workloads, then segments.
+3. Every policy goes through report-only before it's enforced.
+4. The end state is phishing-resistant MFA for all users.
+5. A Group Policy setting retires only when the policy that replaces it is enforced.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 06 — Who Decides Access](06-who-decides-access.md) · [Book index](index.md) · [Next: Chapter 08 — PIM Self-Request with Approval →](08-pim-self-request-with-approval.md)

@@ -302,6 +302,14 @@ Book 01 states the fourth principle in its operational form, "govern actively": 
 
 : The fifteen principles and the chapters that carry them {.striped .hover}
 
+## Key takeaways
+
+1. Every important claim has one authoritative origin. Everything else is a pointer to it, not an independent copy.
+2. Every change starts from the source of truth and travels the same path. One that skips a step is unauthorized.
+3. Structure comes from governed attributes, not from organizational units, and policy is regenerated, not copied.
+4. Drift detection re-checks the estate on a schedule, because nothing stays in agreement by itself.
+5. Each principle names the book and chapter that carries it in depth.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 03 — The Program Charter](03-the-charter.md) · [Book index](index.md) · [Next: Chapter 05 — The Program Plan: Phases and Gates →](05-the-program-plan.md)

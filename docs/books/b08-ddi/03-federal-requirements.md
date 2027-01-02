@@ -99,7 +99,7 @@ The following table maps the core capabilities of a unified DDI plane to represe
 | Hardening of DDI servers and appliances | CM-2, CM-6, CM-7 | The agency's documented settings, from SP 800-81r3 and a CIS Benchmark or the vendor's hardening guide; approved deviations; configuration drift reports |
 
 ::: {.callout-note}
-## What this chapter establishes
+## Key takeaways {#what-this-chapter-establishes}
 1. M-22-09, CISA Protective DNS and its encrypted DNS guidance, M-26-14, M-08-23, M-21-07 and TIC 3.0 together require agency-controlled resolvers that log, encrypt, validate and forward egress through Protective DNS, and that clients can't route around.
 2. SP 800-81r3 (March 2026) is the practical guide to meeting them; it is guidance, not a mandate.
 3. FedRAMP certifies the cloud service, not the architecture; the agency still authorizes its own system, and a Moderate certification doesn't cover High.

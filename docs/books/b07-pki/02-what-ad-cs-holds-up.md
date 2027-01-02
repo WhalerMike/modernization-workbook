@@ -215,6 +215,13 @@ The pattern in the corrections is the one [Chapter 01](01-why-certificates-outli
 - To [Chapter 07](07-coexistence-and-migration.md): the relying-party layer, which fixes the order of work.
 - To [Appendix B](appendix-b-template-migration-matrix.md): the classification of each template.
 
+## Key takeaways
+
+1. AD CS is a hierarchy, a set of forest-wide directory objects and a Group Policy channel, not one server.
+2. Establish what the existing estate is before any certificate moves.
+3. Autoenrollment renews certificates without anyone asking, so few people know what depends on it.
+4. Classify every use case. Some have a cloud equivalent, some need both issuers for a while, and some have none.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 01 — Why Certificates Outlive Every Migration](01-why-certificates-outlive-every-migration.md) · [Book index](index.md) · [Next: Chapter 03 — Hardening What Stays →](03-hardening-what-stays.md)

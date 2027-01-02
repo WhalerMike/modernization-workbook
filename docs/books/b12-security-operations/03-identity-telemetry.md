@@ -421,6 +421,14 @@ Three controls in the privacy baseline, which applies at every impact level, sha
 
 Entra diagnostic settings emit identity events. They don't emit Azure control-plane or resource activity, and they don't emit the Microsoft 365 unified audit log; both are [Chapter 04](04-platform-and-m365-telemetry.md). Conditional Access and PIM policy design, which produce many of the events logged here, is [Book 04](../b04-access/index.md). Telemetry that the authorization boundary itself blocks, and its compensating controls, is a boundary question for [Book 10](../b10-cloud-boundary/index.md).
 
+## Key takeaways
+
+1. Entra ID keeps its own logs for only a short time, so export them on purpose.
+2. The category you select isn't always the table you query.
+3. Set up the first tenant in the portal if you like, and the fleet in code.
+4. The retention block on a diagnostic setting does nothing. Set retention at the destination.
+5. A setting that saved isn't proof that logs arrive. Verify after every change, and keep checking.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 02 — Telemetry Is the Precondition: The Evidence Contract](02-the-evidence-contract.md) · [Book index](index.md) · [Next: Chapter 04 — Azure Platform and Microsoft 365 Audit Telemetry →](04-platform-and-m365-telemetry.md)

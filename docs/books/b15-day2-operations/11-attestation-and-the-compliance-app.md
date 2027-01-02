@@ -296,6 +296,14 @@ Two gates apply to every one of them. Each needs its own requirements document, 
 | A custom compliance application is built first | The platform's native applications come first; the program builds only reconciliation, the closure gate and the map check |
 | Automated tests run wherever is convenient | Tests run in non-production only, and they prove the workflow, not the native surfaces |
 
+## Key takeaways
+
+1. A closed ticket proves that someone did some work. An assessed control proves that the work held.
+2. Use system evidence wherever a system can see the control, and attestation only where none can.
+3. The ticketing platform holds the workflow record, not the evidence store.
+4. Check what the platform already provides before building a compliance application.
+5. An attestation is only as strong as the test behind it.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 10 — Who Runs Day Two](10-who-runs-day-two.md) · [Book index](index.md) · [Next: Chapter 12 — The Day-Two Operator Runbook and Validation →](12-the-day-two-runbook.md)

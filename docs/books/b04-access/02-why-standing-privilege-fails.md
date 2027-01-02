@@ -176,7 +176,7 @@ The initial phase deliberately doesn't try to eliminate all standing privilege, 
 
 The project assumes that an elevation mechanism such as PIM is available or can be introduced, and that stakeholders accept standing administrative privilege as a residual risk to reduce, not a permanent design.
 
-## The argument in brief
+## Key takeaways {#the-argument-in-brief}
 
 1. Standing administrative rights are always on, so any stolen credential or session that reaches them yields the full role at any hour. NSA and CISA rank poor separation of user and administrator privilege among the most common misconfigurations they find.[^c02-aa23278a]
 2. Stronger authentication doesn't change scope. Least privilege needs limits on what, where and when, and authentication controls none of them.

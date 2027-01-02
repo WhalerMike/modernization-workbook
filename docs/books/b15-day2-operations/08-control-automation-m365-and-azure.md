@@ -259,7 +259,7 @@ The mapping is the program's, not a published crosswalk.
 
 : Controls the loop helps an agency show {.striped .hover}
 
-## What to take from this chapter
+## Key takeaways {#what-to-take-from-this-chapter}
 
 - Microsoft already tests most of the settings; the agency's job is to own the result, not to re-test it.
 - Run one loop everywhere: test, detect, raise against the configuration item, actuate natively, close on a re-test.

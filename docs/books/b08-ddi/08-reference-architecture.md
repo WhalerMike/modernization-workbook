@@ -236,7 +236,7 @@ Some behaviors that the five decisions depend on are not documented by any vendo
 6. **Migration guidance.** Is there a published path from AD DNS to the vendor's grid and management plane for agencies part-way through AD retirement?
 
 ::: {.callout-note}
-## What this chapter establishes
+## Key takeaways {#what-this-chapter-establishes}
 1. The governed path is SD-WAN edge, agency resolver, DDI policy plane, per-cloud private zones, with egress through Protective DNS.
 2. Five decisions carry most of the operational risk; each fails silently and needs a check in the running configuration.
 3. Cloud DNS services become consumers of one authoritative state, not independently authored sources; the policy plane overlays them rather than replacing them.

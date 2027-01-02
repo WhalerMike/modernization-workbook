@@ -170,6 +170,14 @@ Name resolution is the other quiet failure. Microsoft asks that DNS resolution h
 
 The exemption covers Optimize traffic at the listed branch circuits and nothing else. It doesn't decide whether Allow traffic can be inspected at the campus proxy, which Microsoft says is incompatible. It doesn't carry over to remote users, whose split tunneling is a different flow. It doesn't make telemetry to CISA optional: Attachment B treats telemetry as a condition of fleet rollout and requires a pilot that runs without it to say so. And it doesn't survive scope drift: a new site, a changed egress address or a widened category is a scope change that goes back to the authorizing official. [Chapter 13](13-sequencing-cost-and-evidence.md) puts the exemption in the book's order of operations (boundary change before cutover) and sets out the evidence that confirms or refutes it. [Appendix B](appendix-b-requirements-mapping.md) maps each requirement named here to its evidence.
 
+## Key takeaways
+
+1. Microsoft says not to inspect its Optimize traffic, and the boundary says to inspect everything. Both positions hold up.
+2. The gap is a decision someone signs, not a setting to change quietly.
+3. SC-7(4) gives the exception a home: a managed interface and a documented traffic-flow policy.
+4. An assessor will test whether data can leave through another tenant, so cover tenant restrictions.
+5. The exemption covers Optimize traffic at the listed circuits and nothing else.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 11 — Field Office WAN Transformation](11-field-office-wan-transformation.md) · [Book index](index.md) · [Next: Chapter 13 — Sequencing, Cost and Evidence →](13-sequencing-cost-and-evidence.md)

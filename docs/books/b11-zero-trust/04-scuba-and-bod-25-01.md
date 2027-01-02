@@ -169,6 +169,14 @@ Look at what each obligation takes. Reporting a tenant name is administrative. I
 
 The workbook's recommended position follows. Count the administrative obligations as done when they're done, and measure compliance by the substantive work: how many mandatory policies hold, how many deviations are open, and whether every open deviation is either being remediated on a date or carried as a documented risk acceptance by the authorizing official. [Chapter 08](08-close-before-you-assess.md) turns that position into a sequence. [Chapter 05](05-two-assessment-tools.md) first looks at the two tools agencies use to measure it.
 
+## Key takeaways
+
+1. BOD 25-01 is a short list of obligations. The one that matters most is fixing what the scan finds.
+2. The mandatory policies are a subset of the SCuBA baselines, so don't treat the two as the same.
+3. Google Workspace is now in scope, not only Microsoft 365.
+4. The directive says nothing about on-premises Active Directory or NTLM.
+5. Running and reporting ScubaGear isn't the same as complying.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 03 — What CISA's Maturity Model and M-22-09 Actually Require](03-what-the-mandates-require.md) · [Book index](index.md) · [Next: Chapter 05 — ScubaGear and Microsoft's Zero Trust Assessment →](05-two-assessment-tools.md)

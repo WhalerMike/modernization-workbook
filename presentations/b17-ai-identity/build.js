@@ -491,7 +491,7 @@ And authorize AI through the process you already run: two signatures for high-im
 The next step needs no new tooling. Run the inventory checks on the agency's own submission, start with agentic systems and missing authorizations, and confirm each agent capability for your own cloud before planning on it.
 
 Every AI system needs an identity and an owner. Book 17 has the detail, every claim footnoted. Thank you.`,
-  "Book 17, Chapters 01 (What leadership should take from this), 04 (Release stage, licensing and government clouds), 05 (The program's rule), 06 (Privileged roles for AI: none standing; Conditional Access and risk policies), 08 (The responsibility matrix), 09 (Step 5: remediate; The four tiers) and 10 (What the authorizing official should find); index.");
+  "Book 17, Chapters 01 (Key takeaways), 04 (Release stage, licensing and government clouds), 05 (The program's rule), 06 (Privileged roles for AI: none standing; Conditional Access and risk policies), 08 (The responsibility matrix), 09 (Step 5: remediate; The four tiers) and 10 (What the authorizing official should find); index.");
 }
 
 // ------------------------------------------------------------------ Backup

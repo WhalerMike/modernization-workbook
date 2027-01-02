@@ -66,7 +66,9 @@ An instance is closed when its compliance record simultaneously satisfies the fi
 
 "Done" becomes a queryable posture instead of a claim. Because Windows Authentication is always available and no engine setting disables it,[^c12-choose-mode] the record evidences the Entra-exclusive posture through the absence of Windows logins outside the break-glass exception rather than by reading a mode switch ([Chapter 20](20-the-closure-condition.md)). Closure is continuously verified: the authentication audit runs on a schedule, and drift (`LoginMode` reverting, a new type-S, U or G login, the Arc agent going offline) is a violation that triggers remediation.
 
-::: {.callout-note title="What this chapter establishes"}
+::: {.callout-note}
+## Key takeaways
+
 1. Consolidation gates migration, and the parallel run is required in production.
 2. SQL Authentication is eliminated and `sa` disabled and renamed; pre-2022 instances and failover cluster instances upgrade, re-platform or carry a sunset-dated exception.
 3. The per-instance compliance record is the continuously re-verified closure artifact.

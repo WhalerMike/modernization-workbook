@@ -7,7 +7,6 @@
 
 Result is one of:
   Fix      a page breaks a rule the workbook already has, or contradicts itself
-  Decide   no written rule covers it yet: adopt the proposed rule, then fix
   Look     a likely case that needs a person to read it
 
 Rules:
@@ -33,8 +32,7 @@ CHAPTER = re.compile(r"docs/books/b(?!19)\d\d-[^/]+/\d\d-[^/]+\.md$")
 # The folders _quarto.yml renders.
 PUBLISHED = {"books", "presentations", "inspiration", "about", "reference", "training", "evaluations",
              "project-plans", "topics", "new-look", "research"}
-# The closing title every chapter should use. "What this chapter establishes" is as common today;
-# change this one line to choose it instead.
+# The closing title every chapter uses.
 STANDARD = "Key takeaways"
 CLOSING = ("What this chapter establishes", "Key takeaways")
 # Chapters about who owns the work end with this table on purpose.
@@ -175,9 +173,9 @@ def check(root):
                 like = [(n, h) for n, h in heads if h in CLOSING or CLOSING_LIKE.match(h)]
                 last = heads[-1] if heads else (1, "no sections")
                 if like:
-                    add("C2", "Decide", rel, like[-1][0], f'Closes with "{like[-1][1]}"', f'Rename to "{STANDARD}"')
+                    add("C2", "Fix", rel, like[-1][0], f'Closes with "{like[-1][1]}"', f'Rename to "{STANDARD}"')
                 else:
-                    add("C2", "Decide", rel, last[0], f'No closing summary; last section is "{last[1]}"',
+                    add("C2", "Fix", rel, last[0], f'No closing summary; last section is "{last[1]}"',
                         f'Write a "{STANDARD}" section')
 
         for n, l, _ in body:

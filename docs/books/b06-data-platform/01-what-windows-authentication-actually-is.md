@@ -73,7 +73,9 @@ SQL Server Authentication is invisible to the Microsoft identity plane. The pass
 
 Taken together, SSPI-negotiated Kerberos, SPNs, NTLM fallback, AD service accounts and SQL Authentication as a local fallback form a coherent, defensible architecture. In a fully domain-joined world it was centrally managed, it authenticated both ends of the connection, it kept credentials off the wire, and it needed nothing beyond the domain controllers already in place. It wasn't a compromise. The problem is that its world, with every machine domain-joined, the perimeter as the boundary and no cloud identity plane, no longer exists.
 
-::: {.callout-note title="What this chapter establishes"}
+::: {.callout-note}
+## Key takeaways
+
 1. The database is where legacy authentication hides: its Windows Authentication is invisible to the Entra identity plane and can't be switched off.
 2. SQL Server Windows Authentication delegates to the Windows security subsystem: Kerberos through SSPI when a correct SPN is registered, silent NTLM fallback when it isn't.
 3. The engine's process identity and the `sa` login are anchored to authorities, Active Directory and the instance itself, that the program is retiring or that the Microsoft identity plane can't see.

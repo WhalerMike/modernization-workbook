@@ -209,7 +209,9 @@ Each control above should leave a record the system produces as it runs: a pipel
 - **Accessibility can't be fully automated either.** Automated rules find only part of the failures; the manual test with assistive technology is what shows a flow works. And the hosted sign-in pages belong to the vendor: the agency can test them and validate the vendor's report, not fix them.
 - **Privacy and records judgments aren't automatable.** The pipeline can record what changed. Whether a new flow needs a revised notice, or a dropped table was a record, is a judgment for the privacy and records officials.
 
-## What leadership should take from this
+## Key takeaways {#what-leadership-should-take-from-this}
+
+*For leadership:*
 
 1. **Make the platform carry the controls.** Every control implemented once in the target architecture is a control a thousand applications don't implement separately.
 2. **Treat unsupported components as findings.** A retained application on unsupported software needs a plan, a risk acceptance and a date, because the Circular asks for one.

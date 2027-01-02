@@ -99,7 +99,7 @@ The short version: modernization is a governance rebuild, not a platform swap.`,
 On the mainframe, one machine held the data and enforced access to it. By the late 1980s, regional databases and directories had spread that truth across a dozen systems. From 2010 the direction reversed. OMB reported that federal data centers had grown from 432 in 1998 to more than 1,100 in 2009, and the December 2010 reform plan targeted closing at least 800 by 2015, wiring offices back to distant facilities. Then email and collaboration moved to the cloud, while identity stayed in regional domains.
 
 And each fix assumes the last one is done. Zero Trust assumes governed identity, governed identity assumes a clean directory, and a clean directory assumes someone owns it.`,
-  "Book 01, Chapter 01 — Why Modernization Is Hard (How the estate got here; The cascade; The bottom line).");
+  "Book 01, Chapter 01 — Why Modernization Is Hard (How the estate got here; The cascade; Key takeaways).");
 }
 
 // ------------------------------------------------------------------ Why 2

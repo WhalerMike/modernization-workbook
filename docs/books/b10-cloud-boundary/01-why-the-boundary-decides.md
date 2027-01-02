@@ -155,7 +155,7 @@ Whichever response is chosen, the decision belongs in the agency's package as an
 For Azure workloads, the boundary stops being abstract in the landing zone: the management groups and subscriptions that separate what is authorized from what isn't, the policies that keep resources inside it, the address plan, the network built as code and the front door through which traffic enters. Chapters [05](05-the-landing-zone.md), [06](06-ipam-and-network-as-code.md) and [07](07-the-front-door.md) cover those layers. The platform host they assume is described in [Book 01, Chapter 03](../b01-transformation-arc/03-platform-foundation.md), and the DNS and IP address management authority they mirror is in [Book 08](../b08-ddi/index.md).
 
 ::: {.callout-note}
-## What this chapter establishes
+## Key takeaways {#what-this-chapter-establishes}
 1. Whether an agency can use a cloud feature is decided by three checks with three owners: FedRAMP's certification of the offering, the provider's published exclusions for the agency's environment, and the agency's own authorization of the system that uses the service.
 2. Exclusions are documented one feature at a time, on each product's own pages.
 3. Impact level and feature availability are different axes. A higher certification class doesn't by itself restore an excluded feature.

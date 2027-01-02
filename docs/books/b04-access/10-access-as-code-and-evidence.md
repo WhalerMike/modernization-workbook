@@ -445,6 +445,13 @@ Microsoft Entra ID Governance for Government is available in GCC.[^c10-idg-licen
 - Tool coverage moves. Each tool's resource list changes with its releases; re-check the coverage table at every upgrade and whenever Microsoft adds an object class.
 - Native retention is short. Everything in the evidence package that comes from Entra ID has to be exported before Microsoft's retention window closes, or it is gone.
 
+## Key takeaways
+
+1. A policy that exists only as portal clicks can't be compared, reviewed or replayed.
+2. Keep each access object as a file in the repository, and make the repository the only normal path to production.
+3. A Global Administrator can still change the tenant directly, so detect drift and close every finding.
+4. An assessor needs proof that a setting existed and proof that it worked, for the whole assessment period.
+
 ## Where to go next
 
 - **[Book 02 — Identity & Directory](../b02-identity/index.md)** builds the tenant this book governs: the Conditional Access framework and PIM baseline ([Chapter 09](../b02-identity/09-building-the-entra-target.md)), and monitoring, log retention, and Git-based drift detection ([Chapter 10](../b02-identity/10-migrating-and-governing.md)).

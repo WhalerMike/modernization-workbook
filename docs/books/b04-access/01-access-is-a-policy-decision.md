@@ -115,7 +115,7 @@ Agencies arriving from Active Directory often ask for "the Conditional Access ve
 
 Drive mappings, printer deployment and other configuration settings aren't access decisions; they move to device management and are covered in Book 05.
 
-## The argument in brief
+## Key takeaways {#the-argument-in-brief}
 
 1. Federal Zero Trust policy requires that every access request be evaluated, that network location confer no trust, and that access be decided per session by dynamic policy.[^c01-m2209][^c01-sp800207]
 2. That requires a policy decision point separate from the places where access is enforced. In Microsoft Entra ID the decision point is Conditional Access, Microsoft's Zero Trust policy engine.[^c01-ca-overview]

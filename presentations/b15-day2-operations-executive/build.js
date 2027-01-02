@@ -172,7 +172,7 @@ I'll take four parts: why day two decides; what changes for support and operatio
   ], 14);
   decision(s, "Call a wave complete only after a reset, an unlock, a joiner and a leaver have run under the new model",
     "CIO, at each wave's go/no-go", "Before each wave is closed");
-  sources(s, "Sources: Book 15, Chapter 01 (Day two is most of the work; How modernization quietly reverts; What leadership should take from this). Owner and timing are the program's model.");
+  sources(s, "Sources: Book 15, Chapter 01 (Day two is most of the work; How modernization quietly reverts; Key takeaways). Owner and timing are the program's model.");
   narrate(s,
 `A modernization program spends most of its attention on day one: the tenant is built, the identities are synchronized, the cutover runs and someone sends a note saying the wave went well. None of that is what the estate is judged on.
 
@@ -181,7 +181,7 @@ It's judged on day two. A user who changed phones over the weekend can't sign in
 If not, the desk finds a way. The book lists how modernization quietly reverts: an administrator account kept "for emergencies" that never goes away, an email acted on as if it were the request, a temporary password sent back to the mailbox that asked for it, a fix made in the old console, a command pasted by a requester and run under admin rights. Each is reasonable on the day. Together they rebuild the estate the program set out to replace.
 
 The book's first leadership point is to judge the modernization on day two. Making that a go/no-go test for each wave, owned by the CIO, is the program's model, and Book 01 already makes ticket volume a go/no-go input.`,
-  "Book 15, Chapter 01 — Modernization Succeeds or Fails at the Help Desk (Day two is most of the work; Attackers know where the keys are; How modernization quietly reverts; What leadership should take from this).");
+  "Book 15, Chapter 01 — Modernization Succeeds or Fails at the Help Desk (Day two is most of the work; Attackers know where the keys are; How modernization quietly reverts; Key takeaways).");
 }
 
 // ------------------------------------------------------------------ Why 2
@@ -234,7 +234,7 @@ The controls day-two work touches most, account management, authenticator manage
 The book is honest about the baseline. At Moderate, few controls demand automation in so many words. The program's case is about volume: at day-two volume, people assembling the record by hand can't keep up, and what they produce is a reconstruction, not evidence.
 
 So the book describes three layers a control passes through: designed, deployed as code, and operated, with an owner, a change gate, a clock and an evidence feed. A control configured but not run that way is, in the program's phrase, a hope. The book's leadership point is to fund that third layer, and that it's mostly automation, not headcount. Scope and funding sit with the CIO and the executive sponsor; the timing is design guidance.`,
-  "Book 15, Chapter 02 — Day Two Is Where Compliance Lives or Dies (Compliance decays through routine work; Designed, deployed, operated; What leadership should take from this); Chapter 10 (staffing and funding: CIO and sponsor).");
+  "Book 15, Chapter 02 — Day Two Is Where Compliance Lives or Dies (Compliance decays through routine work; Designed, deployed, operated; Key takeaways); Chapter 10 (staffing and funding: CIO and sponsor).");
 }
 
 // ------------------------------------------------------------------ What 1
@@ -263,7 +263,7 @@ So the book describes three layers a control passes through: designed, deployed 
 The requirement is a contract, not a product, with four properties and a guardrail, all program design. Work routed to a named owner. Change gated by a recorded approval, never the requester's. Execution under a least-privilege service identity, never standing write over the estate it governs. Machine-readable evidence emitted. And the configuration database reconciles to the authoritative inventory; it's depended on for routing, never for truth.
 
 ServiceNow is the reference platform because many agencies run it, not a requirement; another authorized platform, or a composed pipeline inside the boundary, can meet the same contract. On the boundary question: the Marketplace lists ServiceNow's Government Community Cloud as FedRAMP Certified at Class D, High, as of October 21, 2026. Every Moderate control is also in the High baseline, so the direction is conservative, but the program's design is to record that treatment explicitly in the agency's own authorization. The platform also needs its own system owner, ISSO and authorizing official.`,
-  "Book 15, Chapter 02 (The coordination contract; ServiceNow as the reference platform; The boundary question; What leadership should take from this: buy the contract); Chapter 10 (The ITSM platform team: the platform is a system in its own right).");
+  "Book 15, Chapter 02 (The coordination contract; ServiceNow as the reference platform; The boundary question; Key takeaways: buy the contract); Chapter 10 (The ITSM platform team: the platform is a system in its own right).");
 }
 
 // ------------------------------------------------------------------ What 2

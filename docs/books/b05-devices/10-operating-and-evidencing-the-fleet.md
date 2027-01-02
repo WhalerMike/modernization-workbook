@@ -751,6 +751,14 @@ Intune and Entra ID in a GCC (Moderate) tenant are often described as a separate
 | Windows Autopatch | Included for GCC with Microsoft 365 G3 or G5 GCC[^c10-autopatch-faq] | Used where licensed |
 | Feature availability | GCC follows commercial | Re-check the service description before relying on a new feature |
 
+## Key takeaways
+
+1. Once the GPOs are gone, the fleet's state has to be proved from records the services already keep.
+2. Cover every platform that reaches agency data, and treat corporate and personal devices separately.
+3. Three services keep their own device inventory and they disagree, so reconcile them every week.
+4. Retire a device in a fixed order, because the order decides what can still be recovered.
+5. Export the evidence on a schedule and retain it.
+
 ## Where to go next
 
 - [Book 02 — Identity & Directory](../b02-identity/index.md), for the identities these devices authenticate: [Chapter 04](../b02-identity/04-the-hidden-migration-surface.md) treats devices as one of the migration's hidden adapters, and [Chapter 10](../b02-identity/10-migrating-and-governing.md) covers Windows Hello for Business and phishing-resistant sign-in.

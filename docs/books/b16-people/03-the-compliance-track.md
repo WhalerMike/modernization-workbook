@@ -242,6 +242,13 @@ The program's earlier curriculum for this track was written against an internal 
 - **It presented a completion threshold as a requirement.** The 95 percent figure is the program's suggested threshold, not a federal one.
 - **It set an empty plan of action and milestones as the goal.** The track now teaches the opposite question: what did the assessment miss?
 
+## Key takeaways
+
+1. The skill is tracing a control from the mechanism that implements it to the record that proves it.
+2. Everyone starts with the foundations module.
+3. The evidence is organized into eight areas, and the capstone covers all of them for one system.
+4. What a learner traces is practice, not an assessment finding.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 02 — What Federal Workforce Rules Require](02-what-the-workforce-rules-require.md) · [Book index](index.md) · [Next: Chapter 04 — The Implementation Track →](04-the-implementation-track.md)

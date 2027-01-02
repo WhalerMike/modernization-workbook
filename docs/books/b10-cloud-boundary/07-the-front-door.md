@@ -118,7 +118,7 @@ FedRAMP's 2026 Change Management indicators describe the same discipline for clo
 - Reconciliation depends on the IPAM decision. Until it's made, the loop reconciles against the best authoritative record available and records which one.
 - Subscription creation by API depends on the agency's commercial agreement and its roles, which some agencies don't control directly.
 
-## What this chapter establishes
+## Key takeaways {#what-this-chapter-establishes}
 
 1. Infrastructure as code becomes change control only behind a governed front door; Microsoft calls its version subscription vending.
 2. The loop is request, approve, plan, apply, reconcile, close, and each step evidences a named control; separation of duties is AC-5.

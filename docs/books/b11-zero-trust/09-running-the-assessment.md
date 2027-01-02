@@ -319,6 +319,14 @@ Running the two assessors is a procedure, but one that changes nothing in the te
 - Google Workspace isn't covered: the registry has no ScubaGoggles adapter.
 - The Zero Trust Assessment is a community project that changes fast. A score from one version isn't directly comparable with a score from another without review.
 
+## Key takeaways
+
+1. Settle scope, permissions and handling before either tool touches a production tenant.
+2. Keep each output with its provenance, so an assessor can rebuild the result.
+3. A series of runs can show that a policy held over time. A single run can't.
+4. Running the assessors changes nothing in the tenant. It's evidence for the controls it reads, not a fix.
+5. ScubaGear covers the SCuBA baselines, not every Microsoft 365 control.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 08 — Close Before You Assess](08-close-before-you-assess.md) · [Book index](index.md) · [Next: Chapter 10 — Evidence, Not Verdicts: From Findings to a Program →](10-evidence-not-verdicts.md)

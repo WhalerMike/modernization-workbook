@@ -507,7 +507,7 @@ A finding this page addresses is ready for closure when every applicable state h
 - [ ] **Assessor-ready artifact:** the reconciliation report and the decommission record, traceable to the four above
 
 ::: {.callout-note}
-## What this chapter establishes
+## Key takeaways {#what-this-chapter-establishes}
 1. The migration runs in six phases: inventory, coexistence, authority, cloud federation, AD DNS and DHCP decommissioning, hardening.
 2. Every move of authority is one pass through the same cutover loop, validated from every origin, with a rollback point where the old authority still answers.
 3. AD locator records stay where domain controllers can register them until the last domain controller goes; AD DNS and DHCP are decommissioned only through gates, never on a date.

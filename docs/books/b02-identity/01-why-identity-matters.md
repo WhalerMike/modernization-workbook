@@ -102,7 +102,7 @@ The workbook's case studies are framing patterns, not real engagements. They des
 
 Neither pattern is unusual. Both show why the migration can't be scoped as a directory project, and both reappear in the How chapters as the estate that discovery ([Chapter 07](07-read-only-discovery.md)) and assessment ([Chapter 08](08-assessing-the-forest.md)) are built to read.
 
-## The argument in brief
+## Key takeaways {#the-argument-in-brief}
 
 1. Federal Zero Trust policy moves the access decision from the network to identity, and the identity provider enforces whatever it believes about people, groups and devices.
 2. The identity data most agencies hold is a twenty-five-year accumulation of OUs, policy layers, service accounts and trusts that nobody owns and few have documented.

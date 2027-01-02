@@ -283,6 +283,13 @@ Three of the earlier material's claims about this strategy are corrected. The bi
 | The testing schedule's frequencies, except the annual floor | Recommended design | — |
 | The supply chain charter's roles and assessment triggers | Recommended design | — |
 
+## Key takeaways
+
+1. No product closes a program management control. A named official's signed artifact does.
+2. These controls sit outside the NIST security baselines and every FedRAMP class, so no provider supplies them.
+3. Each one needs the artifact and evidence that the agency still follows it.
+4. The program plan is the document that every other control is read against.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 04 — Closure: A Control Closes Only With Its Proof](04-closure-with-proof.md) · [Book index](index.md) · [Next: Chapter 06 — Contingency Planning and Business Continuity →](06-contingency-and-continuity.md)

@@ -209,6 +209,13 @@ RECOVER is the thinnest. The program's rollback points and gates recover from a 
 
 The workbook is maintained in public. If a claim is wrong, a source has changed, a link is broken or something in a deck or a page isn't accessible to you, open an issue in the [repository](https://github.com/WhalerMike/modernization-workbook/issues). Name the book, chapter and claim, and the source you think is right. Corrections go through the same check as the original: the claim is re-verified against the primary source, the footnote and the verification file are updated, and the Word edition and deck are rebuilt from the corrected chapter.
 
+## Key takeaways
+
+1. Each topic book answers one question, its Why, and then covers What, Who and How in the same order.
+2. "The program" is a model that illustrates what an agency runs when it adopts the workbook. It isn't a real agency.
+3. External facts carry a footnote to a primary source. Recommendations and illustrative examples are labeled as such.
+4. Nobody needs to read the whole workbook. Start with the reading path for your role.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 01 — Why Modernize, and Why Now](01-why-modernize-now.md) · [Book index](index.md) · [Next: Chapter 03 — The Program Charter →](03-the-charter.md)

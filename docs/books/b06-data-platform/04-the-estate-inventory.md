@@ -72,7 +72,9 @@ The consolidation that follows has privacy consequences of its own. OMB M-03-22 
 
 : Privacy obligations in the estate inventory {.striped .hover}
 
-::: {.callout-note title="What this chapter establishes"}
+::: {.callout-note}
+## Key takeaways
+
 1. Inventory comes first: the estate doesn't already know what it has.
 2. Discovery combines a network and directory sweep, the `MSSQLSvc` SPN trail and Microsoft's assessment tooling, because each misses what the others find. For hosts already on Azure Arc, Resource Graph cross-checks them, counting instances and host machines separately, and comparing the two views lists the SQL Servers not yet in Arc.
 3. The engine-authentication decision named the missing discovery instrument as Phase 0; `New-FMPEstateInventory` ([Runbook R02](r02-estate-discovery-and-consolidation-gate.md)) now fills it.

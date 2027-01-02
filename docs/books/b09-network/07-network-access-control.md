@@ -325,6 +325,14 @@ This is a continuum, not a replacement. The machine certificate provisioned for 
 The NPS extension's own certificate is easy to miss: the setup script "Creates a self-signed certificate", valid for two years, on each NPS server.[^hc-npsmfa] The research explainer [Certificates, Tokens and Keys Across the Hybrid Estate](../explainers/hybrid-credentials.md) follows RADIUS, 802.1X and NAC through all three stages. The network team owns the RADIUS and NAC server certificates, and the CLM platform renews them ([Book 07, Chapter 05](../b07-pki/05-who-owns-the-certificate-estate.md)).[^clm-capi][^clm-est][^clm-drivers][^clm-pan]
 
 
+## Key takeaways
+
+1. 802.1X proves that a device is the one it claims to be before it gets on the network.
+2. Use EAP-TLS for every managed device.
+3. NPS depends on Active Directory, so replacing it is part of retiring the directory.
+4. MAC address bypass classifies a device. It doesn't authenticate one.
+5. Enroll every device before you enforce. Turning enforcement on early causes an outage.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 06 — Legacy Protocols on Re-Routed Paths](06-legacy-protocols-on-re-routed-paths.md) · [Book index](index.md) · [Next: Chapter 08 — Reference Architecture: Consistency Classes Meet Network Classes →](08-reference-architecture.md)

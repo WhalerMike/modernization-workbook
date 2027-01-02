@@ -70,7 +70,9 @@ Two data domains can reach different answers, and that is normal. The goal is fe
 
 The identity work isn't lost when a domain moves. Microsoft documents, for example, how Windows users and groups in a database restored to Azure SQL Managed Instance are remapped to Microsoft Entra logins with `ALTER USER … WITH LOGIN`.[^c23-mi-remap] The group design of Chapters 16–17 travels with the data, whatever platform the domain lands on.
 
-::: {.callout-note title="What Chapter 23 establishes"}
+::: {.callout-note}
+## Key takeaways
+
 1. The authentication transformation produces the inventory that scopes the platform decision.
 2. The decision is made per data domain against a common set of dimensions and evidence, and two data domains with two answers is normal.
 3. The goal is fewer authoritative platforms, not a single vendor.

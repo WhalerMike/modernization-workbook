@@ -67,7 +67,9 @@ On premises, that identity arrives through Azure Arc. SQL Server 2025 uses the A
 
 The order follows from these dependencies, preceded by the consolidation decision of [Chapters 03–06](03-the-shape-of-twenty-years.md): assess and consolidate, enable Arc, migrate logins, then eliminate NTLM. That order is the architecture of this book.
 
-::: {.callout-note title="What this chapter establishes"}
+::: {.callout-note}
+## Key takeaways
+
 1. Three independent drivers end the Windows Authentication inheritance: the Kerberos/NTLM-elimination program and its 2027-04-01 backstop, the M-22-09 zero-trust posture, and the engine's need for an identity that outlives AD.
 2. 2027-04-01 is the program's date, not Microsoft's; Microsoft has set no date for disabling NTLM by default, while several SQL Server and Windows Server lifecycle dates do fall in 2027.
 3. The zero-trust posture works only when the Entra identity plane is in the authentication path.

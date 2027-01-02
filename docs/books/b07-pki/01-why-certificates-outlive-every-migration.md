@@ -148,13 +148,13 @@ The book follows the workbook's Why, What, Who and How structure. It covers asse
 
 The book is written for PKI administrators and certificate services operators, identity and access management architects, Intune and endpoint administrators, security operations and compliance teams, and the governance leads and project managers who have to schedule work that fails on someone else's clock.
 
-## The short version
+## Key takeaways {#the-short-version}
 
-- A certificate is a signed naming claim that has already been handed out. It doesn't move when the directory moves; it works until it expires, and then whatever relied on it stops.
-- Domain controllers, LDAPS, smart card and PIV logon, 802.1X and VPN, TLS listeners including SQL Server, code signing and encryption all lean on the internal PKI that every other book migrates around.
-- Cloud PKI issues only to Intune-managed devices, Intune doesn't manage Windows Server, and Entra CBA issues nothing, so servers and the forest itself need another issuer.
-- Public TLS maximum validity is 200 days today, 100 days from March 15, 2027 and 47 days from March 15, 2029. Strong-mapping enforcement and the post-quantum transition show the rules change under certificates already issued. Manual lifecycle management can't keep up.
-- The move off AD CS runs as its own program: inventory first, replacement issuers live before each expiry wave, CyberArk Certificate Manager for lifecycle automation beyond what Microsoft covers, and AD CS retired last, with evidence.
+1. A certificate is a signed naming claim that has already been handed out. It doesn't move when the directory moves; it works until it expires, and then whatever relied on it stops.
+2. Domain controllers, LDAPS, smart card and PIV logon, 802.1X and VPN, TLS listeners including SQL Server, code signing and encryption all lean on the internal PKI that every other book migrates around.
+3. Cloud PKI issues only to Intune-managed devices, Intune doesn't manage Windows Server, and Entra CBA issues nothing, so servers and the forest itself need another issuer.
+4. Public TLS maximum validity is 200 days today, 100 days from March 15, 2027 and 47 days from March 15, 2029. Strong-mapping enforcement and the post-quantum transition show the rules change under certificates already issued. Manual lifecycle management can't keep up.
+5. The move off AD CS runs as its own program: inventory first, replacement issuers live before each expiry wave, CyberArk Certificate Manager for lifecycle automation beyond what Microsoft covers, and AD CS retired last, with evidence.
 
 ::: {.callout-tip}
 ## Continue the book

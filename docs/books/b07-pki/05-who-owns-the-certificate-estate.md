@@ -153,6 +153,13 @@ Every row follows the same rules as in Books 02 and 05. Use least-privileged rol
 | Revocation is a console click | Routine revocation is the owner's call; compromise is the CISO's; CA configuration stays with a different role |
 | The CA retires when someone turns the server off | AD CS retirement is a sponsor decision with the sequence and evidence in [Chapter 08](08-lifecycle-monitoring-and-decommissioning.md) |
 
+## Key takeaways
+
+1. A certificate authority can mint credentials the whole estate trusts, so the people who run one can't be the only ones who decide what it issues.
+2. An expired certificate is almost always an ownership failure first.
+3. Every certificate class has one renewal owner.
+4. Certificates have four separate permission systems. Govern them with one access model.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 04 — The Target PKI: Cloud PKI, AD CS and Federal PKI](04-the-target-pki.md) · [Book index](index.md) · [Next: Chapter 06 — Device and User Certificates: Intune and Entra CBA →](06-device-and-user-certificates.md)

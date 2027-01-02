@@ -136,6 +136,14 @@ Whatever the outcome, record it the way [Chapter 09](09-equivalents-and-exceptio
 5. **Coexistence plan.** Set the coexistence duration, training, adoption measures and the rollback triggers before the first cutover wave.
 6. **Separation.** Treat the suite decision as separate from the identity and governance modernization program, with its own approval, so neither one's schedule silently depends on the other.
 
+## Key takeaways
+
+1. A third answer to a missing capability is a different certified service for that workload.
+2. Read the certification in the Marketplace data, not in the announcement.
+3. The collaboration suite can change without moving the place where identity is decided.
+4. The agency still accepts the risk for its configuration, its integrations and its own controls.
+5. Record the decision the same way as an equivalent or an exception.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 09 — In-Boundary Equivalents and Documented Exceptions](09-equivalents-and-exceptions.md) · [Book index](index.md) · [Next: Chapter 11 — Evidencing the Boundary in the Authorization Package →](11-the-authorization-package.md)

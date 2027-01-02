@@ -78,7 +78,9 @@ The sequencing imperative follows: complete the SQL Server login migration befor
 **Owner and artifact.** The Kerberos/NTLM-elimination program, recorded as an amendment to its enforcement-phase decision and reflected in the exception registry.
 :::
 
-::: {.callout-note title="What this chapter establishes"}
+::: {.callout-note}
+## Key takeaways
+
 1. Discovery baselines every NTLM-generating pattern from the audit, `auth_scheme`, the Security log, and the NTLM operational log fed by the *Restrict NTLM* audit policies and enhanced NTLM logging.
 2. Restriction blocks NTLMv1, repairs SPNs and Kerberos reachability, moves linked-server security contexts and connection strings, and stages the *Restrict NTLM* deny settings with audited exceptions.
 3. Elimination applies the domain-wide block; instances already on Entra logins are unaffected because they don't use NTLM.

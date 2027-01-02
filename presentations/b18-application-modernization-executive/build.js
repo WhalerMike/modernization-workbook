@@ -226,7 +226,7 @@ Federal policy points the other way. Circular A-130 asks agencies to structure m
 Not every rewrite fails: a small, well-understood application with few integrations can be rebuilt in one step. The argument is against the whole-system rewrite as the default.
 
 The decision sits with the CIO, who under FITARA, restated in OMB M-26-10, must approve IT contracts.`,
-  "Book 18, Chapter 01 (Why big-bang rewrites fail; Honest limits; What leadership should take from this, item 3); Chapter 07 — Who Governs the Architecture (What federal policy asks for: FITARA and M-26-10; responsibility matrix: approve IT contracts and licenses).");
+  "Book 18, Chapter 01 (Why big-bang rewrites fail; Honest limits; Key takeaways, item 3); Chapter 07 — Who Governs the Architecture (What federal policy asks for: FITARA and M-26-10; responsibility matrix: approve IT contracts and licenses).");
 }
 
 // ------------------------------------------------------------------ Why 3
@@ -254,7 +254,7 @@ The figure is the book's argument: triage each application; retire or retain wit
 A recorded disposition, with its scores and the owner's agreement, is itself evidence for the transition plan, capital planning and an audit.
 
 So the first deliverable is the inventory, not a target-state design. That's Phase 0, which the steward clears at gate G0; the share dispositioned is a metric the sponsor and CIO read.`,
-  "Book 18, Chapter 01 (The unit of decision is the application; What leadership should take from this, item 1); Chapter 10 — Running the Portfolio in Waves (The portfolio on the program's phases; Metrics: applications dispositioned).");
+  "Book 18, Chapter 01 (The unit of decision is the application; Key takeaways, item 1); Chapter 10 — Running the Portfolio in Waves (The portfolio on the program's phases; Metrics: applications dispositioned).");
 }
 
 // ------------------------------------------------------------------ What 1
@@ -291,7 +291,7 @@ The names come from AWS's 7 Rs, which AWS says build on five options Gartner out
 Two of the six are decisions, not projects. Retire and retain need an owner's agreement and, for retire, a decommissioning checklist, but no engineering team, and they're where most early savings are. A portfolio where nothing is retained has usually not been triaged.
 
 The decision: fund decisions as well as projects, including decommissioning, through capital planning, where the CIO approves the IT components of agency plans.`,
-  "Book 18, Chapter 02 — Triaging the Portfolio (The six dispositions; Where the names come from; Where capital planning and the TMF fit: the CIO's approval; What leadership should take from this, item 2); Chapter 01 (What leadership should take from this, item 2).");
+  "Book 18, Chapter 02 — Triaging the Portfolio (The six dispositions; Where the names come from; Where capital planning and the TMF fit: the CIO's approval; Key takeaways, item 2); Chapter 01 (Key takeaways, item 2).");
 }
 
 // ------------------------------------------------------------------ What 2
@@ -319,7 +319,7 @@ Five of the criteria combine into two axes: mission value, from mission critical
 Owners get a fixed review window; a contested score is corrected, not argued around. Calibrate first on thirty to fifty applications experienced architects know, changing the weights, not their judgment, and again after the first wave.
 
 The rubric is program design. Leadership agrees it once and rules on what rule 7 sends up; each disposition is signed by its application owner at Gate 1.`,
-  "Book 18, Chapter 02 (The six triage criteria; A scored rubric, not a study per application; Honest limits; What leadership should take from this, item 1); Chapter 07 (Four gates: Gate 1, disposition).");
+  "Book 18, Chapter 02 (The six triage criteria; A scored rubric, not a study per application; Honest limits; Key takeaways, item 1); Chapter 07 (Four gates: Gate 1, disposition).");
 }
 
 // ------------------------------------------------------------------ What 3
@@ -345,7 +345,7 @@ The workbook's recommendations, checked October 28, 2026: Java on the current lo
 The risk is the stack aging. Recent Spring Boot generations have had about thirteen months of open-source support: 3.5 is already outside it, and 4.0 leaves it at the end of 2026. Node.js release lines change this month, and Kubernetes maintains only its three newest minor releases. The approved list has to be maintained, not published once.
 
 So the chief architect owns the approved list and its upgrade dates, and platform upgrades are budgeted as recurring work, or the modernized portfolio becomes the next legacy one.`,
-  "Book 18, Chapter 03 — The Target Reference Architecture (The layers and the choices; Services: Java and Spring Boot; Node.js where it fits; Containers, orchestration and configuration; Honest limits; What leadership should take from this, items 1 and 2); Chapter 07 (What it decides: approved-technology list).");
+  "Book 18, Chapter 03 — The Target Reference Architecture (The layers and the choices; Services: Java and Spring Boot; Node.js where it fits; Containers, orchestration and configuration; Honest limits; Key takeaways, items 1 and 2); Chapter 07 (What it decides: approved-technology list).");
 }
 
 // ------------------------------------------------------------------ What 4
@@ -373,7 +373,7 @@ So the chief architect owns the approved list and its upgrade dates, and platfor
 The guidance also says when a refactor is feasible, which belongs in rule 7's deep study. Requests must be interceptable: if the back end can't sit behind a façade and none of its integration points can change, the pattern doesn't fit. Shared data needs a plan: one domain at a time, copied, kept in sync with change data capture, validated, and only then made the system of record. The façade mustn't become a bottleneck. Rollback stays practical until a domain's legacy tables and procedures are removed, a deliberate last step. And a small system may be simpler to replace whole.
 
 The decision is a question at design review: name the façade, the first function to move, the shared-data plan and when rollback ends. The chief architect or a delegate decides at Gate 2.`,
-  "Book 18, Chapter 03 (Replacing incrementally: the strangler fig; What leadership should take from this, item 3); Chapter 07 (What it decides: a design at Gate 2; Four gates).");
+  "Book 18, Chapter 03 (Replacing incrementally: the strangler fig; Key takeaways, item 3); Chapter 07 (What it decides: a design at Gate 2; Four gates).");
 }
 
 // ------------------------------------------------------------------ What 5
@@ -401,7 +401,7 @@ No single check proves the move, because each shares an assumption with what it 
 Validation proves equivalence, not correctness.
 
 The cut-over choice belongs to the application owner and the authorizing official, and every strategy ends at the same gate: three results, every mismatch explained, and a rehearsed rollback.`,
-  "Book 18, Chapter 04 — Moving the Data (opening; Type mapping: where meaning changes silently; Proving that nothing was lost; Cutting over; Honest limits; What leadership should take from this, item 1).");
+  "Book 18, Chapter 04 — Moving the Data (opening; Type mapping: where meaning changes silently; Proving that nothing was lost; Cutting over; Honest limits; Key takeaways, item 1).");
 }
 
 // ------------------------------------------------------------------ What 6
@@ -427,7 +427,7 @@ Only one way of staying in step is safe by default. Change data capture reads co
 Two cautions. AWS's change data capture has no latency guarantee, and for Db2 for z/OS as a source DMS supports only full loads, so a mainframe Db2 system that must coexist needs a separate change-capture product or delta loads. And the engine chooses the tools: only AWS's tools convert Db2 to PostgreSQL, Microsoft's assistant targets only SQL Server and Azure SQL, and PostgreSQL 14 leaves community support on November 12, 2026.
 
 The decisions: forbid dual writes as a standard, and settle the engine before the wave plan commits dates.`,
-  "Book 18, Chapter 04 (Choosing the target engine; The conversion tools, October 2026; Cutting over; Coexistence without dual writes; What leadership should take from this, items 2 and 3); Chapter 07 (Standards and patterns).");
+  "Book 18, Chapter 04 (Choosing the target engine; The conversion tools, October 2026; Cutting over; Coexistence without dual writes; Key takeaways, items 2 and 3); Chapter 07 (Standards and patterns).");
 }
 
 // ------------------------------------------------------------------ What 7
@@ -454,7 +454,7 @@ Assistive features and retrieval change nothing by themselves, and retrieval run
 An agent's risk is what it can do. OWASP calls it Excessive Agency, and says of prompt injection that it's unclear whether fool-proof prevention exists. So the design assumes a steered agent and limits the harm: an identity and a human sponsor; a tool allow-list enforced outside the model, with denials audited; least privilege enforced by the systems it calls; a step limit; and no tool that writes to a system of record. A change becomes a pending proposal an authorized person approves.
 
 Watch for approval fatigue. The chief architect makes these design standards.`,
-  "Book 18, Chapter 05 — Generative and Agentic AI in the Architecture (Where AI fits; One provider-neutral model interface; The guardrails an agent needs; Tool protocols: the Model Context Protocol; Honest limits; What leadership should take from this); Chapter 07 (Standards and patterns).");
+  "Book 18, Chapter 05 — Generative and Agentic AI in the Architecture (Where AI fits; One provider-neutral model interface; The guardrails an agent needs; Tool protocols: the Model Context Protocol; Honest limits; Key takeaways); Chapter 07 (Standards and patterns).");
 }
 
 // ------------------------------------------------------------------ What 8
@@ -487,7 +487,7 @@ The figure places the controls: engineering principles and PII authority at desi
 M-26-05 rescinded the attestation mandate in January 2026 but kept the software inventory and lets agencies require SBOMs by contract. For software it builds, the agency is the producer, and SSDF version 1.1 is the practice set; 1.2 is still a draft. Inheritance is only as good as the platform's own authorization.
 
 The application owner records the plan; the authorizing official alone accepts the risk.`,
-  "Book 18, Chapter 06 — Compliance by Design (opening; Legacy as a compliance finding; The controls application work touches most; Secure development after M-26-05; Evidence, not packages; Honest limits; What leadership should take from this, items 1 and 2); Chapter 07 (What it decides: residual risk).");
+  "Book 18, Chapter 06 — Compliance by Design (opening; Legacy as a compliance finding; The controls application work touches most; Secure development after M-26-05; Evidence, not packages; Honest limits; Key takeaways, items 1 and 2); Chapter 07 (What it decides: residual risk).");
 }
 
 // ------------------------------------------------------------------ What 9
@@ -521,7 +521,7 @@ Data governance follows the data. Under the Evidence Act and OMB M-25-05, agenci
 Records decisions come in disguise. A-130 builds retention and disposition in from design to decommissioning. Retiring an application means migrating, transferring or destroying its records under an approved schedule, and a migration that drops history or attachments may be destroying records. So the records officer reviews every retire disposition.
 
 These judgments aren't automatable; they go to the privacy and records officials at Gate 2.`,
-  "Book 18, Chapter 06 (Privacy as a design input; Data governance: the Evidence Act and chief data officers; Records: from design to decommissioning; Honest limits; What leadership should take from this, item 3); Chapter 07 (What it decides; Who sits on it; Four gates: Gate 2).");
+  "Book 18, Chapter 06 (Privacy as a design input; Data governance: the Evidence Act and chief data officers; Records: from design to decommissioning; Honest limits; Key takeaways, item 3); Chapter 07 (What it decides; Who sits on it; Four gates: Gate 2).");
 }
 
 // ------------------------------------------------------------------ Who 1
@@ -648,7 +648,7 @@ The current TOGAF Standard is the 10th Edition from The Open Group, announced Ap
 Zachman's Framework, version 3.0, is a six-by-six grid of interrogatives and perspectives, explicitly not a methodology; it's the checklist. Read by column it shows the book's gaps: little on locations above the engineer row, and little on application timing such as batch windows, which belongs in design review.
 
 File the artifacts, don't redo them; treat an empty cell as a question; and don't buy compliance with a framework. These mappings are the program's reading, unreviewed by either publisher.`,
-  "Book 18, Chapter 09 — Mapping the Work to TOGAF and Zachman (What federal policy requires; The TOGAF Standard today; The Zachman Framework today; Mapping the chapters and artifacts; Using the mappings; What leadership should take from this).");
+  "Book 18, Chapter 09 — Mapping the Work to TOGAF and Zachman (What federal policy requires; The TOGAF Standard today; The Zachman Framework today; Mapping the chapters and artifacts; Using the mappings; Key takeaways).");
 }
 
 // ------------------------------------------------------------------ How 3
@@ -767,7 +767,7 @@ The chief architect owns one target stack, with upgrades budgeted; asks every re
 The application owner and the authorizing official see three validation results before every cut-over. A retained application on unsupported software is a finding with a plan, a risk acceptance and a review date. The privacy and records officials hear about the named events at design review. The authorizing official sets, before the first wave, when a change reopens the authorization. And the steward and sponsor run a pilot with one hard case, sizing later waves by throughput.
 
 None of these is a rewrite. Book 18 has the detail, with every claim footnoted. Thank you.`,
-  "Book 18, Chapter 01 (What leadership should take from this); Chapter 02 (What leadership should take from this); Chapters 03–06 (What leadership should take from this); Chapter 07 (Responsibility matrix; What leadership should take from this); Chapter 10 (What leadership should take from this; closing line).");
+  "Book 18, Chapter 01 (Key takeaways); Chapter 02 (Key takeaways); Chapters 03–06 (Key takeaways); Chapter 07 (Responsibility matrix; Key takeaways); Chapter 10 (Key takeaways; closing line).");
 }
 
 // ------------------------------------------------------------------ Backup

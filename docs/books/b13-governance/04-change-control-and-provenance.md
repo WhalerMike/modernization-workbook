@@ -221,6 +221,14 @@ Two points in the table are easy to get wrong. AU-10 isn't a Moderate control, s
 - **Verification is only as good as the probe.** A closure carries a payload, but a payload from a weak check proves little. The quality of the checks is reviewed like any other rule ([Chapter 05](05-deterministic-governance.md)).
 - **Exception lanes grow if nobody counts them.** Human-only closures and standing grants are both legitimate, and both need a number someone reports on. [Chapter 09](09-who-governs.md) says who that is.
 
+## Key takeaways
+
+1. Compliance decays through everyday change, so the path for change matters as much as the record.
+2. Every change is a move, an add, a change, a deletion or a reset, and every one travels the same five clauses.
+3. A change that skips a clause is a drift finding, not a missing form.
+4. The identity that decides a change isn't the one that carries it out.
+5. A task isn't closed until it carries its own proof.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 03 — One Authoritative Record](03-one-authoritative-record.md) · [Book index](index.md) · [Next: Chapter 05 — Deterministic Governance →](05-deterministic-governance.md)

@@ -61,7 +61,9 @@ This entanglement is precisely what the directory modernization removes the foun
 
 The shape of twenty years, then, is three overlapping problems: too many instances, too many databases, and too many forest-spanning dependencies between them. The chapters that follow describe how to measure each, and how to turn the measurement into the **retain / consolidate / retire** decision that gates everything in Chapters 07 through 22.
 
-::: {.callout-note title="What this chapter establishes"}
+::: {.callout-note}
+## Key takeaways
+
 1. A twenty-year estate has three overlapping forms of sprawl: instances, databases and forest entanglement.
 2. Sprawl inflates the migration surface, because much of the estate should be retired or consolidated rather than migrated.
 3. The authentication transformation doesn't begin until the sprawl is assessed.

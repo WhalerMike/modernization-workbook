@@ -114,7 +114,9 @@ Application identities are a different case. Conditional Access policies scoped 
 
 None of this reaches a Windows or SQL-authenticated login, so for people the perimeter is binary: one surviving Windows login bypasses every policy. Privileged-access workstations, bastions, segmentation and vaulting are legitimate interim controls, but none evaluates identity, device and risk per connection. [Chapter 12](12-the-engine-authentication-decision.md) therefore treats each surviving legacy login as a documented, sunset-dated exception. In the program's mapping, a surviving Windows-authenticated login is also an IA-2 gap ([Appendix A](appendix-a-requirements-mapping.md#mapping-by-part)) and an AD-retirement dependency, because it authenticates only while Active Directory does.
 
-::: {.callout-note title="What this chapter establishes"}
+::: {.callout-note}
+## Key takeaways
+
 1. An Entra group reaches SQL Server as a type X login and grants exactly one role, on one database, in one environment.
 2. The group model stays flat, and membership changes reach the engine only after rule processing, token expiry and session turnover, so urgent removal needs its own runbook.
 3. Each kind of AD group maps to a specific Entra replacement. Conditional Access then sits in front of every user login; managed identities need other controls.

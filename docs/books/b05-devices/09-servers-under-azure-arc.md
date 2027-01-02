@@ -415,7 +415,7 @@ A finding this section addresses is ready for closure when every applicable stat
 Servers aren't Intune-managed, so they can't get certificates from Cloud PKI. After AD, their certificates come from a standalone AD CS issuing CA under the existing root, still requested and renewed by the CLM platform ([Book 07, Chapter 04](../b07-pki/04-the-target-pki.md#the-issuer-decision-for-internal-server-certificates)).[^clm-capi][^clm-drivers]
 
 
-## What this chapter establishes
+## Key takeaways {#what-this-chapter-establishes}
 
 1. Arc attaches the management plane: an Azure resource ID, RBAC, tags, policy and extensions. It doesn't change domain membership or authentication by itself.
 2. Onboard with a dedicated, certificate-based service principal holding only the onboarding role on the target resource group, and remove the credential when the wave closes.

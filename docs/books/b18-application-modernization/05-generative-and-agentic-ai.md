@@ -101,7 +101,9 @@ None of the following is a requirement on agencies in its own right. Each is gui
 - **Versions move.** The MCP specification version, Spring AI's stable line and the AI features of the conversion tools were checked in October 2026 and will change.
 - **Federal policy is in Book 17.** This chapter describes architecture. Whether a use case is high-impact, and what that triggers, is decided under the rules [Book 17](../b17-ai-identity/index.md) sets out.
 
-## What leadership should take from this
+## Key takeaways {#what-leadership-should-take-from-this}
+
+*For leadership:*
 
 1. **Fund the interface, not a model.** One provider-neutral interface, with call records and limits, lets the agency change providers as authorizations and contracts change.
 2. **No agent writes to a system of record.** Agents read, and they propose; people approve, and services apply. Make that a design standard in [Chapter 07](07-who-governs-the-architecture.md).

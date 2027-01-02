@@ -93,7 +93,9 @@ That pipeline computes the current authentication posture of the instance, compa
 
 Drift events are not informational. They are compliance violations that trigger the program's remediation workflow. The required output is a per-instance compliance record, not a spreadsheet delivered to a program manager.
 
-::: {.callout-note title="What this chapter establishes"}
+::: {.callout-note}
+## Key takeaways
+
 1. The audit enumerates the surviving estate: version and OS, domain join, authentication mode, login types, and service-account and SPN posture.
 2. Every instance gets an Arc-eligibility category: Entra-ready (1), Arc-eligible but not enabled (2), or upgrade required (3); failover cluster instances are outside Entra authentication altogether.
 3. The output is a per-instance compliance record that re-runs as a drift-aware baseline, not a one-off spreadsheet.

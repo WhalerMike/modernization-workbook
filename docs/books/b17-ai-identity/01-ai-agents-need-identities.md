@@ -135,7 +135,9 @@ The program's model for governing AI identities has seven parts. Each is recomme
 - **The counts are small and self-reported.** The agentic share of the inventory is the agencies' own classification, and use cases aren't systems. Treat the numbers as a direction, not a measurement.
 - **The products are young.** Agent identity features reached general availability in 2026 and are changing by the month, with different availability across government clouds. Every product statement in this book is a dated observation.
 
-## What leadership should take from this
+## Key takeaways {#what-leadership-should-take-from-this}
+
+*For leadership:*
 
 1. **Count AI identities, not AI projects.** The question for a risk discussion isn't how many use cases exist, but which accounts they run as and what those accounts can reach.
 2. **Put a person's name on every one.** An AI system with access and no accountable owner is an orphaned account, and orphaned accounts are where incidents start.

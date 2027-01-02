@@ -209,6 +209,14 @@ Where an HR source has a native connector (Workday, SAP SuccessFactors), it's an
 Once inbound provisioning is proven, an optional outbound job can write identity-platform-mastered attributes the HR system wants to display (username, work email, work phone) back to Oracle HCM through its SCIM APIs.[^c05-oracle-tutorial][^c05-oracle-scim] Microsoft's guide builds that job on the Oracle Fusion ERP gallery connector, limited to the Update action, with every attribute the agency doesn't intend to write back removed from the mapping.[^c05-oracle-tutorial] Two rules keep it safe: no attribute is writable in both directions (Chapter 04), and nothing in the plan depends on writeback.
 
 
+## Key takeaways
+
+1. One provisioning path into the directory means one path to instrument.
+2. Oracle Fusion Cloud HCM has no native Entra connector, so API-driven inbound provisioning is the pattern.
+3. The middleware validates, sequences and reconciles every event, and it fails closed on a worker type it doesn't know.
+4. The same feed can create cloud accounts in Entra ID or accounts in on-premises Active Directory, and which one a population uses changes as it moves.
+5. Writeback is optional, comes last and goes one way for each attribute.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 04 — Attribute Authority](04-attribute-authority.md) · [Book index](index.md) · [Next: Chapter 06 — The Canonical Workforce Identity Model →](06-canonical-attribute-schema.md)

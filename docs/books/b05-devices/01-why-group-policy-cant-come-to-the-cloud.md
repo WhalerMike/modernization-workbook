@@ -135,7 +135,7 @@ The migration is rarely a lift-and-shift. It changes the nature of policy govern
 Group Policy governed devices by their position in the OU tree, and that position quietly supplied targeting, precedence, delegation, timing and evidence. An Entra-joined, Intune-managed device has no position: policy is assigned flatly to groups, overlapping settings become conflicts, and devices check in about every eight hours. Intune can deliver most settings, but Microsoft itself advises against copying GPOs and offers no built-in answer for some of them, such as mapped drives. Every governance job the tree did implicitly has to be rebuilt explicitly, starting with an attribute model that targeting can derive from. Organizations that treat the move as a settings migration discover the governance loss after the targeting model has already changed.
 :::
 
-## What this chapter establishes
+## Key takeaways {#what-this-chapter-establishes}
 
 1. Group Policy's value was never only its settings. It was a governance model derived from OU placement.
 2. Cloud-native endpoints can't use Group Policy, and Intune replaces placement with flat assignment, reported conflicts and a slower check-in cycle.

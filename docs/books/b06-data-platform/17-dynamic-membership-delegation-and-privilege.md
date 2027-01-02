@@ -156,7 +156,9 @@ Check for the preview label at adoption and again at the rollout gate.
 
 Treat any feature not verifiable at feature level as unconfirmed until the agency's ATO documentation says otherwise.
 
-::: {.callout-note title="What this chapter establishes"}
+::: {.callout-note}
+## Key takeaways
+
 1. Whoever can write the attribute a rule reads controls access, so only HR-driven provisioning writes access attributes.
 2. Rules are validated, shadowed against the groups they replace and piloted; privileged groups are assigned, cloud-only and governed by PIM for Groups and access reviews.
 3. Only generally available features sit in the production access path, and break-glass paths depend on none of this machinery.

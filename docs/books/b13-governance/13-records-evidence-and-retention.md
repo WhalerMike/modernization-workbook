@@ -200,6 +200,14 @@ Two things are the same for every row. Security logs that the same runs send to 
 
 External partner persons add four evidence items to the same register, each confirmed with the records officer like the rows above: drift findings on the partner configuration and the partner list, the record of each suspension, the record of each termination, and the approval for each partner guest (who approved, the named sponsor, the expiry). The partner list is reconciled against the per-partner record, and the readiness checks and their evidence are in [Book 03, Chapter 15](../b03-hr-identity/15-external-partner-identity.md#readiness-checks).
 
+## Key takeaways
+
+1. "Record" means four different things here, and a federal record is a status the other three can have.
+2. Audit evidence and security logs are almost always federal records. The schedule item sets how long they're kept.
+3. Nothing is destroyed without disposition authority, and a legal hold suspends disposition.
+4. A storage lock isn't a legal hold or a schedule. One that's too long can block lawful destruction, and one that's too short ends protection early.
+5. Evidence can outlive the system that produced it, so plan the transfer.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 12 — Governance at Scale and the Continuous-Monitoring Program](12-governance-at-scale.md) · [Book index](index.md) · [Next: Chapter 14 — Applications, Secrets and Configuration Drift →](14-application-secret-and-configuration-governance.md)

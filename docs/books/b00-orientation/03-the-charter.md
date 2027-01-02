@@ -189,6 +189,14 @@ Two federal requirements usually already name people who belong in these rows. O
 4. **Define the first wave.** The recommended first wave is identity structure and dynamic membership, because every later wave scopes itself with them.
 5. **Set the evidence and provenance expectations** that every later change must meet, before the first change is made.
 
+## Key takeaways
+
+1. The charter writes the case for modernizing down as a commitment that can be checked later.
+2. Its first objective is one authoritative origin for organizational structure, identity attributes and key operational claims.
+3. Every success criterion has a measure, the evidence that shows it and a gate, so a sponsor has something to sign off.
+4. The work runs in five steps that repeat for each domain and wave, not once for the whole estate.
+5. The agency fills in the names, starting with the sponsor and the steward.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 02 — How to Use This Workbook](02-how-to-use-this-workbook.md) · [Book index](index.md) · [Next: Chapter 04 — The Modernization Principles →](04-the-principles.md)

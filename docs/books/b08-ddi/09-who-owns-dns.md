@@ -158,6 +158,13 @@ Two notes. The Windows column gets shorter every phase; by the time AD DNS is de
 | DNSSEC keys live with a domain controller Key Master | Signing moves to the policy plane in a planned handover; zones that lose signing are an AO decision |
 | Change history is a zone's serial number | One audit trail across UI, API and workflow, plus the approval record for high-impact changes |
 
+## Key takeaways
+
+1. A single policy plane concentrates authority over DNS, DHCP and IPAM, so its owners have to be named on purpose.
+2. Each decision has one decider. The team that configures the resolver path doesn't decide it.
+3. Sort record changes into classes, so that routine ones move quickly and risky ones get a review.
+4. During the transition there are several role systems, and each team needs its rights mapped in all of them.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 08 — Reference Architecture and the Five Critical Decisions](08-reference-architecture.md) · [Book index](index.md) · [Next: Chapter 10 — The Migration Sequence →](10-migration-sequence.md)

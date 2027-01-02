@@ -839,6 +839,13 @@ The planned functions aren't in the module yet. Until they are, run the equivale
 | No leaked-credential detections | PHS not active for the affected users, or no P2 licensing for the reports and risk policies | Confirm PHS is active (not only in staged rollout); confirm licensing; check ID Protection risk detections | Enable PHS before deploying risk policies |
 | Connect Sync staging server shows different counts | Configuration drift between active and staging servers | Export both configurations with `Get-ADSyncServerConfiguration -Path <folder>` and compare | After any change on the active server, apply it to staging; commit both exports to Git |
 
+## Key takeaways
+
+1. The migration ends when governance runs on its own, from the HR record, without tickets.
+2. HR-driven provisioning, Lifecycle Workflows and access governance work as one loop that replaces the ticket queue.
+3. Authentication moves to phishing-resistant methods, and each privileged session starts with one.
+4. The migration runs in phases, each with validation criteria and a rollback. Meeting one phase's criteria opens the next.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 09 — Building the Entra ID Target](09-building-the-entra-target.md) · [Book index](index.md) · [Next: Chapter 11 — Reference Deployment →](11-reference-deployment.md)

@@ -89,7 +89,9 @@ Those two answers come from a correlation step, `New-FMPAppConnectionPlan` ([Run
 
 The correlated record is the input to the migration plan's triage and to the instance-level migration planning in [Chapters 11–12](11-three-principal-types.md). The two audits must be correlated: the authentication audit ([Chapter 07](07-the-authentication-audit.md)) enumerates SQL Server instances, and the application audit enumerates the upstream applications. Only when both are joined does each instance show its full authentication chain: every application that depends on it, and the class each one falls into.
 
-::: {.callout-note title="What this chapter establishes"}
+::: {.callout-note}
+## Key takeaways
+
 1. The transformation is incomplete until each application chain (user to application to database) is addressed.
 2. Each application is placed on two axes: how users authenticate to it, and how it authenticates to the database.
 3. The application audit supplies the user-axis data, the database-axis data comes from the driver inventory, the code owner and the vendor, and an application stuck on Entra Domain Services keeps its host instance off the Entra-exclusive posture.

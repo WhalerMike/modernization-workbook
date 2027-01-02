@@ -239,7 +239,7 @@ expected
 A heartbeat proves only that an agent is talking, not that every plane is. The same pattern extends per plane: join the inventory to each source's table on the mapped `asset_id`, and treat every asset with no record in a window as a coverage finding in the same queue as everything else. Agentless sources, such as appliances that send syslog through a forwarder, need their own expected-source list, because a forwarder's heartbeat says nothing about the devices behind it.
 
 ::: {.callout-note}
-## What this chapter establishes
+## Key takeaways {#what-this-chapter-establishes}
 1. Coordination across stacks is a contract, not a console: every source emits the same fields, which carry AU-3's six elements plus control, verdict and disposition.
 2. The join key is authoritative asset identity plus synchronized time. Every stack has its own identifier, so the key must come from the naming plane, and the naming plane must exist before the pipeline.
 3. Threat detections and vulnerability, patch, configuration, posture and data findings are all records of the same contract in one queue. Queue membership has to be checked, because vendor defaults can remove a finding type silently.

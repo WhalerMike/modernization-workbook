@@ -72,7 +72,9 @@ Observation needs evidence, not silence. Login metadata tells you what exists; o
 
 Non-production instances may shorten the observation window with documented owner sign-off, but create→validate→disable→observe→drop is the canonical sequence. Other platforms document the same side-by-side premise: Google's Cloud SQL for SQL Server lets Entra ID authentication be enabled without disabling existing Active Directory authentication during a phased migration.[^c11-gcp] [Chapter 12](12-the-engine-authentication-decision.md) records the decisions around it.
 
-::: {.callout-note title="What this chapter establishes"}
+::: {.callout-note}
+## Key takeaways
+
 1. `FROM EXTERNAL PROVIDER` creates passwordless logins for Entra users and applications (type E) and groups (type X), authenticated by Entra-issued tokens.
 2. MFA and other sign-in conditions are enforced by Conditional Access in the Entra plane, for users only, not by the engine; FIDO2 isn't yet supported for SQL Server on Arc.
 3. Migration is the parallel run: create, validate, disable (not drop) the legacy login, observe for 30 days with audit evidence, then drop.

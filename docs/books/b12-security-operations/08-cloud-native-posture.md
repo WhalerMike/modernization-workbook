@@ -166,7 +166,7 @@ None of these indicators is satisfied by a single-account conformance scan. The 
 
 The full control-level treatment, including the per-platform rationale, is in the Federal Compliance volume [Cloud-Native Security Posture & Containers](https://github.com/WhalerMike/modernization-workbook/blob/main/docs/compliance/Vol_III_Book_04_Cloud_Native_Posture.md). [Appendix A](appendix-a-requirements-mapping.md) maps the book's core controls.
 
-## What to take from this chapter
+## Key takeaways {#what-to-take-from-this-chapter}
 
 1. Cloud misconfiguration, exposure and excess entitlement are invisible to a host scanner. CSPM is the sensor for them, and it supports, with evidence, the cloud-resource half of CM-6.
 2. Choose posture tools platform by platform. An owned native tool is primary for its own platform; a coordinating tool earns that role only where it actually reaches.

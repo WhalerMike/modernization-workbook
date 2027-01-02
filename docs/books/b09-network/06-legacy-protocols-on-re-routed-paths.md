@@ -162,7 +162,7 @@ Token protection, a Conditional Access session control, approaches token replay 
 Earlier versions also claimed "sub-10 ms path selection decisions by SD-WAN policy engines" and token-relay degradation of 250–400 ms. No source supports either figure, and both are removed. Where an agency needs such numbers, [Chapter 13](13-sequencing-cost-and-evidence.md) gives the method for measuring them in its own estate.
 
 ::: {.callout-note}
-## What this chapter establishes
+## Key takeaways {#what-this-chapter-establishes}
 - Proxied and re-routed paths break sessions for documented reasons: idle timeouts, certificate pinning and mutual TLS, channel binding, connection-oriented HTTP authentication, address-keyed applications, unparsed protocols and MTU black holes.
 - A path change doesn't break TCP sequence continuity; a change in the apparent source address does. Address continuity is the operative property.
 - Windows Kerberos doesn't put client addresses in tickets or check them by default, has no millisecond-scale timing requirement and issues long-lived tickets.

@@ -457,6 +457,14 @@ The refresh solves content delivery over constrained links by distributing infra
 The \$50M distribution point refresh solves content delivery over constrained field office links. An SD-WAN and regional breakout program solves the same problem for about \$10M in capital, is expected to be cash-positive by year five if current MPLS spend is above \$873 per office per month, is a prerequisite for the Intune migration, and helps every other cloud workload. Recommend deferring the refresh pending a network modernization assessment.
 :::
 
+## Key takeaways
+
+1. The distribution point role isn't obsolete. Putting one in every office is.
+2. The number of offices drives the refresh request, not the number of clients.
+3. The alternative fixes the circuit and serves content from a small number of regional hubs.
+4. The cost figures are planning estimates. Replace them with the agency's own data before any budget request.
+5. Retire the last distribution points when the gates close, not on a date.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 10 — The Long Interim](10-the-long-interim.md) · [Book index](index.md) · [Next: Chapter 12 — Microsoft 365 Traffic and the Optimize Inspection Exemption →](12-microsoft-365-traffic.md)

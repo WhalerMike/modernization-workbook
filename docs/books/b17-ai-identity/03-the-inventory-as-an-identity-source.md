@@ -204,6 +204,14 @@ The workbook's recommended design reads `has_pii` as an access-tier input (above
 
 : Privacy obligations for AI identities {.striped .hover}
 
+## Key takeaways
+
+1. The use-case inventory was built to inform the public, but it makes a good starting list for AI identity.
+2. A use case isn't an identity. One system can serve several use cases, and one use case can run on several systems.
+3. Only a few fields can anchor an identity record. Others are leads, and some facts aren't there at all.
+4. An answer about authorization in the inventory isn't proof of one.
+5. Some AI is missing from the inventory by design or by accident, so look for it elsewhere too.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 02 — What Federal AI Rules Require, and What They Don't](02-what-federal-ai-rules-require.md) · [Book index](index.md) · [Next: Chapter 04 — Kinds of AI Identity: Workloads, Agents and Delegated Access →](04-kinds-of-ai-identity.md)

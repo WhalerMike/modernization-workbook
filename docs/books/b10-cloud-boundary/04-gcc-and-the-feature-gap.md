@@ -138,6 +138,13 @@ None of those facts is an impact level. They are what Microsoft documents about 
 
 [Chapter 09](09-equivalents-and-exceptions.md) turns the register into decisions, and [Appendix A](appendix-a-what-to-ask-for.md) lists the specific questions to put to the provider.
 
+## Key takeaways
+
+1. GCC is the commercial service with a list of features left out, and the list can be read line by line.
+2. Put a feature in the exclusion register only when the provider's own documentation says it's unavailable.
+3. A higher certification class doesn't bring back an excluded feature. They're different questions.
+4. A documented exclusion is stronger evidence than anything inferred from a boundary model.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 03 — What Changed at FedRAMP](03-what-changed-at-fedramp.md) · [Book index](index.md) · [Next: Chapter 05 — The Landing Zone →](05-the-landing-zone.md)

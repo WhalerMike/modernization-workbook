@@ -368,6 +368,14 @@ The control mapping is the program's. FedRAMP's 2026 Key Security Indicators are
 
 Control-level depth for the multi-platform remediation plane and the baseline deployment pattern is in the Federal Compliance volumes [Patch & Systems Management](https://github.com/WhalerMike/modernization-workbook/blob/main/docs/compliance/Vol_III_Book_03_Patch_Systems_Management.md) and [Configuration Baselines & Hardening](https://github.com/WhalerMike/modernization-workbook/blob/main/docs/compliance/Vol_VI_Book_06_Configuration_Baselines_Hardening.md).
 
+## Key takeaways
+
+1. Only the platform that runs a workload can fix it. One shared record proves that the whole estate is fixed.
+2. Each platform patches with its own tools, and every one of them reports in the same form.
+3. The record works only if every row uses the same asset identity, so inventory comes first.
+4. A baseline that no pipeline enforces is a document, not a control.
+5. Automatic correction hides drift, because nothing reports what it corrected. Don't use it where drift has to be evidenced.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 06 — Vulnerability Management](06-vulnerability-management.md) · [Book index](index.md) · [Next: Chapter 08 — Cloud-Native Posture →](08-cloud-native-posture.md)

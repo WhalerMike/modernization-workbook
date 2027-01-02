@@ -159,7 +159,7 @@ A short decision procedure turns these into a layout:
 The third question is where the data layer meets the network layer. [Chapter 08](08-reference-architecture.md) maps each consistency class to a network class and applies the result to the program's SaaS data plane and to branch architectures.
 
 ::: {.callout-note}
-## What this chapter establishes
+## Key takeaways {#what-this-chapter-establishes}
 - Larger single machines have removed the scaling objection for most workloads; scale up before scaling out.
 - A single source of truth is cheapest where it matters most: in the cost of reasoning about the system and in the absence of drift.
 - Logical centralization (one truth) is almost always right; physical centralization (one server in one place) is limited by propagation delay, blast radius and law.

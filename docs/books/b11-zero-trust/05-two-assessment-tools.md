@@ -102,6 +102,13 @@ Both tools read configuration and score it, against a prescriptive baseline in S
 
 ![Handling assessment output as sensitive data.](../../images/diagrams/b11-zero-trust/art/ch05-report-is-a-map.png){#fig-ch05-report-is-a-map fig-alt="The assessment report is a map for an attacker, because it lists every weak spot you have. Run it on your own clean host inside your boundary. Move the report, unchanged, to the safe evidence store. Delete the local copy and the export folder too. Share it with a few people who need it. Do not email it or post it; treat it like a password list."}
 
+## Key takeaways
+
+1. ScubaGear asks whether a tenant meets the federal baseline. The Zero Trust Assessment asks how far it is from Zero Trust.
+2. An agency needs both answers. Neither tool covers everything the other does.
+3. Keep ScubaGear for BOD 25-01.
+4. Both tools read and score configuration. Neither one closes a finding.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 04 — SCuBA and BOD 25-01](04-scuba-and-bod-25-01.md) · [Book index](index.md) · [Next: Chapter 06 — Beyond Microsoft 365: Networks, Other Clouds and Virtualized Estates →](06-beyond-microsoft-365.md)

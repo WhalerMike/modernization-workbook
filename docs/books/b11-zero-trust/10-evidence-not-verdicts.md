@@ -300,6 +300,14 @@ None needs a year-long program. Each is a structural step that compounds.
 - The boundary model is structural; inventorying a particular agency's boundary impacts is that agency's work.
 - No tool, and no number of tools, certifies Zero Trust maturity. The evidence supports the decisions; named people make them.
 
+## Key takeaways
+
+1. Read what each result means before you count it. Some results are missing evidence, not findings.
+2. Reconcile the two tools at the control, not finding by finding.
+3. An exception is a governed record with an owner, not a sentence in a report.
+4. Every finding that isn't fixed or excepted becomes a plan of action and milestones item.
+5. Assess again after each wave, so that evidence closes a finding and not a ticket status.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 09 — Running the Assessment and Ingesting the Evidence](09-running-the-assessment.md) · [Book index](index.md) · [Next: Appendix A — Requirements Mapping: Pillars, Controls and Books →](appendix-a-requirements-mapping.md)

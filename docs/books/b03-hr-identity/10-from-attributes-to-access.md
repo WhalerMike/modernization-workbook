@@ -220,6 +220,14 @@ On the device, the remote-location experience runs in Teams on Windows and Mac; 
 
 Book 06, [Chapter 16](../b06-data-platform/16-groups-roles-and-membership.md) and [Chapter 17](../b06-data-platform/17-dynamic-membership-delegation-and-privilege.md) apply this chapter to SQL Server logins and database roles, including naming, shadow testing and rollout gates.
 
+## Key takeaways
+
+1. The chain runs one way: worker record, stamped attributes, dynamic groups, entitlements.
+2. In a dynamic group, whoever writes the attribute controls the access.
+3. Access packages and reviews can route to the supervisor of record, because HR keeps that relationship current.
+4. Privileged roles don't use dynamic membership. Role-assignable groups need assigned members.
+5. HR attributes can set an emergency calling policy. They can't say where the caller is.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 09 — Credentials and Certificates Across Joiner, Mover, Leaver](09-credentials-and-certificates.md) · [Book index](index.md) · [Next: Chapter 11 — Drift, Metrics and Evidence →](11-drift-metrics-and-evidence.md)

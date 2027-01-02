@@ -1229,6 +1229,14 @@ New-MgBetaDeviceManagementDeviceCompliancePolicy -BodyParameter $complianceBody
 
 A compliance policy needs its scheduled action, and SC-001 isn't a `windows10GeneralConfiguration` profile: that profile type is the older device restrictions template; SC-001 is a settings catalog policy and is created through `configurationPolicies`, as in the ES-001 example.
 
+## Key takeaways
+
+1. A policy template is a starting position for a decision, not a copy of the GPO it replaces.
+2. Every setting needs a reason, an owner and evidence.
+3. Compliance policies set the minimum posture. Conditional Access decides what a device without it can reach.
+4. Folder redirection to a file share doesn't move by itself, so plan it separately.
+5. Review antivirus exclusions every quarter, and remove the ones for retired applications.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 07 — The GPO Sunset Program](07-the-gpo-sunset-program.md) · [Book index](index.md) · [Next: Chapter 09 — Servers Under Azure Arc →](09-servers-under-azure-arc.md)

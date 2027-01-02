@@ -195,6 +195,13 @@ The last row matters most. A connector that silently returns half its usual reco
 - **The platform is replaceable; the discipline isn't.** Moving to a different service management platform changes the connectors, the identification rules and the health scoring. Reconciling to one authoritative identity, binding it, and flagging what doesn't match stay the same.
 - **Native features overlap the design.** IRE, CMDB Health and Data Manager already cover identification, attribute authority, duplicate and staleness scoring, and attestation. The program's additions are the external identity authority and the exception queue. An agency whose naming plane isn't ready can still get most of the hygiene benefit from the native features first.
 
+## Key takeaways
+
+1. The CMDB shows the authoritative record. It isn't the authority.
+2. Populate it from connectors and discovery, never by hand.
+3. Duplicate and stale entries are both failures, and each needs its own check.
+4. Patching, scanning and evidence all depend on the same asset identity.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 06 — SaaS Integration Governance](06-saas-integration-governance.md) · [Book index](index.md) · [Next: Chapter 08 — Control Compliance Automation: Microsoft 365 and Azure →](08-control-automation-m365-and-azure.md)

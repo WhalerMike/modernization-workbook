@@ -171,7 +171,9 @@ None of the rules says "govern AI identities." Read alongside the controls of th
 - **Several exceptions apply.** The Intelligence Community is outside the minimum practices, and national security systems are outside both memos. An agency with those components needs its own reading.
 - **The identity reading is the program's.** The rules require what they say. The obligations in the last table are the program's argument that the rules can't be met well without identity governance, not a statement that the rules require it.
 
-## What leadership should take from this
+## Key takeaways {#what-leadership-should-take-from-this}
+
+*For leadership:*
 
 1. **Don't create an AI authorization.** AI systems go through the existing authorization. Spend the effort making sure their accounts are in the boundary the authorizing official already reviews.
 2. **Line up the two signatures.** For high-impact AI, M-25-21's risk acceptance and the system's ATO are separate decisions. Make sure both decision-makers are looking at the same record of what the system is and what it can reach.

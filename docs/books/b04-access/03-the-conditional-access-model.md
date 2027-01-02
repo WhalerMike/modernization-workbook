@@ -280,6 +280,14 @@ The extension attribute layout, for users and for devices, is the [program attri
 
 Devices carry their own label. The workbook recommends setting the device object's `extensionAttribute12` (device role) to `PAW` for privileged access workstations and to `Kiosk` or `SharedDevice` for kiosk and shared devices, through Microsoft Graph at provisioning; the device groups in [Book 05, Chapter 08](../b05-devices/08-gpo-to-intune-policy-migration.md#the-device-attribute-schema) read the same slot. Because positive-operator device filters never match unregistered devices, and extension attributes are only readable on managed, compliant or hybrid-joined devices, policies that *require* a PAW are written as blocks on devices that *aren't* one, as Microsoft's own privileged-workstation example does.[^c03-device-filter]
 
+## Key takeaways
+
+1. Conditional Access has no order of precedence. Every policy that matches a sign-in applies.
+2. Assignments within a policy combine with AND, and a block always wins.
+3. Report-only mode evaluates and logs a policy without enforcing it, so use it before every rollout.
+4. Every sign-in should meet at least one policy, with a baseline that covers all users and all resources.
+5. Keep exclusions few and governed, and always exclude the emergency access accounts.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 02 — Why Standing Privilege Fails](02-why-standing-privilege-fails.md) · [Book index](index.md) · [Next: Chapter 04 — Privileged Roles and Tiers →](04-privileged-roles-and-tiers.md)

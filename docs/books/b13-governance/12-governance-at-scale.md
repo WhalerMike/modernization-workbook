@@ -267,6 +267,14 @@ The coverage report is how these limits reach the people who decide. It distingu
 | Coverage reported as a single percentage | Each control classified covered, partial, gap or out of scope; proven separated from asserted |
 | Gaps remembered by the people who found them | A register with an owner, a decision, required evidence and a review date for every gap |
 
+## Key takeaways
+
+1. Keep the definitions few and stable, and let their uses grow.
+2. Treat each authorization boundary as a governed object, because agencies work across several.
+3. Run continuous monitoring as a chartered project. An agency-wide strategy doesn't build itself.
+4. No platform delivers every control. Write each gap down with an owner.
+5. Writing good schemas, rules and decisions stays human work.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 11 — Reciprocity, Indicators and One Authorization](11-reciprocity-and-one-authorization.md) · [Book index](index.md) · [Next: Chapter 13 — Records, Evidence and Retention →](13-records-evidence-and-retention.md)

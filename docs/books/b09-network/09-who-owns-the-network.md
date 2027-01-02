@@ -175,6 +175,13 @@ The charter's out-of-scope list is worth keeping visible: it doesn't replace exi
 | A refresh replaces like with like | Security architecture writes the target attributes into every refresh, including directive-driven ones |
 | "FedRAMP won't allow it" ends the conversation | The refusing role names the control, or the refusal is recorded as a governance failure |
 
+## Key takeaways
+
+1. The most expensive network mistakes here are ownership gaps, not engineering errors.
+2. Each step has one person who can say its gate has passed.
+3. Deciding and doing are separate, even when one team does most of the work.
+4. A modernized network has more consoles than the old one, so map each team's rights in every one.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 08 — Reference Architecture: Consistency Classes Meet Network Classes](08-reference-architecture.md) · [Book index](index.md) · [Next: Chapter 10 — The Long Interim →](10-the-long-interim.md)

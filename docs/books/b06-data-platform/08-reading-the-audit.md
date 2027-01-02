@@ -74,7 +74,9 @@ The two capabilities are related (both are part of the SQL Server authentication
 
 This sequencing point must be explicit in every instance of audit output that classifies a server as "not yet domain-unjoined." The correct interpretation is not "SQL Server migration blocked" but "OS-level Entra sign-in not yet available; SQL engine migration can proceed."
 
-::: {.callout-note title="What this chapter establishes"}
+::: {.callout-note}
+## Key takeaways
+
 1. Category 1 migrates now; Category 2 gets Arc and becomes Category 1; Category 3 upgrades or carries a dated exception, and failover cluster instances re-platform or carry one.
 2. SQL-engine Entra authentication (Layer 1) needs SQL Server 2022 or later and, on the program's path, Arc and the SQL extension.
 3. Layer 1 proceeds on domain-joined hosts and never waits for OS-level Entra sign-in (Layer 2).

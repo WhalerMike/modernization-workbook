@@ -307,6 +307,14 @@ Key Security Indicators describe what cloud service providers report for their o
 - **The agency business owner's title** is provisional. The record names the person; the title may change.
 - **Privacy Act coverage for a given partner population**, and which redress procedures reach which partner persons, are the privacy office's determinations, not this chapter's.
 
+## Key takeaways
+
+1. A partner's account proves that another organization vouches for a person. It doesn't prove that the agency has let that person in.
+2. For a partner, the affiliation and the primary credential belong to the other organization. The access decision stays with the agency.
+3. Qualify the partner before inviting its people: a partner identity record, a signed agreement and limited trust.
+4. Match identity assurance to the risk of each transaction.
+5. One agency business owner decides each readiness check before a partner goes into production.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 14 — Privacy for Workforce Identity](14-privacy-for-workforce-identity.md) · [Book index](index.md) · [Next: Appendix A — Lifecycle Rules →](appendix-a-lifecycle-rules.md)

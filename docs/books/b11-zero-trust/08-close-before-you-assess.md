@@ -152,6 +152,14 @@ BOD 25-01 asks agencies to do two structurally different things: run an assessor
 The governed certificate lifecycle that certificate-based authentication and device identity rest on is three renewal engines, Intune, AD CS autoenrollment for domain controllers, and CyberArk Certificate Manager for server and public TLS, with PIV running on its own card and credential lifecycle ([Book 07, Chapter 08](../b07-pki/08-lifecycle-monitoring-and-decommissioning.md); [Chapter 05](../b07-pki/05-who-owns-the-certificate-estate.md)).[^clm-disc]
 
 
+## Key takeaways
+
+1. An assessment run before the architecture exists gives an accurate list that doesn't shrink.
+2. Some findings are one-line changes. Others can't close until something is built beneath them.
+3. Build the architecture first, and assess at the fifth of the six steps.
+4. Route every finding to exactly one response, and record which.
+5. This order doesn't replace the directive's deadlines.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 07 — Who Owns Zero Trust](07-who-owns-zero-trust.md) · [Book index](index.md) · [Next: Chapter 09 — Running the Assessment and Ingesting the Evidence →](09-running-the-assessment.md)

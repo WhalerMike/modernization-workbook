@@ -81,7 +81,7 @@ Organizations that rely on fragmented or do-it-yourself DDI accumulate configura
 The evidence cost is just as real. Without a unified DDI plane, agencies struggle to show the consistent policy, audit trail and asset inventory that FedRAMP continuous monitoring, NIST SP 800-81r3, CISA Protective DNS and Zero Trust reporting all ask for (Chapter 03 and Chapter 11). And for secure access service edge (SASE) and Zero Trust, DNS is the first trust decision: it chooses the destination before TLS, single sign-on or any application policy can act. Fragmented DNS undermines consistent filtering, encrypted DNS policy and threat blocking at that first step.
 
 ::: {.callout-note}
-## What this chapter establishes
+## Key takeaways {#what-this-chapter-establishes}
 1. Intentional split-horizon is legitimate; unintentional split-brain is drift between systems with no shared state, and it is close to guaranteed when DNS is fragmented.
 2. Split-brain breaks private connectivity, SaaS resolution and security policy silently, because the name still resolves.
 3. The effective security posture is that of the weakest resolver a client can reach, and process discipline can't hold independent systems in step; a control plane can.

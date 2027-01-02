@@ -226,7 +226,7 @@ The mapping is the program's, not a published crosswalk.
 
 : Controls the loop helps an agency show {.striped .hover}
 
-## What to take from this chapter
+## Key takeaways {#what-to-take-from-this-chapter}
 
 - Run the same loop on AWS and VMware as on Microsoft 365 and Azure, and land every result in the same evidence contract.
 - Build AWS evidence on Config conformance packs and Security Hub CSPM, not on Audit Manager.

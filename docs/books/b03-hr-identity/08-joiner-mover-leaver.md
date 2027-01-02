@@ -255,6 +255,14 @@ Until those extensions exist, the program's fallback is a leaver checklist with 
 Disable on the separation date; delete or anonymize only under the approved account-disposition rule; retain each category of HR record, authorization record, audit evidence, and security log under its applicable schedule and legal-hold requirements, from a post-separation workflow. A deleted Entra user can be restored for 30 days, after which it is permanently deleted;[^c08-deleted-users] retention for audit and records purposes has to be met by the logs and the HR record, not by keeping the account. For a synchronized user, the disposition happens in Active Directory: Entra ID doesn't hold the object SOA for that account, and a user deleted only in Entra ID can be restored by the next sync cycle.[^c08-deleted-users] Lifecycle Workflows can now carry that disposition to Active Directory: the Delete user task, with the `deleteOnPremisesAccount` argument, acts through the provisioning agent (version 1.1.1586.0 or later, installed with the HR-driven provisioning extension), with permissions on the user objects granted to the agent's gMSA and the AD Recycle Bin enabled for deletes.[^c08-lcw-tasks2][^c08-lcw-onprem]
 
 
+## Key takeaways
+
+1. Nobody requests an account for a new hire. The hire causes it.
+2. Every worker record goes through five events: joiner, mover, leaver, rehire and conversion.
+3. For federal employees, the personnel action and its code are the trigger.
+4. Inbound provisioning creates and updates the account. Lifecycle Workflows run the tasks around it.
+5. Disable on the separation date, and delete only under the approved disposition rule.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 07 — Who Owns Workforce Identity](07-who-owns-workforce-identity.md) · [Book index](index.md) · [Next: Chapter 09 — Credentials and Certificates Across Joiner, Mover, Leaver →](09-credentials-and-certificates.md)

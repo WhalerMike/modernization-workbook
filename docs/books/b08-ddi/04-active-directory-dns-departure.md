@@ -153,7 +153,7 @@ SQL Server deployments are shifting from Kerberos and SPN-based Windows Authenti
 The net effect is that the name layer must be at least as reliable and consistent as the identity layer it now supports.
 
 ::: {.callout-note}
-## What this chapter establishes
+## Key takeaways {#what-this-chapter-establishes}
 1. AD-integrated DNS carries the locator records, the `_msdcs` zone, secure dynamic updates, conditional forwarders, GlobalNames and DNSSEC keys; Entra ID replaces none of them, and Entra Domain Services adds a DNS authority of its own.
 2. Locator records can live only where domain controllers can register them securely, so they are the last thing to move.
 3. The DHCP server's registration credential, DnsUpdateProxy membership and name protection decide whether dynamic records can be trusted, and belong in the inventory.
