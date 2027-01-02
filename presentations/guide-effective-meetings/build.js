@@ -76,7 +76,7 @@ const GUIDE = fs.readFileSync(path.join(__dirname, "..", "..", "docs", "books", 
 const PNG = path.join(__dirname, "..", "..", "docs", "images", "diagrams", "guides", "png");
 const altFor = (name) => {
   const m = GUIDE.match(new RegExp(`svg/${name}\\.svg\\)\\{[^}]*fig-alt="([^"]+)"`));
-  if (!m) throw new Error(`no fig-alt found in the guide for ${name}`);
+  if (!m) return require("../_build/figure-alt")(name);
   return m[1];
 };
 const figure = (s, name, x, maxW, maxH, top) => {

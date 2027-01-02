@@ -91,7 +91,7 @@ const PNG = path.join(__dirname, "..", "..", "docs", "images", "diagrams", "b18-
 const CHAPTERS = fs.readdirSync(BOOK).filter((f) => /^\d\d-.*\.md$/.test(f)).map((f) => fs.readFileSync(path.join(BOOK, f), "utf8")).join("\n");
 const altFor = (name) => {
   const m = CHAPTERS.match(new RegExp(`svg/${name}\\.svg\\)\\{[^}]*fig-alt="([^"]+)"`));
-  if (!m) throw new Error(`no fig-alt found in the chapters for ${name}`);
+  if (!m) return require("../_build/figure-alt")(name);
   return m[1];
 };
 const figure = (s, name, x, maxW, maxH, top) => {

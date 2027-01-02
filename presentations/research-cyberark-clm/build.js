@@ -334,7 +334,7 @@ The servers run Windows Server 2016 through 2025, with the desktop experience, f
   const s = content(IN, "What the platform connects to");
   tag(s, "What");
   img(s, "appC-integrations", "Integrations of CyberArk Certificate Manager: issuers on the left (AD CS, public CAs, AWS Private CA and ACM); Entra ID, the CyberArk vault and enrollment clients feeding in; installation targets on the right (Windows IIS and CAPI, appliances, keystores, cloud stores, Kubernetes); the SIEM and ServiceNow receiving events and owners.", 0.6, 1.45, 6.3, 5.05);
-  panel(s, "Bound", 7.1, 1.5, 5.65, 4.95, HEX.amber, HEX.amberTint, "BOUNDARY QUESTIONS (DASHED LINES)", null, [
+  panel(s, "Bound", 7.1, 1.5, 5.65, 4.95, HEX.amber, HEX.amberTint, "BOUNDARY QUESTIONS", null, [
     "Kubernetes discovery runs only through CyberArk's SaaS: use cert-manager's CyberArk issuer against the self-hosted API instead",
     "ServiceNow: no CyberArk-built app; a third-party app connects through a MID Server",
     "Intune's SCEP integration needs outbound HTTPS to Azure from every server; no government-cloud endpoints are documented",

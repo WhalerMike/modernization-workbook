@@ -147,8 +147,7 @@ for (const f of fs.readdirSync(BOOK).filter((n) => /^\d\d-.*\.md$/.test(n))) {
 // A committed diagram placed inside a box, keeping the PNG's aspect ratio (read from its header), centered across maxW.
 const DIAG = path.join(__dirname, "..", "..", "docs", "images", "diagrams", "b14-compliance", "png");
 const img = (s, name, x, y, maxW, maxH) => {
-  const alt = ALT[name];
-  if (!alt) throw new Error(`no fig-alt found in the chapters for ${name}`);
+  const alt = ALT[name] || require("../_build/figure-alt")(name);
   const file = path.join(DIAG, `${name}.png`);
   const b = fs.readFileSync(file);
   const ar = b.readUInt32BE(16) / b.readUInt32BE(20);

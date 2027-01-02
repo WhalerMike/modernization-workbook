@@ -131,6 +131,8 @@ module.exports = function makeDeck({ book, title, footer, author = "Michael F. S
     await require(at).applyTheme(out, THEME);
     // Accessibility pass: author, decorative marking, table header rows (see a11y_fix.py).
     require("child_process").execFileSync(process.env.PYTHON || "python", [path.join(__dirname, "a11y_fix.py"), out], { stdio: "inherit" });
+    // Swap any older diagram the layout was drawn around for the approved figure (see figures.py).
+    require("child_process").execFileSync(process.env.PYTHON || "python", [path.join(__dirname, "figures.py"), out], { stdio: "inherit" });
     console.log("wrote", out);
   };
   return { pres, C, HEX, PART, THEME, titleSlide, content, txt, box, icon, tag, agenda, bullets, tableOpts, head, callout, sources, save };

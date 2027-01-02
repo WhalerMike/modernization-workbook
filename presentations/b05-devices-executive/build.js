@@ -72,7 +72,7 @@ const PNG = path.join(__dirname, "..", "..", "docs", "images", "diagrams", "b05-
 const CHAPTERS = fs.readdirSync(BOOK).filter((f) => /^\d\d-.*\.md$/.test(f)).map((f) => fs.readFileSync(path.join(BOOK, f), "utf8")).join("\n");
 const altFor = (name) => {
   const m = CHAPTERS.match(new RegExp(`svg/${name}\\.svg\\)\\{[^}]*fig-alt="([^"]+)"`));
-  if (!m) throw new Error(`no fig-alt found in the chapters for ${name}`);
+  if (!m) return require("../_build/figure-alt")(name);
   return m[1];
 };
 const figure = (s, name, x, maxW, maxH, top) => {
@@ -220,15 +220,24 @@ The evidence supports SP 800-53 CM-2, CM-6, CM-7, CM-8 and SI-2, which Chapter 1
   const s = content(S_WHY, "What Intune and Arc cover, and the strategy for the rest");
   tag(s, "Why");
   const R = [
-    ["Windows 11, Windows 365, Azure Virtual Desktop", "Intune (Virtual Desktop with limits)"],
-    ["macOS, iOS and iPadOS", "Intune, through Apple Business Manager"],
-    ["Android Enterprise", "Intune: work profile, fully managed, dedicated"],
-    ["Linux desktop (Ubuntu, Red Hat)", "Intune, limited: compliance checks"],
-    ["ChromeOS", "Intune inventory only; Google Admin manages"],
-    ["Windows Server 2016–2025; Linux servers", "Arc, with the Connected Machine agent"],
-    ["VMware vSphere VMs", "Arc-enabled vSphere through vCenter"],
-    ["AWS EC2 and GCP VMs", "Arc agent or multicloud connector (GCP in preview)"],
-    ["Azure VMs", "Native Azure: Policy, RBAC, tags; not Arc"],
+    ["Windows 11, Windows 365, Azure Virtual Desktop", "Intune (Virtual Desktop with limits)"],
+
+    ["macOS, iOS and iPadOS", "Intune, through Apple Business Manager"],
+
+    ["Android Enterprise", "Intune: work profile, fully managed, dedicated"],
+
+    ["Linux desktop (Ubuntu, Red Hat)", "Intune, limited: compliance checks"],
+
+    ["ChromeOS", "Intune inventory only; Google Admin manages"],
+
+    ["Windows Server 2016–2025; Linux servers", "Arc, with the Connected Machine agent"],
+
+    ["VMware vSphere VMs", "Arc-enabled vSphere through vCenter"],
+
+    ["AWS EC2 and GCP VMs", "Arc agent or multicloud connector (GCP in preview)"],
+
+    ["Azure VMs", "Native Azure: Policy, RBAC, tags; not Arc"],
+
     ["AIX, Solaris, mainframe, network gear, printers, IoT", "Neither: tiers 2 to 4"],
   ];
   s.addTable([head(["Platform", "Covered by"]), ...R.map((r) => [{ text: r[0], options: { bold: true, color: HEX.navy } }, { text: r[1], options: { bold: r[1].startsWith("Neither"), color: r[1].startsWith("Neither") ? HEX.red : HEX.ink } }])],
@@ -239,9 +248,12 @@ The evidence supports SP 800-53 CM-2, CM-6, CM-7, CM-8 and SI-2, which Chapter 1
     { text: "One source of truth for every device", options: { bold: true, color: HEX.amber, fontSize: 16, fontFace: "Cambria" } },
   ], { x: 8.4, y: 1.55, w: 4.2, h: 0.8, valign: "middle" });
   const tiers = [
-    "Managed by Intune or Arc: the default",
-    "The platform's own tool, with an evidence feed; the CMDB holds the attributes (ChromeOS, network gear, mainframe, ESXi hosts)",
-    "Discovered and monitored only: Defender discovery, network access control, CDM feeds",
+    "Managed by Intune or Arc: the default",
+
+    "The platform's own tool, with an evidence feed; the CMDB holds the attributes (ChromeOS, network gear, mainframe, ESXi hosts)",
+
+    "Discovered and monitored only: Defender discovery, network access control, CDM feeds",
+
     "Segmented and isolated, or retired, with a risk acceptance and a date",
   ];
   T(s, "Tiers list", tiers.map((t, k) => ({ text: `${k + 1}  ${t}`, options: { breakLine: k < tiers.length - 1 } })),

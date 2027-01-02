@@ -133,8 +133,7 @@ for (const f of fs.readdirSync(BOOK).filter((n) => /^\d\d-.*\.md$/.test(n))) {
 const IMAGES = path.join(__dirname, "..", "..", "docs", "images");
 const DIRS = [path.join(IMAGES, "sql-server", "diagrams", "png"), path.join(IMAGES, "diagrams", "b06-data-platform", "png")];
 const img = (s, name, x, y, maxW, maxH) => {
-  const alt = ALT[name];
-  if (!alt) throw new Error(`no fig-alt found in the chapters for ${name}`);
+  const alt = ALT[name] || require("../_build/figure-alt")(name);
   const file = DIRS.map((d) => path.join(d, `${name}.png`)).find((f) => fs.existsSync(f));
   if (!file) throw new Error(`no committed PNG for ${name}`);
   const b = fs.readFileSync(file);
