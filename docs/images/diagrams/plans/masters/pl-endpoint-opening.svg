@@ -4,7 +4,8 @@
 <desc id="figure-desc">Move Every PC and Every Server: 48 weeks. From Group Policy to Intune and Azure Arc. Step 1, Week 4: We know every setting. Step 2, Week 8: New rules are written. Step 3, Week 16: The pilot is clean. Step 4, Week 27: Servers are in Arc. Step 5, Week 30: PCs are in Intune. Step 6, Week 48: Old policies are gone. Each setting gets one owner: Two rules for one setting will fight. The weeks are a sample: Put in your own numbers before you use this plan. The weeks are this sample plan&#x27;s, not an estimate for any agency.</desc>
 <metadata id="figure-record">
   <fmw:id>plans/pl-endpoint-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/endpoint-device.md</fmw:used-in>

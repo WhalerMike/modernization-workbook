@@ -4,7 +4,8 @@
 <desc id="figure-desc">The Whole Program, in 48 Weeks: Six gates. Nobody goes on until the gate says yes. Step 1, Week 4: Ready to plan. Step 2, Week 8: The base is built. Step 3, Week 16: The pilot is clean. Step 4, Week 36: Everyone is moved. Step 5, Week 44: The old way is quiet. Step 6, Week 48: Active Directory is off. A late step can make everything late: 36 of the 65 items have no time to spare. The weeks are a sample: Put in your own numbers before you use this plan. A few things may stay on Active Directory after week 48, each with an end date. The weeks are this sample plan&#x27;s, not an estimate for any agency.</desc>
 <metadata id="figure-record">
   <fmw:id>plans/pl-program-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/program-master-schedule.md</fmw:used-in>

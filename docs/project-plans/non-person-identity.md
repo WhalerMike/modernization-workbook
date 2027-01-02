@@ -18,6 +18,8 @@ fmw-eyebrow: "Project plan · Sample · Project"
 This is an illustrative plan built from the workbook's books, in the form a project manager would baseline: a work breakdown, a schedule network, a computed critical path, decision points, gates and risks. The durations are illustrative, sized to the books' roadmap weeks. Replace them with the agency's own estimates, then baseline the result. The plan names roles, not people, and no specific agency.
 :::
 
+![The plan's main gates, in one picture.](../images/diagrams/plans/art/pl-npi-opening.png){#fig-pl-npi-opening fig-alt="Accounts That Are Not People: 34 weeks. Scripts, apps and AI all have accounts too. Step 1, Week 4: We have a full list. Step 2, Week 10: Each one has an owner. Step 3, Week 14: Keep, change or remove? Step 4, Week 24: No extra rights. Step 5, Week 31: No old passwords. Step 6, Week 34: It stays this way. Start to look for owners right away: Two people and a sponsor for each service account. The weeks are a sample: Put in your own numbers before you use this plan. Not shown: AI identities under control at week 18, and Conditional Access for workload identities at week 20. The weeks are this sample plan's, not an estimate for any agency."}
+
 ## Plan at a glance
 
 | | |

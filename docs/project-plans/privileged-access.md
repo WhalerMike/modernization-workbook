@@ -18,6 +18,8 @@ fmw-eyebrow: "Project plan · Sample · Project"
 This is an illustrative plan built from the workbook's books, in the form a project manager would baseline: a work breakdown, a schedule network, a computed critical path, decision points, gates and risks. The durations are illustrative, sized to the books' roadmap weeks. Replace them with the agency's own estimates, then baseline the result. The plan names roles, not people, and no specific agency.
 :::
 
+![The plan's main gates, in one picture.](../images/diagrams/plans/art/pl-privileged-opening.png){#fig-pl-privileged-opening fig-alt="Nobody Is an Administrator All Day: 39 weeks. Ask for the power, use it, give it back. Step 1, Week 2: Who has power now? Step 2, Week 9: The base is ready. Step 3, Week 14: One group asks first. Step 4, Week 25: Everyone asks first. Step 5, Week 39: What is left has an owner. Do the emergency accounts early: The rest of the program waits for them. The weeks are a sample: Put in your own numbers before you use this plan. The weeks are this sample plan's, not an estimate for any agency."}
+
 ## Plan at a glance
 
 | | |

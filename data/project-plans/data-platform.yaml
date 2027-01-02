@@ -11,6 +11,7 @@
 slug: data-platform
 title: "Data Platform Identity Transformation: SQL Server from Windows Authentication to Entra ID"
 short_title: "Data Platform Identity Transformation"
+opening_image: pl-data-opening
 subtitle: "A sample project plan for Book 06's runbook sequence: the consolidation gate, the authentication audit, Arc and the parallel run, NTLM restriction, the application chain and the closure record"
 description: "A sample PMP-style project plan for the Data Platform Identity Transformation project, built from Book 06 and its runbooks: a work breakdown by runbook phase, a computed critical path from the pilot instance to estate closure, every gate with its approver and criteria, and the intermediate decisions (consolidation verdicts, authentication standard, NTLM phase moves, connection-string cutover) with owners and decide-by weeks."
 plan_type: "Project"

@@ -11,6 +11,7 @@
 slug: program-master-schedule
 title: "Program Master Schedule: Phases 0 to 5 and Gates G0 to G5"
 short_title: "Program master schedule"
+opening_image: pl-program-opening
 subtitle: "A sample integrated master schedule for the whole program: seven phases, six gates, the critical path and the decisions that sit on it"
 description: "A sample PMP-style integrated master schedule for the Federal Modernization Program, built from Book 00, Chapters 05 and 09 and Book 01, Chapter 12: a work breakdown by phase and workstream, a computed critical path, every gate with its approver and criteria, and the intermediate decisions that hold the path, each with an owner, a decide-by week and the cost of deciding late."
 plan_type: "Program"

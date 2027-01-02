@@ -11,6 +11,7 @@
 slug: network-access
 title: "Network & Access Modernization: Naming Plane, Governed Transport and Edge Enforcement"
 short_title: "Network & Access Modernization"
+opening_image: pl-network-opening
 subtitle: "A sample project plan for Books 08 and 09: the naming and addressing plane, a governed-transport pilot behind a secured governor, network access control, and the gated retirement of AD DNS and DHCP"
 description: "A sample PMP-style project plan for the Network & Access Modernization project, built from Books 08 and 09: a work breakdown by project phase, a computed critical path tied to the program's own DNS tasks, every gate with its approver and criteria, and the intermediate decisions (DDI platform, resolver path, egress pattern, boundary change, fabric go-live, NAC platform) with owners and decide-by weeks."
 plan_type: "Project"

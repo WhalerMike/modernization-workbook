@@ -14,6 +14,7 @@
 slug: supply-chain-sbom
 title: "Supply Chain & Software Bill of Materials: From Inventory to Proof"
 short_title: "Supply Chain & SBOM"
+opening_image: pl-supply-opening
 subtitle: "A sample project plan for Book 14's supply chain project: from the product inventory questionnaire to an SBOM pipeline, risk-based remediation and a provisioning gate on certification status"
 description: "A sample PMP-style project plan for the Supply Chain & Software Bill of Materials project, built from Book 14, Chapter 07: a work breakdown by the chapter's five steps, a computed critical path from the product inventory to one finding closed with proof, every gate with its approver and criteria, and the decisions (charter, remediation timelines, SBOM format, certification class, contract clauses) with owners and decide-by weeks."
 plan_type: "Project"

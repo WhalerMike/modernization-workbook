@@ -14,6 +14,7 @@
 slug: endpoint-device
 title: "Endpoint & Device Modernization: Group Policy to Intune and Azure Arc"
 short_title: "Endpoint & Device Modernization"
+opening_image: pl-endpoint-opening
 subtitle: "A sample project plan for Book 05: observe the fleet, author the policy library, pilot it beside the GPOs, cut each workload over, and retire the GPOs with evidence"
 description: "A sample PMP-style project plan for the Endpoint & Device Modernization project, built from Book 05, Chapters 04 to 10: a work breakdown from observation to formal GPO retirement, with servers under Azure Arc as a phase of their own (onboarding waves, the tag taxonomy, the policy baseline and Update Manager), a computed critical path through the policy library and the four workload waves, a gate per phase with its approver and criteria, and the decisions (path, Windows 10 posture, cut dates, Arc onboarding method) with owners and decide-by weeks."
 plan_type: "Project"

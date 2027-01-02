@@ -18,6 +18,8 @@ fmw-eyebrow: "Project plan · Sample · Project"
 This is an illustrative plan built from the workbook's books, in the form a project manager would baseline: a work breakdown, a schedule network, a computed critical path, decision points, gates and risks. The durations are illustrative, sized to the books' roadmap weeks. Replace them with the agency's own estimates, then baseline the result. The plan names roles, not people, and no specific agency.
 :::
 
+![The plan's main gates, in one picture.](../images/diagrams/plans/art/pl-network-opening.png){#fig-pl-network-opening fig-alt="Names First. Then the Roads. 46 weeks. DNS and DHCP, then the network, then the doors. Step 1, Week 4: We know what we have. Step 2, Week 9: The SD-WAN is locked. Step 3, Week 17: Names work in the pilot. Step 4, Week 22: The new road works. Step 5, Week 36: Each port checks you. Step 6, Week 46: Old DNS is off. You cannot rush the end: Names must work for 30 days in a row before the old servers go off. The weeks are a sample: Put in your own numbers before you use this plan. The weeks are this sample plan's, not an estimate for any agency."}
+
 ## Plan at a glance
 
 | | |

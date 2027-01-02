@@ -17,6 +17,7 @@
 slug: global-secure-access
 title: "Global Secure Access: Identity-Aware Network Access, Ring by Ring"
 short_title: "Global Secure Access"
+opening_image: pl-gsa-opening
 subtitle: "A sample project plan for the Global Secure Access implementation guide: the decision per function, logs before enforcement, the Microsoft traffic profile and compliant network for a pilot ring, per-app Private Access, Internet Access with TLS inspection, then rings 2 and 3 and the VPN's retirement"
 description: "A sample PMP-style project plan for rolling out Microsoft Entra Internet Access and Private Access, built from the Global Secure Access implementation guide and Book 09, Chapter 05: a work breakdown by function, a computed critical path tied to the program's pilot cohort and waves, a gate per function with its approver and criteria, and the decisions (adoption per function, compliant network enforcement, first private applications, web categories, TLS inspection scope, CISA telemetry) with owners and decide-by weeks."
 plan_type: "Project"

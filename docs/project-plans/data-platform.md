@@ -18,6 +18,8 @@ fmw-eyebrow: "Project plan · Sample · Project"
 This is an illustrative plan built from the workbook's books, in the form a project manager would baseline: a work breakdown, a schedule network, a computed critical path, decision points, gates and risks. The durations are illustrative, sized to the books' roadmap weeks. Replace them with the agency's own estimates, then baseline the result. The plan names roles, not people, and no specific agency.
 :::
 
+![The plan's main gates, in one picture.](../images/diagrams/plans/art/pl-data-opening.png){#fig-pl-data-opening fig-alt="Move Every Database We Keep: 48 weeks. From Windows logins to Entra ID. Step 1, Week 5: Keep it, or retire it? Step 2, Week 9: How do people get in? Step 3, Week 16: One database is moved. Step 4, Week 28: All of them are moved. Step 5, Week 29: The apps are moved. Step 6, Week 38: It is closed. Then ten more weeks: For the hard ones that had to wait. The weeks are a sample: Put in your own numbers before you use this plan. The weeks are this sample plan's, not an estimate for any agency."}
+
 ## Plan at a glance
 
 | | |

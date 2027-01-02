@@ -4,7 +4,8 @@
 <desc id="figure-desc">A Plan Is a List of Promises: What do you want to know? When does it end? Plan at a glance. What must not be late? Critical path. What must I decide, and by when? Decision points. How do we know a step is done? Gates. Who does what? Responsibility. These are samples: Change the weeks to fit your agency. Then make it your plan. The second column names the section of each plan that answers the question.</desc>
 <metadata id="figure-record">
   <fmw:id>plans/pl-projects-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/index.md</fmw:used-in>

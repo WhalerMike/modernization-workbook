@@ -16,6 +16,7 @@
 slug: continuous-monitoring
 title: "Continuous Monitoring & Evidence Fabric: Evidence From the Systems"
 short_title: "Continuous Monitoring & Evidence Fabric"
+opening_image: pl-conmon-opening
 subtitle: "A sample project plan for Book 13's continuous-monitoring project: from the evidence contract to a drift loop and a package generated from the stream, timed against the program gates that are measured from data"
 description: "A sample PMP-style project plan for the Continuous Monitoring & Evidence Fabric project, built from Book 13, Chapter 12: a work breakdown by project phase, a computed critical path timed against the program gates measured from data, every gate with its approver and criteria, and the decisions (repository, severity, actuation ceiling, engine, cadence, reciprocity) with owners and decide-by weeks."
 plan_type: "Project"

@@ -13,6 +13,7 @@
 slug: privileged-access
 title: "Privileged Access & Administrative Identity: Just-in-Time by Tier"
 short_title: "Privileged Access & Administrative Identity"
+opening_image: pl-privileged-opening
 subtitle: "A sample project plan for Book 04's privileged model: emergency access first, then PIM self-request with approval for one role class, then every tier, with the decisions that set each gate"
 description: "A sample PMP-style project plan for the Privileged Access & Administrative Identity project, built from Book 04, Chapters 04 to 10 and Appendix B: a work breakdown from the privilege inventory to every tier under just-in-time elevation, a computed critical path, a gate per phase with its approver and criteria, and the decisions (tier model, approvers, break-glass custody, PAW enforcement, review cadence) with owners and decide-by weeks."
 plan_type: "Project"

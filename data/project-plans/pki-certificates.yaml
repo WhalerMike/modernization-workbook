@@ -13,6 +13,7 @@
 slug: pki-certificates
 title: "PKI and Certificates: Hardening, Cloud PKI and the Lifecycle Platform"
 short_title: "PKI and Certificates"
+opening_image: pl-pki-opening
 subtitle: "A sample project plan for Book 07's six waves: harden and classify what AD CS holds up, stand up the cloud chain and the lifecycle platform, pilot and scale cloud-issued certificates and Entra CBA, cut over, then retire what only migrating workloads used"
 description: "A sample PMP-style project plan for the PKI and certificate estate, built from Book 07: a work breakdown by Chapter 07's six waves, a computed critical path tied to the program's own certificate tasks, a gate per wave with its approver and criteria, and the decisions (server-certificate issuer and lifecycle platform, device and user rings, domain conversion, AD CS retirement) with owners and decide-by weeks."
 plan_type: "Project"

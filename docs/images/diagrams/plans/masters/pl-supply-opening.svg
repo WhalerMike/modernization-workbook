@@ -4,7 +4,8 @@
 <desc id="figure-desc">What Is Inside Our Software? 11 weeks. Start with one system. Step 1, Week 2: Pick one system. Step 2, Week 5: List every part in it. Step 3, Week 7: Match it with known holes. Step 4, Week 10: One hole is fixed and tested. Step 5, Week 11: The proof is kept. A tool can make the list: A person must decide: does this hole matter to us? The weeks are a sample: Put in your own numbers before you use this plan. The list of parts is a software bill of materials, SBOM. The weeks are this sample plan&#x27;s, not an estimate for any agency.</desc>
 <metadata id="figure-record">
   <fmw:id>plans/pl-supply-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/supply-chain-sbom.md</fmw:used-in>

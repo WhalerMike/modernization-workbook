@@ -18,6 +18,8 @@ fmw-eyebrow: "Project plan · Sample · Project"
 This is an illustrative plan built from the workbook's books, in the form a project manager would baseline: a work breakdown, a schedule network, a computed critical path, decision points, gates and risks. The durations are illustrative, sized to the books' roadmap weeks. Replace them with the agency's own estimates, then baseline the result. The plan names roles, not people, and no specific agency.
 :::
 
+![The plan's main gates, in one picture.](../images/diagrams/plans/art/pl-ip-opening.png){#fig-pl-ip-opening fig-alt="Protect the Data, Step by Step: 25 weeks. Each step needs the one before. Step 1, Week 3: What data do we have? Step 2, Week 11: People use the labels. Step 3, Week 15: Sites and mail are safe. Step 4, Week 19: Bad sharing is stopped. Step 5, Week 23: AI follows the rules. Step 6, Week 25: We can prove it. Turn on the log in the first weeks: Every later step is proved with it. The weeks are a sample: Put in your own numbers before you use this plan. The weeks are this sample plan's, not an estimate for any agency."}
+
 ## Plan at a glance
 
 | | |

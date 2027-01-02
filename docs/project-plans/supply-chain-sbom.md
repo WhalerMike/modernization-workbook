@@ -18,6 +18,8 @@ fmw-eyebrow: "Project plan · Sample · Project"
 This is an illustrative plan built from the workbook's books, in the form a project manager would baseline: a work breakdown, a schedule network, a computed critical path, decision points, gates and risks. The durations are illustrative, sized to the books' roadmap weeks. Replace them with the agency's own estimates, then baseline the result. The plan names roles, not people, and no specific agency.
 :::
 
+![The plan's main gates, in one picture.](../images/diagrams/plans/art/pl-supply-opening.png){#fig-pl-supply-opening fig-alt="What Is Inside Our Software? 11 weeks. Start with one system. Step 1, Week 2: Pick one system. Step 2, Week 5: List every part in it. Step 3, Week 7: Match it with known holes. Step 4, Week 10: One hole is fixed and tested. Step 5, Week 11: The proof is kept. A tool can make the list: A person must decide: does this hole matter to us? The weeks are a sample: Put in your own numbers before you use this plan. The list of parts is a software bill of materials, SBOM. The weeks are this sample plan's, not an estimate for any agency."}
+
 ## Plan at a glance
 
 | | |

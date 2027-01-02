@@ -4,7 +4,8 @@
 <desc id="figure-desc">Move Every Database We Keep: 48 weeks. From Windows logins to Entra ID. Step 1, Week 5: Keep it, or retire it? Step 2, Week 9: How do people get in? Step 3, Week 16: One database is moved. Step 4, Week 28: All of them are moved. Step 5, Week 29: The apps are moved. Step 6, Week 38: It is closed. Then ten more weeks: For the hard ones that had to wait. The weeks are a sample: Put in your own numbers before you use this plan. The weeks are this sample plan&#x27;s, not an estimate for any agency.</desc>
 <metadata id="figure-record">
   <fmw:id>plans/pl-data-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/data-platform.md</fmw:used-in>

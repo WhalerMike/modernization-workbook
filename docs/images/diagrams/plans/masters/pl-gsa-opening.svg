@@ -4,7 +4,8 @@
 <desc id="figure-desc">Replace the VPN, One Group at a Time: 37 weeks. Global Secure Access checks you, not just your network. Step 1, Week 2: Decide. Turn on the logs. Step 2, Week 13: Microsoft 365 goes this way. Step 3, Week 17: The internet goes this way. Step 4, Week 18: Our own apps go this way. Step 5, Week 37: Everyone is on. VPN is off. Turn the VPN off last: Only after each group has worked well without it. The weeks are a sample: Put in your own numbers before you use this plan. The weeks for internet and private apps are for the first ring of users. The weeks are this sample plan&#x27;s, not an estimate for any agency.</desc>
 <metadata id="figure-record">
   <fmw:id>plans/pl-gsa-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/global-secure-access.md</fmw:used-in>

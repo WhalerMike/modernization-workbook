@@ -15,6 +15,7 @@
 slug: information-protection
 title: "Information Protection: Classes, Labels, DLP and Evidence in Microsoft Purview"
 short_title: "Information Protection"
+opening_image: pl-ip-opening
 subtitle: "A sample project plan for Book 20: the data classes and the audit floor, sensitivity labels and Rights Management, containers and message encryption, DLP and auto-labeling from simulation to enforcement, insider risk and AI data security under a charter, then operations with evidence"
 description: "A sample PMP-style project plan for classifying and protecting the agency's data in Microsoft Purview, built from Book 20: a work breakdown by control from the class register to the assessor's package, a computed critical path, a gate per stage with its approver and criteria, and the decisions (root key, defaults, containers, label integration, message scenarios, DLP outcomes, auto-labeling, the insider risk charter, AI data) with owners and decide-by weeks."
 plan_type: "Project"
