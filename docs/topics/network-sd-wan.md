@@ -11,6 +11,8 @@ toc: true
 
 Network and transport for a cloud-first agency: what TIC 3.0 and federal policy require, SD-WAN, SASE and governed-path transport, legacy protocols on re-routed paths, 802.1X and RADIUS, field-office WAN transformation, Microsoft 365 traffic and the Optimize exemption, and the sequence, cost and evidence of the change.
 
+![The topic in one picture.](../images/diagrams/guides/art/sdwan-impl-opening.png){#fig-topic-network-sd-wan fig-alt="Chapter overview. Build the Network That Picks the Best Road: Cisco Catalyst SD-WAN, step by step. Part 1, Gate 0: Patch first. Is the controller safe?; Was it broken into? Part 2, Build: Hubs, then offices. Who runs the controller?; 12 hubs; Offices, in waves. Part 3, Harden: Lock it. Who can sign in?; Good certificates. Part 4, Connect: To the cloud. Microsoft 365; Logs to one place. Four parts: Manager (Sets it up); Validator (Checks who joins); Controller (Knows the roads); Edge (One in each office). This guide uses one product as an example. It is not an endorsement."}
+
 Work down the page: understand the design, plan it, build it, learn it, watch it, download it, and keep the evidence. [All topics](index.md) lists the others.
 
 ## Understand {#understand}

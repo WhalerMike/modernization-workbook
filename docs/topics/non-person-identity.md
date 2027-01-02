@@ -11,6 +11,8 @@ toc: true
 
 Service accounts, managed service accounts (gMSA and dMSA), Microsoft Entra workload identities (applications, service principals and managed identities) and AI agent identities: finding every one, giving it owners and a sponsor, deciding its target, setting its credential rules, cutting its privilege, migrating it and keeping the evidence.
 
+![The topic in one picture.](../images/diagrams/guides/art/npi-impl-opening.png){#fig-topic-non-person-identity fig-alt="Chapter overview. Non-Person Identity, Step by Step: Service accounts, apps and AI agents. None of them is a person, and each needs someone who answers for it. Part 1, Find them: Gates 1 and 2. List each one; Name two owners and a sponsor; Decide where it goes. Part 2, Set the rules: Gates 3 and 4. No new passwords for apps; Short-lived certificates; Take away extra access. Part 3, Move them: Gate 5. Run old and new together (For 30 days); Then turn off the old one. Part 4, Keep it clean: Gate 6. An owner leaves? Name a new one; No owner? Turn it off; Check each week. At each gate: A check that only looks (It changes nothing); Proof goes in the file (For the assessor); A way back (Turn off first. Delete much later.). If nobody owns it, nobody will notice when it breaks, or when it is stolen."}
+
 Work down the page: understand the design, plan it, build it, learn it, watch it, download it, and keep the evidence. [All topics](index.md) lists the others.
 
 ## gMSAs: start here {#start-here}

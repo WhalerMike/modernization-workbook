@@ -11,6 +11,8 @@ toc: true
 
 Modernizing an application portfolio, not rewriting it: triage, the target reference architecture, moving the data from Db2 and Oracle to PostgreSQL or SQL Server, generative and agentic AI in the architecture, compliance and Section 508 by design, governance, TOGAF and Zachman, running the portfolio in waves, and a runnable reference implementation.
 
+![The topic in one picture.](../images/diagrams/b18-application-modernization/art/ch01-portfolio-not-rewrite.png){#fig-topic-application-modernization fig-alt="One App at a Time: You cannot fix thousands of old apps with one big project. Start with: Every old app you have: Mainframe, Db2, Oracle, COBOL. Look at each one: Pick one answer for it: Use the same questions every time. Stop it, or keep it: On purpose. Move it: Change little or nothing. Change it: New code, one design. Do it in small groups, with a check at each step: Learn from each group before the next one."}
+
 Work down the page: understand the design, plan it, build it, learn it, watch it, download it, and keep the evidence. [All topics](index.md) lists the others.
 
 ## Understand {#understand}

@@ -11,6 +11,8 @@ toc: true
 
 Classifying and protecting the agency's data in Microsoft Purview: the data inventory, sensitivity labels and their defaults, Teams, groups and SharePoint containers, rights management and message encryption, DLP and endpoint controls, auto-labeling, audit and insider risk, AI data security, and operating it with evidence.
 
+![The topic in one picture.](../images/diagrams/guides/art/ipimpl-opening.png){#fig-topic-information-protection fig-alt="Chapter overview. Protect the Data Itself: A label is not protection until it is on the file, and it works. Part 1, Decide: Gate 1. What data do we have?; Who owns it? Part 2, Label: Gates 2 to 4. Make the labels; Give them to people, in rings; Label the sites, too. Part 3, Lock: Gates 5 to 7. Turn on encryption; Protect mail; Open locked files in SharePoint. Part 4, Catch: Gates 8 and 9. Stop data from leaving; Label what people missed. Watch and prove it: Gates 10 to 12: Keep a record of use; Keep it out of AI chats; Test it, and file the proof. Each step starts small: a test, then a few people, then everyone."}
+
 Work down the page: understand the design, plan it, build it, learn it, watch it, download it, and keep the evidence. [All topics](index.md) lists the others.
 
 ## Understand {#understand}

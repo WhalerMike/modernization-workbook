@@ -11,6 +11,8 @@ toc: true
 
 Ending SQL Server's inheritance of Windows Authentication: the estate inventory and the retain, consolidate or retire decision, the authentication audit, Azure Arc and a managed identity for each instance, Microsoft Entra principals, NTLM elimination, the application chain and its connection strings, AD CS dependencies, and the closure record.
 
+![The topic in one picture.](../images/diagrams/b06-data-platform/art/ch02-opening.png){#fig-topic-data-platform fig-alt="Chapter overview. Why the Inheritance Must End: Three things push. They also tell you the order. Part 1, Old sign-in must go: NTLM. Our date: April 1, 2027 (The program set it, not Microsoft). Part 2, Check each request: Zero Trust. Today, Entra ID never sees it; So it cannot say no. Part 3, Service accounts: Passwords in AD. They live in AD; AD is going away. So do it in this order: 1. Look, and clean up; 2. Connect to Azure Arc; 3. Move the logins; 4. Turn off NTLM. Clean up first. Do not fix a server you will throw away."}
+
 Work down the page: understand the design, plan it, build it, learn it, watch it, download it, and keep the evidence. [All topics](index.md) lists the others.
 
 ## Understand {#understand}

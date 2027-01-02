@@ -11,6 +11,8 @@ toc: true
 
 The certificate estate that outlives every migration: what AD CS holds up and hardening what stays, the target of Cloud PKI, AD CS and Federal PKI, device and user certificates through Intune and Entra certificate-based authentication, PIV and derived PIV, coexistence, and a certificate lifecycle platform with monitoring and decommissioning.
 
+![The topic in one picture.](../images/diagrams/guides/art/clm-opening.png){#fig-topic-pki fig-alt="Chapter overview. Know Every Certificate Before It Expires: One tool to find them, own them and renew them. Part 1, Build: Part 1. Set up the servers; Who may sign in? Part 2, Connect: Part 2. To those who issue certificates. Part 3, Find: Part 3. What do we have?; Who owns it?; Renew it by itself. Part 4, Move: Part 4. In six waves; Turn off the old one. PCs are not in this one: Intune gives PCs their certificates (That does not change). A certificate with no owner is the next outage."}
+
 Work down the page: understand the design, plan it, build it, learn it, watch it, download it, and keep the evidence. [All topics](index.md) lists the others.
 
 ## Understand {#understand}

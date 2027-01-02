@@ -11,6 +11,8 @@ toc: true
 
 Engineering and operating Microsoft Defender XDR on Windows clients and Windows Server: unified roles and onboarding with proof of sensor health, prevention and Attack Surface Reduction through audit, warn and block, exposure and incidents, detections as code, identity and cloud-app signals, automation levels, and the monthly evidence run.
 
+![The topic in one picture.](../images/diagrams/guides/art/xdr-impl-opening.png){#fig-topic-defender-xdr fig-alt="Chapter overview. A License Is Not a Shield: Buying Defender is step one. These ten gates do the rest. Part 1, Set up: Gates 1 and 2. Who may see what?; Is it on every PC? Part 2, Block: Gates 3 and 4. Stop bad files and sites; Close the usual tricks. Part 3, Find: Gates 5 to 8. Weak spots; Alerts someone answers; Our own rules. Part 4, Act: Gates 9 and 10. What may act by itself?; Prove it each month. Each change goes slowly: Watch; Warn; Block. 'Turned on' and 'working' are two different things."}
+
 Work down the page: understand the design, plan it, build it, learn it, watch it, download it, and keep the evidence. [All topics](index.md) lists the others.
 
 ## Understand {#understand}

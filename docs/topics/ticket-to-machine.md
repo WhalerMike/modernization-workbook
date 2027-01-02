@@ -11,6 +11,8 @@ toc: true
 
 Closing drift by machine instead of by hand: a drift finding becomes a typed task in ServiceNow, SailPoint Identity Security Cloud acts on it within its approval ceiling, the result is re-read from the source, and every step leaves an evidence record. Includes the integration example and an internal task catalog.
 
+![The topic in one picture.](../images/diagrams/guides/art/ttm-snow-opening.png){#fig-topic-ticket-to-machine fig-alt="Chapter overview. Two Products, One Loop: The ticket starts it. A second look ends it. Part 1, Ready: Gates 1 and 2. May we use these?; One writer. One approver. Part 2, See: Gate 3. Where do things not match? Part 3, Ask: Gate 4. Every request comes in one door. Part 4, Do: Gate 5. A machine makes the change. Part 5, Prove: Gates 6 and 7. Look again, then close; How long did it take? Why two are not enough: Neither one checks that the work is really done (You have to add that step). This guide uses two products as an example. It is not a recommendation."}
+
 Work down the page: understand the design, plan it, build it, learn it, watch it, download it, and keep the evidence. [All topics](index.md) lists the others.
 
 ## Understand {#understand}

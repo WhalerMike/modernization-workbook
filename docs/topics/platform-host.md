@@ -11,6 +11,8 @@ toc: true
 
 The program's one governed server: Windows Server 2025 running Gitea behind IIS, with a standby, that holds the authoritative repository and runs every analysis, plan, delivery and evidence step. Why there is one host and one writer, how Phase 0 builds it, every interface it exposes and the boundary each sits in, the decisions behind the design, and how it is kept recoverable and in a known state.
 
+![The topic in one picture.](../images/diagrams/guides/art/phost-opening.png){#fig-topic-platform-host fig-alt="Chapter overview. Build the Host From a List: Then check it against the same list, every day. Part 1, Before: Ask once. Eleven things to ask for; The right files, checked. Part 2, Build: Steps 1 and 2. Lock down the server; One front door. Part 3, Connect: Steps 3 to 5. AD sign-in; Entra sign-in, with MFA; A copy of the code. Part 4, Guard: Steps 6 and 7. Every change needs a yes; Azure Arc watches it. Part 5, Prove: Step 8. Check it daily; Keep the proof. If it breaks: A backup each night; Back in 4 hours; Practice once a year. If it is not on the list, it should not be on the host."}
+
 Work down the page: understand the design, plan it, build it, learn it, watch it, download it, and keep the evidence. [All topics](index.md) lists the others.
 
 ## Understand {#understand}

@@ -11,6 +11,8 @@ toc: true
 
 Running Microsoft Sentinel as a working detection service: a register of every log source, connectors proven to deliver, retention and data tiers, detection rules deployed as code and compared with the workspace, cost control that blinds no rule, the move from the Azure portal to the Defender portal before March 31, 2027, and monthly evidence.
 
+![The topic in one picture.](../images/diagrams/guides/art/sentinel-opening.png){#fig-topic-microsoft-sentinel fig-alt="Chapter overview. Microsoft Sentinel: Is Anyone Watching? Storing logs is not the same as seeing an attack. Part 1, Know: Gates 1 and 2. What is there now?; One row for each log. Part 2, Collect: Gates 3 and 4. Connect it; Tell me if it goes quiet; Keep it long enough. Part 3, Detect: Gate 5. Keep rules in code; Make each one go off once (As a test). Part 4, Run it: Gates 6 to 8. Know what it costs; Move to the Defender portal; Check each month. One date does not move: March 31, 2027 (Support for Sentinel in the Azure portal ends). A log that no rule reads is just storage."}
+
 Work down the page: understand the design, plan it, build it, learn it, watch it, download it, and keep the evidence. [All topics](index.md) lists the others.
 
 ## Understand {#understand}

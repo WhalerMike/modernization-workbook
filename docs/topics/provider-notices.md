@@ -11,6 +11,8 @@ toc: true
 
 The notices cloud providers send about the agency's own estate (Azure Service Health, the Microsoft 365 Message center, Oracle Cloud Infrastructure announcements, AWS Health and Google Cloud): turning every notice into one record, routing it to an owner as a Ticket-to-Machine task, and keeping the weekly digest and its evidence.
 
+![The topic in one picture.](../images/diagrams/guides/art/notices-impl-opening.png){#fig-topic-provider-notices fig-alt="Chapter overview. Your Cloud Provider Told You: Somebody has to read it. Part 1, Collect: Gates 1 to 5. Microsoft, Oracle, AWS, Google; At least once a week. Part 2, Sort: Gate 6. Do we have to act?; Yes: it gets an owner and a date; No: it goes in the weekly note. Part 3, Close: Gate 7. Look at the notice again; Keep the proof. The tool may only read: It can see the notices (It cannot change your cloud). The notice came in plenty of time. That only helps if it has an owner."}
+
 Work down the page: understand the design, plan it, build it, learn it, watch it, download it, and keep the evidence. [All topics](index.md) lists the others.
 
 ## Understand {#understand}

@@ -26,6 +26,7 @@ from __future__ import annotations
 
 import argparse
 import glob
+import html
 import json
 import posixpath
 import re
@@ -190,6 +191,20 @@ def videos(topic: dict, pages: list[str]) -> list[dict]:
     return [v for v in allv if v.get("source") in member or v["id"] in extra]
 
 
+def image(topic: dict) -> list[str]:
+    """The topic's picture (`image: folder/name`), with its master's description as the alt text."""
+    if not topic.get("image"):
+        return []
+    folder, name = topic["image"].split("/")
+    base = f"docs/images/diagrams/{folder}"
+    master = (ROOT / base / "masters" / f"{name}.svg").read_text(encoding="utf-8")
+    found = re.search(r"<desc[^>]*>(.*?)</desc>", master, re.S)
+    if not found or "<fmw:status>approved" not in master:
+        raise SystemExit(f"{topic['id']}: {name}.svg has no description or isn't approved")
+    alt = html.unescape(found.group(1)).replace('"', "'")
+    return [f'![The topic in one picture.](../images/diagrams/{folder}/art/{name}.png){{#fig-topic-{topic["id"]} fig-alt="{alt}"}}', ""]
+
+
 def hub_page(topic: dict) -> str:
     hub = f"{OUT}/{topic['id']}.md"
     pages = members(topic)
@@ -210,6 +225,7 @@ def hub_page(topic: dict) -> str:
         "",
         topic["summary"].strip(),
         "",
+        *image(topic),
         "Work down the page: understand the design, plan it, build it, learn it, watch it, download it, "
         "and keep the evidence. [All topics](index.md) lists the others.",
         "",

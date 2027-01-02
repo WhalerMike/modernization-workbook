@@ -11,6 +11,8 @@ toc: true
 
 Moving identity, policy and device management from Active Directory to Microsoft Entra ID, Intune and Azure Arc by attribute rather than by organizational unit: HR attributes drive groups, policy and access, Group Policy becomes code, servers come under Arc and Ansible, and a drift pipeline keeps the evidence.
 
+![The topic in one picture.](../images/diagrams/guides/art/admi-opening.png){#fig-topic-attribute-driven-migration fig-alt="Chapter overview. Build the Base That All Four Share: Ten gates, before anyone trusts a rule. Part 1, Read: Gate 0. What does the old tree do? Part 2, Facts: Gates 1 and 2. Name each fact, and its writer; Prove it is true. Part 3, Rules: Gates 3 to 5. Bring facts to the cloud; Rules make the groups; Rules decide access. Part 4, Sign-in: Gate 6. Cards work with the cloud. Part 5, Move: Gates 7 to 9. One office at a time; Then keep watching. Follow one person the whole way: MP0042137 (An example. The same number in every system.). The folder tree can go when nothing reads it any more."}
+
 Work down the page: understand the design, plan it, build it, learn it, watch it, download it, and keep the evidence. [All topics](index.md) lists the others.
 
 ## Understand {#understand}

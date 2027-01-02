@@ -11,6 +11,8 @@ toc: true
 
 Microsoft Entra Internet Access and Private Access as the agency's identity-aware network layer: logs before enforcement, the client and the Microsoft traffic profile, the compliant network check and tenant restrictions, per-app private access and administrative paths, TLS inspection within a privacy scope, and cutover rings with their evidence.
 
+![The topic in one picture.](../images/diagrams/guides/art/gsa-impl-opening.png){#fig-topic-global-secure-access fig-alt="Chapter overview. Check the Person, Not the Network: A VPN says 'you are inside'. This asks who you are, each time. Part 1, Decide: Steps 1 and 2. Which parts do we need?; Draw where traffic goes. Part 2, Connect: Steps 3 to 5. Put the client on PCs; Microsoft traffic first; Then the internet. Part 3, Reach apps: Steps 6 and 10. One app at a time; Admin servers, with strong sign-in. Part 4, Tighten: Steps 7 to 9. Only from our network; Only our tenants; Look inside the traffic. Part 5, Move: Steps 11 and 12. Off the old VPN; Keep the logs. Turn on the logs early: Before you block anything (Or you will not know what you broke). Nothing gets blocked until its new path works."}
+
 Work down the page: understand the design, plan it, build it, learn it, watch it, download it, and keep the evidence. [All topics](index.md) lists the others.
 
 ## Understand {#understand}
