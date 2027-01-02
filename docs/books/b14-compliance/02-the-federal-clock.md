@@ -217,6 +217,13 @@ The program's answer to a moving clock is a design choice, not a federal require
 
 The register earns its keep the way the corrections in this chapter did. Several of the program's own source dates had drifted: a deadline quoted from a secondary notice rather than the directive, a FedRAMP date that closed one path but not another, a provider rule described as an agency obligation, a release schedule that confused comment periods with publication, a 2035 horizon overtaken by a 2030 deadline. None of those was careless. Each was correct, or nearly so, when it was written. That is the point of re-verifying: a date in an authorization package is evidence, and evidence that can't be traced back to its source on a known day is another promise.
 
+## Key takeaways
+
+1. Each federal date belongs to FedRAMP, CISA or OMB, and each binds a different party.
+2. Provider dates aren't agency dates. Sort out whom a deadline binds before acting on it.
+3. An emergency directive can leave ongoing actions behind after it ends.
+4. Keep every date in one register, and check it against its source again, because dates move.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 01 — Proof, Not a Promise](01-proof-not-a-promise.md) · [Book index](index.md) · [Next: Chapter 03 — The Control Baseline and the Crosswalk →](03-the-baseline-and-the-crosswalk.md)

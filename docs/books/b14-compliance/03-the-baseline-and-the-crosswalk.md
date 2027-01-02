@@ -221,6 +221,13 @@ The order matters, and it is the workbook's recommended design:
 
 For an assessor, the crosswalk answers "where does your program treat SC-20?" in one lookup. It doesn't answer "is SC-20 closed?" That question has a different answer, and the next chapter sets the rule for it.
 
+## Key takeaways
+
+1. Whether NIST's baseline includes a control and whether FedRAMP's class does are two separate facts.
+2. The crosswalk shows where a control is treated. It doesn't show that the control is closed or inherited.
+3. Inventory the deployed products first, because a plan made without the full estate misses controls.
+4. Check a product's Marketplace status on the day you rely on it.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 02 — The Federal Clock](02-the-federal-clock.md) · [Book index](index.md) · [Next: Chapter 04 — Closure: A Control Closes Only With Its Proof →](04-closure-with-proof.md)

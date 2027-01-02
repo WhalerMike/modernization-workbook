@@ -520,6 +520,14 @@ FedRAMP's 2026 rules include four Recovery Planning indicators: KSI-RPL-ABO (bac
 | Leave Conditional Access resilience defaults on; pause directory synchronization before reconnecting a recovered forest | Recommended design, using Microsoft's guidance | [Appendix H](appendix-h-ad-forest-recovery.md)[^c06-resdefaults] |
 | Native recovery per platform, unified by the evidence contract | Recommended design | [Book 12, Chapter 02](../b12-security-operations/02-the-evidence-contract.md) |
 
+## Key takeaways
+
+1. A failover that works is a capability. The controls ask for an approved plan that has been rehearsed and updated.
+2. The mission owner decides how long an outage can last, not the database administrator.
+3. During the migration there are two identity directories, and each one recovers differently.
+4. Alternate sites and communications need agreements as well as technology.
+5. Test the plan, train the people in it and change it afterward.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 05 — Program Management Controls](05-program-management-controls.md) · [Book index](index.md) · [Next: Chapter 07 — Supply Chain Risk Management →](07-supply-chain-risk-management.md)

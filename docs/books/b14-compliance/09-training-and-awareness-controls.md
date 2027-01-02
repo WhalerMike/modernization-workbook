@@ -325,6 +325,13 @@ The indicator binds cloud service providers, not agencies ([Book 12, Chapter 12]
 | Evidence pulled from whatever learning tool is current | The learning management system as system of record, a fixed derived record, and a mapping that changes when the tool does |
 | A script that marks the control as passed | A record that states the facts and an ISSO review that makes the decision |
 
+## Key takeaways
+
+1. No configuration closes the training controls. People trained for the roles they hold, and a record of it, do.
+2. Train new users before they get access, and then at the agency's set frequency.
+3. Role-based training starts with a list of roles and who holds them.
+4. Keep individual training records for the period the agency defines. They're the evidence for everything else here.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 08 — Privacy: PII Processing and Transparency](08-privacy-pii-processing.md) · [Book index](index.md) · [Next: Chapter 10 — Who Owns Compliance →](10-who-owns-compliance.md)
