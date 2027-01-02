@@ -21,7 +21,7 @@ INTERNAL — NOT FOR PUBLIC DISTRIBUTION
 
 ::: {.aan-warning}
 ## Draft Proposal — Subject to Review
-Developed by the **CSI Team (Cloud Services Infrastructure)**; not yet reviewed or approved by the {{< meta agency.short >}} CIO Office, OIS, or leadership. **Date Code:** 2026-07-29 16:45 ET
+Developed by the **cloud infrastructure team**; not yet reviewed or approved by the {{< meta agency.short >}} CIO Office, OIS, or leadership. **Date Code:** 2026-07-29 16:45 ET
 :::
 
 ::: {.aan-important}
