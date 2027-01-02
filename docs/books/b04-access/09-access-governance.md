@@ -573,6 +573,14 @@ The program's design treats access governance as one more consumer of [Book 03, 
 
 External Partner Persons are guests by default and arrive through a package, so these four layers govern them. The business owner of the partner relationship decides the access, the sponsor is a named role who answers the quarterly review, and at partner exit the packages are removed, the guests follow under the removal rule above, and the IGO removes the partner from the partner tenant list ([Book 03, Chapter 15](../b03-hr-identity/15-external-partner-identity.md); [Appendix C](appendix-c-partner-access-profile-entra.md#validation-tests), test T10).
 
+## Key takeaways
+
+1. Every grant should expire, be decided again or be removed.
+2. Assign application access through groups, never to individuals.
+3. Access packages handle requests and expiry. Access reviews confirm that people still need what they hold.
+4. Guests collect unreviewed access fastest, because no HR record ends when their project does.
+5. Keep the definition, the results and the follow-up of each review. An assessor reads records, not settings.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 08 — PIM Self-Request with Approval](08-pim-self-request-with-approval.md) · [Book index](index.md) · [Next: Chapter 10 — Access as Code, and the Evidence It Produces →](10-access-as-code-and-evidence.md)

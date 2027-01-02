@@ -374,6 +374,14 @@ The alerts that make the authority split enforceable:
 
 The credential alert matters most, because adding a credential is how an Application Administrator or owner becomes the app. [Chapter 10](10-access-as-code-and-evidence.md) turns these records into the evidence package, and [Vol IX Book 06](https://github.com/WhalerMike/modernization-workbook/blob/main/docs/compliance/Vol_IX_Book_06_Identity_Access_Governance.md) maps them to controls.
 
+## Key takeaways
+
+1. The person who can make an access change is rarely the one who should decide it. Keep the two apart.
+2. Each application gets a risk tier before anyone gets access, and the tier sets the approval chain.
+3. No change in Entra ID counts as governed without an approved ticket behind it.
+4. Exceptions cover one deviation, for a fixed time, with compensating controls.
+5. Move ownership before an owner leaves, so that no application is orphaned.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 05 — Applications and Workload Identities](05-applications-and-workload-identities.md) · [Book index](index.md) · [Next: Chapter 07 — The Conditional Access Policy Library →](07-the-conditional-access-policy-library.md)

@@ -553,6 +553,14 @@ Rows flagged `NeedsAttention` have fewer than two owners, hold a client secret, 
 None of this book's certificates is renewed by the CLM platform. App-registration certificates are not one of Book 07's certificate classes; their lifetime is this book's 180-day policy, and their rotation belongs to the app's owner. Where they come from a CA, the one authority for which CA is the target PKI in [Book 07, Chapter 04](../b07-pki/04-the-target-pki.md) (the cryptographic architecture in [Vol I Book 03](https://github.com/WhalerMike/modernization-workbook/blob/main/docs/compliance/Vol_I_Book_03_Certificates_Tokens_Cryptographic_Identity.md) is a secondary reference), as the credentials section above says; Book 07's chapters don't address app-registration certificates. The platform can at most provision them into Key Vault (inference).[^clm-drivers]
 
 
+## Key takeaways
+
+1. An application is a principal like any user, but nobody reviews its access unless someone is told to.
+2. Prefer delegated permissions to application permissions, and ask for the least that works.
+3. An application owner can change what the application does. Ownership is a control, not a contact field.
+4. Use a managed identity first, and a stored secret last.
+5. Govern an app registration from creation to removal, as Book 03 governs a person.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 04 — Privileged Roles and Tiers](04-privileged-roles-and-tiers.md) · [Book index](index.md) · [Next: Chapter 06 — Who Decides Access →](06-who-decides-access.md)

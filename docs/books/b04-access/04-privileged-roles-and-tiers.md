@@ -366,6 +366,14 @@ The tier model is the program's answer to the least-privilege and account-manage
 
 All of these controls are in the NIST SP 800-53B Moderate baseline, which FedRAMP Moderate builds on.[^c04-nist-moderate] **AC-2(7)**, which asks for privileged accounts administered under a role-based or attribute-based scheme with monitoring and revocation, isn't selected in the Moderate baseline; the tier model meets its intent anyway, which matters to agencies that tailor it in.[^c04-nist][^c04-nist-moderate] [Chapter 08](08-pim-self-request-with-approval.md#control-mapping-fedramp-moderate) carries the full control mapping for the activation gate.
 
+## Key takeaways
+
+1. A privileged role gets a tier, a group, a gate and an expiry before it gets a holder.
+2. Assign roles to role-assignable groups as eligible. People hold them only for a limited time.
+3. Azure, AWS and VMware have their own authorization systems, and each needs the same discipline.
+4. Administer from a dedicated privileged access workstation.
+5. Emergency access accounts are the documented exception to all of this, and the system security plan records them.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 03 — The Conditional Access Model](03-the-conditional-access-model.md) · [Book index](index.md) · [Next: Chapter 05 — Applications and Workload Identities →](05-applications-and-workload-identities.md)
