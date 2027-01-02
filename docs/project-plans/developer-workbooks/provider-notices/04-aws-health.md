@@ -379,4 +379,4 @@ KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines it
 [^pn04-eb]: AWS, Amazon EventBridge events reference, AWS Health, <https://docs.aws.amazon.com/eventbridge/latest/ref/events-ref-health.html> (read November 9, 2026).
 [^pn04-cli]: AWS, AWS CLI User Guide, "IAM examples using AWS CLI," <https://docs.aws.amazon.com/cli/latest/userguide/cli_iam_code_examples.html>, and AWS CLI reference, `sts get-caller-identity`, <https://docs.aws.amazon.com/cli/latest/reference/sts/get-caller-identity.html> (read November 9, 2026).
 [^pn04-oscal]: National Institute of Standards and Technology, SP 800-53 Rev. 5 OSCAL catalog, release 5.2.0, <https://github.com/usnistgov/oscal-content/blob/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json> (read November 9, 2026).
-[^pn04-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/providers/20x/key-security-indicators/> (read November 9, 2026).
+[^pn04-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/reference/key-security-indicators/> (read November 9, 2026).

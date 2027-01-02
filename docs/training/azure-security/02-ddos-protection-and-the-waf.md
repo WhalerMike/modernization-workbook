@@ -53,7 +53,7 @@ After this module, you'll be able to:
 Read the guide's [Step 3](../../books/guides/azure-security-implementation.md#step-3-ddos-protection). Points to take away:
 
 - **Three tiers.** Every public IP gets infrastructure protection at no cost. Network Protection and IP Protection add adaptive tuning, attack analytics, metrics, alerts and mitigation reports; Network Protection also adds the Rapid Response team, cost protection and a WAF discount, and protects Basic public IPs. Network Protection suits many public IPs across subscriptions; IP Protection suits a few critical ones.
-- **What neither covers.** A public IP on a NAT gateway isn't supported, and both work at layers 3 and 4: layer 7 needs the WAF.
+- **What neither covers.** A public IP on a Standard NAT gateway isn't supported (StandardV2 is in preview), and both work at layers 3 and 4: layer 7 needs the WAF.
 - **Moving a protected network.** A virtual network with DDoS protection can't be moved between resource groups or subscriptions; disabling protection to move it resets the tuned thresholds.
 - **Logs and the alert.** The metric *Under DDoS attack or not* (`IfUnderDDoSAttack`) is 1 during mitigation; Learn's tutorial alerts at a maximum of 1 or more.
 - **The exercise.** Learn allows simulations only through its approved partners, only against the agency's own protected public IPs, in staging or off-peak windows. Write the response team and runbook first.
@@ -249,9 +249,9 @@ To run this read-only assessment for real, outside the lab, see [Assessments you
 
 ## Knowledge check (5 minutes) {#azs-m2-check}
 
-1. A public IP is attached to a NAT gateway. What does DDoS Network Protection do for it?
+1. A public IP is attached to a Standard NAT gateway. What does DDoS Network Protection do for it?
     a. It protects it like any other Standard public IP.
-    b. Nothing: NAT gateway IPs aren't supported, so the guide lists them as an exclusion.
+    b. Nothing: Standard NAT gateway IPs aren't supported, so the guide lists them as an exclusion.
     c. It protects it only at layer 7.
 
 2. Which tier adds the Rapid Response team and cost protection?

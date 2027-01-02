@@ -810,7 +810,7 @@
    "id": "fedramp-ksi",
    "title": "Key Security Indicators",
    "publisher": "FedRAMP",
-   "url": "https://www.fedramp.gov/2026/providers/20x/key-security-indicators/",
+   "url": "https://www.fedramp.gov/2026/reference/key-security-indicators/",
    "status": "active",
    "added": "2026-11-05",
    "labels": [
@@ -828,6 +828,10 @@
     {
      "date": "2026-11-05",
      "change": "More slide wording links here"
+    },
+    {
+     "date": "2027-01-02",
+     "change": "Moved: FedRAMP removed the 20x provider pages (404 since the source watch of 2026-12-07); the indicators are on one reference page, with the same 46 indicators"
     }
    ]
   },

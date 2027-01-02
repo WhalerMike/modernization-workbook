@@ -127,7 +127,8 @@ Learn's limitations page states, for the whole product, that Global Secure Acces
 | Windows client | Available (product-wide) | Per the profiles it carries | Generally available; Entra registered devices (preview) carry Private Access only | 3 |
 | Microsoft traffic profile; source IP restoration | Available (product-wide) | Included in P1 or P2 | Generally available | 4 |
 | Internet Access: web content filtering, threat intelligence, security profiles | Available (product-wide) | Internet Access or Microsoft Entra Suite | Generally available | 5 |
-| Internet Access: cloud firewall for clients, Explicit Forward Proxy, source traffic type and HTTP method filtering | Not yet specified | Internet Access or Suite | Preview | 5 |
+| Internet Access: cloud firewall for clients | Not yet specified | Internet Access or Suite | Generally available on Windows, iOS and Android; preview on macOS | 5 |
+| Internet Access: Explicit Forward Proxy, source traffic type and HTTP method filtering | Not yet specified | Internet Access or Suite | Preview | 5 |
 | Private Access: Quick Access, per-app access, private DNS, application discovery | Available (product-wide) | Private Access or Suite | Generally available; custom Private Access profiles are preview | 6 |
 | Compliant network check | Available (product-wide) | Included in P1 or P2 (Microsoft traffic profile) | Generally available; not supported for Private Access apps | 7 |
 | Universal tenant restrictions | Available (product-wide) | Included in P1 or P2 (Microsoft traffic profile) | Generally available | 8 |
@@ -515,7 +516,7 @@ Invoke-MgGraphRequest -Method POST -Uri "https://graph.microsoft.com/beta/identi
 
 **5.5 Threat intelligence and the baseline profile.** Turn on threat intelligence filtering, which blocks high-severity known malicious destinations ([Book 09, Chapter 05](../b09-network/05-sd-wan-sase-and-governed-transport.md#internet-access-policy)), in the baseline profile so it covers everyone in the internet profile *(Risk-based recommended)*. Learn's limits: 256 security profiles, 1,000 policies, 1,000 rules and 8,000 destinations per tenant; HTTP and HTTPS on ports 80 and 443 only; no IPv6 and no UDP.[^gsai-limits]
 
-**5.6 QUIC.** Internet Access doesn't forward QUIC end to end. Learn's newer guidance keeps QUIC on in browsers and uses **Custom Acquire** on UDP 443 with a cloud firewall **Block** rule, which is preview; its TLS inspection page instead blocks outbound UDP 443 with Windows Firewall.[^gsai-limits][^gsai-tls] Until the cloud firewall for clients is generally available, the workbook recommends the generally available path, an Intune-delivered firewall rule equivalent to Learn's command, piloted first:
+**5.6 QUIC.** TLS inspection doesn't inspect QUIC, and Learn lists known client issues that can break it. Learn's guidance keeps QUIC on in browsers and uses **Custom Acquire** on UDP 443 with a cloud firewall **Block** rule, now generally available for the Windows, iOS and Android clients.[^gsai-limits][^gsai-tls] Learn doesn't state yet whether the cloud firewall for clients is available in GCC. Until the tenant shows it, the workbook recommends the path that doesn't depend on it, an Intune-delivered Windows Firewall rule, piloted first:
 
 ```powershell
 New-NetFirewallRule -DisplayName "Block QUIC" -Direction Outbound -Action Block -Protocol UDP -RemotePort 443
@@ -1141,7 +1142,7 @@ The third artifact.
 - **`TlsStatus` values.** Learn's TLS concept page lists Success and Failure; its operations page filters on `Inspected`. The query groups by actual values.
 - **`IsThroughGlobalSecureAccess` type** in `SigninLogs` isn't documented on the pages read; the queries compare it as a string.
 - **Service plan identifiers** for Internet Access, Private Access and the Suite aren't on the licensing pages read; Step 1 compares by product name.
-- **QUIC handling.** Learn's TLS page blocks UDP 443 with Windows Firewall; its newer client and limitations pages keep QUIC on and block it with the preview cloud firewall. The guide uses the generally available path until the cloud firewall for clients is generally available.
+- **QUIC handling.** Learn now acquires UDP 443 and blocks it with the cloud firewall, generally available for Windows, iOS and Android clients. Its availability in GCC isn't stated, so the guide keeps the Windows Firewall rule until the tenant shows the feature.
 - **Connectors in other clouds.** Learn describes multicloud reach generally; no AWS, Google Cloud or OCI connector procedure was found.
 - **CISA telemetry mechanics.** The Remote User Use Case requires visibility be preserved but leaves the mechanism to the agency and its TIC delegates; no CISA document read names a Global Secure Access integration.
 

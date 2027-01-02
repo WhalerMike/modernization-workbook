@@ -722,7 +722,7 @@ Two further mappings, SI-16 (memory protection) to Credential Guard and code int
 
 ### FedRAMP 20x Key Security Indicators
 
-FedRAMP's Consolidated Rules for 2026 express security outcomes as 46 Key Security Indicators in 10 themes.[^c10-ksi] Early adoption of the rules has been optional since July 4, 2026, and they take mandatory effect for all stakeholders on January 1, 2027.[^c10-fedramp-cert] The indicators are written for cloud service offerings, not for an agency's endpoint fleet. The workbook uses them as a vocabulary for the evidence this chapter produces; the mapping below is the workbook's own claim, carried from the intune-arc governed-path material and checked against FedRAMP's indicator pages.[^c10-ksi-svc][^c10-ksi-cmt][^c10-ksi-mla][^c10-ksi-piy][^c10-ksi-cna][^c10-ksi-iam]
+FedRAMP's Consolidated Rules for 2026 express security outcomes as 46 Key Security Indicators in 10 themes.[^c10-ksi] Early adoption of the rules was optional from July 4, 2026, and they took mandatory effect for all stakeholders on January 1, 2027.[^c10-fedramp-cert] The indicators are written for cloud service offerings, not for an agency's endpoint fleet. The workbook uses them as a vocabulary for the evidence this chapter produces; the mapping below is the workbook's own claim, carried from the intune-arc governed-path material and checked against FedRAMP's indicator pages.[^c10-ksi-svc][^c10-ksi-cmt][^c10-ksi-mla][^c10-ksi-piy][^c10-ksi-cna][^c10-ksi-iam]
 
 | Key Security Indicator | Evidenced on the endpoint surface by |
 |---|---|
@@ -734,7 +734,7 @@ FedRAMP's Consolidated Rules for 2026 express security outcomes as 46 Key Securi
 | KSI-MLA-EVC, Evaluating Configurations | The drift report against the Chapter 08 baseline |
 | KSI-PIY-GIV, Generating Inventories | The weekly inventory reconciliation |
 
-KSI-CNA-EIS is optional for Class B and Class C.[^c10-ksi-cna] Don't cite this surface for recovery planning, supply chain risk, cybersecurity education or incident response; that evidence comes from elsewhere. [Chapter 05](05-the-governed-manual-and-retrofit-paths.md) explains why the manual path, which produces the same configuration without an approval chain, doesn't evidence KSI-CMT-LMC for changes the program makes.
+KSI-CNA-EIS is optional for Class B and required for Classes C and D; the same is true of KSI-MLA-EVC.[^c10-ksi-cna] Don't cite this surface for recovery planning, supply chain risk, cybersecurity education or incident response; that evidence comes from elsewhere. [Chapter 05](05-the-governed-manual-and-retrofit-paths.md) explains why the manual path, which produces the same configuration without an approval chain, doesn't evidence KSI-CMT-LMC for changes the program makes.
 
 ## GCC (Moderate) boundary facts
 
@@ -799,12 +799,12 @@ Intune and Entra ID in a GCC (Moderate) tenant are often described as a separate
 [^c10-wufb-reports]: Microsoft Learn, "Windows Update for Business reports overview," section "Limitations," <https://learn.microsoft.com/windows/deployment/update/wufb-reports-overview> (accessed Oct 20, 2026).
 [^c10-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/reference/20x/b/key-security-indicators/> (accessed Oct 20, 2026).
 [^c10-fedramp-cert]: FedRAMP, "FedRAMP Certification," *FedRAMP Consolidated Rules for 2026*, section "Effective Date(s) & Overall Applicability for 20x," <https://www.fedramp.gov/2026/providers/20x/rules/fedramp-certification/> (accessed Oct 20, 2026).
-[^c10-ksi-svc]: FedRAMP, "Service Configuration" (Key Security Indicators), <https://fedramp.gov/2026/providers/20x/key-security-indicators/service-configuration/> (accessed Oct 20, 2026).
-[^c10-ksi-cmt]: FedRAMP, "Change Management" (Key Security Indicators), <https://fedramp.gov/2026/providers/20x/key-security-indicators/change-management/> (accessed Oct 20, 2026).
-[^c10-ksi-mla]: FedRAMP, "Monitoring, Logging, and Auditing" (Key Security Indicators), <https://fedramp.gov/2026/providers/20x/key-security-indicators/monitoring-logging-and-auditing/> (accessed Oct 20, 2026).
-[^c10-ksi-piy]: FedRAMP, "Policy and Inventory" (Key Security Indicators), <https://fedramp.gov/2026/providers/20x/key-security-indicators/policy-and-inventory/> (accessed Oct 20, 2026).
-[^c10-ksi-cna]: FedRAMP, "Cloud Native Architecture" (Key Security Indicators), <https://fedramp.gov/2026/providers/20x/key-security-indicators/cloud-native-architecture/> (accessed Oct 20, 2026).
-[^c10-ksi-iam]: FedRAMP, "Identity and Access Management" (Key Security Indicators), <https://fedramp.gov/2026/providers/20x/key-security-indicators/identity-and-access-management/> (accessed Oct 20, 2026).
+[^c10-ksi-svc]: FedRAMP, "Service Configuration" (Key Security Indicators), <https://www.fedramp.gov/2026/reference/key-security-indicators/#service-configuration> (accessed Oct 20, 2026).
+[^c10-ksi-cmt]: FedRAMP, "Change Management" (Key Security Indicators), <https://www.fedramp.gov/2026/reference/key-security-indicators/#change-management> (accessed Oct 20, 2026).
+[^c10-ksi-mla]: FedRAMP, "Monitoring, Logging, and Auditing" (Key Security Indicators), <https://www.fedramp.gov/2026/reference/key-security-indicators/#monitoring-logging-and-auditing> (accessed Oct 20, 2026).
+[^c10-ksi-piy]: FedRAMP, "Policy and Inventory" (Key Security Indicators), <https://www.fedramp.gov/2026/reference/key-security-indicators/#policy-and-inventory> (accessed Oct 20, 2026).
+[^c10-ksi-cna]: FedRAMP, "Cloud Native Architecture" (Key Security Indicators), <https://www.fedramp.gov/2026/reference/key-security-indicators/#cloud-native-architecture> (accessed Oct 20, 2026).
+[^c10-ksi-iam]: FedRAMP, "Identity and Access Management" (Key Security Indicators), <https://www.fedramp.gov/2026/reference/key-security-indicators/#identity-and-access-management> (accessed Oct 20, 2026).
 [^c10-graph-deploy]: Microsoft Learn, "Microsoft Graph national cloud deployments," section "Microsoft Graph and Graph Explorer service root endpoints," <https://learn.microsoft.com/graph/deployments> (accessed Oct 20, 2026).
 [^c10-z-noncompliance]: Microsoft Learn, "Configure actions for noncompliant devices in Intune," sections "Overview" and "Available actions for noncompliance," <https://learn.microsoft.com/intune/device-security/compliance/configure-noncompliance-actions> (accessed Nov 11, 2026).
 [^c10-z-ios-compliance]: Microsoft Learn, "iOS/iPadOS device compliance security configurations examples," sections "Enhanced security (level 2)" and "High security (level 3)" (no level 1 for compliance; ring deployment), <https://learn.microsoft.com/intune/device-security/security-configurations/ios-ipados-compliance> (accessed Nov 11, 2026).

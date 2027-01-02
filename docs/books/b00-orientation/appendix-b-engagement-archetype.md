@@ -113,5 +113,5 @@ The pattern becomes a case study only when three conditions hold: engagement mat
 :::
 
 [^aB-fedramp-use]: FedRAMP, "Using a FedRAMP Certified Cloud Service," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/agencies/use/> (accessed Oct 21, 2026).
-[^aB-ksi]: FedRAMP, "Key Security Indicators," FedRAMP 20x Certification Rules, *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/providers/20x/key-security-indicators/> (accessed Oct 21, 2026).
+[^aB-ksi]: FedRAMP, "Key Security Indicators," FedRAMP 20x Certification Rules, *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/reference/key-security-indicators/> (accessed Oct 21, 2026).
 [^aB-oscal]: NIST, Open Security Controls Assessment Language, "Layers and Models" (control layer: catalog, profile and control mapping; implementation layer: system security plan and component definition; assessment layer: assessment plan, assessment results and POA&M), <https://pages.nist.gov/OSCAL/learn/concepts/layer/> (accessed Oct 21, 2026).

@@ -105,7 +105,7 @@ Every URL below was opened, or taken from a search result where the site blocked
 - "Propelling Change: FedRAMP Launches Consolidated Rules for 2026," June 25, 2026. <https://www.fedramp.gov/2026-06-25-propelling-change-fedramp-launches-consolidated-rules-for-2026/>
 - "Important Dates for the Consolidated Rules for 2026." <https://www.fedramp.gov/2026/timeline/>
 - "Using a FedRAMP Certified Cloud Service." <https://www.fedramp.gov/2026/agencies/use/>
-- "Key Security Indicators," FedRAMP 20x Certification Rules. <https://www.fedramp.gov/2026/providers/20x/key-security-indicators/>
+- "Key Security Indicators," FedRAMP 20x Certification Rules. <https://www.fedramp.gov/2026/reference/key-security-indicators/>
 
 ::: {.callout-tip}
 ## Continue the book
@@ -122,7 +122,7 @@ Every URL below was opened, or taken from a search result where the site blocked
 [^aA-evidence]: Foundations for Evidence-Based Policymaking Act of 2018, Pub. L. 115-435, §202 (44 U.S.C. 3511(a) data inventory; 44 U.S.C. 3520 Chief Data Officers), <https://www.congress.gov/115/plaws/publ435/PLAW-115publ435.htm> (accessed Oct 21, 2026).
 [^aA-fedramp-use]: FedRAMP, "Using a FedRAMP Certified Cloud Service," *Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/agencies/use/> (accessed Oct 21, 2026).
 [^aA-fedramp-dates]: FedRAMP, "Propelling Change: FedRAMP Launches Consolidated Rules for 2026," June 25, 2026, <https://www.fedramp.gov/2026-06-25-propelling-change-fedramp-launches-consolidated-rules-for-2026/>, and "Important Dates for the Consolidated Rules for 2026," <https://www.fedramp.gov/2026/timeline/> (both accessed Oct 21, 2026).
-[^aA-ksi]: FedRAMP, "Key Security Indicators," FedRAMP 20x Certification Rules, *Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/providers/20x/key-security-indicators/> (accessed Oct 21, 2026).
+[^aA-ksi]: FedRAMP, "Key Security Indicators," FedRAMP 20x Certification Rules, *Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/reference/key-security-indicators/> (accessed Oct 21, 2026).
 [^aA-53]: NIST, SP 800-53 Rev. 5 (release 5.2.0), AC-2, AC-3, AC-6, AC-6(7), AC-17, IA-2 and enhancements (1), (2), (12), IA-5, IA-5(2), CM-2, CM-3, CM-6, CM-8, SA-8, SA-22, SC-20, SC-21, SC-22, AU-2, AU-6, AU-12, SI-4 and CA-7, <https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final>; titles checked against NIST's OSCAL Rev. 5 catalog, version 5.2.0, <https://github.com/usnistgov/oscal-content/tree/main/nist.gov/SP800-53/rev5> (both accessed Oct 21, 2026).
 [^aA-53b]: NIST, SP 800-53B, *Control Baselines for Information Systems and Organizations*; membership checked against NIST's OSCAL Rev. 5 Low, Moderate and High baseline profiles, <https://github.com/usnistgov/oscal-content/tree/main/nist.gov/SP800-53/rev5> (accessed Oct 21, 2026).
 [^aA-37]: NIST, SP 800-37 Rev. 2, *Risk Management Framework for Information Systems and Organizations: A System Life Cycle Approach for Security and Privacy*, December 2018, abstract, <https://csrc.nist.gov/pubs/sp/800/37/r2/final> (accessed Oct 21, 2026).

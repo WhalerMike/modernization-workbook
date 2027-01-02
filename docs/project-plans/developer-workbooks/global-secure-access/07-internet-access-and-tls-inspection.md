@@ -56,7 +56,7 @@ Each row is pinned by a test in the `Chapter 07` block of `tests/GlobalSecureAcc
 |---|---|---|
 | A category list, Learn's example being one category | The agency's acceptable-use list goes untested | GSA-IA-02 checks the settings' `highRiskCategories` are blocked; GSA-IA-03 that threat intelligence filtering exists |
 | "Set an expiration or review date" | Bypasses become permanent | GSA-IA-04 and GSA-TLS-05: every `custom-bypass` row has an owner, an approver and an unexpired date |
-| QUIC through a preview cloud firewall | Its GCC availability isn't stated | GSA-IA-05 requires the guide's interim path, a Windows Firewall rule delivered by Intune, recorded in the architecture record |
+| QUIC through the cloud firewall for clients | Generally available on Windows, iOS and Android, but its GCC availability isn't stated | GSA-IA-05 requires the guide's interim path, a Windows Firewall rule delivered by Intune, recorded in the architecture record |
 | No Graph read for TLS inspection verified for the kit | The certificate and policies can't be collected | `templates/tls.json`: the platform owner's export from the portal, checked by GSA-TLS-01 to -05 |
 | "A dedicated CA" is advice | The authentication CA gets reused | GSA-TLS-02 fails an issuer the settings list as an authentication CA |
 | A 1% threshold in a recommendation | No measured number | GSA-TLS-06 computes the failure share from the guide's query |
@@ -529,7 +529,7 @@ Remove-Item -Recurse -Force out/ia-test, out/plan-ia, out/ia-after, out/check-ia
 | Filtering policy, profile, link, Conditional Access session control | Learn's tutorial requests; app ID `5dc48733-b5df-475c-a49b-fa307ef00853` | Available (product-wide) | Beta | [^gsa07-ia] |
 | Security profiles read | `NetworkAccess.Read.All`; each lists `conditionalAccessPolicies` | Global service | Beta | [^gsa07-sp] |
 | Limits | 256 profiles, 1,000 policies, 1,000 rules, 8,000 destinations; ports 80 and 443; no IPv6, no UDP | — | — | [^gsa07-limits] |
-| QUIC | Not forwarded end to end; cloud firewall for clients (preview) or Windows Firewall on UDP 443 | Cloud firewall: not yet specified | Preview | [^gsa07-limits] [^gsa07-tls] |
+| QUIC | Not inspected; cloud firewall for clients, or Windows Firewall on UDP 443 | Cloud firewall: not yet specified | Generally available on Windows, iOS and Android; preview on macOS | [^gsa07-limits] [^gsa07-tls] |
 | Inspection certificate | Server Auth, `CA:TRUE`, `pathLenConstraint=1`; at least six months; one active; renew 90 days ahead | Available (product-wide) | GA | [^gsa07-byoc] [^gsa07-opsia] |
 | Dedicated CA | "a dedicated CA for TLS inspection, not your production PKI" | — | — | [^gsa07-tlstut] |
 | Failure threshold | Above 1% is systemic | — | — | [^gsa07-zt] |
@@ -551,7 +551,7 @@ TIC 3.0's Remote User Use Case, Pattern 3, and its Web PEP capabilities are the 
 
 | Danger | What happens | The guard |
 |---|---|---|
-| A preview firewall assumed in GCC | QUIC traffic leaves uninspected if the feature isn't there | GSA-DEC-07 and GSA-IA-05 require the interim path |
+| The cloud firewall for clients assumed in GCC | QUIC traffic leaves uninspected if the feature isn't there | GSA-DEC-07 and GSA-IA-05 require the interim path |
 | A bypass with no end date | A permanent hole in filtering | GSA-IA-04, GSA-TLS-05 |
 | The authentication CA issues the inspection intermediate | A compromise impersonates sign-in pages too | GSA-TLS-02 |
 | The certificate expires | All TLS inspection stops, tenant-wide | GSA-TLS-01 at 90 days |

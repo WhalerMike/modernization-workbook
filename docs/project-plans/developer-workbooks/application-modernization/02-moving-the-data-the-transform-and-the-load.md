@@ -323,4 +323,4 @@ KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines it
 
 [^am02-upsert]: PostgreSQL Global Development Group, *PostgreSQL 18 Documentation*, "INSERT," section "ON CONFLICT Clause," <https://www.postgresql.org/docs/18/sql-insert.html> (read November 24, 2026).
 [^am02-oscal]: National Institute of Standards and Technology, SP 800-53 Rev. 5 OSCAL catalog, release 5.2.0, <https://github.com/usnistgov/oscal-content/blob/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json> (accessed Nov 11, 2026; carried from Book 18, Appendix A).
-[^am02-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/providers/20x/key-security-indicators/> (read November 9, 2026; carried from *Building Provider Notices*).
+[^am02-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/reference/key-security-indicators/> (read November 9, 2026; carried from *Building Provider Notices*).

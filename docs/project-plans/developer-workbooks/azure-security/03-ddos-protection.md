@@ -46,14 +46,14 @@ The code behind the guide's [Step 3, DDoS protection](../../../books/guides/azur
 
 ### What Learn and the guide give you
 
-Every public IP gets infrastructure protection at no cost; Network Protection and IP Protection add per-IP tuning, metrics, alerts and reports, and neither covers a public IP on a NAT gateway.[^azs03-tiers] Network Protection is a plan you link to virtual networks; IP Protection is enabled on one Standard public IP with `--ddos-protection-mode Enabled`.[^azs03-cli][^azs03-ip-cli] The guide's Step 2 query reads `ddosSettings.protectionMode`, and its Validate step expects `Enabled`, or `VirtualNetworkInherited` in a linked network.[^azs03-guide] Microsoft's Zero Trust recommendations check that every public IP in a virtual network is protected, that metrics are on and that diagnostic logs are on.[^azs03-zt] Learn's simulation tutorial alerts on the metric *Under DDoS attack or not* (`IfUnderDDoSAttack`), maximum 1 or more.[^azs03-sim][^azs03-metric]
+Every public IP gets infrastructure protection at no cost; Network Protection and IP Protection add per-IP tuning, metrics, alerts and reports, and neither covers a public IP on a Standard NAT gateway; cover for the StandardV2 NAT gateway is in preview, and the kit treats both as not covered.[^azs03-tiers] Network Protection is a plan you link to virtual networks; IP Protection is enabled on one Standard public IP with `--ddos-protection-mode Enabled`.[^azs03-cli][^azs03-ip-cli] The guide's Step 2 query reads `ddosSettings.protectionMode`, and its Validate step expects `Enabled`, or `VirtualNetworkInherited` in a linked network.[^azs03-guide] Microsoft's Zero Trust recommendations check that every public IP in a virtual network is protected, that metrics are on and that diagnostic logs are on.[^azs03-zt] Learn's simulation tutorial alerts on the metric *Under DDoS attack or not* (`IfUnderDDoSAttack`), maximum 1 or more.[^azs03-sim][^azs03-metric]
 
 ### What it leaves to you
 
 | What Learn and the guide give | Why it matters | What the kit adds (pinned by a test) |
 |---|---|---|
 | `protectionMode` `VirtualNetworkInherited` | Inherited from *which* network, and is that one linked to a plan? The property alone doesn't say | Each address followed to the resource that holds it, its subnet and virtual network, and that network's plan (`DDoS (Step 3)`, "resolves each public IP") |
-| "Neither covers a public IP attached to a NAT gateway" | Counted as unprotected, it lowers coverage for something no plan can fix | NAT gateway addresses reported as Info (AZS-DD-03) and left out of coverage |
+| Neither covers a public IP attached to a Standard NAT gateway | Counted as unprotected, it lowers coverage for something no plan can fix | NAT gateway addresses reported as Info (AZS-DD-03) and left out of coverage |
 | One alert command per address | An address added later has no alert | AZS-DD-05 on every protected address with no enabled alert on `IfUnderDDoSAttack` whose scope includes it |
 | One diagnostic setting per address | A setting to the wrong workspace looks like logging | AZS-DD-04 unless an enabled DDoS category or `allLogs` goes to the platform workspace |
 | `Disabled` isn't in the Validate step | An address set to `Disabled` in a protected network isn't protected | `Disabled` is unprotected, whatever the network (test "treats protectionMode Disabled as unprotected") |
@@ -404,7 +404,7 @@ To run this read-only assessment for real, outside the lab, see [Assessments you
 
 | Item | Value | Source |
 |---|---|---|
-| Tiers | Infrastructure protection free; Network Protection per plan, IP Protection per protected IP; NAT gateway IPs not supported; Basic public IPs only under Network Protection | [^azs03-tiers] |
+| Tiers | Infrastructure protection free; Network Protection per plan, IP Protection per protected IP; Standard NAT gateway IPs not supported (StandardV2 in preview); Basic public IPs only under Network Protection | [^azs03-tiers] |
 | Layers | 3 and 4; layer 7 needs a WAF | [^azs03-overview] |
 | Network Protection | `az network ddos-protection create`; `az network vnet update --ddos-protection-plan --ddos-protection true`; a protected network can't move between resource groups or subscriptions | [^azs03-cli] |
 | IP Protection | `az network public-ip update --ddos-protection-mode Enabled` | [^azs03-ip-cli] |

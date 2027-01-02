@@ -315,4 +315,4 @@ KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines it
 [^am05-axe]: Deque Systems, axe-core, "Rule Descriptions" (rules and their WCAG tags), <https://github.com/dequelabs/axe-core/blob/develop/doc/rule-descriptions.md> (read November 24, 2026).
 [^am05-axe-version]: npm registry, `axe-core` package, version 4.14.1, published 2026-11-16, <https://registry.npmjs.org/axe-core> (read November 24, 2026).
 [^am05-oscal]: National Institute of Standards and Technology, SP 800-53 Rev. 5 OSCAL catalog, release 5.2.0, <https://github.com/usnistgov/oscal-content/blob/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json> (accessed Nov 11, 2026; carried from Book 18, Appendix A).
-[^am05-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/providers/20x/key-security-indicators/> (read November 9, 2026; carried from *Building Provider Notices*).
+[^am05-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/reference/key-security-indicators/> (read November 9, 2026; carried from *Building Provider Notices*).

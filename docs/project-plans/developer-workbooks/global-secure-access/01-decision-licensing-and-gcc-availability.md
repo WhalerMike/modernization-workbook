@@ -74,7 +74,7 @@ Each row is pinned by a test in the `Chapter 01` block of `tests/GlobalSecureAcc
 | Feature | Stage | Interim path |
 |---|---|---|
 | Client on Microsoft Entra registered devices | Preview | Joined or hybrid joined devices only |
-| Cloud firewall for clients | Preview | Block QUIC (outbound UDP 443) with an Intune-delivered Windows Firewall rule (the guide's Step 5.6) |
+| Cloud firewall for clients | Generally available on Windows, iOS and Android (read January 2, 2027); GCC not stated. The kit's table, read November 11, 2026, still says preview | Block QUIC (outbound UDP 443) with an Intune-delivered Windows Firewall rule (the guide's Step 5.6) |
 | Explicit Forward Proxy | Preview | Client acquisition only; a PAC file excludes everything the client tunnels |
 | Source traffic type and HTTP method filtering | Preview | Category and FQDN filtering in security profiles |
 | Custom Private Access profiles | Preview | Per-app applications in the one Private Access profile |

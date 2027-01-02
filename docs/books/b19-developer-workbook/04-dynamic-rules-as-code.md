@@ -55,7 +55,7 @@ What Learn says about the engine sets the stakes:
 - String and regex comparisons aren't case sensitive; property names are.[^c04-rules] `fin-led` matches `"FIN-LED"`, so the HR side has to keep codes clean.
 - A tenant can have at most 15,000 dynamic membership groups.[^c04-rules] Each unique user in a dynamic group needs a Microsoft Entra ID P1 license.[^c04-rules]
 - Processing is sequential per tenant. Changes are usually applied within a few hours but can take more than 24, and `-match`, `-contains` and `memberOf` slow it down.[^c04-processing]
-- `memberOf` was a preview that ended on November 3, 2026. Groups that still use it have stopped updating and stay in their last state. It was available only in the public cloud.[^c04-memberof]
+- `memberOf` was a preview that ended on November 3, 2026. Groups that still use it have stopped updating and stay in their last state. It was available only in the public cloud.[^c04-memberof] Its replacement, MemberOf Next, is also in preview ([Book 02, Chapter 09](../b02-identity/09-building-the-entra-target.md#dynamic-group-rule-syntax)). It uses the same rule syntax, so DR-06 flags it too.
 - An agent's user account is a user to the engine and is included by user rules unless the rule excludes it.[^c04-rules] Learn doesn't yet name the property to exclude it with, so the guards in this chapter can't include that clause (see [the book index](index.md#changes-from-the-first-outline)).
 
 ## Start with Learn's samples
@@ -483,7 +483,7 @@ Key Security Indicators are FedRAMP 20x indicators for cloud service providers. 
 [^c04-rules]: Microsoft Learn, "Manage rules for dynamic membership groups in Microsoft Entra ID," <https://learn.microsoft.com/entra/identity/users/groups-dynamic-membership> (accessed Oct 30, 2026).
 [^c04-efficient]: Microsoft Learn, "Create simpler, more efficient rules for dynamic membership groups in Microsoft Entra ID," <https://learn.microsoft.com/entra/identity/users/groups-dynamic-rule-more-efficient> (accessed Oct 30, 2026).
 [^c04-processing]: Microsoft Learn, "Understand and manage dynamic group processing in Microsoft Entra ID," <https://learn.microsoft.com/entra/identity/users/manage-dynamic-group> (accessed Oct 30, 2026).
-[^c04-memberof]: Microsoft Learn, "Configure dynamic membership groups with the memberOf operator in the Entra Admin Center (preview)," <https://learn.microsoft.com/entra/identity/users/groups-dynamic-rule-member-of> (accessed Oct 30, 2026).
+[^c04-memberof]: Microsoft Learn, "Deprecated memberOf preview for dynamic membership groups," <https://learn.microsoft.com/entra/identity/users/groups-dynamic-rule-member-of> (accessed Oct 30, 2026).
 [^c04-evaluate]: Microsoft Learn, "group: evaluateDynamicMembership," <https://learn.microsoft.com/graph/api/group-evaluatedynamicmembership?view=graph-rest-beta> (accessed Oct 30, 2026).
 [^c04-samples]: Microsoft Learn, "PowerShell samples for dynamic membership processing," <https://learn.microsoft.com/entra/identity/users/groups-dynamic-membership-powershell-samples>, and its five sample pages (accessed Oct 30, 2026).
 [^c04-samples-code]: Microsoft, MicrosoftDocs/entra-docs, `docs/identity/users/scripts` and `docs/identity/users/groups-dynamic-membership-powershell-samples.md` at commit `07cb73d6c6380414eecd040ba5e14c1c94d48b66` (October 30, 2026), code under the MIT License, <https://github.com/MicrosoftDocs/entra-docs/tree/07cb73d6c6380414eecd040ba5e14c1c94d48b66/docs/identity/users/scripts> (accessed Oct 30, 2026); pinned copy in `examples/third_party/dynamic-membership-samples`.

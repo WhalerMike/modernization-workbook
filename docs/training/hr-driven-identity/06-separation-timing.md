@@ -72,7 +72,7 @@ Read two sections of workbook Chapter 06:
 
 ![A separation entered after the three-day window.](../../images/diagrams/training/art/tr-hri-06-four-days-late.png){#fig-tr-hri-06-four-days-late fig-alt="HR Typed It In Four Days Late: What happens then? Step 1, Monday: His last day. Step 2, Friday: HR types it in. Step 3, The daily job skips him: It looks back three days. Step 4, He is still in: Until someone runs it. So look for late entries: Run them by hand, the same day. The days are an example."}
 
-![The order of a separation.](../../images/diagrams/guides/art/hri-impl-block-first.png){#fig-hri-impl-block-first fig-alt="Block First. Clean Up After. When someone leaves, the order matters. Step 1, Block: Turn off the account. End every session. Step 2, Take back: The card, the PC, the access. Step 3, Check: Is it really off? Read it back. Step 4, Delete: Last of all. HR told us late? More than three days late, and the timer skips them. Look for these each day."}
+![The order of a separation.](../../images/diagrams/guides/art/hri-impl-block-first.png){#fig-hri-impl-block-first fig-alt="Block First. Clean Up After. When someone leaves, the order matters. Step 1, Block: Turn off the account. End every session. Step 2, Take back: The card, the PC, the access. Step 3, Check: Is it really off? Read it back. Step 4, Delete: Last of all. HR told us late? The timer may skip them. Look for late entries each day."}
 
 ## Exercise: Lab 1, fixtures, no tenant (20 minutes)
 
@@ -340,7 +340,7 @@ To run this read-only assessment for real, outside the lab, see [Assessments you
 ::: {.callout-tip collapse="true"}
 ## Check your answers
 1. **b.** *Blocked* is the later of the disable and the *Update StsRefreshTokenValidFrom Timestamp* record. Taught in [The intervals](../../project-plans/developer-workbooks/hr-driven-identity/06-separation-timing.md#the-intervals).
-2. **b.** Past three days the scheduled trigger skips the user; ST-03 is a Finding with no on-demand run, a Warn with one. Taught in [The rules](../../project-plans/developer-workbooks/hr-driven-identity/06-separation-timing.md#the-rules) and the guide's [Step 6](../../books/guides/hr-driven-identity-implementation.md#step-6-time-separations-and-deprovisioning).
+2. **b.** Past the window the scheduled trigger skips the user (three days in the kit's settings; new workflows have no automatic window); ST-03 is a Finding with no on-demand run, a Warn with one. Taught in [The rules](../../project-plans/developer-workbooks/hr-driven-identity/06-separation-timing.md#the-rules) and the guide's [Step 6](../../books/guides/hr-driven-identity-implementation.md#step-6-time-separations-and-deprovisioning).
 3. **b.** The interval includes the schedule, so set the threshold and the schedule together. Taught in the guide's [Step 6](../../books/guides/hr-driven-identity-implementation.md#step-6-time-separations-and-deprovisioning) and [Book 03, Triggers and schedule](../../books/b03-hr-identity/08-joiner-mover-leaver.md#triggers-and-schedule).
 4. **a.** Retire or wipe devices before deleting the user. Taught in [The rules](../../project-plans/developer-workbooks/hr-driven-identity/06-separation-timing.md#the-rules) and the guide's [Step 6](../../books/guides/hr-driven-identity-implementation.md#step-6-time-separations-and-deprovisioning).
 :::

@@ -327,4 +327,4 @@ KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines it
 [^am01-pg]: PostgreSQL Global Development Group, "Versioning Policy," <https://www.postgresql.org/support/versioning/> (accessed Oct 28, 2026; carried from Book 18, Chapter 08).
 [^am01-zonky]: Zonky, `io.zonky.test:embedded-postgres` 2.2.2, <https://github.com/zonkyio/embedded-postgres> (accessed Oct 28, 2026; carried from Book 18, Chapter 08).
 [^am01-oscal]: National Institute of Standards and Technology, SP 800-53 Rev. 5 OSCAL catalog, release 5.2.0, <https://github.com/usnistgov/oscal-content/blob/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json> (accessed Nov 11, 2026; carried from Book 18, Appendix A).
-[^am01-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/providers/20x/key-security-indicators/> (read November 9, 2026; carried from *Building Provider Notices*).
+[^am01-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/reference/key-security-indicators/> (read November 9, 2026; carried from *Building Provider Notices*).
