@@ -49,9 +49,9 @@ After this module, you'll be able to:
 
 ## Unit 1: Renewal at scale (8 minutes)
 
-Read [Chapter 08](../../books/b07-pki/08-lifecycle-monitoring-and-decommissioning.md), section *Renewal at scale as lifetimes shrink*. The CA/Browser Forum's schedule takes publicly trusted TLS certificates from 398 days to 200 days in March 2026, 100 days in March 2027 and 47 days in March 2029. The rule that follows is that no certificate class may depend on a person remembering a date. Three engines do the renewing:
-
 ![The certificate lifecycle the program operates: discover, inventory with an owner, issue under policy, renew before expiry, and revoke or let expire, with monitoring feeding every stage back into the inventory.](../../images/diagrams/b07-pki/art/ch08-lifecycle-loop.png){#fig-ch08-lifecycle-loop fig-alt="The five stages of a certificate's life. Discover it through scans, Intune reports and CA records. Own it, with a class, an issuer and one renewal owner. Issue it by policy, through Intune, autoenrollment or the lifecycle platform. Renew it before expiry, with a new key pair, which loops back to issue. End it: let it expire, or revoke it if compromised. All the time, watch CA audit events, CRL health, certificate sign-in failures, Defender for Identity findings and drift, and send findings back to the inventory and its owner."}
+
+Read [Chapter 08](../../books/b07-pki/08-lifecycle-monitoring-and-decommissioning.md), section *Renewal at scale as lifetimes shrink*. The CA/Browser Forum's schedule takes publicly trusted TLS certificates from 398 days to 200 days in March 2026, 100 days in March 2027 and 47 days in March 2029. The rule that follows is that no certificate class may depend on a person remembering a date. Three engines do the renewing:
 
 - **Intune certificate profiles** renew user and device certificates on managed devices at the profile's threshold.
 - **AD CS autoenrollment** renews domain controller certificates, which also serve LDAPS.
