@@ -4,7 +4,8 @@
 <desc id="figure-desc">From a Form to a Yes: Module 4. Each system has one job. Step 1, You fill in the form: In ServiceNow. Step 2, The desk checks it is you: For a reset. Step 3, Someone says yes: In SailPoint. Step 4, The job is ready: Now a machine can do it. The ticket says &quot;approved&quot;? That does not count. Only SailPoint&#x27;s yes counts.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-hd-04-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/help-desk-automation/04-from-catalog-item-to-approval.md</fmw:used-in>

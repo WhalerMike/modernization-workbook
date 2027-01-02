@@ -4,7 +4,8 @@
 <desc id="figure-desc">It Looks Done. Wait Until Monday. Module 4. Two changes that fool people. The bill went down: Good. But look again. Does a rule still need that log?; Test the rule after the cut. We moved to the new portal: Good. But look again. Does a ticket still open?; Does the right person get it? Sentinel leaves the Azure portal on March 31, 2027: Count back from that day, and start now.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-sen-04-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/microsoft-sentinel/04-cost-and-the-portal-move.md</fmw:used-in>

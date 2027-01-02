@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three Checks Before Coffee: Module 3. A machine looks. You read one page. Did the accounts sync? From AD to the cloud. Did a role change? It should be just what we approved. Is a server silent? Its logs should be leaving. It tells you what is new since yesterday: So you do not read the same thing again. No page this morning? That is a problem too. Find out why.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-hd-03-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/help-desk-automation/03-the-morning-checks-on-a-schedule.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Everything Is Green. Is Anyone Watching? Five modules, about 3 hours of reading. Part 1, Look: Module 1. What is here?; What should be? Part 2, Trust: Modules 2 and 3. Are the logs coming?; Are the rules ours? Part 3, Change: Module 4. Pay less, still see; Move to the new portal. Part 4, Keep: Module 5. Check every month. The tool is Microsoft Sentinel: It collects logs (And it looks for trouble in them). When a log stops, nothing turns red.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-sen-path</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/microsoft-sentinel/index.md</fmw:used-in>

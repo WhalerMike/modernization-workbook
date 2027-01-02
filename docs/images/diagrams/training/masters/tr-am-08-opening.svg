@@ -4,7 +4,8 @@
 <desc id="figure-desc">An App Is More Than the App: Module 8. It has pieces in eight places. Other teams own most of them. Its sign-in: In Entra. Its names: In DNS. Its certificates: They keep renewing. Its accounts: In Active Directory. Its firewall rules: A door still open. Its alarms: They still watch for it. Its licenses: We still pay. Its line on the list: Of everything we own. Do not delete anything yet: Turn it off first. Wait 30 days. You can still go back. The list of everything the agency owns is the CMDB. Thirty days is the recommended design.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-am-08-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/application-modernization/08-shutting-down-a-retired-application.md</fmw:used-in>

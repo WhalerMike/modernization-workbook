@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 20"
 series-order: 1
 review-status: approved
-reviewed-sha256: 3241fe1c3f217e08e3d02b3bab5ce24723f8d25d49ea27e79bf0c3487c98c450
-last-reviewed: 2026-12-02
+reviewed-sha256: e4f23addaf892ee93fd80ce129299de083e04f205c584aab214d1c575fe9094b
+last-reviewed: 2027-01-01
 ---
 # Module 1: Classes, access and the baseline {.unnumbered}
 
 *Part of the [Information Protection learning path](index.md). Guide [Step 1](../../books/guides/information-protection-implementation.md#step-1-classes-decisions-and-inventory) and the baseline of [Step 12](../../books/guides/information-protection-implementation.md#step-12-operations-and-evidence). About 40 minutes, plus Lab 1 and Lab 2.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-ip-01-opening.png){#fig-tr-ip-01-opening fig-alt="What Are You Protecting? Module 1. Answer this before you make one label. Step 1, What is it? Public? Private? CUI? Step 2, Who owns it? Who can answer for it? Step 3, Which rule says so? A law, or our own. Step 4, Where is it now? Mail, sites, laptops. Then take a picture of today's settings: Later you will ask: 'Was it always like this?' CUI is controlled unclassified information."}
 
 ## Introduction (3 minutes) {#ip-m1-introduction}
 
@@ -38,6 +40,8 @@ Read [Book 20, Chapter 01](../../books/b20-information-protection/01-data-invent
 ## Unit 2: What GCC doesn't offer (8 minutes) {#ip-m1-unit-2}
 
 Read the guide's [GCC availability by feature](../../books/guides/information-protection-implementation.md#government-cloud-availability), read on Learn on November 24, 2026. Six features the design would use aren't available in GCC: the SharePoint library default label, authentication context through site labels, Teams data in content explorer, client-side auto-labeling on Office mobile, the Communication Compliance retention period per policy, and DSPM for AI beyond Microsoft Copilot and supported AI sites. Each gets a decision record with its interim path; none is a failed control. Three more aren't listed at all and are *not yet specified*: the super user feature, SharePoint label integration and DLP simulation mode.
+
+![What GCC doesn't offer yet, and the interim path for each, as of November 24, 2026.](../../images/diagrams/guides/art/ipimpl-not-in-gcc-yet.png){#fig-ipimpl-not-in-gcc-yet fig-alt="Not in GCC Yet? Here Is What to Do. As of November 24, 2026. Check again before you plan. A default label for a whole library: Label files by rule, after they are saved. Extra sign-in checks for one site: Limit what people can do on their own PCs. Teams files in the big inventory: Look in SharePoint and OneDrive. Labels by themselves on phone apps: They get a label when they are saved. AI controls past Copilot: Block other AI sites on the PC. Write down the gap, and what you did: It is a decision, not a failure."}
 
 ## Unit 3: One read path, one baseline (10 minutes) {#ip-m1-unit-3}
 

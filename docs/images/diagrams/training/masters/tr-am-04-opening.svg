@@ -4,7 +4,8 @@
 <desc id="figure-desc">The AI Asks. A Person Decides. Module 4. It can write an idea. It cannot say yes to it. Step 1, AI reads the case: Only with the tools we gave it. Step 2, AI writes an idea: &quot;Send this one back&quot; Step 3, A person reads it: Yes or no. Step 4, Now it changes: And we write down who said yes. It asks for a tool we did not give it? The answer is no. And we write that down too. The idea shown is an example.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-am-04-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/application-modernization/04-an-agent-that-only-proposes.md</fmw:used-in>

@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 18"
 series-order: 3
 review-status: approved
-reviewed-sha256: c83202153d6222f053909866068ce6f09f72f0794a1f5a6bbb485036247ec94e
-last-reviewed: 2026-12-02
+reviewed-sha256: 2e9b5f5c50871cd60d289bc29d2568e19b7ce6f136003b005138dc75e766d2f0
+last-reviewed: 2027-01-01
 ---
 # Module 3: Proving the move {.unnumbered}
 
 *Part of the [Application Modernization learning path](index.md). Book 18, [Chapter 04](../../books/b18-application-modernization/04-moving-the-data.md). Workbook [Chapter 03](../../project-plans/developer-workbooks/application-modernization/03-proving-the-move.md). About 50 minutes.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-am-03-opening.png){#fig-tr-am-03-opening fig-alt="Did It All Arrive? Module 3. Check three ways. One is not enough. Count the rows: Is anything missing? Compare the values: Did anything change on the way? Add up the money: Is the total the same in both places? Counting alone can fool you: 1,000 rows went in, and 1,000 came out. One has the wrong amount. The row count is an example."}
 
 ## Introduction (3 minutes)
 

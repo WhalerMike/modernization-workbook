@@ -12,6 +12,8 @@ last-reviewed: 2026-12-16
 
 *Part of the [Microsoft Sentinel learning path](index.md). Guide [Step 8](../../books/guides/sentinel-implementation.md#step-8-operate-and-keep-evidence). About 35 minutes, plus Lab 1 and Lab 2.*
 
+![The module in one picture.](../../images/diagrams/training/art/tr-sen-05-opening.png){#fig-tr-sen-05-opening fig-alt="Two Pictures, One Month Apart: Module 5. What is different? And did we mean it? Step 1, November: A picture of everything. Step 2, December: A new picture. Step 3, Compare: Three things changed. Two have a ticket: We meant it. Fine. One does not: Nobody knows why. Find out today. A named person must read it: A report nobody opens is the same as no report. The counts are an example."}
+
 ## Introduction (2 minutes) {#sen-m5-introduction}
 
 The workspace you approved in November will be different by December. Some changes are planned, and some are accidents. This module sets up a monthly run that tells them apart, and evidence that someone else can check.
@@ -34,6 +36,8 @@ The path's [prerequisites](index.md#sen-prerequisites), and the kit unzipped as 
 Read the guide's [Step 8](../../books/guides/sentinel-implementation.md#step-8-operate-and-keep-evidence). Then read in [Chapter 08](../../project-plans/developer-workbooks/microsoft-sentinel/08-operating-and-evidence.md#the-code) what counts as a change. Rules are only part of it: a shorter retention, a missing connector and a new role count too.
 
 Rule health is a preview feature, so a GCC tenant may not have it. No data isn't a pass. The kit warns in that case.
+
+![What to check, and how often.](../../images/diagrams/guides/art/sentinel-who-checks-when.png){#fig-sentinel-who-checks-when fig-alt="Who Checks What, and When? Rules wear out. Look after them. Every day: Is any log quiet? Every week: Did any rule fail? Every month: Does it match the plan? What did it cost? Every 3 months: Test each rule again. Every year: Read the whole plan. Write down what you found: That is your proof."}
 
 ## Unit 2: From test to production (10 minutes) {#sen-m5-unit-2}
 

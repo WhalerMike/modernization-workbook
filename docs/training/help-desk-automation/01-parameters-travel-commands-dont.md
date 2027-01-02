@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 15"
 series-order: 1
 review-status: approved
-reviewed-sha256: 5dbf315813c3e5acee28317448e347fb815211a57a07e569d84964a6e9623b1a
-last-reviewed: 2026-12-02
+reviewed-sha256: edaf5ab5ceb7cd5dc1d78d3ddcbd7680acd09f2284c05efe24457344e8351975
+last-reviewed: 2027-01-01
 ---
 # Module 1: Parameters travel, commands don't {.unnumbered}
 
 *Part of the [Help Desk Automation learning path](index.md). Book 15, Chapter 12, task 5. Workbook [Chapter 01](../../project-plans/developer-workbooks/help-desk-automation/01-the-typed-change.md). About 50 minutes.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-hd-01-opening.png){#fig-tr-hd-01-opening fig-alt="Send a Form, Not a Command: Module 1. One of these lets a stranger run your network. An email with a command: 'Please run this for me'. The desk runs it as an administrator; Who really wrote it?; It can do anything. A form with three boxes: Nothing else fits. What to change; For which person; The new value. Our own script does the work: It was checked before anyone asked."}
 
 ## Introduction (3 minutes)
 

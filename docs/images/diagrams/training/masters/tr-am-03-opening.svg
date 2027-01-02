@@ -4,7 +4,8 @@
 <desc id="figure-desc">Did It All Arrive? Module 3. Check three ways. One is not enough. Count the rows: Is anything missing? Compare the values: Did anything change on the way? Add up the money: Is the total the same in both places? Counting alone can fool you: 1,000 rows went in, and 1,000 came out. One has the wrong amount. The row count is an example.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-am-03-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/application-modernization/03-proving-the-move.md</fmw:used-in>

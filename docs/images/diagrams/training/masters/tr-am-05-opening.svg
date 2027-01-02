@@ -4,7 +4,8 @@
 <desc id="figure-desc">Can Everyone Use This Screen? Module 5. The law says they must. Some people cannot see it, or cannot use a mouse. A tool can check: On every build. Does this button have a name?; Does this box have a label?; It is fast. A person must check: A trained tester. Does the name make sense?; Can I use it with the keys only?; Is the order right? The tool found nothing? That does not mean it is good. It means the tool found nothing.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-am-05-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/application-modernization/05-the-front-end-and-section-508.md</fmw:used-in>

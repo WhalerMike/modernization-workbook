@@ -4,7 +4,8 @@
 <desc id="figure-desc">Do Not Guess: Module 2. Old data is full of short codes. Step 1, The old system says: Status: &quot;A&quot; Step 2, The rule says: A means Active. Step 3, The new system says: Status: Active. Now it finds status &quot;Q&quot;: There is no rule for Q. It stops, and it tells you. It does not guess; You write a rule. Then you run it again. It also stops before it rounds money: One lost cent is still wrong. The codes are an example.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-am-02-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/application-modernization/02-moving-the-data.md</fmw:used-in>

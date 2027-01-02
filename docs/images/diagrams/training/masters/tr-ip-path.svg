@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. A Label Is Not a Lock: Five modules, about 3 and a half hours of reading. Part 1, Know it: Module 1. What data do we have? Part 2, Label it: Modules 2 and 3. What kind is it?; Who can open it? Part 3, Guard it: Module 4. Stop it from leaving; Find what has no label. Part 4, Show it: Module 5. Is it still right? The tool is Microsoft Purview: Some parts are not in GCC yet (The path says which ones, and what to do until then). The lock goes with the file. Even when the file leaves.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-ip-path</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/information-protection/index.md</fmw:used-in>

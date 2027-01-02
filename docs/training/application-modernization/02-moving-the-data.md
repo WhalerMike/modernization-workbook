@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 18"
 series-order: 2
 review-status: approved
-reviewed-sha256: bdaf001019b441ed837b35ec632331b09fc25d54453f3a54e4bed9dd6d08329c
-last-reviewed: 2026-12-02
+reviewed-sha256: beaecd237d5eb94ac3a56f3a3dde7436dd0cc88e5a5a754221640267c58d93c0
+last-reviewed: 2027-01-01
 ---
 # Module 2: Moving the data {.unnumbered}
 
 *Part of the [Application Modernization learning path](index.md). Book 18, [Chapter 04](../../books/b18-application-modernization/04-moving-the-data.md). Workbook [Chapter 02](../../project-plans/developer-workbooks/application-modernization/02-moving-the-data-the-transform-and-the-load.md). About 50 minutes.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-am-02-opening.png){#fig-tr-am-02-opening fig-alt="Do Not Guess: Module 2. Old data is full of short codes. Step 1, The old system says: Status: 'A' Step 2, The rule says: A means Active. Step 3, The new system says: Status: Active. Now it finds status 'Q': There is no rule for Q. It stops, and it tells you. It does not guess; You write a rule. Then you run it again. It also stops before it rounds money: One lost cent is still wrong. The codes are an example."}
 
 ## Introduction (3 minutes)
 

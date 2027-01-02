@@ -12,6 +12,8 @@ last-reviewed: 2026-12-16
 
 *Part of the [Microsoft Sentinel learning path](index.md). Guide [Step 1](../../books/guides/sentinel-implementation.md#step-1-record-what-exists) and [Step 2](../../books/guides/sentinel-implementation.md#step-2-plan-each-source). About 35 minutes, plus Lab 1 and Lab 2.*
 
+![The module in one picture.](../../images/diagrams/training/art/tr-sen-01-opening.png){#fig-tr-sen-01-opening fig-alt="Two Lists: Module 1. What do we have? What did we decide to have? What is here: Ask the tool. The logs that came in; The rules that run; The people with a key. What should be here: Ask the owner. Which logs do we need?; Who owns each one?; How long may it be quiet? On one list but not the other? That is your first job."}
+
 ## Introduction (2 minutes) {#sen-m1-introduction}
 
 Many workspaces grew one connector at a time. Nobody can say why a table is there, or who wrote a rule. This module makes two lists: what the workspace holds today, and what the agency decided it should hold. The rest of the path compares them.
@@ -40,6 +42,8 @@ Don't stop at the connector list. Some sources may not appear on it, so the list
 Read [why M-26-14 asks for a logging plan](../../books/b12-security-operations/01-you-cant-defend-what-you-cant-see.md#omb-m-26-14-logging-and-network-visibility), then the guide's [Step 2](../../books/guides/sentinel-implementation.md#step-2-plan-each-source).
 
 Try one row for a source you know. The hard column is usually `MaxSilence`: how long may this source be quiet before someone is told? [Chapter 02](../../project-plans/developer-workbooks/microsoft-sentinel/02-the-source-register.md#the-code) shows what a script can check in the register, and what still needs a person.
+
+![What one row of the source register records.](../../images/diagrams/guides/art/sentinel-one-row-each.png){#fig-sentinel-one-row-each fig-alt="One Row for Each Log: Can you fill in every box? Where does it come from? Which system sends it. Who fixes it? When it stops. How long can we search it? Six months at least. How long do we keep it? A year at least. How long may it be quiet? Before someone gets a call. Which rule reads it? None? Then say why you keep it. Six months searchable and one year retrievable is the floor in OMB M-26-14; your records schedule may ask for more."}
 
 ## Exercise: Lab 1, fixtures, no tenant (20 minutes) {#sen-m1-lab-1}
 

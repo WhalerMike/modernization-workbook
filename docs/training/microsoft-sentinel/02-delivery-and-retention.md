@@ -12,6 +12,8 @@ last-reviewed: 2026-12-16
 
 *Part of the [Microsoft Sentinel learning path](index.md). Guide [Step 3](../../books/guides/sentinel-implementation.md#step-3-connect-sources-and-prove-delivery) and [Step 4](../../books/guides/sentinel-implementation.md#step-4-set-retention-and-tiers). About 35 minutes, plus Lab 1 and Lab 2.*
 
+![The module in one picture.](../../images/diagrams/training/art/tr-sen-02-opening.png){#fig-tr-sen-02-opening fig-alt="99 Servers Stopped. It Still Looks Fine. Module 2. Three checks, because one will miss it. Is it fresh? Did a log come in today? (Yes: one server still sends). Is there enough? As much as last week? (No: 99 are missing). Does the alarm work? Turn one off on purpose (Did someone call you?). How long do we keep the logs? You find out it was too short when you need an old one. The server counts are an example."}
+
 ## Introduction (2 minutes) {#sen-m2-introduction}
 
 When a log source stops, nothing turns red. The rules that read it run on time and find nothing. Short retention is just as quiet: you learn about it when an investigation asks for a month you no longer have. This module covers both.
@@ -34,6 +36,8 @@ The path's [prerequisites](index.md#sen-prerequisites), and the kit unzipped as 
 Read the guide's [Step 3](../../books/guides/sentinel-implementation.md#step-3-connect-sources-and-prove-delivery) and [Book 12's freshness query](../../books/b12-security-operations/05-from-log-warehouse-to-detection.md#proving-the-connectors-still-deliver). Then read how [Chapter 03](../../project-plans/developer-workbooks/microsoft-sentinel/03-proving-delivery.md#the-code) adds the volume check and the silence test.
 
 Notice what each one catches. Freshness finds a table that stopped. Volume finds a table that lost most of its senders. The silence test finds an alert that never worked.
+
+![Why silence needs its own alert.](../../images/diagrams/guides/art/sentinel-quiet-is-dangerous.png){#fig-sentinel-quiet-is-dangerous fig-alt="The Most Dangerous Alarm Is a Quiet One: Nothing looks broken. Step 1, A log stops coming: Nobody notices. Step 2, The rules still run: But they have nothing to read. Step 3, No alerts: It looks like a calm day. Step 4, It is not: You are blind. So make silence an alarm: Each log has a limit. How long may it be quiet? Test it: Stop one on purpose. Did someone get a call?"}
 
 ## Unit 2: Keeping records long enough (10 minutes) {#sen-m2-unit-2}
 

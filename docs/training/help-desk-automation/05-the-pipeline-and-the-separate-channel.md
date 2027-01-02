@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 15"
 series-order: 5
 review-status: approved
-reviewed-sha256: f00e88edeafe91474ceb87ad78bb45a5961a38c1379401f6ffd19d4c03b08af6
-last-reviewed: 2026-12-02
+reviewed-sha256: feb738d89bff6cfed1c97f063e3bf93db85c22396f3583db0cb87a894b1f5a45
+last-reviewed: 2027-01-01
 ---
 # Module 5: The pipeline and the separate channel {.unnumbered}
 
 *Part of the [Help Desk Automation learning path](index.md). Book 15, Chapter 12, tasks 1, 2, 4 and 5. Workbook [Chapter 05](../../project-plans/developer-workbooks/help-desk-automation/05-the-request-pipeline-and-the-one-time-secret.md). About 50 minutes.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-hd-05-opening.png){#fig-tr-hd-05-opening fig-alt="The New Password Goes by Another Road: Module 5. Not in the email. Not in the ticket notes. Step 1, Every five minutes: A machine looks for work. Step 2, It asks SailPoint again: Is it still a yes? Step 3, It makes a new password: Then you change it. Step 4, The desk reads it to you: On the phone, for example. After two hours it is erased: From the one box that held it. The person is an administrator? The machine will not touch it. A person must do that one."}
 
 ## Introduction (3 minutes)
 

@@ -4,7 +4,8 @@
 <desc id="figure-desc">The New Password Goes by Another Road: Module 5. Not in the email. Not in the ticket notes. Step 1, Every five minutes: A machine looks for work. Step 2, It asks SailPoint again: Is it still a yes? Step 3, It makes a new password: Then you change it. Step 4, The desk reads it to you: On the phone, for example. After two hours it is erased: From the one box that held it. The person is an administrator? The machine will not touch it. A person must do that one.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-hd-05-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/help-desk-automation/05-the-pipeline-and-the-separate-channel.md</fmw:used-in>

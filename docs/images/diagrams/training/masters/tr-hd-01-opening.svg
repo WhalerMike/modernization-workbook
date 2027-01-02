@@ -4,7 +4,8 @@
 <desc id="figure-desc">Send a Form, Not a Command: Module 1. One of these lets a stranger run your network. An email with a command: &quot;Please run this for me&quot;. The desk runs it as an administrator; Who really wrote it?; It can do anything. A form with three boxes: Nothing else fits. What to change; For which person; The new value. Our own script does the work: It was checked before anyone asked.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-hd-01-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/help-desk-automation/01-parameters-travel-commands-dont.md</fmw:used-in>

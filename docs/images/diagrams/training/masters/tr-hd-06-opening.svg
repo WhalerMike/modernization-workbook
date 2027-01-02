@@ -4,7 +4,8 @@
 <desc id="figure-desc">Turn Them On One at a Time: Module 6. This one is for the people who will run it. Step 1, Make two accounts: One reads. One changes. Step 2, Practice: It shows what it would do. Step 3, Take it off again: Before you need to. Step 4, Turn on one form: Watch it. Then the next. A top-level administrator makes the accounts by hand: No script does this part.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-hd-06-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/help-desk-automation/06-deploying-to-test-and-production.md</fmw:used-in>

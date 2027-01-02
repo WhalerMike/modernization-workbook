@@ -12,6 +12,8 @@ last-reviewed: 2026-12-16
 
 *Part of the [Microsoft Sentinel learning path](index.md). Guide [Step 5](../../books/guides/sentinel-implementation.md#step-5-deploy-rules-as-code). About 35 minutes, plus Lab 1 and Lab 2.*
 
+![The module in one picture.](../../images/diagrams/training/art/tr-sen-03-opening.png){#fig-tr-sen-03-opening fig-alt="Who Changed This Rule at 10 at Night? Module 3. Keep each rule in a file, and it cannot hide. Step 1, Write it in a file. Step 2, Someone reads it: And says yes. Step 3, Test it: Make it go off. Step 4, Send it out: The same way each time. Then compare: Is the rule out there the same as the file? Someone fixed it by hand? Put the fix in the file too. Or the next update takes it away."}
+
 ## Introduction (2 minutes) {#sen-m3-introduction}
 
 A rule edited in the portal at 10 p.m. solves tonight's problem. Next month nobody knows it was edited, or the next deployment removes the fix. Rules as code puts each rule in a file that someone reviewed, and then checks that the workspace still runs that version.
@@ -40,6 +42,8 @@ Stop at step 4. Once the workspace is in the Defender portal, alerts from alert-
 Read how [Chapter 05](../../project-plans/developer-workbooks/microsoft-sentinel/05-rules-as-code.md#the-code) compares the workspace with the library. It names the setting that differs, so you don't have to read two long files side by side.
 
 Then read [Book 12 on the rule lifecycle](../../books/b12-security-operations/11-detection-engineering-and-response.md#rule-lifecycle-and-testing), and note the rules that Sentinel turns off by itself.
+
+![The rules in the repository and the rules in the workspace.](../../images/diagrams/guides/art/sentinel-two-lists-of-rules.png){#fig-sentinel-two-lists-of-rules fig-alt="The Rule in the Code. The Rule in the Portal. Are they the same? In the code: What you agreed to. Two people looked at it; You can see who changed it. In the portal: What is really running. Someone turned one off; Someone added one by hand. Compare them each month: Every difference is a change that nobody wrote down."}
 
 ## Exercise: Lab 1, fixtures, no tenant (20 minutes) {#sen-m3-lab-1}
 

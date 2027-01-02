@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 15"
 series-order: 6
 review-status: approved
-reviewed-sha256: 0ddc8bfadace148d4d268f4a48333206b7873dbcc14156136511557832a02f63
-last-reviewed: 2026-12-02
+reviewed-sha256: 0786b583a3eeb1b99acec01d93deb9a108c565114608fb7231fd3000e13e0c6e
+last-reviewed: 2027-01-01
 ---
 # Module 6: Deploying to test and production (optional) {.unnumbered}
 
 *Part of the [Help Desk Automation learning path](index.md). All eight of Book 15, Chapter 12's tasks. Workbook [Chapter 06](../../project-plans/developer-workbooks/help-desk-automation/06-deploying-to-test-and-production.md). About 40 minutes. Optional: for whoever deploys the kit.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-hd-06-opening.png){#fig-tr-hd-06-opening fig-alt="Turn Them On One at a Time: Module 6. This one is for the people who will run it. Step 1, Make two accounts: One reads. One changes. Step 2, Practice: It shows what it would do. Step 3, Take it off again: Before you need to. Step 4, Turn on one form: Watch it. Then the next. A top-level administrator makes the accounts by hand: No script does this part."}
 
 ## Introduction (3 minutes)
 
