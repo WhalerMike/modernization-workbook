@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 03"
 series-order: 2
 review-status: approved
-reviewed-sha256: 43668d554090f5a95775061292b6ce5a911e450551b69d0476f0cc278cdcb4f7
-last-reviewed: 2026-12-02
+reviewed-sha256: 31f6b0b7af3f395cf738612082d621a72a4e1dd820471b8a2968cd5ba32944b7
+last-reviewed: 2027-01-01
 ---
 # Module 2: Run contractors from their own source {.unnumbered}
 

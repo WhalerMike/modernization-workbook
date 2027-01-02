@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 03"
 series-order: 4
 review-status: approved
-reviewed-sha256: 27b02d676b23655468c8387120f87bd0845c7718f8c614d63bdebd0b386012b7
-last-reviewed: 2026-12-02
+reviewed-sha256: 9edaaad39e01a55626a6487a2dea5d51bf8496f491cae49bdd45143c73958159
+last-reviewed: 2027-01-01
 ---
 # Module 4: Assign access from attributes and review what a move leaves {.unnumbered}
 

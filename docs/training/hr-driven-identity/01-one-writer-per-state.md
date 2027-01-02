@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 03"
 series-order: 1
 review-status: approved
-reviewed-sha256: a01f16f42098e1a01fce543d0e432a00301f5d320d35102ef674778de7509194
-last-reviewed: 2026-12-02
+reviewed-sha256: 8e17bf1b0896c82661ad6e5725f7d2d35c9f678212eb43703f6765fe5e31c97b
+last-reviewed: 2027-01-01
 ---
 # Module 1: Name one writer for every account state {.unnumbered}
 

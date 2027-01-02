@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 04"
 series-order: 2
 review-status: approved
-reviewed-sha256: efe276b243783de442fcc7f636fe68a628b333d1e387b0abcc19e1ea771337a1
-last-reviewed: 2026-12-02
+reviewed-sha256: 49e0f1797fcfbe727ce45fa3efda206ca20568afa4a04df82177987d825c2171
+last-reviewed: 2027-01-01
 ---
 # Module 2: Emergency access first {.unnumbered}
 

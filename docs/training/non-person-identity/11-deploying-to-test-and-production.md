@@ -7,7 +7,7 @@ research-type: training module
 research-book: "Books 02, 04"
 series-order: 11
 review-status: approved
-reviewed-sha256: e5bf1a40f951d8e74228c302acad3ea56122a5a1d1384ae1bf4e3836aec4bc5b
+reviewed-sha256: 1d64eddd8873389a9a0fbe02939ea8ff942d5e407e27e012773948dddb8257b8
 last-reviewed: 2027-01-01
 ---
 # Module 11: Deploy to test, then production {.unnumbered}

@@ -17,8 +17,8 @@ listing:
     sort-ui: false
     filter-ui: false
 review-status: approved
-reviewed-sha256: 2a2edc113a9101ca6e28a959759a44cc3064b21afba36d686bdda8927e245d1f
-last-reviewed: 2026-12-02
+reviewed-sha256: 241b2b54d1f228e52aeb286f2fa70dc78ddad4bd961ec6c3f76f1616b216cd32
+last-reviewed: 2027-01-01
 ---
 # Learning path: HR-Driven Identity in Microsoft Entra ID {.unnumbered}
 

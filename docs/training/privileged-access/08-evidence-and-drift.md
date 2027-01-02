@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 04"
 series-order: 8
 review-status: approved
-reviewed-sha256: be2ed0538466f003e0d2bc1f3963f60d0d0b25e85a4163f74689d6a2e804b2ce
-last-reviewed: 2026-12-02
+reviewed-sha256: 99d0682dde8446879e431f5ff1ef725aa9c56a3de6060861d927c6663f6584cc
+last-reviewed: 2027-01-01
 ---
 # Module 8: Evidence and drift for the ISSO {.unnumbered}
 

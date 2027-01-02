@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 03"
 series-order: 3
 review-status: approved
-reviewed-sha256: a97e01a22e61c434a167f9d34cb0db2bfa11c5dc7bc7781f2343f270b57eff2b
-last-reviewed: 2026-12-02
+reviewed-sha256: 8fa980434a108e660099b7a6dadcf0af171f8857d64c8cebc3175bc25bad759b
+last-reviewed: 2027-01-01
 ---
 # Module 3: Make joiners ready on day one {.unnumbered}
 

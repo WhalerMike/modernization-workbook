@@ -17,8 +17,8 @@ listing:
     sort-ui: false
     filter-ui: false
 review-status: approved
-reviewed-sha256: 7d6a0191c33d851a9e2166df7c4ab6094230c78fd258ea3639b3fb928351b66c
-last-reviewed: 2026-12-02
+reviewed-sha256: 4dacc67d0dfe2dbbd286f086bf8f2c5573cfa8e2062e2721f4caf4e07cc90511
+last-reviewed: 2027-01-01
 ---
 # Learning path: Privileged Access in Microsoft Entra ID and Azure {.unnumbered}
 

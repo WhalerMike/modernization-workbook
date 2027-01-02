@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 04"
 series-order: 4
 review-status: approved
-reviewed-sha256: cf853884163fdc2b2220db7f3005c6af7009f8e672ef3ac89e775ccb19f3d83d
-last-reviewed: 2026-12-02
+reviewed-sha256: e90ee090ec87dc9433350eba0369c488920cc76458b5d8ce2819974ef0367a49
+last-reviewed: 2027-01-01
 ---
 # Module 4: PIM for Microsoft Entra roles as code {.unnumbered}
 

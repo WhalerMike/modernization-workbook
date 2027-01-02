@@ -8,8 +8,8 @@ research-book: "Book 19"
 series-order: 6
 date-modified: 2026-11-02
 review-status: approved
-reviewed-sha256: bbc101eab221020c71c6ec4730011efc3c333f52327c53e75a077ec319598d3e
-last-reviewed: 2026-11-28
+reviewed-sha256: b51159f62a2f5e954a27530cc95b59e8e4cc9529fcc9637adc6bac066ff2cec2
+last-reviewed: 2027-01-01
 ---
 # Attribute-Driven Migration, Module 6: Onboard Servers with Ansible beside Arc {.unnumbered}
 

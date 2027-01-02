@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 03"
 series-order: 6
 review-status: approved
-reviewed-sha256: 51c09035c7a1ada6a6d88e2268c2df3d96a373e75a223c319d7a808fd04c53cf
-last-reviewed: 2026-12-02
+reviewed-sha256: b08c496afe854d04f03c29c35159a4840e52fbc3c4057a7f84bd4c4b57c37e9e
+last-reviewed: 2027-01-01
 ---
 # Module 6: Time separations from the logs {.unnumbered}
 
