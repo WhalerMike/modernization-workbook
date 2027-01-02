@@ -175,6 +175,13 @@ The overview is careful about the limit, and so is this chapter. Two regimes rea
 
 The program builds the record, the hash-sealed bundle, the health checks and the cadence validation today. The signed manifest is target state, because signing is designed, not deployed ([Chapter 07](07-evidence-over-attestation.md)). Generating a complete OSCAL system security plan and plan of action and milestones for each consuming agency from the reciprocity record is a target, not yet built. [Book 14, Federal Compliance & Authorization](../b14-compliance/index.md), carries the package itself.
 
+## Key takeaways
+
+1. Reciprocity means one current body of evidence that each authorizing official can reuse. Each still makes their own decision.
+2. Policy presumes that a FedRAMP assessment is adequate, and it limits asking a provider for more.
+3. Ongoing authorization reuses one package over time. That's what makes sharing it safe.
+4. Keep what's design apart from what's required, and what's built apart from what's planned.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 10 — Operational Tempo: Ticket to Machine, Not Ticket to Human](10-ticket-to-machine.md) · [Book index](index.md) · [Next: Chapter 12 — Governance at Scale and the Continuous-Monitoring Program →](12-governance-at-scale.md)

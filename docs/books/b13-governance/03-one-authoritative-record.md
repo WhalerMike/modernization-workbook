@@ -220,6 +220,14 @@ Organized this way, an authorization package changes shape:
 
 Without one authoritative record, every system holds a slightly different copy of the same claim, the copies diverge, and nobody can say which is right. With one, every other system holds a pointer that can be validated, refreshed or retired. Drift becomes detectable, and provenance can be reconstructed.
 
+## Key takeaways
+
+1. Drift can be measured only against one authoritative record.
+2. Keep governance records under version control, and have runtime systems read from them.
+3. Every report and evidence bundle cites the version of the record it came from.
+4. The record doesn't create every fact. It names which system is authoritative for each one.
+5. Changing the record is the most consequential act in the program.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 02 — Drift Is the Primary Threat](02-drift-is-the-primary-threat.md) · [Book index](index.md) · [Next: Chapter 04 — Change Control and Provenance →](04-change-control-and-provenance.md)
