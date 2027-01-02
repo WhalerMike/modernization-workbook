@@ -170,6 +170,13 @@ The documents set a target and leave the architecture to the agency. The program
 
 The contract is meant to support controls with evidence rather than describe intent: access control (the AC family), continuous monitoring (CA-7, SI-4) and incident response (IR-4), by making each access decision an identity-anchored evaluation that can be regenerated and shown to an assessor. [Appendix A](appendix-a-requirements-mapping.md) lists the controls and the books that carry the evidence.
 
+## Key takeaways
+
+1. Four documents set the federal Zero Trust target, and they don't carry the same authority.
+2. M-22-09 is the one that lists specific actions by pillar. It sets no score.
+3. CISA's maturity model describes one of many paths. It isn't a mandate to reach a level.
+4. Check any cited requirement against its source, because some that circulate don't exist.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 02 — Governance Principles for Zero Trust](02-governance-principles.md) · [Book index](index.md) · [Next: Chapter 04 — SCuBA and BOD 25-01 →](04-scuba-and-bod-25-01.md)

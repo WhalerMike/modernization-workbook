@@ -125,6 +125,14 @@ The practical test is short. An agency can claim a whole-agency Zero Trust matur
 
 A figure that can't point to that unified record is three partial assessments, and the program reports it that way. Unify first; then let assessment confirm it.
 
+## Key takeaways
+
+1. Zero Trust covers the agency's whole infrastructure, not one platform.
+2. Separate assessments of the network, each cloud and the virtual estate don't add up to one score.
+3. A hypervisor sits beneath every guest's own telemetry, so treat it as its own class of threat.
+4. The layer that joins all the estates is a map of the agency's attack surface. Protect it accordingly.
+5. Claim a whole-agency figure only when one inventory stands behind it.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 05 — ScubaGear and Microsoft's Zero Trust Assessment](05-two-assessment-tools.md) · [Book index](index.md) · [Next: Chapter 07 — Who Owns Zero Trust →](07-who-owns-zero-trust.md)
