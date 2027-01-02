@@ -8,14 +8,16 @@ research-book: "Books 13, 15"
 series-order: 7
 date-modified: 2026-11-01
 review-status: approved
-reviewed-sha256: f6dfab1bda2dd68210f558f2fe26b40664f28cb8c7d05dbf7c7f789b88b96784
-last-reviewed: 2026-12-02
+reviewed-sha256: 92492940cd047b22546f29781a3fb15262b75d442abd5d4216e67cf99a2fd428
+last-reviewed: 2027-01-01
 ---
 # Ticket-to-Machine, Module 7: Evidence for the ISSO {.unnumbered}
 
 **Learning path:** [Ticket-to-Machine on ServiceNow and SailPoint](index.md) · Module 7 of 7 · 45 minutes · Guide [Gate 7](../../books/guides/ttm-servicenow-sailpoint.md#step-7-operate-the-tempo) · Workbook [Chapter 07](../../project-plans/developer-workbooks/ticket-to-machine/07-evidence-records.md)
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_TTM_Module_7.pptx) · [▶ Watch](../../presentations/watch.html?v=Training_TTM_Module_7_Narrated) (about 14 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_TTM_Module_7_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-ttm-module-7/Training_TTM_Module_7_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-ttm-module-7/Training_TTM_Module_7_Narrated.vtt).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-ttm-07-opening.png){#fig-tr-ttm-07-opening fig-alt="Show It, Do Not Say It: Module 7. What the security officer needs. Step 1, Every task this month: Closed or canceled. Step 2, Four checks on each: Proof? Unchanged? Right? On time? Step 3, Seal it: Each one locks the one before. Step 4, Someone else checks it: Without asking you. Change one record later: And the seal breaks. Everyone can see it."}
 
 ## Unit 1: Introduction
 
@@ -50,7 +52,7 @@ Once the loop runs, it runs on Book 13's tempo. Gate 7 schedules the reconciliat
 
 The guide's [Validate (G7)](../../books/guides/ttm-servicenow-sailpoint.md#validate-g7-tempo-and-evidence) step names the export as its automated check; Chapter 07 builds its ServiceNow half.
 
-![The tempo from Book 13, Chapter 10: severity sets the window, the class's ceiling sets who approves, and every path, the declared exception included, ends in one closure record.](../../images/diagrams/b13-governance/svg/ch10-tempo-paths.svg){#fig-ch10-tempo-paths fig-alt="A violet card at the top: a classified finding with a severity from P1 to P4 and an operation class. Three arrows lead to a row of three cards. A red arrow leads to a red card, P1 immediate, halt and alert, where a named role decides. A green arrow leads to a green card, L3 default, ticket to a machine, where a human approves each instance. A dashed amber arrow leads to an amber card, L4 enumerated, where the machine closes the loop for a class approved in advance. A dashed arrow labeled no actuator leads from the L3 card to an amber card below: no machine can reach the surface, so the fallback is a declared exception through an approved, time-boxed, proxied, recorded privileged session. All four paths lead to a blue card at the bottom: one closure record with the owner, clock, approval, execution and re-test, written to the evidence chain."}
+![The tempo from Book 13, Chapter 10: severity sets the window, the class's ceiling sets who approves, and every path, the declared exception included, ends in one closure record.](../../images/diagrams/b13-governance/art/ch10-tempo-paths.png){#fig-ch10-tempo-paths fig-alt="Four ways a finding can go, and they all end in the same place. P1, stop: a named person decides right now. The normal way, L3: a person says yes each time, and then the machine does it. On the approved list, L4: the yes was given ahead of time and the machine just does it. No machine can reach it: a person does it in a recorded session, as an exception with an end date. All four end in one closing record: who owned it, the clock, who said yes, what was done, and the second look that shows it worked."}
 
 ## Unit 3: Evidence records and the package
 

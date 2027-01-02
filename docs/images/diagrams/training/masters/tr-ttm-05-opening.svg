@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="668" viewBox="0 0 1536 668" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">From &quot;Something Changed&quot; to a Task</title>
+<desc id="figure-desc">From &quot;Something Changed&quot; to a Task: Module 5. Three kinds of signals. Someone changed it by hand: Open a task. We will put it back. A fact about a person changed: Open a task. We keep the new fact. The work was done: Do not close yet. It only means: go and look. Try it on your laptop first: See what the task will look like before you turn it on.</desc>
+<metadata id="figure-record">
+  <fmw:id>training/tr-ttm-05-opening</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/training/ticket-to-machine/05-drift-to-a-typed-task.md</fmw:used-in>
+  <fmw:source>docs/training/ticket-to-machine/05-drift-to-a-typed-task.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d63a3a"/><stop offset="1" stop-color="#9d1313"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="668" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">From &quot;Something Changed&quot; to a Task</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Module 5. Three kinds of signals.</text>
+</g>
+<g id="someone-changed-it-by-hand" data-name="someone-changed-it-by-hand">
+<rect x="35" y="136" width="466" height="353" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="464" height="351.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="464" height="350" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<path d="M36 200V144a10 10 0 0 1 10-10H490a10 10 0 0 1 10 10V200Z" fill="url(#hR)"/>
+<text x="268" y="176" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#fff" text-anchor="middle">Someone changed it by hand</text>
+<g id="icon-fluent-alert-48-filled-1" data-fmw-icon="fluent/alert_48_filled.svg" data-fmw-icon-sha256="6ced3ae2b409e87995ada53ec03cec5d26ddbf7e3a5ec7d623182f133b6cddeb" transform="translate(201.74 207.74) scale(2.76080)" fill="url(#ci-red)"><path d="M24 4A15 15 0 0 0 9 19v8.49l-2.8 6.35A2.25 2.25 0 0 0 8.25 37h31.5a2.25 2.25 0 0 0 2.05-3.16L39 27.5V19A15 15 0 0 0 24 4m0 40a6 6 0 0 1-5.92-5h11.84A6 6 0 0 1 24 44"/></g>
+<text x="268" y="363" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="600" fill="#b01616" text-anchor="middle">Open a task</text>
+<circle cx="64.25" cy="395.75" r="4.25" fill="#c81e1e"/>
+<text x="81.75" y="404" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">We will put it back</text>
+</g>
+<g id="a-fact-about-a-person-changed" data-name="a-fact-about-a-person-changed">
+<rect x="535" y="136" width="466" height="353" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="536" y="135.5" width="464" height="351.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="536" y="134" width="464" height="350" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M536 200V144a10 10 0 0 1 10-10H990a10 10 0 0 1 10 10V200Z" fill="url(#hB)"/>
+<text x="768" y="176" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#fff" text-anchor="middle">A fact about a person changed</text>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(712 218) scale(2.33)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-blue)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-blue)"/></g>
+<text x="768" y="363" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="600" fill="#0b3fb8" text-anchor="middle">Open a task</text>
+<circle cx="564.25" cy="395.75" r="4.25" fill="#1158dc"/>
+<text x="581.75" y="404" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">We keep the new fact</text>
+</g>
+<g id="the-work-was-done" data-name="the-work-was-done">
+<rect x="1035" y="136" width="466" height="353" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036" y="135.5" width="464" height="351.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036" y="134" width="464" height="350" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1036 200V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V200Z" fill="url(#hG)"/>
+<text x="1268" y="176" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#fff" text-anchor="middle">The work was done</text>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(1201.74 207.74) scale(2.76080)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="1268" y="363" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="600" fill="#076540" text-anchor="middle">Do not close yet</text>
+<circle cx="1064.25" cy="395.75" r="4.25" fill="#0a7a4b"/>
+<text x="1081.75" y="404" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="400" fill="#1f2a44">It only means: go and look</text>
+</g>
+<g id="try-it-on-your-laptop-first-36-520" data-name="try-it-on-your-laptop-first-36-520">
+<rect x="35" y="522" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="521.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="520" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(56 542) scale(1.62)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-purple)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#4a14c6"/></g>
+<text x="152" y="590.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Try it on your laptop first</text>
+<text x="152" y="627.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">See what the task will look like before you turn it on</text>
+</g>
+</svg>

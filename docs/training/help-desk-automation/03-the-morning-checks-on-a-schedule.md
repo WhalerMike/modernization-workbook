@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 15"
 series-order: 3
 review-status: approved
-reviewed-sha256: 8e022315a1affe233faac492f0d6a4b2469492358352183f37a56cb01e8058bc
-last-reviewed: 2026-12-02
+reviewed-sha256: 71c7ba84a8af05b025469d04ca34be0e53d9cfa1cad53dc8cdd60d869c37b2f1
+last-reviewed: 2027-01-01
 ---
 # Module 3: The morning checks on a schedule {.unnumbered}
 
 *Part of the [Help Desk Automation learning path](index.md). Book 15, Chapter 12, tasks 6, 7 and 8. Workbook [Chapter 03](../../project-plans/developer-workbooks/help-desk-automation/03-scheduled-checks-sync-roles-and-logs.md). About 50 minutes.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-hd-03-opening.png){#fig-tr-hd-03-opening fig-alt="Three Checks Before Coffee: Module 3. A machine looks. You read one page. Did the accounts sync? From AD to the cloud. Did a role change? It should be just what we approved. Is a server silent? Its logs should be leaving. It tells you what is new since yesterday: So you do not read the same thing again. No page this morning? That is a problem too. Find out why."}
 
 ## Introduction (3 minutes)
 

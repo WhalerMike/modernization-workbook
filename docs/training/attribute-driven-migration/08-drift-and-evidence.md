@@ -8,8 +8,8 @@ research-book: "Book 19"
 series-order: 8
 date-modified: 2026-11-02
 review-status: approved
-reviewed-sha256: a47e61d7e4e798857ee9fbd37ffa4db257166adc2616e36d7f8d263c8783cd4b
-last-reviewed: 2026-12-02
+reviewed-sha256: a6fd9b4484ca316fb50e9f4149e80c699f3142590af85ff9d77fa7382efd1944
+last-reviewed: 2027-01-01
 ---
 # Attribute-Driven Migration, Module 8: Run the Drift Pipeline and Hand Over the Evidence {.unnumbered}
 
@@ -18,6 +18,8 @@ last-reviewed: 2026-12-02
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_ADM_Module_8.pptx) · [▶ Watch](../../presentations/watch.html?v=Training_ADM_Module_8_Narrated) (about 14 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_ADM_Module_8_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-adm-module-8/Training_ADM_Module_8_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-adm-module-8/Training_ADM_Module_8_Narrated.vtt).
 
 **Also:** the chapter's narrated tour, about 11 minutes: [▶ Watch](../../presentations/watch.html?v=DW_ADM_09_Drift_Pipelines_Evidence_Narrated).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-adm-08-opening.png){#fig-tr-adm-08-opening fig-alt="Yesterday and Today: Module 8. Run the checks each day, and look for what moved. New: It was not there yesterday. Look at this first. Gone: We looked, and it is fixed. Say who fixed it. We could not look: The read failed. Do not call it fixed. Then seal it and send it: The security officer can check it alone."}
 
 ## Unit 1: Introduction
 
@@ -66,7 +68,7 @@ Drift is measured against a versioned record, not a snapshot. No closure counts 
 - [Chapter 09: where the pipeline sits](../../books/b19-developer-workbook/09-drift-pipelines-and-evidence.md#where-the-pipeline-sits).
 - [Chapter 09: what Learn's sample leaves to you](../../books/b19-developer-workbook/09-drift-pipelines-and-evidence.md#what-it-leaves-to-you).
 
-![The drift and evidence loop from Book 03, Chapter 11: a scheduled comparison of the HR record with the directories finds each drift class, the fix goes to the record or the rule, never the copy, and every step leaves evidence.](../../images/diagrams/b03-hr-identity/svg/ch11-drift-evidence-loop.svg){#fig-ch11-drift-evidence-loop fig-alt="An amber HR record box (what should be true) and a blue directories and apps box (what is true) both feed a violet scheduled comparison box (missing, stale, orphan, attribute, write and credential drift). It feeds a green close-at-the-right-end box (fix the record or the rule, never the copy). Dashed lines from both go to a grey evidence box (provenance, workflow runs, findings, metrics)."}
+![The drift and evidence loop from Book 03, Chapter 11: a scheduled comparison of the HR record with the directories finds each drift class, the fix goes to the record or the rule, never the copy, and every step leaves evidence.](../../images/diagrams/b03-hr-identity/art/ch11-drift-evidence-loop.png){#fig-ch11-drift-evidence-loop fig-alt="The HR record says what should be true. The directories and applications show what is true. A scheduled comparison of the two finds missing, stale, orphan, attribute, write and credential drift. Each finding is closed at the right end: fix the record or the rule, never the copy. The comparison and the fix both leave evidence: provenance, workflow runs, findings and metrics."}
 
 ## Unit 3: Compare, findings and the package
 

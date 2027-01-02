@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Books 02, 04"
 series-order: 5
 review-status: approved
-reviewed-sha256: c1bc278803cc67d718aa205be878d157db6cadc1a98365f38eea14e5d94b830c
-last-reviewed: 2026-12-02
+reviewed-sha256: 7ea58fc4b26d3f0df1530f01a181757f020192927f41c83ed0b07a59fdb5fcfa
+last-reviewed: 2027-01-01
 ---
 # Module 5: Cut the privilege of service principals {.unnumbered}
 
@@ -17,6 +17,8 @@ last-reviewed: 2026-12-02
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_NPI_Module_5.pptx) · [▶ Watch](../../presentations/watch.html?v=Training_NPI_Module_5_Narrated) (about 15 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_NPI_Module_5_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-npi-module-5/Training_NPI_Module_5_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-npi-module-5/Training_NPI_Module_5_Narrated.vtt).
 
 **Also:** the chapter's narrated tour, about 11 minutes: [▶ Watch](../../presentations/watch.html?v=DW_NPI_07_Least_Privilege_Narrated).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-npi-05-opening.png){#fig-tr-npi-05-opening fig-alt="Take Away What It Does Not Need: Module 5. 'Just to make it work' lasts for years. Step 1, List what each app can do: All of it. Step 2, Find the big ones: Like 'write to everything' Step 3, Ask the owner: Keep, shrink or remove? Step 4, Remove the access: Never the app. Some are very powerful: If it can give itself more access, the Privileged Access team takes it."}
 
 ## Introduction (3 minutes)
 
@@ -66,12 +68,14 @@ Read the workbook chapter in this order:
 - [The sweep](../../project-plans/developer-workbooks/non-person-identity/07-least-privilege-for-service-principals.md#the-sweep) and [The check](../../project-plans/developer-workbooks/non-person-identity/07-least-privilege-for-service-principals.md#the-check): NPI-LP-01 to -09, and the four escalation permissions that hand a service principal off whole.
 - [The quarterly owner review](../../project-plans/developer-workbooks/non-person-identity/07-least-privilege-for-service-principals.md#the-quarterly-owner-review): only decisions dated this quarter count.
 
-![How a permission request is approved, from Book 04, Chapter 06: admin consent requests pass a security review and then the approver their tier requires, and application permissions and critical scopes escalate regardless of tier.](../../images/diagrams/b04-access/svg/ch06-approval-chain-by-tier.svg){#fig-ch06-approval-chain-by-tier fig-alt="A top-to-bottom flow. A slate request card, application owner submits, lists scopes by exact name, justification per scope, and a least-privilege analysis. It leads to an amber security review card, governance analyst checks, asking whether delegated permissions can be used and whether a narrower scope is available. The review branches to three cards in a row: green R3, application owner approves with the governance officer informed; amber R2, owner confirms and governance officer approves; red R1, governance officer approves with the CISO notified. A separate red escalation card, application permission or critical scope, treated as R1, with critical scopes needing the governance officer and the CISO, has a dashed arrow labeled forces into the R1 card. All three tier cards lead to a blue grant card: a role holder grants in Entra ID, with Microsoft Graph application permissions granted by a Privileged Role Administrator, logged, and the registry updated."}
+![How a permission request is approved, from Book 04, Chapter 06: admin consent requests pass a security review and then the approver their tier requires, and application permissions and critical scopes escalate regardless of tier.](../../images/diagrams/b04-access/art/ch06-approval-chain-by-tier.png){#fig-ch06-approval-chain-by-tier fig-alt="A top-to-bottom flow. A gray request card, application owner submits, lists scopes by exact name, justification per scope, and a least-privilege analysis. It leads to an orange security review card, governance analyst checks, asking whether delegated permissions can be used and whether a narrower scope is available. The review branches to three cards in a row: green R3, application owner approves with the governance officer informed; orange R2, owner confirms and governance officer approves; red R1, governance officer approves with the CISO notified. A separate red escalation card, application permission or critical scope, treated as R1, with critical scopes needing the governance officer and the CISO, has a dashed arrow labeled forces into the R1 card. All three tier cards lead to a blue grant card: a role holder grants in Entra ID, with Microsoft Graph application permissions granted by a Privileged Role Administrator, logged, and the registry updated."}
 
 ## Unit 3: The plan and the write path (6 minutes)
 
 - [The plan](../../project-plans/developer-workbooks/non-person-identity/07-least-privilege-for-service-principals.md#the-plan): one action per broad grant and per decided change. Only `RemoveAppRole` and `NarrowGrant` write.
 - [The separate write path](../../project-plans/developer-workbooks/non-person-identity/07-least-privilege-for-service-principals.md#the-separate-write-path): the approved hash, seven days, a re-read before each write, and a person with Privileged Role Administrator, never an unattended app.
+
+![Grant the replacement before removing the broad permission.](../../images/diagrams/training/art/tr-npi-05-swap-first.png){#fig-tr-npi-05-swap-first fig-alt="Swap First, Then Remove: So nothing breaks. Step 1, It has the big one: 'Every site' Step 2, Add the small one: 'Only this site' Step 3, Check it is there: Look again. Step 4, Now take the big one away: The app still works. The other way around? The app stops in the gap between the two."}
 
 ## Exercise: Lab 1, fixtures, no tenant (22 minutes)
 

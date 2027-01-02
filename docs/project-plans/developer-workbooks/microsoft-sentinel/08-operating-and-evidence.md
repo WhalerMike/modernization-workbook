@@ -10,8 +10,9 @@ status: draft
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-06-16
-review-status: pending
-last-reviewed: 2026-12-16
+review-status: approved
+reviewed-sha256: 56a20228a2c2b6a8db1301cefcf0f219126b0f19044aa23f1be4e4142790fec8
+last-reviewed: 2027-01-01
 ---
 # Chapter 08 — Operating and Evidence
 
@@ -21,6 +22,8 @@ last-reviewed: 2026-12-16
 ## In this chapter
 The code behind the guide's [G8 Operate and keep evidence](../../../books/guides/sentinel-implementation.md#step-8-operate-and-keep-evidence). `Invoke-SnOperate` compares two snapshots, `Invoke-SnCaseRun` runs every check, and `Invoke-SnEvidence` keeps the record. Lab 1 finds two changes nobody wrote down. Lab 2 compares two snapshots of a test workspace.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sen-08-opening.png){#fig-dw-sen-08-opening fig-alt="Two Changes Nobody Wrote Down: Chapter 8. Find them each month. It reads: Two pictures. Last month, and now. It checks: What is different?. Is there a note about it? You get: A record for the month. Keep the bad ones too. You threw away the old picture: Now nobody can see what changed. Two is what the chapter's lab finds."}
 
 ## Goal and audience
 

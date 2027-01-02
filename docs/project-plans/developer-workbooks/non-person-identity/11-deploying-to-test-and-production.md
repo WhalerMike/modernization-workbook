@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: f9d30a9969bd0c1ba39f7a291261b0a5795be11d3c48508d3d2f7bfe07fc903b
-last-reviewed: 2026-12-02
+reviewed-sha256: 7df59ae5865ef31f107dac3b3b1abe52bfa3f6ac649992ccbb5d7e4e2e0ab0b9
+last-reviewed: 2027-01-01
 ---
 # Chapter 11 — Deploying to Test and Production
 
@@ -38,6 +38,8 @@ The runbook that takes the kit from the second lab of Chapters 01 to 10 to a liv
 ## Status: a runbook nobody has run against a live tenant
 This chapter is new and approved. Nobody has run it against a live tenant, subscription or forest. The commands that call Microsoft Graph, Azure and Active Directory follow Microsoft Learn and the earlier chapters' code, and the kit's new scripts have been run only in fixture mode, against a fictional test and production tenant served by a fake. Every live result below is labeled **Expected**: it is what the code and Learn say should happen, not something anyone has seen. The output labeled **Dry run, November 2, 2026** is real: the kit's scripts printed it on that date, on the kit's fixtures.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-npi-11-opening.png){#fig-dw-npi-11-opening fig-alt="Ten Pieces, One Order: Chapter 11. Each step can be undone. Step 1, Is it ready? A check that only reads. Step 2, The list and the owners: Nothing breaks. Step 3, The rules: They start small. Step 4, Undo it: Practice in test. Step 5, Now for real: Only the settings file changes. One of these rules has no 'only watch' setting: When it is on, it is on. So try it on one app first. That rule is the app management policy."}
 
 ## Goal and audience
 

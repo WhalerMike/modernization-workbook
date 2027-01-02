@@ -19,6 +19,7 @@
 slug: attribute-driven-migration
 title: "Attribute-Driven Migration: The Cross-Track Attribute Foundation"
 short_title: "Attribute-Driven Migration"
+opening_image: pl-adm-opening
 subtitle: "A sample project plan for the attribute foundation the HR, Intune, Arc and non-person identity tracks share: one schema, one writer per attribute, attributes proven before anything reads them, and the OU tree retired once nothing depends on it"
 description: "A sample PMP-style project plan for the cross-track foundation of the Attribute-Driven Migration companion guide and its two technical deep-dive decks: reading the OU tree, the attribute schema and AD-to-Entra mapping, the coded extension-attribute slots, proving the attributes, sync, the dynamic group library with its guards, administrative units, Conditional Access personas, device and server targeting conventions, PIV binding, the mover proof, cut-over and the OU tree's retirement, and drift. Handoffs to the track plans and the program's gates are linked milestones with computed margins; every decision has an owner and a decide-by week."
 plan_type: "Project"

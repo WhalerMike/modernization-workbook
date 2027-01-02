@@ -11,6 +11,8 @@ toc: true
 
 The everyday help desk and audit tasks of Book 15, Chapter 12, moved from emails under standing administrator rights to typed requests and read-only schedules: a typed change applied only with its approved hash, the pending admin consent review, the morning synchronization, role and log-forwarding checks on the platform host, and ServiceNow requests approved in SailPoint and worked by a pipeline that hands a one-time secret to one person on a separate channel.
 
+![The topic in one picture.](../images/diagrams/site/art/st-helpdesk-opening.png){#fig-topic-help-desk-automation fig-alt="A Help Desk Nobody Can Trick: Most of its work should not need a person with all the keys. Today: An email asks. Someone does it. Who really sent it?; The desk has too many keys. Better: A form asks. A machine does it. The right person says yes; The machine has one small key; There is a record. Some work still needs a person: Is it really you? A machine should not answer that alone."}
+
 Work down the page: understand the design, plan it, build it, learn it, watch it, download it, and keep the evidence. [All topics](index.md) lists the others.
 
 ## Understand {#understand}

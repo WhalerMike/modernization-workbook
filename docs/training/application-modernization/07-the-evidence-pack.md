@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 18"
 series-order: 7
 review-status: approved
-reviewed-sha256: 4445f41f00e6976d01d9f1c3bab4192f65c464d24455bd58a43aa26b7434373a
-last-reviewed: 2026-12-02
+reviewed-sha256: c39d77faf33c6df6cf15baa6fd6d125823354b1b11a14b138dcfd3192ef06673
+last-reviewed: 2027-01-01
 ---
 # Module 7: The evidence pack {.unnumbered}
 
 *Part of the [Application Modernization learning path](index.md). Book 18, [Appendix A, WP6](../../books/b18-application-modernization/appendix-a-identity-remediation-work-packages.md#wp6-post-change-test). Workbook [Chapter 07](../../project-plans/developer-workbooks/application-modernization/07-the-post-change-test-and-the-evidence-pack.md). About 55 minutes.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-am-07-opening.png){#fig-tr-am-07-opening fig-alt="It Broke. Was That Us? Module 7. Look at the days before the change too. It was there before: An old problem. Do not undo your change; Fix it on its own. It is new: It started with your change. Did you expect it?; Say why, in writing; If not, go back. Then seal the folder: If someone changes a file later, you can tell."}
 
 ## Introduction (3 minutes)
 

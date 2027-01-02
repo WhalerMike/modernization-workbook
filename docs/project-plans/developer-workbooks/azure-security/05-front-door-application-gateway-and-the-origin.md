@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: a2ace7a543b5dc49ab1b2789150e9d88aa732b092455816cf61dd306e090e0ad
-last-reviewed: 2026-12-02
+reviewed-sha256: 0d91ac1daec4d107220a590f42b8e8f5aad4d6d3f71caf4cfa19a8a0c3603364
+last-reviewed: 2027-01-01
 ---
 # Chapter 05 — Front Door, Application Gateway and the Origin
 
@@ -33,6 +33,8 @@ The code behind the guide's [Step 5, Front Door and Application Gateway](../../.
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-azs-05-opening.png){#fig-dw-azs-05-opening fig-alt="Can They Walk Around the Front Door? Chapter 5. Your server must say no to everyone else. It reads: Each server in the back. Who can reach it? It checks: Only our Front Door?. The tag says: a Front Door; The header says: ours. You get: The open ones. And what to test by hand. Anyone can have a Front Door: So check for yours, by its ID. The tag is the AzureFrontDoor.Backend service tag. The header is X-Azure-FDID."}
 
 ## Goal and audience
 

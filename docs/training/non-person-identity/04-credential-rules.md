@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Books 04, 17"
 series-order: 4
 review-status: approved
-reviewed-sha256: 05db063033d5eae3c4a62ab0f2736f819dcfe6bca8821411fbc157db770ffc9c
-last-reviewed: 2026-12-02
+reviewed-sha256: 2721696fdc006eafea050ed49b7c18aee4131d4e7379967fd72a8dd0089c802e
+last-reviewed: 2027-01-01
 ---
 # Module 4: Set the credential rules {.unnumbered}
 
@@ -17,6 +17,8 @@ last-reviewed: 2026-12-02
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_NPI_Module_4.pptx) · [▶ Watch](../../presentations/watch.html?v=Training_NPI_Module_4_Narrated) (about 14 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_NPI_Module_4_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-npi-module-4/Training_NPI_Module_4_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-npi-module-4/Training_NPI_Module_4_Narrated.vtt).
 
 **Also:** the chapter's narrated tour, about 11 minutes: [▶ Watch](../../presentations/watch.html?v=DW_NPI_04_App_Policy_Rotation_Narrated).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-npi-04-opening.png){#fig-tr-npi-04-opening fig-alt="Set the Rules for Keys: Module 4. The tenant can say no for you. Step 1, Read the rules we have: Do not loosen any. Step 2, Block new passwords: For new apps. Step 3, Limit new certificates: 180 days at most. Step 4, Plan each renewal: With the owner. Apps that already have a password keep working: The rule stops new ones. You still have to replace the old ones."}
 
 ## Introduction (3 minutes)
 
@@ -63,7 +65,7 @@ Read the workbook chapter in this order:
 - [Rotation: the plan](../../project-plans/developer-workbooks/non-person-identity/04-app-management-policies-and-certificate-rotation.md#rotation-the-plan): each step, and NPI-ROT-01 to -07.
 - [The separate write path](../../project-plans/developer-workbooks/non-person-identity/04-app-management-policies-and-certificate-rotation.md#the-separate-write-path): the bodies it allows, and the prechecks before each write.
 
-![A workload identity uses a managed identity where it runs on Azure or an Arc-enabled server, federation where its platform issues trusted tokens, and otherwise a vaulted certificate; new client secrets are blocked. The agent version is Book 17, Chapter 06's credential order.](../../images/diagrams/guides/svg/workload-credential-order.svg){#fig-workload-credential-order fig-alt="A decision diagram that reads from the top. An amber question asks: Does the workload run on Azure or an Arc-enabled server? A green arrow labeled yes leads right to a green box, First choice, managed identity: Azure manages and rotates the credential; nobody can read it. An arrow labeled no leads down to a second amber question: Does its platform issue tokens Entra ID can trust? A green arrow labeled yes leads right to a green box, Second choice, workload identity federation: no stored secret; issuer and subject recorded and approved. An amber arrow labeled no leads down to an amber box, Third choice, certificate: key in Key Vault or an HSM; new ones capped at 180 days by policy; rotated, then uploaded to the app. A dashed red arrow labeled exception only leads down to a red box, Client secret: new secrets blocked by the app management policy; documented exception only."}
+![A workload identity uses a managed identity where it runs on Azure or an Arc-enabled server, federation where its platform issues trusted tokens, and otherwise a vaulted certificate; new client secrets are blocked. The agent version is Book 17, Chapter 06's credential order.](../../images/diagrams/guides/art/npi-impl-key-order.png){#fig-workload-credential-order fig-alt="Which Key Should It Use? Start at the top. Go down only if you must. No key at all: A managed identity. The platform takes care of it. A promise from another platform: A federated credential. Still no key to store. A certificate: In a vault, 180 days at most, with a date to renew it. A password (client secret): Only with a yes from two offices. Six months at most. In AWS and Oracle Cloud, it is the same idea: Use the platform's own ID. Saved keys are the exception. The two offices are the identity governance office and the CISO. 180 days is the workbook's recommended cap for new certificates."}
 
 ## Exercise: Lab 1, fixtures, no tenant (25 minutes)
 

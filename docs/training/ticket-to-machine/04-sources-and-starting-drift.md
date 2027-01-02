@@ -8,14 +8,16 @@ research-book: "Books 13, 15"
 series-order: 4
 date-modified: 2026-11-01
 review-status: approved
-reviewed-sha256: 76db1c7cf05946fe5f28e39ccac5841e3507c91cc167cbd9f4861c8bd40d7aee
-last-reviewed: 2026-12-02
+reviewed-sha256: 2f52a52ce3b676e4e7b726ba387d534350f504a7ef93f55490e35cc58ef04192
+last-reviewed: 2027-01-01
 ---
 # Ticket-to-Machine, Module 4: Sources and the Starting Drift {.unnumbered}
 
 **Learning path:** [Ticket-to-Machine on ServiceNow and SailPoint](index.md) · Module 4 of 7 · 45 minutes · Guide [Gate 3](../../books/guides/ttm-servicenow-sailpoint.md#step-3-connect-the-sources-and-measure-the-starting-drift) · Workbook [Chapter 06](../../project-plans/developer-workbooks/ticket-to-machine/06-drift-reconciliation.md)
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_TTM_Module_4.pptx) · [▶ Watch](../../presentations/watch.html?v=Training_TTM_Module_4_Narrated) (about 14 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_TTM_Module_4_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-ttm-module-4/Training_TTM_Module_4_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-ttm-module-4/Training_TTM_Module_4_Narrated.vtt).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-ttm-04-opening.png){#fig-tr-ttm-04-opening fig-alt="How Far Off Are We Today? Module 4. Count first. Fix second. Step 1, Ask HR: Who works here? Step 2, Ask the directory: Who has an account? Step 3, Line them up: By employee number. Step 4, Write down the number: This is where you start. Two counts that looked at different things: Cannot be compared. The tool will say no."}
 
 ## Unit 1: Introduction
 
@@ -49,7 +51,7 @@ SailPoint aggregates HR as the authoritative source, connects Entra ID and Activ
 - [Book 03, Chapter 11: drift between HR and the directory](../../books/b03-hr-identity/11-drift-metrics-and-evidence.md#drift-between-hr-and-the-directory), for the drift classes and their severities.
 - The implementation example's [Build 3](../../books/guides/snow-sailpoint-integration-kit.md#build-3-drift-reconciliation).
 
-![Where the starting drift comes from, from Book 13, Chapter 02: five sources make the estate diverge from the record, silently, until a scheduled comparison turns the divergence into a classified finding.](../../images/diagrams/b13-governance/svg/ch02-drift-sources.svg){#fig-ch02-drift-sources fig-alt="Five numbered red cards in a row, grouped as where drift comes from: 1, unauthorized change, an attacker or an honest mistake; 2, change not written back, approved or urgent but never recorded; 3, provider change, updates made outside your view; 4, facts decay, people move and roles end; 5, tool and agent updates, new versions and new defaults. All five point to a wide red card: the estate diverges from the authoritative record, and systems keep reporting what they were told, not what is true. From that card a dashed red arrow leads to a red pill reading no comparison: no alarm, no error. A violet arrow leads to a violet card, scheduled comparison against the record, naming the baseline (CM-2), change records (CM-3), settings (CM-6) and the monitoring strategy (CA-7), which leads to a green card, classified finding: class, severity, owner and evidence."}
+![Where the starting drift comes from, from Book 13, Chapter 02: five sources make the estate diverge from the record, silently, until a scheduled comparison turns the divergence into a classified finding.](../../images/diagrams/b13-governance/art/ch02-drift-sources.png){#fig-ch02-drift-sources fig-alt="Where drift comes from: five ways the estate moves away from the record. A change nobody approved, by an attacker or by mistake. A change nobody wrote down, approved by phone and then forgotten. The provider changed it, with a new default in the cloud. The facts got old, because a person moved or left. A tool updated itself: new version, new behavior. The estate no longer matches the record, and no alarm goes off, because nothing is comparing them. The way out is to compare on a schedule, as CM-2, CM-3, CM-6 and CA-7 together require: each difference becomes a finding with a class, a severity and an owner."}
 
 ## Unit 3: Run over run
 

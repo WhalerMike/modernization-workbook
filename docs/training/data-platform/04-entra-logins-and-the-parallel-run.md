@@ -8,14 +8,16 @@ research-book: "Book 06"
 series-order: 4
 date-modified: 2026-11-25
 review-status: approved
-reviewed-sha256: ed515da9fe58cecd8f06a03872cf988bc265d1ba991eb9849976cb6080532599
-last-reviewed: 2026-12-02
+reviewed-sha256: 61fecccda202c43379fe0210a6c58dc547289507b23683d8fe5fecbbd06c1e3d
+last-reviewed: 2027-01-01
 ---
 # Data Platform, Module 4: Entra Logins and the Parallel Run {.unnumbered}
 
 **Learning path:** [Data Platform and SQL Server Identity](index.md) · Module 4 of 10 · 60 minutes · Runbook [R05](../../books/b06-data-platform/r05-login-migration-and-parallel-run.md) · Workbook [Chapter 04](../../project-plans/developer-workbooks/sql-server-identity/04-entra-logins-and-the-parallel-run.md)
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-dp-module-4) · [▶ Watch](../../presentations/watch.html?v=Training_DP_Module_4_Narrated) (about 12 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_DP_Module_4_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-dp-module-4/Training_DP_Module_4_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-dp-module-4/Training_DP_Module_4_Narrated.vtt).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-dp-04-opening.png){#fig-tr-dp-04-opening fig-alt="New Beside Old, Then Turn the Old One Off: Module 4. In this order, every time. Step 1, Make the new login: Next to the old one. Step 2, Use it for real: Does it work? Step 3, Turn the old one off: Do not delete it. Step 4, Wait 30 days: Is anything still asking? Step 5, Now delete it. Something broke? Turn the old one back on. That is why you kept it."}
 
 ## Unit 1: Introduction
 

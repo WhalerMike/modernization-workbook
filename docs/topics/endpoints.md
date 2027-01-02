@@ -11,6 +11,8 @@ toc: true
 
 Devices and servers after Group Policy: the hybrid-join trap, Intune-first onboarding, the governed, manual and retrofit paths, the GPO sunset and policy migration to Intune, servers under Azure Arc and Ansible, content delivery without branch distribution points, and operating and evidencing the fleet.
 
+![The topic in one picture.](../images/diagrams/guides/art/intune-track-opening.png){#fig-topic-endpoints fig-alt="Chapter overview. Move PCs Off Group Policy: A PC should get its rules from what it is. Part 1, Ready: Gate 0. What PCs do we have?; Who may change things? Part 2, Name it: Gate 1. Tag it when you buy it; One service writes the facts. Part 3, Aim: Gate 2. Rules pick the PCs; One policy per setting. Part 4, Move: Gates 3 to 5. Watch first; One office at a time; Know how to go back. Part 5, Run: Gate 6. Clean out old PCs; Check each week. Not every PC can come: Too old, or not supported? (Give it another plan, and an end date). Turn off the old rule only after the new one works."}
+
 Work down the page: understand the design, plan it, build it, learn it, watch it, download it, and keep the evidence. [All topics](index.md) lists the others.
 
 ## Understand {#understand}

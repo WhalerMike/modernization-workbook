@@ -11,6 +11,8 @@ toc: true
 
 DNS as the control plane: the split-brain problem, NIST SP 800-81 and federal requirements, leaving Active Directory DNS, encrypted DNS and rogue DHCP at the edge, DNSSEC, cloud private endpoints and IPAM consistency across Azure, AWS and Oracle Cloud, platform selection, and operating the naming plane with evidence.
 
+![The topic in one picture.](../images/diagrams/guides/art/exp-ddi-opening.png){#fig-topic-dns-dhcp-ipam fig-alt="Chapter overview. What Must This Platform Do? DNS, DHCP and the list of addresses. Ask before you buy. Part 1, Why: The rules ask for it. No rule names a product; The rules name what it must do. Part 2, What: Four jobs. Answer names, and sign them; Block bad names; Know every address; Write it all down. Part 3, Proof: Check it yourself. Look it up at the source. Part 4, Who: Share the work. Each team gets its own part. Three short names: DNS (Turns a name into an address); DHCP (Gives each PC an address); IPAM (The list of all addresses). This page does not pick a product. It tells you what to ask."}
+
 Work down the page: understand the design, plan it, build it, learn it, watch it, download it, and keep the evidence. [All topics](index.md) lists the others.
 
 ## Understand {#understand}

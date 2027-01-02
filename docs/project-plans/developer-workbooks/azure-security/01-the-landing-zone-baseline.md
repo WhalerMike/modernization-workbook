@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 2d700be592f26e4576167caf981a0af15d472869663de6ffd5943e55b73c11eb
-last-reviewed: 2026-12-02
+reviewed-sha256: 68345e81720cc5fb1cea4a8b54084adbf045377cc16b69e837c09c95eee27ff3
+last-reviewed: 2027-01-01
 ---
 # Chapter 01 — The Landing-Zone Baseline
 
@@ -33,6 +33,8 @@ The code behind the guide's [Step 1, the landing-zone security baseline](../../.
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-azs-01-opening.png){#fig-dw-azs-01-opening fig-alt="Is the Base Still Right? Chapter 1. Read it back each week, the same way. It reads: The top of Azure. Who can make new parts?; Where do new ones land? It checks: What we decided. Are the rules on?; Do the logs go to one place? You get: A list of what is wrong. In a dated folder. Are you in the right tenant? The code asks first. So should you."}
 
 ## Goal and audience
 

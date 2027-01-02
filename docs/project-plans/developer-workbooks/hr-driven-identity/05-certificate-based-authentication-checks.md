@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 428eff4783e25f1eb48dd9d4b4b141ef870a27628031e1357965855f62c118ca
-last-reviewed: 2026-12-02
+reviewed-sha256: 78e362635200ee88fccb56fe8a94b123b7d0af8c3542527f4a8168e9998e25b1
+last-reviewed: 2027-01-01
 ---
 # Chapter 05 — Certificate-Based Authentication Checks
 
@@ -33,6 +33,8 @@ The checks behind the guide's Gate 5, "CBA trusts the issuing CAs with CRLs," an
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-hr-05-opening.png){#fig-dw-hr-05-opening fig-alt="Is This Card Still Good? Chapter 5. Entra has to get the list of canceled cards. It reads: The lists of canceled cards. One for each card maker. It checks: Can Entra get it?. Is it too big?; Is it too slow?; Is one missing? You get: A yes or no for each. Before it breaks. The list grew too big: Then Entra cannot use it. Fix it before that day. The lists are certificate revocation lists, CRLs, one for each issuing certification authority. What happens when a CRL can't be read depends on the tenant's CRL validation setting."}
 
 ## Goal and audience
 

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="628" viewBox="0 0 1536 628" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Say Where an App Can Sign In From</title>
+<desc id="figure-desc">Say Where an App Can Sign In From: Module 6. This rule can only block. Step 1, Name the apps: One by one, not by group. Step 2, Only report: It writes down what it would block. Step 3, A person reads the report: Is every app clear? Step 4, Turn it on: One small ring at a time. An app was going to be blocked? Do not turn it on. Find out why first.</desc>
+<metadata id="figure-record">
+  <fmw:id>training/tr-npi-06-opening</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/training/non-person-identity/06-conditional-access.md</fmw:used-in>
+  <fmw:source>docs/training/non-person-identity/06-conditional-access.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="628" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Say Where an App Can Sign In From</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Module 6. This rule can only block.</text>
+</g>
+<g id="name-the-apps-134" data-name="name-the-apps-134">
+<rect x="35" y="136" width="341" height="313" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="339" height="311.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="339" height="310" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="74" cy="174" r="25" fill="#5b6f8c"/>
+<text x="74" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(159.5 186) scale(1.92)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-slate)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="205.5" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f" text-anchor="middle">Name the apps</text>
+<text x="205.5" y="369.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44" text-anchor="middle">One by one, not by group</text>
+</g>
+<g id="only-report-134" data-name="only-report-134">
+<rect x="410" y="136" width="341" height="313" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="411" y="135.5" width="339" height="311.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="411" y="134" width="339" height="310" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="449" cy="174" r="25" fill="#1158dc"/>
+<text x="449" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<g id="icon-fluent-eye-48-filled-1" data-fmw-icon="fluent/eye_48_filled.svg" data-fmw-icon-sha256="d619fac91ab219c880d649d5ee251267cceb6662c4bf1f01f6b40814be35e174" transform="translate(526.07 177.57) scale(2.26780)" fill="url(#ci-blue)"><path d="M41.56 26.13a1.25 1.25 0 0 0 2.38-.76C43.85 25.1 38.84 10 24 10S4.15 25.1 4.06 25.37c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></g>
+<text x="580.5" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8" text-anchor="middle">Only report</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" text-anchor="middle"><tspan x="580.5" y="369.05" font-weight="400" fill="#1f2a44">It writes down what it</tspan><tspan x="580.5" y="399.13" font-weight="400" fill="#1f2a44">would block</tspan></text>
+</g>
+<g id="a-person-reads-the-report-134" data-name="a-person-reads-the-report-134">
+<rect x="785" y="136" width="341" height="313" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="786" y="135.5" width="339" height="311.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="786" y="134" width="339" height="310" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<circle cx="824" cy="174" r="25" fill="#d96a10"/>
+<text x="824" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(909.5 186) scale(1.92)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#cf5200" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#cf5200" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" text-anchor="middle"><tspan x="955.5" y="328" font-weight="700" fill="#a04a00">A person reads the</tspan><tspan x="955.5" y="359.05" font-weight="700" fill="#a04a00">report</tspan></text>
+<text x="955.5" y="400.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44" text-anchor="middle">Is every app clear?</text>
+</g>
+<g id="turn-it-on-134" data-name="turn-it-on-134">
+<rect x="1160" y="136" width="341" height="313" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1161" y="135.5" width="339" height="311.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1161" y="134" width="339" height="310" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<circle cx="1199" cy="174" r="25" fill="#0a7a4b"/>
+<text x="1199" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<g id="icon-fluent-lock-closed-48-filled-1" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(1276.07 177.57) scale(2.26780)" fill="url(#ci-green)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text x="1330.5" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540" text-anchor="middle">Turn it on</text>
+<text x="1330.5" y="369.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44" text-anchor="middle">One small ring at a time</text>
+</g>
+<g id="an-app-was-going-to-be-blocked-36-480" data-name="an-app-was-going-to-be-blocked-36-480">
+<rect x="35" y="482" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="481.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="480" width="1464" height="126" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(48.86 494.86) scale(1.92270)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="152" y="550.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">An app was going to be blocked?</text>
+<text x="152" y="587.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Do not turn it on. Find out why first.</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M378 289L393.7 289" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M391.5 278.0L408.0 289.0L391.5 300.0Z" fill="#5b6f8c"/>
+<path d="M753 289L768.7 289" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M766.5 278.0L783.0 289.0L766.5 300.0Z" fill="#5b6f8c"/>
+<path d="M1128 289L1143.7 289" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1141.5 278.0L1158.0 289.0L1141.5 300.0Z" fill="#5b6f8c"/>
+</g>
+</svg>

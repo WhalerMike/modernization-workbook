@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="628" viewBox="0 0 1536 628" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Some Still Need Kerberos</title>
+<desc id="figure-desc">Some Still Need Kerberos: Module 8. Let Windows look after the password. Step 1, A plain account: A password nobody changes. Step 2, Move it to a gMSA or dMSA: Windows changes it. Step 3, Put it on the island list: With an end date. Step 4, One day, move it off: Then AD can go. This is a stop on the way: These accounts only work while Active Directory is running.</desc>
+<metadata id="figure-record">
+  <fmw:id>training/tr-npi-08-opening</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/training/non-person-identity/08-gmsa-dmsa-and-the-kerberos-island.md</fmw:used-in>
+  <fmw:source>docs/training/non-person-identity/08-gmsa-dmsa-and-the-kerberos-island.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="628" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Some Still Need Kerberos</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Module 8. Let Windows look after the password.</text>
+</g>
+<g id="a-plain-account-134" data-name="a-plain-account-134">
+<rect x="35" y="136" width="341" height="313" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="339" height="311.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="339" height="310" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<circle cx="74" cy="174" r="25" fill="#c81e1e"/>
+<text x="74" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<g id="icon-fluent-person-warning-48-filled-1" data-fmw-icon="fluent/person_warning_48_filled.svg" data-fmw-icon-sha256="98d7bb7b2d83c50b47ad0e3e7f9a38f0803c5549a46588569864cce9153b62c9" transform="translate(151.07 177.57) scale(2.26780)" fill="url(#ci-red)"><path d="M24 4a10 10 0 1 0 0 20 10 10 0 0 0 0-20M12.25 28A4.25 4.25 0 0 0 8 32.25V33c0 3.76 1.94 6.57 4.92 8.38 2.47 1.5 5.64 2.33 9.1 2.56-.08-.8.06-1.66.46-2.46L29.22 28zm31.24 18h-17a2.5 2.5 0 0 1-2.23-3.62l8.5-17a2.5 2.5 0 0 1 4.47 0l8.5 17A2.5 2.5 0 0 1 43.49 46M36 31a1 1 0 1 0-2 0v6a1 1 0 1 0 2 0zm-1 11.25a1.25 1.25 0 1 0 0-2.5 1.25 1.25 0 0 0 0 2.5"/></g>
+<text x="205.5" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616" text-anchor="middle">A plain account</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" text-anchor="middle"><tspan x="205.5" y="369.05" font-weight="400" fill="#1f2a44">A password nobody</tspan><tspan x="205.5" y="399.77" font-weight="400" fill="#1f2a44">changes</tspan></text>
+</g>
+<g id="move-it-to-a-gmsa-or-dmsa-134" data-name="move-it-to-a-gmsa-or-dmsa-134">
+<rect x="410" y="136" width="341" height="313" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="411" y="135.5" width="339" height="311.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="411" y="134" width="339" height="310" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="449" cy="174" r="25" fill="#1158dc"/>
+<text x="449" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(526.07 177.57) scale(4.53560)" fill="url(#ci-blue)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" text-anchor="middle"><tspan x="580.5" y="328" font-weight="700" fill="#0b3fb8">Move it to a gMSA or</tspan><tspan x="580.5" y="359.05" font-weight="700" fill="#0b3fb8">dMSA</tspan></text>
+<text x="580.5" y="400.1" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="middle">Windows changes it</text>
+</g>
+<g id="put-it-on-the-island-list-134" data-name="put-it-on-the-island-list-134">
+<rect x="785" y="136" width="341" height="313" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="786" y="135.5" width="339" height="311.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="786" y="134" width="339" height="310" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<circle cx="824" cy="174" r="25" fill="#d96a10"/>
+<text x="824" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<g id="icon-fluent-calendar-ltr-48-filled-1" data-fmw-icon="fluent/calendar_ltr_48_filled.svg" data-fmw-icon-sha256="bd50b4aacec7025e03addee40cfbae64062cc109a9719b76b61f80c25eaf55e0" transform="translate(901.07 177.57) scale(2.26780)" fill="url(#ci-orange)"><path d="M6 12.25C6 8.8 8.8 6 12.25 6h23.5C39.2 6 42 8.8 42 12.25V14H6zm0 4.25v19.25C6 39.2 8.8 42 12.25 42h23.5C39.2 42 42 39.2 42 35.75V16.5zm12 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m6 2.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M15.5 34a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0"/></g>
+<text x="955.5" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00" text-anchor="middle">Put it on the island list</text>
+<text x="955.5" y="369.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="middle">With an end date</text>
+</g>
+<g id="one-day-move-it-off-134" data-name="one-day-move-it-off-134">
+<rect x="1160" y="136" width="341" height="313" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1161" y="135.5" width="339" height="311.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1161" y="134" width="339" height="310" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<circle cx="1199" cy="174" r="25" fill="#0a7a4b"/>
+<text x="1199" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(1284.5 186) scale(1.92)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-green)"/></g>
+<text x="1330.5" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540" text-anchor="middle">One day, move it off</text>
+<text x="1330.5" y="369.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="middle">Then AD can go</text>
+</g>
+<g id="this-is-a-stop-on-the-way-36-480" data-name="this-is-a-stop-on-the-way-36-480">
+<rect x="35" y="482" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="481.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="480" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-map-24-filled-1" data-fmw-icon="fluent/map_24_filled.svg" data-fmw-icon-sha256="43424810d4514c8017251cb40b8856878fdf9cc8463ad8f958afded2ab12165c" transform="translate(48.86 494.86) scale(3.84540)" fill="url(#ci-purple)"><path d="M8.5 4.36v12.46l-4.32 3.04a.75.75 0 0 1-1.17-.5L3 19.24V8.62q0-.33.24-.55L3.32 8zm12.5.29v10.73q0 .33-.24.55l-.08.07-5.18 3.64V7.17l4.32-3.03a.75.75 0 0 1 1.17.5m-11-.3 4 2.82v12.47l-4-2.82z"/></g>
+<text x="152" y="550.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">This is a stop on the way</text>
+<text x="152" y="587.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">These accounts only work while Active Directory is running</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M378 289L393.7 289" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M391.5 278.0L408.0 289.0L391.5 300.0Z" fill="#5b6f8c"/>
+<path d="M753 289L768.7 289" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M766.5 278.0L783.0 289.0L766.5 300.0Z" fill="#5b6f8c"/>
+<path d="M1128 289L1143.7 289" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1141.5 278.0L1158.0 289.0L1141.5 300.0Z" fill="#5b6f8c"/>
+</g>
+</svg>

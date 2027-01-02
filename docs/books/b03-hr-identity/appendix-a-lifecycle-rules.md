@@ -37,9 +37,9 @@ Furlough, leave without pay, suspension and similar nonpay or nonduty statuses (
 
 ## Precedence
 
-When two personnel actions for one person land in the same processing cycle, order them by effective date and then apply these rules:
-
 ![Event precedence: a separation wins; a worker-type change is applied before a mover; nonpay status restricts but never disables as a leaver; corrections and cancellations re-derive from the corrected record.](../../images/diagrams/b03-hr-identity/art/appa-event-precedence.png){fig-alt="Events for one person in one cycle are ordered by effective date and then by four rules. Rule 1, separation present: the leaver wins, and pending mover and conversion changes are dropped and logged. Rule 2, worker type changed: apply the conversion first, then evaluate the mover. Rule 3, nonpay or nonduty status: restrict, and never disable as a leaver. Rule 4, correction or cancellation: work it out again from the corrected record, and reverse with evidence."}
+
+When two personnel actions for one person land in the same processing cycle, order them by effective date and then apply these rules:
 
 ## Rescinded offers and cancellations
 

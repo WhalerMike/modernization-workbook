@@ -10,8 +10,9 @@ status: draft
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-06-15
-review-status: pending
-last-reviewed: 2026-12-15
+review-status: approved
+reviewed-sha256: 3cecef0e6cf75ba6edcd64b98f9451453961c01ce222c6ab023f4aab71c6ac89
+last-reviewed: 2027-01-01
 ---
 # Chapter 01 — What the Agency Owns
 
@@ -21,6 +22,8 @@ last-reviewed: 2026-12-15
 ## In this chapter
 The code behind the guide's [G1 Record what the agency owns](../../../books/guides/security-tool-selection-implementation.md#step-1-record-what-the-agency-owns). `Export-TsSnapshot` writes a dated snapshot, and `Invoke-TsInventory` checks the tool register against it. Lab 1 finds an owned tool nobody listed and a tool nobody owns. Lab 2 reads a test tenant's licenses.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sts-01-opening.png){#fig-dw-sts-01-opening fig-alt="The Tool You Forgot You Own: Chapter 1. Look at the licenses, not at your memory. It reads: Our list of tools. And the licenses in the tenant. It checks: Do they agree?. Did we forget one?; Does someone own each one? You get: A list that is right. And what is not turned on. It is in the license: That does not mean it works."}
 
 ## Goal and audience
 

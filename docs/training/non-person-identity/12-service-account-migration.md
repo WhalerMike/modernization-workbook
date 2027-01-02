@@ -7,7 +7,7 @@ research-type: training module
 research-book: "Books 02, 04"
 series-order: 12
 review-status: approved
-reviewed-sha256: a7c15ea8421b8dfefd81f9c1b7b7dff5ef1fc7356e344bf199fea372a41dd235
+reviewed-sha256: 0db0e77feee24a0765cd7d175fb1d7dc8e44741a3a063fa71c24b6832202db10
 last-reviewed: 2027-01-01
 ---
 # Module 12: Migrate a service account, from a user account to a gMSA, a dMSA or Microsoft Entra {.unnumbered}
@@ -17,6 +17,8 @@ last-reviewed: 2027-01-01
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-npi-module-12) · [▶ Watch](../../presentations/watch.html?v=Training_NPI_Module_12_Narrated) (about 15 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_NPI_Module_12_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-npi-module-12/Training_NPI_Module_12_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-npi-module-12/Training_NPI_Module_12_Narrated.vtt).
 
 **Also:** the guide's narrated deck, about 27 minutes, with captions: [▶ Watch](../../presentations/watch.html?v=Guide_Service_Account_Migration_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Guide_Service_Account_Migration_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/guide-service-account-migration/Guide_Service_Account_Migration_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/guide-service-account-migration/Guide_Service_Account_Migration_Narrated.vtt). The deck: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Guide_Service_Account_Migration.pptx) · [Narrated deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Guide_Service_Account_Migration_Narrated.pptx).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-npi-12-opening.png){#fig-tr-npi-12-opening fig-alt="Move One Account by Hand: Module 12. So you know what the script does. Step 1, Make the new one. Step 2, Test it on each server: It must say 'True' Step 3, Switch the service: In one quiet hour. Step 4, Watch for 30 days: Nobody uses the old one? Step 5, Turn the old one off: Delete it much later. It said 'False'? Stop. Fix that server before you switch."}
 
 ## Introduction (3 minutes)
 

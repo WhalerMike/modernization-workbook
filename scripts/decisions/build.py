@@ -37,6 +37,7 @@ from __future__ import annotations
 import argparse
 import datetime as dt
 import functools
+import html
 import re
 import sys
 from pathlib import Path
@@ -67,6 +68,16 @@ class DecisionError(Exception):
 
 
 @functools.cache
+def site_image(name: str, caption: str, folder: str = "site") -> list[str]:
+    """A picture on this generated page; the alt text is the master's description."""
+    master = (ROOT / f"docs/images/diagrams/{folder}/masters/{name}.svg").read_text(encoding="utf-8")
+    found = re.search(r"<desc[^>]*>(.*?)</desc>", master, re.S)
+    if not found or "<fmw:status>approved" not in master:
+        raise SystemExit(f"{name}.svg has no description or isn't approved")
+    alt = html.unescape(found.group(1)).replace('"', "'")
+    return [f'![{caption}](../images/diagrams/{folder}/art/{name}.png){{#fig-{name} fig-alt="{alt}"}}', ""]
+
+
 def render_rules():
     """The site's render list (_quarto.yml), as the Word bundle builder reads it."""
     sys.path.insert(0, str(ROOT / "scripts"))
@@ -223,6 +234,7 @@ def render(entries: list[dict], plans: list[dict], titles: dict[str, str]) -> st
         f"{counts['proposed']} proposed. {editorial} of the entries are editorial. Below them are the **{plan_count}** "
         f"decision points the sample project plans leave to the agency that adopts them.",
         "",
+        *site_image("st-decisions-opening", "What each entry tells you."),
         "::: {.callout-note}",
         "## How to read the basis",
         "- **External requirement:** a federal requirement chose for us: a statute, an OMB memorandum, a CISA directive, "

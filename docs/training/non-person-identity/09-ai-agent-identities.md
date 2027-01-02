@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Books 04, 17"
 series-order: 9
 review-status: approved
-reviewed-sha256: 3dac145e5a7669fa27ce99079ac09e1ddfd859227ef65a6ae73317781b7b1705
-last-reviewed: 2026-12-02
+reviewed-sha256: 5c12435123aadd9961cb98627327d22706d60df58d888bef9afcdf900c30a008
+last-reviewed: 2027-01-01
 ---
 # Module 9: Govern AI agent identities {.unnumbered}
 
@@ -17,6 +17,8 @@ last-reviewed: 2026-12-02
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_NPI_Module_9.pptx) · [▶ Watch](../../presentations/watch.html?v=Training_NPI_Module_9_Narrated) (about 15 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_NPI_Module_9_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-npi-module-9/Training_NPI_Module_9_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-npi-module-9/Training_NPI_Module_9_Narrated.vtt).
 
 **Also:** the chapter's narrated tour, about 12 minutes: [▶ Watch](../../presentations/watch.html?v=DW_NPI_09_AI_Agent_Identities_Narrated).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-npi-09-opening.png){#fig-tr-npi-09-opening fig-alt="AI Agents Are Accounts Too: Module 9. Same rules, and three more. A sponsor: A person who answers for it. A blueprint: The pattern it is made from. It holds the keys. Its own rules: For where and how it signs in. The sponsor left? The new one has ten business days to say yes. After that, the agent is an orphan."}
 
 ## Introduction (3 minutes)
 
@@ -61,7 +63,7 @@ Read the guide's [AI agents](../../books/guides/non-person-identity-implementati
 - The guide's [Orphans](../../books/guides/non-person-identity-implementation.md#orphans): the program's disable-first rule, which Book 17 used for agents first.
 - The guide's [Dangers](../../books/guides/non-person-identity-implementation.md#dangers) row "The agent built by whoever was there".
 
-![The Agent ID object model from Book 17, Chapter 04: a blueprint holds the credentials, its principal in each tenant creates agent identities, and sponsors and owners attach to blueprints and agent identities.](../../images/diagrams/b17-ai-identity/svg/ch04-agent-id-objects.svg){#fig-ch04-agent-id-objects fig-alt="A diagram of Microsoft Entra Agent ID objects. A blue card labeled template, agent identity blueprint: holds the credentials, a federated credential, certificate or secret; inheritable permissions, app roles and publisher; sponsor required. An arrow leads down to a blue card labeled in each tenant, blueprint principal: acquires tokens and creates agent identities; appears in audit logs for the blueprint. Two arrows labeled creates lead to two blue agent identity cards. The first reads: special service principal; no credentials of its own; single-tenant. The second reads: own object ID and permissions; own sponsor. From the second, an amber arrow labeled optional leads to an amber card, agent's user account: optional, one to one with one agent identity; Frontier preview only. A violet card labeled accountability, sponsors and owners, lists: sponsor, business owner, required; owner, technical admin, optional; manager, on the agent's user account. Dashed violet arrows run from it to the blueprint and to an agent identity."}
+![The Agent ID object model from Book 17, Chapter 04: a blueprint holds the credentials, its principal in each tenant creates agent identities, and sponsors and owners attach to blueprints and agent identities.](../../images/diagrams/b17-ai-identity/art/ch04-agent-id-objects.png){#fig-ch04-agent-id-objects fig-alt="One Mold, Many Agents: How Microsoft makes agent IDs. The mold (blueprint): It holds the key: And the access every copy starts with. Copy 1: Agent: It has its own name. Copy 2: Agent: It has its own access. If needed: A user account: For a mailbox. In preview. Lose the key, and you lose every copy: So do not mix important agents with test ones. Every copy must have a sponsor: A person who says why it exists. These are Microsoft Entra Agent ID objects: the agent identity blueprint, agent identities, and the optional agent's user account, which pairs with one agent identity."}
 
 ## Unit 2: The rules as code (14 minutes)
 
@@ -72,6 +74,8 @@ Read the workbook chapter in this order:
 - [The workbook's recommended rules the code holds](../../project-plans/developer-workbooks/non-person-identity/09-ai-agent-identities.md#the-programs-rules-the-code-holds) *(design guidance)*.
 - [The checks](../../project-plans/developer-workbooks/non-person-identity/09-ai-agent-identities.md#the-checks): NPI-AI-01 to -23, the ten business days, and standing privileged roles.
 - [The agent Conditional Access plan and the separate write path](../../project-plans/developer-workbooks/non-person-identity/09-ai-agent-identities.md#the-agent-conditional-access-plan-and-the-separate-write-path).
+
+![Why the blueprint is the credential boundary.](../../images/diagrams/training/art/tr-npi-09-one-leaked-key.png){#fig-tr-npi-09-one-leaked-key fig-alt="One Leaked Key, Every Agent: Why the blueprint matters most. One blueprint: Its password leaks. Agent 1: Open to the thief. Agent 2: Open to the thief. Agent 3: Open to the thief. So give the blueprint no password: Use a managed identity or a federated credential instead. Three agents stand for every agent made from the blueprint."}
 
 ## Exercise: Lab 1, fixtures, no tenant (25 minutes)
 

@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: ca457b635107a9f7f75a1ed444203987bf270a39467a8c1de45f6604929cf679
-last-reviewed: 2026-12-02
+reviewed-sha256: 0a2159fb07a307dd3ec307177ddde0f180031b534e572de19f898073c5b2c781
+last-reviewed: 2027-01-01
 ---
 # Chapter 03 — Arc and the Engine's Identity
 
@@ -22,6 +22,8 @@ last-reviewed: 2026-12-02
 ## In this chapter
 The code behind the verification gate of [Runbook R04](../../../books/b06-data-platform/r04-arc-deployment-and-managed-identity.md#verification-checklist) and the categories [Book 06, Chapter 07](../../../books/b06-data-platform/07-the-authentication-audit.md#the-arc-eligibility-output) defines, for the identity [Chapter 09](../../../books/b06-data-platform/09-what-arc-provides-to-sql-server.md) explains and the sequence [Chapter 10](../../../books/b06-data-platform/10-arc-deployment-sequencing.md) sets. You start with what Learn says each SQL Server version needs, then read `Get-SqlArcCategory` and its cloud check. Lab 1 joins Chapter 02's audit to fictional Arc results, shows a snapshot from an unrecorded cloud refused, and shows what an unconfirmed Entra setting does. Lab 2 reads a test subscription through Azure Resource Graph with the Reader role. Nothing here deploys Arc; R04 does that.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sql-03-opening.png){#fig-dw-sql-03-opening fig-alt="Ready, or Not Yet? Chapter 3. Three things must be there. Not two. It reads: What Azure Arc says. And the list from Chapter 2. It checks: Three things. Is the agent on?; Is the SQL part on?; Is Entra set up? You get: Group 1, 2 or 3. Ready. Soon. Too old. 'I think it is set up': Look. Do not write down a guess. The groups are the three Arc-eligibility categories. Category 3 holds versions before SQL Server 2022, and failover clusters."}
 
 ## Goal and audience
 

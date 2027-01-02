@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: b72ce391f93b4276cbcb31cf5ef3a904fe0f024478ed89d65ff2f563e976ab64
-last-reviewed: 2026-12-02
+reviewed-sha256: ea0772e839fa84f9bb1edd8e0271d3e44d1bc37c06c0d858f37665e455333586
+last-reviewed: 2027-01-01
 ---
 # Chapter 09 — Deploying to Test and Production
 
@@ -33,6 +33,8 @@ A runbook, not a code chapter: it has no labs of its own. It takes the kit from 
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-azs-09-opening.png){#fig-dw-azs-09-opening fig-alt="It Reads Each Week. It Writes Once. Chapter 9. Be careful with the one write. Step 1, Give it read rights: That is all it needs. Step 2, Run it in test: Keep the proof. Step 3, The one write: It has a fingerprint. Step 4, Each week, in production: Someone reads it. The plan changed after someone said yes? The fingerprint is different. It will not run."}
 
 ## Before you start
 

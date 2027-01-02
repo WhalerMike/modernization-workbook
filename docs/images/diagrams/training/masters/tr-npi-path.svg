@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="815" viewBox="0 0 1536 815" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Every Account That Is Not a Person</title>
+<desc id="figure-desc">Chapter overview. Every Account That Is Not a Person: Fifteen modules, about an hour each. Your laptop is enough. Part 1, Know: Modules 1 to 3. Find them all; Who owns each one?; Where should it go? Part 2, Limit: Modules 4 to 6. Good keys only; Take away extra access; Say where it can sign in from. Part 3, Change: Modules 7 to 9. Move to the cloud kind; Or the kind Windows looks after; Then AI agents. Part 4, Keep it: Modules 10 to 15. Watch for changes; Put it in place for real; Run it every day. Here for gMSAs only? Module 15 (Your first one); Module 8 (Move old ones); Module 12 (By hand); Module 13 (Every day). When a person leaves, HR tells you. When an app&#x27;s owner leaves, nobody does.</desc>
+<metadata id="figure-record">
+  <fmw:id>training/tr-npi-path</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/training/non-person-identity/index.md</fmw:used-in>
+  <fmw:source>docs/training/non-person-identity/index.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1670d2"/><stop offset="1" stop-color="#0b3fb8"/></linearGradient><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="hP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6a35e0"/><stop offset="1" stop-color="#4a22a8"/></linearGradient><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="hSl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b6f8c"/><stop offset="1" stop-color="#33475f"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="815" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Every Account That Is Not a Person</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Fifteen modules, about an hour each. Your laptop is enough.</text>
+</g>
+<g id="know" data-name="know">
+<rect x="29" y="130" width="335" height="400" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="30" y="129.5" width="333" height="398.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="30" y="128" width="333" height="397" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<path d="M30 220V138a10 10 0 0 1 10-10H353a10 10 0 0 1 10 10V220Z" fill="url(#hSl)"/>
+<text x="50" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="72" cy="174" r="24" fill="#fff"/>
+<text x="72" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#5b6f8c" text-anchor="middle">1</text>
+<text x="110" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">Know</text>
+<text x="110" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">Modules 1 to 3</text>
+</g>
+<g id="find-them-all-0-238" data-name="find-them-all-0-238">
+<rect x="50" y="238" width="293" height="83" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.7"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(64 255.5) scale(1)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#33486e" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#33486e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="124" y="287" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#33475f">Find them all</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="who-owns-each-one-0-331" data-name="who-owns-each-one-0-331">
+<rect x="50" y="331" width="293" height="83" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.7"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(64 348.5) scale(1)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-slate)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-slate)"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="124" y="366.5" font-weight="700" fill="#33475f">Who owns each</tspan><tspan x="124" y="393.5" font-weight="700" fill="#33475f">one?</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="where-should-it-go-0-424" data-name="where-should-it-go-0-424">
+<rect x="50" y="424" width="293" height="83" rx="9" fill="#fff" stroke="#8fa3bd" stroke-width="1.7"/>
+<g id="icon-fluent-question-circle-48-filled-1" data-fmw-icon="fluent/question_circle_48_filled.svg" data-fmw-icon-sha256="9c618d0b6fa59c45781639146d1cb1ac03cc94fe1765c6768c63b7ffd3d646ca" transform="translate(59.60 437.10) scale(1.18320)" fill="url(#ci-slate)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m.25 28a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3m0-19A6.37 6.37 0 0 0 18 19.25a1.25 1.25 0 0 0 2.47.25l.02-.12.02-.32a3.9 3.9 0 0 1 3.74-3.56A3.87 3.87 0 0 1 28 19.25c0 1.19-.42 2.04-1.62 3.4l-.2.23-1.03 1.1c-1.64 1.77-2.32 2.99-2.31 4.78a1.25 1.25 0 0 0 2.44.35l.03-.12.02-.12v-.13l.01-.16c.04-.8.4-1.49 1.28-2.5l.19-.22 1.01-1.08c1.91-2.06 2.68-3.41 2.68-5.53A6.36 6.36 0 0 0 24.25 13"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="124" y="459.5" font-weight="700" fill="#33475f">Where should it</tspan><tspan x="124" y="486.5" font-weight="700" fill="#33475f">go?</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="flow-0" data-name="flow-0">
+<path d="M365 326.5L381 326.5" stroke="#5b6f8c" stroke-width="13" fill="none" stroke-linejoin="round"/>
+<path d="M377.0 306.5L407.0 326.5L377.0 346.5Z" fill="#5b6f8c"/>
+</g>
+<g id="limit" data-name="limit">
+<rect x="410" y="130" width="335" height="400" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="411" y="129.5" width="333" height="398.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="411" y="128" width="333" height="397" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<path d="M411 220V138a10 10 0 0 1 10-10H734a10 10 0 0 1 10 10V220Z" fill="url(#hB)"/>
+<text x="431" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="453" cy="174" r="24" fill="#fff"/>
+<text x="453" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#1158dc" text-anchor="middle">2</text>
+<text x="491" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">Limit</text>
+<text x="491" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">Modules 4 to 6</text>
+</g>
+<g id="good-keys-only-1-238" data-name="good-keys-only-1-238">
+<rect x="431" y="238" width="293" height="83" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="1.7"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(440.60 251.10) scale(1.77480)" fill="url(#ci-blue)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="505" y="287" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#0b3fb8">Good keys only</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="take-away-extra-access-1-331" data-name="take-away-extra-access-1-331">
+<rect x="431" y="331" width="293" height="83" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="1.7"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(440.60 344.10) scale(1.18320)" fill="url(#ci-blue)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="505" y="366.5" font-weight="700" fill="#0b3fb8">Take away extra</tspan><tspan x="505" y="393.5" font-weight="700" fill="#0b3fb8">access</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="say-where-it-can-sign-in-from-1-424" data-name="say-where-it-can-sign-in-from-1-424">
+<rect x="431" y="424" width="293" height="83" rx="9" fill="#fff" stroke="#2f7fe8" stroke-width="1.7"/>
+<g id="icon-fluent-lock-closed-48-filled-1" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(440.60 437.10) scale(1.18320)" fill="url(#ci-blue)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="505" y="459.5" font-weight="700" fill="#0b3fb8">Say where it can</tspan><tspan x="505" y="486.5" font-weight="700" fill="#0b3fb8">sign in from</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="flow-1" data-name="flow-1">
+<path d="M746 326.5L762 326.5" stroke="#1158dc" stroke-width="13" fill="none" stroke-linejoin="round"/>
+<path d="M758.0 306.5L788.0 326.5L758.0 346.5Z" fill="#1158dc"/>
+</g>
+<g id="change" data-name="change">
+<rect x="791" y="130" width="335" height="400" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="792" y="129.5" width="333" height="398.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="792" y="128" width="333" height="397" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<path d="M792 220V138a10 10 0 0 1 10-10H1115a10 10 0 0 1 10 10V220Z" fill="url(#hP)"/>
+<text x="812" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="834" cy="174" r="24" fill="#fff"/>
+<text x="834" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#6a35e0" text-anchor="middle">3</text>
+<text x="872" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">Change</text>
+<text x="872" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">Modules 7 to 9</text>
+</g>
+<g id="move-to-the-cloud-kind-2-238" data-name="move-to-the-cloud-kind-2-238">
+<rect x="812" y="238" width="293" height="74" rx="9" fill="#fff" stroke="#8250f0" stroke-width="1.7"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(826 251) scale(1)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-purple)"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="886" y="269" font-weight="700" fill="#5a1fcf">Move to the</tspan><tspan x="886" y="296" font-weight="700" fill="#5a1fcf">cloud kind</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="or-the-kind-windows-looks-after-2-322" data-name="or-the-kind-windows-looks-after-2-322">
+<rect x="812" y="322" width="293" height="101" rx="9" fill="#fff" stroke="#8250f0" stroke-width="1.7"/>
+<g id="icon-fluent-server-24-filled-1" data-fmw-icon="fluent/server_24_filled.svg" data-fmw-icon-sha256="0cea35bc55da2fd58f2a7e895e3a03de0181c411dd6f36088a1332504f8e2153" transform="translate(821.60 344.10) scale(2.36640)" fill="url(#ci-purple)"><path d="M9 2a3 3 0 0 0-3 3v14a3 3 0 0 0 3 3h6a3 3 0 0 0 3-3V5a3 3 0 0 0-3-3zm-.5 4.75c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0 11c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75m0-3c0-.41.34-.75.75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="886" y="353" font-weight="700" fill="#5a1fcf">Or the kind</tspan><tspan x="886" y="380" font-weight="700" fill="#5a1fcf">Windows looks</tspan><tspan x="886" y="407" font-weight="700" fill="#5a1fcf">after</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="then-ai-agents-2-433" data-name="then-ai-agents-2-433">
+<rect x="812" y="433" width="293" height="74" rx="9" fill="#fff" stroke="#8250f0" stroke-width="1.7"/>
+<g id="icon-fluent-code-24-filled-1" data-fmw-icon="fluent/code_24_filled.svg" data-fmw-icon-sha256="99df95507dba8f1c4de8e32c96795c7020cdab2e5cdedd763ba6f70d6e1df82b" transform="translate(821.60 441.60) scale(2.36640)" fill="url(#ci-purple)"><path d="M14.04 1.71a1 1 0 0 1 1.92.58l-6 20a1 1 0 0 1-1.92-.58zM6.3 6.3a1 1 0 0 1 1.42 1.42L3.4 12l4.3 4.3a1 1 0 0 1-1.42 1.4l-5-5a1 1 0 0 1 0-1.4zm10 0a1 1 0 0 1 1.42 0l5 5a1 1 0 0 1 0 1.42l-5 5a1 1 0 0 1-1.42-1.42L20.6 12l-4.3-4.3a1 1 0 0 1 0-1.4"/></g>
+<text x="886" y="477.5" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#5a1fcf">Then AI agents</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="flow-2" data-name="flow-2">
+<path d="M1127 326.5L1143 326.5" stroke="#6a35e0" stroke-width="13" fill="none" stroke-linejoin="round"/>
+<path d="M1139.0 306.5L1169.0 326.5L1139.0 346.5Z" fill="#6a35e0"/>
+</g>
+<g id="keep-it" data-name="keep-it">
+<rect x="1172" y="130" width="335" height="400" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1173" y="129.5" width="333" height="398.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1173" y="128" width="333" height="397" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M1173 220V138a10 10 0 0 1 10-10H1496a10 10 0 0 1 10 10V220Z" fill="url(#hG)"/>
+<text x="1193" y="183.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff"></text>
+<circle cx="1215" cy="174" r="24" fill="#fff"/>
+<text x="1215" y="182.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#0a7a4b" text-anchor="middle">4</text>
+<text x="1253" y="170" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff">Keep it</text>
+<text x="1253" y="202" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="22.05" font-weight="500" fill="#fff">Modules 10 to 15</text>
+</g>
+<g id="watch-for-changes-3-238" data-name="watch-for-changes-3-238">
+<rect x="1193" y="238" width="293" height="83" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.7"/>
+<g id="icon-fluent-eye-48-filled-1" data-fmw-icon="fluent/eye_48_filled.svg" data-fmw-icon-sha256="d619fac91ab219c880d649d5ee251267cceb6662c4bf1f01f6b40814be35e174" transform="translate(1202.60 251.10) scale(1.18320)" fill="url(#ci-green)"><path d="M41.56 26.13a1.25 1.25 0 0 0 2.38-.76C43.85 25.1 38.84 10 24 10S4.15 25.1 4.06 25.37c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="1267" y="273.5" font-weight="700" fill="#076540">Watch for</tspan><tspan x="1267" y="300.5" font-weight="700" fill="#076540">changes</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="put-it-in-place-for-real-3-331" data-name="put-it-in-place-for-real-3-331">
+<rect x="1193" y="331" width="293" height="83" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.7"/>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(1202.60 344.10) scale(1.18320)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68"><tspan x="1267" y="366.5" font-weight="700" fill="#076540">Put it in place for</tspan><tspan x="1267" y="393.5" font-weight="700" fill="#076540">real</tspan></text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="run-it-every-day-3-424" data-name="run-it-every-day-3-424">
+<rect x="1193" y="424" width="293" height="83" rx="9" fill="#fff" stroke="#22a86d" stroke-width="1.7"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(1207 441.5) scale(1)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-green)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1267" y="473" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="700" fill="#076540">Run it every day</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="21"></text>
+</g>
+<g id="here-for-gmsas-only-545" data-name="here-for-gmsas-only-545">
+<rect x="30" y="545" width="1476" height="146" rx="13" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<text x="54" y="583" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00">Here for gMSAs only?</text>
+</g>
+<g id="module-15-b0-545" data-name="module-15-b0-545">
+<rect x="54" y="599" width="346.5" height="72" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.7"/>
+<circle cx="86" cy="635" r="19" fill="#d96a10"/>
+<text x="86" y="641.84" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.95" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="116" y="630" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#a04a00">Module 15</text>
+<text x="116" y="653" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="400" fill="#1f2a44">Your first one</text>
+</g>
+<g id="module-8-b1-545" data-name="module-8-b1-545">
+<rect x="414.5" y="599" width="346.5" height="72" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.7"/>
+<circle cx="446.5" cy="635" r="19" fill="#d96a10"/>
+<text x="446.5" y="641.84" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.95" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="476.5" y="630" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#a04a00">Module 8</text>
+<text x="476.5" y="653" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="400" fill="#1f2a44">Move old ones</text>
+</g>
+<g id="module-12-b2-545" data-name="module-12-b2-545">
+<rect x="775" y="599" width="346.5" height="72" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.7"/>
+<circle cx="807" cy="635" r="19" fill="#d96a10"/>
+<text x="807" y="641.84" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.95" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="837" y="630" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#a04a00">Module 12</text>
+<text x="837" y="653" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="400" fill="#1f2a44">By hand</text>
+</g>
+<g id="module-13-b3-545" data-name="module-13-b3-545">
+<rect x="1135.5" y="599" width="346.5" height="72" rx="9" fill="#fff" stroke="#e08a35" stroke-width="1.7"/>
+<circle cx="1167.5" cy="635" r="19" fill="#d96a10"/>
+<text x="1167.5" y="641.84" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.95" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="1197.5" y="630" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="23.1" font-weight="700" fill="#a04a00">Module 13</text>
+<text x="1197.5" y="653" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="20.48" font-weight="400" fill="#1f2a44">Every day</text>
+</g>
+<g id="closing-line" data-name="closing-line">
+<rect x="30" y="711" width="1476" height="84" rx="12" fill="#0b2a5b"/>
+<text x="768" y="763" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="30.45" font-weight="700" fill="#fff" text-anchor="middle">When a person leaves, HR tells you. When an app&#x27;s owner leaves, nobody does.</text>
+</g>
+</svg>

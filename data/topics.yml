@@ -10,6 +10,8 @@
 #
 # Each topic:
 #   id, title, summary   The hub's file name, its title and its opening paragraph.
+#   image                An approved picture, as <folder under docs/images/diagrams>/<name>, shown
+#                        under the opening paragraph. The alt text is the master's description.
 #   subject              The title as it reads mid-sentence, when lower case would be wrong.
 #   workbook             A key in scripts/generate_labs.py WORKBOOKS. The hub takes the developer
 #                        workbook, its implementation guide, its learning path, its labs and its
@@ -43,6 +45,7 @@
 
 topics:
   - id: non-person-identity
+    image: guides/npi-impl-opening
     title: Non-Person Identity
     workbook: npi
     kit: non-person-identity
@@ -161,6 +164,7 @@ topics:
       - docs/books/b17-ai-identity/*.md
 
   - id: attribute-driven-migration
+    image: guides/admi-opening
     title: Attribute-Driven Migration
     workbook: adm
     kit: [hcm-entra, ms-automation, validation-kit, dynamic-rules, lifecycle-extensions, group-policy-as-code, machine-configuration, ansible, drift-pipeline, ad-retirement-evidence]
@@ -222,6 +226,7 @@ topics:
       - docs/books/b02-identity/*.md
 
   - id: provider-notices
+    image: guides/notices-impl-opening
     title: Provider Notices
     workbook: pn
     kit: provider-notices
@@ -247,6 +252,7 @@ topics:
         chapters already sequence the work, and it runs inside day-two operations (Book 15).
 
   - id: help-desk-automation
+    image: site/st-helpdesk-opening
     title: Help Desk Automation
     subject: help desk automation
     workbook: ht
@@ -286,6 +292,7 @@ topics:
         to WD-183 settle where it runs, and the developer workbook's runbook sequences the rollout.
 
   - id: privileged-access
+    image: guides/pa-impl-opening
     title: Privileged Access
     workbook: pa
     kit: privileged-access
@@ -325,6 +332,7 @@ topics:
       - docs/books/b04-access/*.md
 
   - id: ticket-to-machine
+    image: guides/ttm-snow-opening
     title: Ticket-to-Machine
     subject: Ticket-to-Machine
     workbook: ttm
@@ -366,6 +374,7 @@ topics:
       - help-desk-automation.zip
 
   - id: hr-driven-identity
+    image: guides/hri-impl-opening
     title: HR-Driven Identity
     subject: HR-driven identity
     workbook: hr
@@ -411,6 +420,7 @@ topics:
       - docs/books/b03-hr-identity/*.md
 
   - id: global-secure-access
+    image: guides/gsa-impl-opening
     title: Global Secure Access
     subject: Global Secure Access
     workbook: gsa
@@ -438,6 +448,7 @@ topics:
         - page: docs/books/b11-zero-trust/10-evidence-not-verdicts.md
 
   - id: microsoft-sentinel
+    image: guides/sentinel-opening
     title: Microsoft Sentinel
     subject: Microsoft Sentinel
     workbook: sen
@@ -473,6 +484,7 @@ topics:
       videos: "Needed: a narrated deck series at the level of the guide's gates."
 
   - id: security-tool-selection
+    image: guides/tools-opening
     title: Security Tool Selection
     subject: security tool selection
     workbook: sts
@@ -531,6 +543,7 @@ topics:
         presentations/guide-security-tool-selection and presentations/sts-story-one-endpoint-decision.
 
   - id: defender-xdr
+    image: guides/xdr-impl-opening
     title: Defender XDR
     subject: Defender XDR
     workbook: xdr
@@ -559,6 +572,7 @@ topics:
         operating capability of security operations (Book 12) rather than a project with an end.
 
   - id: azure-security
+    image: guides/azsec-opening
     title: Azure Security
     subject: Azure security
     workbook: azs
@@ -596,6 +610,7 @@ topics:
         zone it hardens is Book 10's; a project plan would repeat the guide.
 
   - id: microsoft-automation
+    image: site/st-automation-opening
     title: Microsoft Automation
     subject: Microsoft automation
     learning_path:
@@ -642,6 +657,7 @@ topics:
         developer chapter they teach.
 
   - id: zero-trust-assessment
+    image: guides/zta-impl-opening
     title: Zero Trust Assessment
     subject: the Zero Trust Assessment
     learning_path: docs/training/zero-trust-assessment/index.md
@@ -682,6 +698,7 @@ topics:
         Lab 1 on its fixtures.
 
   - id: daily-checks-dashboard
+    image: guides/dcd-opening
     title: Daily Checks Dashboard
     subject: the daily checks dashboard
     workbook: dc
@@ -702,6 +719,7 @@ topics:
       plan: Not needed, because it is one workbook template with a four-chapter build, and the guide sequences it.
 
   - id: data-platform
+    image: b06-data-platform/ch02-opening
     title: Data Platform and SQL Server
     subject: the data platform and SQL Server
     workbook: sql
@@ -761,6 +779,7 @@ topics:
         step-by-step implementation guide.
 
   - id: pki
+    image: guides/clm-opening
     title: PKI and Certificates
     subject: PKI and certificates
     learning_path: docs/training/pki/index.md
@@ -811,6 +830,7 @@ topics:
         with Lab 1 on its fictional PKI snapshot; revisit if a module needs code the kit can't hold.
 
   - id: dns-dhcp-ipam
+    image: guides/exp-ddi-opening
     title: DNS, DHCP and IPAM
     subject: DNS, DHCP and IPAM
     learning_path: docs/training/dns-dhcp-ipam/index.md
@@ -863,6 +883,7 @@ topics:
         checks beside them, and the learning path's labs run the kit directly.
 
   - id: network-sd-wan
+    image: guides/sdwan-impl-opening
     title: Network and SD-WAN
     subject: the network and SD-WAN
     learning_path: docs/training/network-sd-wan/index.md
@@ -909,6 +930,7 @@ topics:
         modules teach it directly, with Lab 1 replaying its fixtures.
 
   - id: endpoints
+    image: guides/intune-track-opening
     title: Endpoints
     kit: [dp-consolidation, group-policy-as-code, machine-configuration, ansible, validation-kit]
     summary: >-
@@ -978,6 +1000,7 @@ topics:
       labs: Not needed, because those modules carry the labs.
 
   - id: platform-host
+    image: guides/phost-opening
     title: Platform Host
     subject: the platform host
     learning_path: docs/training/platform-host/index.md
@@ -1025,6 +1048,7 @@ topics:
         checking the host; it has no code base of its own to teach.
 
   - id: information-protection
+    image: guides/ipimpl-opening
     title: Information Protection
     subject: information protection
     workbook: ip
@@ -1056,6 +1080,7 @@ topics:
       - docs/books/b20-information-protection/*.md
 
   - id: compliance-evidence
+    image: b14-compliance/ch01-opening
     title: Compliance and Evidence
     kit: [validation-kit, drift-pipeline, copilot-agent-pack]
     summary: >-
@@ -1129,6 +1154,7 @@ topics:
       labs: Not needed, because those modules carry the labs.
 
   - id: application-modernization
+    image: b18-application-modernization/ch01-portfolio-not-rewrite
     title: Application Modernization
     subject: application modernization
     workbook: am

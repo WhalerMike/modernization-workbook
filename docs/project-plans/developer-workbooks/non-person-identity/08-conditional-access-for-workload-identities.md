@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: 13568850332a5afece81d4edd30886c74b9440e4a1316921335002cbe48af786
-last-reviewed: 2026-12-02
+reviewed-sha256: b003f168dd223551d26038ebaef654e0925b2baebc09349cc49e314cd91c5a4b
+last-reviewed: 2027-01-01
 ---
 # Chapter 08 — Conditional Access for Workload Identities
 
@@ -33,6 +33,8 @@ The policies behind the project plan's Phase 5 and its Gate 5, "workload identit
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-npi-08-opening.png){#fig-dw-npi-08-opening fig-alt="A Stolen Password Works From Anywhere: Chapter 8. Unless you say: only from here. It reads: Where does it run?. The addresses it uses. It checks: Is the rule right?. Each app by name, not by group. You get: First it only watches. Then it blocks; One group at a time. This rule does not cover everything: Managed identities and other people's apps are not in it. The rule is Conditional Access for workload identities."}
 
 ## Goal and audience
 

@@ -11,8 +11,9 @@ lifecycle_review: 2027-06-01
 research-status: draft
 research-type: implementation guide
 research-book: "Book 12"
-review-status: pending
-last-reviewed: 2026-12-15
+review-status: approved
+reviewed-sha256: d3405e9ee9b491bd4b30fcfaea80624a11403e646ed202f41cd81b484311307e
+last-reviewed: 2027-01-01
 ---
 # Security Tool Selection: An Implementation Guide
 

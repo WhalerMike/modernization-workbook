@@ -11,6 +11,8 @@ toc: true
 
 Automating Microsoft Entra ID, Intune and Azure Arc safely from code: signing in without a secret in the right cloud, permissions and consent, paging, throttling, batching and delta, then read-only checks for each service mapped to ScubaGear or NIST SP 800-53 Moderate. The foundation the developer workbooks' Graph clients build on.
 
+![The topic in one picture.](../images/diagrams/site/art/st-automation-opening.png){#fig-topic-microsoft-automation fig-alt="Let a Script Ask Microsoft: It can ask the same question every day, and it does not get tired. Entra: Who can get in? Intune: Are the PCs safe? Azure Arc: Are the servers safe? First, learn four things: Where to ask. How to sign in. What rights to have. How to read all the pages. Let it read. Do not let it change things. A small key does less harm if it is stolen."}
+
 Work down the page: understand the design, plan it, build it, learn it, watch it, download it, and keep the evidence. [All topics](index.md) lists the others.
 
 ## Understand {#understand}

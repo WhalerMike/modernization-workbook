@@ -8,14 +8,16 @@ research-book: "Book 06"
 series-order: 5
 date-modified: 2026-11-25
 review-status: approved
-reviewed-sha256: 4ed19e0e1d8b655ee439b7f26e6898ad34c08b232144b1d0ce154aa7f68a4b36
-last-reviewed: 2026-12-02
+reviewed-sha256: e2d97dcce74cae412baf5974df945991ece8a2f8321432853be0a5992e9b5fff
+last-reviewed: 2027-01-01
 ---
 # Data Platform, Module 5: NTLM and the SPNs {.unnumbered}
 
 **Learning path:** [Data Platform and SQL Server Identity](index.md) · Module 5 of 10 · 50 minutes · Runbook [R06](../../books/b06-data-platform/r06-ntlm-detection-and-remediation.md) · Workbook [Chapter 06](../../project-plans/developer-workbooks/sql-server-identity/06-ntlm-and-the-spns.md)
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-dp-module-6) · [▶ Watch](../../presentations/watch.html?v=Training_DP_Module_6_Narrated) (about 12 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_DP_Module_6_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-dp-module-6/Training_DP_Module_6_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-dp-module-6/Training_DP_Module_6_Narrated.vtt). It was recorded when this module was Module 6, so it calls itself Module 6.
+
+![The module in one picture.](../../images/diagrams/training/art/tr-dp-05-opening.png){#fig-tr-dp-05-opening fig-alt="Why Is It Still Using the Old Way? Module 5. Most of the time, a name is missing. Step 1, Your app asks: 'Where is the database?' Step 2, It looks for the name: In Active Directory. Step 3, No name there: Nobody set it up. Step 4, It uses the old way: NTLM. And nobody sees it. The name is on the wrong account? Then it does not use the old way. It fails. Fix the name: Then it uses Kerberos, and one reason for NTLM is gone. The name is the service principal name, SPN. Other causes of NTLM are cross-site connections, linked servers that pass credentials through, and clients that are not domain-joined."}
 
 ## Unit 1: Introduction
 

@@ -37,6 +37,8 @@ This evaluation asks a narrower question than [Book 08](../books/b08-ddi/index.m
 
 A STIG is one of the common secure configurations a Moderate agency can choose for its CM-6 settings, like a CIS Benchmark, a vendor guide or another documented baseline. It isn't required, and its settings need tailoring and testing first ([Book 12, Chapter 07](../books/b12-security-operations/07-patch-configuration-and-baselines.md#the-baseline-lifecycle)).
 
+![The findings in one picture, as of October 22, 2026.](../images/diagrams/site/art/st-infoblox-opening.png){#fig-st-infoblox-opening fig-alt="No Rule Says 'Buy Infoblox': The rules say what you must be able to do. What it does well: It was made for this. It runs names and addresses together; It has a hardening list; Each division can get its part. What to ask about: On October 22, 2026. Its crypto approval had ended; Its cloud part is Moderate only; It had serious holes to patch. Look again on the day you decide: These facts change. The crypto approval is the FIPS 140 certificate: its 140-2 certificates went historical on September 22, 2026, and its 140-3 modules were in review. The hardening list is the published STIG for NIOS 9.x."}
+
 ## The findings in brief
 
 - **No federal rule names a vendor or requires a "DDI platform".** The rules require capabilities: DNSSEC, encrypted DNS, forwarding to CISA's Protective DNS, address and domain inventory, IPv6 and validated cryptography, with DNS logging now carried by guidance. Those capabilities are hard to deliver consistently without one authoritative DDI plane, and that is the case for a platform like Infoblox.

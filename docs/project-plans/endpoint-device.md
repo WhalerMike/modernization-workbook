@@ -18,6 +18,8 @@ fmw-eyebrow: "Project plan · Sample · Project"
 This is an illustrative plan built from the workbook's books, in the form a project manager would baseline: a work breakdown, a schedule network, a computed critical path, decision points, gates and risks. The durations are illustrative, sized to the books' roadmap weeks. Replace them with the agency's own estimates, then baseline the result. The plan names roles, not people, and no specific agency.
 :::
 
+![The plan's main gates, in one picture.](../images/diagrams/plans/art/pl-endpoint-opening.png){#fig-pl-endpoint-opening fig-alt="Move Every PC and Every Server: 48 weeks. From Group Policy to Intune and Azure Arc. Step 1, Week 4: We know every setting. Step 2, Week 8: New rules are written. Step 3, Week 16: The pilot is clean. Step 4, Week 27: Servers are in Arc. Step 5, Week 30: PCs are in Intune. Step 6, Week 48: Old policies are gone. Each setting gets one owner: Two rules for one setting will fight. The weeks are a sample: Put in your own numbers before you use this plan. The weeks are this sample plan's, not an estimate for any agency."}
+
 ## Plan at a glance
 
 | | |

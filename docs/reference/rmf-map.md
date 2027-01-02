@@ -7,8 +7,8 @@ research-type: reference
 research-book: "Books 00–19"
 date-modified: 2026-11-08
 review-status: approved
-reviewed-sha256: f52005eba7aae7aa69d60b2fdb55d7221758858dd80790b7ae92998625f78fac
-last-reviewed: 2026-11-27
+reviewed-sha256: b56412865a5f33c71769b9509b0c2d2f57154eaa4fb3927cfa62e70925deeca9
+last-reviewed: 2027-01-01
 ---
 # RMF Map {.unnumbered}
 
@@ -21,6 +21,8 @@ The [Federal Framework Crosswalk's](federal-framework-crosswalk.md) RMF row is d
 
 FISMA is a statute. It requires each agency to run an agency-wide information security program, with testing "no less than annually," and gives the agency head, the CIO and the senior agency information security officer their duties.[^fisma] It defines no impact levels. "FISMA Moderate" is shorthand for three separate facts: the system's FIPS 199 categorization rates confidentiality, integrity and availability;[^fips199] FIPS 200's high-water mark makes the system moderate when at least one is moderate and none is high;[^fips200] and the SP 800-53B moderate baseline was then selected and tailored. A FedRAMP certification class is a fourth fact, about a provider's service, not the agency's system. [Book 14, Chapter 01](../books/b14-compliance/01-proof-not-a-promise.md#what-moderate-means) traces all of them.
 :::
+
+![The seven steps of the Risk Management Framework.](../images/diagrams/site/art/st-rmf-opening.png){#fig-st-rmf-opening fig-alt="Seven Steps, and Then Around Again: Where does this workbook help with each one? Prepare: Who does what? Categorize: How bad if it breaks? Select: Which controls? Implement: Put them in. Assess: Do they work? Authorize: A person says yes. Monitor: Keep looking. A big change? It can send you back to an earlier step. These are the seven steps of the NIST Risk Management Framework."}
 
 ## How to read this map
 

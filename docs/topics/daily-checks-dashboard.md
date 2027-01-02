@@ -11,6 +11,8 @@ toc: true
 
 The operator runbook's daily checks on one Azure Monitor workbook in the Sentinel workspace: which checks fit a workbook and from which table, which ones link out, the template kept as reviewed code with its validator, reading each tab (a stale source never shows clear), and deploying it with what-if and an approved hash.
 
+![The topic in one picture.](../images/diagrams/guides/art/dcd-opening.png){#fig-topic-daily-checks-dashboard fig-alt="Chapter overview. The Morning Checks on One Page: Look in one place, not ten. Part 1, Connect: Step 1. Send the logs to one place. Part 2, Check: Steps 2 and 3. Fill in your settings; See what it would do. Part 3, Put it up: Step 4. Test first; Then for real. Part 4, Use it: Steps 5 and 6. Read it each morning; Keep the proof. The page is not the proof: A green picture proves nothing (The proof is the record of who checked, and what they did). It only shows. It does not fix, close or approve."}
+
 Work down the page: understand the design, plan it, build it, learn it, watch it, download it, and keep the evidence. [All topics](index.md) lists the others.
 
 ## Understand {#understand}

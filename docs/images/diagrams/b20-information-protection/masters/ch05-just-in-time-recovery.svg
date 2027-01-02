@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="998" viewBox="0 0 1536 998" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">How to Open a Locked File</title>
+<desc id="figure-desc">How to Open a Locked File: When the person who locked it is gone. Ask: Say why. Give the ticket number. Someone else says yes: You cannot say yes to yourself. Write down the start: The big key is off. Nobody has it. Add one person: By name. Then turn the key on. Open the file: Or get the mail out. Take the person off: Then turn the key off. Look one more time: Is it off? Is nobody on the list? Why one person and not a group? The system remembers a group for a while, even after you change it. The key is the super user feature. The role is activated in Privileged Identity Management, and every step is logged.</desc>
+<metadata id="figure-record">
+  <fmw:id>b20-information-protection/ch05-just-in-time-recovery</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b20-information-protection/05-rights-management-and-recovery.md</fmw:used-in>
+  <fmw:source>docs/books/b20-information-protection/05-rights-management-and-recovery.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="cl-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#647ba2"/><stop offset="1" stop-color="#4c648c"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="998" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">How to Open a Locked File</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">When the person who locked it is gone.</text>
+</g>
+<g id="ask-134" data-name="ask-134">
+<rect x="35" y="136" width="474" height="263" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="472" height="261.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="472" height="260" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-doc-1" data-fmw-original="fmw:color:doc" transform="translate(228 158) scale(1.83)"><path d="M12 3H30L40 13V41.5A3.5 3.5 0 0 1 36.5 45H12A3.5 3.5 0 0 1 8.5 41.5V6.5A3.5 3.5 0 0 1 12 3Z" fill="url(#ci-slate)"/><path d="M30 3L40 13H32A2 2 0 0 1 30 11Z" fill="url(#cl-slate)"/><path d="M15.5 21H32.5M15.5 28.5H32.5M15.5 36H26" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="70" cy="170" r="23" fill="#5b6f8c"/>
+<text x="70" y="178.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="272" y="286" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f" text-anchor="middle">Ask</text>
+<text x="272" y="325.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="middle">Say why. Give the ticket number.</text>
+</g>
+<g id="someone-else-says-yes-134" data-name="someone-else-says-yes-134">
+<rect x="531" y="136" width="474" height="263" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="532" y="135.5" width="472" height="261.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="532" y="134" width="472" height="260" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-signature-32-filled-1" data-fmw-icon="fluent/signature_32_filled.svg" data-fmw-icon-sha256="90315fe1985179d59b299339e3adbf09ef143ba56dbe47f0598f5e70ea27602a" transform="translate(715.94 149.94) scale(3.25380)" fill="url(#ci-orange)"><path d="M24.54 3.46a5 5 0 0 0-7.07 0L4.39 16.54a3 3 0 0 0-.8 1.45l-1.56 6.79a1 1 0 0 0 1.2 1.2L10 24.41a3 3 0 0 0 1.45-.8l10.87-10.88.2.2a1.5 1.5 0 0 1 0 2.12l-3.24 3.23a1 1 0 0 0 1.42 1.42l3.23-3.23a3.5 3.5 0 0 0 0-4.95l-.2-.2.8-.8a5 5 0 0 0 0-7.07M8.56 29.9a8.8 8.8 0 0 1-4.71-2.53l2.42-.55c.7.5 1.61.93 2.62 1.1 1.54.27 3.43-.07 5.4-2.03a33 33 0 0 1 2.85-2.57c.78-.6 1.5-1.05 2.19-1.23.76-.2 1.5-.08 2.09.44.5.45.8 1.12 1.03 1.78l.03.1c.41 1.22.62 1.84.83 2.22q.14.24.2.28t.3.14s.12.04.45-.13q.47-.26 1.18-.83l.27-.22c.38-.3.8-.65 1.23-.94a6 6 0 0 1 1.82-.9 1 1 0 0 1 .48 1.94q-.48.12-1.16.6-.53.38-1.08.83l-.31.25c-.47.37-1 .78-1.52 1.05a2.55 2.55 0 0 1-2.92-.25q-.44-.36-.69-.85c-.3-.55-.56-1.34-.92-2.38l-.09-.27c-.2-.59-.36-.83-.46-.92-.02-.02-.05-.06-.24 0-.3.07-.76.31-1.48.87q-1.04.81-2.67 2.41c-2.42 2.4-4.94 2.96-7.14 2.59"/></g>
+<circle cx="566" cy="170" r="23" fill="#d96a10"/>
+<text x="566" y="178.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="768" y="286" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00" text-anchor="middle">Someone else says yes</text>
+<text x="768" y="325.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="middle">You cannot say yes to yourself</text>
+</g>
+<g id="write-down-the-start-134" data-name="write-down-the-start-134">
+<rect x="1027" y="136" width="474" height="263" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1028" y="135.5" width="472" height="261.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1028" y="134" width="472" height="260" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(1220 158) scale(1.83)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-blue)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<circle cx="1062" cy="170" r="23" fill="#1158dc"/>
+<text x="1062" y="178.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="1264" y="286" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8" text-anchor="middle">Write down the start</text>
+<text x="1264" y="325.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="middle">The big key is off. Nobody has it.</text>
+</g>
+<g id="add-one-person-418" data-name="add-one-person-418">
+<rect x="35" y="420" width="474" height="263" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="419.5" width="472" height="261.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="418" width="472" height="260" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(219.94 433.94) scale(3.25380)" fill="url(#ci-red)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<circle cx="70" cy="454" r="23" fill="#c81e1e"/>
+<text x="70" y="462.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="272" y="570" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616" text-anchor="middle">Add one person</text>
+<text x="272" y="609.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="middle">By name. Then turn the key on.</text>
+</g>
+<g id="open-the-file-418" data-name="open-the-file-418">
+<rect x="531" y="420" width="474" height="263" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="532" y="419.5" width="472" height="261.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="532" y="418" width="472" height="260" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-lock-open-48-filled-1" data-fmw-icon="fluent/lock_open_48_filled.svg" data-fmw-icon-sha256="b95bb54234c7f7a49e1a06ee425e46ab01a011fa8980471c2fedcb6169fbbddb" transform="translate(715.94 433.94) scale(2.16920)" fill="url(#ci-red)"><path d="M37 4a9 9 0 0 1 9 9v1.75a1.25 1.25 0 1 1-2.5 0V13a6.5 6.5 0 1 0-13 0v5h2.25C36.2 18 39 20.8 39 24.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5C9 20.8 11.8 18 15.25 18H28v-5a9 9 0 0 1 9-9M24 28.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></g>
+<circle cx="566" cy="454" r="23" fill="#c81e1e"/>
+<text x="566" y="462.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="768" y="570" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616" text-anchor="middle">Open the file</text>
+<text x="768" y="609.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="middle">Or get the mail out</text>
+</g>
+<g id="take-the-person-off-418" data-name="take-the-person-off-418">
+<rect x="1027" y="420" width="474" height="263" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1028" y="419.5" width="472" height="261.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1028" y="418" width="472" height="260" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(1211.94 433.94) scale(2.16920)" fill="url(#ci-green)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<circle cx="1062" cy="454" r="23" fill="#0a7a4b"/>
+<text x="1062" y="462.28" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.36" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="1264" y="570" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540" text-anchor="middle">Take the person off</text>
+<text x="1264" y="609.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="middle">Then turn the key off</text>
+</g>
+<g id="look-one-more-time-36-706" data-name="look-one-more-time-36-706">
+<rect x="35" y="708" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="707.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="706" width="1464" height="126" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-eye-48-filled-1" data-fmw-icon="fluent/eye_48_filled.svg" data-fmw-icon-sha256="d619fac91ab219c880d649d5ee251267cceb6662c4bf1f01f6b40814be35e174" transform="translate(48.86 720.86) scale(1.92270)" fill="url(#ci-green)"><path d="M41.56 26.13a1.25 1.25 0 0 0 2.38-.76C43.85 25.1 38.84 10 24 10S4.15 25.1 4.06 25.37c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></g>
+<text x="152" y="776.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#076540">Look one more time</text>
+<text x="152" y="813.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Is it off? Is nobody on the list?</text>
+</g>
+<g id="why-one-person-and-not-a-group-36-850" data-name="why-one-person-and-not-a-group-36-850">
+<rect x="35" y="852" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="851.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="850" width="1464" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-clock-48-filled-1" data-fmw-icon="fluent/clock_48_filled.svg" data-fmw-icon-sha256="58b998428b31377b0cd5fc4d58768713f8536628547b1550d9fe2fa88b44bffc" transform="translate(48.86 864.86) scale(1.92270)" fill="url(#ci-orange)"><path d="M24 5a19 19 0 1 1 0 38 19 19 0 0 1 0-38m-1.25 7c-.69 0-1.25.56-1.25 1.25v12c0 .69.56 1.25 1.25 1.25h8a1.25 1.25 0 1 0 0-2.5H24V13.25c0-.69-.56-1.25-1.25-1.25"/></g>
+<text x="152" y="920.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Why one person and not a group?</text>
+<text x="152" y="957.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">The system remembers a group for a while, even after you change it</text>
+</g>
+</svg>

@@ -5,8 +5,8 @@ description: "What a laptop needs to run the learning paths' Lab 1s: Git and Git
 doc-type: section-landing
 fmw-eyebrow: "Training"
 review-status: approved
-reviewed-sha256: a7c4a10343b31aaef1e4ce5b17d359d60eed6dc6687770ddcf96f20c111d2e2b
-last-reviewed: 2026-12-02
+reviewed-sha256: cc0696c392403b08b1d5f6e97f63eb2a848a5b411de66b37e91dd135a8b5c75e
+last-reviewed: 2027-01-01
 ---
 # Set Up for the Labs {.unnumbered}
 
@@ -22,6 +22,8 @@ Every learning path's Lab 1 runs on a laptop against the kit's fictional fixture
 : What each tool is for {.striped .hover}
 
 On Windows, the install commands use the Windows Package Manager, `winget`, in PowerShell. After installing anything, open a new terminal, so it finds the new command.
+
+![The tools the labs use.](../images/diagrams/training/art/tr-lab-setup-opening.png){#fig-tr-lab-setup-opening fig-alt="Get Your Laptop Ready: Only put in what your path needs. PowerShell 7: Runs most of the labs. Python: Some labs need it. Git: Gets the code. Git Bash: For commands written for Linux. Then open a new window: Or your PC will not find what you just put in. No cloud and no password for the first labs: Everything in them is made up."}
 
 ## PowerShell 7 {#powershell-7}
 

@@ -7,14 +7,16 @@ research-type: training module
 research-book: "Book 11"
 series-order: 2
 review-status: approved
-reviewed-sha256: 806a09e6200b4d3d86d5ddb1699c90de0951fe0c7efecb4b89053be084dc21ed
-last-reviewed: 2026-11-22
+reviewed-sha256: 81e415346a37e3d53cd8a4377889a4f688210105105e4bb5214003fc986776d3
+last-reviewed: 2027-01-01
 ---
 # Module 2: Running the assessment safely {.unnumbered}
 
 *Part of the [Zero Trust Assessment learning path](index.md). Guide [Steps 2 to 5](../../books/guides/zero-trust-assessment-implementation.md#zta-step-2). About 35 minutes, plus Lab 2.*
 
 **Watch:** the narrated deck for this module (about 12 minutes, captions): [▶ Watch](../../presentations/watch.html?v=Training_ZTA_Module_2_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_ZTA_Module_2_Narrated.mp4) · [Deck source](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-zta-module-2) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-zta-module-2/Training_ZTA_Module_2_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-zta-module-2/Training_ZTA_Module_2_Narrated.vtt). The deck files join the next edition.
+
+![The module in one picture.](../../images/diagrams/training/art/tr-zta-02-opening.png){#fig-tr-zta-02-opening fig-alt="It Only Reads. Be Careful Anyway. Module 2. What it finds would help a thief. What goes in: A lot of power, one time. One person says yes to the tool; Another person runs it; That one can only read. What comes out: Every weak spot you have. Lock the folder; Delete it when you are done. The tool keeps that yes after you finish: Look at it. But other scripts may use it too."}
 
 ## Introduction (3 minutes)
 
@@ -54,6 +56,8 @@ Read the guide's [Step 3](../../books/guides/zero-trust-assessment-implementatio
 
 Consent leaves a delegated permission grant on the application the tool signs in through, by default the Microsoft Graph PowerShell application that other scripts in the tenant share. Learn recommends a custom application for Microsoft Graph PowerShell when you need to isolate the consent it holds, and the tool accepts one with `-ClientId`. Review the grant after every version change; revoke a dedicated application's grant when the tool is retired, never the shared one without asking who else relies on it.
 
+![Who consents and who runs.](../../images/diagrams/guides/art/zta-impl-two-people.png){#fig-zta-impl-two-people fig-alt="Two People, Two Jobs: Do not use one account for both. Says yes: Once. Lets the tool read; Does not run it. Runs it: Each time. Can only read; Gets access for a short time. A new version may ask for more: Look at what it wants before you say yes."}
+
 ## Unit 3: Connecting in GCC (6 minutes)
 
 Read the guide's [Step 4](../../books/guides/zero-trust-assessment-implementation.md#zta-step-4) and its [availability table](../../books/guides/zero-trust-assessment-implementation.md#zta-gov-availability). Learn's Zero Trust Assessment pages don't mention government clouds; the tool's source does. GCC uses the worldwide endpoints and the default `Global` environment. Pass `-SharePointAdminUrl`.
@@ -62,7 +66,7 @@ Read the guide's [Step 4](../../books/guides/zero-trust-assessment-implementatio
 
 Read the guide's [Step 5](../../books/guides/zero-trust-assessment-implementation.md#zta-step-5). Runtime varies with the tenant's size and throttling, and the run's default timeout is 24 hours; follow the progress dashboard and the diagnostic files to tell active work from a failure. `-DisableTelemetry` suppresses the one telemetry event, which carries the tenant ID; using it is the CISO's decision. Hash the export as soon as the run ends. If the run fails, capture a support package in the same session before closing it.
 
-![A Zero Trust Assessment run in order: an approved record, a clean host, consent once and a reader account, a connection in the tenant's own cloud, the run, and a hash of the export.](../../images/diagrams/guides/svg/zta-safe-run.svg){#fig-zta-safe-run fig-alt="Six cards stacked top to bottom, each joined to the next by an arrow. A violet card, Step 1, the approved decision record: scope, run account, cadence, pinned version, telemetry and output handling, with the CISO's approval. A slate card, Step 2, clean host and protected folder: PowerShell 7.6 or later in a fresh pwsh -NoProfile session on a dedicated Windows virtual machine; the module pinned to the record's version; and a new, empty folder for each run that only the run account and the custodians can read. A blue card, Step 3, consent once and then a reader: a consent administrator grants consent and doesn't run the tool; the run account holds Global Reader and the other read roles, activated through PIM; and SharePoint Administrator is the one write-capable role the run needs. A blue card, Step 4, connect in the tenant's own cloud: GCC uses the worldwide endpoints with -Environment Global; pass -SharePointAdminUrl; and confirm the tenant and cloud with Get-MgContext. A blue card, Step 5, run: read-only, in the connected session, and whether to use -DisableTelemetry is the CISO's decision. A green card, also Step 5, hash the export: a SHA-256 hash of every file as soon as the run ends, before anyone opens or copies it."}
+![A Zero Trust Assessment run in order: an approved record, a clean host, consent once and a reader account, a connection in the tenant's own cloud, the run, and a hash of the export.](../../images/diagrams/training/art/tr-zta-02-six-steps.png){#fig-zta-safe-run fig-alt="Six Steps, in This Order. Get approval: Write down who, what and how often. Use a clean PC: With the right version. Say yes one time: Then use an account that only reads. Connect: To your own cloud. Check the name. Run it: It can take many hours. Seal the result: Before anyone opens it. Did you connect to the right place? Look at the tenant and the cloud before you run it."}
 
 ## Exercise: Lab 2, a test tenant {#zta-lab-2}
 *Not timed. Not run by the authors. Never production.*

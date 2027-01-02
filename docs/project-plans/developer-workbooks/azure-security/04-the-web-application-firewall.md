@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: aae2675fb3c50956b5b9e6566b48f86936cd4d9397f2399a60e6af221bfb1c60
-last-reviewed: 2026-12-02
+reviewed-sha256: 1ac19fcf0b84701d2bb1310a60c71fbb2907e6ab7d8e4dbdeeac13aca0f212f2
+last-reviewed: 2027-01-01
 ---
 # Chapter 04 — The Web Application Firewall
 
@@ -33,6 +33,8 @@ The code behind the guide's [Step 4, the web application firewall](../../../book
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-azs-04-opening.png){#fig-dw-azs-04-opening fig-alt="Is It Stopping Them, or Just Counting? Chapter 4. The web firewall has two settings. It reads: Every web firewall. And each site on the internet. It checks: Which setting?. Detect: it only writes it down; Prevent: it stops them. You get: The command to switch. A person runs it. A site with no firewall at all: This check finds those too."}
 
 ## Goal and audience
 

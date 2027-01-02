@@ -10,8 +10,9 @@ status: draft
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-06-16
-review-status: pending
-last-reviewed: 2026-12-16
+review-status: approved
+reviewed-sha256: 53d18edbbba7260dc2b6527d13df80a12eea0a5c4b318a7b6bf5ff5001e1e638
+last-reviewed: 2027-01-01
 ---
 # Chapter 04 — Retention and Tiers
 
@@ -21,6 +22,8 @@ last-reviewed: 2026-12-16
 ## In this chapter
 The code behind the guide's [G4 Set retention and tiers](../../../books/guides/sentinel-implementation.md#step-4-set-retention-and-tiers). `Invoke-SnRetention` compares every table with its row on the register. Lab 1 finds two tables that keep too little and an export that is turned off. Lab 2 sets one test table and puts it back.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sen-04-opening.png){#fig-dw-sen-04-opening fig-alt="Will It Still Be There? Chapter 4. When you need a log from last year. It reads: How long we keep each log. In Sentinel. It compares with: What we said in the list. How many days to search?; How many days to keep? You get: The ones that are too short. Fix them now; Not after an attack. You changed the setting today: That does not bring back the old logs."}
 
 ## Goal and audience
 

@@ -12,8 +12,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 15"
 review-status: approved
-reviewed-sha256: 4afce0b32ee9fdcb11ca163f3b388882695d6d3db0ede230a67142fe49039cf1
-last-reviewed: 2026-12-02
+reviewed-sha256: ef06dabc2788cfc5699590546fda97b45596b1199b9419ad73482b435f63713b
+last-reviewed: 2027-01-01
 ---
 # The Daily Checks on One Dashboard: An Implementation Guide
 

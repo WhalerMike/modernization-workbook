@@ -7,14 +7,16 @@ research-type: training module
 research-book: "Book 04"
 series-order: 5
 review-status: approved
-reviewed-sha256: cddfeabc088f77c8965ce064310ed141c4f87dcd6790739ffa1c8dc6f06c5ccf
-last-reviewed: 2026-12-02
+reviewed-sha256: 26139de912f47810f679021e25292ecddcbe94abb923e8a42cd64e9febea4f31
+last-reviewed: 2027-01-01
 ---
 # Module 5: PIM for Groups and the PRV groups {.unnumbered}
 
 *Part of the [Privileged Access learning path](index.md). Plan Phase 2, task A2.1, and Phase 3, task A3.3. Workbook [Chapter 05](../../project-plans/developer-workbooks/privileged-access/05-pim-for-groups.md). About 55 minutes.*
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_PA_Module_5.pptx) · [▶ Watch](../../presentations/watch.html?v=Training_PA_Module_5_Narrated) (about 14 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_PA_Module_5_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-pa-module-5/Training_PA_Module_5_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-pa-module-5/Training_PA_Module_5_Narrated.vtt).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-pa-05-opening.png){#fig-tr-pa-05-opening fig-alt="Give the Role to a Group: Module 5. Then watch who is in the group. Step 1, The role: Never to one person. Step 2, A group with a clear name: It says the tier. Step 3, You can join it: For a short time. Step 4, The file says who: And until when. Whoever owns the group owns the role: So owners are checked too."}
 
 ## Introduction (3 minutes)
 
@@ -72,7 +74,7 @@ Read the chapter's [What the PRV groups have to hold](../../project-plans/develo
 
 The access packages for PRV membership, the plan's A3.3, aren't built here.
 
-![How a role reaches a person, from Book 04, Chapter 04: the group holds an eligible role assignment and a member activates the role through PIM for a bounded window. Target design. Layer 1, access packages, is deferred (plan task A3.3).](../../images/diagrams/b04-access/svg/ch04-role-group-pim.svg){#fig-ch04-role-group-pim fig-alt="A left-to-right flow of three cards with a fourth below. A violet card, layer 1, entitlement management, access package: request with approval, assignment expiry, recurring access review. An arrow labeled grants membership leads to a blue card, role-assignable group, the group that holds the role: isAssignableToRole set at creation, assigned membership only with no nesting, owners and members governed. An arrow labeled eligible assignee leads to a blue card, Microsoft Entra role, eligible role assignment: assigned to the group and never to a person, scope tenant or administrative unit, role settings define the gate. Below, a green card, layer 2, PIM activation, member activates the role: authentication context or MFA, justification and ticket, approval and then a bounded window; an arrow labeled time-bound active points to the role assignment card."}
+![How a role reaches a person, from Book 04, Chapter 04: the group holds an eligible role assignment and a member activates the role through PIM for a bounded window. Target design. Layer 1, access packages, is deferred (plan task A3.3).](../../images/diagrams/b04-access/art/ch04-role-group-pim.png){#fig-ch04-role-group-pim fig-alt="A left-to-right flow of three cards with a fourth below. A purple card, layer 1, entitlement management, access package: request with approval, assignment expiry, recurring access review. An arrow labeled grants membership leads to a blue card, role-assignable group, the group that holds the role: isAssignableToRole set at creation, assigned membership only with no nesting, owners and members governed. An arrow labeled eligible assignee leads to a blue card, Microsoft Entra role, eligible role assignment: assigned to the group and never to a person, scope tenant or administrative unit, role settings define the gate. Below, a green card, layer 2, PIM activation, member activates the role: authentication context or MFA, justification and ticket, approval and then a bounded window; an arrow labeled time-bound active points to the role assignment card."}
 
 ## Unit 2: The file, the findings and the guards (10 minutes)
 
@@ -81,6 +83,8 @@ Read three sections of the chapter:
 - [The desired state](../../project-plans/developer-workbooks/privileged-access/05-pim-for-groups.md#the-desired-state): `prv-groups.json`, and the tier policy in `config/prv-group-policy.json`. *Design guidance* for the values. Every member and owner policy selects Module 3's authentication context `c1`, as Book 04 requires, so `-Apply` needs `-ActivationGateChecked`, as in Module 4.
 - [The read and the findings](../../project-plans/developer-workbooks/privileged-access/05-pim-for-groups.md#the-read-and-the-findings): PA-PG-01 to PA-PG-09. Activations aren't standing state, so they're left out.
 - [The plan, the dry run and `-Apply`](../../project-plans/developer-workbooks/privileged-access/05-pim-for-groups.md#the-plan-the-dry-run-and--apply) and [Least privilege per call](../../project-plans/developer-workbooks/privileged-access/05-pim-for-groups.md#least-privilege-per-call): the plan's fixed order (groups, then policy rules, then grants, then removals), the guards, and why `RoleManagement.ReadWrite.Directory` stays off the pipeline's app. *Design guidance.*
+
+![What belongs in a privileged group.](../../images/diagrams/guides/art/pa-impl-admin-groups.png){#fig-pa-impl-admin-groups fig-alt="What Goes in an Admin Group? Only people. Here is why. People, each with an end date: (Yes). Another group: It hides the people inside (No). A program: It cannot ask for a role (No). An owner of a Tier 0 group: Owners can add anyone (No). You choose this once: A group that can hold a role must be made that way. You cannot change it later."}
 
 ## Exercise: Lab 1, fixtures, no tenant (25 minutes)
 

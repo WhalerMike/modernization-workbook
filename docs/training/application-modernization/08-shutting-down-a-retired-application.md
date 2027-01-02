@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 18"
 series-order: 8
 review-status: approved
-reviewed-sha256: a6d2299666816f2bfc82f55310edc5e988c767cea3eda280b57fca14e80ff115
-last-reviewed: 2026-12-02
+reviewed-sha256: 5b858802f659fbef630f1cb323369fd637b72f42ce443ff2cce7d3b4def77c49
+last-reviewed: 2027-01-01
 ---
 # Module 8: Shutting down a retired application {.unnumbered}
 
 *Part of the [Application Modernization learning path](index.md), as an appendix module: take it when an application retires, not as the next step after Module 7. Book 18, [Appendix B](../../books/b18-application-modernization/appendix-b-shutting-down-a-retired-application.md). Workbook [Chapter 08](../../project-plans/developer-workbooks/application-modernization/08-shutting-down-a-retired-application.md). About 45 minutes.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-am-08-opening.png){#fig-tr-am-08-opening fig-alt="An App Is More Than the App: Module 8. It has pieces in eight places. Other teams own most of them. Its sign-in: In Entra. Its names: In DNS. Its certificates: They keep renewing. Its accounts: In Active Directory. Its firewall rules: A door still open. Its alarms: They still watch for it. Its licenses: We still pay. Its line on the list: Of everything we own. Do not delete anything yet: Turn it off first. Wait 30 days. You can still go back. The list of everything the agency owns is the CMDB. Thirty days is the recommended design."}
 
 ## Introduction (3 minutes)
 
@@ -52,6 +54,8 @@ Read Book 18's [Appendix B](../../books/b18-application-modernization/appendix-b
 ## Unit 2: The gates in code (6 minutes)
 
 Read the workbook chapter's [What they leave to you](../../project-plans/developer-workbooks/application-modernization/08-shutting-down-a-retired-application.md#what-they-leave-to-you), [The code](../../project-plans/developer-workbooks/application-modernization/08-shutting-down-a-retired-application.md#the-code) and its [Dangers](../../project-plans/developer-workbooks/application-modernization/08-shutting-down-a-retired-application.md#dangers).
+
+![The six gates for turning off an application.](../../images/diagrams/b18-application-modernization/art/apB-turning-off-an-app.png){#fig-apB-turning-off-an-app fig-alt="Turning Off an App for Good: Six gates. You can go back until the fifth. Step 1, Decide: The owner agrees. Step 2, Is it quiet? Nobody uses it. Step 3, Save the records: The records officer signs. Step 4, Switch it off: Wait 30 days. Step 5, Remove it: Every piece of it. Step 6, Close it: End its approval. What apps leave behind: DNS names, certificates, accounts, firewall rules, licenses. The 30 days is this workbook's recommendation."}
 
 ## Exercise: Lab 1, fixtures, no tenant (20 minutes)
 

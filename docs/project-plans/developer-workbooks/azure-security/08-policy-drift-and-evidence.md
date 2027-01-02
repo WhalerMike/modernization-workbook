@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 65011a43fecbfb6c4304b95d5da76180f09d4431fa991ad9bf6d3adc0fad43fc
-last-reviewed: 2026-12-02
+reviewed-sha256: 011df926044488251486c1faf1413e724642e5eb75af5c0f9bccdadf13f38399
+last-reviewed: 2027-01-01
 ---
 # Chapter 08 — Policy, Drift and Evidence
 
@@ -33,6 +33,8 @@ The code behind the guide's [Step 9, policy and drift](../../../books/guides/azu
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-azs-08-opening.png){#fig-dw-azs-08-opening fig-alt="What Is Different Since Last Week? Chapter 8. A number alone tells you nothing. It reads: This week and last week. The same checks. It checks: What changed?. What is fixed?; Is a free pass too old? You get: A sealed folder. For the security officer. A free pass with no end date: Nobody will ever look at it again. A free pass is a policy exemption."}
 
 ## Goal and audience
 

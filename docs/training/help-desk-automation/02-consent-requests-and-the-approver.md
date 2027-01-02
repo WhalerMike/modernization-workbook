@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 15"
 series-order: 2
 review-status: approved
-reviewed-sha256: 9f58e8e26f1f8cbaca99ede129c7e16bc415948093552615824a548687f6537a
-last-reviewed: 2026-12-02
+reviewed-sha256: e175bafff0bc31bfc0a1272cb13bbf856d1ce9d893f22d0d2ab16358e6e7ab56
+last-reviewed: 2027-01-01
 ---
 # Module 2: Consent requests and the approver {.unnumbered}
 
 *Part of the [Help Desk Automation learning path](index.md). Book 15, Chapter 12, task 3. Workbook [Chapter 02](../../project-plans/developer-workbooks/help-desk-automation/02-the-consent-request-review.md). About 35 minutes.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-hd-02-opening.png){#fig-tr-hd-02-opening fig-alt="An App Wants to Read Your Data: Module 2. Who says yes? Not the help desk. Step 1, Someone asks: 'I want to use this app' Step 2, It goes on a list: Who, what, how long ago. Step 3, Two flags: It wants a lot. Or it is late. Step 4, The right person decides: Identity governance. The machine makes the list: It can read the requests. It cannot say yes."}
 
 ## Introduction (3 minutes)
 

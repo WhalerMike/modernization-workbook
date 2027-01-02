@@ -10,8 +10,9 @@ status: draft
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-06-15
-review-status: pending
-last-reviewed: 2026-12-15
+review-status: approved
+reviewed-sha256: 90a89ad4029199fae55f8a7a0e4a698631977083ef5475103e178f093cb8079f
+last-reviewed: 2027-01-01
 ---
 # Chapter 06 — Gaps and the Decision
 
@@ -21,6 +22,8 @@ last-reviewed: 2026-12-15
 ## In this chapter
 The code behind the guide's [G6 Record the gaps and decide](../../../books/guides/security-tool-selection-implementation.md#step-6-record-the-gaps-and-decide). `Invoke-TsDecision` lists what each tool missed, writes the numbers, and checks the agency's records against them. Lab 1 finds a draft that was signed before the pilot ended. Lab 2 checks a decision of your own.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sts-06-opening.png){#fig-dw-sts-06-opening fig-alt="Where Did This Number Come From? Chapter 6. Someone you do not know should be able to find out. It reads: The paper we will sign. And all the test files. It checks: Number by number. Is it in a file?; Was the test finished? You get: Ready to sign, or not. Each gap has an end date. We chose first, and wrote this after: The dates will show it."}
 
 ## Goal and audience
 

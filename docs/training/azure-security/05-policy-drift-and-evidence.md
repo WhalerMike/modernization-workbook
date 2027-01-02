@@ -7,14 +7,16 @@ research-type: training module
 research-book: "Book 10"
 series-order: 5
 review-status: approved
-reviewed-sha256: e24bb3b5a8b0d607a25604f39155870ca2da9a9b1ce9a2771f0657bf9ad40403
-last-reviewed: 2026-12-02
+reviewed-sha256: 92eb672be6cbd29f112f3f5483d5bce593f0d5d0d201fcc561e7d11617645531
+last-reviewed: 2027-01-01
 ---
 # Module 5: Policy, drift and evidence {.unnumbered}
 
 *Part of the [Azure Security Engineering learning path](index.md). Guide [Step 9](../../books/guides/azure-security-implementation.md#step-9-policy-and-drift) and [Step 10](../../books/guides/azure-security-implementation.md#step-10-operations-and-evidence). About 50 minutes, plus the lab.*
 
 **Watch:** the narrated deck for this module (about 11 minutes, captions): [▶ Watch](../../presentations/watch.html?v=Training_AZS_Module_5_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_AZS_Module_5_Narrated.mp4) · [Deck source](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-azs-module-5) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-azs-module-5/Training_AZS_Module_5_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-azs-module-5/Training_AZS_Module_5_Narrated.vtt). The deck files join the next edition.
+
+![The module in one picture.](../../images/diagrams/training/art/tr-azsec-05-opening.png){#fig-tr-azsec-05-opening fig-alt="Keep It Locked: Module 5. Things slip back when nobody looks. Step 1, Turn it into a rule: It only watches at first. Step 2, Look at what it finds: With the owners. Step 3, Turn the rule on: Now it says no. Step 4, Fix the old ones: The rule can do it. Count what is safe, not what is set: '48 of 50 are safe' tells you more than 'the rule is on' The numbers are an example."}
 
 ## Introduction (3 minutes) {#azs-m5-introduction}
 
@@ -56,7 +58,7 @@ Read the guide's [Step 9](../../books/guides/azure-security-implementation.md#st
 - **Exemptions expire.** *Mitigated* when the intent is met another way, *Waiver* when non-compliance is accepted for a time; an expired exemption is kept for the record but no longer honored. No `notScopes` for convenience.
 - **Export compliance each month,** with the summary and the non-compliant list.
 
-![The baseline lifecycle from Book 12, Chapter 07: author as code, assign in audit mode, measure drift, then split each rule into automatic remediation or reported drift, with every result kept as evidence.](../../images/diagrams/b12-security-operations/svg/ch07-baseline-lifecycle.svg){#fig-ch07-baseline-lifecycle fig-alt="Top to bottom. A green card, author: baseline as code, SCuBA, CIS or agency CM-6 settings mapped to policy, reviewed in a pull request. An arrow down to a blue card, assign: Audit first, measure the drift population before enabling any remediation. An arrow down to a violet card, detect: per setting, per asset drift records from guestconfigurationresources. The violet card splits into two side by side: a green card, remediate, for idempotent low-blast-radius settings, ApplyAndMonitor or ApplyAndAutoCorrect; and an amber card, report, for settings needing judgment, raised as a POA&M item and an SI-2 queue row. Both lead to a violet card, evidence contract: every drift and every reconciliation is a record with asset_id, baseline version and observed_at. A dashed arrow runs back up from evidence to author, labelled publisher updates."}
+![The baseline lifecycle from Book 12, Chapter 07: author as code, assign in audit mode, measure drift, then split each rule into automatic remediation or reported drift, with every result kept as evidence.](../../images/diagrams/b12-security-operations/art/ch07-baseline-lifecycle.png){#fig-ch07-baseline-lifecycle fig-alt="A baseline is never finished: write it, test it, watch it and fix what moves. One, write it as code, from SCuBA, CIS or the agency's own settings, and someone else reviews it. Two, only watch at first, in audit mode, and count how many machines are off. Three, find what moved: each setting on each machine. If the change is small and safe, put it back: the tool does it as a recorded action. If you are not sure, ask a person: it goes in the queue and on the plan of action and milestones. When the publisher changes the list, start again. Every change and every fix leaves a record."}
 
 ## Unit 2: Operations and evidence (14 minutes) {#azs-m5-unit-2}
 
@@ -72,6 +74,8 @@ Read the guide's [Step 10](../../books/guides/azure-security-implementation.md#s
 Built-in definitions and the FedRAMP initiatives change version: look them up where you are, as the lab does. A test that can't run because the cloud doesn't offer the feature is recorded as an environment decision.
 
 **Watch.** The guide's narrated deck covers this module in its last three slides, *policy holds it; exemptions expire*, *owners, cadence, metrics and requirements* and *dangers, open questions and what comes next*. [▶ Watch the guide's video](../../presentations/watch.html?v=Guide_Azure_Security_Narrated), or read  in the [script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/guide-azure-security/Guide_Azure_Security_Narration_Script.md).
+
+![Every policy exemption has an end date.](../../images/diagrams/guides/art/azsec-exception-end-date.png){#fig-azsec-exception-end-date fig-alt="An Exception Needs an End Date: Or it becomes the rule. Step 1, 'We need to skip this': Why? Step 2, Someone says yes: And signs it. Step 3, It has a date: It turns off by itself. Step 4, Still need it? Ask again. Look for the ones with no date: They are where the trouble is."}
 
 ## Exercise: Lab 1, fixtures, no subscription {#azs-m5-lab-1}
 

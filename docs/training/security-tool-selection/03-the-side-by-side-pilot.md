@@ -5,12 +5,15 @@ doc-type: training-module
 research-status: draft
 research-type: training module
 series-order: 3
-review-status: pending
-last-reviewed: 2026-12-15
+review-status: approved
+reviewed-sha256: f886793d765dc9eb610f0abb606d3651a9cdc1ac9ee91807a850e96c5039c127
+last-reviewed: 2027-01-01
 ---
 # Module 3: The side-by-side pilot {.unnumbered}
 
 *Part of the [Security Tool Selection learning path](index.md). Guide [Step 5](../../books/guides/security-tool-selection-implementation.md#step-5-run-the-tools-side-by-side). About 40 minutes, plus Lab 1 and Lab 2.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-sts-03-opening.png){#fig-tr-sts-03-opening fig-alt="Is the Test Fair? Module 3. Four things to measure. Four ways to fool yourself. How many PCs does it cover? Count against your own list, not the tool's. What does it catch? If it missed one, write that down too. How much work is it? Did they really open both tools? What does it cost? All the years, not just the first. A tool that only watches cannot show you how it stops things: So you are testing what it sees, and nothing more."}
 
 ## Introduction (2 minutes) {#sts-m3-introduction}
 
@@ -35,11 +38,15 @@ Read [Endpoint tools](../../books/guides/security-tool-selection-implementation.
 
 Keep one limit in mind. Passive mode turns off prevention features, so a passive pilot compares detection only.
 
+![One product protects while the other watches.](../../images/diagrams/guides/art/tools-one-watches.png){#fig-tools-one-watches fig-alt="One Protects. One Watches. Two active tools on one PC can fight. The tool you have now: Active. It stops threats; Nothing changes for users. The one you are testing: Passive. It only watches; It tells you what it saw. Watching is not blocking: To test blocking, give each tool its own group of PCs. This is how Microsoft Defender Antivirus can run beside another product."}
+
 ## Unit 2: Four measures (14 minutes) {#sts-m3-unit-2}
 
 Read how [Chapter 04](../../project-plans/developer-workbooks/security-tool-selection/04-coverage-against-the-inventory.md#the-code) measures coverage. A device that stopped reporting last month isn't covered, and a name the inventory doesn't have isn't extra credit.
 
 Then read how [Chapter 05](../../project-plans/developer-workbooks/security-tool-selection/05-detections-effort-and-cost.md#the-code) checks results, hours and cost. Each rule there closes a way to flatter one tool, usually by accident: a retest that hides a miss, an analyst who never opened the other console, or a first-year price used for three years.
+
+![Coverage measured against the agency's own inventory.](../../images/diagrams/guides/art/tools-covered-of-what.png){#fig-tools-covered-of-what fig-alt="'100 Percent Covered.' Of What? A tool cannot see what it never met. This is an example. The tool says: 100 of 100 PCs: All the ones it knows. Your own list says: 125 PCs: All the ones you have. So the real answer is: 80 percent. Who are the other 25? And if the tool has a PC that is not on your list? Fix the list. The numbers are made up."}
 
 ## Exercise: Lab 1, fixtures, no tenant (20 minutes) {#sts-m3-lab-1}
 

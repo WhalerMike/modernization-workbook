@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 08"
 series-order: 6
 review-status: approved
-reviewed-sha256: 74f7949db919e4d0f78fba8429d30fb369c1e22f78f4de60711310bc98eb60bc
-last-reviewed: 2026-12-02
+reviewed-sha256: dd4aadd9b0a9daf4f2831b58532800b8291fc87532ae02c6eae9a28dbce96bf8
+last-reviewed: 2027-01-01
 ---
 # Module 6: Operate the control plane with evidence {.unnumbered}
 
 *Part of the [DNS, DHCP and IPAM learning path](index.md). Book 08, [Chapter 09](../../books/b08-ddi/09-who-owns-dns.md), [Chapter 11](../../books/b08-ddi/11-operating-the-control-plane.md) and [Appendix B](../../books/b08-ddi/appendix-b-requirements-mapping.md). About 50 minutes.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-dns-06-opening.png){#fig-tr-dns-06-opening fig-alt="Now Somebody Has to Run It: Module 6. Who decides, and who does it? Step 1, Each team: Changes its own names. Step 2, The owner: Says yes to the big ones. Step 3, Security: Reads the questions PCs ask. Step 4, The security officer: Gets one folder each month. The folder also says what is missing: So nobody thinks it is all there."}
 
 ## Introduction (3 minutes) {#ddi-m6-introduction}
 

@@ -38,6 +38,8 @@ The page has a narrated deck in two parts, about 16 minutes each live and 17 nar
 
 : The narrated deck {.striped .hover}
 
+![The answer in one picture.](../images/diagrams/site/art/st-clouddns-opening.png){#fig-st-clouddns-opening fig-alt="Use the Cloud's Own Helper First: Each cloud has one that answers 'where is this name?' Start here: The one in the cloud. The cloud runs it; It sends our names to us. Only with a reason: Your own DNS server in the cloud. What can the helper not do?; Who owns this one?; When will it go away? Do not let it become its own little island: Its settings must come from the same place as all the others. The helpers are the Route 53 VPC Resolver, the Azure DNS Private Resolver and the Oracle Cloud VCN resolver."}
+
 ## The answer in brief
 
 **Use the native resolver as the forwarding bridge in each cloud, and keep the policy in the DDI plane.** The Route 53 VPC Resolver and the Azure DNS Private Resolver are managed, zone-redundant forwarding services that both providers recommend over DNS servers on virtual machines.[^cdns-az-hybrid][^cdns-r53-what] Oracle Cloud gives every VCN a dedicated resolver with listening and forwarding endpoints that does the same job.[^cdns-oci-pdns] None of the three is an authority for the agency's own namespaces, and neither AWS nor Azure signs private zones.[^cdns-r53-sign][^cdns-az-dnssec] Oracle Cloud is the one with no native DNS-layer filter for private DNS, so in a VCN the agency's policy applies only if queries are forwarded to agency resolvers.[^cdns-oci-tm] Book 08's Decision 3 already treats their inbound endpoints as forwarding destinations.

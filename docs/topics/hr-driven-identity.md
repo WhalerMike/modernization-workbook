@@ -11,6 +11,8 @@ toc: true
 
 HR as the source of workforce identity: the Oracle Fusion Cloud HCM to Microsoft Entra ID pipeline, the canonical attribute schema and who writes each attribute, contractors and external partners, joiner, mover and leaver, credentials across the lifecycle, access from attributes, privacy, and the drift and evidence that prove it.
 
+![The topic in one picture.](../images/diagrams/guides/art/hri-impl-opening.png){#fig-topic-hr-driven-identity fig-alt="Chapter overview. Let HR Start It. Let Machines Finish It. A person joins, moves or leaves. Their accounts should follow. Part 1, Get it clean: Gates 1 and 2. One writer for each fact; A source for contractors, too. Part 2, Join: Gate 3. Ready on day one; No tickets. Part 3, Move: Gate 4. New job, new access; Old access goes. Part 4, Leave: Gates 5 and 6. Block first; Then the card and the PC. Part 5, Prove it: Gate 7. Look for strays; Count the days. Count these: Ready on day one?; How long to block a leaver?; Accounts with no person? HR has the facts first. Everything else should listen."}
+
 Work down the page: understand the design, plan it, build it, learn it, watch it, download it, and keep the evidence. [All topics](index.md) lists the others.
 
 ## Understand {#understand}

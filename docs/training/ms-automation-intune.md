@@ -10,14 +10,16 @@ date-modified: 2026-11-01
 aliases:
   - /docs/research/ms-automation-intune.html
 review-status: approved
-reviewed-sha256: dd9fe5385a4ede3077f3e8a0c56daa00b3375b29ff0d6c31ab0e147c531f8480
-last-reviewed: 2026-12-02
+reviewed-sha256: 3fc8882dc8bb8cb7718cb0338e8032a10b3963826ef3376725940694187f4b3c
+last-reviewed: 2027-01-01
 ---
 # Microsoft Automation, Module 3: Intune through Microsoft Graph {.unnumbered}
 
 **Learning path:** [Microsoft Automation](index.md#microsoft-automation-learning-path) · Module 3 of 4 · 86 minutes · Code: [examples/ms-automation](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/ms-automation) (`intune_tasks.py`, `FmwGraph.psm1`) · Guide: [Intune track, Gate 6](../books/guides/intune-track-implementation.md#gate-6-operating-it)
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_MS_Automation_Module_3.pptx) · [Narrated deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_MS_Automation_Module_3_Narrated.pptx) (about 14 minutes, captions) · [▶ Watch](../presentations/watch.html?v=Training_MS_Automation_Module_3_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_MS_Automation_Module_3_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-ms-automation-module-3/Training_MS_Automation_Module_3_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-ms-automation-module-3/Training_MS_Automation_Module_3_Narrated.vtt).
+
+![The module in one picture.](../images/diagrams/training/art/tr-msa-03-opening.png){#fig-tr-msa-03-opening fig-alt="'All Good,' Said the PC Nobody Checked: Module 3. No rule on this PC? Then it broke no rule. Step 1, A new PC. Step 2, No rule reaches it: Someone forgot. Step 3, Intune says 'good': That is how it starts. Step 4, So it gets in: To your mail and files. Look for PCs that no rule reaches: This is one of the five checks in this module. By default, a device with no compliance policy assigned counts as compliant. The agency can change that setting."}
 
 ## Unit 1: Introduction
 
@@ -168,7 +170,7 @@ Template-based profiles are `deviceConfigurations`, in v1.0, read with `DeviceMa
 
 Filters let a policy reach part of a group by device properties, without changing group membership. Book 05 uses them for time-sensitive assignment ([Chapter 08](../books/b05-devices/08-gpo-to-intune-policy-migration.md#assignment-filter-examples)), and VK-INT-04 checks the design. The filter list (`/deviceManagement/assignmentFilters`, `DeviceManagementConfiguration.Read.All`) is **beta**. Each filter has a `platform`, a `rule` and `payloads` that say which policies and groups use it.[^m3-filters]
 
-![How a policy reaches a device, from Book 05, Chapter 08: attributes drive dynamic groups, assignments add exclusions and filters, and the compliance result flows to Conditional Access.](../images/diagrams/b05-devices/svg/ch08-targeting-layers.svg){#fig-ch08-targeting-layers fig-alt="Top to bottom. A slate card, device attributes on the Entra device object, lists region, department, security tier, device role and environment, written through Microsoft Graph. It feeds a blue card, dynamic device groups, with example rules on extensionAttribute11 and extensionAttribute12. That feeds a blue card, assignment, listing include group, exclude groups for break-glass and staging, and an assignment filter on Intune properties such as join type, ownership, model or OS SKU. The assignment feeds a green card, one owning policy per setting, listing compliance, configuration, endpoint security and app protection. A dashed violet arrow from the compliance policy leads to a violet card, Conditional Access, require device to be marked as compliant, owned by Book 04."}
+![How a policy reaches a device, from Book 05, Chapter 08: attributes drive dynamic groups, assignments add exclusions and filters, and the compliance result flows to Conditional Access.](../images/diagrams/b05-devices/art/ch08-targeting-layers.png){#fig-ch08-targeting-layers fig-alt="Left to right. A gray card, device attributes on the Entra device object, lists region, department, security tier, device role and environment, written through Microsoft Graph. It feeds a blue card, dynamic device groups, with example rules on extensionAttribute11 and extensionAttribute12. That feeds a blue card, assignment, listing include group, exclude groups for break-glass and staging, and an assignment filter on Intune properties such as join type, ownership, model or OS SKU. The assignment feeds a green card, one owning policy per setting, listing compliance, configuration, endpoint security and app protection. A dashed purple arrow from the compliance policy leads to a purple card, Conditional Access, require device to be marked as compliant, owned by Book 04."}
 
 ### Windows Autopilot
 

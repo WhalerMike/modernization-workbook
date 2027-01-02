@@ -11,6 +11,8 @@ toc: true
 
 Choosing between the security tools an agency already owns and a specialist product, and proving the choice: what agencies have authorized, the inventory of tools and unused licenses, a requirement that names no product, the FedRAMP check, a side-by-side pilot, the gap record and decision, a safe transition, and retiring the overlap.
 
+![The topic in one picture.](../images/diagrams/guides/art/tools-opening.png){#fig-topic-security-tool-selection fig-alt="Chapter overview. Choose a Security Tool by Testing It: A list of features says what it could do. A test says what it did. Part 1, Know: Gates 1 and 2. What do we own?; What must it do? (Name no product). Part 2, Test: Gates 3 to 5. Pick two or three; Agree on the pass mark first; Run them side by side. Part 3, Decide: Gate 6. What did each one miss?; Sign it, with the reasons. Part 4, Move: Gates 7 and 8. New one in, then old one out; Retire the old one. Stop early: One tool does the job, and nothing overlaps? (Write that down. You are done.). Start with the tool whose contract ends first."}
+
 Work down the page: understand the design, plan it, build it, learn it, watch it, download it, and keep the evidence. [All topics](index.md) lists the others.
 
 ## Start here {#start-here}

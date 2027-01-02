@@ -20,6 +20,8 @@ Agencies on Microsoft 365 GCC often already hold licenses for much of Microsoft'
 This page covers FedRAMP Moderate civilian agencies on Microsoft 365 GCC with commercial Azure ([WD-155](../about/decision-register.md#wd-155)). Facts were checked on December 15, 2026, and are footnoted. Statements marked *(design guidance)* are the workbook's recommendations. Statements marked *(general knowledge)* reflect common market understanding and have no primary source here. Product names are examples, not endorsements. The [verification log](https://github.com/WhalerMike/modernization-workbook/blob/main/docs/evaluations/_verification/microsoft-security-suite-or-specialists.md) lists every claim.
 :::
 
+![How to choose, in one picture.](../images/diagrams/site/art/st-suite-opening.png){#fig-st-suite-opening fig-alt="One Box of Tools, or the Best of Each? Many agencies have some of both. Step 1, What do we own? Is it turned on? Step 2, What do we need? Write it first. Step 3, Test what we own: On our own PCs. Step 4, What is missing? Write down each gap. Step 5, Add one tool for the gap: Then drop what is double. Do not drop a tool that works: Just because a new license has one too."}
+
 ## What the research found
 
 - **Both are widely authorized.** The FedRAMP Marketplace names 51 civilian agencies that authorized Microsoft 365 GCC, 24 for Okta, 19 for CrowdStrike, 15 for Zscaler Internet Access and 14 for Splunk Cloud.[^sts-mkt]

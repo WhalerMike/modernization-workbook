@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 08"
 series-order: 5
 review-status: approved
-reviewed-sha256: fdb5d2acb5003d4d473f41ae58fd2f280be0b459e6ffe5cc4d39ae0a067df78f
-last-reviewed: 2026-12-02
+reviewed-sha256: e1f145f7eadd5fcaead5a824b59d135e41798be3dafbd0bc35198d981e4905b6
+last-reviewed: 2027-01-01
 ---
 # Module 5: Move authority zone by zone {.unnumbered}
 
 *Part of the [DNS, DHCP and IPAM learning path](index.md). Book 08, [Chapter 10](../../books/b08-ddi/10-migration-sequence.md), Phases 2 to 5, and [Chapter 08](../../books/b08-ddi/08-reference-architecture.md)'s five decisions. About 60 minutes.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-dns-05-opening.png){#fig-tr-dns-05-opening fig-alt="Move One Small Piece: Module 5. And keep the old one ready. Step 1, Pick one piece: One zone, or one range. Step 2, Copy it to the new place. Step 3, Send the questions there: Does it answer the same? Step 4, Good? Next piece: Bad? Send them back. Only the last step has no way back: Turning the old servers off. So it has five gates."}
 
 ## Introduction (3 minutes) {#ddi-m5-introduction}
 
@@ -90,6 +92,8 @@ Read [Chapter 10, Phase 5 — Decommission AD DNS and DHCP](../../books/b08-ddi/
 : The Phase 5 gates as Test-FMPDdiDecommissionGate reads them {.striped .hover}
 
 Gate 2 is a clock. A failed check or a gap in the checks restarts it, so the result says how many clean days each location has, and since when.
+
+![Gate 2 counts clean days in a row.](../../images/diagrams/training/art/tr-dns-05-clock.png){#fig-tr-dns-05-clock fig-alt="One Bad Check Starts the Clock Again: You need enough good days in a row. Step 1, Day 1: Good. Step 2, Day 2: Good. Step 3, Day 3: It failed. Step 4, Back to day 1: Fix it. Count again. No check at all counts as a bad one: If nobody looked, we do not know."}
 
 ## Exercise: Lab 1, fixtures, no server (25 minutes) {#ddi-m5-lab-1}
 

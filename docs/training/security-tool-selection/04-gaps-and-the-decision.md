@@ -5,12 +5,15 @@ doc-type: training-module
 research-status: draft
 research-type: training module
 series-order: 4
-review-status: pending
-last-reviewed: 2026-12-15
+review-status: approved
+reviewed-sha256: b642088b2a4d62c50e162ab0d263cca5dc3ac15f86f384496f83eca6c348f122
+last-reviewed: 2027-01-01
 ---
 # Module 4: Gaps and the decision {.unnumbered}
 
 *Part of the [Security Tool Selection learning path](index.md). Guide [Step 6](../../books/guides/security-tool-selection-implementation.md#step-6-record-the-gaps-and-decide). About 30 minutes, plus Lab 1 and Lab 2.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-sts-04-opening.png){#fig-tr-sts-04-opening fig-alt="No Tool Is Perfect: Module 4. So which gap can we live with? Step 1, Find the gap: What does it not do? Step 2, Who says it is all right? A name. Step 3, Until when? A date. Step 4, Write it all down: With the numbers. Say the best thing about the tool you did not pick: If you cannot, you did not look hard enough."}
 
 ## Introduction (2 minutes) {#sts-m4-introduction}
 
@@ -38,6 +41,8 @@ Read the guide's [Step 6](../../books/guides/security-tool-selection-implementat
 Read the [selection decision record](../../books/guides/security-tool-selection-implementation.md#selection-decision-record) and how [Chapter 06](../../project-plans/developer-workbooks/security-tool-selection/06-gaps-and-the-decision.md#the-code) checks one. The kit compares numbers and dates. It names no winner, because that is the CISO's job.
 
 A license already paid for is a reason to test a tool first. It isn't a reason to choose it. In the same way, a familiar console is a training cost to count, not a reason to skip the pilot.
+
+![The four outcomes.](../../images/diagrams/guides/art/tools-four-endings.png){#fig-tools-four-endings fig-alt="Four Ways It Can End: All four are good answers, if you tested. Use what you own: It passed every 'must' Keep the special tool: It does something the other cannot. Use both: Each has its own part. Write down where the line is. Neither: Both failed a 'must'. Look again. We already paid for it: That is a reason to test it. It is not a reason to choose it."}
 
 ## Exercise: Lab 1, fixtures, no tenant (20 minutes) {#sts-m4-lab-1}
 

@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 599435993fb46afb986d8cd20922d7b0460618e674af48542e15a7841a2d441b
-last-reviewed: 2026-11-18
+reviewed-sha256: 4faf68b67efe0dd414f5b13ca694a2a48d063e78385450d373994e12f6055f83
+last-reviewed: 2027-01-01
 ---
 # Chapter 06 — Routing to Owners and Ticket-to-Machine Tasks
 
@@ -33,6 +33,8 @@ The router behind the guide's [G6 Routing](../../../books/guides/provider-notice
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-pn-06-opening.png){#fig-dw-pn-06-opening fig-alt="Send It One Time: Chapter 6. To the right person. Never twice. It reads: The records, and our rules. The first rule that fits wins. It checks: Did we send this before?. Yes: do nothing; No: make a task. You get: A task with an owner. It closes after a second look. The cloud says 'solved': That does not close your task. Look for yourself."}
 
 ## Goal and audience
 

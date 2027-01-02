@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 59297262c2c1bdee88c0e6f332f4c2c122807112bb6f929990e630fa275313ba
-last-reviewed: 2026-12-02
+reviewed-sha256: a8c433908d67d94bd5df04533702cb472100866ef9cee47ec1e2198d7afc4f39
+last-reviewed: 2027-01-01
 ---
 # Chapter 13 — Workload Identity Across AWS GovCloud (US) and OCI
 
@@ -33,6 +33,8 @@ The code half of the implementation guide's AWS GovCloud (US) and OCI steps ([1g
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-npi-13-opening.png){#fig-dw-npi-13-opening fig-alt="The Key Nobody Here Can See: Chapter 13. It is in AWS, or in Oracle. It never ends. It reads: Files from both clouds. You run a command that reads. It checks: Keys that never end. Who owns it?; Who does it trust? You get: What to fix. With a date, or a reason. Trust one program, not the whole company: A wide rule lets in people you never met. The clouds are AWS GovCloud (US) and Oracle Cloud Infrastructure. This chapter reads their exports and changes nothing."}
 
 ## Goal and audience
 

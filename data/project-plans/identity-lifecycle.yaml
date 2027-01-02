@@ -11,6 +11,7 @@
 slug: identity-lifecycle
 title: "Identity Lifecycle & Provisioning: HR-Driven Identity"
 short_title: "Identity Lifecycle & Provisioning"
+opening_image: pl-identity-opening
 subtitle: "A sample project plan for Book 03's pipeline: from the integration-point inventory to cloud-mastered populations, with the decisions that hold the HR feed's critical path"
 description: "A sample PMP-style project plan for the Identity Lifecycle & Provisioning project, built from Book 03, Chapter 12: a work breakdown by Book 03 phase, a computed critical path that shows why the HR feed is among the program's most compressed tracks, every gate with its approver and criteria, and the intermediate decisions (enterprise identifier, contractor source, cutover populations) with owners and decide-by weeks."
 plan_type: "Project"

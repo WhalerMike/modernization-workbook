@@ -18,16 +18,19 @@ listing:
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-06-16
-review-status: pending
-last-reviewed: 2026-12-16
+review-status: approved
+reviewed-sha256: 3a41db3a48fb187c25f6e9278a9cf594ede8bccf99d381e983e792bb6d5a0a49
+last-reviewed: 2027-01-01
 ---
 # Building Microsoft Sentinel {.unnumbered}
 
 *A developer workbook for the Microsoft Sentinel implementation guide*
 
+![The workbook in one picture.](../../../images/diagrams/workbooks/art/dw-sen-path.png){#fig-dw-sen-path fig-alt="Chapter overview. Is Sentinel Really Watching? Nine chapters. The checks only read. Part 1, Know: Chapters 1 and 2. What is in there?; What should be? Part 2, Trust: Chapters 3 to 5. Do logs still come?; Do we keep them?; Are the rules ours? Part 3, Change: Chapters 6 and 7. Pay less, safely; Move the portal. Part 4, Keep: Chapters 8 and 9. Each month; Test, then production. One made-up agency, all the way through: You follow it from chapter to chapter (And you find what it missed). Quiet does not mean safe."}
+
 ::: {.callout-important appearance="default"}
-## Status: draft
-All nine chapters are written and wait for the editor's review. The code is illustrative. Its tests pass on fictional files. It hasn't been run in a live tenant, none of the queries has been run, and the Bicep template hasn't been compiled. Microsoft facts were checked on December 16, 2026, and the verification log is in the repository.
+## Status: approved
+All nine chapters are written and approved. An approved page that changes goes back on the weekly source watch issue's list for review. The code is illustrative. Its tests pass on fictional files. It hasn't been run in a live tenant, none of the queries has been run, and the Bicep template hasn't been compiled. Microsoft facts were checked on December 16, 2026, and the verification log is in the repository.
 :::
 
 The [Microsoft Sentinel guide](../../../books/guides/sentinel-implementation.md) gives an agency eight gates for running Sentinel as a working detection service. Each gate has a check that a person can do by hand.

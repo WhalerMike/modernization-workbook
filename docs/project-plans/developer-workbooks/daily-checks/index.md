@@ -19,12 +19,14 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 55809d32694e6b25d882f201131c6ccb4fc1de020572cd6ad274bfe8b9e3a718
-last-reviewed: 2026-12-02
+reviewed-sha256: 6eeb3330bcde8531722e450bb201b2f23d56ee4b16bb35bc3eef7c7a24182a22
+last-reviewed: 2027-01-01
 ---
 # Building the Daily Checks Workbook {.unnumbered}
 
 *A developer workbook for the Daily Checks Dashboard implementation guide*
+
+![The workbook in one picture.](../../../images/diagrams/workbooks/art/dw-dc-path.png){#fig-dw-dc-path fig-alt="Chapter overview. Build One Page for the Morning: Four chapters. Part 1, Plan it: Chapter 1. One row for each check. Part 2, Build it: Chapter 2. From files, not by hand. Part 3, Test it: Chapter 3. What would it show? Part 4, Go live: Chapter 4. Test, then production. Twelve checks, twelve tabs: Some tabs are only a link (When the data is in another portal). If the logs stop, the page must say so."}
 
 ::: {.callout-important appearance="default"}
 ## Status: approved

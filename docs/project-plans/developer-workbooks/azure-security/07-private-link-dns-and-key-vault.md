@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 02434cda0935045d73f1b074a32554cc3e3c5584789508b5b8896d7d9374f48c
-last-reviewed: 2026-12-02
+reviewed-sha256: 70816be13fed22ad27c53b6e850ebd2cc2d0a3efba8c09320e4cffb431d42314
+last-reviewed: 2027-01-01
 ---
 # Chapter 07 — Private Link, DNS and Key Vault
 
@@ -33,6 +33,8 @@ The code behind the guide's [Step 7, Private Link and DNS](../../../books/guides
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-azs-07-opening.png){#fig-dw-azs-07-opening fig-alt="You Made a Private Door. Is It Used? Chapter 7. And did you close the public one? It reads: Each private door. Key Vault, for example. It checks: Three questions. Is there a door?; Does the name lead to it?; Is the public one closed? You get: What is still open. And what each vault is missing. The name still leads to the public door: Then people walk past your private one. The private door is a private endpoint. The name is its DNS record."}
 
 ## Goal and audience
 

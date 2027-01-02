@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 23ffc186abb16431712b5b18ffe2f41b373f1d79b9d514c1359fb39aa1472e2b
-last-reviewed: 2026-11-25
+reviewed-sha256: 8b0adc515b372589586aef5ee393f181f67c0bb09dbe0061eaa6219a56f13a4a
+last-reviewed: 2027-01-01
 ---
 # Chapter 02 — Moving the Data: the Transform and the Load
 
@@ -22,6 +22,8 @@ last-reviewed: 2026-11-25
 ## In this chapter
 The load half of [Book 18, Chapter 04](../../../books/b18-application-modernization/04-moving-the-data.md). You start with what the chapter asks of a migration, then read the transform rules in the kit's `migration/` tool, each one written down in one class, and how the tool loads parents before children in one transaction so a re-run is safe. Lab 1 loads a synthetic Db2-style database into the service's own schema and puts the legacy value beside the loaded one for each rule; Lab 2 loads a copy of a real legacy database into a test server. Chapter 03 proves the load.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-am-02-opening.png){#fig-dw-am-02-opening fig-alt="One Rule for Every Odd Value: Chapter 2. Old data has odd dates, codes and spaces. It reads: The old tables. With all their odd values. It checks: One rule for each. No rule? Stop; Would it round? Stop. You get: New tables. All of it, or none of it; Safe to run again. Half the data went in: That is worse than none. So it goes in all at once."}
 
 ## Goal and audience
 

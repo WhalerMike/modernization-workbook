@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 5e76f147d20ef9d105d97f36d326be2798ede0d38fcc8f728d0b11fbc4db08e7
-last-reviewed: 2026-12-02
+reviewed-sha256: c8a50627332cc57449d4c2ea45caa3ffd4f57ca2cd088ebc6768b10a4acfae3c
+last-reviewed: 2027-01-01
 ---
 # Chapter 08 — The Monthly Evidence Run
 
@@ -33,6 +33,8 @@ The code behind the guide's [G10 Operations and evidence](../../../books/guides/
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-xdr-08-opening.png){#fig-dw-xdr-08-opening fig-alt="Once a Month, in One Run: Chapter 8. Measure what it does, not what is turned on. It reads: A month of checks. From Chapters 1 to 7. It checks: A few numbers. How many PCs are safe?; How fast did we act? You get: A sealed folder. One command checks it. 'It is turned on': That is not proof that it works."}
 
 ## Goal and audience
 

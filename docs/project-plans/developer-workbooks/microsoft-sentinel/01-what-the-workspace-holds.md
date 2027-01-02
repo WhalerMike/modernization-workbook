@@ -10,8 +10,9 @@ status: draft
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-06-16
-review-status: pending
-last-reviewed: 2026-12-16
+review-status: approved
+reviewed-sha256: 653a461ea18c993793c0046d955d93258852d72aa5817c84f11f54b547f750af
+last-reviewed: 2027-01-01
 ---
 # Chapter 01 — What the Workspace Holds
 
@@ -21,6 +22,8 @@ last-reviewed: 2026-12-16
 ## In this chapter
 The code behind the guide's [G1 Record what exists](../../../books/guides/sentinel-implementation.md#step-1-record-what-exists). `Export-SnSnapshot` copies the workspace's settings to dated files, and `Invoke-SnInventory` lists what nobody has explained. Lab 1 finds a table, a rule and a person with no explanation. Lab 2 reads a test workspace.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sen-01-opening.png){#fig-dw-sen-01-opening fig-alt="Who Made This Rule? Chapter 1. Its name is 'test rule, delete me.' It still runs. It reads: A copy of the settings. Logs, rules and people. It checks: Can we explain each one?. Who made it?; Who can get in? You get: What nobody can explain. Ask about each one. Do not make up an answer: Just so the row looks done."}
 
 ## Goal and audience
 

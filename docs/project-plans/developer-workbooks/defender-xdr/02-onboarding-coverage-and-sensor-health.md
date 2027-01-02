@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 717cdafc0b395b126e45d80fe9ec669ec4f4e7f429acc5eabef971005de083c8
-last-reviewed: 2026-12-02
+reviewed-sha256: 9cd7c79aa829b89956839735549952f573758e4038100e97d152b1981f7e5ae8
+last-reviewed: 2027-01-01
 ---
 # Chapter 02 — Onboarding Coverage and Sensor Health
 
@@ -33,6 +33,8 @@ The code behind the guide's [G2 Endpoint onboarding](../../../books/guides/defen
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-xdr-02-opening.png){#fig-dw-xdr-02-opening fig-alt="Which PCs Are Missing? Chapter 2. Defender cannot tell you. It has never met them. It reads: Two lists. Every PC we own; Every PC in Defender. It checks: Put them side by side. Is it in?; Is it awake?; Is it allowed to be out? You get: A ticket for each bad one. With an owner. Do not count with Defender's own list: It will always say that you are doing well."}
 
 ## Goal and audience
 

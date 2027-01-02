@@ -7,14 +7,16 @@ research-type: training module
 research-book: "Book 11"
 series-order: 4
 review-status: approved
-reviewed-sha256: 67b4d34f468ee0aa34099be819b3a04eb6d10b70863da26013797cea56081b3c
-last-reviewed: 2026-12-02
+reviewed-sha256: 6604f4243f69755bfb694cf60b1a65978c401a35ed0defca3d8fce74ae025b4d
+last-reviewed: 2027-01-01
 ---
 # Module 4: Reconcile, re-run and keep the evidence {.unnumbered}
 
 *Part of the [Zero Trust Assessment learning path](index.md). Guide [Step 9](../../books/guides/zero-trust-assessment-implementation.md#zta-step-9) and [Step 10](../../books/guides/zero-trust-assessment-implementation.md#zta-step-10). About 50 minutes.*
 
 **Watch:** the narrated deck for this module (about 12 minutes, captions): [▶ Watch](../../presentations/watch.html?v=Training_ZTA_Module_4_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_ZTA_Module_4_Narrated.mp4) · [Deck source](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-zta-module-4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-zta-module-4/Training_ZTA_Module_4_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-zta-module-4/Training_ZTA_Module_4_Narrated.vtt). The deck files join the next edition.
+
+![The module in one picture.](../../images/diagrams/training/art/tr-zta-04-opening.png){#fig-tr-zta-04-opening fig-alt="It Is Gone From the List. Is It Fixed? Module 4. Maybe. Or maybe nobody looked this time. It is fixed: The test ran, and it passed. Good. Close it. Nobody looked: The test did not run. The connection was lost; The problem may still be there. The tool got a new version? Then the tests may be different too. Be careful when you compare."}
 
 ## Introduction (3 minutes)
 
@@ -48,6 +50,8 @@ After this module, you'll be able to:
 
 Read the guide's [Step 10](../../books/guides/zero-trust-assessment-implementation.md#zta-step-10), first step. The comparison sorts every test into new, regressed, fixed, still open, no longer evaluated, changed or unchanged. *No longer evaluated* is the one that matters most: a finding that is now skipped, planned, unable to evaluate or missing isn't fixed, and counting it as fixed would turn a lost connection into remediation. A new tool release adds tests and moves every denominator, so the kit refuses to compare runs from different versions until someone records that they reviewed the change.
 
+![What a change between two runs can mean.](../../images/diagrams/guides/art/zta-impl-what-changed.png){#fig-zta-impl-what-changed fig-alt="What Changed Since Last Time? One test is a photo. Two make a story. It was bad. Now it is good. Fixed. Say who did it. It was good. Now it is bad. It slipped back. Find out why, today. It was not there before: New. The tool may have changed, not you. Use the same version both times: Or you compare two different tests."}
+
 ## Unit 2: Reconciling with ScubaGear and Security Hub CSPM (8 minutes)
 
 Read the guide's [Step 9](../../books/guides/zero-trust-assessment-implementation.md#zta-step-9). Tools with different identifiers can't be matched to each other; each is matched to the setting and the NIST SP 800-53 control. CISA maps every SCuBA policy to SP 800-53 controls; AWS's Security Hub CSPM tags each control finding with its related requirements, such as `NIST.800-53.r5 AC-4`. Two cautions from the sources themselves: Security Hub CSPM's NIST standard supports only a subset of the framework's requirements, with automated checks only, and a control with no corresponding resources reports PASSED at the account level. Each tool sees only its own platform. Oracle Cloud Infrastructure's Cloud Guard and Google Cloud's Security Command Center play the same role on their clouds ([Book 12, Chapter 08](../../books/b12-security-operations/08-cloud-native-posture.md)).
@@ -56,7 +60,7 @@ Read the guide's [Step 9](../../books/guides/zero-trust-assessment-implementatio
 
 Read the cadence table in the guide's [Step 10](../../books/guides/zero-trust-assessment-implementation.md#zta-step-10): monthly, after each remediation wave, before a tool upgrade reaches production, and a quarterly trend review. Microsoft's Global Secure Access operations guidance includes a weekly scheduled digest; the guide explains the two cautions before adopting it as written. The evidence package for a run is the export's hash and the export, the normalized results, the dispositions, the reviews and exceptions with their hashes, the register, the comparison, and the chained records with `SHA256SUMS`.
 
-![The re-assessment loop from Book 11, Chapter 10: each run adds an interval, and drift found between intervals goes to the authorizing official.](../../images/diagrams/b11-zero-trust/svg/ch10-reassessment-loop.svg){#fig-ch10-reassessment-loop fig-alt="A loop of four cards. Top left, slate: run on the calendar, with the tool and configuration versions pinned. Top right, blue: seal the interval, adding a new interval to the evidence rather than replacing a report. Bottom right, amber: compare with the last interval; unchanged findings stay on the plan, new failures are drift. Bottom left, green: remediate and re-test, with pillar owners closing items through change control and the next run confirming. Arrows run clockwise. From the compare card a violet arrow leads to a violet pill reading: drift goes to the authorizing official, not only to security operations."}
+![The re-assessment loop from Book 11, Chapter 10: each run adds an interval, and drift found between intervals goes to the authorizing official.](../../images/diagrams/b11-zero-trust/art/ch10-reassessment-loop.png){#fig-ch10-reassessment-loop fig-alt="Test, save, compare, fix and repeat; each round adds to the record and nothing is thrown away. One, test on the calendar with the same tool version. Two, save the run next to the old ones and not over them. Three, compare with last time: what is new and what is still open? Four, fix and test again, so the next run proves it. If something is new, tell the authorizing official and not only security operations, because a system that was already approved has changed."}
 
 ## Exercise: Lab 1, fixtures, no tenant (20 minutes) {#zta-lab-1}
 You compare Module 3's two runs, seal the second run's evidence, check it, then break it on purpose.

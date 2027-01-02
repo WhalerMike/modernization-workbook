@@ -24,6 +24,8 @@ listing:
 
 The books say what to do and in what order. These plans turn that order into schedules a project manager can baseline: every task with a duration, an owner and its dependencies, the critical path computed from the network rather than asserted, and the decisions that have to be made, by whom and by when, for the path to hold.
 
+![Where to look in a plan.](../images/diagrams/plans/art/pl-projects-opening.png){#fig-pl-projects-opening fig-alt="A Plan Is a List of Promises: What do you want to know? When does it end? Plan at a glance. What must not be late? Critical path. What must I decide, and by when? Decision points. How do we know a step is done? Gates. Who does what? Responsibility. These are samples: Change the weeks to fit your agency. Then make it your plan. The second column names the section of each plan that answers the question."}
+
 ::: {.callout-note}
 ## Samples, not commitments
 Every plan here is an illustrative sample built from the books. The durations are sized so the gates land on the weeks [Book 01, Chapter 12](../books/b01-transformation-arc/12-migration-roadmap.md) gives; they aren't estimates for any agency. Replace them with the agency's own numbers from its Phase 0 assessment, then baseline the result. The plans name roles, not people, and no specific agency.

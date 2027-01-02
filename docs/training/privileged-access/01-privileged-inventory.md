@@ -7,14 +7,16 @@ research-type: training module
 research-book: "Book 04"
 series-order: 1
 review-status: approved
-reviewed-sha256: 26b141291c93f795bb1d30ce0a2f4d094bc6e5cceccffcca0b171d20352ec078
-last-reviewed: 2026-12-02
+reviewed-sha256: e688406544bf4def452c99169b6350ac86bafe5237019cd6b730a606935a4940
+last-reviewed: 2027-01-01
 ---
 # Module 1: Inventory every privileged assignment {.unnumbered}
 
 *Part of the [Privileged Access learning path](index.md). Plan Phase 0, tasks A0.1 and A0.2, Gate 0. Workbook [Chapter 01](../../project-plans/developer-workbooks/privileged-access/01-privileged-inventory-as-code.md). About 50 minutes.*
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_PA_Module_1.pptx) · [▶ Watch](../../presentations/watch.html?v=Training_PA_Module_1_Narrated) (about 14 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_PA_Module_1_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-pa-module-1/Training_PA_Module_1_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-pa-module-1/Training_PA_Module_1_Narrated.vtt).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-pa-01-opening.png){#fig-tr-pa-01-opening fig-alt="Who Has Power Today? Module 1. Count all of it. On all the time. Can turn it on. Through a group. In Azure. Put each one in a tier: Tier 0 can take over everything. We set the tiers, not Microsoft. A role we do not know? Say so. Do not guess a tier for it."}
 
 ## Introduction (3 minutes)
 
@@ -59,7 +61,7 @@ Read the chapter's [What the inventory has to hold](../../project-plans/develope
 
 Then read [What it leaves to you](../../project-plans/developer-workbooks/privileged-access/01-privileged-inventory-as-code.md#what-it-leaves-to-you): the gap table between Learn's sample and the example. The most important row: the sample sees no eligible assignment.
 
-![Why the inventory has to read eligible assignments, from Book 04, Chapter 02: a standing assignment yields the role to a stolen credential at once, while an eligible one yields nothing until an activation checks authentication, justification and approval.](../../images/diagrams/b04-access/svg/ch02-standing-vs-eligible.svg){#fig-ch02-standing-vs-eligible fig-alt="A grey box on the left, an administrator's credential: phished, sprayed, replayed or stolen. Two arrows labelled compromised leave it. The red one leads to a red box, standing assignment, always active: role usable at once and at any hour; no justification and no approval; exposure every hour of the year; the attacker becomes the administrator. The amber one leads to a green box, eligible assignment, activated just in time: the same rights, but only after activation; strong authentication, justification and approval; time-limited and expires without action; every activation is logged."}
+![Why the inventory has to read eligible assignments, from Book 04, Chapter 02: a standing assignment yields the role to a stolen credential at once, while an eligible one yields nothing until an activation checks authentication, justification and approval.](../../images/diagrams/b04-access/art/ch02-standing-vs-eligible.png){#fig-ch02-standing-vs-eligible fig-alt="A gray box on the left, an administrator's credential: phished, sprayed, replayed or stolen. Two arrows labelled compromised leave it. The red one leads to a red box, standing assignment, always active: role usable at once and at any hour; no justification and no approval; exposure every hour of the year; the attacker becomes the administrator. The orange one leads to a green box, eligible assignment, activated just in time: the same rights, but only after activation; strong authentication, justification and approval; time-limited and expires without action; every activation is logged."}
 
 ## Unit 2: The reader, the rows and the findings (7 minutes)
 
@@ -68,6 +70,8 @@ Read three sections of the chapter:
 - [The reader](../../project-plans/developer-workbooks/privileged-access/01-privileged-inventory-as-code.md#the-reader): only declared calls, GET only, one host, every page. Note why the reader asks for `User.ReadBasic.All` as well as `GroupMember.ReadBasic.All`.
 - [The rows](../../project-plans/developer-workbooks/privileged-access/01-privileged-inventory-as-code.md#the-rows): one row per assignment, with its state and route.
 - [The findings](../../project-plans/developer-workbooks/privileged-access/01-privileged-inventory-as-code.md#the-findings): PA-INV-01 to PA-INV-09. Two thresholds are Learn's (fewer than five Global Administrators, at most three subscription Owners), and the floor of two Global Administrators is CISA's (MS.AAD.7.1v1); the rest are the program's.
+
+![Count eligible assignments as well as active ones.](../../images/diagrams/guides/art/pa-impl-count-both.png){#fig-pa-impl-count-both fig-alt="Count the People Who Could, Not Just Who Can: An easy list to get wrong. If you look only at 'active': It gets shorter each week. It looks like good news; But people only moved to 'may ask' Look at both: Now it is true. Who has the role now; Who may ask for it; Who is inside each group. Do not forget Azure: Owner and Contributor are power, too."}
 
 ## Exercise: Lab 1, fixtures, no tenant (25 minutes)
 

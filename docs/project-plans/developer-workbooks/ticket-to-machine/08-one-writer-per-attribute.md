@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 2e771bba0e62bbc583d8022ef8df544c54303109928e3547bbbefb0a9dc46548
-last-reviewed: 2026-11-28
+reviewed-sha256: 104fbccc4ebba15244c6f2944d9350673438c3cf61961fb17c1011a715590237
+last-reviewed: 2027-01-01
 ---
 # Chapter 08 — One Writer per Attribute
 
@@ -33,6 +33,8 @@ The fourth gap the example guide found, and the one Pass 2 item that can be buil
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-ttm-08-opening.png){#fig-dw-ttm-08-opening fig-alt="Who Writes This Field? Chapter 8. Check before two systems fight over it. It reads: Two settings files. What Entra's HR job writes; What SailPoint writes. It checks: Field by field. Do both write it?; Even with another name? You get: One writer, or a warning. Then a person picks one. Two writers is not a mistake you can fix later: It comes back every night. The code is writer_check.py."}
 
 ## Goal and audience
 

@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 20"
 series-order: 3
 review-status: approved
-reviewed-sha256: 7313c97d5e944a7fb52785a7b4ff680a38635453fb4c73d674fdecd7ae839fc6
-last-reviewed: 2026-11-28
+reviewed-sha256: da07302f38c7a4ec9f17a5025f3b84a2e481c728ac21ad7aa5686cc194a7b754
+last-reviewed: 2027-01-01
 ---
 # Module 3: Encryption and recovery {.unnumbered}
 
 *Part of the [Information Protection learning path](index.md). Guide [Step 5](../../books/guides/information-protection-implementation.md#step-5-rights-management-and-recovery), [Step 6](../../books/guides/information-protection-implementation.md#step-6-message-encryption) and [Step 7](../../books/guides/information-protection-implementation.md#step-7-sharepoint-and-onedrive). About 40 minutes, plus Lab 1 and Lab 2.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-ip-03-opening.png){#fig-tr-ip-03-opening fig-alt="Can You Open Your Own Locked File? Module 3. Find out now, not on a bad day. Step 1, Ana locked a file: Only Ana can open it. Step 2, Ana left: And we need the file. Step 3, One person gets a special key: Only for a short time. Step 4, Close it again: Take the key away. Practice this before you lock many files: If it does not work, the files are lost to you too. Ana is made up."}
 
 ## Introduction (3 minutes) {#ip-m3-introduction}
 
@@ -34,6 +36,8 @@ By the end of this module, you'll be able to:
 ## Unit 1: Rights Management and recovery (10 minutes) {#ip-m3-unit-1}
 
 Read [Book 20, Chapter 05](../../books/b20-information-protection/05-rights-management-and-recovery.md): [the decisions](../../books/b20-information-protection/05-rights-management-and-recovery.md#b20-05-decide-activation-onboarding-and-recovery), [activating and staging the service](../../books/b20-information-protection/05-rights-management-and-recovery.md#how-activate-and-stage-the-rights-management-service), and [recovery through a super user, just in time](../../books/b20-information-protection/05-rights-management-and-recovery.md#how-recover-encrypted-content-through-a-super-user-just-in-time). The recovery's last step turns the feature off and removes the super user; disabling the feature alone doesn't remove users. The super user feature isn't listed on Learn's GCC page: confirm it in a test tenant before the recovery depends on it. The guide puts this gate before an encrypting label goes beyond ring 1.
+
+![The super user feature is off until a recovery needs it.](../../images/diagrams/guides/art/ipimpl-who-can-open-everything.png){#fig-ipimpl-who-can-open-everything fig-alt="Who Can Open Everything? Nobody, until you need it. Step 1, Most days: The feature is off. Nobody has it. Step 2, A file is locked: And its owner has left. Step 3, Ask, and get a yes: One person, a short time. Step 4, Open it. Turn it off. Write it down. Practice before you need it: And again every three months. This is the super user feature of Rights Management. Microsoft does not list it for GCC, so test it in your own tenant first."}
 
 ## Unit 2: Message encryption (8 minutes) {#ip-m3-unit-2}
 

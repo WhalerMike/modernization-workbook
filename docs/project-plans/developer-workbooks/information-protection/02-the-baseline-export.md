@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: dbe0063211c07113826a18a95907a8a0ef2c83b7bb52b9a75da42fc46c789e19
-last-reviewed: 2026-12-02
+reviewed-sha256: 448b323d58d2fb24ed3719f608dfcd0fd52f3cc3baca513afd8ca7162d9d2ce9
+last-reviewed: 2027-01-01
 ---
 # Chapter 02 — The Baseline Export
 
@@ -33,6 +33,8 @@ The code behind the baseline export in the guide's [G12 Operations and evidence]
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-ip-02-opening.png){#fig-dw-ip-02-opening fig-alt="Take a Picture of the Settings: Chapter 2. Every other check reads the picture. It reads: Purview. The only time it is asked. It checks: Is it the right tenant?. It stops if it is not. You get: One dated folder. Sealed; It says what it read. The picture shows how you protect things: Keep it in a safe place."}
 
 ## Goal and audience
 

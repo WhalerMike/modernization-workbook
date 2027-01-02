@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 72d998aa5ee1893e9601195c1793103616d36ea8c3785c19e0fb5b7eaa4fdb80
-last-reviewed: 2026-11-25
+reviewed-sha256: c3d4a5a25c065520580c18e14ba5f37963e922a38814f2c489aff9aecae92dcd
+last-reviewed: 2027-01-01
 ---
 # Chapter 05 — The Front End, Its Accessibility Check and the Containers
 
@@ -22,6 +22,8 @@ last-reviewed: 2026-11-25
 ## In this chapter
 The front end of [Book 18's target architecture](../../../books/b18-application-modernization/03-the-target-reference-architecture.md#front-ends-react) and the Section 508 gate of [Book 18, Chapter 06](../../../books/b18-application-modernization/06-compliance-by-design.md#section-508-gate). You start with what the law, the standards and OMB ask, then read the kit's component tests, the accessibility check this workbook added to it, and the containers. Lab 1 runs the tests and the check and builds the app; Lab 2 runs the containers on a test host and records a tester's manual checks.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-am-05-opening.png){#fig-dw-am-05-opening fig-alt="Check Every Screen, Every Time: Chapter 5. Also the error screen. Also the empty one. It reads: Every screen. And each way it can look. It checks: The rules for access. Does a button have a name?; Is the text easy to see? You get: What it checked. And what a person must check. The check never fails? Break a button and see. If it still passes, the check is broken. The rules are WCAG 2.0 Level A and AA. Contrast is checked in Lab 2, in a real browser."}
 
 ## Goal and audience
 

@@ -7,7 +7,7 @@ research-type: training module
 research-book: "Books 02, 13"
 series-order: 13
 review-status: approved
-reviewed-sha256: a8cbaaa8b38b1c7aa9776c590431e4fbd3279914c0bcf48f912d0661b76bc0c6
+reviewed-sha256: 2e4ad85d34f5f07d9257cae9a60daeccf669ceeaed6ac9ec402e60849d3dfef7
 last-reviewed: 2027-01-01
 ---
 # Module 13: Run the managed service account standard {.unnumbered}
@@ -17,6 +17,8 @@ last-reviewed: 2027-01-01
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-npi-module-13) · [▶ Watch](../../presentations/watch.html?v=Training_NPI_Module_13_Narrated) (about 15 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_NPI_Module_13_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-npi-module-13/Training_NPI_Module_13_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-npi-module-13/Training_NPI_Module_13_Narrated.vtt).
 
 **Also:** the chapter's narrated tour, about 12 minutes: [▶ Watch](../../presentations/watch.html?v=DW_NPI_12_MSA_Standard_Narrated).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-npi-13-opening.png){#fig-tr-npi-13-opening fig-alt="The Same Way, Every Time: Module 13. People decide. Machines do the steps. Step 1, Someone asks: In one place. Step 2, Someone says yes: For every request. Step 3, A script makes it: With the same settings. Step 4, It is checked again: Every few months. Step 5, Nobody needs it? Turn it off. Why a script? It does not skip a step, and it writes down what it did."}
 
 ## Introduction (3 minutes)
 

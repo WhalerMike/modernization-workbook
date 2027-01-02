@@ -8,14 +8,16 @@ research-book: "Book 06"
 series-order: 2
 date-modified: 2026-11-25
 review-status: approved
-reviewed-sha256: 67832d1cb981d535cc933a801686a35c0fdf2e48cf1e97cc90b3746290b94ec3
-last-reviewed: 2026-12-02
+reviewed-sha256: 951b45f45d1eef47a2057d760554ff94be7f75b1dc58ce1e2766c2152b821ae9
+last-reviewed: 2027-01-01
 ---
 # Data Platform, Module 2: The Authentication Audit {.unnumbered}
 
 **Learning path:** [Data Platform and SQL Server Identity](index.md) · Module 2 of 10 · 50 minutes · Runbook [R03](../../books/b06-data-platform/r03-the-authentication-audit.md) · Workbook [Chapter 02](../../project-plans/developer-workbooks/sql-server-identity/02-the-authentication-audit.md)
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-dp-module-2) · [▶ Watch](../../presentations/watch.html?v=Training_DP_Module_2_Narrated) (about 12 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_DP_Module_2_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-dp-module-2/Training_DP_Module_2_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-dp-module-2/Training_DP_Module_2_Narrated.vtt).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-dp-02-opening.png){#fig-tr-dp-02-opening fig-alt="How Do People Get In Today? Module 2. Every login, on every database we keep. The master login, 'sa': Is it on? That is the first thing to fix. Logins with their own password: Who knows it? Logins from Active Directory: People and groups. Logins from Entra ID: This is where we are going. Then sort the databases: Ready now? Ready soon? Too old?"}
 
 ## Unit 1: Introduction
 

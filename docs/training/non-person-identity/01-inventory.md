@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Books 02, 04"
 series-order: 1
 review-status: approved
-reviewed-sha256: fcda200ce70387ea50206f6400f506e492b6e6ce53aea472f2dd25effdce8ef3
-last-reviewed: 2026-12-02
+reviewed-sha256: ba3ce5d76f4191104b4eedd275bac76da0a0b84b02139f397219479309a2092b
+last-reviewed: 2027-01-01
 ---
 # Module 1: Inventory every non-person identity {.unnumbered}
 
@@ -17,6 +17,8 @@ last-reviewed: 2026-12-02
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_NPI_Module_1.pptx) · [▶ Watch](../../presentations/watch.html?v=Training_NPI_Module_1_Narrated) (about 14 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_NPI_Module_1_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-npi-module-1/Training_NPI_Module_1_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-npi-module-1/Training_NPI_Module_1_Narrated.vtt).
 
 **Also:** the chapter's narrated tour, about 11 minutes: [▶ Watch](../../presentations/watch.html?v=DW_NPI_01_Inventory_as_Code_Narrated).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-npi-01-opening.png){#fig-tr-npi-01-opening fig-alt="First, Find Them All: Module 1. Look everywhere. Change nothing. Step 1, Active Directory: Old service accounts. Step 2, Entra ID and Azure: Apps and managed identities. Step 3, One list: Owner, keys, risk. Step 4, A first idea: Where could each one go? You decide nothing yet: The list is always longer than you think."}
 
 ## Introduction (3 minutes)
 
@@ -59,7 +61,7 @@ Read the guide's [Step 1](../../books/guides/non-person-identity-implementation.
 - The guide's [record each identity joins to](../../books/guides/non-person-identity-implementation.md#the-record-each-identity-joins-to): the fields every record carries.
 - The guide's [validation kit](../../books/guides/non-person-identity-implementation.md#how-to-read-this-guide) table: G1 is proved by VK-NPI-01, 06, 07 and 08, and, for the AWS GovCloud (US) and OCI identities, VK-NPI-10.
 
-![What the inventory reads in Microsoft Entra, from Book 04, Chapter 05: an application object is the template for a service principal in each tenant that uses the app, managed identities are service principals without an application object, and governance attaches to both.](../../images/diagrams/b04-access/svg/ch05-app-object-model.svg){#fig-ch05-app-object-model fig-alt="A left-to-right diagram. On the left, a violet governance card lists a registry owner and two technical people on the Entra Owners list, an app management policy on credentials, and audit-log consent and credential events; arrows go from it to two blue cards. The first blue card, labeled App registrations, is the application object: one per application in its home tenant, holding credentials, redirect URIs, app roles and requested API permissions. An arrow labeled template for leads to the second blue card, labeled Enterprise applications: the service principal, one per tenant that uses the app, holding consent grants, app role assignments, user and group assignment, and acting as the Conditional Access target. A dashed arrow labeled multitenant only leads from the application object to a slate card for service principals created in other tenants when an admin or user consents. A green card for a managed identity, a service principal with no application object whose credential Azure manages, has a dashed arrow labeled is a kind of pointing to the service principal card."}
+![What the inventory reads in Microsoft Entra, from Book 04, Chapter 05: an application object is the template for a service principal in each tenant that uses the app, managed identities are service principals without an application object, and governance attaches to both.](../../images/diagrams/b04-access/art/ch05-app-object-model.png){#fig-ch05-app-object-model fig-alt="A left-to-right diagram. On the left, a purple governance card lists a registry owner and two technical people on the Entra Owners list, an app management policy on credentials, and audit-log consent and credential events; arrows go from it to two blue cards. The first blue card, labeled App registrations, is the application object: one per application in its home tenant, holding credentials, redirect URIs, app roles and requested API permissions. An arrow labeled template for leads to the second blue card, labeled Enterprise applications: the service principal, one per tenant that uses the app, holding consent grants, app role assignments, user and group assignment, and acting as the Conditional Access target. A dashed arrow labeled multitenant only leads from the application object to a gray card for service principals created in other tenants when an admin or user consents. A green card for a managed identity, a service principal with no application object whose credential Azure manages, has a dashed arrow labeled is a kind of pointing to the service principal card."}
 
 ## Unit 2: The register as code (12 minutes)
 
@@ -69,6 +71,8 @@ Read the workbook chapter in this order:
 - [The reader](../../project-plans/developer-workbooks/non-person-identity/01-non-person-identity-inventory-as-code.md#the-reader): its five rules, and why `Directory.Read.All` is held only to list delegated grants.
 - [Risk, targets, stale leads and the hand-off](../../project-plans/developer-workbooks/non-person-identity/01-non-person-identity-inventory-as-code.md#risk-targets-stale-leads-and-the-hand-off): the workbook's recommended rule *(design guidance)*.
 - [The findings](../../project-plans/developer-workbooks/non-person-identity/01-non-person-identity-inventory-as-code.md#the-findings): NPI-INV-01 to -09.
+
+![A stale account is a lead to follow up.](../../images/diagrams/training/art/tr-npi-01-quiet-is-not-dead.png){#fig-tr-npi-01-quiet-is-not-dead fig-alt="Quiet Does Not Mean Dead: No sign-in for 90 days. Now what? Do not: Turn it off right away. It may run once a year; It may be a person; The log may be out of date. Do: Go and ask. Check the other logs; Ask the owner; Write down the answer. The code calls it a lead: A lead is a place to look. It is not an answer."}
 
 ## Exercise: Lab 1, fixtures, no tenant (20 minutes)
 

@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 00"
 series-order: 1
 review-status: approved
-reviewed-sha256: 783312e35708d98aaa5f5aa7e3e2a19598c285d015d61c1e7fb3672eb9dee6b4
-last-reviewed: 2026-12-03
+reviewed-sha256: 58e87a4af2305b968c7cbbf1c33b0bf870ef6722579a6e0b3533db6bd45df0fa
+last-reviewed: 2027-01-01
 ---
 # Module 1: One host, built from a list {.unnumbered}
 
 *Part of the [Platform Host learning path](index.md). The guide's [How to read](../../books/guides/platform-host-implementation.md#how-to-read), [the host at a glance](../../books/guides/platform-host-implementation.md#at-a-glance), [prerequisites](../../books/guides/platform-host-implementation.md#prerequisites) and [release manifest](../../books/guides/platform-host-implementation.md#release-manifest). About 40 minutes.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-ph-01-opening.png){#fig-tr-ph-01-opening fig-alt="Write the List First: Module 1. Then build the server to match. How it often goes: Build it. Forget it. One person knows how; An assessor finds the open doors. How we do it: List it. Then build it. Every door is written down; Every program is checked first. You need eleven things from five teams: Ask for them all at once, before you start."}
 
 ## Introduction (3 minutes)
 

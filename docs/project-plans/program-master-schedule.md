@@ -18,6 +18,8 @@ fmw-eyebrow: "Project plan · Sample · Program"
 This is an illustrative plan built from the workbook's books, in the form a project manager would baseline: a work breakdown, a schedule network, a computed critical path, decision points, gates and risks. The durations are illustrative, sized to the books' roadmap weeks. Replace them with the agency's own estimates, then baseline the result. The plan names roles, not people, and no specific agency.
 :::
 
+![The plan's main gates, in one picture.](../images/diagrams/plans/art/pl-program-opening.png){#fig-pl-program-opening fig-alt="The Whole Program, in 48 Weeks: Six gates. Nobody goes on until the gate says yes. Step 1, Week 4: Ready to plan. Step 2, Week 8: The base is built. Step 3, Week 16: The pilot is clean. Step 4, Week 36: Everyone is moved. Step 5, Week 44: The old way is quiet. Step 6, Week 48: Active Directory is off. A late step can make everything late: 36 of the 65 items have no time to spare. The weeks are a sample: Put in your own numbers before you use this plan. A few things may stay on Active Directory after week 48, each with an end date. The weeks are this sample plan's, not an estimate for any agency."}
+
 ## Plan at a glance
 
 | | |

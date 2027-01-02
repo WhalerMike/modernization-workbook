@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 9f9e81f4ced66098ef12f746b1105b8c16f39762061b85117dc6d36cc19c075a
-last-reviewed: 2026-12-02
+reviewed-sha256: 307fd9dd9adf9c732e8915f017cba5c5b9349e4ec1eb35d47d2e8c3ceb7d5438
+last-reviewed: 2027-01-01
 ---
 # Chapter 06 — Private Applications and Administrative Paths
 
@@ -33,6 +33,8 @@ The code behind the guide's [Step 6: Private applications](../../../books/guides
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-gsa-06-opening.png){#fig-dw-gsa-06-opening fig-alt="One App, Not the Whole Network: Chapter 6. How big is the hole you made? It reads: Each app we opened. Which addresses?; Which people? It checks: Is it small enough?. One server, or thousands?; A group, or one person? You get: The ones to make smaller. And single points that can fail. Administrators use this way too: Ask them for the strongest sign-in. A /16 range holds 65,536 addresses."}
 
 ## Goal and audience
 

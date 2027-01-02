@@ -8,14 +8,16 @@ research-book: "Book 06"
 series-order: 1
 date-modified: 2026-11-25
 review-status: approved
-reviewed-sha256: 1c78a8e123ce33a47d7e1b10b490c9615fa5b3b4433db0032f8f9ad0d4eeb7e7
-last-reviewed: 2026-12-02
+reviewed-sha256: 50ce4715f1d1cc254adf708dbdaf045d4c2f83b65eece2a585287ca7b1e061f4
+last-reviewed: 2027-01-01
 ---
 # Data Platform, Module 1: The Estate and the Consolidation Gate {.unnumbered}
 
 **Learning path:** [Data Platform and SQL Server Identity](index.md) · Module 1 of 10 · 50 minutes · Runbook [R02](../../books/b06-data-platform/r02-estate-discovery-and-consolidation-gate.md) · Workbook [Chapter 01](../../project-plans/developer-workbooks/sql-server-identity/01-the-estate-and-the-consolidation-gate.md)
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-dp-module-1) · [▶ Watch](../../presentations/watch.html?v=Training_DP_Module_1_Narrated) (about 12 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_DP_Module_1_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-dp-module-1/Training_DP_Module_1_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-dp-module-1/Training_DP_Module_1_Narrated.vtt).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-dp-01-opening.png){#fig-tr-dp-01-opening fig-alt="Which Ones Do We Keep? Module 1. Twenty years of databases. Not all of them matter. Step 1, Does anyone use it? No visits in 400 days? Step 2, Is it too old? It may not work with the cloud. Step 3, Who needs it? What breaks without it? Step 4, Keep, join or retire: The owner decides. Could not read one? Do not guess. Put it on the 'look again' list."}
 
 ## Unit 1: Introduction
 

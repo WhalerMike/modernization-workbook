@@ -11,6 +11,8 @@ toc: true
 
 Administrative identity without standing privilege: emergency access first, privileged roles by tier, Conditional Access for administrators, Privileged Identity Management for Entra roles, groups and Azure resources, access reviews, phishing-resistant authentication, and the evidence and drift checks that prove it.
 
+![The topic in one picture.](../images/diagrams/guides/art/pa-impl-opening.png){#fig-topic-privileged-access fig-alt="Chapter overview. Nobody Is an Admin All Day: Take away standing power, one gate at a time. Build the way back in first. Part 1, Look: Gate 1. Who has power now? (Entra ID and Azure); Give each role a tier. Part 2, Way back in: Gate 2. Two emergency accounts; Someone hears if they are used; Practice every 90 days. Part 3, Lock the door: Gates 3 to 6. Strong sign-in for admins; Ask for the role, get a yes; It ends by itself. Part 4, Keep it so: Gates 7 and 8. Check who can ask; Did anything change? Do it in this order: Emergency accounts; The sign-in check; The role rules. The wrong order can lock everyone out. That includes you."}
+
 Work down the page: understand the design, plan it, build it, learn it, watch it, download it, and keep the evidence. [All topics](index.md) lists the others.
 
 ## Understand {#understand}

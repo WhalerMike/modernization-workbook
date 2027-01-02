@@ -18,6 +18,8 @@ fmw-eyebrow: "Project plan · Sample · Project"
 This is an illustrative plan built from the workbook's books, in the form a project manager would baseline: a work breakdown, a schedule network, a computed critical path, decision points, gates and risks. The durations are illustrative, sized to the books' roadmap weeks. Replace them with the agency's own estimates, then baseline the result. The plan names roles, not people, and no specific agency.
 :::
 
+![The plan's main gates, in one picture.](../images/diagrams/plans/art/pl-content-opening.png){#fig-pl-content-opening fig-alt="Close the Servers in Every Office: 55 weeks. PCs get their apps from a hub, and from each other. Step 1, Week 5: Count everything. Step 2, Week 6: Decide on the money. Step 3, Week 18: The hubs are ready. Step 4, Week 24: A few offices use them. Step 5, Week 51: No office servers left. Step 6, Week 55: All cleaned up. Count first, then ask for money: The old number of PCs may be wrong. The weeks are a sample: Put in your own numbers before you use this plan. The plan has twelve gates; six are shown. The others close the retirement gates for apps, updates, provisioning, caching and evidence. The weeks are this sample plan's, not an estimate for any agency."}
+
 ## Plan at a glance
 
 | | |

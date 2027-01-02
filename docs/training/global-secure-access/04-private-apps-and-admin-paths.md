@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 09"
 series-order: 4
 review-status: approved
-reviewed-sha256: 8c268fcff9a75fddd055ce111cdade6d126b330c91d250c1080e21d44f062178
-last-reviewed: 2026-12-02
+reviewed-sha256: 68a1687bbb4db2b34bcf59b71c8a8503bdfd88694f8c248052ee20fa12b921da
+last-reviewed: 2027-01-01
 ---
 # Module 4: Private applications and administrative paths {.unnumbered}
 
@@ -17,6 +17,8 @@ last-reviewed: 2026-12-02
 **Watch:** the narrated deck for this module (about 12 minutes, captions): [▶ Watch](../../presentations/watch.html?v=Training_GSA_Module_4_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_GSA_Module_4_Narrated.mp4) · [Deck source](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-gsa-module-4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-gsa-module-4/Training_GSA_Module_4_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-gsa-module-4/Training_GSA_Module_4_Narrated.vtt). The deck files join the next edition.
 
 , in its [video](../../presentations/watch.html?v=Guide_Global_Secure_Access_Narrated) or its [narration script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/guide-global-secure-access/Guide_Global_Secure_Access_Narration_Script.md).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-gsa-04-opening.png){#fig-tr-gsa-04-opening fig-alt="The App, Not the Whole Network: Module 4. Each person gets only the doors they need. Step 1, Pick one app: Its server and its port. Step 2, Give it a group: Who may use it? Step 3, Add a rule: Which PC? How do they sign in? Step 4, Try it: It opens. Nothing else does. 'Quick Access' opens a lot at once: It is a bridge. Make it smaller each month until it is gone."}
 
 ## Introduction (3 minutes) {#gsa-m4-intro}
 
@@ -60,7 +62,7 @@ Read the guide's [Step 10](../../books/guides/global-secure-access-implementatio
 
 Read the guide's Step 10, 10.3 and its How-section. The program retires its domain controllers; until then they are Tier 0. Learn's procedure publishes the DCs on TCP 88, names the SPNs to protect, opens inbound TCP 1337, installs one sensor per DC silently and registers it with a token. The sensor installs in **Audit** mode. Learn's advice is to test with application SPNs first and protect the DC's own SPN only later, to avoid admin lockout, and to assess NTLM use before restricting it. The registration token is a credential: acquire it on a privileged access workstation, use it once, clear the session. The rollback is the sensor's break-glass mode, from the admin center or `TmpBreakglass` set to `1` and the sensor restarted.
 
-![Private Access gives each path its own application, group and Conditional Access, brokered through connector groups that only connect outbound.](../../images/diagrams/guides/svg/gsa-private-access-paths.svg){#fig-gsa-private-access-paths fig-alt="An architecture diagram. At the top, a blue Microsoft Entra ID area labeled one app per path, own group and CA holds four application cards that each point to the service edge. Quick Access, amber and tagged Bridge, has broad segments and private DNS suffixes, and shrinks to nothing; its arrow is dashed. The per-app app, green and tagged Target, covers one host and its ports, is assigned to a group with no nesting, and has Conditional Access in report-only first. The admin app, green and tagged Admin path, carries RDP 3389 per tier, a PIM-granted group, phishing-resistant authentication and a compliant device. The DC app, amber and tagged Until retired, carries Kerberos TCP 88 and the SPNs to protect; its arrow is dashed. In the middle, the Client (client required, Private Access profile, no remote networks) tunnels to the Service edge, which brokers by app segment, so an unassigned user has no path. The service edge brokers traffic down into a dashed slate area labeled Private network, any location. There, a connector group card reads Connectors, two or more: outbound 443 only with no inbound, Windows Server 2019 or later, and resolving private DNS suffixes. Arrows lead from the connectors to App hosts (only the segment's ports), to Admin hosts (RDP via connectors only), and to an amber Domain controllers card: the sensor runs in Audit, then Enforce; inbound TCP 1337; connector IPs allow-listed; and break glass mode to roll back."}
+![Private Access gives each path its own application, group and Conditional Access, brokered through connector groups that only connect outbound.](../../images/diagrams/guides/art/gsa-one-door-each.png){#fig-gsa-private-access-paths fig-alt="One Door for Each App: Not one door for the whole building. A VPN: You are inside. You may reach far more than you need; So may a thief with your password. Private Access: You reach one app. This host, this port, nothing else; Checked each time. Quick Access is a bridge, not a home: Move each app out of it until it is empty."}
 
 ## Exercise: Lab 1, fixtures, no tenant {#gsa-m4-lab-1}
 *About 20 minutes per chapter. No tenant: it runs on a laptop.*

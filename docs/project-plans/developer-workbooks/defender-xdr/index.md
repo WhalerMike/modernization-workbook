@@ -19,12 +19,14 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: faf0994b7668429eeeb5a555dd5f1cb69753865e8bbab816bc0614286889c9f5
-last-reviewed: 2026-12-02
+reviewed-sha256: de2574d7ad1276b7d4631d65be433a5d22b342734006e9c46484cf0f39f64aff
+last-reviewed: 2027-01-01
 ---
 # Building Defender XDR {.unnumbered}
 
 *A developer workbook for the Defender XDR implementation guide*
+
+![The workbook in one picture.](../../../images/diagrams/workbooks/art/dw-xdr-path.png){#fig-dw-xdr-path fig-alt="Chapter overview. Is Defender Doing What We Decided? Nine chapters of checks. The code only reads. Part 1, Start: Chapters 1 and 2. Who can look?; Is every PC in? Part 2, Stop attacks: Chapters 3 and 4. Is it on?; Watch, warn, block. Part 3, Act: Chapters 5 to 7. Who has this one?; Our own alarms; What may it do alone? Part 4, Prove it: Chapters 8 and 9. Each month; Test, then production. Almost every chapter has two labs: Lab 1 (On your laptop, with made-up PCs); Lab 2 (In a test tenant). A setting in the portal protects nobody. A setting on the PC does."}
 
 ::: {.callout-important appearance="default"}
 ## Status: approved

@@ -9,9 +9,9 @@ hide-description: true
 
 ## Week 1: Graph and Azure foundations
 
-- [Microsoft Automation](../../training/ms-automation-foundations.md) (Learning path, 4 modules, about 3 hr 7 min). Four modules on calling Microsoft Graph and Azure Resource Manager from scripts: endpoints, sign-in without a secret, permissions and paging, then read-only checks for Entra ID, Intune and Azure Arc on fixtures and in a test tenant.
+- [Microsoft Automation](../../training/ms-automation-foundations.md) (Learning path, 4 modules, about 3 hr 9 min). Four modules on calling Microsoft Graph and Azure Resource Manager from scripts: endpoints, sign-in without a secret, permissions and paging, then read-only checks for Entra ID, Intune and Azure Arc on fixtures and in a test tenant.
 
-*Milestone 1: about 3 hr 7 min.*
+*Milestone 1: about 3 hr 9 min.*
 
 ## Week 2: the attribute-driven migration
 
@@ -22,17 +22,17 @@ hide-description: true
 
 ## Week 3: identity workbooks
 
-- [Building HR-Driven Identity](../../project-plans/developer-workbooks/hr-driven-identity/index.md) (Developer workbook, 8 chapters, about 5 hr 28 min). A developer workbook for the Identity Lifecycle & Provisioning project.
-- [Building Privileged Access](../../project-plans/developer-workbooks/privileged-access/index.md) (Developer workbook, 9 chapters, about 7 hr 31 min). A developer workbook for the Privileged Access & Administrative Identity project.
+- [Building HR-Driven Identity](../../project-plans/developer-workbooks/hr-driven-identity/index.md) (Developer workbook, 8 chapters, about 5 hr 32 min). A developer workbook for the Identity Lifecycle & Provisioning project.
+- [Building Privileged Access](../../project-plans/developer-workbooks/privileged-access/index.md) (Developer workbook, 9 chapters, about 7 hr 35 min). A developer workbook for the Privileged Access & Administrative Identity project.
 
-*Milestone 3: about 12 hr 59 min.*
+*Milestone 3: about 13 hr 7 min.*
 
 ## Week 4: Ticket-to-Machine
 
-- [Building Ticket-to-Machine](../../project-plans/developer-workbooks/ticket-to-machine/index.md) (Developer workbook, 9 chapters, about 5 hr 25 min). A developer workbook for the Ticket-to-Machine loop on ServiceNow and SailPoint.
+- [Building Ticket-to-Machine](../../project-plans/developer-workbooks/ticket-to-machine/index.md) (Developer workbook, 9 chapters, about 5 hr 29 min). A developer workbook for the Ticket-to-Machine loop on ServiceNow and SailPoint.
 - [Labs: Building Ticket-to-Machine](../../training/labs.md#ttm) (Lab set, 16 labs). 16 hands-on labs across 8 chapters or modules: Lab 1 runs on the kit's fixtures with no tenant, Lab 2 in a test tenant. Building Ticket-to-Machine.
 
-*Milestone 4: about 5 hr 25 min.*
+*Milestone 4: about 5 hr 29 min.*
 
-**Whole plan:** about 29 hr 48 min of reading and video, plus the labs.
+**Whole plan:** about 30 hr 2 min of reading and video, plus the labs.
 

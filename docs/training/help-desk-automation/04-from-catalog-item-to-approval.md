@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 15"
 series-order: 4
 review-status: approved
-reviewed-sha256: cda9350657f7240fef0cc10d0300877f045910c54de95491154ec8427036e747
-last-reviewed: 2026-12-02
+reviewed-sha256: fcccbcc736b713a3804da72874138b1fb922c4d746f4cc1395a7156aa225cfcf
+last-reviewed: 2027-01-01
 ---
 # Module 4: From catalog item to approval {.unnumbered}
 
 *Part of the [Help Desk Automation learning path](index.md). Book 15, Chapter 12, tasks 1, 2, 4 and 5. Workbook [Chapter 04](../../project-plans/developer-workbooks/help-desk-automation/04-requests-in-servicenow-and-sailpoint.md). About 40 minutes.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-hd-04-opening.png){#fig-tr-hd-04-opening fig-alt="From a Form to a Yes: Module 4. Each system has one job. Step 1, You fill in the form: In ServiceNow. Step 2, The desk checks it is you: For a reset. Step 3, Someone says yes: In SailPoint. Step 4, The job is ready: Now a machine can do it. The ticket says 'approved'? That does not count. Only SailPoint's yes counts."}
 
 ## Introduction (3 minutes)
 

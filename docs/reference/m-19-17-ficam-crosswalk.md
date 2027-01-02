@@ -15,6 +15,8 @@ OMB M-19-17, *Enabling Mission Delivery through Improved Identity, Credential, a
 
 It builds on the [Federal Framework Crosswalk](federal-framework-crosswalk.md), which lists M-19-17 among the sources the books cite, and sits beside the [RMF Map](rmf-map.md).
 
+![The four marks.](../images/diagrams/site/art/st-ficam-opening.png){#fig-st-ficam-opening fig-alt="What the Memo Asks. What We Have. OMB M-19-17 is about who gets in, and how you know. Strong: What to do, who does it, and the proof. Partial: Some of it. Gap: Nothing yet. We say so. Out of scope: We left it out on purpose, and we say why. Looking for one kind of identity? People, programs, PCs, cards. There is one row for each."}
+
 ## How to read the marks
 
 | Mark | Meaning |

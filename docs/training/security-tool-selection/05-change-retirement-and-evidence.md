@@ -5,12 +5,15 @@ doc-type: training-module
 research-status: draft
 research-type: training module
 series-order: 5
-review-status: pending
-last-reviewed: 2026-12-15
+review-status: approved
+reviewed-sha256: 9c014ffffa9b0a4d5ddb1f449bef5b01eeceadbba673d696ccf45a976801a337
+last-reviewed: 2027-01-01
 ---
 # Module 5: Change, retirement and evidence {.unnumbered}
 
 *Part of the [Security Tool Selection learning path](index.md). Guide [Step 7](../../books/guides/security-tool-selection-implementation.md#step-7-make-the-change-safely) and [Step 8](../../books/guides/security-tool-selection-implementation.md#step-8-retire-the-overlap-and-reassess). About 40 minutes, plus Lab 1 and Lab 2.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-sts-05-opening.png){#fig-tr-sts-05-opening fig-alt="The Old Tool Is Gone. Is It? Module 5. Most trouble comes after you choose. A PC: Nobody watches it now. A rule: It did not move to the new tool. A key: It still works a year later. Old logs: Who keeps them? The new tool must report before the old one leaves: Not one day without a guard. Some steps cannot be undone: Read about those first."}
 
 ## Introduction (2 minutes) {#sts-m5-introduction}
 
@@ -35,9 +38,13 @@ Read the guide's [Step 7](../../books/guides/security-tool-selection-implementat
 
 Plan the rollback early. On a server with tamper protection, Defender Antivirus can go from passive to active, but not back ([Step 7](../../books/guides/security-tool-selection-implementation.md#step-7-make-the-change-safely)).
 
+![The new tool reports before the old one leaves.](../../images/diagrams/guides/art/tools-new-in-old-out.png){#fig-tools-new-in-old-out fig-alt="New One In. Then Old One Out. Never a day with nobody watching. Step 1, The old tool: Still on. Step 2, Add the new tool: On the same PC. Step 3, Does it report? Check, do not guess. Step 4, Now remove the old one: Then the next group. Turning off an old log system? Move its logs first. You may have to keep them for years."}
+
 ## Unit 2: Nothing left behind (8 minutes) {#sts-m5-unit-2}
 
 Read the first half of the guide's [Step 8](../../books/guides/security-tool-selection-implementation.md#step-8-retire-the-overlap-and-reassess) and the kinds of leftover in [Chapter 07](../../project-plans/developer-workbooks/security-tool-selection/07-the-change-and-the-retirement.md#the-code). The agent is the easy part. Accounts, keys, exclusions and firewall rules stay until someone removes them.
+
+![What a retired security tool leaves behind.](../../images/diagrams/guides/art/tools-really-gone.png){#fig-tools-really-gone fig-alt="Is It Really Gone? Old tools leave things behind. The program: On a PC someone forgot. Its accounts and keys: They still open doors. Its safe list: Folders nobody scans. Your data: On their servers. The contract: It renews by itself. Searched, and found nothing? Did the same search find it before? If not, it proves nothing."}
 
 ## Unit 3: When the facts change (8 minutes) {#sts-m5-unit-3}
 

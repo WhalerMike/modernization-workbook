@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: 47c245a3f8889e26c1da4818a044243bff8e8f5af67fffa0b0f123fb98a8b5d4
-last-reviewed: 2026-12-02
+reviewed-sha256: 11f1ff7e26f6566b3c139e69e8543a633ad9884ed441e1a7f7cf1b3d11fabc35
+last-reviewed: 2027-01-01
 ---
 # Chapter 04 — App Management Policies and Certificate Rotation
 
@@ -33,6 +33,8 @@ The code behind the project plan's tasks NP3.1, "new client secrets and symmetri
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-npi-04-opening.png){#fig-dw-npi-04-opening fig-alt="It Stops Working on a Date You Know: Chapter 4. So change the certificate before that day. It reads: Every app certificate. When does it end? It checks: The rule for the tenant. No new passwords; 180 days at most. You get: A new one, in time. The owner says yes; The old one goes last. Change one setting, and lose another: Look at the whole rule before you send it. The rule is the app management policy."}
 
 ## Goal and audience
 

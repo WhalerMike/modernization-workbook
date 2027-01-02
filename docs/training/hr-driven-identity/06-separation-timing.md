@@ -7,14 +7,16 @@ research-type: training module
 research-book: "Book 03"
 series-order: 6
 review-status: approved
-reviewed-sha256: 51c09035c7a1ada6a6d88e2268c2df3d96a373e75a223c319d7a808fd04c53cf
-last-reviewed: 2026-12-02
+reviewed-sha256: b08c496afe854d04f03c29c35159a4840e52fbc3c4057a7f84bd4c4b57c37e9e
+last-reviewed: 2027-01-01
 ---
 # Module 6: Time separations from the logs {.unnumbered}
 
 *Part of the [HR-Driven Identity learning path](index.md). Gate G6 Separation. Workbook [Chapter 06](../../project-plans/developer-workbooks/hr-driven-identity/06-separation-timing.md). About 50 minutes.*
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_HR_Module_6.pptx) · [▶ Watch](../../presentations/watch.html?v=Training_HR_Module_6_Narrated) (about 13 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_HR_Module_6_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-hr-module-6/Training_HR_Module_6_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-hr-module-6/Training_HR_Module_6_Narrated.vtt).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-hri-06-opening.png){#fig-tr-hri-06-opening fig-alt="How Long Were They Still In? Module 6. Two clocks start when someone leaves. Step 1, HR says 'left': Both clocks start. Step 2, Clock 1: blocked: The account is off, and old sign-ins are ended. Step 3, Clock 2: taken back: The card and the PC. Step 4, Under our limit? Show it for each person. No one report has this number: You put it together from four logs."}
 
 ## Introduction (3 minutes)
 
@@ -59,7 +61,7 @@ Then read the design:
 - [Book 03, Chapter 08, Triggers and schedule](../../books/b03-hr-identity/08-joiner-mover-leaver.md#triggers-and-schedule): why a separation entered late misses the scheduled trigger.
 - [Book 19, Chapter 05, The leaver order](../../books/b19-developer-workbook/05-lifecycle-workflows-custom-extensions.md#the-leaver-order): the custom task extension, built for the card revocation; retiring the devices in Intune follows the same pattern and is still to build.
 
-![The leaver sequence from Book 03, Chapter 09: block first by disabling the account and revoking sessions, then revoke credentials, devices and access, reconcile every result, and dispose of the directory object last.](../../images/diagrams/b03-hr-identity/svg/ch09-leaver-sequence.svg){#fig-ch09-leaver-sequence fig-alt="A vertical flow. The HR separation record, which sets employeeLeaveDateTime through provisioning, starts the sequence. Step 1, Entra ID and AD: disable the account, so no new sign-ins or tokens. Step 2, Entra ID: revoke sessions and refresh tokens, so no new tokens are issued from then on, without waiting for the next CRL. These two steps form the block. Step 3 fans out into three parallel actions: the card management system revokes the PIV credential and any derived PIV credentials; Intune retires or wipes every managed device, which revokes and removes SCEP and PKCS certificates; and entitlements, access packages, groups, licenses, privileged-role eligibility and application access are removed. All three feed step 4: reconcile every result and escalate anything incomplete through an alternate path. Step 5: dispose of the directory object under the approved account-disposition rule. A red note, 'Why disposal comes last', points at step 5: deleting the user or removing the license leaves SCEP certificates valid on the device."}
+![The leaver sequence from Book 03, Chapter 09: block first by disabling the account and revoking sessions, then revoke credentials, devices and access, reconcile every result, and dispose of the directory object last.](../../images/diagrams/b03-hr-identity/art/ch09-leaver-sequence.png){#fig-ch09-leaver-sequence fig-alt="The HR separation record sets employeeLeaveDateTime through provisioning and starts the sequence. Step 1, in Entra ID and AD: disable the account, so there are no new sign-ins or tokens. Step 2, in Entra ID: revoke sessions and refresh tokens, without waiting for the next CRL. These two steps are the block, at the effective separation time. Step 3, in parallel where practical: card management revokes the PIV authentication and card authentication certificates and any derived PIV credentials; Intune retires or wipes every managed device, which revokes and removes its SCEP and PKCS certificates; and access is removed, which is access packages, groups, licenses, privileged-role eligibility and application accounts. Step 4: reconcile every result, and escalate anything incomplete through an alternate path until revocation is confirmed. Step 5: dispose of the directory object under the approved rule. Disposal comes last because deleting the user or removing the license leaves SCEP certificates valid on the device."}
 
 ## Unit 2: The intervals and the rules (6 minutes)
 
@@ -67,6 +69,10 @@ Read two sections of workbook Chapter 06:
 
 - [The intervals](../../project-plans/developer-workbooks/hr-driven-identity/06-separation-timing.md#the-intervals): *blocked* is the later of the disable and the session revocation; *revoked* adds the card and the devices.
 - [The rules](../../project-plans/developer-workbooks/hr-driven-identity/06-separation-timing.md#the-rules): ST-01 to ST-09 (separation-timing rules, not the smoke tests the Non-Person Identity runbook numbers ST-01 to ST-07), and which thresholds are samples the agency replaces.
+
+![A separation entered after the three-day window.](../../images/diagrams/training/art/tr-hri-06-four-days-late.png){#fig-tr-hri-06-four-days-late fig-alt="HR Typed It In Four Days Late: What happens then? Step 1, Monday: His last day. Step 2, Friday: HR types it in. Step 3, The daily job skips him: It looks back three days. Step 4, He is still in: Until someone runs it. So look for late entries: Run them by hand, the same day. The days are an example."}
+
+![The order of a separation.](../../images/diagrams/guides/art/hri-impl-block-first.png){#fig-hri-impl-block-first fig-alt="Block First. Clean Up After. When someone leaves, the order matters. Step 1, Block: Turn off the account. End every session. Step 2, Take back: The card, the PC, the access. Step 3, Check: Is it really off? Read it back. Step 4, Delete: Last of all. HR told us late? More than three days late, and the timer skips them. Look for these each day."}
 
 ## Exercise: Lab 1, fixtures, no tenant (20 minutes)
 

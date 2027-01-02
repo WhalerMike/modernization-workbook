@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: 5627f4fc0d3cfabe6d62165b862917ce9120e867a5d2369dbf0c5005633384f4
-last-reviewed: 2026-12-02
+reviewed-sha256: 0958e974d797e603c682d0e962fa658cda3d2240c46f0cee871c09b76924aebe
+last-reviewed: 2027-01-01
 ---
 # Chapter 09 — Deploying to Test and Production
 
@@ -35,6 +35,8 @@ Every step below has a requirements table: the requirement it helps meet, what t
 **Key Security Indicators belong to the providers.** KSIs are part of FedRAMP's 20x certification rules for cloud service providers.[^pa09-ksi-providers] [^pa09-ksi] The agency authorizes its own system. It lines its own evidence up with what its providers report against the indicators; it doesn't report KSIs itself ([Book 00, Appendix B](../../../books/b00-orientation/appendix-b-engagement-archetype.md)). The KSI column below says which indicator a step's evidence lines up with, nothing more.
 
 **The evidence is produced, not just named.** Each `deploy` script writes an evidence record for its run, and `deploy/Add-PaEvidenceRecord.ps1` records each earlier chapter's run: a JSON file in `<outputRoot>/evidence` with the time, the environment, the change record, the command, the result and its reason, the step's controls and indicators from `deploy/requirements.json`, the SHA-256 of every file in the step's run folder, and the SHA-256 of the record before it, so the records form a hash chain, as Chapter 08's packages do. `records.csv` lists them in order. `deploy/Test-PaEvidence.ps1` checks, for the go/no-go, that every required step has its record, passing and unchanged.
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-pa-09-opening.png){#fig-dw-pa-09-opening fig-alt="In This Order, Nobody Is Locked Out: Chapter 9. Do not change the order. Step 1, Emergency accounts: They work, and no rule blocks them. Step 2, Rules that only watch: Who would be blocked? Step 3, One role: Not all of them. Step 4, Now ask for a yes: Someone must approve. Step 5, The next role: Always with a way back. Which tenant are you in? Test and real look the same. Check before each run."}
 
 ## Goal and audience
 

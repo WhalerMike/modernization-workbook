@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Books 08, 10"
 series-order: 4
 review-status: approved
-reviewed-sha256: ce1d399c1e01545c6a4d383ba3c1a935674939f67b34266cc0f27b5b43b139aa
-last-reviewed: 2026-12-02
+reviewed-sha256: 06388ef5cc0bf0597c579ef2d59560ca6458fe7259da31190bd6dde4862cb234
+last-reviewed: 2027-01-01
 ---
 # Module 4: Cloud private DNS and one address plan {.unnumbered}
 
 *Part of the [DNS, DHCP and IPAM learning path](index.md). Book 08, [Chapter 07](../../books/b08-ddi/07-cloud-private-endpoints-and-ipam.md), and Book 10, [Chapter 06](../../books/b10-cloud-boundary/06-ipam-and-network-as-code.md). About 55 minutes.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-dns-04-opening.png){#fig-tr-dns-04-opening fig-alt="Two Places, the Same Address: Module 4. Then they can never talk. No one list: Each team picks. Azure uses 10.20.0.0; So does AWS; Now they cannot connect. One list: Ask first. Each network has its own; The list knows who has what. Some clouds can ask the list for you: Others cannot. Then a person copies it over, and a tool checks. The addresses are an example."}
 
 ## Introduction (3 minutes) {#ddi-m4-introduction}
 

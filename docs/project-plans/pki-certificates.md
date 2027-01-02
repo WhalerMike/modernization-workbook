@@ -18,6 +18,8 @@ fmw-eyebrow: "Project plan · Sample · Project"
 This is an illustrative plan built from the workbook's books, in the form a project manager would baseline: a work breakdown, a schedule network, a computed critical path, decision points, gates and risks. The durations are illustrative, sized to the books' roadmap weeks. Replace them with the agency's own estimates, then baseline the result. The plan names roles, not people, and no specific agency.
 :::
 
+![The plan's main gates, in one picture.](../images/diagrams/plans/art/pl-pki-opening.png){#fig-pl-pki-opening fig-alt="Move the Certificates: 43 weeks. Nobody should notice. Step 1, Week 4: The old server is safe. Step 2, Week 9: The new one is ready. Step 3, Week 15: A few people use it. Step 4, Week 27: Every PC has a new one. Step 5, Week 31: The old ones are off. Step 6, Week 43: The old parts are retired. Fix the old server first: Do not build the new one on a weak one. The weeks are a sample: Put in your own numbers before you use this plan. The weeks are this sample plan's, not an estimate for any agency."}
+
 ## Plan at a glance
 
 | | |

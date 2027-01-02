@@ -9,14 +9,16 @@ research-book: "Books 05, 06"
 series-order: 4
 date-modified: 2026-11-25
 review-status: approved
-reviewed-sha256: 0240bc582472e4b9f6de0edce5f759c513beccfc832fff445786a9a5c1cf5868
-last-reviewed: 2026-12-02
+reviewed-sha256: e6eea76a9b5493bec27644a0e1cb559d05f1da7008f8ac2dab41d63e6034a768
+last-reviewed: 2027-01-01
 ---
 # Microsoft Automation, Module 4: Azure Arc through Azure Resource Manager and Resource Graph {.unnumbered}
 
 **Learning path:** [Microsoft Automation](index.md#microsoft-automation-learning-path) · Module 4 of 4 · 95 minutes · Code: [examples/ms-automation](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/ms-automation) (`armkit.py`, `arc_tasks.py`, `FmwArm.psm1`) · Guide: [Arc track, Step 8](../books/guides/arc-track-implementation.md#step-8-operating-it)
 
 **Watch:** the narrated deck for this module (about 16 minutes, captions): [▶ Watch](../presentations/watch.html?v=Training_MS_Automation_Module_4_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_MS_Automation_Module_4_Narrated.mp4) · [Deck source](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-ms-automation-module-4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-ms-automation-module-4/Training_MS_Automation_Module_4_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-ms-automation-module-4/Training_MS_Automation_Module_4_Narrated.vtt). The deck files join the next edition.
+
+![The module in one picture.](../images/diagrams/training/art/tr-msa-04-opening.png){#fig-tr-msa-04-opening fig-alt="No Problems Found. Or No Permission? Module 4. Azure gives you the same empty page for both. No problems: It looked at 200 servers. All 200 are fine. No permission: It looked at 0 servers. It could not see any; It did not tell you. So always ask: 'How many did you look at?': If the answer is zero, nobody looked. The server count is an example. The module covers Azure Arc through Azure Resource Graph."}
 
 ## Unit 1: Introduction
 
@@ -173,7 +175,7 @@ In Az PowerShell, `Search-AzGraph` runs a query with `-Subscription` or `-Manage
 
 *10 minutes*
 
-![What the checks read, from Book 05, Chapter 09: an Arc-enabled server becomes an Azure machine resource with a managed identity, and its extensions, policy and patching attach to that resource.](../images/diagrams/b05-devices/svg/ch09-arc-management-plane.svg){#fig-ch09-arc-management-plane fig-alt="Left to right. A slate card for the on-premises or other-cloud server running the Connected Machine agent, still domain joined until a separate decision. An arrow labeled outbound TCP 443 leads to a blue card for the Azure Arc machine resource, Microsoft.HybridCompute/machines, holding resource ID, tags, Azure RBAC and extensions. Below it, a blue card for the system-assigned managed identity in Microsoft Entra ID, connected by a dashed line. From the resource, three arrows lead to three cards on the right: a violet card, Govern, Azure Policy and machine configuration audit the security baseline; a green card, Patch, Azure Update Manager and Extended Security Updates; and a violet card, Protect and sign in, Defender for Servers onboards Defender for Endpoint, and the Entra ID sign-in extension on Windows Server 2025."}
+![What the checks read, from Book 05, Chapter 09: an Arc-enabled server becomes an Azure machine resource with a managed identity, and its extensions, policy and patching attach to that resource.](../images/diagrams/b05-devices/art/ch09-arc-management-plane.png){#fig-ch09-arc-management-plane fig-alt="Left to right. A gray card for the on-premises or other-cloud server running the Connected Machine agent, still domain joined until a separate decision. An arrow labeled outbound TCP 443 leads to a blue card for the Azure Arc machine resource, Microsoft.HybridCompute/machines, holding resource ID, tags, Azure RBAC and extensions. Below it, a blue card for the system-assigned managed identity in Microsoft Entra ID, connected by a dashed line. From the resource, three arrows lead to three cards on the right: a purple card, Govern, Azure Policy and machine configuration audit the security baseline; a green card, Patch, Azure Update Manager and Extended Security Updates; and a purple card, Protect and sign in, Defender for Servers onboards Defender for Endpoint, and the Entra ID sign-in extension on Windows Server 2025."}
 
 ### The Arc machine
 

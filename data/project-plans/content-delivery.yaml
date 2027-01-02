@@ -15,6 +15,7 @@
 slug: content-delivery
 title: "Content Delivery Modernization: Distribution Point Consolidation"
 short_title: "Content Delivery Modernization"
+opening_image: pl-content-opening
 subtitle: "A sample project plan for the decision and implementation guides and Book 09, Chapter 11: decide the funding ask on evidence, consolidate to a hub content tier, keep content local with peers, standardize packaging, and retire the last distribution point through five gates"
 description: "A sample PMP-style project plan for the Content Delivery Modernization project, built from the Distribution Point Consolidation decision and implementation guides and Book 09, Chapter 11: Phase 0 analysis of the existing estate and decomposition of the funding ask, Stage 1 in a test hierarchy, a decision gate before money moves, a hub tier of pull distribution points, peer cache and boundary groups, office waves that retire branch distribution points, packaging on one standard wrapper, the content workloads moved to Intune, Connected Cache at the hubs, the five retirement gates and the cleanup of the last site roles, with owners and decide-by weeks for every decision and each task linked to its implementation step."
 plan_type: "Project"

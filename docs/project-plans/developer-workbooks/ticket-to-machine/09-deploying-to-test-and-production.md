@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 72a3719aca444024bc2fbb1724aef41ed4fc216a8556614ac729ac91b7a171c0
-last-reviewed: 2026-12-02
+reviewed-sha256: f795148a082c4f7e779c0ed034005014fdc2e36c5976e7b5c8cac9f3be4746a5
+last-reviewed: 2027-01-01
 ---
 # Chapter 09 — Deploying to Test and Production
 
@@ -32,6 +32,8 @@ This chapter has not been run against a live ServiceNow instance or SailPoint te
 ## Requirements, Key Security Indicators and evidence
 Each step, or group of steps, ends with a table: the federal requirement it serves (NIST SP 800-53 Rev. 5 controls at the Moderate baseline, OMB M-22-09 and CISA BOD 25-01 where they apply, and FedRAMP use of the cloud services), what the step does for it, the FedRAMP 20x Key Security Indicator (KSI) it aligns to, and the file or output that proves it. The control for each row comes from the example guide's per-gate requirement tables and [Book 13, Appendix A](../../../books/b13-governance/appendix-a-requirements-mapping.md), and OMB M-22-09 from the memorandum itself; the KSI is one whose "Related SP 800-53 Controls" on FedRAMP's page include that control.[^ttm09-ksi] KSIs are FedRAMP's indicators for cloud service providers. The agency authorizes its own system and lines its evidence up with what ServiceNow and SailPoint report against the KSIs; it doesn't report KSIs itself ([Book 00, Appendix B](../../../books/b00-orientation/appendix-b-engagement-archetype.md)). The scripted steps produce their own evidence: each writes a hash-chained record of the step, its command, its result and the controls and KSIs it supports, and the [promotion go/no-go](#go-no-go) checks that every record for the test stage is present and passing. The mappings are the program's; the authorizing official and assessors decide whether a control is met.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-ttm-09-opening.png){#fig-dw-ttm-09-opening fig-alt="The Same Steps, Two Times: Chapter 9. First in test. Then for real. Step 1, Put it in test: One step at a time. Step 2, Try a made-up worker: Does it all work? Step 3, Take it back out: Practice this now. Step 4, Go or no go? The list decides. Step 5, Do it for real: Watch it for a week. Only one file is different: Test settings, or real settings. Look twice at which one you have."}
 
 ## Goal and audience
 

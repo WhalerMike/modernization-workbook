@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 53043bb74abd0cd03af714758760645f6d1205b9c591dba237dccb3a552feeff
-last-reviewed: 2026-12-02
+reviewed-sha256: 029cac64081f6d076f143c98dd12acc30aeb8726bc8b5cbda7bcdf3c207c6695
+last-reviewed: 2027-01-01
 ---
 # Chapter 09 — Deploying to Test and Production
 
@@ -33,6 +33,8 @@ The runbook behind the guide's [G12 Operations and evidence](../../../books/guid
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-ip-09-opening.png){#fig-dw-ip-09-opening fig-alt="It Only Reads. So Why Be Careful? Chapter 9. Because people will trust what it says. Step 1, The right tenant? Six checks first. Step 2, Run it in test: Keep the proof. Step 3, Is the proof good? If not, stop here. Step 4, Each month, for real: Someone reads it. One part cannot run by itself: A person must sign in and read the lock settings. The part is the Rights Management (AIPService) read, which the app-only run can't do."}
 
 ## Goal and audience
 

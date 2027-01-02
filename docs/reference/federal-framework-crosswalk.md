@@ -15,6 +15,8 @@ aliases:
 
 A federal modernization program answers to more than its security controls. Statute and OMB policy also govern how IT investments are chosen and funded, how enterprise architecture is kept, how digital services are delivered, and how privacy and records are handled. This page maps the workbook's 21 books against those frameworks, checks each one's current status at its primary source, and records where coverage is deep, thin or missing, so that the gaps can be closed deliberately.
 
+![The four scores.](../images/diagrams/site/art/st-framework-opening.png){#fig-st-framework-opening fig-alt="Which Book Helps With Which Rule? Find your rule. Look across. Pick the 3s. 3: It shows you the proof to keep. 2: It tells you what to do. 1: It only mentions it. 0: It is not there. A 3 does not mean you are done: Your assessor decides that."}
+
 ## How to read the scores
 
 Each cell scores a book's best treatment of a framework:

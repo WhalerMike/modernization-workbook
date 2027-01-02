@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: 6c8f60f418de639d813be55e0b313faa9198e655bc1935850d01e5444760c02f
-last-reviewed: 2026-12-02
+reviewed-sha256: bad686aeabc999f68f270a79c71a05255b3f8320218290fe39724b271c3c470d
+last-reviewed: 2027-01-01
 ---
 # Chapter 06 — PIM for Azure Resources
 
@@ -33,6 +33,8 @@ The code behind the project plan's task A3.2, "Azure privileged roles eligible t
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-pa-06-opening.png){#fig-dw-pa-06-opening fig-alt="The Same Rule, for Azure: Chapter 6. But in Azure, each place has its own settings. It reads: Every place in Azure. Subscriptions; Groups of resources. It checks: Who is always an owner?. Three at most. You get: Now they must ask. For a few hours only. Add the new way before you take the old way: Or you take away your own key. Three subscription owners at most is the plan's limit."}
 
 ## Goal and audience
 

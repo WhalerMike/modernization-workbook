@@ -176,9 +176,9 @@ Watch the acronym. FedRAMP uses "VDR" for its Vulnerability Detection and Respon
 
 ### Exploitability statements
 
-A scanner can say a vulnerable component is present; it can't say whether the vulnerable code is reachable in this deployment. That judgment needs a person, and the program's process records it:
-
 ![Four answers a person can give when a scanner reports a flaw.](../../images/diagrams/b14-compliance/art/ch07-does-it-matter-here.png){#fig-ch07-does-it-matter-here fig-alt="The flaw is there; does it matter here? A scanner finds it, and only a person can answer this. The scanner says this part has a known flaw. There are four answers. Not affected: we never use that part, and say why. Affected: say what you will do. Fixed: say which version. Still looking: say who is checking. Not affected always needs a reason; without one it is just a way to hide a problem."}
+
+A scanner can say a vulnerable component is present; it can't say whether the vulnerable code is reachable in this deployment. That judgment needs a person, and the program's process records it:
 
 1. **Generate.** The pipeline produces the SBOM and VDR for every release.
 2. **Escalate.** Any component in the KEV catalog goes straight to the remediation queue and a person reviews it the same day.

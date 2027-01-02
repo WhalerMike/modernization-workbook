@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: 0d6c7f411e05b8c60df48cc019807387c47ebe31420f71bbc33edc46569643ad
-last-reviewed: 2026-12-02
+reviewed-sha256: ecddddcb876fb8e8f188668451f05a2254f87d293eb8fa158b8230f5d1e18bdc
+last-reviewed: 2027-01-01
 ---
 # Chapter 02 — Ownership and the Orphan Rule
 
@@ -33,6 +33,8 @@ The check and the plan behind the project plan's Gate 1, "every non-person ident
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-npi-02-opening.png){#fig-dw-npi-02-opening fig-alt="Nobody Owns This One: Chapter 2. What do we do? Decide once, and write it down. It reads: The list. And the names of the owners. It checks: Is the owner real?. Still works here?; A person, not a guest? You get: A plan. Find an owner; Or turn it off. Do not delete it. Do not turn it off on a guess: Someone reads the plan first. The orphan rule. Unowned identities are disabled, not deleted, under an approved plan."}
 
 ## Goal and audience
 

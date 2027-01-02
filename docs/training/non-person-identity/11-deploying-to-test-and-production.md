@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Books 02, 04"
 series-order: 11
 review-status: approved
-reviewed-sha256: 3cb75746a7a0ff372665801d2c3602bdba2de7b8f017d00cbee50ed2f20f5cfe
-last-reviewed: 2026-12-02
+reviewed-sha256: 1d64eddd8873389a9a0fbe02939ea8ff942d5e407e27e012773948dddb8257b8
+last-reviewed: 2027-01-01
 ---
 # Module 11: Deploy to test, then production {.unnumbered}
 
@@ -22,6 +22,8 @@ last-reviewed: 2026-12-02
 ## Chapter 11 is approved, not run against a live tenant
 Chapter 11 is approved, but **nobody has run its runbook against a live tenant, subscription or forest** ([status](../../project-plans/developer-workbooks/non-person-identity/11-deploying-to-test-and-production.md#status-a-runbook-nobody-has-run-against-a-live-tenant)). Its deploy scripts are tested against fictional tenants served by a fake, and their dry-run output is real. Every live result in the chapter is labeled **Expected**. This module's Lab 1 runs only the dry run.
 :::
+
+![The module in one picture.](../../images/diagrams/training/art/tr-npi-11-opening.png){#fig-tr-npi-11-opening fig-alt="Now Do It for Real: Module 11. First in test. Then in production. Step 1, Safe to start? Look, change nothing. Step 2, Do it in test: The risky part goes last. Step 3, Undo it, on purpose: So you know you can. Step 4, Go, or no go? People sign. Step 5, Production: One ring at a time. Nobody has run this on a live tenant yet: What you see in the lab comes from a practice copy."}
 
 ## Introduction (3 minutes)
 
@@ -75,7 +77,7 @@ The live test stage prepares synthetic objects, runs the preflight, deploys in t
 - [Promotion go/no-go criteria](../../project-plans/developer-workbooks/non-person-identity/11-deploying-to-test-and-production.md#promotion-gono-go-criteria): nine rows, each signed.
 - [Stage 2: production](../../project-plans/developer-workbooks/non-person-identity/11-deploying-to-test-and-production.md#stage-2-production) and [Evidence the ISSO keeps](../../project-plans/developer-workbooks/non-person-identity/11-deploying-to-test-and-production.md#evidence-the-isso-keeps).
 
-![The deployment runbook's shape: read-only pre-flight checks, a test stage that deploys in a safe order and rehearses its rollback, a go/no-go decision, and production in stages, with an evidence folder the ISSO keeps for each stage.](../../images/diagrams/developer-workbooks/svg/deploy-test-to-production.svg){#fig-deploy-test-to-production fig-alt="Flow diagram. At the top, a slate card, Pre-flight checks, run before each stage: read only, it checks the settings file, the tools, and the signed-in cloud, tenant and identities. Any failure stops the stage, and in production it also refuses to run without the test stage's passing evidence. An arrow leads into a blue box, Stage 1: test, holding four cards left to right joined by arrows: deploy in a safe order, where each piece starts off, paused, report-only or as a dry run; smoke test, on test objects nobody depends on; capture the evidence, one record per step hashed in SHA256SUMS; and, in amber, rehearse the rollback, run for real and then rebuild the test stage as the runbook says. An arrow leads to an amber card, Promotion: go/no-go. Every row of the runbook's own table passes, and the named approvers record the decision with the change record and the test stage's evidence. A green arrow labeled go leads into a green box, Stage 2: production, holding four cards left to right: change record and pre-flight, with the same commands and production settings; enable in stages, by waves, rings or one provider at a time, each smoke-tested; first-week monitoring, rolling back by the rehearsed plan if needed; and, in violet, evidence the ISSO keeps: each stage's hashed evidence folder, the change record and the plan hashes."}
+![The deployment runbook's shape: read-only pre-flight checks, a test stage that deploys in a safe order and rehearses its rollback, a go/no-go decision, and production in stages, with an evidence folder the ISSO keeps for each stage.](../../images/diagrams/training/art/tr-deploy-two-stages.png){#fig-deploy-test-to-production fig-alt="From Test to Production: The same steps, two times. Before each stage: Check first. Change nothing. One 'no' stops you. Step 1, Put it in test: Turned off, or only reporting. Step 2, Does it work? On test people. Step 3, Save the proof: One record for each step. Step 4, Undo it: On purpose, then build it again. Go, or no go?: People sign: With the test proof in hand. Production: A few at a time. Check after each one. Know how to go back. The pre-flight check is read-only; in production it also refuses to run without the test stage's passing evidence. Test deploys in a safe order, runs a smoke test on test objects, captures evidence hashed in SHA256SUMS, and rehearses the rollback for real. The ISSO keeps an evidence folder for each stage."}
 
 ## Exercise: Lab 1, fixtures, no tenant (25 minutes)
 

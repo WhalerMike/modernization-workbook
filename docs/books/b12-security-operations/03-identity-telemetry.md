@@ -207,9 +207,9 @@ The program commits the output of that GET with each change, so the evidence pac
 
 OMB M-26-14 rescinded M-21-31 and set a minimum baseline: retained logs must be *searchable* for at least six months after creation and *retrievable* for a year. The memo defines the two words. Searchable data "can be immediately used for cyber defense," with no preparation step; retrievable data can be used after one or more intermediate steps, such as replaying it from long-term storage.[^c03-m2614] The baseline also lists the activities logs must support, including "determining the identity used for performing operations" and "identifying actions that affect changes to privilege levels."[^c03-m2614] Entra audit and sign-in logs are the primary evidence for both.
 
-A Log Analytics workspace maps onto those definitions cleanly. Tables on the Analytics plan keep data in *analytics retention*, where it can be queried immediately, for up to two years; *total retention*, which adds low-cost long-term retention, can run to 12 years, and data in the long-term portion is reached through a search job.[^c03-la-retention] The default for most tables is 30 days.[^c03-la-retention] The workbook's recommended design for every identity table above:
-
 ![M-26-14's searchable and retrievable periods, and the default.](../../images/diagrams/b12-security-operations/art/ch03-search-and-get-back.png){#fig-ch03-search-and-get-back fig-alt="Six months to search and one year to get back: the federal minimum for logs, from OMB M-26-14. For the first six months you can search right now. From six months to one year you may have to get it back first and then search. The usual default in a Log Analytics workspace is only 30 days. Set it for each table: at least 183 days to search and 366 days in all, more if your records schedule says so."}
+
+A Log Analytics workspace maps onto those definitions cleanly. Tables on the Analytics plan keep data in *analytics retention*, where it can be queried immediately, for up to two years; *total retention*, which adds low-cost long-term retention, can run to 12 years, and data in the long-term portion is reached through a search job.[^c03-la-retention] The default for most tables is 30 days.[^c03-la-retention] The workbook's recommended design for every identity table above:
 
 | Setting | Value | Why |
 |---|---|---|

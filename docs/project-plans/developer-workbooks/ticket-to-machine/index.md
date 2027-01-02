@@ -19,12 +19,14 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: dc4e8776fe24a5cccea71502d0aecfe1ce9f9a1c59b13f4d53c8830e652d0307
-last-reviewed: 2026-12-02
+reviewed-sha256: 6f09acb286292bddc2971661feba122705633cae12354b73070fb0e39e594448
+last-reviewed: 2027-01-01
 ---
 # Building Ticket-to-Machine {.unnumbered}
 
 *A developer workbook for the Ticket-to-Machine loop on ServiceNow and SailPoint*
+
+![The workbook in one picture.](../../../images/diagrams/workbooks/art/dw-ttm-path.png){#fig-dw-ttm-path fig-alt="Chapter overview. Build the Loop, Piece by Piece: Nine chapters. Each one adds working code. Part 1, The task: Chapters 1 to 3. What a good task looks like; Small keys only. Part 2, The loop: Chapters 4 to 6. A change makes a task; Look again, then close; Find what was missed. Part 3, The proof: Chapters 7 and 8. Records nobody can edit; One writer for each fact. Part 4, Go live: Chapter 9. Test, then production. Almost every chapter has two labs: Lab 1 (On your laptop, with made-up data); Lab 2 (In a test system). Start with Chapter 1. Everything else uses its task."}
 
 ::: {.callout-important appearance="default"}
 ## Status: approved

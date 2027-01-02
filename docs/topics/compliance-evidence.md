@@ -11,6 +11,8 @@ toc: true
 
 Proof, not a promise: the control baseline and crosswalk, closure only with proof, the authorization package and continuous monitoring, supply chain risk, drift and evidence over attestation, records and retention, and the day-two operations, help desk and compliance automation that keep the evidence current.
 
+![The topic in one picture.](../images/diagrams/b14-compliance/art/ch01-opening.png){#fig-topic-compliance-evidence fig-alt="Chapter overview. It is not enough to say a control is there; show it, today. Part 1, who owes the proof: the provider for the cloud service, your agency for your settings, people and data, and the assessor, who tests both. Part 2, how big is the job, or what Moderate means: rate the harm under FIPS 199, take the highest under FIPS 200, and start with 287 controls and enhancements in SP 800-53B. Part 3, what counts as proof, and all four are needed: the system made it, a machine can read it, it is current, and anyone can check it again. The law already asks for this: FISMA, test at least once a year; OMB A-130, move to ongoing authorization; CA-7, keep watching; CA-5, track what is not fixed. Do it in this order: understand, design, build, govern, scan, authorize. A promise gets old, and proof is made again on a schedule."}
+
 Work down the page: understand the design, plan it, build it, learn it, watch it, download it, and keep the evidence. [All topics](index.md) lists the others.
 
 ## Understand {#understand}

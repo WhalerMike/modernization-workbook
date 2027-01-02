@@ -18,6 +18,8 @@ fmw-eyebrow: "Project plan · Sample · Project"
 This is an illustrative plan built from the workbook's books, in the form a project manager would baseline: a work breakdown, a schedule network, a computed critical path, decision points, gates and risks. The durations are illustrative, sized to the books' roadmap weeks. Replace them with the agency's own estimates, then baseline the result. The plan names roles, not people, and no specific agency.
 :::
 
+![The plan's main gates, in one picture.](../images/diagrams/plans/art/pl-gsa-opening.png){#fig-pl-gsa-opening fig-alt="Replace the VPN, One Group at a Time: 37 weeks. Global Secure Access checks you, not just your network. Step 1, Week 2: Decide. Turn on the logs. Step 2, Week 13: Microsoft 365 goes this way. Step 3, Week 17: The internet goes this way. Step 4, Week 18: Our own apps go this way. Step 5, Week 37: Everyone is on. VPN is off. Turn the VPN off last: Only after each group has worked well without it. The weeks are a sample: Put in your own numbers before you use this plan. The weeks for internet and private apps are for the first ring of users. The weeks are this sample plan's, not an estimate for any agency."}
+
 ## Plan at a glance
 
 | | |

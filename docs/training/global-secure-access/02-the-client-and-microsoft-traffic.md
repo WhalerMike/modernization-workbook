@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 09"
 series-order: 2
 review-status: approved
-reviewed-sha256: 8d7352ef1baeab2ff44e862d93876136d12abf573b4a7857795ebd2bbaf8c67c
-last-reviewed: 2026-12-02
+reviewed-sha256: 10eeb85543cecbf39e1f8a59e85df549befdcd52efce88ebe17e6465ec32ef89
+last-reviewed: 2027-01-01
 ---
 # Module 2: The client and Microsoft traffic {.unnumbered}
 
@@ -17,6 +17,8 @@ last-reviewed: 2026-12-02
 **Watch:** the narrated deck for this module (about 11 minutes, captions): [▶ Watch](../../presentations/watch.html?v=Training_GSA_Module_2_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_GSA_Module_2_Narrated.mp4) · [Deck source](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-gsa-module-2) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-gsa-module-2/Training_GSA_Module_2_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-gsa-module-2/Training_GSA_Module_2_Narrated.vtt). The deck files join the next edition.
 
 , in its [video](../../presentations/watch.html?v=Guide_Global_Secure_Access_Narrated) or its [narration script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/guide-global-secure-access/Guide_Global_Secure_Access_Narration_Script.md).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-gsa-02-opening.png){#fig-tr-gsa-02-opening fig-alt="Put the App on Every PC: Module 2. Most of the rest depends on it. Step 1, Package the app: Intune sends it out. Step 2, Start with a few people: For five business days. Step 3, Send Microsoft traffic: Through the new path. Step 4, Count it: How many PCs? How many sign-ins? There is no 'only report' here: So the small group is your test. To stop, take the group off."}
 
 ## Introduction (3 minutes) {#gsa-m2-intro}
 

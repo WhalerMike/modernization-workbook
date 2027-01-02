@@ -10,8 +10,9 @@ status: draft
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-06-15
-review-status: pending
-last-reviewed: 2026-12-15
+review-status: approved
+reviewed-sha256: fac07601e47d6f878b26007833c36ec2f6cac56e70ba91eabfd3b324eb3843c6
+last-reviewed: 2027-01-01
 ---
 # Chapter 08 — Reassessment and Evidence
 
@@ -21,6 +22,8 @@ last-reviewed: 2026-12-15
 ## In this chapter
 The code behind the guide's [G8 reassessment](../../../books/guides/security-tool-selection-implementation.md#step-8-retire-the-overlap-and-reassess), and the evidence behind every gate. `Invoke-TsReassess` compares two snapshots, `Invoke-TsCaseRun` runs every check the case is ready for, and `Invoke-TsEvidence` keeps the record. Lab 1 finds a new security plan nobody noticed. Lab 2 compares two snapshots of a test tenant.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sts-08-opening.png){#fig-dw-sts-08-opening fig-alt="Is It Still the Right Choice? Chapter 8. Things change. Look each time. It reads: Two pictures. The day we chose, and now. It checks: What is new?. A new license?; A new price? A new need? You get: Look again, or not. And a record of why. Do not change the first picture: It shows why you chose."}
 
 ## Goal and audience
 

@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: f3ed2525e94119debc0c53af5d5685ab22541f8b5814468b878ba8d8aeaea29a
-last-reviewed: 2026-12-02
+reviewed-sha256: 1d1ae6834ad6912cbb7156eb285dd2adb4e61c66ce4a5b32c172bf4d636ae5bb
+last-reviewed: 2027-01-01
 ---
 # Chapter 02 — The Configuration Export and Logs First
 
@@ -33,6 +33,8 @@ The code behind the guide's [Step 2: Reference architecture](../../../books/guid
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-gsa-02-opening.png){#fig-dw-gsa-02-opening fig-alt="Turn On the Logs First: Chapter 2. Before one person uses it. It reads: All the settings. In one run, only to read. It checks: Do the logs arrive?. Every kind of log? You get: A sealed copy. The other chapters read it. The people came before the logs: Then you cannot see what happened to them."}
 
 ## Goal and audience
 

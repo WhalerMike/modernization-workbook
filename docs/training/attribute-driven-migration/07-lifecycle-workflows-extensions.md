@@ -8,8 +8,8 @@ research-book: "Book 19"
 series-order: 7
 date-modified: 2026-11-02
 review-status: approved
-reviewed-sha256: 9bd285cdff02672a886eb84eeeb5cfeb6a4026ce1351055c517fefcdfd60f069
-last-reviewed: 2026-12-02
+reviewed-sha256: fa6641938721a64c529113d86a634ac41363d867496b8fa3d8e6dc89b488d578
+last-reviewed: 2027-01-01
 ---
 # Attribute-Driven Migration, Module 7: Extend Lifecycle Workflows {.unnumbered}
 
@@ -18,6 +18,8 @@ last-reviewed: 2026-12-02
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_ADM_Module_7.pptx) · [▶ Watch](../../presentations/watch.html?v=Training_ADM_Module_7_Narrated) (about 14 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_ADM_Module_7_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-adm-module-7/Training_ADM_Module_7_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-adm-module-7/Training_ADM_Module_7_Narrated.vtt).
 
 **Also:** the chapter's narrated tour, about 12 minutes: [▶ Watch](../../presentations/watch.html?v=DW_ADM_05_Lifecycle_Extensions_Narrated).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-adm-07-opening.png){#fig-tr-adm-07-opening fig-alt="When Someone Leaves, Finish the Job: Module 7. The account is only part of it. Step 1, Block the account: First, always. Step 2, Then the rest: Card, PC, servers. Step 3, Each system answers: 'Done' or 'it failed' Step 4, Write down the truth: In one place. A sample that always says 'done': Even when it was not. That is how someone keeps a card."}
 
 ## Unit 1: Introduction
 
@@ -69,7 +71,7 @@ One parameterized Logic App per integration, not one per component. Block first:
 - [Chapter 05: where the extensions sit](../../books/b19-developer-workbook/05-lifecycle-workflows-custom-extensions.md#where-the-extensions-sit).
 - [Chapter 05: what Learn's definition leaves to you](../../books/b19-developer-workbook/05-lifecycle-workflows-custom-extensions.md#what-it-leaves-to-you).
 
-![Where the extensions sit, from Book 03, Chapter 08: inbound provisioning creates and updates the account, and Lifecycle Workflows act on users who already exist and call custom task extensions like the ones this module builds.](../../images/diagrams/b03-hr-identity/svg/ch08-provisioning-and-workflows.svg){#fig-ch08-provisioning-and-workflows fig-alt="Left to right: an amber HR event box (effective-dated personnel action); a blue inbound provisioning box (create the account, keep attributes current, enable or disable from HR status); an arrow labelled dates and status to a green Lifecycle Workflows box (pre-hire and day-one tasks, mover re-evaluation, leaver tasks and extensions); and a violet custom task extensions box (card management, Intune, applications)."}
+![Where the extensions sit, from Book 03, Chapter 08: inbound provisioning creates and updates the account, and Lifecycle Workflows act on users who already exist and call custom task extensions like the ones this module builds.](../../images/diagrams/b03-hr-identity/art/ch08-provisioning-and-workflows.png){#fig-ch08-provisioning-and-workflows fig-alt="Two Microsoft services share the work. An HR event, an effective-dated personnel action, goes to inbound provisioning, which creates the account, keeps attributes current, and enables or disables it from HR status. Dates and status pass to Lifecycle Workflows, which act only on users who already exist: pre-hire and day-one tasks, mover re-evaluation, leaver tasks. Custom task extensions carry the steps outside Entra: card management, Intune and applications."}
 
 ## Unit 3: The registry, the tool, authorization and the leaver order
 
@@ -81,6 +83,8 @@ The registry holds one entry per integration, and the builder refuses settings o
 - [Lint, run, build, check](../../books/b19-developer-workbook/05-lifecycle-workflows-custom-extensions.md#lint-run-build-check).
 - [Authorization, built and checked](../../books/b19-developer-workbook/05-lifecycle-workflows-custom-extensions.md#authorization-built-and-checked).
 - [The leaver order](../../books/b19-developer-workbook/05-lifecycle-workflows-custom-extensions.md#the-leaver-order).
+
+![A callback that reports what really happened.](../../images/diagrams/training/art/tr-adm-07-who-said-done.png){#fig-tr-adm-07-who-said-done fig-alt="Who Said It Was Done? Ask the system that did the work. The sample: Always says 'done'. The card system was down; The log still looks fine. Ours: Says what happened. It tries again a few times; Then it says 'failed'; A person sees it. A 'failed' you can see: Is better than a 'done' that is not true."}
 
 ## Unit 4: Exercise: Lab 1 (fixtures, no tenant)
 

@@ -14,8 +14,8 @@ lifecycle_review: 2027-04-01
 aliases:
   - /docs/project-plans/developer-workbooks/attribute-driven-migration/06-group-policy-as-code.html
 review-status: approved
-reviewed-sha256: 2351c4ff661bb9c14d4bc200c799db782083398c99ef5641ea9da6dd8a0bc6a4
-last-reviewed: 2026-12-02
+reviewed-sha256: 82a88f53f0638308bbce2ab25cf79ca6de6cd0576f5b5dc1be61bc7dc0de8600
+last-reviewed: 2027-01-01
 ---
 # Chapter 06 — Moving Group Policy as Code
 

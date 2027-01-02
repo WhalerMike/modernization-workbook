@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: 4f4b4390686fa45d031f6e926e8123be56d3965835ca48542f288ecfcd9f9bfd
-last-reviewed: 2026-12-02
+reviewed-sha256: 3756421f443fde251a8703d0726d0affabfc8569f08a6b1a17670dc7d7bc8417
+last-reviewed: 2027-01-01
 ---
 # Chapter 05 — Workload Identity Federation and Managed Identities
 
@@ -33,6 +33,8 @@ The conversion behind the project plan's tasks NP3.2 to NP3.4: workload identiti
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-npi-05-opening.png){#fig-dw-npi-05-opening fig-alt="One Wrong Letter and It Fails: Chapter 5. Find it today, not on the big day. It reads: A list of changes. From a password; To its own cloud ID. It checks: Is the name just right?. No extra space; No extra slash. You get: Both work for 30 days. Then turn off the old one. Entra says 'OK' when you make it: It only fails later, when your program needs it. The name is the subject of a federated identity credential."}
 
 ## Goal and audience
 

@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 09"
 series-order: 6
 review-status: approved
-reviewed-sha256: 21fdad79c13690cc6a13c14eb39f123485f158eeb01b7a96c775729fafa1fb66
-last-reviewed: 2026-11-28
+reviewed-sha256: fb14e73fac3b309447163f511d44b726aa9b3d3b358855425759c78f9a25ffb8
+last-reviewed: 2027-01-01
 ---
 # Module 6: Rings, rollback and the evidence package {.unnumbered}
 
@@ -17,6 +17,8 @@ last-reviewed: 2026-11-28
 **Watch:** the narrated deck for this module (about 12 minutes, captions): [▶ Watch](../../presentations/watch.html?v=Training_GSA_Module_6_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_GSA_Module_6_Narrated.mp4) · [Deck source](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-gsa-module-6) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-gsa-module-6/Training_GSA_Module_6_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-gsa-module-6/Training_GSA_Module_6_Narrated.vtt). The deck files join the next edition.
 
 , in its [video](../../presentations/watch.html?v=Guide_Global_Secure_Access_Narrated) or its [narration script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/guide-global-secure-access/Guide_Global_Secure_Access_Narration_Script.md).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-gsa-06-opening.png){#fig-tr-gsa-06-opening fig-alt="Move a Few People at a Time: Module 6. Each group has to pass before the next one starts. Step 1, Us: The team first. Step 2, Under 20 people: 10 business days. Step 3, About 1 in 10: 20 business days. Step 4, Everyone: In waves. The old VPN: Take its road to an app away after 10 business days with no traffic. Need to go back? Undo the newest change first. Ring 0 is the implementing team, with every Validate passed and break-glass rehearsed. Ring 1 exits with no open Sev-2 ticket. Ring 2 includes one branch and keeps TLS failures under 1 percent. Ring 3 moves in waves, each passing the ring 2 criteria. DirectAccess cannot share a device with Private Access. Rollback: Conditional Access to report-only, security profile links removed, the group removed from the traffic profiles, the VPN route restored, and the client uninstalled only if needed."}
 
 ## Introduction (3 minutes) {#gsa-m6-intro}
 
@@ -52,7 +54,7 @@ Read the guide's [Step 11](../../books/guides/global-secure-access-implementatio
 
 During the move, the VPN stays for applications not yet published, in split-include mode where it supports it; DirectAccess can't coexist with Private Access on the same device; a proxy set at the OS or browser level excludes every FQDN and IP the client tunnels; and a third-party SSE kept for internet traffic follows its coexistence page on Learn. A remote network carries the Microsoft and internet profiles, not Private Access, and applies only the baseline profile with no Conditional Access, so for TIC parity the guide keeps the client on managed devices at branches. A VPN route is removed only after the VPN's own logs show no traffic for the migrated application for 10 business days.
 
-![The four cutover rings with their exit criteria, what coexists with the service during the move, and the rollback of a ring or wave, newest change first.](../../images/diagrams/guides/svg/gsa-rings-and-coexistence.svg){#fig-gsa-rings-and-coexistence fig-alt="Four ring cards run left to right, joined by arrows. Ring 0, slate, the implementing team: every Validate passed and break-glass rehearsed. Ring 1, blue, the pilot: fewer than 20 users for 10 business days, with no open Sev-2 ticket. Ring 2, blue, early adopters: about 10 percent of users including one branch, for 20 business days, with TLS failures under 1 percent. Ring 3, green, everyone in scope: in waves, each wave passing the ring 2 criteria. Below the rings, a box labeled during the move holds two cards. An amber interim card says the VPN runs in split-include only for applications not yet published, and an application's VPN route is removed after 10 business days with no VPN traffic for it. A red card says DirectAccess can't share a device with Private Access, so it is removed before the device moves. A line of text at the bottom gives the rollback for a ring or wave, newest change first: Conditional Access to report-only, security profile links removed, the group removed from the traffic profiles, the VPN route restored, and the client uninstalled only if the device can't work with it disabled."}
+![Moving off the VPN one application at a time.](../../images/diagrams/guides/art/gsa-leave-the-vpn.png){#fig-gsa-rings-and-coexistence fig-alt="Leave the VPN One App at a Time: Not in one weekend. Step 1, Move one app: To a small group. Step 2, Wait: Does it still work? Step 3, Then close the VPN road: For that app only. Step 4, Next app: Until none are left. How big are the groups? Us, then under 20 people, then 1 in 10, then everyone."}
 
 ## Unit 2: Who does what, and the evidence (10 minutes) {#gsa-m6-raci-evidence}
 

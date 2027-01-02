@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: d5b97dc084d2ae1ba621584784db07d126a498d2b1e47e5d9a5088c6d47f6cd0
-last-reviewed: 2026-12-02
+reviewed-sha256: bd0f2b3b88efc66f854ad5f5cdac9e4f6215b6e8d2406707bba0a728b6a5462b
+last-reviewed: 2027-01-01
 ---
 # Chapter 06 — DLP and Auto-Labeling
 
@@ -33,6 +33,8 @@ The code behind the guide's [G8 DLP and endpoint DLP](../../../books/guides/info
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-ip-06-opening.png){#fig-dw-ip-06-opening fig-alt="Is This Rule Where We Said? Chapter 6. Only watching, or really stopping things? It reads: Every rule. The ones that stop sharing; The ones that add labels. It checks: What did we decide?. Test, or on?; Is an exception too old? You get: The ones that do not match. And who should look. One of these can turn itself on: If nobody touches it for a while. So check. Auto-labeling policies can be set to turn on by themselves after a simulation period with no changes."}
 
 ## Goal and audience
 

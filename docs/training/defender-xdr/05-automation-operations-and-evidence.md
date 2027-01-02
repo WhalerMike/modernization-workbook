@@ -7,14 +7,16 @@ research-type: training module
 research-book: "Book 12"
 series-order: 5
 review-status: approved
-reviewed-sha256: 39baafb00c00b01f17809d959d5d93fbfc70b3048d6b3a5e2dbe241350818782
-last-reviewed: 2026-12-02
+reviewed-sha256: 3b0eb5209284881565ebb9b03fffce13c0beeac66e90724b736679e6a72d52a8
+last-reviewed: 2027-01-01
 ---
 # Module 5: Automation, operations and evidence {.unnumbered}
 
 *Part of the [Defender XDR learning path](index.md). Guide [Step 9](../../books/guides/defender-xdr-implementation.md#step-9-automation-with-approval-boundaries) and [Step 10](../../books/guides/defender-xdr-implementation.md#step-10-operations-and-evidence). About 40 minutes, plus Lab 1 and Lab 2.*
 
 **Watch:** the narrated deck for this module (about 12 minutes, captions): [▶ Watch](../../presentations/watch.html?v=Training_XDR_Module_5_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_XDR_Module_5_Narrated.mp4) · [Deck source](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-xdr-module-5) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-xdr-module-5/Training_XDR_Module_5_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-xdr-module-5/Training_XDR_Module_5_Narrated.vtt). The deck files join the next edition.
+
+![The module in one picture.](../../images/diagrams/training/art/tr-xdr-05-opening.png){#fig-tr-xdr-05-opening fig-alt="How Much May It Do Alone? Module 5. Fast is good. Too fast can lock you out. Step 1, Pick a level: For each group of PCs. Step 2, Name what is off limits: Like emergency accounts. Step 3, Set off a safe alarm: Did it work? Step 4, Save the proof: Every month. Each exception makes you a little less safe: So keep the list short, and have it signed."}
 
 ## Introduction (3 minutes) {#xdr-m5-introduction}
 
@@ -49,13 +51,15 @@ Read the guide's [Step 9](../../books/guides/defender-xdr-implementation.md#step
 
 Attack disruption's exclusions are set under **Settings** > **Microsoft Defender XDR** > **Automated response**: **Identities** for users, **Devices** for device groups and IP ranges. Exclude the emergency access accounts and the service accounts whose disablement would stop the SOC; Microsoft names those uses and cautions that exclusions reduce protection, and excluding a device group also affects automated investigation and response for it. **Contain User** needs sensor version v10.8470 or later. Attack disruption's availability in GCC isn't specified on Learn; confirm it in the tenant. Every attack disruption action can be undone by the security team.
 
-![The response ladder from Book 12, Chapter 11: every alert observed, medium confidence advised, high-confidence containment gated by a named approver, and autonomy only for accepted classes.](../../images/diagrams/b12-security-operations/svg/ch11-response-ladder.svg){#fig-ch11-response-ladder fig-alt="Four stacked cards. L1 Observe, slate: every alert, with an incident opened, entities mapped and evidence retained. L2 Advise, violet: medium confidence, enrich with identity, device and IP context, open a ticket, analyst decides. L3 Gated actuation, the default, green: high confidence, the playbook prepares the containment and a named approver releases it. A dashed amber arrow labeled only with a recorded acceptance leads to L4, amber, enumerated classes only: accepted autonomous actions, such as closing known-benign incidents, or vendor attack disruption if the authorizing official accepts it. A dashed red arrow from L3 leads to a red card beside L4: never autonomous, isolating servers, disabling privileged or emergency accounts, tenant-wide changes."}
+![The response ladder from Book 12, Chapter 11: every alert observed, medium confidence advised, high-confidence containment gated by a named approver, and autonomy only for accepted classes.](../../images/diagrams/b12-security-operations/art/ch11-response-ladder.png){#fig-ch11-response-ladder fig-alt="How much may the computer do by itself? The surer it is, the more it may prepare, and a person still decides. Level 1, watch: for any alert, open an incident and save the evidence. Level 2, help: when fairly sure, gather the facts and a person decides. Level 3, get ready: when very sure, prepare the action and a named person says go; this is the normal limit. Level 4, act alone: only from a short, signed list, such as closing a known false alarm, or the vendor's automatic attack disruption if the authorizing official accepted it. Never by computer: cutting off a server, turning off a privileged or emergency administrator, or changing the whole tenant. A mistake there is an outage, so a named person decides and does it."}
 
 ## Unit 2: Operations, evidence and metrics (12 minutes) {#xdr-m5-unit-2}
 
 Read the guide's [Step 10](../../books/guides/defender-xdr-implementation.md#step-10-operations-and-evidence), its [synthetic events](../../books/guides/defender-xdr-implementation.md#synthetic-events), [metrics](../../books/guides/defender-xdr-implementation.md#metrics) and [evidence catalog](../../books/guides/defender-xdr-implementation.md#evidence-catalog). The cadence *(risk-based recommended)*: sensor health and coverage, and prevention and Attack Surface Reduction drift, weekly; the metrics and evidence package monthly; detection tuning, the exception register review and an exercise with synthetic events quarterly.
 
 The monthly evidence run files the read-only queries and incident export and hashes every file, from a workstation inside the boundary. Advanced hunting keeps 30 days, so the run is what lets anyone answer for an older month. The metrics measure protected coverage and effectiveness, not whether a setting exists: protected coverage counts devices with an Active sensor against the CM-8 inventory, because a policy assigned to a group says nothing about devices that never checked in; enforcement depth counts devices with every rule in block, because audit mode is configured but protects nothing. The synthetic events show the assessor that telemetry, detection and routing work end to end.
+
+![Testing detection with a safe alarm.](../../images/diagrams/guides/art/xdr-safe-alarm.png){#fig-xdr-safe-alarm fig-alt="Prove That It Works: Set off a safe alarm, on purpose. Step 1, Plan it: On your own team's PCs. Step 2, Set it off: A safe test. Step 3, Did it show up? Where you expected? Step 4, File it: That is your proof. A rule that never went off is not finished: You do not know if it works."}
 
 ## Exercise: Lab 1, fixtures, no tenant (30 minutes) {#xdr-m5-lab-1}
 

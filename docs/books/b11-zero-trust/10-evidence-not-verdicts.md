@@ -184,9 +184,9 @@ A plan of action and milestones item says what will be fixed and by when. The pr
 | `reassessment` | The run that re-tested the finding: tool version, date and normalized result |
 | `weighting` | The six factors and the rationale for the finding's place in the backlog |
 
-The fields follow the five control states in [Book 00, Appendix D](../b00-orientation/appendix-d-control-states-and-evidence.md#control-states): `owner`, `dependency` and `attack_path` belong to Designed; `change` and `pilot` to Configured; `enforcement` to Enforced; `test` and `evidence` to Evidenced; and `reassessment`, with the drift checks below, to Operated. A finding is ready for closure when every applicable field has evidence and the reassessment shows a Pass. Closing it is the authorizing official's decision for a plan of action and milestones item, or the assessor's for an assessment finding, and the register records who decided and when. A copy-ready register entry:
-
 ![What has to be recorded before a finding is closed.](../../images/diagrams/b11-zero-trust/art/ch10-really-closed.png){#fig-ch10-really-closed fig-alt="When is a finding really closed? Not when the ticket is closed. One, found: which tool, which test and what day. Two, owned: a name and what must come first. Three, changed: tried on a few and then turned on. Four, tested: what should happen and what did. Five, seen to pass: the next run says Pass. Any blank means it is still open; if one does not apply, write down why."}
+
+The fields follow the five control states in [Book 00, Appendix D](../b00-orientation/appendix-d-control-states-and-evidence.md#control-states): `owner`, `dependency` and `attack_path` belong to Designed; `change` and `pilot` to Configured; `enforcement` to Enforced; `test` and `evidence` to Evidenced; and `reassessment`, with the drift checks below, to Operated. A finding is ready for closure when every applicable field has evidence and the reassessment shows a Pass. Closing it is the authorizing official's decision for a plan of action and milestones item, or the assessor's for an assessment finding, and the register records who decided and when. A copy-ready register entry:
 
 ```yaml
 - finding: ZTA-<test-id>-<run-date>      # or SCUBA-<policy-id>-<run-date>

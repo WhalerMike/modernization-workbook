@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 728be61faa3a561c1ca950791c55a541df004334605086988758ff3a4c03c404
-last-reviewed: 2026-11-28
+reviewed-sha256: 1690cf71f564b12833f1cb1939a88d1a0736c09a4f7531dbade9aed45749a82f
+last-reviewed: 2027-01-01
 ---
 # Chapter 08 — Deploying to a Test Tenant, Then to Production
 
@@ -27,6 +27,8 @@ Nobody has run this runbook against a live tenant, a live HR pod or production. 
 ## In this chapter
 The order of work for the guide's [seven gates](../../../books/guides/hr-driven-identity-implementation.md#the-path-on-one-page) on real systems, as a runbook. You start with the roles, approvals and change record, then one settings file per environment, so the same commands run against test and production. A pre-flight check proves everything is ready and nothing is running. **Stage 1** deploys to the HR test pod and the Entra test tenant, enables in stages, runs a smoke test with three synthetic workers, runs four earlier chapters' test tenant checks, keeps the evidence and rehearses the rollback. The go/no-go criteria decide promotion. **Stage 2** repeats the same commands against the production feed and tenant, enables by scope, watches the first week against the drift metrics, and keeps a rollback ready. The code is new in [`examples/hr-lifecycle/deploy`](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/hr-lifecycle/deploy).
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-hr-08-opening.png){#fig-dw-hr-08-opening fig-alt="Three Made-up Workers Go First: Chapter 8. Nobody real, until this works. Step 1, Is everything ready? A script checks. Step 2, Put it in test: A little at a time. Step 3, Three made-up workers: Start, move and leave. Step 4, Take it back out: Practice it. Step 5, Do it for real: With the same commands. Be careful when you make the group smaller: The system may think that everyone you took out has left. Narrowing a provisioning scoping filter can disable or delete the users it removes."}
 
 ## Goal and audience
 

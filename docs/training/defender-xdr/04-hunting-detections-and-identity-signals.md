@@ -7,14 +7,16 @@ research-type: training module
 research-book: "Book 12"
 series-order: 4
 review-status: approved
-reviewed-sha256: e2d5c1622c7bfbb3a09888650c378087691e9508f839c013e088aa3a806ff2f4
-last-reviewed: 2026-12-02
+reviewed-sha256: 349c7f73864fa561aefcc7d41988a6e05dfa25ade680320f6404290047a02fd4
+last-reviewed: 2027-01-01
 ---
 # Module 4: Hunting, detections as code and identity signals {.unnumbered}
 
 *Part of the [Defender XDR learning path](index.md). Guide [Step 7](../../books/guides/defender-xdr-implementation.md#step-7-advanced-hunting-and-detections-as-code) and [Step 8](../../books/guides/defender-xdr-implementation.md#step-8-identity-and-cloud-app-signals). About 45 minutes, plus Lab 1 and Lab 2.*
 
 **Watch:** the narrated deck for this module (about 12 minutes, captions): [▶ Watch](../../presentations/watch.html?v=Training_XDR_Module_4_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_XDR_Module_4_Narrated.mp4) · [Deck source](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-xdr-module-4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-xdr-module-4/Training_XDR_Module_4_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-xdr-module-4/Training_XDR_Module_4_Narrated.vtt). The deck files join the next edition.
+
+![The module in one picture.](../../images/diagrams/training/art/tr-xdr-04-opening.png){#fig-tr-xdr-04-opening fig-alt="Write Your Own Alarms: Module 4. Keep each one in a file, and test it. Step 1, Write it: In a file, turned off. Step 2, Give it something bad: It must ring. Step 3, Give it a quiet day: It must not ring. Step 4, Turn it on: After someone reads it. You can only test 30 days back: After that, the data is gone."}
 
 ## Introduction (3 minutes) {#xdr-m4-introduction}
 
@@ -50,7 +52,7 @@ Read the guide's [Step 7](../../books/guides/defender-xdr-implementation.md#step
 
 Each rule has a validation dataset: a known-bad event it must find (from the guide's [synthetic events](../../books/guides/defender-xdr-implementation.md#synthetic-events) or a ring 0 replay) and a known-good window it must stay quiet in. Advanced hunting keeps 30 days, so a validation window is at most 30 days. Schema governance *(risk-based recommended)*: each rule file names the tables and columns it reads, and the weekly review runs each rule's query and fails it when a column is renamed.
 
-![One rule's lifecycle, from Book 12, Chapter 11: authored, tested against its validation data, run alert-only, promoted, and reviewed on a schedule until it is re-tuned or retired.](../../images/diagrams/b12-security-operations/svg/ch11-rule-lifecycle.svg){#fig-ch11-rule-lifecycle fig-alt="Top to bottom, five numbered cards joined by arrows. 1, slate: author in the repository, with the query, entities, ATT&CK tags and thresholds marked TUNE. 2, blue: test against history, with results simulation and replay of known-good and known-bad data. 3, amber: deploy alert-only, with incident creation off, output reviewed daily and every false positive logged. 4, green: promote to incidents, with the measured false-positive rate recorded and the response wired. 5, violet: scheduled review, asking whether the rule still fires, whether its source still emits and whether it was auto-disabled. A dashed violet arrow from review loops back to authoring, labeled re-tune. A dashed red arrow leads from review to a red card: retire, removed from the repository and the workspace."}
+![One rule's lifecycle, from Book 12, Chapter 11: authored, tested against its validation data, run alert-only, promoted, and reviewed on a schedule until it is re-tuned or retired.](../../images/diagrams/b12-security-operations/art/ch11-rule-lifecycle.png){#fig-ch11-rule-lifecycle fig-alt="The life of a detection rule: a new rule earns its place. One, write it in the code library with a reason. Two, try it on old data and on a known bad example. Three, alert only: people look every day and count mistakes. Four, make it real: it now opens incidents, with the false-positive rate recorded. Five, review it at least every quarter: does it still fire, do its logs still arrive, was it turned off automatically? Then adjust it and try again. If it is no longer useful, take it out of the library and the SIEM."}
 
 ## Unit 2: Identity and cloud-app signals (10 minutes) {#xdr-m4-unit-2}
 

@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 3c877cb27bfaf926cd7e972bc1b0581950e6658f50ba31d21deefa27f3cf2cff
-last-reviewed: 2026-12-02
+reviewed-sha256: 4b2fd46df3016247fa9eda8e35dedac65d497880e81f09b2ba063b65ed547802
+last-reviewed: 2027-01-01
 ---
 # Chapter 05 — Rights Management and Message Encryption
 
@@ -33,6 +33,8 @@ The code behind the guide's [G5 Rights Management and recovery](../../../books/g
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-ip-05-opening.png){#fig-dw-ip-05-opening fig-alt="Did Someone Leave the Key Out? Chapter 5. The key that opens every locked file. It reads: The lock settings. For files; For mail. It checks: Is the big key off?. Is mail locked as planned? You get: What was left open. And for how long. You opened a file for someone last week: Did you do the last step, and turn the key off? The key is the super user feature of Rights Management."}
 
 ## Goal and audience
 

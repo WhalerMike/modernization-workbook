@@ -7,14 +7,16 @@ research-type: training module
 research-book: "Book 04"
 series-order: 2
 review-status: approved
-reviewed-sha256: efe276b243783de442fcc7f636fe68a628b333d1e387b0abcc19e1ea771337a1
-last-reviewed: 2026-12-02
+reviewed-sha256: 49e0f1797fcfbe727ce45fa3efda206ca20568afa4a04df82177987d825c2171
+last-reviewed: 2027-01-01
 ---
 # Module 2: Emergency access first {.unnumbered}
 
 *Part of the [Privileged Access learning path](index.md). Plan Phase 0, task A0.4, and Phase 1, task A1.1. Workbook [Chapter 02](../../project-plans/developer-workbooks/privileged-access/02-emergency-access-as-code.md). About 55 minutes.*
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_PA_Module_2.pptx) · [▶ Watch](../../presentations/watch.html?v=Training_PA_Module_2_Narrated) (about 14 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_PA_Module_2_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-pa-module-2/Training_PA_Module_2_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-pa-module-2/Training_PA_Module_2_Narrated.vtt).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-pa-02-opening.png){#fig-tr-pa-02-opening fig-alt="First, a Key You Can Always Use: Module 2. Do this before you change anything else. Step 1, Two emergency accounts: At least. In the cloud only. Step 2, No rule can block them: Keep them out of each one. Step 3, An alarm: If anyone uses one. Step 4, Try it: Every 90 days. They keep their power all the time: It is the one exception, and we write it down. Learn's standard: two or more cloud-only accounts, with a passkey or certificate-based authentication, Global Administrator active and permanent, kept in one exclusion group that every enforced Conditional Access policy excludes. The alert reads sign-ins, non-interactive sign-ins and the audit log, matched by object ID. Only when the check passes are roles made eligible and approvals switched on."}
 
 ## Introduction (3 minutes)
 
@@ -72,7 +74,7 @@ Read [What it leaves to you](../../project-plans/developer-workbooks/privileged-
 
 The query matches object IDs only, so a rename can't hide a sign-in, and it refuses a user principal name. `New-PaEmergencyAlertRule` wraps it in an ARM template with Learn's severity 0 and a threshold of greater than 0. It deploys nothing: deployment is the reviewed pipeline's job.
 
-![Emergency access comes first: two or more cloud-only accounts, excluded from every enforced Conditional Access policy, watched by an alert and drilled every 90 days, before any role is made eligible or any approval switched on.](../../images/diagrams/guides/svg/pa-emergency-access.svg){#fig-pa-emergency-access fig-alt="At the top centre, a green box labelled Learn's standard: two or more emergency accounts, cloud-only on *.onmicrosoft.com, passkey (FIDO2) or certificate-based authentication, Global Administrator active and permanent, and credentials that don't expire. A dashed arrow runs from it to a box on the left, Alert on any use: sign-ins, non-interactive sign-ins and the audit log, matched by object ID, severity 0, any result fires. A dashed arrow runs from a box on the right, Drill at least every 90 days (sign in and do an admin task, record it with a ticket, tell security operations first), to the accounts. An arrow labelled members runs from the accounts down to One exclusion group, which holds only the emergency accounts. An arrow labelled excluded from runs to Every enforced Conditional Access policy, which excludes the group, with report-only policies reported as Info until enforced. That leads to a pill, G2 passes: no Finding, then to an amber box, Only then: eligible roles and approval, Modules 3 to 8, Conditional Access, PIM and reviews. A red note at the bottom says that switching approval on first, with every Global Administrator eligible and no approvers, means no one can approve and administration is locked."}
+![How an agency locks itself out: approval is switched on before the emergency accounts exist.](../../images/diagrams/guides/art/pa-impl-lockout.png){#fig-pa-emergency-access fig-alt="How to Lock Yourself Out: Microsoft describes this one. It is easy to do. Step 1, Nobody has the role: Everyone must ask for it. Step 2, A yes is needed: Before you can use it. Step 3, Nobody can say yes: No one is on the list. Step 4, Locked out: All of you. So do this first: Two emergency accounts that always work. Try them."}
 
 ## Exercise: Lab 1, fixtures, no tenant (25 minutes)
 

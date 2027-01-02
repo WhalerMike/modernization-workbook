@@ -18,6 +18,8 @@ fmw-eyebrow: "Project plan · Sample · Project"
 This is an illustrative plan built from the workbook's books, in the form a project manager would baseline: a work breakdown, a schedule network, a computed critical path, decision points, gates and risks. The durations are illustrative, sized to the books' roadmap weeks. Replace them with the agency's own estimates, then baseline the result. The plan names roles, not people, and no specific agency.
 :::
 
+![The plan's main gates, in one picture.](../images/diagrams/plans/art/pl-adm-opening.png){#fig-pl-adm-opening fig-alt="Who You Are Opens the Door: 40 weeks. Not which folder your account is in. Step 1, Week 4: We read the old folders. Step 2, Week 5: The pilot's facts are right. Step 3, Week 8: The facts flow to the cloud. Step 4, Week 10: Your card works in the pilot. Step 5, Week 13: Change jobs: access follows. Step 6, Week 40: The old folders do nothing. One writer for each fact: If two systems write it, nobody can trust it. The weeks are a sample: Put in your own numbers before you use this plan. The folders are organizational units. The plan has ten gates; six are shown. The weeks are this sample plan's, not an estimate for any agency."}
+
 ## Plan at a glance
 
 | | |

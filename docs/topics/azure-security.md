@@ -11,6 +11,8 @@ toc: true
 
 Engineering and proving the security of the agency's Azure estate: the landing-zone baseline and the public exposure register, DDoS protection and the web application firewall, an origin nothing can reach around Front Door or Application Gateway, egress through Azure Firewall, Private Link, private DNS and Key Vault, and policy, exemptions and evidence.
 
+![The topic in one picture.](../images/diagrams/guides/art/azsec-opening.png){#fig-topic-azure-security fig-alt="Chapter overview. Lock Each Azure Service: A good house plan does not lock the doors. You have to. Part 1, Know: Steps 1 and 2. Basic rules for all; What can the internet see? Part 2, The front: Steps 3 to 5. Stop floods; Stop bad requests; One way in. Part 3, Inside: Steps 6 to 8. What may leave?; Private roads; Keys in a vault. Part 4, Keep it: Steps 9 and 10. Make it a rule; Prove it each month. Prove each one: Try to get around it (Did it stop you?). If you cannot list it, you cannot protect it."}
+
 Work down the page: understand the design, plan it, build it, learn it, watch it, download it, and keep the evidence. [All topics](index.md) lists the others.
 
 ## Understand {#understand}

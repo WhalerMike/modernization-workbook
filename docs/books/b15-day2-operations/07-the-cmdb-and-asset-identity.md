@@ -147,9 +147,9 @@ ServiceNow's CMDB Health correctness score includes staleness: "A CI is stale if
 
 Microsoft's guidance for stale Entra ID devices shows why the sequence matters. It recommends defining a timeframe, disabling first and deleting only after a grace period, because "there is no way to recover deleted devices" and deleting a device also deletes the BitLocker recovery keys stored on it. Devices under Intune or another device manager are retired there first, and system-managed devices such as Autopilot objects aren't deleted at all.[^c07-entra-stale]
 
-The program's lifecycle for a stale CI follows the same shape, as design:
-
 ![From no signal to deletion, with the owner asked first.](../../images/diagrams/b15-day2-operations/art/ch07-is-it-gone.png){#fig-ch07-is-it-gone fig-alt="Is It Really Gone? Do not delete it yet. Ask first. Step 1, Nothing heard: For longer than normal. Step 2, Ask the owner: 'Is it gone, or just quiet?' Step 3, Mark it retired: Keep the history. Step 4, Delete it later: After every open item is closed. Deleted devices do not come back: And you can lose the key that unlocks the disk. Deleting a device object in Microsoft Entra ID also deletes the BitLocker recovery keys stored on it."}
+
+The program's lifecycle for a stale CI follows the same shape, as design:
 
 1. **Detect** on the platform's staleness rule, using a window longer than the slowest source's refresh interval.
 2. **Attest** through the CI's managing group: the owner confirms the asset is gone, or that it still exists and a source has stopped reporting it. The second answer is a coverage problem, not a stale CI, and goes to the source's owner.

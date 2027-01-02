@@ -7,14 +7,16 @@ research-type: training module
 research-book: "Book 04"
 series-order: 6
 review-status: approved
-reviewed-sha256: f4518a3558fecb33b19ccf413d720f7523573ed86100a35b5e1b7fce782b788c
-last-reviewed: 2026-12-02
+reviewed-sha256: 5708fa71811983878b275818373ab963bc2fb144a4dd8640bffb4f214f5e3fa9
+last-reviewed: 2027-01-01
 ---
 # Module 6: PIM for Azure resources {.unnumbered}
 
 *Part of the [Privileged Access learning path](index.md). Plan Phase 3, task A3.2. Workbook [Chapter 06](../../project-plans/developer-workbooks/privileged-access/06-pim-for-azure-resources.md). About 50 minutes.*
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_PA_Module_6.pptx) · [▶ Watch](../../presentations/watch.html?v=Training_PA_Module_6_Narrated) (about 13 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_PA_Module_6_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-pa-module-6/Training_PA_Module_6_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-pa-module-6/Training_PA_Module_6_Narrated.vtt).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-pa-06-opening.png){#fig-tr-pa-06-opening fig-alt="Azure Has Its Own Doors: Module 6. The same idea, in a different place. The very top: Nobody stays here. A management group: Set the rules here. A subscription: Set them here too. Three owners at most. A resource group: And here. Access flows down. Settings do not. Miss one level, and it keeps the old settings. Owner, Contributor and User Access Administrator are made eligible through PIM for Azure resources. At the root scope, User Access Administrator is removed after a Global Administrator who elevated is done."}
 
 ## Introduction (3 minutes)
 
@@ -68,7 +70,7 @@ Read the chapter's [The context the code depends on](../../project-plans/develop
 - **Who can be eligible.** Users and groups, not applications, service principals or managed identities, which can't perform the activation steps. A standing Contributor held by a deployment pipeline is reported and left alone.
 - **What counts as privileged.** Learn's privileged administrator roles; the chapter governs the three the plan names. Microsoft's best practice is at most three subscription owners.
 
-![PIM for Azure resources at every governed scope: Owner, Contributor and User Access Administrator are made eligible, assignments reach every scope below, but role settings have to be set at each scope.](../../images/diagrams/guides/svg/pa-pim-azure-scopes.svg){#fig-pa-pim-azure-scopes fig-alt="At the top, a red box labelled root scope (/): User Access Administrator removed, because a Global Administrator who elevates gets it on every subscription. Below it, three blue boxes in a column joined by arrows labelled assignments inherit. They are Management group, Subscription and Resource group, and each shows Owner, Contributor and User Access Administrator as eligible, with role settings set at that scope. The subscription box adds at most three Owners, eligible or active. A blue note beside the management group says role assignments apply to every scope below, but role settings don't inherit, so each governed scope gets its own, and one left out keeps what it has. An amber box beside the resource group says service principals and managed identities can't be made eligible, so they are left standing with an owner and a reason."}
+![Add the eligible assignment first, then remove the standing one.](../../images/diagrams/guides/art/pa-impl-add-then-take.png){#fig-pa-pim-azure-scopes fig-alt="First Add the New Way. Then Take the Old One. How to move one admin. Step 1, Always on: How it is today. Step 2, May ask for it: Add this first. Step 3, Try it: Ask once, with a ticket. Step 4, Take away 'always on': Now it is safe. Who goes first? Tier 1. Then Tier 0, Tier 2 and the readers. Starting with Tier 1 is the workbook's recommendation."}
 
 ## Unit 2: The plan and the apply (8 minutes)
 
@@ -78,6 +80,8 @@ Read [What it adds](../../project-plans/developer-workbooks/privileged-access/06
 - The plan's order: policy updates, then new eligible assignments, then removal of standing assignments. Each request has a GUID derived from the run ID and the operation, so the dry run and the apply send exactly the requests the reviewer read.
 - An eligibility the file doesn't declare is reported (PA-AZ-04), never removed by the plan.
 - Every run writes `state.json`, which holds each policy's rules as read: that's the back-out.
+
+![Why programs cannot be made eligible.](../../images/diagrams/training/art/tr-pa-06-a-program-cannot.png){#fig-tr-pa-06-a-program-cannot fig-alt="A Program Cannot Click 'Yes': So it cannot use a role that has to be turned on. A person: Turns it on when needed. Says why; It turns off by itself. A program: It has to stay on. Give it less; Name an owner; Write down why. So the list of programs should be short: And someone reads it often. Service principals and managed identities cannot be made eligible in PIM."}
 
 ## Exercise: Lab 1, fixtures, no tenant (25 minutes)
 

@@ -8,8 +8,8 @@ research-book: "Book 19"
 series-order: 5
 date-modified: 2026-11-02
 review-status: approved
-reviewed-sha256: a1859da58d5d93edad3399c190c2b2b29a0ab3988d21cd132d4d7e78d90a8c51
-last-reviewed: 2026-12-02
+reviewed-sha256: 579b65ae5b3a50da6932dd7da213d05f0fff684b952daef654f55f1a71b0d9ec
+last-reviewed: 2027-01-01
 ---
 # Attribute-Driven Migration, Module 5: Build Machine Configuration Packages {.unnumbered}
 
@@ -18,6 +18,8 @@ last-reviewed: 2026-12-02
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_ADM_Module_5.pptx) · [▶ Watch](../../presentations/watch.html?v=Training_ADM_Module_5_Narrated) (about 14 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_ADM_Module_5_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-adm-module-5/Training_ADM_Module_5_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-adm-module-5/Training_ADM_Module_5_Narrated.vtt).
 
 **Also:** the chapter's narrated tour, about 11 minutes: [▶ Watch](../../presentations/watch.html?v=DW_ADM_07_Machine_Configuration_Narrated).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-adm-05-opening.png){#fig-tr-adm-05-opening fig-alt="Server Settings You Can Repeat: Module 5. Build it twice, and get the same thing twice. Step 1, Write the settings: In a file. Step 2, Build the package. Step 3, Clean it: Take out your name and your PC's name. Step 4, Check it: Is it on our list? Step 5, Send it out: Azure Policy does that. Why clean it? So two builds match, and nobody else reads your name."}
 
 ## Unit 1: Introduction
 
@@ -68,7 +70,7 @@ A package says what the machine should look like. A definition points at it by U
 - [Chapter 07: where machine configuration sits](../../books/b19-developer-workbook/07-machine-configuration-packages.md#where-machine-configuration-sits).
 - [Chapter 07: what Learn's cmdlets leave to you](../../books/b19-developer-workbook/07-machine-configuration-packages.md#what-it-leaves-to-you).
 
-![Where machine configuration sits, from Book 05, Chapter 09: an Arc-enabled server is an Azure resource with a managed identity, and Azure Policy's machine configuration audits the baseline against that resource, beside patching and protection.](../../images/diagrams/b05-devices/svg/ch09-arc-management-plane.svg){#fig-ch09-arc-management-plane fig-alt="Left to right. A slate card for the on-premises or other-cloud server running the Connected Machine agent, still domain joined until a separate decision. An arrow labeled outbound TCP 443 leads to a blue card for the Azure Arc machine resource, Microsoft.HybridCompute/machines, holding resource ID, tags, Azure RBAC and extensions. Below it, a blue card for the system-assigned managed identity in Microsoft Entra ID, connected by a dashed line. From the resource, three arrows lead to three cards on the right: a violet card, Govern, Azure Policy and machine configuration audit the security baseline; a green card, Patch, Azure Update Manager and Extended Security Updates; and a violet card, Protect and sign in, Defender for Servers onboards Defender for Endpoint, and the Entra ID sign-in extension on Windows Server 2025."}
+![Where machine configuration sits, from Book 05, Chapter 09: an Arc-enabled server is an Azure resource with a managed identity, and Azure Policy's machine configuration audits the baseline against that resource, beside patching and protection.](../../images/diagrams/b05-devices/art/ch09-arc-management-plane.png){#fig-ch09-arc-management-plane fig-alt="Left to right. A gray card for the on-premises or other-cloud server running the Connected Machine agent, still domain joined until a separate decision. An arrow labeled outbound TCP 443 leads to a blue card for the Azure Arc machine resource, Microsoft.HybridCompute/machines, holding resource ID, tags, Azure RBAC and extensions. Below it, a blue card for the system-assigned managed identity in Microsoft Entra ID, connected by a dashed line. From the resource, three arrows lead to three cards on the right: a purple card, Govern, Azure Policy and machine configuration audit the security baseline; a green card, Patch, Azure Update Manager and Extended Security Updates; and a purple card, Protect and sign in, Defender for Servers onboards Defender for Endpoint, and the Entra ID sign-in extension on Windows Server 2025."}
 
 ## Unit 3: The registry, the cleaner and the checks
 

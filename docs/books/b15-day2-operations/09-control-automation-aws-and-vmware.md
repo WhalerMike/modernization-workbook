@@ -50,9 +50,9 @@ What used to be called Security Hub is now **AWS Security Hub CSPM** (cloud secu
 
 Security Hub CSPM also runs the **CIS AWS Foundations Benchmark**, in versions 5.0.0, 3.0.0, 1.4.0 and 1.2.0, and AWS recommends 5.0.0.[^c09-sh-cis] Like the other standards apart from Control Tower and Resource Tagging, it is available in every Region where Security Hub CSPM is, GovCloud (US) included.[^c09-sh-regions] For a civilian agency this is the published hardening benchmark for the AWS account layer: the agency can name it as the common secure configuration behind its CM-6 settings for AWS, next to the NIST standard's control mapping *(design guidance)*. CIS's own current release of the benchmark is 7.1.0,[^c09-cis] so the Security Hub standard can trail CIS; the agency's baseline file records which version it measures against.
 
-Three properties shape how it feeds the loop:
-
 ![A Security Hub CSPM finding has to be copied before it ages out.](../../images/diagrams/b15-day2-operations/art/ch09-save-it.png){#fig-ch09-save-it fig-alt="Save It Before It Disappears: Security Hub is not a place to keep proof. Today: A problem is found. Next 90 days: You can still see it there. After that: It is gone. Copy it to your own records right away: The auditor may ask about it next year. It starts from today, not from before: Turn it on, and it only sees new problems. AWS Security Hub CSPM keeps a finding for 90 days after its most recent update."}
+
+Three properties shape how it feeds the loop:
 
 - **No backfill.** Security Hub CSPM "only detects and consolidates findings that are generated after you enable" it, and only in the Region where it is enabled.[^c09-shcspm] The first cycle in a new account or Region is a baseline, not a backlog.
 - **Ninety-day retention.** A finding is kept for 90 days after its most recent update, or after creation if it is never updated.[^c09-sh-endpoints] Security Hub is not an evidence archive; a finding that matters to the authorization record has to be copied into the evidence store before it ages out.

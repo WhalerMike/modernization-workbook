@@ -5,12 +5,15 @@ doc-type: training-module
 research-status: draft
 research-type: training module
 series-order: 4
-review-status: pending
-last-reviewed: 2026-12-16
+review-status: approved
+reviewed-sha256: 13a7008bb0596511d4e395a155f2a2602154fb7fba75b3ac981a164a6e61f114
+last-reviewed: 2027-01-01
 ---
 # Module 4: Cost and the portal move {.unnumbered}
 
 *Part of the [Microsoft Sentinel learning path](index.md). Guide [Step 6](../../books/guides/sentinel-implementation.md#step-6-control-the-cost) and [Step 7](../../books/guides/sentinel-implementation.md#step-7-move-to-the-defender-portal). About 40 minutes, plus Lab 1 and Lab 2.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-sen-04-opening.png){#fig-tr-sen-04-opening fig-alt="It Looks Done. Wait Until Monday. Module 4. Two changes that fool people. The bill went down: Good. But look again. Does a rule still need that log?; Test the rule after the cut. We moved to the new portal: Good. But look again. Does a ticket still open?; Does the right person get it? Sentinel leaves the Azure portal on March 31, 2027: Count back from that day, and start now."}
 
 ## Introduction (2 minutes) {#sen-m4-introduction}
 
@@ -35,11 +38,15 @@ Read the guide's [Step 6](../../books/guides/sentinel-implementation.md#step-6-c
 
 The daily cap isn't on the list of savings. When a workspace reaches it, collection of billable logs stops for the rest of the day.
 
+![The order for cutting cost.](../../images/diagrams/guides/art/sentinel-cut-this-first.png){#fig-sentinel-cut-this-first fig-alt="Do Not Save Money by Going Blind: What to cut first. 1. Logs that arrive twice: Cut one. 2. Events nobody needs: Stop them at the source. 3. Logs that are not about security: Put them somewhere cheaper. 4. Copies that Defender already has: It keeps 30 days. Never: a log that a rule reads: In cheap storage, the rule cannot read it. After each cut, test the rules again: Do they still go off?"}
+
 ## Unit 2: The portal move (15 minutes) {#sen-m4-unit-2}
 
 Read the guide's [Step 7](../../books/guides/sentinel-implementation.md#step-7-move-to-the-defender-portal). Support for Sentinel in the Azure portal ends on March 31, 2027, so start with the date and count back.
 
 Then read [Chapter 07](../../project-plans/developer-workbooks/microsoft-sentinel/07-the-move-to-the-defender-portal.md#the-code) and look at its `AU` rows. An automation rule that depends on an incident's title, description or provider can act on the wrong incidents after the move, or on none. Read the rollback in Step 7 too: disconnecting the workspace also disconnects the Defender XDR connector.
+
+![What changes when the workspace moves to the Defender portal.](../../images/diagrams/guides/art/sentinel-what-breaks.png){#fig-sentinel-what-breaks fig-alt="The Portal Is Moving. What Breaks? Your data stays where it is. The way alerts come in changes. Rules that ask 'who made this?': Now it always says Microsoft XDR. Tickets that copy the description: That part will be blank. Rules that look at the title: Titles can change. Several alerts: May become one. Trial alerts: You cannot see them there. Move the test one first: Follow one real example from alert to closed ticket."}
 
 ## Exercise: Lab 1, fixtures, no tenant (20 minutes) {#sen-m4-lab-1}
 

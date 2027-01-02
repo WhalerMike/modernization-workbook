@@ -16,6 +16,7 @@
 slug: non-person-identity
 title: "Non-Person Identity Modernization: Service Accounts, Workload Identities and AI Agents"
 short_title: "Non-Person Identity Modernization"
+opening_image: pl-npi-opening
 subtitle: "A sample project plan for the non-person identity track: inventory every service account, service principal, managed identity and AI agent, give each an owner and a decision, take the stored secrets out, then hold the estate there"
 description: "A sample PMP-style project plan for the Non-Person Identity Modernization project, built from Book 02, Chapters 09 and 10, Book 04, Chapter 05, Book 06, Book 17 and the companion guide's non-person identity track: a work breakdown from the inventory to steady state, a computed critical path, a gate per phase with its approver and criteria, and the decisions (source of record, orphan rule, disposition per account, Workload ID Premium scope, enforcement, AI identity capabilities) with owners and decide-by weeks."
 plan_type: "Project"

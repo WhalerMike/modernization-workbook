@@ -8,14 +8,16 @@ research-book: "Books 13, 15"
 series-order: 2
 date-modified: 2026-11-01
 review-status: approved
-reviewed-sha256: a68c7aacabdfff95bddd53f2391de3ebef17d23352c3b49f29a0ed1da60aaff7
-last-reviewed: 2026-12-02
+reviewed-sha256: 0eeb5346ba0ac5ccd1f158359bf9870d7a4d1942d1d52d767bb93cb40bf19484
+last-reviewed: 2027-01-01
 ---
 # Ticket-to-Machine, Module 2: The Boundary and Least Privilege {.unnumbered}
 
 **Learning path:** [Ticket-to-Machine on ServiceNow and SailPoint](index.md) · Module 2 of 7 · 60 minutes · Guide [Gate 1](../../books/guides/ttm-servicenow-sailpoint.md#step-1-confirm-the-authorization-boundary) · Workbook [Chapter 02](../../project-plans/developer-workbooks/ticket-to-machine/02-servicenow-client-and-least-privilege.md) and [Chapter 03](../../project-plans/developer-workbooks/ticket-to-machine/03-sailpoint-client-and-scopes.md)
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_TTM_Module_2.pptx) · [▶ Watch](../../presentations/watch.html?v=Training_TTM_Module_2_Narrated) (about 13 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_TTM_Module_2_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-ttm-module-2/Training_TTM_Module_2_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-ttm-module-2/Training_TTM_Module_2_Narrated.vtt).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-ttm-02-opening.png){#fig-tr-ttm-02-opening fig-alt="Give Each Helper One Small Key: Module 2. Never the key to everything. Step 1, List every call: What does each helper do? Step 2, Find the smallest key: That still works. Step 3, Compare: What does it really hold? Step 4, Too much? Take it away. Some steps run in a vendor's cloud: Write each one down. Your data goes there."}
 
 ## Unit 1: Introduction
 

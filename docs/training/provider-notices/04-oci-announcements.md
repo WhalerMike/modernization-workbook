@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 15"
 series-order: 4
 review-status: approved
-reviewed-sha256: 76238ff2fc3e928e89725187121d96e5d465af1d44ab6bfc5309e0bfd6a90c89
-last-reviewed: 2026-12-02
+reviewed-sha256: 2dec61e57d7b0a121a4e3c7e2fdb2772de60e6d2fb363686be9b0814024896fd
+last-reviewed: 2027-01-01
 ---
 # Module 4: Oracle Cloud Infrastructure announcements {.unnumbered}
 
@@ -17,6 +17,8 @@ last-reviewed: 2026-12-02
 **Watch:** the narrated deck for this module (about 13 minutes, captions): [▶ Watch](../../presentations/watch.html?v=Training_PN_Module_4_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_PN_Module_4_Narrated.mp4) · [Deck source](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-pn-module-4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-pn-module-4/Training_PN_Module_4_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-pn-module-4/Training_PN_Module_4_Narrated.vtt). The deck files join the next edition.
 
 **Also:** the chapter's narrated tour, about 11 minutes: [▶ Watch](../../presentations/watch.html?v=DW_PN_03_OCI_Announcements_Narrated).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-pn-04-opening.png){#fig-tr-pn-04-opening fig-alt="Oracle: Only the Newest One Counts: Module 4. Notices come in a chain. Step 1, First notice: 'Work on Saturday' Step 2, Second notice: 'Moved to Sunday' Step 3, We keep one: Sunday. Keep both, and people get ready for the wrong day: Each new one takes the place of the last. The days are an example."}
 
 ## Introduction (3 minutes)
 

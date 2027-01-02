@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 8593685ec3d2efcd54b94389824288e8be1da634708ecf5715f6718b415a8322
-last-reviewed: 2026-12-02
+reviewed-sha256: 65edb3a823b5d440a426078a17615dc823f668d8c7de33c7738d0864f329f579
+last-reviewed: 2027-01-01
 ---
 # Chapter 04 — Entra Logins and the Parallel Run
 
@@ -22,6 +22,8 @@ last-reviewed: 2026-12-02
 ## In this chapter
 The code behind [Book 06, Chapter 11](../../../books/b06-data-platform/11-three-principal-types.md)'s parallel run, [Chapter 12](../../../books/b06-data-platform/12-the-engine-authentication-decision.md)'s Decision 2, and [Runbook R05](../../../books/b06-data-platform/r05-login-migration-and-parallel-run.md). You start with what Learn gives you: the `CREATE LOGIN … FROM EXTERNAL PROVIDER` and `CREATE USER … FROM LOGIN` syntax, what `ALTER LOGIN … DISABLE` does and doesn't do, and the `DENY CONNECT SQL` the kit uses for a Windows group instead. Then you read the kit's login plan and its parallel-run judge. Lab 1 writes SQLPRD01's plan, shows an unmapped login, and judges the day-1 and day-30 snapshots. Lab 2 runs a create script on a test instance, validates one Entra sign-in, and backs it out.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sql-04-opening.png){#fig-dw-sql-04-opening fig-alt="Is It Safe to Turn the Old One Off? Chapter 4. Silence is not a yes. It reads: Old login, new login. Which one takes its place? It checks: Did the new one work?. Did we see it sign in?; Is the old one quiet? You get: The commands to run. You read each line first. Turning it off does not throw anyone out: People who are signed in stay in."}
 
 ## Goal and audience
 

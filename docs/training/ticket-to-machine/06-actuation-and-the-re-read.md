@@ -8,14 +8,16 @@ research-book: "Books 13, 15"
 series-order: 6
 date-modified: 2026-11-01
 review-status: approved
-reviewed-sha256: 2567d7a63f653d88398688963dfc41a95c9837595eb43b34116c24c6a5ec6d75
-last-reviewed: 2026-12-02
+reviewed-sha256: 80ce1b41a3007dcc592d6732a92b0d82c8fd774a055010afeda4491e51ff5105
+last-reviewed: 2027-01-01
 ---
 # Ticket-to-Machine, Module 6: Actuation and the Re-read Rule {.unnumbered}
 
 **Learning path:** [Ticket-to-Machine on ServiceNow and SailPoint](index.md) · Module 6 of 7 · 55 minutes · Guide [Gate 5](../../books/guides/ttm-servicenow-sailpoint.md#step-5-actuate-on-the-native-surface) and [Gate 6](../../books/guides/ttm-servicenow-sailpoint.md#step-6-close-only-on-a-re-read) · Workbook [Chapter 05](../../project-plans/developer-workbooks/ticket-to-machine/05-the-re-read-rule.md)
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_TTM_Module_6.pptx) · [▶ Watch](../../presentations/watch.html?v=Training_TTM_Module_6_Narrated) (about 14 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_TTM_Module_6_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-ttm-module-6/Training_TTM_Module_6_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-ttm-module-6/Training_TTM_Module_6_Narrated.vtt).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-ttm-06-opening.png){#fig-tr-ttm-06-opening fig-alt="Closed Is Not the Same as Fixed: Module 6. Only a second look can close it. What often happens: Someone clicks 'Closed'. Nobody looked; It may still be wrong. What should happen: 'Closed' means 'please look'. A reader checks the system; Right? Now it closes; Wrong? It opens again. It looked too soon? It waits, and looks again. Old data is not an answer."}
 
 ## Unit 1: Introduction
 
@@ -47,7 +49,7 @@ The ticket authorizes a machine. SailPoint's connectors provision owner-governed
 - The guide's [Gate 5](../../books/guides/ttm-servicenow-sailpoint.md#step-5-actuate-on-the-native-surface) and its [Validate (G5)](../../books/guides/ttm-servicenow-sailpoint.md#validate-g5-actuation) step.
 - [Book 13, Chapter 10: when no machine can reach the surface](../../books/b13-governance/10-ticket-to-machine.md#when-no-machine-can-reach-the-surface), for the declared-exception lane.
 
-![A ticket to a human against a ticket to a machine, from Book 13, Chapter 10: the machine path runs an approved plan under a service identity, and the task closes only after a re-read shows the actual state matches the record.](../../images/diagrams/b13-governance/svg/ch10-ticket-to-machine.svg){#fig-ch10-ticket-to-machine fig-alt="A violet card at the top: drift detected against the record, raised as a typed task on the configuration item with an owner, a clock and a severity. A red arrow leads into a red-outlined group labeled ticket to a human: a person opens the console because the ticket said so, changes it by hand under a personal admin account, and replies done, so closure is an assertion. A green arrow leads into a green-outlined group labeled ticket to a machine: a human approves, either the instance or the class in advance; the platform executes from a versioned plan under a service identity after a dry run; a re-read verifies that actual state matches the record; and the task is closed with evidence, the approval, run log, result and re-test."}
+![A ticket to a human against a ticket to a machine, from Book 13, Chapter 10: the machine path runs an approved plan under a service identity, and the task closes only after a re-read shows the actual state matches the record.](../../images/diagrams/b13-governance/art/ch10-ticket-to-machine.png){#fig-ch10-ticket-to-machine fig-alt="Who gets the ticket, a person or a machine? The same finding, two ways to close it. Ticket to a person, which is how most agencies do it: someone logs in because the ticket said so, fixes it by hand as an administrator, and types done; nobody checks. Ticket to a machine, which this book recommends: a person says yes, and that is their whole job; a program runs the saved plan after a practice run, looks again to be sure, and closes the ticket with the proof. The person decides and the machine does the typing, so people have more time for the findings that need thought."}
 
 ## Unit 3: The business rule and the verifier
 

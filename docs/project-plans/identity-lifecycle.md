@@ -18,6 +18,8 @@ fmw-eyebrow: "Project plan · Sample · Project"
 This is an illustrative plan built from the workbook's books, in the form a project manager would baseline: a work breakdown, a schedule network, a computed critical path, decision points, gates and risks. The durations are illustrative, sized to the books' roadmap weeks. Replace them with the agency's own estimates, then baseline the result. The plan names roles, not people, and no specific agency.
 :::
 
+![The plan's main gates, in one picture.](../images/diagrams/plans/art/pl-identity-opening.png){#fig-pl-identity-opening fig-alt="HR Hires You. Your Account Appears. 26 weeks. This one has to be early, because others wait for it. Step 1, Week 1: List what connects to HR. Step 2, Week 5: Agree who owns each fact. Step 3, Week 6: It works in test. Step 4, Week 8: Real HR data comes in. Step 5, Week 16: Join, move, leave: by itself. Step 6, Week 26: The cloud is in charge. Start the privacy papers on day one: They often take longer than the computer work. The weeks are a sample: Put in your own numbers before you use this plan. The weeks are this sample plan's, not an estimate for any agency."}
+
 ## Plan at a glance
 
 | | |

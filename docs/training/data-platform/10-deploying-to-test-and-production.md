@@ -8,14 +8,16 @@ research-book: "Book 06"
 series-order: 10
 date-modified: 2026-11-25
 review-status: approved
-reviewed-sha256: 4c04871d2c8e67e20307a030cc48bfd773d921a7e42c43f08cd0818b47be8ab6
-last-reviewed: 2026-12-02
+reviewed-sha256: 3576c6a074479a2467a1a973e555b6796e13176e5b04372efec2c3bb47790f7e
+last-reviewed: 2027-01-01
 ---
 # Data Platform, Module 10: Deploying to Test and Production {.unnumbered}
 
 **Learning path:** [Data Platform and SQL Server Identity](index.md) · Module 10 of 10 · 70 minutes · Runbook [R05](../../books/b06-data-platform/r05-login-migration-and-parallel-run.md) and [Appendix B](../../books/b06-data-platform/appendix-b-ato-kit.md#break-glass-design) · Workbook [Chapter 10](../../project-plans/developer-workbooks/sql-server-identity/10-deploying-to-test-and-production.md)
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-dp-module-10) · [▶ Watch](../../presentations/watch.html?v=Training_DP_Module_10_Narrated) (about 13 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_DP_Module_10_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-dp-module-10/Training_DP_Module_10_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-dp-module-10/Training_DP_Module_10_Narrated.vtt).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-dp-10-opening.png){#fig-tr-dp-10-opening fig-alt="Two People, the Same File: Module 10. What was approved is what runs. Step 1, One person writes it. Step 2, Another person reads it: And says yes. Step 3, It gets a fingerprint. Step 4, It runs: Only if the fingerprint matches. Someone changed one letter? The fingerprint is different. It will not run."}
 
 ## Unit 1: Introduction
 

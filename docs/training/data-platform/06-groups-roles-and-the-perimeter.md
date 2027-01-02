@@ -8,14 +8,16 @@ research-book: "Book 06"
 series-order: 6
 date-modified: 2026-11-25
 review-status: approved
-reviewed-sha256: 0a5f38ddc1c68fc53b8e328cc872386ce407f14058a98bc5e3b30daef4ba9c24
-last-reviewed: 2026-12-02
+reviewed-sha256: 131cfeabbe3ceb31c6ab3b9f2060b54552fd83dfe108efa9f65e122db54c257e
+last-reviewed: 2027-01-01
 ---
 # Data Platform, Module 6: Groups, Roles and the Perimeter {.unnumbered}
 
 **Learning path:** [Data Platform and SQL Server Identity](index.md) · Module 6 of 10 · 45 minutes · Runbook [R07](../../books/b06-data-platform/r07-groups-aus-and-the-conditional-access-perimeter.md) · Workbook [Chapter 05](../../project-plans/developer-workbooks/sql-server-identity/05-groups-roles-and-the-perimeter.md)
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-dp-module-5) · [▶ Watch](../../presentations/watch.html?v=Training_DP_Module_5_Narrated) (about 10 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_DP_Module_5_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-dp-module-5/Training_DP_Module_5_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-dp-module-5/Training_DP_Module_5_Narrated.vtt). It was recorded when this module was Module 5, so it calls itself Module 5.
+
+![The module in one picture.](../../images/diagrams/training/art/tr-dp-06-opening.png){#fig-tr-dp-06-opening fig-alt="One Group, One Job: Module 6. So you always know what a group can do. Most groups: A rule fills them. It reads a code from HR; People come and go by themselves. Groups with power: A person is named. They turn it on when needed; Never fill these with a rule. Whoever can write the code can open the door: So only HR's pipe may write it."}
 
 ## Unit 1: Introduction
 

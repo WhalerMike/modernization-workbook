@@ -19,12 +19,14 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: df6c5b4bce9a7b3549f69425dd7701bb3363d99f1dd5c4002e16974736f75840
-last-reviewed: 2026-12-02
+reviewed-sha256: 4c93e0ea00919881773d522cbe00a80e671f1bf03c9dfb902f1fba2690bfc017
+last-reviewed: 2027-01-01
 ---
 # Building Azure Security {.unnumbered}
 
 *A developer workbook for the Azure Security Engineering implementation guide*
+
+![The workbook in one picture.](../../../images/diagrams/workbooks/art/dw-azs-path.png){#fig-dw-azs-path fig-alt="Chapter overview. Read Azure Every Week: Nine chapters. The code looks. It almost never changes anything. Part 1, Look: Chapters 1 and 2. Is the base right?; What can the internet see? Part 2, Guard the front: Chapters 3 to 5. Floods; Bad requests; The back door. Part 3, Guard the inside: Chapters 6 and 7. What goes out; Private doors and keys. Part 4, Keep it: Chapters 8 and 9. What is different?; Test, then production. The code writes one thing in Azure: One set of rules, only watching (And only after someone says yes). If nobody reads it back, it is only a wish."}
 
 ::: {.callout-important appearance="default"}
 ## Status: approved

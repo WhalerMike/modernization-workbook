@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: ccc6af41a9016e83fae15c15b01d8258ca5575df6fbc9ce0a0b0a50c61f74713
-last-reviewed: 2026-12-17
+reviewed-sha256: 3f6cb5583e3edcea50c2057189c7819ee99d9e9c769065c4c10000afbdf2d243
+last-reviewed: 2027-01-01
 ---
 # Chapter 06 — gMSAs, dMSAs and the Kerberos Island
 
@@ -33,6 +33,8 @@ The Kerberos-only part of credential modernization (the project plan's NP3.5 and
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-npi-06-opening.png){#fig-dw-npi-06-opening fig-alt="These Stop When AD Stops: Chapter 6. Every one needs a plan or a date. It reads: Accounts that need AD. gMSA and dMSA; Programs that use Kerberos. It checks: Can it move?. Can this server use the new kind?; Is there a key for it? You get: A plan for each one. It moves, or it has an end date. Do not delete the old account right away: You may need to go back. The key is the KDS root key."}
 
 ## Goal and audience
 

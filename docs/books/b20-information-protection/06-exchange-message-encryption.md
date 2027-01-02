@@ -12,8 +12,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 053688065f0965ebb6f19bab6a9085b073608173fdf845de7b0521bcb87e1579
-last-reviewed: 2026-12-02
+reviewed-sha256: b9983267a9dc8812006b9675ecc829d3ee67e6f4fba47914d9be56f4903f9c35
+last-reviewed: 2027-01-01
 ---
 # Chapter 06 — Exchange Message Encryption
 
@@ -23,6 +23,8 @@ last-reviewed: 2026-12-02
 ## In this chapter
 The two ways mail gets encrypted, a sensitivity label the sender or an auto-labeling policy applies and a mail flow rule the service applies, and which scenarios each one carries. Verifying that Microsoft Purview Message Encryption is working, and setting the recipient experience: branding, one-time passcodes, social sign-in and the Encrypt button. Advanced Message Encryption's custom templates, expiry and revocation, where licensed and available. Then mail flow rules for the approved scenarios, staged from audit through enforcement by ring, with rollback, exclusions and telemetry, and the encrypted test and transport-rule evidence for closure-map row CM-13.
 :::
+
+![The chapter on one page.](../../images/diagrams/b20-information-protection/art/ch06-opening.png){#fig-ch06-opening fig-alt="Chapter overview. Lock the Mail That Goes Out: Some of it. Not all of it. Part 1, Decide: Which mail?. A short list of cases. Part 2, Test it: Does it work?. Send one to yourself; Open it outside. Part 3, Set the rules: Watch first. Only watch; Then group by group. Part 4, Prove it: One locked test mail. Keep it, and the rule. How will they read it outside? In Outlook (It just opens); On a web page (With a code that works one time). Mail we get from outside cannot be locked this way."}
 
 [Chapter 05](05-rights-management-and-recovery.md) turned on the Azure Rights Management service and made sure the agency can recover what it encrypts. Message encryption runs on that service: Microsoft Purview Message Encryption's only prerequisite is that Rights Management is active in the tenant, and if it is, Microsoft 365 activates message encryption automatically.[^c06-setup] This chapter decides which messages get encrypted and how, and proves it.
 
@@ -52,7 +54,7 @@ A finding this page addresses is ready for closure when every applicable state h
 
 Mail can be encrypted in three ways that all end at Rights Management: a sender applies an encrypting sensitivity label or the **Encrypt** option in Outlook; an auto-labeling policy applies an encrypting label to mail in transit ([Chapter 09](09-auto-labeling-and-sensitive-information-types.md)); or an Exchange mail flow rule (also called a transport rule) encrypts messages that match its conditions. Mail flow rules are flexible: they combine conditions such as keywords and external recipients in one rule, and Message Encryption also encrypts the recipients' replies.[^c06-ome-overview]
 
-![Three ways into Rights Management for mail: the sender's label or Encrypt button, auto-labeling in transit, and the agency's mail flow rule for an approved scenario; recipients read in Outlook or through the encrypted message portal.](../../images/diagrams/b20-information-protection/svg/ch06-three-paths-to-encryption.svg){#fig-ch06-three-paths-to-encryption fig-alt="A top-to-bottom flow diagram. Three cards across the top each send an arrow to one green card. On the left, a blue card tagged sender decides: an encrypting label or the Encrypt button, whose classification, markings and encryption travel with the message. In the middle, a violet card tagged policy decides: auto-labeling in transit applies an encrypting label, Chapter 09. On the right, an amber card tagged agency decides, once: a mail flow rule for an approved scenario, with Encrypt, Do Not Forward, or a custom template with branding. A dashed red arrow labeled not inbound leads from the rule to a red card: inbound mail from outside can't be encrypted by a mail flow rule and is delivered unencrypted. The green card, Rights Management: Message Encryption, encrypts the message and its Office attachments, and recipients' replies stay encrypted. Two arrows lead down from it to two blue recipient cards: a recipient in a supported Outlook client reads the message inline; any other recipient uses the encrypted message portal, with the one-time passcode kept on, social ID sign-in off where the authorizing official decides, and expiry and revocation available only through the portal, with Advanced Message Encryption."}
+![Three ways into Rights Management for mail: the sender's label or Encrypt button, auto-labeling in transit, and the agency's mail flow rule for an approved scenario; recipients read in Outlook or through the encrypted message portal.](../../images/diagrams/b20-information-protection/art/ch06-three-paths-to-encryption.png){#fig-ch06-three-paths-to-encryption fig-alt="Three Ways to Lock a Mail: Who decides? The sender: Picks a label, or the Encrypt button. The system: It reads the mail and adds a label. The agency: One rule for each case we agreed on. Now it is locked: The mail, the Office files in it, and the answers. They use Outlook: It opens in Outlook. Nothing extra to do. They use something else: It opens on a web page. They get a code by mail; We can take it back, with an extra license. Mail that comes in from outside: Our rule cannot lock it. Expiry and revocation work only through the portal, with Advanced Message Encryption."}
 
 | | Sensitivity label on the message | Mail flow rule |
 |---|---|---|

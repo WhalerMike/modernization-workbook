@@ -7,14 +7,16 @@ research-type: training module
 research-book: "Book 10"
 series-order: 1
 review-status: approved
-reviewed-sha256: 356219d02c720b6246042573420b28fd3ca7e53abf3ce7199379010e0a51f3d5
-last-reviewed: 2026-12-02
+reviewed-sha256: 4371b32e3e3f815cdaf872c1fe0fa429eed94136c20dc0dc51bf45d28905a65e
+last-reviewed: 2027-01-01
 ---
 # Module 1: The baseline and the exposure register {.unnumbered}
 
 *Part of the [Azure Security Engineering learning path](index.md). Guide [Step 1](../../books/guides/azure-security-implementation.md#step-1-landing-zone-security-baseline) and [Step 2](../../books/guides/azure-security-implementation.md#step-2-public-exposure-inventory). About 50 minutes, plus the lab.*
 
 **Watch:** the narrated deck for this module (about 13 minutes, captions): [▶ Watch](../../presentations/watch.html?v=Training_AZS_Module_1_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_AZS_Module_1_Narrated.mp4) · [Deck source](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-azs-module-1) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-azs-module-1/Training_AZS_Module_1_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-azs-module-1/Training_AZS_Module_1_Narrated.vtt). The deck files join the next edition.
+
+![The module in one picture.](../../images/diagrams/training/art/tr-azsec-01-opening.png){#fig-tr-azsec-01-opening fig-alt="You Cannot Lock What You Cannot List: Module 1. Start with what the internet can see. Step 1, Set the basic rules: They only watch for now. Step 2, Send the logs: To one place. Step 3, List what is open: Addresses, sites, storage. Step 4, Name an owner: For every line. That list is a map for a thief: Keep it inside. Never in a public place."}
 
 ## Introduction (4 minutes) {#azs-m1-introduction}
 
@@ -65,7 +67,7 @@ Read the guide's [Step 1](../../books/guides/azure-security-implementation.md#st
 
 Rollback is one command: delete the assignment. Nothing at the root is excluded; exemptions come only through Step 9, with an expiry.
 
-![Where the baseline is assigned, from Book 10, Chapter 05: boundary policy sits at the intermediate root of the management group hierarchy and every subscription below inherits it.](../../images/diagrams/b10-cloud-boundary/svg/ch05-management-groups.svg){#fig-ch05-management-groups fig-alt="A tenant root group at the top has one child, an intermediate root management group named with the agency's prefix, marked as the scope where boundary policy is assigned: allowed locations, allowed resource types and the FedRAMP regulatory compliance initiative. Four management groups sit beneath it. Platform, in blue, holds Security, Management, Connectivity and Identity, each with a dedicated subscription. Landing zones, in blue, holds Corp for workloads connected to the hub, Online for internet-facing workloads and Local for Azure Local clusters, each holding workload subscriptions. Sandbox, in amber, has looser policy and no connection to corporate networks, and is the default group for new subscriptions. Decommissioned, in slate, holds cancelled subscriptions until deletion. A violet note says policy assigned at a management group is inherited by every subscription beneath it, and only resources in subscriptions and resource groups are evaluated."}
+![Where the baseline is assigned, from Book 10, Chapter 05: boundary policy sits at the intermediate root of the management group hierarchy and every subscription below inherits it.](../../images/diagrams/b10-cloud-boundary/art/ch05-management-groups.png){#fig-ch05-management-groups fig-alt="Where every subscription lives: rules set at the top reach everything below. Under the tenant root, the agency's own intermediate root is where boundary rules go: allowed regions, allowed services and FedRAMP checks. Beneath it are four groups. Platform holds shared services: security, management, connectivity and identity. Landing zones hold workloads: Corp goes through the hub, Online is on the internet, and Local is for Azure Local. Sandbox is for trying things, with looser rules and no way into the network. Decommissioned holds canceled subscriptions, which are then deleted. Make Sandbox the place new subscriptions land; otherwise they arrive above your rules."}
 
 ## Unit 3: The public exposure inventory (10 minutes) {#azs-m1-unit-3}
 
@@ -81,6 +83,8 @@ Read the guide's [commercial Azure availability](../../books/guides/azure-securi
 - **Other clouds.** The table compares DDoS protection, the web application firewall, the inspecting firewall and private access to PaaS across Azure, AWS, Google Cloud and Oracle Cloud Infrastructure. An agency whose HR platform runs on Oracle Cloud Infrastructure has OCI WAF, OCI Network Firewall and OCI private endpoints to engineer the same way; their availability in OCI Government Cloud is not yet specified.
 
 **Watch.** The guide's narrated deck covers this module in its first eight slides, from *Azure security, engineered one service at a time* to *Steps 1 and 2: baseline in audit, then inventory*. [▶ Watch the guide's video](../../presentations/watch.html?v=Guide_Azure_Security_Narrated), or read  in the [script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/guide-azure-security/Guide_Azure_Security_Narration_Script.md).
+
+![What goes on the public exposure inventory.](../../images/diagrams/guides/art/azsec-what-can-it-see.png){#fig-azsec-what-can-it-see fig-alt="What Can the Internet See? Make the list first. Public addresses: Each IP. Front doors: Each website. Storage and databases: Left open by mistake? Old names: They point to nothing. Each one needs an owner: No owner? That is the first thing to fix. Make the list again each week: New things show up."}
 
 ## Exercise: Lab 1, fixtures, no subscription {#azs-m1-lab-1}
 

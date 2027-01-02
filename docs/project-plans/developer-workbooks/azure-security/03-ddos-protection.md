@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 00918317893336df90e5957c803ceade2c6f8b305724b733d4aa8ade90bd02af
-last-reviewed: 2026-12-02
+reviewed-sha256: 314a870b5619dbb3bec5885a88b3618bd2391920af7503cfc7ba5bb636bc7669
+last-reviewed: 2027-01-01
 ---
 # Chapter 03 — DDoS Protection
 
@@ -33,6 +33,8 @@ The code behind the guide's [Step 3, DDoS protection](../../../books/guides/azur
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-azs-03-opening.png){#fig-dw-azs-03-opening fig-alt="Is This Address Really Protected? Chapter 3. 'Yes' is not enough. Follow it to the end. It reads: Each public address. And the network behind it. It checks: Is it in the plan?. Does it send logs?; Will an alarm go off? You get: A true number. How many of them are safe. There is an alarm, but it is turned off: That counts as no alarm. The protection is Azure DDoS Protection."}
 
 ## Goal and audience
 

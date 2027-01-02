@@ -21,7 +21,7 @@ lifecycle_review: 2027-04-01
 aliases:
   - /docs/project-plans/developer-workbooks/attribute-driven-migration/index.html
 review-status: approved
-reviewed-sha256: 346ace6154730c2d0489887b00e3d657938f65d01e2756a6b361bd2a42ba8101
+reviewed-sha256: a3730d33fa4091d6b74a5e3cd79d3f4659ed6279373dc7a3328bcc746ed61e00
 last-reviewed: 2027-01-01
 ---
 # Book 19 — Building the Attribute-Driven Migration {.unnumbered}
@@ -55,7 +55,7 @@ They meet at the **Validate** step. Each gate in the guide names a validation ki
 
 ## The pieces and how they connect
 
-![The pieces of the Attribute-Driven Migration project and how they connect.](../../images/diagrams/developer-workbooks/svg/adm-pieces.svg){#fig-adm-pieces fig-alt="Six boxes. The project plan, top left, sets the gates of the implementation guide, top center, which runs the migration as ten gates from reading the OU tree to keeping attributes true. An arrow from the guide down to this developer workbook, center, is labeled what each gate needs built; the workbook's nine chapters are code first. An arrow from the workbook down to the code, bottom center, the repository's examples folder with its kits and pinned Microsoft samples, is labeled chapters build on it, with tests. A line from the guide around the left side to the code is labeled each gate's Validate step runs a validation kit check. On the right, presentations, decks and narrated videos, receive arrows from the guide, decks follow the gates, and from the workbook, a tour per chapter. The code points right to one download, attribute-driven-migration-code.zip, every folder with its tests."}
+![The pieces of the Attribute-Driven Migration project and how they connect.](../../images/diagrams/developer-workbooks/art/adm-pieces.png){#fig-adm-pieces fig-alt="How the Pieces Fit: The Attribute-Driven Migration project. Step 1, The plan: When? Step 2, The guide: What, in ten gates? Step 3, This workbook: What do we build for each gate? Step 4, The code: You can run it, with tests. Want to watch? Slides and videos. One for each chapter; Some for the gates. Want the code? One zip file. Every folder; Every test. Each gate has a check: The guide tells you to run it. The code has it."}
 
 | Piece | What it is | Where |
 |---|---|---|

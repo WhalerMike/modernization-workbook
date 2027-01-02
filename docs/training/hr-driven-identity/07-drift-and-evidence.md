@@ -7,14 +7,16 @@ research-type: training module
 research-book: "Book 03"
 series-order: 7
 review-status: approved
-reviewed-sha256: ee6201546bb3421d99016b877c58bfb0481780692795b1ce5b0fb876cc258b73
-last-reviewed: 2026-12-02
+reviewed-sha256: e51d3bbe436545a561911c706e4f281205df4eca2c8d8af5b42a197a2693c766
+last-reviewed: 2027-01-01
 ---
 # Module 7: Find lifecycle drift and file the evidence {.unnumbered}
 
 *Part of the [HR-Driven Identity learning path](index.md). Gate G7 Drift and evidence. Workbook [Chapter 07](../../project-plans/developer-workbooks/hr-driven-identity/07-lifecycle-drift-and-evidence.md). About 60 minutes.*
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_HR_Module_7.pptx) · [▶ Watch](../../presentations/watch.html?v=Training_HR_Module_7_Narrated) (about 14 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_HR_Module_7_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-hr-module-7/Training_HR_Module_7_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-hr-module-7/Training_HR_Module_7_Narrated.vtt).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-hri-07-opening.png){#fig-tr-hri-07-opening fig-alt="Six Things That Should Not Happen: Module 7. Look for them every day. No account: HR has the person. We do not. Still on: HR says they left. No owner: Nobody knows this account. Wrong writer: Someone changed it by hand. Contractor card: The job ended. The card still works. Employee card: They left. The card still works. Keep the proof somewhere else: Entra only keeps its logs for 30 days."}
 
 ## Introduction (3 minutes)
 
@@ -68,7 +70,9 @@ Read three sections of workbook Chapter 07:
 - [The metrics](../../project-plans/developer-workbooks/hr-driven-identity/07-lifecycle-drift-and-evidence.md#the-metrics): where each value comes from, and why a metric with no input is *not measured*, never zero.
 - [The package, the chain and the period](../../project-plans/developer-workbooks/hr-driven-identity/07-lifecycle-drift-and-evidence.md#the-package-the-chain-and-the-period): `package`, `verify` and `period`.
 
-![The loop this module's run puts into code, from Book 03, Chapter 11: a scheduled comparison of the HR record with the directories finds each drift class, findings close at the right end, and every step leaves evidence.](../../images/diagrams/b03-hr-identity/svg/ch11-drift-evidence-loop.svg){#fig-ch11-drift-evidence-loop fig-alt="An amber HR record box (what should be true) and a blue directories and apps box (what is true) both feed a violet scheduled comparison box (missing, stale, orphan, attribute, write and credential drift). It feeds a green close-at-the-right-end box (fix the record or the rule, never the copy). Dashed lines from both go to a grey evidence box (provenance, workflow runs, findings, metrics)."}
+![The loop this module's run puts into code, from Book 03, Chapter 11: a scheduled comparison of the HR record with the directories finds each drift class, findings close at the right end, and every step leaves evidence.](../../images/diagrams/b03-hr-identity/art/ch11-drift-evidence-loop.png){#fig-ch11-drift-evidence-loop fig-alt="The HR record says what should be true. The directories and applications show what is true. A scheduled comparison of the two finds missing, stale, orphan, attribute, write and credential drift. Each finding is closed at the right end: fix the record or the rule, never the copy. The comparison and the fix both leave evidence: provenance, workflow runs, findings and metrics."}
+
+![A measured zero, and a metric with no input.](../../images/diagrams/training/art/tr-hri-07-zero.png){#fig-tr-hri-07-zero fig-alt="'Zero' or 'We Did Not Look'? They are not the same. 0: We looked at everyone. Nobody was late; That is good news. Not measured: We did not look. It could be 0; It could be 50. Never write 0 for 'we did not look': That is how a problem stays hidden."}
 
 ## Exercise: Lab 1, fixtures, no tenant (30 minutes)
 

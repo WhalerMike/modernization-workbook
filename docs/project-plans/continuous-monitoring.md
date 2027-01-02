@@ -18,6 +18,8 @@ fmw-eyebrow: "Project plan · Sample · Project"
 This is an illustrative plan built from the workbook's books, in the form a project manager would baseline: a work breakdown, a schedule network, a computed critical path, decision points, gates and risks. The durations are illustrative, sized to the books' roadmap weeks. Replace them with the agency's own estimates, then baseline the result. The plan names roles, not people, and no specific agency.
 :::
 
+![The plan's main gates, in one picture.](../images/diagrams/plans/art/pl-conmon-opening.png){#fig-pl-conmon-opening fig-alt="The Systems Tell You. Every Day. 23 weeks. No more collecting screenshots before the audit. Step 1, Week 2: Pick a small place to start. Step 2, Week 4: Agree what proof looks like. Step 3, Week 6: Two systems send proof. Step 4, Week 7: One picture of it all. Step 5, Week 10: It tells us what changed. Step 6, Week 23: Three months, all from the systems. If a system goes quiet, sound an alarm: No news is not good news. The weeks are a sample: Put in your own numbers before you use this plan. The weeks are this sample plan's, not an estimate for any agency."}
+
 ## Plan at a glance
 
 | | |

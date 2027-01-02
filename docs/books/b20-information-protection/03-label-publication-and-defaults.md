@@ -12,8 +12,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 28e7e8fe109e00402d948d96f13495d3f91ac9ffcfead0de5dcfacafe32ef3e1
-last-reviewed: 2026-12-02
+reviewed-sha256: 669c9c9976eead53e4c94a96088340e243c5fe19381d6d5f3d9b1c887111ed1f
+last-reviewed: 2027-01-01
 ---
 # Chapter 03 — Label Publication and Defaults
 
@@ -23,6 +23,8 @@ last-reviewed: 2026-12-02
 ## In this chapter
 The publishing step that turns the labels of [Chapter 02](02-sensitivity-label-architecture.md) into something users see. A pilot label policy first, then the tenant-wide policies. Defaults for documents, email, meetings, new groups and sites, and Power BI, each with the reason it was chosen and the label it should never be. Mandatory labeling and the downgrade justification. The exact steps, in the Purview portal where only the portal offers a setting and in Security & Compliance PowerShell where it can be scripted, with rings, rollback, exclusions, telemetry and evidence. This chapter and the next carry closure-map row CM-12 (no labels, defaults or containers): its minimum evidence is a policy export and a labeled sample.
 :::
+
+![The chapter on one page.](../../images/diagrams/b20-information-protection/art/ch03-opening.png){#fig-ch03-opening fig-alt="Chapter overview. Now People Can See Them: Start small. Then everyone. Part 1, Pick a first choice: It is used if you do nothing. Internal is a good one; Never one that locks. Part 2, Ask why: When someone goes lower. You must give a reason. Part 3, Widen it: Group by group. The team first; Then a few more. Part 4, Show it: Keep the proof. The settings, and one labeled file. After each change: Wait 24 hours (It takes time to reach every PC). A good first choice is right more often than it is wrong."}
 
 Creating labels changes nothing for users; a label policy does. It decides who sees which labels and sets the defaults and prompts that shape how they label. That makes publication the point where the program's taxonomy either becomes routine or becomes a help-desk queue. Microsoft's own guidance is careful here: a default label raises labeling coverage but, without training and other controls, also inaccurate labeling, and mandatory labeling without a matching default frustrates users with frequent prompts.[^c03-labels] The program therefore publishes to a pilot ring first, chooses each default for a stated reason, and measures what users do with it before widening.
 
@@ -187,7 +189,7 @@ Connect to Security & Compliance PowerShell for the tenant's cloud (commands in 
 
 Allow 24 hours after each change before judging it; label and label-policy changes can take that long to reach every service.[^c03-create]
 
-![The label policy's five default slots, none of them an encrypting label, and how the policy widens ring by ring from the implementing team to everyone in scope.](../../images/diagrams/b20-information-protection/svg/ch03-defaults-and-rings.svg){#fig-ch03-defaults-and-rings fig-alt="A diagram in two parts. At the top, a table with two columns, the default slot in the label policy and the program default: documents, including Loop components and pages, Internal; email, Outlook's own default, Internal; meetings and calendar events, Internal; new groups and sites, Internal site; Power BI content, Internal. A last row, shaded red, says never the default: an encrypting label, because external recipients may not be able to open it. An arrow labeled set in B20-Labels-Pilot, repeated in B20-Labels-All leads down to a row of four ring cards joined left to right by arrows. Ring 0, slate, the implementing team: B20-Labels-Pilot with the team only, and the export matches the design. Ring 1, blue, the pilot group: 25 to 50 users for two weeks, and the labeled sample passes. Ring 2, blue, early adopters: the ring 2 group is added to B20-Labels-Pilot for two weeks. Ring 3, green, everyone in scope: B20-Labels-All and B20-Labels-CUI-SP, with the pilot policy removed. An amber note at the bottom says rollback removes the newest ring's group, or the setting that tripped a backout trigger; labels already applied to content stay applied; allow 24 hours after each change."}
+![The label policy's five default slots, none of them an encrypting label, and how the policy widens ring by ring from the implementing team to everyone in scope.](../../images/diagrams/b20-information-protection/art/ch03-defaults-and-rings.png){#fig-ch03-defaults-and-rings fig-alt="The First Choice, and Who Gets It When: If you do nothing, this is the label. Documents, email and meetings: Internal. New teams and sites: Internal site. Power BI: Internal. Never a label that locks: People outside may not be able to open it. Step 1, Group 0: The team that builds it. Step 2, Group 1: 25 to 50 people, two weeks. Step 3, Group 2: Early users, two weeks. Step 4, Group 3: Everyone. Something went wrong? Take out the newest group. Labels that are already on files will stay."}
 
 **Change safety**
 

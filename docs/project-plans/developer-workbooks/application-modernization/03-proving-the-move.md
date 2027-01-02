@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: dd9ac4781364d6488787523612e2d1f544544e30281206d9193a61852e9622d2
-last-reviewed: 2026-11-25
+reviewed-sha256: 7fe0bcfe7deef920ff1297226c6dc8e09fcd50c539551643846e331a7c4253ed
+last-reviewed: 2027-01-01
 ---
 # Chapter 03 — Proving the Move
 
@@ -22,6 +22,8 @@ last-reviewed: 2026-11-25
 ## In this chapter
 The proof half of [Book 18, Chapter 04](../../../books/b18-application-modernization/04-moving-the-data.md). You start with what the chapter asks a validation to show, then read the kit's three checks and the canonical row form the checksum depends on. Lab 1 reads the reports the fixture runs wrote: a clean load, three kinds of damage, and a delta after the legacy system kept changing. Lab 2 validates a test load and runs a delta against it.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-am-03-opening.png){#fig-dw-am-03-opening fig-alt="Break It on Purpose: Chapter 3. Then see if the checks catch it. It reads: Old and new, side by side. Every row, every time. It checks: Three checks. Count the rows; Compare the values; Add up the totals. You get: Which row is wrong. By its number only; Never what is in it. Someone deleted a row in the old system: The small daily check cannot see that. The daily check is a delta run from the last watermark."}
 
 ## Goal and audience
 

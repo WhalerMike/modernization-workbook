@@ -30,6 +30,8 @@ Every product, program and policy fact was checked against primary sources on De
 | 6. Risks and decisions | What to watch, and the decisions the agency owns |
 | Close | What couldn't be verified, and status |
 
+![Where PIM stops and a vault starts.](../images/diagrams/site/art/st-cyberark-opening.png){#fig-st-cyberark-opening fig-alt="One Keeps the Keys. One Lends Them. Do I need CyberArk if I have PIM? PIM: For roles in the cloud. You ask; You get it for a few hours; Then it goes away. A vault, such as CyberArk: For the accounts that stay. Old domain administrators; Servers and network boxes; The password is locked away. You may need both: But never use both for the same account. You run it, or they run it? The rules you must follow are not the same. Ask this early. PIM is Microsoft Entra Privileged Identity Management."}
+
 ## What the research found
 
 - **The product has a new name.** Palo Alto Networks completed its acquisition of CyberArk on February 11, 2026, as [Book 07, Chapter 04](../books/b07-pki/04-the-target-pki.md) records. From release 15.2, CyberArk's documentation calls the self-hosted product **Idira Privileged Access Manager - Self-Hosted**, "the first Idira rebranding".[^cpam-rn152] The FedRAMP Marketplace lists both CyberArk packages under Palo Alto Networks.[^cpam-mkt] This page keeps the name CyberArk, as the rest of the workbook does.

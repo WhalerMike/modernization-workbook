@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: c47ffc3a28e0bb0d5f883863e1f2ca37742ce227da9b72afe5cb4936e10d4f3b
-last-reviewed: 2026-12-17
+reviewed-sha256: 963a264960fa30f9ea6309d09692512a2ecb4396915d59a7fee10b0056cac089
+last-reviewed: 2027-01-01
 ---
 # Chapter 09 — AI Agent Identities
 
@@ -33,6 +33,8 @@ The checks and the plan behind the project plan's Phase 6 and Gate 6, "AI identi
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-npi-09-opening.png){#fig-dw-npi-09-opening fig-alt="Who Answers for This AI? Chapter 9. Ask before you make it. Check it every week. It reads: Every AI agent. Who is its sponsor?; What can it open? It checks: Did it follow the steps?. Did someone say yes first?; Does it have an end date? You get: The ones with no owner. And two rules that block. Anyone can make one? Close that door first. An agent should be created only through the reviewed handshake."}
 
 ## Goal and audience
 

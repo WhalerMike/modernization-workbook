@@ -10,14 +10,16 @@ date-modified: 2026-11-01
 aliases:
   - /docs/research/ms-automation-entra.html
 review-status: approved
-reviewed-sha256: 979718478ad83b260d7a2612fa6ebdb2a73580792fefd9996b6fa7c560147010
-last-reviewed: 2026-12-02
+reviewed-sha256: 405b4f5d663818b5ded7f8cb3e5ccacb3081a7d7a59cc6367cf7abcaae5e0f13
+last-reviewed: 2027-01-01
 ---
 # Microsoft Automation, Module 2: Microsoft Entra ID through Microsoft Graph {.unnumbered}
 
 **Learning path:** [Microsoft Automation](index.md#microsoft-automation-learning-path) · Module 2 of 4 · 89 minutes · Code: [examples/ms-automation](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/ms-automation) (`entra_tasks.py`, `FmwGraph.psm1`)
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_MS_Automation_Module_2.pptx) · [Narrated deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_MS_Automation_Module_2_Narrated.pptx) (about 13 minutes, captions) · [▶ Watch](../presentations/watch.html?v=Training_MS_Automation_Module_2_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_MS_Automation_Module_2_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-ms-automation-module-2/Training_MS_Automation_Module_2_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-ms-automation-module-2/Training_MS_Automation_Module_2_Narrated.vtt).
+
+![The module in one picture.](../images/diagrams/training/art/tr-msa-02-opening.png){#fig-tr-msa-02-opening fig-alt="Five Questions, Every Month: Module 2. A script can answer them. No more screenshots. Who has not signed in for 90 days? What are our sign-in rules today? Who is always an administrator? Which apps still have a password? Who has no strong way to sign in? The script can only read: It cannot change anything."}
 
 ## Unit 1: Introduction
 

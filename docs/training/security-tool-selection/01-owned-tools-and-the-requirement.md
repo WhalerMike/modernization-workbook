@@ -5,12 +5,15 @@ doc-type: training-module
 research-status: draft
 research-type: training module
 series-order: 1
-review-status: pending
-last-reviewed: 2026-12-15
+review-status: approved
+reviewed-sha256: f3debb4b8490ac6dd82682438b9d74db1d38c3792943713c1d22ce18a5be3711
+last-reviewed: 2027-01-01
 ---
 # Module 1: Owned tools and the requirement {.unnumbered}
 
 *Part of the [Security Tool Selection learning path](index.md). Guide [Step 1](../../books/guides/security-tool-selection-implementation.md#step-1-record-what-the-agency-owns) and [Step 2](../../books/guides/security-tool-selection-implementation.md#step-2-write-the-requirement). About 35 minutes, plus Lab 1 and Lab 2.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-sts-01-opening.png){#fig-tr-sts-01-opening fig-alt="Do Not Start With a Demo: Module 1. Every tool looks good in a demo. Step 1, What do we own? Is it turned on? Step 2, What must it do? One line for each thing. Step 3, How will we test it? And what is a pass? Step 4, Now look at tools: Not before. Only one tool can pass your list? Then you wrote down a tool, not a need."}
 
 ## Introduction (2 minutes) {#sts-m1-introduction}
 
@@ -35,11 +38,15 @@ Read the guide's [Step 1](../../books/guides/security-tool-selection-implementat
 
 Watch for the mark *owned but off*. It means the agency may already be paying for the answer. It doesn't mean the owned tool is good enough: that's what the pilot is for.
 
+![The four marks for a security function.](../../images/diagrams/guides/art/tools-four-marks.png){#fig-tools-four-marks fig-alt="Give Each Job One of Four Marks: Which one is it for you? One tool: Good. Leave it. Overlap: Two tools, one job. Owned, but off: You pay, and nobody uses it. Nothing: Nobody is watching. 'On' in the license list does not mean it works: It may not cover a single PC."}
+
 ## Unit 2: The requirement (12 minutes) {#sts-m1-unit-2}
 
 Read the guide's [Step 2](../../books/guides/security-tool-selection-implementation.md#step-2-write-the-requirement) and its [requirement record](../../books/guides/security-tool-selection-implementation.md#requirement-record). Each *must* needs a federal source or a risk the CISO has signed.
 
 Try this with the example table: cover the product names in your head and ask which tools could pass each line. If only one could, the line describes a product. [Chapter 02](../../project-plans/developer-workbooks/security-tool-selection/02-the-requirement-and-the-pilot-plan.md#the-code) shows what a script can catch, and what still needs a person from outside the project.
+
+![A requirement any product can be tested against.](../../images/diagrams/guides/art/tools-name-no-product.png){#fig-tools-name-no-product fig-alt="Write What You Need. Name No Product. If you copy a brochure, you will buy the brochure. Not like this: A product in disguise. 'Must have SuperScan AI'; Only one company can pass. Like this: A test anyone can take. 'Cut off a PC in 15 minutes'; You can time it. Ask someone from another team to read it: Can they tell which one you like? Then write it again. SuperScan AI is a made-up name, and 15 minutes is an example."}
 
 ## Exercise: Lab 1, fixtures, no tenant (20 minutes) {#sts-m1-lab-1}
 

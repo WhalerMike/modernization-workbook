@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 1933e98aba8c4af133b8c71a6f8d3a5e1ebe3abc8bd267f7870f4ebe84925e4f
-last-reviewed: 2026-12-02
+reviewed-sha256: 2b910d9e22a83a849bf0d4d639edc50c2fde5ca1469678beea6801fe9044ec40
+last-reviewed: 2027-01-01
 ---
 # Chapter 01 — The Estate and the Consolidation Gate
 
@@ -22,6 +22,8 @@ last-reviewed: 2026-12-02
 ## In this chapter
 The code behind [Runbook R02, Step 3](../../../books/b06-data-platform/r02-estate-discovery-and-consolidation-gate.md#step-3-the-retain-consolidate-retire-decision-the-gate) and the decision [Book 06, Chapter 06](../../../books/b06-data-platform/06-retain-consolidate-retire.md) describes. Discovery isn't rebuilt here: the Start Kit's SQL Server count finds the instances, and this chapter classifies what it found. You read `Get-SqlEstateClassification` and its rules, then Lab 1 classifies a fictional eight-instance estate, checks the run against its manifest and shows that an edited file is caught. Lab 2 turns the Start Kit's output for a test instance into the kit's inventory and classifies it.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sql-01-opening.png){#fig-dw-sql-01-opening fig-alt="Four Words for Every Database: Chapter 1. Keep. Join. Retire. Look again. It reads: Every database we found. Who uses it? How old is it? It checks: The rules. Is anything in the way?; Do we know enough? You get: One word, and a reason. And a sealed file. It looks like nobody uses it: Maybe it just started again yesterday. Check first. A restart clears the usage counters."}
 
 ## Goal and audience
 

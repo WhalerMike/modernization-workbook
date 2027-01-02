@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: c590e5e2bf9d7a56fedb7e4030141567d3c6992f06250048738e0d9fd47e6e1f
-last-reviewed: 2026-12-02
+reviewed-sha256: d524cfc4cee89ae878ac4f9654770444646b12e6b6c148c33e5320f78ac41924
+last-reviewed: 2027-01-01
 ---
 # Chapter 08 — Rings, Metrics and the Evidence Package
 
@@ -33,6 +33,8 @@ The code behind the guide's [Step 11: Coexistence and migration](../../../books/
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-gsa-08-opening.png){#fig-dw-gsa-08-opening fig-alt="Go, or Not Yet? Chapter 8. A number decides. Not the calendar. It reads: Two weeks of numbers. Is it working?; Who had trouble? It checks: Against our marks. All of them? You get: Go, or not yet. With the reasons; And a way back, written. 'It was a quiet week': That is not a number. Two weeks is an example. Each ring has its own recorded criteria."}
 
 ## Goal and audience
 

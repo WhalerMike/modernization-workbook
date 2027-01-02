@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 18"
 series-order: 6
 review-status: approved
-reviewed-sha256: a2bfad4b4a207aa2b1f7efe1b39e4a4bc32825faacdc968244ab80d38a61a46c
-last-reviewed: 2026-12-02
+reviewed-sha256: 2267d8315fcfcab6a60d75c82b76c6261eeb8b5a7f1fae1a1238b0061f253f9e
+last-reviewed: 2027-01-01
 ---
 # Module 6: The application's identity {.unnumbered}
 
 *Part of the [Application Modernization learning path](index.md). Book 18, [Appendix A](../../books/b18-application-modernization/appendix-a-identity-remediation-work-packages.md) and [Chapter 10](../../books/b18-application-modernization/10-running-the-portfolio-in-waves.md#identity-remediation-factory). Workbook [Chapter 06](../../project-plans/developer-workbooks/application-modernization/06-the-applications-identity-redirect-uris-and-assignment.md). About 70 minutes.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-am-06-opening.png){#fig-tr-am-06-opening fig-alt="Your App's Key Goes to an Old Address: Module 6. And someone else lives there now. Step 1, You sign in: Entra makes a key for the app. Step 2, Entra sends the key: To an address on the app's list. Step 3, We gave up that name: Two years ago. Step 4, Someone else bought it: Now they get the key. Take the old address off the list: Then sign in again, to show it still works. The key is the authorization code or token. The address is a redirect URI. The two years are an example."}
 
 ## Introduction (3 minutes)
 

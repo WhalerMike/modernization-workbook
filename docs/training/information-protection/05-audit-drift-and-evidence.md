@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 20"
 series-order: 5
 review-status: approved
-reviewed-sha256: d31df2175ba62c10ffe97abf7f9d1b361c2d964bdad889baaf35be8f08983a48
-last-reviewed: 2026-12-02
+reviewed-sha256: 8925638146e820ea9b84c367badccd351536f7f4082faf8ffc24984cf9b47083
+last-reviewed: 2027-01-01
 ---
 # Module 5: Audit, drift and evidence {.unnumbered}
 
 *Part of the [Information Protection learning path](index.md). Guide [Step 10](../../books/guides/information-protection-implementation.md#step-10-audit-insider-risk-and-communication-compliance) and [Step 12](../../books/guides/information-protection-implementation.md#step-12-operations-and-evidence), and the [synthetic events](../../books/guides/information-protection-implementation.md#synthetic-events). About 45 minutes, plus Lab 1 and Lab 2.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-ip-05-opening.png){#fig-tr-ip-05-opening fig-alt="Do Something, Then Look for It: Module 5. Is anyone writing it down? Step 1, Do a test on purpose: Change a label. Step 2, Look in the log: Is it there? Step 3, How long did it take? Was it in time? Step 4, Keep the answer: Now you can show it. Two things cannot wait: Someone turned off the log. Or someone turned on the key that opens everything."}
 
 ## Introduction (3 minutes) {#ip-m5-introduction}
 
@@ -34,6 +36,8 @@ By the end of this module, you'll be able to:
 ## Unit 1: The audit floor and the charter (10 minutes) {#ip-m5-unit-1}
 
 Read [Book 20, Chapter 10](../../books/b20-information-protection/10-audit-insider-risk-and-communication-compliance.md): [audit is the floor](../../books/b20-information-protection/10-audit-insider-risk-and-communication-compliance.md#audit-is-the-floor), [turning it on, retaining and testing it](../../books/b20-information-protection/10-audit-insider-risk-and-communication-compliance.md#how-turn-on-retain-and-test-purview-audit), and [the charter comes first](../../books/b20-information-protection/10-audit-insider-risk-and-communication-compliance.md#the-charter-comes-first). Audit (Standard) and Audit (Premium) with one-year and ten-year retention are available in GCC; audit search enhancements are on the engineering backlog, and several insider risk templates are in development. Learn gives no guaranteed latency for audit search, so the agency sets a target and measures against it. The developer workbook's [Chapter 07](../../project-plans/developer-workbooks/information-protection/07-audit-and-the-synthetic-events.md) records the search with its test.
+
+![The charter comes before anyone watches people.](../../images/diagrams/guides/art/ipimpl-charter-first.png){#fig-ipimpl-charter-first fig-alt="Before You Watch People, Agree on the Rules: Logs come first. Watching people comes last. Step 1, Keep the log: Everyone needs this. Step 2, Write a charter: Privacy, legal and labor relations. Step 3, Name who may look: A short list. Step 4, Then turn it on: Not before. No charter? Then no watching. The log is still on. This is about Insider Risk Management and Communication Compliance."}
 
 ## Unit 2: Drift and metrics (10 minutes) {#ip-m5-unit-2}
 

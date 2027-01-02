@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Books 02, 04, 13"
 series-order: 14
 review-status: approved
-reviewed-sha256: d5acf4bd501977c05a305da16d569adf44f929440c78494493e578de3485859e
-last-reviewed: 2026-12-02
+reviewed-sha256: 864d00502069e7aef6a591a2c305029abe8ed2fd9d9050bf108be48a591bf8f6
+last-reviewed: 2027-01-01
 ---
 # Module 14: Workload identity across AWS GovCloud (US) and OCI {.unnumbered}
 
@@ -17,6 +17,8 @@ last-reviewed: 2026-12-02
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-npi-module-14) · [▶ Watch](../../presentations/watch.html?v=Training_NPI_Module_14_Narrated) (about 13 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_NPI_Module_14_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-npi-module-14/Training_NPI_Module_14_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-npi-module-14/Training_NPI_Module_14_Narrated.vtt).
 
 **Also:** the chapter's narrated tour, about 14 minutes: [▶ Watch](../../presentations/watch.html?v=DW_NPI_13_AWS_OCI_Workload_Narrated).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-npi-14-opening.png){#fig-tr-npi-14-opening fig-alt="The Keys in the Other Clouds: Module 14. AWS and Oracle have service accounts too. Step 1, Get the lists: AWS and Oracle exports. Step 2, Find the owner: A tag names them. Step 3, Find old keys: Some never expire. Step 4, Use a short pass: Not a key. A key that never expires: Is a password that never changes, in a place nobody looks."}
 
 ## Introduction (3 minutes)
 
@@ -77,6 +79,8 @@ Read Chapter 13's [What Chapter 13 checks](../../project-plans/developer-workboo
 The guide's G1 and G3 gates name **VK-NPI-10**, which reads the same export folder in the validation kit and reports the gate's pass criteria: long-lived credentials without a current exception, missing tags, OIDC trusts without a `sub` condition, and trust anchors without an imported CRL ([the guide's validation kit table](../../books/guides/non-person-identity-implementation.md#how-to-read-this-guide)). Chapter 13 gives the full findings behind it.
 
 **What's still unknown.** Read Chapter 13's [Not yet specified](../../project-plans/developer-workbooks/non-person-identity/13-workload-identity-across-aws-govcloud-and-oci.md#verified-facts) list. Whether a GovCloud account and Entra ID can federate either way hasn't been tested, so the guide uses that path only after a test. Whether IAM Access Analyzer's unused-access findings run in GovCloud isn't stated. Whether instance principals, resource principals and OKE workload identity are available in OC2 isn't stated. And the OCI CLI's output field names aren't shown on its reference pages, so the kit reads any spelling.
+
+![A trust that is too wide, and one that fits.](../../images/diagrams/training/art/tr-npi-14-who-may-use-this-door.png){#fig-tr-npi-14-who-may-use-this-door fig-alt="Who May Use This Door? Be exact when you trust another system. Too wide: 'Anyone from GitHub'. Any project in the world; Could ask to come in. Just right: 'This project, this branch'. Only our own pipeline; Nobody else. How do you check? The rule must name the subject, not only the audience. This is the trust policy of an AWS IAM role for GitHub's OIDC issuer: a condition on the audience alone is a finding."}
 
 ## Exercise: Lab 1, fixtures, no account or tenancy (25 minutes)
 

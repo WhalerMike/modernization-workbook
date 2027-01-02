@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 5910dd9fbf2baca70663ed34557fbf7dce07a6eb29ff1cccbefebc70f0c78916
-last-reviewed: 2026-12-02
+reviewed-sha256: 3a29d782b60153ada57397338b74b6d390a3ec74bcce2e39f70397d38c7207c7
+last-reviewed: 2027-01-01
 ---
 # Chapter 01 — The Daily Checks and Where Each One Lives
 
@@ -33,6 +33,8 @@ The code behind the guide's [tab table](../../../books/guides/daily-checks-dashb
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-dc-01-opening.png){#fig-dw-dc-01-opening fig-alt="Where Is the Answer? Chapter 1. For each of the twelve checks. It reads: Twelve daily checks. From the runbook. It checks: Where does it live?. In our logs?; In another portal?; Is it in GCC? You get: One row for each. And how far to trust it. It shows only half of the answer: Then the tab must say so."}
 
 ## Goal and audience
 

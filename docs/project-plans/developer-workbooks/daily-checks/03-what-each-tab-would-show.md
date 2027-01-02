@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: c1c111419d14952917d736785ed93028ee45af39718507d1c115035f850668ea
-last-reviewed: 2026-12-02
+reviewed-sha256: d188104da09d893bab8c9246e4c45301b208892a4921cde12881d2520c135893
+last-reviewed: 2027-01-01
 ---
 # Chapter 03 — What Each Tab Would Show
 
@@ -33,6 +33,8 @@ The code behind the guide's [Step 5](../../../books/guides/daily-checks-dashboar
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-dc-03-opening.png){#fig-dw-dc-03-opening fig-alt="What Would You See Today? Chapter 3. Try it on a bad morning that we made up. It reads: A made-up morning. One log has stopped. It checks: Is it quiet, or is it broken?. When did the last log come? You get: What each tab would say. CLEAR, or STALE? Yesterday's green: Is not today's green."}
 
 ## Goal and audience
 

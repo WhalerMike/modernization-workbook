@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 5e256b29b781d2fc291bdbb4aa9a98db812eb02025ede471271938c2fa822049
-last-reviewed: 2026-12-02
+reviewed-sha256: 435366ddd204d6968fa0f63b6543dca9fe65e51da39ab9ccc9a2939db62e24e4
+last-reviewed: 2027-01-01
 ---
 # Chapter 04 — Access from Attributes and the Mover's Residual Review
 
@@ -33,6 +33,8 @@ The code behind the guide's Gate 4, "department access by automatic assignment; 
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-hr-04-opening.png){#fig-dw-hr-04-opening fig-alt="You Moved. What Did You Keep? Chapter 4. Rules take away what rules gave. Nothing else. It reads: The access rules. Which job gets what? It checks: Who matches them?. Does a rule miss someone?; Do two rules match one person? You get: A page for your new boss. What you still have; Keep it, or take it away? Access that a person gave you by hand: Stays, until a person takes it away. The page goes to the manager of record."}
 
 ## Goal and audience
 

@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 8772a3c3e7780de4e9d2d3f8830e7ee62073ec430f0bc0203566f62b8c08b5e5
-last-reviewed: 2026-12-02
+reviewed-sha256: 72e97ddc54aee3f17e029883c6d392a9b08a96fcaf8c9660d6b16fd8e3cd8153
+last-reviewed: 2027-01-01
 ---
 # Chapter 09 — Deploying to Test and Production
 
@@ -33,6 +33,8 @@ A runbook, not a code chapter: it has no labs of its own. It runs Chapters 02 to
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-gsa-09-opening.png){#fig-dw-gsa-09-opening fig-alt="One Group at a Time: Chapter 9. The same steps for each group. Step 1, Logs on? If not, stop. Step 2, Emergency account: Can it still get in? Step 3, Read the plan: Someone says yes. Step 4, Change one group: And watch. Step 5, Go, or not yet? Then the next group. Write the way back before you start: Not when the phone is ringing."}
 
 ## Before you start
 

@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 657f250073d4c69a568ebb61800bc45bd9486eed3fb16ca600850e822d385f4f
-last-reviewed: 2026-12-02
+reviewed-sha256: 19e9867b25833982719de9c2718d8c225ab945ad766a5a082091056a5be03626
+last-reviewed: 2027-01-01
 ---
 # Chapter 09 — Deploying to Test and Production
 
@@ -33,6 +33,8 @@ A runbook, not a gate, so it has no labs of its own. It runs the kit's `deploy/`
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-xdr-09-opening.png){#fig-dw-xdr-09-opening fig-alt="Write the Way Back First: Chapter 9. Not when things are already broken. Step 1, Write how to undo it: Before you do it. Step 2, Run it in test: Keep the proof. Step 3, Someone approves: By fingerprint. Step 4, Do it for real: One step at a time. Will it work in GCC? One part may not be there yet. Check it in test. The part is the Microsoft Graph detectionRules API."}
 
 ## Goal and audience
 

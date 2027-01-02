@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 09"
 series-order: 4
 review-status: approved
-reviewed-sha256: d1e9c64cee2e1f31bdf023cd402ff04decc3b8f438134c4253d97ba6b74df3dd
-last-reviewed: 2026-12-02
+reviewed-sha256: 7c58082b5b0481b715d706fcd6c5238e9a4f50042b398d7cf0aa2b55484b4d23
+last-reviewed: 2027-01-01
 ---
 # Module 4: Path classes, change rings and the evidence {.unnumbered}
 
 *Part of the [SD-WAN governor learning path](index.md). The guide's [Policy](../../books/guides/cisco-sdwan-implementation.md#policy-path-classes-and-lane-discipline), [TIC 3.0, SSE and Microsoft 365](../../books/guides/cisco-sdwan-implementation.md#tic-3.0-sse-and-microsoft-365), [Evidence and telemetry](../../books/guides/cisco-sdwan-implementation.md#evidence-and-telemetry) and [Control states](../../books/guides/cisco-sdwan-implementation.md#sdw-control-states). About 50 minutes, plus Lab 2.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-sdw-04-opening.png){#fig-tr-sdw-04-opening fig-alt="Two Kinds of Traffic: Module 4. A phone call cannot wait. A backup can. It cannot wait: The quick road. A phone call; Signing in. It can wait: The big road. Backups; Updates. Both roads have the same guard: No road is the easy way out. Change a few offices at a time: And know when to go back."}
 
 ## Introduction (3 minutes)
 
@@ -46,7 +48,7 @@ After this module, you'll be able to:
 
 Read the guide's [Policy: path classes and lane discipline](../../books/guides/cisco-sdwan-implementation.md#policy-path-classes-and-lane-discipline), and [Book 09, Chapter 08, Decision 2](../../books/b09-network/08-reference-architecture.md#decision-2-classify-every-flow-and-write-the-path-policy).
 
-![Book 09, Chapter 05's path classes: lean traffic on the low-latency path and bulk on its own, down to the floor but never below it.](../../images/diagrams/b09-network/svg/ch05-path-classes.svg){#fig-nsw-ch05-path-classes fig-alt="Latency-critical traffic (consensus heartbeats, leader election, synchronous-commit acknowledgements, clock synchronization, voice and sign-in) goes to a blue lean low-latency path; bulk traffic (snapshots, backups, re-sync, analytics replication, asynchronous log shipping, patch and content distribution) goes to a slate fat bulk path. Both lead to a green card of what SD-WAN buys: a better underlay that pulls route inflation toward the floor, a tighter tail through forward error correction, packet duplication and fast failover, and bulk transfers that can't starve latency-critical traffic. A red hard-ceiling card notes New York to London stays at least 56 ms per synchronous round trip. The figure is reused from Book 09, Chapter 05."}
+![Book 09, Chapter 05's path classes: lean traffic on the low-latency path and bulk on its own, down to the floor but never below it.](../../images/diagrams/b09-network/art/ch05-path-classes.png){#fig-nsw-ch05-path-classes fig-alt="Two kinds of traffic on two kinds of road. Traffic that cannot wait, such as voice, sign-in, databases agreeing with each other and clocks, takes the quick road: short, quiet, with small packets. Traffic that can wait, such as backups, snapshots, updates, patches, reports and copies, takes the wide road: big, and it may be slower. SD-WAN gives a better road and fewer bad moments: it avoids poor routes, repairs lost packets and switches fast. It cannot beat the distance: New York to London and back is still at least 56 ms."}
 
 - **Lean** traffic, such as voice, sign-in and interactive work, gets a custom SLA class with thresholds from the pilot's measured baseline, not Cisco's defaults.
 - **Bulk** traffic, such as backups and patch and content waves, stays on the direct internet circuit and off the 5G path, with QoS so it can't queue ahead of lean traffic.

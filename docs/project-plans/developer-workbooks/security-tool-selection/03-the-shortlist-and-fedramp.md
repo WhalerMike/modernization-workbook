@@ -10,8 +10,9 @@ status: draft
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-06-15
-review-status: pending
-last-reviewed: 2026-12-15
+review-status: approved
+reviewed-sha256: 078768fd460ed10cbd2c6dff688337e65e924045cf5c6505572d7fe8fb15fd05
+last-reviewed: 2027-01-01
 ---
 # Chapter 03 — The Shortlist and FedRAMP
 
@@ -21,6 +22,8 @@ last-reviewed: 2026-12-15
 ## In this chapter
 The code behind the guide's [G3 Shortlist and check authorization](../../../books/guides/security-tool-selection-implementation.md#step-3-shortlist-and-check-authorization). `Invoke-TsAuthorization` compares the shortlist with the FedRAMP listings in the snapshot. Lab 1 drops two candidates. Lab 2 looks up a real listing in the public data.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sts-03-opening.png){#fig-dw-sts-03-opening fig-alt="Is It the Same Product? Chapter 3. The name on the offer, and the name on the list. It reads: The FedRAMP list. And our short list. It checks: Name by name. Is it the government one?; Is its class high enough? You get: Who can stay. And who is out, and why. It was on the list last month: Look again before you sign. The comparison uses each offering's FedRAMP ID, status and class."}
 
 ## Goal and audience
 

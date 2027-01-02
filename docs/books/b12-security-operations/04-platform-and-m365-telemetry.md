@@ -117,9 +117,9 @@ resource activityLogExport 'Microsoft.Insights/diagnosticSettings@2021-05-01-pre
 
 The source pages for this chapter suggested setting the activity log export once at the top management group instead of on every subscription. Microsoft's guidance doesn't support that. A management-group diagnostic setting exports activity log events for that management group and all management groups beneath it, but it "doesn't capture every subscription-level activity log event." Resource Manager writes a `hierarchy` property on its events, resource providers outside Resource Manager don't, and events without it never propagate upward, not even to the root management group.[^c04-activity-log] Microsoft's answer is a subscription-level setting on every subscription, with all categories selected, kept even when a management group also exports.[^c04-activity-log]
 
-The program does both: a management-group setting for management-group events (policy assignments, hierarchy changes) and a subscription setting everywhere, enforced by policy (Part 3). That produces some duplicate events, which Microsoft accepts as the price of not missing any, and removes at query time with a hash of all fields:[^c04-activity-log]
-
 ![Why every subscription needs its own activity log export.](../../images/diagrams/b12-security-operations/art/ch04-every-subscription.png){#fig-ch04-every-subscription fig-alt="One setting at the top is not enough: for the Azure activity log, every subscription needs its own. Setting it only on the top management group looks like it covers everything, but some events in subscriptions A, B and C never travel up. Do both: one setting at the top and one on every subscription, and remove the doubles later. Doubles are fine and gaps are not."}
+
+The program does both: a management-group setting for management-group events (policy assignments, hierarchy changes) and a subscription setting everywhere, enforced by policy (Part 3). That produces some duplicate events, which Microsoft accepts as the price of not missing any, and removes at query time with a hash of all fields:[^c04-activity-log]
 
 ```kusto
 AzureActivity

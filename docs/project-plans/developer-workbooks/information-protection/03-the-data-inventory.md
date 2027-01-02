@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 2a42f224c63569212d7b2796251d48b761c5e5e6c96786ad9457ae578a733b44
-last-reviewed: 2026-12-02
+reviewed-sha256: a37a812bc8354487fcaeaa56316608c8d84ab0b5723cf7ba05ed255a148b6c67
+last-reviewed: 2027-01-01
 ---
 # Chapter 03 — The Data Inventory
 
@@ -33,6 +33,8 @@ The code behind the inventory in the guide's [G1 Classes, decisions and inventor
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-ip-03-opening.png){#fig-dw-ip-03-opening fig-alt="Can We Even Find This? Chapter 3. For each kind of data we said we have. It reads: Our list of data. What is it? Who owns it? It checks: Can Purview find it?. Is the name spelled right?; Does it have an owner? You get: How much, and where. A count, not a full list. One wrong letter in the name: It finds nothing, and it does not tell you why."}
 
 ## Goal and audience
 

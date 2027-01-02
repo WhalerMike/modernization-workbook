@@ -15,9 +15,9 @@ hide-description: true
 
 ## Week 2: Defender XDR
 
-- [Defender XDR Engineering and Operations](../../training/defender-xdr/index.md) (Learning path, 5 modules, about 2 hr 2 min). Five modules: architecture, access and onboarding; prevention and Attack Surface Reduction; exposure and incidents; hunting, detections as code and identity signals; and automation, operations and evidence, each with a lab in your own….
+- [Defender XDR Engineering and Operations](../../training/defender-xdr/index.md) (Learning path, 5 modules, about 2 hr 4 min). Five modules: architecture, access and onboarding; prevention and Attack Surface Reduction; exposure and incidents; hunting, detections as code and identity signals; and automation, operations and evidence, each with a lab in your own….
 
-*Milestone 2: about 2 hr 2 min.*
+*Milestone 2: about 2 hr 4 min.*
 
 ## Week 3: the identity-aware network
 
@@ -39,5 +39,5 @@ hide-description: true
 
 *Milestone 5: about 1 hr 30 min.*
 
-**Whole plan:** about 17 hr 32 min of reading and video, plus the labs.
+**Whole plan:** about 17 hr 34 min of reading and video, plus the labs.
 

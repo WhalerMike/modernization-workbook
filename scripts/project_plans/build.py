@@ -390,6 +390,19 @@ def gantt(plan: dict) -> str:
 # ------------------------------------------------------------------ CSV and MSPDI
 
 
+def opening_image(plan: dict) -> list[str]:
+    """The plan's opening image, from the YAML's `opening_image`; the alt text is the master's description."""
+    name = plan.get("opening_image")
+    if not name:
+        return []
+    master = (ROOT / "docs/images/diagrams/plans/masters" / f"{name}.svg").read_text(encoding="utf-8")
+    found = re.search(r"<desc[^>]*>(.*?)</desc>", master, re.S)
+    if not found:
+        raise SystemExit(f"{name}.svg has no description")
+    alt = html.unescape(found.group(1)).replace('"', "'")
+    return [f'![The plan\'s main gates, in one picture.](../images/diagrams/plans/art/{name}.png){{#fig-{name} fig-alt="{alt}"}}', ""]
+
+
 def to_csv(plan: dict) -> str:
     buf = io.StringIO()
     w = csv.writer(buf, lineterminator="\r\n")
@@ -715,6 +728,7 @@ def page(plan: dict, plans: dict[str, dict]) -> str:
         "This is an illustrative plan built from the workbook's books, in the form a project manager would baseline: a work breakdown, a schedule network, a computed critical path, decision points, gates and risks. The durations are illustrative, sized to the books' roadmap weeks. Replace them with the agency's own estimates, then baseline the result. The plan names roles, not people, and no specific agency.",
         ":::",
         "",
+        *opening_image(plan),
         "## Plan at a glance",
         "",
         "| | |",

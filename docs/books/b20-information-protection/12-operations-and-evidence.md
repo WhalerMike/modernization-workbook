@@ -12,8 +12,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 6e06c0aa752455cd9f28e27d50186603cb6b9aef51b7d6d30a8ae7ca77869acd
-last-reviewed: 2026-12-02
+reviewed-sha256: db2d2617db7da3db8ddcbe2befb5851aebb7104385483876910eb26b1bcc4048
+last-reviewed: 2027-01-01
 ---
 # Chapter 12 — Operations and Evidence
 
@@ -23,6 +23,8 @@ last-reviewed: 2026-12-02
 ## In this chapter
 How the agency keeps Book 20's controls working after they are built. Change control for labels, label policies, DLP, auto-labeling, encryption and AI policies, with a dated configuration export that becomes the baseline. Drift detection against that baseline. Incident response for data events, from a DLP alert to a mass label removal. Reassessment on the closure chain, and the artifacts an assessor reads. Then four of the book's required artifacts: the implementation checklist for every control in Chapters 03 to 11, the RACI, the evidence catalog and the metrics.
 :::
+
+![The chapter on one page.](../../images/diagrams/b20-information-protection/art/ch12-opening.png){#fig-ch12-opening fig-alt="Chapter overview. Keep It Working: It was right in June. Is it right now? Part 1, Change: Only with a ticket. Someone says yes. Part 2, Compare: Once a month. Take a picture; What is different? Part 3, Act: When data gets out. Who does what? Part 4, Prove: For the assessor. One list of everything to show. Two changes cannot wait a month: The big key is on (It opens every locked file); The log is off (Now nobody can see). If there is no ticket for it, someone has to say why."}
 
 Chapters 03 to 11 each end with a day-two section that names an owner and a cadence for one control. This chapter puts them together. It doesn't restate how drift detection, change control or incident response work in general: [Book 13](../b13-governance/index.md) owns governance, drift and evidence; [Book 12](../b12-security-operations/index.md) owns telemetry and detection; [Book 15](../b15-day2-operations/index.md) owns the help desk; [Book 14](../b14-compliance/index.md) owns the authorization package; and [Book 11, Chapter 10](../b11-zero-trust/10-evidence-not-verdicts.md) owns the method for turning findings into a program. It gives each of them the Purview-specific piece they need.
 
@@ -115,7 +117,7 @@ Drift is any difference between today's export and the last approved one that no
 | Unified audit ingestion off | `audit-status.json` | Every other Purview signal goes dark ([Chapter 10](10-audit-insider-risk-and-communication-compliance.md)) |
 | A Copilot DLP policy out of `Enable`, or a label dropped from it | `dlp-policies.json`, `dlp-rules.json` | Labeled content back in Copilot responses ([Chapter 11](11-ai-data-security.md)) |
 
-![The drift engine this chapter hands its exports to, from Book 13, Chapter 06: compare observed state with the versioned record, classify, set severity, act within the ladder ceiling, and write a remediation contract.](../../images/diagrams/b13-governance/svg/ch06-drift-pipeline.svg){#fig-ch06-drift-pipeline fig-alt="A diagram reused from Book 13, Chapter 06. At the top, a green authoritative record card, desired state at a known version, and a slate observed state card, collected by adapters, read-only, both feed a violet compare and classify card: schema, semantic, provenance, authorization or identity, with severity P1 to P4 from the class and whether the claim is in active use. From it a red arrow leads to a red card, P1 halt and alert, never auto-remediated, a named role decides; and another arrow leads to an amber card, P2 to P4 on the clock, action up to the operation class's ladder ceiling. The amber card branches to three pills: L2 Advise, plan only; L3 Gated actuation, the default ceiling; and with a dashed arrow L4 Autonomous, enumerated classes only. The P1 card and all three pills lead to a blue remediation contract card: class, severity, timestamps, action, evidence and escalation path, written to the evidence chain."}
+![The drift engine this chapter hands its exports to, from Book 13, Chapter 06: compare observed state with the versioned record, classify, set severity, act within the ladder ceiling, and write a remediation contract.](../../images/diagrams/b13-governance/art/ch06-drift-pipeline.png){#fig-ch06-drift-pipeline fig-alt="What the drift engine does: compare, sort, act and write it down. How it should be comes from the record at a known version. How it is comes from the systems, read without touching them. Compare, and sort what is different: which of the five kinds is it, and is it in use right now? P1, critical: stop and call a person; the machine never fixes these by itself. P2 to P4: fix it within the limits set for that job; most need a yes first, and a few listed ones do not. Write it down every time in a remediation contract: what it was, when, what was done, the proof, and who to call next."}
 
 The audit log records changes to these settings as they happen, so a drift run is the backstop, not the first alarm: a change to audit ingestion is itself audited and searchable with `Search-UnifiedAuditLog -Operations Set-AdminAuditLogConfig`.[^c12-audit-on] [Book 12, Chapter 11](../b12-security-operations/11-detection-engineering-and-response.md) is where a detection for a policy-mode change belongs.
 

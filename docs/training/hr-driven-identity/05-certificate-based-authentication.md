@@ -7,14 +7,16 @@ research-type: training module
 research-book: "Book 03"
 series-order: 5
 review-status: approved
-reviewed-sha256: 6ae3fc595ddc37527631a11d7a0bda1af2882f5a6698de5776b7697c4901e649
-last-reviewed: 2026-12-02
+reviewed-sha256: 42d0b44bc9c43b8a5a62398ca8417667285df0f066173617a2b0d8453456e386
+last-reviewed: 2027-01-01
 ---
 # Module 5: Check certificate-based authentication {.unnumbered}
 
 *Part of the [HR-Driven Identity learning path](index.md). Gate G5 Credentials. Workbook [Chapter 05](../../project-plans/developer-workbooks/hr-driven-identity/05-certificate-based-authentication-checks.md). About 50 minutes.*
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_HR_Module_5.pptx) · [▶ Watch](../../presentations/watch.html?v=Training_HR_Module_5_Narrated) (about 13 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_HR_Module_5_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-hr-module-5/Training_HR_Module_5_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-hr-module-5/Training_HR_Module_5_Narrated.vtt).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-hri-05-opening.png){#fig-tr-hri-05-opening fig-alt="Does the Canceled-Card List Work? Module 5. Check it every day. Step 1, A card is canceled: It goes on the list. Step 2, Entra gets the list: From the card maker. Step 3, Is it too big? Or too slow? Step 4, A canceled card stays out: Only if the list works. The list grows each time a card is canceled: It may fit today and not next month."}
 
 ## Introduction (3 minutes)
 
@@ -58,7 +60,7 @@ Then read why revocation matters:
 
 Per-user binding coverage and affinity aren't this module's: they belong to the validation kit's VK-PIV-01 and the [ADM implementation guide's Gate 6](../../books/guides/attribute-driven-migration-implementation.md#gate-6-piv-binding).
 
-![Credentials follow the HR record, from Book 03, Chapter 09: the joiner event starts sponsorship and proofing, card management issues the credential, it is bound to the account, and phishing-resistant sign-in records the assurance achieved.](../../images/diagrams/b03-hr-identity/svg/ch09-credential-assurance.svg){#fig-ch09-credential-assurance fig-alt="Left to right: HR joiner event (sponsorship and position sensitivity); identity proofing (PIV process; proofing level recorded); card management (PIV and derived credentials issued); binding (certificateUserIds on the account); phishing-resistant sign-in (certificate-based authentication; assurance recorded)."}
+![Credentials follow the HR record, from Book 03, Chapter 09: the joiner event starts sponsorship and proofing, card management issues the credential, it is bound to the account, and phishing-resistant sign-in records the assurance achieved.](../../images/diagrams/b03-hr-identity/art/ch09-credential-assurance.png){#fig-ch09-credential-assurance fig-alt="Five steps. The HR joiner event supplies sponsorship and position sensitivity. Identity proofing, through the PIV process, records the proofing level. Card management issues the PIV and derived credentials. Binding writes the certificate to certificateUserIds on the account. Phishing-resistant sign-in uses certificate-based authentication and records the assurance achieved."}
 
 ## Unit 2: The measurement and the check (6 minutes)
 
@@ -66,6 +68,8 @@ Read the workbook's [Why this gate needs code](../../project-plans/developer-wor
 
 - [The measurement](../../project-plans/developer-workbooks/hr-driven-identity/05-certificate-based-authentication-checks.md#the-measurement): download each CRL once, record bytes, seconds and any error.
 - [The check](../../project-plans/developer-workbooks/hr-driven-identity/05-certificate-based-authentication-checks.md#the-check): CB-01 to CB-13, which come from Learn, which from SCuBA and which are design guidance.
+
+![Three ways revocation checking goes wrong.](../../images/diagrams/training/art/tr-hri-05-three-ways.png){#fig-tr-hri-05-three-ways fig-alt="Three Ways It Goes Wrong: Two lock people out. One lets them in. No list is set: Nobody checks. A canceled card still works. The list is too big: Over 20 MB in GCC. Everyone with that card type is stuck. The list is too slow: Over 10 seconds. Everyone with that card type is stuck. The first one makes no noise: Nobody calls the help desk. So you have to go and look. The list is the certificate revocation list, CRL. The 20 MB figure is the interactive sign-in limit in the commercial service, which GCC uses."}
 
 ## Exercise: Lab 1, fixtures, no tenant (20 minutes)
 

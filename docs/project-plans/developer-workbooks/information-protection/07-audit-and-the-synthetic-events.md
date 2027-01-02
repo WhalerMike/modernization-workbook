@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: cf5ed64112a912033c5741c17e47a4c929c45efc4a59bba983a7ef728192bd29
-last-reviewed: 2026-12-02
+reviewed-sha256: a821884cfcd938f39d3860901f83c3cf077ca5b2f8bb398915f9d4d9f2f4bc00
+last-reviewed: 2027-01-01
 ---
 # Chapter 07 — Audit and the Synthetic Events
 
@@ -33,6 +33,8 @@ The code behind the guide's [G10 Audit, insider risk and communication complianc
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-ip-07-opening.png){#fig-dw-ip-07-opening fig-alt="Does the Log Really Work? Chapter 7. Do something on purpose. Then look for it. It reads: A test you did. With a test account; At a time you wrote down. It checks: Is it in the log?. How long did it take? You get: The log works. Or it is late; Or it is missing. Late is not the same as missing: Wait, and look again, before you call it broken."}
 
 ## Goal and audience
 

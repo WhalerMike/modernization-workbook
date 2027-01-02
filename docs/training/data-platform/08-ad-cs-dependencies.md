@@ -8,14 +8,16 @@ research-book: "Book 06"
 series-order: 8
 date-modified: 2026-11-25
 review-status: approved
-reviewed-sha256: 62d80c2898cf6b795e0ed6894bae065ba63c7835db0870552aafe8b5ca152406
-last-reviewed: 2026-12-02
+reviewed-sha256: 0e4ee0f6d73ace4148daccbc089d6a3b8873dd6f7a4900c7b008d06d6c5b3b35
+last-reviewed: 2027-01-01
 ---
 # Data Platform, Module 8: AD CS Dependencies {.unnumbered}
 
 **Learning path:** [Data Platform and SQL Server Identity](index.md) · Module 8 of 10 · 40 minutes · Runbook [R10](../../books/b06-data-platform/r10-certificate-discovery-for-adcs.md) · Workbook [Chapter 08](../../project-plans/developer-workbooks/sql-server-identity/08-ad-cs-dependencies.md)
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-dp-module-8) · [▶ Watch](../../presentations/watch.html?v=Training_DP_Module_8_Narrated) (about 11 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_DP_Module_8_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-dp-module-8/Training_DP_Module_8_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-dp-module-8/Training_DP_Module_8_Narrated.vtt).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-dp-08-opening.png){#fig-tr-dp-08-opening fig-alt="The Certificates Nobody Told You About: Module 8. Three places to look. The line to the database: It keeps the traffic private. Logins that use a certificate: Some programs do this. The domain controller: For people who use a card. Turning off the old certificate server? Look here first."}
 
 ## Unit 1: Introduction
 
@@ -59,7 +61,7 @@ Book 07, *PKI & Certificates*, gives each class of certificate one issuer and on
 - Runbook R10: [Step 3, order the CA-migration dependencies](../../books/b06-data-platform/r10-certificate-discovery-for-adcs.md#step-3-order-the-ca-migration-dependencies) and [the sequencing finding](../../books/b06-data-platform/r10-certificate-discovery-for-adcs.md#the-sequencing-finding).
 - [Chapter 08: what it leaves to you](../../project-plans/developer-workbooks/sql-server-identity/08-ad-cs-dependencies.md#what-it-leaves-to-you) and [the code](../../project-plans/developer-workbooks/sql-server-identity/08-ad-cs-dependencies.md#the-code).
 
-![This book's certificates and the engine that renews each, from Book 06, Chapter 22.](../../images/diagrams/b06-data-platform/svg/certs-clm.svg){fig-alt="Five certificate classes, each with the engine that renews it: the SQL Server TLS engine certificate goes to CyberArk Certificate Manager, which renews and installs it; domain controller certificates for smart card sign-in go to AD CS autoenrollment, which renews them while the platform only watches; PIV certificates for the interim posture go to the PIV card system, which renews PIV credentials; certificates behind type C logins and endpoints are platform-managed or not X.509, with no CLM lifecycle; and the SQL Server 2022 app-registration certificate in Key Vault goes to the app's owner or Key Vault, outside Book 07's classes."}
+![This book's certificates and the engine that renews each, from Book 06, Chapter 22.](../../images/diagrams/b06-data-platform/art/certs-clm.png){fig-alt="SQL Server TLS engine certificate go to CyberArk Certificate Manager (renews and installs); Domain controller certificates for smart card sign-in go to AD CS autoenrollment (renews; the platform only watches); PIV certificates for the interim posture go to PIV card system (renews piv credentials); Certificates behind type-C logins and endpoints go to Platform-managed, or not X.509 (no clm lifecycle); SQL Server 2022 app-registration certificate in Key Vault go to the app's owner or Key Vault (outside book 07's classes)."}
 
 ## Unit 4: Exercise: Lab 1 (fixtures, no tenant)
 

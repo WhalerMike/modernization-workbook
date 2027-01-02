@@ -10,8 +10,9 @@ status: draft
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-06-15
-review-status: pending
-last-reviewed: 2026-12-15
+review-status: approved
+reviewed-sha256: 4cf7b8ad98d72a3c963f1ab667893bf5b00310457da2896f8a4059680ca1de3e
+last-reviewed: 2027-01-01
 ---
 # Chapter 05 — Detections, Effort and Cost
 
@@ -21,6 +22,8 @@ last-reviewed: 2026-12-15
 ## In this chapter
 The code behind the rest of the guide's [G5 Run the tools side by side](../../../books/guides/security-tool-selection-implementation.md#step-5-run-the-tools-side-by-side). `Invoke-TsPilot` checks test results, effort and cost against the pilot plan. Lab 1 finds a device with two active antivirus products and a comparison that isn't fair. Lab 2 records one device's mode.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sts-05-opening.png){#fig-dw-sts-05-opening fig-alt="Write Down the Misses: Chapter 5. And the hours, on the same day. It reads: The test results. What it caught; What it missed. It checks: Was it fair?. Same help for both?; Two active on one PC? You get: Numbers for both. Caught, hours, and cost. 'We tested it again and it passed': Write down the first try too."}
 
 ## Goal and audience
 

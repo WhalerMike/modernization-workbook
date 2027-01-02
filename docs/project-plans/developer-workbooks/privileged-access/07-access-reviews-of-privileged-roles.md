@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: b2bb032fca87fec4fb49fba0e58968724d8be7c32afa55e2e779c1e955af8177
-last-reviewed: 2026-12-02
+reviewed-sha256: fc90e24f5b2b501c9e17a1cad2620c7269bd25f014e2769d540d7aa2b7247173
+last-reviewed: 2027-01-01
 ---
 # Chapter 07 — Access Reviews of Privileged Roles
 
@@ -33,6 +33,8 @@ The code behind the plan's tasks A2.7 and A3.7: "first monthly review of Tier 0 
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-pa-07-opening.png){#fig-dw-pa-07-opening fig-alt="Do You Still Need This? Chapter 7. Someone has to ask, on a set day. It reads: A list of reviews. Top roles: each month; The rest: each quarter. It checks: Who answers?. Not the person themselves; And someone to step in. You get: The answers. Kept as proof; No means it is taken away. Nobody answered about the emergency accounts? Never take those away by themselves. Tier 0 is reviewed monthly; Tier 1, Tier 2 and read-only roles quarterly."}
 
 ## Goal and audience
 

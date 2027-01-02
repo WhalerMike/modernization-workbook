@@ -7,14 +7,16 @@ research-type: training module
 research-book: "Book 04"
 series-order: 8
 review-status: approved
-reviewed-sha256: be2ed0538466f003e0d2bc1f3963f60d0d0b25e85a4163f74689d6a2e804b2ce
-last-reviewed: 2026-12-02
+reviewed-sha256: 99d0682dde8446879e431f5ff1ef725aa9c56a3de6060861d927c6663f6584cc
+last-reviewed: 2027-01-01
 ---
 # Module 8: Evidence and drift for the ISSO {.unnumbered}
 
 *Part of the [Privileged Access learning path](index.md). Plan Phase 3, task A3.6, and Phase 4, task A4.3, for Gate 4. Workbook [Chapter 08](../../project-plans/developer-workbooks/privileged-access/08-evidence-and-drift.md). About 65 minutes.*
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_PA_Module_8.pptx) · [▶ Watch](../../presentations/watch.html?v=Training_PA_Module_8_Narrated) (about 16 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_PA_Module_8_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-pa-module-8/Training_PA_Module_8_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-pa-module-8/Training_PA_Module_8_Narrated.vtt).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-pa-08-opening.png){#fig-tr-pa-08-opening fig-alt="Who Used Their Power This Month? Module 8. Show every time, and who said yes. Step 1, Read it on a schedule: Leave no gap. Step 2, Each time: Who, when, which role. Step 3, Who said yes? Match it up. Step 4, Seal it: The security officer can check it. Do not wait more than 30 days: After that, Entra has thrown the log away."}
 
 ## Introduction (3 minutes)
 
@@ -63,7 +65,7 @@ The run has three parts. The inventory and the emergency check describe the tena
 
 Then read [The run](../../project-plans/developer-workbooks/privileged-access/08-evidence-and-drift.md#the-run), [The audit read](../../project-plans/developer-workbooks/privileged-access/08-evidence-and-drift.md#the-audit-read) and [The audit findings](../../project-plans/developer-workbooks/privileged-access/08-evidence-and-drift.md#the-audit-findings). The audit read refuses a window that starts more than 30 days before the run, and keeps each event as IDs, not names.
 
-![Which records support which controls, from Book 04, Chapter 10: configuration files support enforcement controls, records of use support account-management and review controls, and drift and change records support continuous monitoring.](../../images/diagrams/b04-access/svg/ch10-control-evidence-map.svg){#fig-ch10-control-evidence-map fig-alt="Three boxes on the left feed three green boxes on the right. A slate box, configuration: policy and settings files for Conditional Access, PIM role settings, packages and review definitions, feeds AC-3, AC-6 and IA-2, policies enforced as approved, and by a dashed line AC-2, AC-5 and AC-6(7). A violet box, operation: request and approval audit, review history and applied results, Lifecycle Workflows runs, feeds AC-2, AC-5 and AC-6(7), accounts approved, reviewed and removed. A violet box, monitoring: monitor results and drifts, pull requests and pipeline runs, feeds CA-7, ongoing monitoring and response, and by a dashed line AC-3, AC-6 and IA-2."}
+![Which records support which controls, from Book 04, Chapter 10: configuration files support enforcement controls, records of use support account-management and review controls, and drift and change records support continuous monitoring.](../../images/diagrams/b04-access/art/ch10-control-evidence-map.png){#fig-ch10-control-evidence-map fig-alt="Three boxes on the left feed three green boxes on the right. A gray box, configuration: policy and settings files for Conditional Access, PIM role settings, packages and review definitions, feeds AC-3, AC-6 and IA-2, policies enforced as approved, and by a dashed line AC-2, AC-5 and AC-6(7). A purple box, operation: request and approval audit, review history and applied results, Lifecycle Workflows runs, feeds AC-2, AC-5 and AC-6(7), accounts approved, reviewed and removed. A purple box, monitoring: monitor results and drifts, pull requests and pipeline runs, feeds CA-7, ongoing monitoring and response, and by a dashed line AC-3, AC-6 and IA-2."}
 
 ## Unit 2: Compare, package and the period (10 minutes)
 

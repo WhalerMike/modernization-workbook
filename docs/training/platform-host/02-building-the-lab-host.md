@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 00"
 series-order: 2
 review-status: approved
-reviewed-sha256: 806282bc33b4ed05c931dbcb3365f925138b77aabec611d2ba5fc79cfe32ec6c
-last-reviewed: 2026-12-03
+reviewed-sha256: 7e38b7cc08270d5a4d183dd19ce15994336a5a3fb7cd611ae3c46ff9ef31053c
+last-reviewed: 2027-01-01
 ---
 # Module 2: Building the lab host {.unnumbered}
 
 *Part of the [Platform Host learning path](index.md). The guide's [Steps 1 to 7](../../books/guides/platform-host-implementation.md#step-1). About 35 minutes, plus the build.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-ph-02-opening.png){#fig-tr-ph-02-opening fig-alt="Build It on a Server You Can Throw Away: Module 2. Seven steps. The lab can show some of them, not all. You can try these here: On one test server. The web server and Gitea; The teams and the copy; The rules for changes. These need the real thing: A domain, a tenant, a subscription. Sign in with AD; Sign in with Entra; Azure Arc. Gitea's web pages sit behind the web server: Nobody can open them straight from the network."}
 
 ## Introduction (2 minutes)
 

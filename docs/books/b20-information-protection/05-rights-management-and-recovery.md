@@ -12,8 +12,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 1636591d2d4ac78ff3804a3a979b9f0a699879096fef748d609f2e847b594b18
-last-reviewed: 2026-12-02
+reviewed-sha256: 9da53a1c980c94d96c353dce16facad97c533ea38893bafab94a2765678212ed
+last-reviewed: 2027-01-01
 ---
 # Chapter 05 — Rights Management and Recovery
 
@@ -23,6 +23,8 @@ last-reviewed: 2026-12-02
 ## In this chapter
 What the Azure Rights Management service is for, and why activation is a decision even though most tenants arrive with it on. How to confirm and activate it, stage who can apply encryption, and connect to it. Licensing as a dependency, not a finding. The super user feature: what it can do, why Microsoft advises keeping it off, and how the program enables it only for a named recovery, approved through Privileged Identity Management. A decryption-continuity test the agency runs on a schedule, and the evidence the whole chapter leaves for the Rights Management part of closure-map row CM-13.
 :::
+
+![The chapter on one page.](../../images/diagrams/b20-information-protection/art/ch05-opening.png){#fig-ch05-opening fig-alt="Chapter overview. Lock It, and Still Get In: If the owner leaves, can the agency open the file? Part 1, Turn it on: On purpose. Someone decides. Part 2, Start small: Who may lock files?. One group first; Everyone can still open. Part 3, The big key: It opens every locked file. Off, almost always; On for one job, with a yes. Part 4, Practice: On a schedule. Lock one. Get it back. Who may use the big key? Two or more named people (Each one has to ask, every time). A file nobody can open is a lost file."}
 
 Every sensitivity label that encrypts, and every encrypted message in [Chapter 06](06-exchange-message-encryption.md), depends on one tenant service: Azure Rights Management, the encryption technology that Microsoft Purview Information Protection uses. [Chapter 02](02-sensitivity-label-architecture.md) decides which labels encrypt and for whom; [Book 12, Chapter 09](../b12-security-operations/09-data-protection-and-classification.md#keys-the-agency-controls) explains the three meanings of "customer-managed key" and which one the workbook recommends for the tenant root key. This chapter doesn't repeat either. It covers the service those decisions run on: whether it is on, who may use it to encrypt, and who can get content back out when the person who encrypted it is gone.
 
@@ -217,7 +219,7 @@ The **platform owner** owns the service configuration and the quarterly decrypti
 
 ## How: recover encrypted content through a super user, just in time
 
-![A just-in-time recovery: the operator activates an approved role in PIM, adds themself individually as a super user, recovers, then removes themself and turns the feature off again, with every step logged.](../../images/diagrams/b20-information-protection/svg/ch05-just-in-time-recovery.svg){#fig-ch05-just-in-time-recovery fig-alt="A sequence diagram with four participants: the recovery operator, eligible and never active; Privileged Identity Management, for Compliance Administrator or Compliance Data Administrator; the approver, the policy owner or records officer; and the Rights Management service, with the super user feature disabled at rest. Step 1, the operator asks PIM to activate the role with a justification and a ticket number. Step 2, PIM sends an approval request to the approver. Step 3, the approver approves; operators can't approve their own. Step 4, PIM returns the role as active. A blue frame, while the role is active, holds the next five steps between the operator and the Rights Management service. Step 5, record the start: feature disabled, no super users. Step 6, in amber, add the operator individually with Add-AipServiceSuperUser, then enable the feature. Step 7, in amber, recover: remove the label and protection from the file, or use eDiscovery export for mail. Step 8, in green, remove the operator first, then disable the feature. Step 9, in green, the service confirms the feature is disabled with no super users. An amber note says the design doesn't use a PIM-managed super user group, because Rights Management caches group membership for up to three hours, so access would arrive late and linger. A violet note says the admin log records AddSuperUser, SetSuperUserFeatureState and the removal, the usage log records each decryption, and the Microsoft Entra audit log records the activation and approval."}
+![A just-in-time recovery: the operator activates an approved role in PIM, adds themself individually as a super user, recovers, then removes themself and turns the feature off again, with every step logged.](../../images/diagrams/b20-information-protection/art/ch05-just-in-time-recovery.png){#fig-ch05-just-in-time-recovery fig-alt="How to Open a Locked File: When the person who locked it is gone. Ask: Say why. Give the ticket number. Someone else says yes: You cannot say yes to yourself. Write down the start: The big key is off. Nobody has it. Add one person: By name. Then turn the key on. Open the file: Or get the mail out. Take the person off: Then turn the key off. Look one more time: Is it off? Is nobody on the list? Why one person and not a group? The system remembers a group for a while, even after you change it. The key is the super user feature. The role is activated in Privileged Identity Management, and every step is logged."}
 
 ### Prerequisites {#b20-05-prerequisites-recovery}
 

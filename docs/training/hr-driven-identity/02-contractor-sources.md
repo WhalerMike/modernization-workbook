@@ -7,14 +7,16 @@ research-type: training module
 research-book: "Book 03"
 series-order: 2
 review-status: approved
-reviewed-sha256: 43668d554090f5a95775061292b6ce5a911e450551b69d0476f0cc278cdcb4f7
-last-reviewed: 2026-12-02
+reviewed-sha256: 31f6b0b7af3f395cf738612082d621a72a4e1dd820471b8a2968cd5ba32944b7
+last-reviewed: 2027-01-01
 ---
 # Module 2: Run contractors from their own source {.unnumbered}
 
 *Part of the [HR-Driven Identity learning path](index.md). Gate G2 Sources. Workbook [Chapter 02](../../project-plans/developer-workbooks/hr-driven-identity/02-contractor-sources-and-end-dates.md). About 50 minutes.*
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_HR_Module_2.pptx) · [▶ Watch](../../presentations/watch.html?v=Training_HR_Module_2_Narrated) (about 13 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_HR_Module_2_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-hr-module-2/Training_HR_Module_2_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-hr-module-2/Training_HR_Module_2_Narrated.vtt).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-hri-02-opening.png){#fig-tr-hri-02-opening fig-alt="When Does This Contractor Really Leave? Module 2. HR does not know them. So who does? Step 1, Gather the dates: Contract, card, sponsor. Step 2, Take the earliest: Not the latest. Step 3, Send it the same way: As for employees. Step 4, Compare: Is anyone still on, past the end? No end date? The record waits. It does not go in."}
 
 ## Introduction (3 minutes)
 
@@ -66,7 +68,7 @@ Read two sections of workbook Chapter 02:
 
 The extract doesn't send anything. The middleware from [Book 19, Chapter 01](../../books/b19-developer-workbook/01-the-hr-to-entra-middleware.md) builds the SCIM requests, and its dry run is its default.
 
-![Contractors get an end date from their own register: the extract takes the first end that applies, the same middleware as employees sends it to Entra ID, and a twice-yearly sponsor review removes access when no one responds.](../../images/diagrams/guides/svg/hr-contractor-earliest-end.svg){#fig-hr-contractor-earliest-end fig-alt="Two source boxes at the top. Employees come from Core HCM through the pipeline, with hires and separations read by published date. Contractors come from the agency's contractor register, joined with the card system and the sponsor's HR record. An arrow runs from the register to the kit's extract, labelled the earliest end, first that applies. Its conditions are contract end capped by completion date, suitability withdrawn, card terminated, revoked or expired, sponsor gone past the grace period, and sponsor recertification due. A dashed arrow runs from the extract to a Quarantined box listing CS-01, no contract end, and CS-02, sponsor not in the HR export. Arrows from Core HCM and from the extract, labelled the extract, meet at a box marked same middleware as employees: it builds the SCIM requests, runs dry by default, and gives each source its own provisioning app. An arrow labelled sent only with --apply runs from the middleware to Microsoft Entra ID, which shows worker type CTR, the sponsor as manager, the leave date set to the earliest end, and an account past its end set to active false and disabled. On the right, a sponsor review box for the contractor access package lists bi-annual, reviewer Manager (the sponsor), a named fallback reviewer, and remove access on no response. An arrow labelled removes access runs from it to Microsoft Entra ID."}
+![Contractors get an end date from their own register: the extract takes the first end that applies, the same middleware as employees sends it to Entra ID, and a twice-yearly sponsor review removes access when no one responds.](../../images/diagrams/guides/art/hri-impl-earliest-end.png){#fig-hr-contractor-earliest-end fig-alt="Contractors: Which Date Comes First? The first one wins. The contract ends. The suitability decision is withdrawn. The card is canceled. The sponsor leaves, and nobody takes over. The sponsor does not answer the review. Whichever one happens first, access stops that day: Do not wait for the date in a spreadsheet."}
 
 ## Exercise: Lab 1, fixtures, no tenant (20 minutes)
 

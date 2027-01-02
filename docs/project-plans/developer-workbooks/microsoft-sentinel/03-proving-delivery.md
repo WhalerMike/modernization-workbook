@@ -10,8 +10,9 @@ status: draft
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-06-16
-review-status: pending
-last-reviewed: 2026-12-16
+review-status: approved
+reviewed-sha256: 8253d9fa7f3515db551ada66f85cf0f1e25f701fe9f36e7baa375a857f89e3fe
+last-reviewed: 2027-01-01
 ---
 # Chapter 03 — Proving Delivery
 
@@ -21,6 +22,8 @@ last-reviewed: 2026-12-16
 ## In this chapter
 The code behind the guide's [G3 Connect sources and prove delivery](../../../books/guides/sentinel-implementation.md#step-3-connect-sources-and-prove-delivery). `Invoke-SnDelivery` checks freshness, volume and the silence test in one run. Lab 1 finds a quiet table, a missing one and a lost sender. Lab 2 stops a test source and waits for the alert.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sen-03-opening.png){#fig-dw-sen-03-opening fig-alt="Who Went Quiet? Chapter 3. A quiet log gives no error. It reads: Each log. When did the last one come?; How many came? It checks: Against our limit. Is it too quiet?; Did one sender stop? You get: What stopped. And did the alarm ring? You made the limit very long: Now the alarm will never ring."}
 
 ## Goal and audience
 

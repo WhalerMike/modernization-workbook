@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 00"
 series-order: 4
 review-status: approved
-reviewed-sha256: d928901534732b175f3511eb8595d725f632452e481c661bcff906da80b192b8
-last-reviewed: 2026-12-03
+reviewed-sha256: ef0f81824a1d5ddd5237d9a6618ea4fff7c7f50ba8fde07c0f73fdd9d4b5829d
+last-reviewed: 2027-01-01
 ---
 # Module 4: Evidence, backup and the daily run {.unnumbered}
 
 *Part of the [Platform Host learning path](index.md). The guide's [Step 8](../../books/guides/platform-host-implementation.md#step-8), items 6 and 7, [the nightly backup and the cold restore](../../books/guides/platform-host-implementation.md#backup-and-restore), [Federal requirements and KSIs](../../books/guides/platform-host-implementation.md#requirements) and the [RACI](../../books/guides/platform-host-implementation.md#raci). About 45 minutes.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-ph-04-opening.png){#fig-tr-ph-04-opening fig-alt="Have You Ever Put the Backup Back? Module 4. If not, you do not know that it works. Step 1, Save it each night: And send it away. Step 2, Put it on the spare server: By hand, step by step. Step 3, Use a clock: Our goal is 4 hours. Step 4, Write it down: Do it again each year. Each day's check is sealed to the one before: If someone changes an old one, it shows. The server is the platform host. The yearly test is the least; test again after each Gitea upgrade."}
 
 ## Introduction (3 minutes)
 

@@ -11,6 +11,8 @@ toc: true
 
 Running Microsoft's Zero Trust Assessment as evidence rather than a verdict: what it checks and why a skipped test is neither a failure nor a pass, running it safely in GCC, normalizing the results into a closure register routed to the pages that remediate each finding, comparing runs, reconciling with ScubaGear and AWS Security Hub CSPM, and sealing the evidence.
 
+![The topic in one picture.](../images/diagrams/guides/art/zta-impl-opening.png){#fig-topic-zero-trust-assessment fig-alt="Chapter overview. Run the Test. Then Do Something About It. Microsoft's Zero Trust Assessment, from start to proof. Part 1, Plan: Steps 1 to 3. Get a yes; A clean PC; It may only read. Part 2, Run: Steps 4 and 5. Connect to the right tenant; Run it; Lock up the report. Part 3, Read: Steps 6 and 7. Each team reads its part; Put it in our words. Part 4, Act: Steps 8 to 10. Every finding has an owner; Run it again; Keep the proof. What it is not: A grade; A replacement for ScubaGear; An alarm. A finding is a question. A person has to answer it."}
+
 Work down the page: understand the design, plan it, build it, learn it, watch it, download it, and keep the evidence. [All topics](index.md) lists the others.
 
 ## Understand {#understand}

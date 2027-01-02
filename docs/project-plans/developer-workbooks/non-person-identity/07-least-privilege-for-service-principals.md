@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: d5689c04be40be58f9b7dd72ff7f0e2475d6eaa40edd69022d30dca977d9928d
-last-reviewed: 2026-12-02
+reviewed-sha256: 8c92228992e1bd45e3b17d9e04b884d9e997d4939c2f2868f9b0a6a3a4609b56
+last-reviewed: 2027-01-01
 ---
 # Chapter 07 — Least Privilege for Service Principals
 
@@ -33,6 +33,8 @@ The sweep behind the project plan's Gate 4, "least privilege." You start with Le
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-npi-07-opening.png){#fig-dw-npi-07-opening fig-alt="Why Can This App Read All Our Mail? Chapter 7. Ask the owner four times a year. It reads: Every right each app has. In Entra; In Azure. It checks: The owner answers. Do you still need it?; Would a smaller one work? You get: Take away the extra. Only after a yes. Do not run Microsoft's script on the real tenant: It takes away more than you think. The mail permission is an example of a broad permission."}
 
 ## Goal and audience
 

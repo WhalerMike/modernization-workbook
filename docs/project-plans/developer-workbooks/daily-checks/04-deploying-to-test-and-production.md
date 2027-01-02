@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: df0087f36cebaaefa1794a56faeeae65da099bcd323891e09b28014e47ad50dc
-last-reviewed: 2026-12-02
+reviewed-sha256: 1650c2b3bd5cc8c8304d7f36bf37c11d2ef68cc8a48900690f41402d27f1eef5
+last-reviewed: 2027-01-01
 ---
 # Chapter 04 — Deploying to Test and Production
 
@@ -38,6 +38,8 @@ The runbook that takes the workbook from the repository to a test subscription, 
 ## Not run against a live subscription
 Every command below has been run in fixture mode and by the kit's 19 deploy tests, with a stand-in for the Azure CLI. None has been run against a live subscription. Run the test stage first, read every what-if, and keep the evidence.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-dc-04-opening.png){#fig-dw-dc-04-opening fig-alt="See the Change Before You Make It: Chapter 4. Then make it two times: in test, and for real. Step 1, Check the files: Ten checks. Step 2, What would change? Azure shows you. Step 3, Someone says yes: By fingerprint. Step 4, Put it in: Is every tab alive? Keep the one before: If the new page is bad, put the old one back."}
 
 ## Before you start
 

@@ -8,14 +8,16 @@ research-book: "Books 13, 15"
 series-order: 5
 date-modified: 2026-11-01
 review-status: approved
-reviewed-sha256: ad98175cbc1638d92204261c53570477f6fc59a1aa8edda3564b17503b6574e2
-last-reviewed: 2026-12-02
+reviewed-sha256: a8742bacce0fa269604b8f57d7e32cc1341a3748e967155b5f0918310205afcc
+last-reviewed: 2027-01-01
 ---
 # Ticket-to-Machine, Module 5: Drift to a Typed Task {.unnumbered}
 
 **Learning path:** [Ticket-to-Machine on ServiceNow and SailPoint](index.md) · Module 5 of 7 · 45 minutes · Guide [Gate 3](../../books/guides/ttm-servicenow-sailpoint.md#step-3-connect-the-sources-and-measure-the-starting-drift) and [Gate 4](../../books/guides/ttm-servicenow-sailpoint.md#step-4-open-the-front-door) · Workbook [Chapter 04](../../project-plans/developer-workbooks/ticket-to-machine/04-drift-to-a-typed-task.md)
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_TTM_Module_5.pptx) · [▶ Watch](../../presentations/watch.html?v=Training_TTM_Module_5_Narrated) (about 14 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_TTM_Module_5_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-ttm-module-5/Training_TTM_Module_5_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-ttm-module-5/Training_TTM_Module_5_Narrated.vtt).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-ttm-05-opening.png){#fig-tr-ttm-05-opening fig-alt="From 'Something Changed' to a Task: Module 5. Three kinds of signals. Someone changed it by hand: Open a task. We will put it back. A fact about a person changed: Open a task. We keep the new fact. The work was done: Do not close yet. It only means: go and look. Try it on your laptop first: See what the task will look like before you turn it on."}
 
 ## Unit 1: Introduction
 
@@ -48,7 +50,7 @@ The kit has one ISC workflow per trigger: a native change (an unauthorized write
 - The implementation example's [Build 1](../../books/guides/snow-sailpoint-integration-kit.md#build-1-drift-to-a-typed-task).
 - [Chapter 04: what exists](../../project-plans/developer-workbooks/ticket-to-machine/04-drift-to-a-typed-task.md#what-exists).
 
-![Three workflows, one front door, from the ServiceNow and SailPoint kit: each SailPoint event has its own workflow, all three post to one ServiceNow front door, the finding holds the clock, and the close waits for the re-read.](../../images/diagrams/guides/svg/snow-sailpoint-kit-pipeline.svg){#fig-snow-sailpoint-kit-pipeline fig-alt="A top-to-bottom diagram in two boxes. The blue SailPoint Identity Security Cloud box holds three step-1 Detect cards: Native Change Account Updated, which becomes an unauthorized_write finding; Identity Attributes Changed, which becomes an attribute_drift finding; and Provisioning Action Completed, a closure signal. All three lead to step 2, Raise: one ISC workflow per trigger, whose one action, an HTTP Request step, posts the event to ServiceNow. An arrow labeled HTTP POST enters the violet ServiceNow box at the Scripted REST API, the one front door; a slate card outside the box, step 5, Measure, the drift client, which joins the HR extract, Microsoft Graph and ISC on employeeId and reports Book 03's drift classes, posts to the same endpoint with --push-to-servicenow, shown as a dashed arrow. The API creates step 3, Hold the clock, the identity finding: owner, priority and due date by the program's tempo, de-duplicated while open, and an intended state, what a re-read must find. When a person closes it or the closure signal arrives, step 4, Close on evidence, a business rule, turns any close into Awaiting verification, where the re-read client reads the subject again: the ISC account or identity, or the Entra user. On a match the record is closed with evidence, an evidence hash and a JSON attachment; on a mismatch it is reopened with a work note listing what differs."}
+![Three workflows, one front door, from the ServiceNow and SailPoint kit: each SailPoint event has its own workflow, all three post to one ServiceNow front door, the finding holds the clock, and the close waits for the re-read.](../../images/diagrams/guides/art/snow-sailpoint-kit-pipeline.png){#fig-snow-sailpoint-kit-pipeline fig-alt="From an Alert to a Closed Task: SailPoint sees it. ServiceNow tracks it. Step 1, Something changed: SailPoint sees it. Step 2, A task opens: It has an owner and a due date. Step 3, A person fixes it: And says 'done' Step 4, Is it really done? A script looks again. Step 5, Now it closes: With proof. Not really done? The task opens again, and says what is still wrong. And a second look: Another script compares HR, Entra ID and SailPoint, and reports what does not match. Three SailPoint events each have a workflow that posts to one ServiceNow entry point. The third event, provisioning completed, is the signal to check a task before it closes."}
 
 ## Unit 3: Seeing the payload, and two fixes
 
@@ -59,6 +61,8 @@ SailPoint resolves the body's `.$` keys at run time, so until Chapter 04 the onl
 - [Chapter 04: what this chapter adds](../../project-plans/developer-workbooks/ticket-to-machine/04-drift-to-a-typed-task.md#what-this-chapter-adds), for the tool, the fixtures and the two fixes.
 - [Chapter 04: dangers](../../project-plans/developer-workbooks/ticket-to-machine/04-drift-to-a-typed-task.md#dangers).
 - [Book 13, Chapter 10: native tools change state, they don't close findings](../../books/b13-governance/10-ticket-to-machine.md#native-tools-change-state-they-dont-close-findings).
+
+![The same alert five times still makes one task.](../../images/diagrams/guides/art/snow-kit-same-alert.png){#fig-snow-kit-same-alert fig-alt="The Same Alert, Five Times: One task, not five. Without the rule: Five tasks. Five people look; Four waste their time. With the rule: One task. It counts to five; It adds a note each time. How does it know? Same source, same person, same kind of problem, and the first one is still open."}
 
 ## Unit 4: Exercise: Lab 1 (fixtures, no tenant)
 

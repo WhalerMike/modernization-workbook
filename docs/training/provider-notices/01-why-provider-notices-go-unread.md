@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 15"
 series-order: 1
 review-status: approved
-reviewed-sha256: ab8af646504a694ad0978a59a51dc4ca6858fedf1b2ed7ec67e228db594a2af9
-last-reviewed: 2026-12-02
+reviewed-sha256: de7b691671d7140028c2a3090e579d9947355d40caf5a0141c4c65580552354b
+last-reviewed: 2027-01-01
 ---
 # Module 1: Why provider notices go unread {.unnumbered}
 
@@ -17,6 +17,8 @@ last-reviewed: 2026-12-02
 **Watch:** the narrated deck for this module (about 15 minutes, captions): [▶ Watch](../../presentations/watch.html?v=Training_PN_Module_1_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_PN_Module_1_Narrated.mp4) · [Deck source](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-pn-module-1) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-pn-module-1/Training_PN_Module_1_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-pn-module-1/Training_PN_Module_1_Narrated.vtt). The deck files join the next edition.
 
 **Also:** the chapter's narrated tour, about 12 minutes: [▶ Watch](../../presentations/watch.html?v=DW_PN_01_Notice_Record_Azure_Service_Health_Narrated).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-pn-01-opening.png){#fig-tr-pn-01-opening fig-alt="Five Clouds, Five Mailboxes: Module 1. Nobody hides the news. It just goes to the wrong place. Azure: A page in the portal. It tells you only if you asked it to. Microsoft 365: The Message center. Oracle Cloud: An email to one administrator. AWS: An email to the first owner, and up to three others. Google Cloud: An email to the listed contacts. So put them all in one list: Same shape, five sources."}
 
 ## Introduction (3 minutes)
 
@@ -67,7 +69,9 @@ Read:
 - The guide's [five providers compared](../../books/guides/provider-notices-implementation.md#the-five-providers-compared): where the notices live, which kinds each has, and who says action is required.
 - The workbook's [The record](../../project-plans/developer-workbooks/provider-notices/01-the-notice-record-and-azure-service-health.md#the-record): the fields of `fmp-provider-notice/1`, and why the fingerprint leaves out `firstSeen`.
 
-![One record for five providers, from Book 15, Chapter 14: each notice is collected from the provider's own record, routing rules send the ones that need action to a typed task and the rest to the weekly digest, and a task closes only on the next collection's re-read.](../../images/diagrams/b15-day2-operations/svg/ch14-notice-to-closure.svg){#fig-ch14-notice-to-closure fig-alt="A top-to-bottom flow. A slate card, the provider's own record, lists Azure Service Health, Microsoft 365 Message center and service health, OCI Announcements, AWS Health and Google Cloud Personalized Service Health. A blue arrow leads to a blue card, weekly read-only collection, which keeps one record per notice with its kind, whether action is required, the due date and the agency's resources it names. That leads to an amber card, routing rules tried in order: security, retirement, maintenance that names the agency's resources, open incidents, then anything else marked action required. A green arrow labeled needs action leads to a green card, a typed task in the ITSM front door, with an owner, a severity and response window, the provider's own date and a contingency review flag. A dashed arrow labeled everything else leads to a slate card, the weekly digest: open notices, action required, the next 30 days, new and closed. From the task, a violet arrow leads to a violet card, re-read on the next collection: the task closes only when the provider's record shows the notice closed or the resources no longer affected. A dashed arrow from the re-read back to the task is labeled still affected, stays open. A dashed violet arrow leads from the re-read to a violet card, the evidence chain: hashed run records the ISSO keeps."}
+![One record for five providers, from Book 15, Chapter 14: each notice is collected from the provider's own record, routing rules send the ones that need action to a typed task and the rest to the weekly digest, and a task closes only on the next collection's re-read.](../../images/diagrams/b15-day2-operations/art/ch14-notice-to-closure.png){#fig-ch14-notice-to-closure fig-alt="A Notice Comes In. Then What? From the vendor's page to a closed ticket. Step 1, Collect: Once a week, from every vendor. Step 2, Sort: Does it need us to act? Make a ticket: One owner, and the vendor's date: It goes in the same line as everything else. Put it in the weekly list: The owners read it: What is open, and what is coming. Close it when the vendor's page says it is over: Look again next week. Do not guess."}
+
+![The kinds of notice, and what each one needs.](../../images/diagrams/guides/art/notices-impl-six-kinds.png){#fig-notices-impl-six-kinds fig-alt="What Kind of Notice Is It? Each kind needs something different. Retirement: It is going away. Move off it. Maintenance: It will be down for a while. Change: It will work in a new way. Security: Read this one first. Incident: Something is broken today. Advice: Good to know. Not every provider says all six: Google's feed has no planned maintenance. Write down that gap."}
 
 ## Exercise: Lab 1, fixtures, no tenant (15 minutes)
 

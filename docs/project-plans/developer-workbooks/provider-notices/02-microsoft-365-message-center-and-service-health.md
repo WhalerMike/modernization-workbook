@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: d920b36bd0d554be6ef17a4f342696943f8a659f9749d33737bc2f65d6fa0e6b
-last-reviewed: 2026-11-18
+reviewed-sha256: a3a5821df26fcef4aa776e90cfcec4e95bdeb427851d962e0d3d9f946af79c5c
+last-reviewed: 2027-01-01
 ---
 # Chapter 02 — Microsoft 365 Message Center and Service Health
 
@@ -33,6 +33,8 @@ The Microsoft 365 collector behind the guide's [G2 Microsoft 365](../../../books
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-pn-02-opening.png){#fig-dw-pn-02-opening fig-alt="Who Set This Date? Chapter 2. Microsoft, or us? It reads: Posts and problems. From the Message center; With two small read rights. It checks: Is there a date to act?. Microsoft's own date; Or only our rule. You get: A record that says which. So nobody mixes them up. The next page is on another address? Do not go there. Your key would go with you. The kit refuses a next link to any host other than the tenant's own Graph host."}
 
 ## Goal and audience
 

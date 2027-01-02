@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 20"
 series-order: 2
 review-status: approved
-reviewed-sha256: 550047aa9c0f379615cbdf0e092c2cc6bf52a713ef8fcf0ee287dca32124452e
-last-reviewed: 2026-12-02
+reviewed-sha256: a1e02335b85b3d1a870fcd981830f5dff550aea5497bb17f7944d6187009f5c3
+last-reviewed: 2027-01-01
 ---
 # Module 2: Labels, publication and containers {.unnumbered}
 
 *Part of the [Information Protection learning path](index.md). Guide [Step 2](../../books/guides/information-protection-implementation.md#step-2-the-label-taxonomy), [Step 3](../../books/guides/information-protection-implementation.md#step-3-publication-and-defaults) and [Step 4](../../books/guides/information-protection-implementation.md#step-4-container-labels). About 40 minutes, plus Lab 1 and Lab 2.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-ip-02-opening.png){#fig-tr-ip-02-opening fig-alt="Start With Five People: Module 2. Not with everyone. Step 1, Make the labels: Only a few. Step 2, A small group tries them: Are they clear? Step 3, Pick a good first choice: New files get it. Step 4, Now everyone. Someone wants a weaker label? They can choose it. But they must say why. Do not delete a label: Stop showing it. Old files still use it. Five people is an example. The pilot size is the agency's choice."}
 
 ## Introduction (3 minutes) {#ip-m2-introduction}
 
@@ -42,6 +44,8 @@ Read [Book 20, Chapter 03](../../books/b20-information-protection/03-label-publi
 ## Unit 3: Containers (8 minutes) {#ip-m2-unit-3}
 
 Read [Book 20, Chapter 04](../../books/b20-information-protection/04-teams-groups-and-sharepoint-containers.md): [container classes and their settings](../../books/b20-information-protection/04-teams-groups-and-sharepoint-containers.md#b20-04-container-classes-and-their-settings) and the [five tests](../../books/b20-information-protection/04-teams-groups-and-sharepoint-containers.md#b20-04-validate). A container label sets privacy, guest access, sharing and unmanaged-device access; the files inside don't inherit it. Authentication context through labels is on the engineering backlog in GCC, so the unmanaged-device setting and its Conditional Access policy carry that part. The developer workbook's [Chapter 04](../../project-plans/developer-workbooks/information-protection/04-labels-policies-and-containers.md) checks the export against the plan, label by label and policy by policy.
+
+![A container label governs the site, not the files inside.](../../images/diagrams/guides/art/ipimpl-site-and-file-labels.png){#fig-ipimpl-site-and-file-labels fig-alt="A Label on the Box Is Not a Label on the Letter: Sites and files need their own. A label on the site: Who can come in?. Is it private?; Can guests join?; Can I use my own PC? A label on the file: Who can open it?. It can lock the file; The lock goes with the file. The files do not get the site's label: You have to label both."}
 
 ## Exercise: Lab 1, fixtures, no tenant (20 minutes) {#ip-m2-lab-1}
 

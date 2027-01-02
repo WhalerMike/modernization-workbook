@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 08"
 series-order: 1
 review-status: approved
-reviewed-sha256: 04248e8db38164b9114f74a8c18fceec9ffcd333a6749a8ec47f13ca7b8fc32a
-last-reviewed: 2026-12-02
+reviewed-sha256: 399b7a8a481c134a32a928a9ae08e8bf32c70963e046c0cb72c1672b0870b408
+last-reviewed: 2027-01-01
 ---
 # Module 1: Read the naming plane {.unnumbered}
 
 *Part of the [DNS, DHCP and IPAM learning path](index.md). Book 08, [Chapters 01](../../books/b08-ddi/01-dns-is-the-control-plane.md) to [03](../../books/b08-ddi/03-federal-requirements.md) and [Chapter 10's Phase 1](../../books/b08-ddi/10-migration-sequence.md#phase-1-inventory-and-baseline). About 50 minutes.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-dns-01-opening.png){#fig-tr-dns-01-opening fig-alt="What Names Do We Have? Module 1. Nobody can see it all on one screen. Step 1, Read every server: Names and addresses. Step 2, One did not answer? Find out why. Step 3, Look for old ones: And the same one twice. Step 4, Now you have a map: Plan from this, not from memory. When a name is wrong, it does not look like a name problem: It looks like a sign-in problem, or a slow app."}
 
 ## Introduction (3 minutes) {#ddi-m1-introduction}
 

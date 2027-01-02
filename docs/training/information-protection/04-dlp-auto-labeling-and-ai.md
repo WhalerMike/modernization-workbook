@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 20"
 series-order: 4
 review-status: approved
-reviewed-sha256: b8ba0862956cd559c468f591b1b8ec62dcdf419a641806b88fe55bf2f0ef3a60
-last-reviewed: 2026-12-02
+reviewed-sha256: c006e2de80a9cda18eb6bf55d87c2d821a9ab3c7a811a77b1d590effd14cc9d8
+last-reviewed: 2027-01-01
 ---
 # Module 4: DLP, auto-labeling and AI {.unnumbered}
 
 *Part of the [Information Protection learning path](index.md). Guide [Step 8](../../books/guides/information-protection-implementation.md#step-8-dlp-and-endpoint-dlp), [Step 9](../../books/guides/information-protection-implementation.md#step-9-auto-labeling-and-sensitive-information-types) and [Step 11](../../books/guides/information-protection-implementation.md#step-11-ai-data-security). About 45 minutes, plus Lab 1 and Lab 2.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-ip-04-opening.png){#fig-tr-ip-04-opening fig-alt="It Found a Card Number. Now What? Module 4. Two tools look for what people miss. Stop it from leaving: Data loss prevention. Email to the outside; A USB stick; An AI site we do not allow. Give it a label: Auto-labeling. It reads the file; It finds a number; It adds the label. Copilot can only see what you can see: So if you can see too much, it can too."}
 
 ## Introduction (3 minutes) {#ip-m4-introduction}
 
@@ -34,6 +36,8 @@ By the end of this module, you'll be able to:
 ## Unit 1: DLP from outcomes (10 minutes) {#ip-m4-unit-1}
 
 Read [Book 20, Chapter 08](../../books/b20-information-protection/08-dlp-and-endpoint-controls.md): [design from data outcomes](../../books/b20-information-protection/08-dlp-and-endpoint-controls.md#design-from-data-outcomes), [simulation is the pilot](../../books/b20-information-protection/08-dlp-and-endpoint-controls.md#simulation-is-the-pilot), [exceptions without holes](../../books/b20-information-protection/08-dlp-and-endpoint-controls.md#exceptions-without-holes) and [endpoint DLP on Windows](../../books/b20-information-protection/08-dlp-and-endpoint-controls.md#endpoint-dlp-on-windows). DLP for SharePoint, OneDrive, email, Teams and endpoints is available in GCC; the simulation-mode dashboard isn't listed, so the workbook recommends the `TestWithoutNotifications` mode as the pilot either way.
+
+![How a DLP policy moves from simulation to enforcement.](../../images/diagrams/guides/art/ipimpl-watch-then-block.png){#fig-ipimpl-watch-then-block fig-alt="Watch First. Then Block. How every rule goes live. Step 1, Test: Pretend to block. See what it catches. Step 2, Fix: Too many false alarms? Change it. Step 3, A few people: Now it is real. Step 4, Everyone: With a short list of exceptions. Each exception has an end date: Or it stays forever. This is the path for data loss prevention policies. Auto-labeling policies run in simulation first, too."}
 
 ## Unit 2: Auto-labeling (10 minutes) {#ip-m4-unit-2}
 

@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 08"
 series-order: 2
 review-status: approved
-reviewed-sha256: 6fa8ec404823818d0648087df82cebca3a7e3a629a585f27d16889ec777e8083
-last-reviewed: 2026-12-02
+reviewed-sha256: dc28a1c29fa2b35ef144fec9e67588a65bc0504b9cfe80bc8aa975a516c9e97b
+last-reviewed: 2027-01-01
 ---
 # Module 2: The Active Directory DNS departure {.unnumbered}
 
 *Part of the [DNS, DHCP and IPAM learning path](index.md). Book 08, [Chapter 04](../../books/b08-ddi/04-active-directory-dns-departure.md) and [Chapter 10's "Where each component goes"](../../books/b08-ddi/10-migration-sequence.md#where-each-component-goes). About 55 minutes.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-dns-02-opening.png){#fig-tr-dns-02-opening fig-alt="It Is Not One Move: Module 2. Each part goes its own way. Our normal names: Move them, one zone at a time. Where are the domain controllers? Leave this until the last one is gone (Last). PCs that write their own name: Something else must write it now. 'For that name, ask over there': Does anyone still need it? Azure's private DNS cannot hold the domain controllers' names: They write those names themselves, and it does not listen. These are the zones, the locator records, the dynamic registrations and the conditional forwarders. A few more parts are in the module's table."}
 
 ## Introduction (3 minutes) {#ddi-m2-introduction}
 

@@ -19,16 +19,18 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 462bdde9b25cb4dcf877f1adc59f607458515f4f32381f33100fa939688e1c50
-last-reviewed: 2026-12-02
+reviewed-sha256: b116d22bcc2e47ac8494acb35c98ca8220e396dd4fc56c877bb850ec3bbf138f
+last-reviewed: 2027-01-01
 ---
 # Building Application Modernization {.unnumbered}
 
 *A developer workbook for Book 18's reference implementation and its identity remediation work packages*
 
+![The workbook in one picture.](../../../images/diagrams/workbooks/art/dw-am-path.png){#fig-dw-am-path fig-alt="Chapter overview. Build One New App, and Close One Old One: Eight chapters. Part 1, Build: Chapters 1 and 2. A promise, tested; The data moved. Part 2, Test: Chapters 3 to 5. Did it all arrive?; An AI that only asks; Can everyone use it? Part 3, Protect: Chapters 6 and 7. Who can sign in?; A sealed folder. Part 4, Close: Chapter 8. Turn off the old app. Every chapter has two labs: Lab 1 (On your laptop, with made-up data); Lab 2 (In a test system). The code is a real app. You can run it."}
+
 ::: {.callout-important appearance="default"}
-## Status: written, waiting for review
-All eight chapters are written and wait for the owner's review. Every Lab 1 was run as printed, Chapters 01 to 07 on November 24, 2026 and Chapter 08 on November 27, and its output is shown. No Lab 2 has been run by the authors. The code is illustrative: its tests pass against fictional fixtures, an embedded PostgreSQL 18 server and an H2 stand-in for Db2 and Oracle, and it hasn't been run against a real Db2 or Oracle database, a real model or a production tenant.
+## Status: approved
+All eight chapters are written and approved. An approved page that changes goes back on the weekly source watch issue's list for review. Every Lab 1 was run as printed, Chapters 01 to 07 on November 24, 2026 and Chapter 08 on November 27, and its output is shown. No Lab 2 has been run by the authors. The code is illustrative: its tests pass against fictional fixtures, an embedded PostgreSQL 18 server and an H2 stand-in for Db2 and Oracle, and it hasn't been run against a real Db2 or Oracle database, a real model or a production tenant.
 :::
 
 [Book 18](../../../books/b18-application-modernization/index.md) argues for modernizing a portfolio one application at a time, onto one target architecture, with the data moved and proved, AI that proposes rather than acts, and compliance built in. Its [Chapter 08](../../../books/b18-application-modernization/08-the-reference-implementation.md) ships a small, runnable slice of that architecture in [`examples/app-modernization`](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/app-modernization), and its [Appendix A](../../../books/b18-application-modernization/appendix-a-identity-remediation-work-packages.md) gives the six identity work packages each application goes through. Its [Appendix B](../../../books/b18-application-modernization/appendix-b-shutting-down-a-retired-application.md) gives the six gates for shutting down an application the portfolio retires or replaces, with the [`examples/app-retirement`](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/app-retirement) kit that checks them. None teaches a developer to run the code step by step, see what each step proves, and keep the evidence.

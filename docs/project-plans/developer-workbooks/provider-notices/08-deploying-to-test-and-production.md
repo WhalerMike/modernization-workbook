@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 6a8788c414d32f3e55557f823e985f7941e63f95434d305a3589afac0d59914e
-last-reviewed: 2026-12-02
+reviewed-sha256: 009f91e18c36c7856d8a6c57c06085e99c4a645e58fd944bd8d17c52f65efa75
+last-reviewed: 2027-01-01
 ---
 # Chapter 08 — Deploying to Test and Production
 
@@ -38,6 +38,8 @@ The runbook that takes the kit from the labs of Chapters 01 to 07 to a live test
 ## Status: a runbook nobody has run against a live tenant
 Nobody has run this runbook against a live tenant, account, tenancy or project. The commands that call each provider follow its own documentation and the earlier chapters' code; the `deploy/` scripts have been run only in fixture mode, against a fictional test and production environment. Every live result below is labeled **Expected**: it is what the code and the providers' pages say should happen, not something anyone has seen. The output labeled **Dry run, November 9, 2026** is real: the kit printed it on that date, on its fixtures.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-pn-08-opening.png){#fig-dw-pn-08-opening fig-alt="One Cloud at a Time: Chapter 8. Do not turn on all five at once. Step 1, Is it ready? A check that only reads. Step 2, Turn on one cloud: Look at it. Then the next. Step 3, Pretend to send: For a week. Step 4, Now send: After someone says yes. Do not send anything on the first day: Or people get a hundred tasks, and stop reading them. A hundred is an example."}
 
 ## Goal and audience
 

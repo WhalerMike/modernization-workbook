@@ -9,6 +9,8 @@ fmw-eyebrow: "Topics"
 
 The workbook's menus list things by kind: books, projects, training, labs, presentations, videos and downloads. A topic hub lists them by subject instead. Each hub starts with the design in the books and works down through the plan, the build, the training, the videos, the downloads and the evidence. Every page that belongs to a topic shows a link to its hub under its title.
 
+![The topic in one picture.](../images/diagrams/site/art/st-topics-opening.png){#fig-topic-index fig-alt="Everything About One Thing: Pick a topic. Then read down the page. Step 1, Understand: The books. Step 2, Plan and build: Plans, guides and code. Step 3, Learn and watch: Training and videos. Step 4, Download: Take it with you. Step 5, Prove it: What to show. Something is missing? Each page says what we do not have yet."}
+
 Each row shows what a topic has. A cell that says **gap** is something readers need and the workbook doesn't have yet; **not needed** is a deliberate absence. [What each topic lacks](#gaps) gives the reason for each.
 
 | Topic | Book chapters | Project plan | Guide | Developer workbook | Learning path | Labs | Videos | Code |

@@ -8,12 +8,14 @@ research-book: "Book 19"
 series-order: 10
 date-modified: 2026-11-27
 review-status: approved
-reviewed-sha256: a3b73b88a71745098c1854b77a7cc9d362b7cbc370576a8e77418b40d0b24d8d
-last-reviewed: 2026-12-02
+reviewed-sha256: a5be6ce2843a62ac6bc93ac41c10bc81d2fa167dd01d4b099b8dbe185068ba93
+last-reviewed: 2027-01-01
 ---
 # Attribute-Driven Migration, Module 10: Prove AD Is Retired {.unnumbered}
 
 **Learning path:** [Building the Attribute-Driven Migration](index.md) · Module 10 of 10 · 45 minutes · Program gate [G5](../../books/b00-orientation/10-retirement-steady-state-and-success.md#phase-5-ad-ds-retirement), after the guide's gates · Workbook [Chapter 11](../../books/b19-developer-workbook/11-proving-ad-is-retired.md)
+
+![The module in one picture.](../../images/diagrams/training/art/tr-adm-10-opening.png){#fig-tr-adm-10-opening fig-alt="Is Active Directory Really Gone? Module 10. Show it. Do not just say it. Step 1, Every old server: Removed the right way? Step 2, Every old name: Gone from DNS? Step 3, Anyone still asking AD? Read the logs. Step 4, One packet: With a fingerprint on each file. Something had to stay? Put it on the island list, with an end date."}
 
 ## Unit 1: Introduction
 
@@ -69,6 +71,8 @@ Learn documents each piece one domain controller, record or event at a time: dem
 
 - [Chapter 11: what it leaves to you](../../books/b19-developer-workbook/11-proving-ad-is-retired.md#what-it-leaves-to-you).
 - [Chapter 11: the code](../../books/b19-developer-workbook/11-proving-ad-is-retired.md#the-code-what-examplesad-retirement-evidence-adds).
+
+![A domain controller switched off, and one demoted.](../../images/diagrams/training/art/tr-adm-10-turned-off.png){#fig-tr-adm-10-turned-off fig-alt="Turned Off Is Not Removed: What is left behind when you just pull the plug. Pulled the plug: AD still thinks it is there. Its name is still in DNS; Others still try to reach it. Removed the right way: AD knows it is gone. Its name is taken out; Nobody asks for it. No log at all? That does not mean nobody is using it. It may mean nobody is writing it down."}
 
 ## Unit 4: Exercise: Lab 1 (fixtures, no forest)
 

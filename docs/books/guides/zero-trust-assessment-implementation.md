@@ -12,8 +12,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 11"
 review-status: approved
-reviewed-sha256: 9c769af7020b539e58025af819662da57027f43d8c8915e9c710aa6310ad93a3
-last-reviewed: 2026-12-02
+reviewed-sha256: 24bd6fdf50505a078a51b79199c2448ab9787ec324e401dbd6bedcb7b2ce3513
+last-reviewed: 2027-01-01
 ---
 # Zero Trust Assessment: An Implementation Guide
 

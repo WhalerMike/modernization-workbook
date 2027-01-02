@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 09"
 series-order: 1
 review-status: approved
-reviewed-sha256: b036d4038cb07f9bdb4fe52012fa16be86f5c28cb8bfa1c6f6b361c8dff6f2ce
-last-reviewed: 2026-12-02
+reviewed-sha256: 8ec56b540f0af2c9df4e38f2c1e46b3ba740338cc052c87993ee7273ff1324ad
+last-reviewed: 2027-01-01
 ---
 # Module 1: The governor before the traffic {.unnumbered}
 
 *Part of the [SD-WAN governor learning path](index.md). [Book 09, Chapters 02 and 08](../../books/b09-network/02-transport-is-physics-control-is-compliance.md), and the guide's [Orientation](../../books/guides/cisco-sdwan-implementation.md#orientation-book-09s-design-on-a-catalyst-fabric). About 45 minutes, plus Lab 2.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-sdw-01-opening.png){#fig-tr-sdw-01-opening fig-alt="Fast Is Not Safe: Module 1. Two jobs. Do not mix them up. The internet line: It is a road. It makes things fast; It does not stop anyone. The security service: It is the guard. It checks what goes out; It checks what comes in. An office that goes straight out, with no guard? Never. Not even for a day. Microsoft 365 Optimize traffic can go direct only under its own documented exception."}
 
 ## Introduction (3 minutes)
 
@@ -57,7 +59,7 @@ Read [Book 09, Chapter 02](../../books/b09-network/02-transport-is-physics-contr
 
 Read [Book 09, Chapter 08, Branch architectures](../../books/b09-network/08-reference-architecture.md#branch-architectures) and its [Decision 3](../../books/b09-network/08-reference-architecture.md#decision-3-choose-the-egress-pattern-per-site-and-change-the-boundary-first).
 
-![Book 09, Chapter 08's four branch egress architectures compared on path, enforcement and evidence.](../../images/diagrams/b09-network/svg/ch08-branch-architectures.svg){#fig-nsw-ch08-branch-architectures fig-alt="A table of four branch architectures. A, hairpin, in amber: the path runs from the branch to the campus or an MTIPS access point and then out; enforcement sits at the central access point; the boundary is assessed but every flow pays the detour. B, bare local breakout, in red: the branch goes straight to the internet; enforcement sits nowhere the agency controls; it is a regression, with egress outside any assessed boundary. C, governed local breakout, in green: an SD-WAN edge sends traffic to a nearby policy enforcement point and then the cloud; enforcement sits at the branch edge and the SASE point of presence; the boundary is assessed after the boundary change and per-application telemetry exists. D, agent-delivered SASE, in blue: a device agent forwards to the nearest point of presence; enforcement sits at the SASE point of presence, with an edge firewall for agentless devices; the boundary is assessed once point-of-presence proximity and telemetry are verified."}
+![Book 09, Chapter 08's four branch egress architectures compared on path, enforcement and evidence.](../../images/diagrams/b09-network/art/ch08-branch-architectures.png){#fig-nsw-ch08-branch-architectures fig-alt="Four ways a branch can reach the internet. A, the detour, goes through the campus or an access point and is checked at the central point; it is assessed, but every trip is longer. B, bare local exit, goes straight to the internet and is checked nowhere the agency controls; it is a step backward. C, governed local exit, uses an SD-WAN edge and then a nearby checkpoint, checked at the branch and in the cloud; it is assessed after the boundary change. D, an agent on the device, goes to the nearest cloud checkpoint and is checked in the cloud, with an edge firewall for devices that cannot run the agent; it is assessed once the distance to the checkpoint and the logs are verified. C is the reference design. D suits small offices and people who travel. Never choose B."}
 
 Choose A, C or D per site, from measured latency and the site's device mix; never B. Pattern A, the hairpin, is every office's starting state on the fabric and its fallback when the security service edge is unreachable. The authorization-boundary change for local egress is approved before the first production flow leaves locally, not after. Module 4 maps the patterns onto the fabric's policy.
 
@@ -77,6 +79,8 @@ Read the guide's [Orientation](../../books/guides/cisco-sdwan-implementation.md#
 The kit's records use the former names' device types (`vmanage`, `vsmart`, `vbond`, `vedge`) because Manager's API still does, and map them to Book 09's terms.
 
 The workbook's recommendation ([recommendation WD-060](../../about/decision-register.md#wd-060)), which the agency makes its own or changes, is Cisco's FedRAMP-hosted control plane at Moderate by default, and on-premises for a High or isolated system, or where the authorizing official needs agency custody of forensic images. Hosting moves patching of the control plane to Cisco. It doesn't remove the gate: every 2026 advisory lists the government environment as affected, and the edges, the logs, administrator roles and single sign-on stay the agency's.
+
+![Who runs the control plane, the decision to make first.](../../images/diagrams/guides/art/sdwan-impl-who-runs-it.png){#fig-sdwan-impl-who-runs-it fig-alt="Who Runs the Controller? Decide this first. Cisco runs it: In its government cloud. Cisco patches it; You do not build the servers; Start here. You run it: In your data centers. When your system is High impact; Or must be cut off from the internet; Or you must hold the evidence. Either way, do Gate 0: The hosted one was on the list too."}
 
 ## Exercise: Lab 1, fixtures, no fabric (13 minutes) {#nsw-m1-lab-1}
 You replay a fictional Manager's answers through the kit and read the fleet inventory it writes. The capture is `tests/fixtures`: the response bodies of Manager's device list and audit log, for a fictional Contoso fabric, on October 26, 2026.

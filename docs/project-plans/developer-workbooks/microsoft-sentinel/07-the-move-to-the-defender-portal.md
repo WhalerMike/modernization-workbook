@@ -10,8 +10,9 @@ status: draft
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-06-16
-review-status: pending
-last-reviewed: 2026-12-16
+review-status: approved
+reviewed-sha256: c340270a4993f9bd4fb5f0d87ab8d12d337ce3bab4326f6096513b077227c606
+last-reviewed: 2027-01-01
 ---
 # Chapter 07 — The Move to the Defender Portal
 
@@ -21,6 +22,8 @@ last-reviewed: 2026-12-16
 ## In this chapter
 The code behind the guide's [G7 Move to the Defender portal](../../../books/guides/sentinel-implementation.md#step-7-move-to-the-defender-portal). `Invoke-SnMove` lists what is left to do before the move, and checks the result afterward. Lab 1 finds two automation rules that the move would break. Lab 2 checks a test workspace.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sen-07-opening.png){#fig-dw-sen-07-opening fig-alt="What Will Break on Moving Day? Chapter 7. Look before, and look again after. It reads: Everything that waits for an alert. Rules, tickets and reports. It checks: Will it still work?. Does it read the title?; Does it ask who made it? You get: Fix these first. Then send one test alert; Follow it to the end. You tested it in the test system only: Test it in the real one too."}
 
 ## Goal and audience
 

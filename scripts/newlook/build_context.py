@@ -659,6 +659,16 @@ def task_sequences(site: "Site") -> list[tuple[str, list[tuple[str, str]]]]:
     return out
 
 
+def site_image(name: str, caption: str, folder: str = "site") -> list[str]:
+    """A picture on this generated page; the alt text is the master's description."""
+    master = (ROOT / f"docs/images/diagrams/{folder}/masters/{name}.svg").read_text(encoding="utf-8")
+    found = re.search(r"<desc[^>]*>(.*?)</desc>", master, re.S)
+    if not found or "<fmw:status>approved" not in master:
+        raise SystemExit(f"{name}.svg has no description or isn't approved")
+    alt = html.unescape(found.group(1)).replace('"', "'")
+    return [f'![{caption}](../images/diagrams/{folder}/art/{name}.png){{#fig-{name} fig-alt="{alt}"}}', ""]
+
+
 def findings_page(site: "Site") -> str:
     """docs/new-look/findings.md: each assessment kit's findings, routed to the page that fixes them."""
     page = FINDINGS_PAGE.as_posix()
@@ -703,6 +713,7 @@ def findings_page(site: "Site") -> str:
              "work lives, not that a page closes anything: the owner and the assessor decide closure. "
              "This is a step in the [Common task](tasks.md#ad-readiness) for assessing Active Directory retirement "
              "readiness.", "",
+             *site_image("st-findings-opening", "From a finding to its fix."),
              "## The Start Kit: Active Directory retirement readiness {#start-kit}", "",
              f"The [Start Kit]({REPO_BLOB}examples/start-kit/README.md)'s result assessment raises {len(routes)} rules. "
              "Its `ResultFindings.csv` and `ResultAssessment.md` carry each route (`config/finding-routes.json`). "
@@ -780,6 +791,7 @@ def tasks_page(site: "Site") -> str:
              "Pick the question you're asking. Each answer is a page the workbook already has; nothing here is "
              "new content, only an order through it. The [plan on the home page](index.md#browse) gives the order "
              "for the whole program; these are the jobs people most often start with.", "",
+             *site_image("st-tasks-opening", "Seven ways in."),
              "::: {.nl-doors}"]
     for d in data.get("doors") or []:
         link, _ = resolve({"link": d["link"], "label": d["label"]})

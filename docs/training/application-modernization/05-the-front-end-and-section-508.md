@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 18"
 series-order: 5
 review-status: approved
-reviewed-sha256: 117f9ff1f088bc03a0623b632cffdb0ed394468c192d68b171f90984efbde6dd
-last-reviewed: 2026-12-02
+reviewed-sha256: 91cfbb1016de7939d6fd3b7f128e4207b4ef06e5766ce08819a1ac39ef2fbb16
+last-reviewed: 2027-01-01
 ---
 # Module 5: The front end and Section 508 {.unnumbered}
 
 *Part of the [Application Modernization learning path](index.md). Book 18, [Chapter 03](../../books/b18-application-modernization/03-the-target-reference-architecture.md#front-ends-react) and [Chapter 06](../../books/b18-application-modernization/06-compliance-by-design.md#section-508-gate). Workbook [Chapter 05](../../project-plans/developer-workbooks/application-modernization/05-the-front-end-its-accessibility-check-and-the-containers.md). About 50 minutes.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-am-05-opening.png){#fig-tr-am-05-opening fig-alt="Can Everyone Use This Screen? Module 5. The law says they must. Some people cannot see it, or cannot use a mouse. A tool can check: On every build. Does this button have a name?; Does this box have a label?; It is fast. A person must check: A trained tester. Does the name make sense?; Can I use it with the keys only?; Is the order right? The tool found nothing? That does not mean it is good. It means the tool found nothing."}
 
 ## Introduction (3 minutes)
 

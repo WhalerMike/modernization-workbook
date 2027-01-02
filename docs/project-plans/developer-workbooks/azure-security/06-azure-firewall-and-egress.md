@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 81d81c39b886ea0bd803335ee15477c0806c8c3ac24aa41a1c9abdaa85861d9b
-last-reviewed: 2026-12-02
+reviewed-sha256: d62e39533260e482578e147519240bc1d51422b2f94a9a0150eff6618c03580e
+last-reviewed: 2027-01-01
 ---
 # Chapter 06 — Azure Firewall and Egress
 
@@ -33,6 +33,8 @@ The code behind the guide's [Step 6, firewall and segmentation](../../../books/g
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-azs-06-opening.png){#fig-dw-azs-06-opening fig-alt="Does the Traffic Go Past the Guard? Chapter 6. A guard on an empty road stops nobody. It reads: The roads, and the firewall. One road for each network. It checks: Two questions. Does the road go to the guard?; Does the guard say no? You get: How many go past it. And a change to read first. The map says one thing: The real road may be different. Test it on a running machine."}
 
 ## Goal and audience
 

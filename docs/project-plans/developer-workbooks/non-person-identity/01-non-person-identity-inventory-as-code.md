@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: 4be75e8d89db72b2916830493a7a7e293722a6353dde8438da95c5a1804c2d1f
-last-reviewed: 2026-12-02
+reviewed-sha256: 8668688ed7b1b2b77c30abeb70184ec7046f0394545efb76a95a3398b5e04cf3
+last-reviewed: 2027-01-01
 ---
 # Chapter 01 — Non-Person Identity Inventory as Code
 
@@ -33,6 +33,8 @@ The read behind the project plan's Gate 0, "non-person identities inventoried." 
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-npi-01-opening.png){#fig-dw-npi-01-opening fig-alt="Five Lists That Do Not Agree: Chapter 1. Make one list that does. It reads: Microsoft's five lists. Service accounts; Apps and cloud IDs. It checks: The same one, two times?. Is it a person?; Is it really not used? You get: One list. What is it? Where does it run?; How risky is it? Nobody used it this month? Ask first. It may run once a year. This is the non-person identity register."}
 
 ## Goal and audience
 

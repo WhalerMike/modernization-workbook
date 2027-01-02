@@ -8,8 +8,8 @@ research-book: "Book 19"
 series-order: 4
 date-modified: 2026-11-02
 review-status: approved
-reviewed-sha256: c01d08e5950ae81258fc83a059b21b43c4ef29324702d2ab3dd457e9af67208c
-last-reviewed: 2026-12-02
+reviewed-sha256: 3dc44a690fbe28ff6bc8843f6f9feb334a7049f419c3ed6e75fd459cbfe9d259
+last-reviewed: 2027-01-01
 ---
 # Attribute-Driven Migration, Module 4: Move Group Policy as Code {.unnumbered}
 
@@ -18,6 +18,8 @@ last-reviewed: 2026-12-02
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_ADM_Module_4.pptx) · [▶ Watch](../../presentations/watch.html?v=Training_ADM_Module_4_Narrated) (about 15 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_ADM_Module_4_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-adm-module-4/Training_ADM_Module_4_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-adm-module-4/Training_ADM_Module_4_Narrated.vtt).
 
 **Also:** the chapter's narrated tour, about 11 minutes: [▶ Watch](../../presentations/watch.html?v=DW_ADM_06_Group_Policy_as_Code_Narrated).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-adm-04-opening.png){#fig-tr-adm-04-opening fig-alt="Move Group Policy, One Setting at a Time: Module 4. Each setting gets one new home. Step 1, Read every old policy: What does it set? Step 2, Two that disagree? A person picks. Step 3, Write it as a file: Someone reads it. Step 4, Show me first: Nothing is made yet. Step 5, Make it: Only what we saw. The tenant does not match the file? Stop. Find out who changed it. Do not write over it."}
 
 ## Unit 1: Introduction
 
@@ -69,7 +71,7 @@ The operator side is already written: Book 05 runs the GPO sunset, and the Intun
 - [Chapter 06: what Microsoft's samples leave to you](../../books/b19-developer-workbook/06-group-policy-as-code.md#what-it-leaves-to-you).
 - [Read: the gate and the move plan](../../books/b19-developer-workbook/06-group-policy-as-code.md#read-the-gate-and-the-move-plan).
 
-![The GPO analysis from Book 02, Chapter 08: unlinked or empty GPOs retire, overlapping settings are resolved first, and only live settings go on to Intune, where the move plan then works setting by setting.](../../images/diagrams/b02-identity/svg/ch08-gpo-analysis.svg){#fig-ch08-gpo-analysis fig-alt="Left to right. A slate card, Get-GPO -All, Inventory, records name, GUID, status, owner and WMI filter. It feeds two slate cards: Get-GPOReport, XML and HTML reports, one pair per GPO; and Get-GPInheritance, Links and inheritance, with order, enforced, enabled and blocked. Both feed a red card, Unlinked or empty, retire, do not migrate. The reports also feed an amber card, Overlapping settings, resolve before migration, and a green card, Live settings, decomposed by policy area. A blue arrow leads from live settings to a blue card, Intune, Group Policy analytics, MDM support per setting. A dashed arrow also runs from overlapping settings to Group Policy analytics."}
+![The GPO analysis from Book 02, Chapter 08: unlinked or empty GPOs retire, overlapping settings are resolved first, and only live settings go on to Intune, where the move plan then works setting by setting.](../../images/diagrams/b02-identity/art/ch08-gpo-analysis.png){#fig-ch08-gpo-analysis fig-alt="Left to right. A gray card, Get-GPO -All, Inventory, records name, GUID, status, owner and WMI filter. It feeds two gray cards: Get-GPOReport, XML and HTML reports, one pair per GPO; and Get-GPInheritance, Links and inheritance, with order, enforced, enabled and blocked. Both feed a red card, Unlinked or empty, retire, do not migrate. The reports also feed an orange card, Overlapping settings, resolve before migration, and a green card, Live settings, decomposed by policy area. A blue arrow leads from live settings to a blue card, Intune, Group Policy analytics, MDM support per setting. A dashed arrow also runs from overlapping settings to Group Policy analytics."}
 
 ## Unit 3: The library, the linter and the sync
 

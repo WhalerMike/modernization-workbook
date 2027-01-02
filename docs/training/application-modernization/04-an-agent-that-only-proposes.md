@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 18"
 series-order: 4
 review-status: approved
-reviewed-sha256: 0dbda6efee642ec954a236871ffb7023079db1a1799ad00de6b01ca9b74b93f4
-last-reviewed: 2026-12-02
+reviewed-sha256: 249addca2f48d63b1432bc0045efeb57499fef0dc51031f401c44ee19d43c9b8
+last-reviewed: 2027-01-01
 ---
 # Module 4: An agent that only proposes {.unnumbered}
 
 *Part of the [Application Modernization learning path](index.md). Book 18, [Chapter 05](../../books/b18-application-modernization/05-generative-and-agentic-ai.md). Workbook [Chapter 04](../../project-plans/developer-workbooks/application-modernization/04-an-agent-that-only-proposes.md). About 55 minutes.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-am-04-opening.png){#fig-tr-am-04-opening fig-alt="The AI Asks. A Person Decides. Module 4. It can write an idea. It cannot say yes to it. Step 1, AI reads the case: Only with the tools we gave it. Step 2, AI writes an idea: 'Send this one back' Step 3, A person reads it: Yes or no. Step 4, Now it changes: And we write down who said yes. It asks for a tool we did not give it? The answer is no. And we write that down too. The idea shown is an example."}
 
 ## Introduction (3 minutes)
 

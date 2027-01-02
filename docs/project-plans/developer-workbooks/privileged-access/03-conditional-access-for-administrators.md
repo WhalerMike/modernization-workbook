@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: b94cc046448a6db8a4cc74982fa0a1a230fae32e10a4f9e3e63628dffd3cae99
-last-reviewed: 2026-12-02
+reviewed-sha256: 43bef0bcef9a91844a0df9644a51c2f952edf07f0808c5075647247756c7d638
+last-reviewed: 2027-01-01
 ---
 # Chapter 03 — Conditional Access for Administrators and the Activation Gate
 
@@ -33,6 +33,8 @@ The policies behind the plan's tasks A1.5, A2.3, A2.5 and A2.6: phishing-resista
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-pa-03-opening.png){#fig-dw-pa-03-opening fig-alt="Rules for Administrators: Chapter 3. Kept in files, and only watching at first. It reads: Your rules, as files. Strong sign-in only; Ask before you get power. It checks: Before they go in. Are they safe?; What will change? You get: A rule that only watches. See who it would block; Then turn it on. Turned on with no test? You may lock out every administrator, and yourself. The rules are Conditional Access policies, created report-only."}
 
 ## Goal and audience
 

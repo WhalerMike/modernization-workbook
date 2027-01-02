@@ -10,8 +10,9 @@ status: draft
 lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-06-16
-review-status: pending
-last-reviewed: 2026-12-16
+review-status: approved
+reviewed-sha256: d59d1a4eda901842af27f2445e8aa40b59830a0f5f98923e09fdf2ac4b52f890
+last-reviewed: 2027-01-01
 ---
 # Chapter 02 — The Source Register
 
@@ -21,6 +22,8 @@ last-reviewed: 2026-12-16
 ## In this chapter
 The code behind the guide's [G2 Plan each source](../../../books/guides/sentinel-implementation.md#step-2-plan-each-source). `Invoke-SnRegister` checks the register before anyone approves it. Lab 1 finds five mistakes in a first draft. Lab 2 checks a register of your own.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sen-02-opening.png){#fig-dw-sen-02-opening fig-alt="Is the List Any Good? Chapter 2. Check it before someone signs it. It reads: A row for each log. Who owns it?; How long may it be quiet? It checks: Is each row real?. Is a rule reading it?; Do we keep it long enough? You get: Ready to sign, or not. With what to fix. The list only knows what you told it: What did you forget to write down?"}
 
 ## Goal and audience
 
