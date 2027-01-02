@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="648" viewBox="0 0 1536 648" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">&quot;Zero&quot; or &quot;We Did Not Look&quot;? They are not the same.</title>
+<desc id="figure-desc">&quot;Zero&quot; or &quot;We Did Not Look&quot;? They are not the same. 0: We looked at everyone. Nobody was late; That is good news. Not measured: We did not look. It could be 0; It could be 50. Never write 0 for &quot;we did not look&quot;: That is how a problem stays hidden.</desc>
+<metadata id="figure-record">
+  <fmw:id>training/tr-hri-07-zero</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/training/hr-driven-identity/07-drift-and-evidence.md</fmw:used-in>
+  <fmw:source>docs/training/hr-driven-identity/07-drift-and-evidence.md</fmw:source>
+</metadata>
+<defs><linearGradient id="hG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f8d59"/><stop offset="1" stop-color="#076540"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="hO" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c86f00"/><stop offset="1" stop-color="#944f00"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient></defs>
+<rect id="background" width="1536" height="648" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">&quot;Zero&quot; or &quot;We Did Not Look&quot;?</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">They are not the same.</text>
+</g>
+<g id="0" data-name="0">
+<rect x="35" y="136" width="718" height="333" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="716" height="331.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="716" height="330" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<path d="M36 198V144a10 10 0 0 1 10-10H742a10 10 0 0 1 10 10V198Z" fill="url(#hG)"/>
+<text x="56" y="175.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff">0</text>
+<g id="icon-fluent-checkmark-circle-48-filled-1" data-fmw-icon="fluent/checkmark_circle_48_filled.svg" data-fmw-icon-sha256="463e7378c36160f3da68916d4ccb08e54837a4ac16f7e50ebfdbed64b0e7e811" transform="translate(55.01 260.01) scale(2.95800)" fill="url(#ci-green)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m8.63 13.62a1.25 1.25 0 0 0-1.66-.1l-.1.1-10.12 10.11-3.62-3.61a1.25 1.25 0 0 0-1.85 1.66l.09.1 4.5 4.5c.45.46 1.17.49 1.66.1l.1-.1 11-11c.5-.48.5-1.28 0-1.76"/></g>
+<text x="220" y="240" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#076540">We looked at everyone</text>
+<circle cx="227" cy="272.76" r="4.76" fill="#0a7a4b"/>
+<text x="246.6" y="282" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="400" fill="#1f2a44">Nobody was late</text>
+<circle cx="227" cy="319.24" r="4.76" fill="#0a7a4b"/>
+<text x="246.6" y="328.48" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="400" fill="#1f2a44">That is good news</text>
+</g>
+<g id="not-measured" data-name="not-measured">
+<rect x="783" y="136" width="718" height="333" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="784" y="135.5" width="716" height="331.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="784" y="134" width="716" height="330" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<path d="M784 198V144a10 10 0 0 1 10-10H1490a10 10 0 0 1 10 10V198Z" fill="url(#hO)"/>
+<text x="804" y="175.36" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#fff">Not measured</text>
+<g id="icon-fluent-question-circle-48-filled-1" data-fmw-icon="fluent/question_circle_48_filled.svg" data-fmw-icon-sha256="9c618d0b6fa59c45781639146d1cb1ac03cc94fe1765c6768c63b7ffd3d646ca" transform="translate(803.01 260.01) scale(2.95800)" fill="url(#ci-orange)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m.25 28a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3m0-19A6.37 6.37 0 0 0 18 19.25a1.25 1.25 0 0 0 2.47.25l.02-.12.02-.32a3.9 3.9 0 0 1 3.74-3.56A3.87 3.87 0 0 1 28 19.25c0 1.19-.42 2.04-1.62 3.4l-.2.23-1.03 1.1c-1.64 1.77-2.32 2.99-2.31 4.78a1.25 1.25 0 0 0 2.44.35l.03-.12.02-.12v-.13l.01-.16c.04-.8.4-1.49 1.28-2.5l.19-.22 1.01-1.08c1.91-2.06 2.68-3.41 2.68-5.53A6.36 6.36 0 0 0 24.25 13"/></g>
+<text x="968" y="240" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="700" fill="#a04a00">We did not look</text>
+<circle cx="975" cy="272.76" r="4.76" fill="#d96a10"/>
+<text x="994.6" y="282" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="400" fill="#1f2a44">It could be 0</text>
+<circle cx="975" cy="319.24" r="4.76" fill="#d96a10"/>
+<text x="994.6" y="328.48" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="400" fill="#1f2a44">It could be 50</text>
+</g>
+<g id="never-write-0-for-we-did-not-look-36-500" data-name="never-write-0-for-we-did-not-look-36-500">
+<rect x="35" y="502" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="501.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="500" width="1464" height="126" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(48.86 514.86) scale(1.92270)" fill="url(#ci-red)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="152" y="570.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616">Never write 0 for &quot;we did not look&quot;</text>
+<text x="152" y="607.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">That is how a problem stays hidden</text>
+</g>
+</svg>

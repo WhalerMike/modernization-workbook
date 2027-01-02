@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="638" viewBox="0 0 1536 638" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Server Settings You Can Repeat</title>
+<desc id="figure-desc">Server Settings You Can Repeat: Module 5. Build it twice, and get the same thing twice. Step 1, Write the settings: In a file. Step 2, Build the package. Step 3, Clean it: Take out your name and your PC&#x27;s name. Step 4, Check it: Is it on our list? Step 5, Send it out: Azure Policy does that. Why clean it? So two builds match, and nobody else reads your name.</desc>
+<metadata id="figure-record">
+  <fmw:id>training/tr-adm-05-opening</fmw:id>
+  <fmw:status>draft</fmw:status>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/training/attribute-driven-migration/05-machine-configuration.md</fmw:used-in>
+  <fmw:source>docs/training/attribute-driven-migration/05-machine-configuration.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="638" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Server Settings You Can Repeat</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Module 5. Build it twice, and get the same thing twice.</text>
+</g>
+<g id="write-the-settings-134" data-name="write-the-settings-134">
+<rect x="35" y="136" width="266" height="323" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="264" height="321.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="264" height="320" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="74" cy="174" r="25" fill="#5b6f8c"/>
+<text x="74" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<g id="icon-fluent-code-24-filled-1" data-fmw-icon="fluent/code_24_filled.svg" data-fmw-icon-sha256="99df95507dba8f1c4de8e32c96795c7020cdab2e5cdedd763ba6f70d6e1df82b" transform="translate(113.57 177.57) scale(4.53560)" fill="url(#ci-slate)"><path d="M14.04 1.71a1 1 0 0 1 1.92.58l-6 20a1 1 0 0 1-1.92-.58zM6.3 6.3a1 1 0 0 1 1.42 1.42L3.4 12l4.3 4.3a1 1 0 0 1-1.42 1.4l-5-5a1 1 0 0 1 0-1.4zm10 0a1 1 0 0 1 1.42 0l5 5a1 1 0 0 1 0 1.42l-5 5a1 1 0 0 1-1.42-1.42L20.6 12l-4.3-4.3a1 1 0 0 1 0-1.4"/></g>
+<text x="168" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#33475f" text-anchor="middle">Write the settings</text>
+<text x="168" y="367.9" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44" text-anchor="middle">In a file</text>
+</g>
+<g id="build-the-package-134" data-name="build-the-package-134">
+<rect x="335" y="136" width="266" height="323" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="336" y="135.5" width="264" height="321.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="336" y="134" width="264" height="320" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<circle cx="374" cy="174" r="25" fill="#1158dc"/>
+<text x="374" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<g id="icon-fluent-archive-48-filled-1" data-fmw-icon="fluent/archive_48_filled.svg" data-fmw-icon-sha256="fc7bf5cb388bd6c247e787641ed08f9ac109e23b4023ac67b8e17b03b8dc6469" transform="translate(413.57 177.57) scale(2.26780)" fill="url(#ci-blue)"><path d="M8 17.4q.48.1 1 .1h30q.52 0 1-.1v18.35C40 39.2 37.2 42 33.75 42h-19.5A6.25 6.25 0 0 1 8 35.75zM20.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5zM39 6a3 3 0 0 1 3 3v3.5a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/></g>
+<text x="468" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8" text-anchor="middle">Build the package</text>
+<text x="468" y="367.9" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44" text-anchor="middle"></text>
+</g>
+<g id="clean-it-134" data-name="clean-it-134">
+<rect x="635" y="136" width="266" height="323" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="636" y="135.5" width="264" height="321.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="636" y="134" width="264" height="320" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<circle cx="674" cy="174" r="25" fill="#d96a10"/>
+<text x="674" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(722 186) scale(1.92)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#cf5200" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#cf5200" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="768" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#a04a00" text-anchor="middle">Clean it</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" text-anchor="middle"><tspan x="768" y="367.9" font-weight="400" fill="#1f2a44">Take out your name</tspan><tspan x="768" y="397.34" font-weight="400" fill="#1f2a44">and your PC&#x27;s name</tspan></text>
+</g>
+<g id="check-it-134" data-name="check-it-134">
+<rect x="935" y="136" width="266" height="323" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="936" y="135.5" width="264" height="321.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="936" y="134" width="264" height="320" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<circle cx="974" cy="174" r="25" fill="#6a35e0"/>
+<text x="974" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<g id="icon-list-1" data-fmw-original="fmw:color:list" transform="translate(1022 186) scale(1.92)"><rect x="7" y="3" width="34" height="42" rx="4" fill="url(#ci-purple)"/><path d="M12.5 13L15 15.5L19.5 10.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 13H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 24L15 26.5L19.5 21.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 24H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M12.5 35L15 37.5L19.5 32.5" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M24 35H35" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1068" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#5a1fcf" text-anchor="middle">Check it</text>
+<text x="1068" y="367.9" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44" text-anchor="middle">Is it on our list?</text>
+</g>
+<g id="send-it-out-134" data-name="send-it-out-134">
+<rect x="1235" y="136" width="266" height="323" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1236" y="135.5" width="264" height="321.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1236" y="134" width="264" height="320" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<circle cx="1274" cy="174" r="25" fill="#0a7a4b"/>
+<text x="1274" y="183" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.56" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(1322 186) scale(1.92)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-green)"/></g>
+<text x="1368" y="328" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#076540" text-anchor="middle">Send it out</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" text-anchor="middle"><tspan x="1368" y="367.9" font-weight="400" fill="#1f2a44">Azure Policy does</tspan><tspan x="1368" y="397.34" font-weight="400" fill="#1f2a44">that</tspan></text>
+</g>
+<g id="why-clean-it-36-490" data-name="why-clean-it-36-490">
+<rect x="35" y="492" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="491.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="490" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-lock-closed-48-filled-1" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(48.86 504.86) scale(1.92270)" fill="url(#ci-purple)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text x="152" y="560.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Why clean it?</text>
+<text x="152" y="597.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">So two builds match, and nobody else reads your name</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M303 294L318.7 294" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M316.5 283.0L333.0 294.0L316.5 305.0Z" fill="#5b6f8c"/>
+<path d="M603 294L618.7 294" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M616.5 283.0L633.0 294.0L616.5 305.0Z" fill="#5b6f8c"/>
+<path d="M903 294L918.7 294" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M916.5 283.0L933.0 294.0L916.5 305.0Z" fill="#5b6f8c"/>
+<path d="M1203 294L1218.7 294" stroke="#5b6f8c" stroke-width="6" fill="none" stroke-linejoin="round"/>
+<path d="M1216.5 283.0L1233.0 294.0L1216.5 305.0Z" fill="#5b6f8c"/>
+</g>
+</svg>
