@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-27
 review-status: approved
-reviewed-sha256: 166dfb520c9a0f6f578e7ffb03b9e9fe88cecfb94ae0e28f097ee47531c1709a
-last-reviewed: 2027-01-01
+reviewed-sha256: 8aecb2b0721a5cafe0aba9cbce7e22f3153e4903a58721e07e15c36c07e2acc4
+last-reviewed: 2027-01-02
 ---
 # Chapter 05 — The Request Pipeline and the One-Time Secret
 
@@ -536,4 +536,4 @@ KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines it
 [^ht05-dpapi]: Microsoft Learn, "ProtectedData Class," <https://learn.microsoft.com/dotnet/api/system.security.cryptography.protecteddata> (read November 28, 2026).
 [^ht05-env]: Microsoft Learn, "about_Environment_Variables," <https://learn.microsoft.com/powershell/module/microsoft.powershell.core/about/about_environment_variables> (read November 28, 2026).
 [^ht05-oscal]: National Institute of Standards and Technology, SP 800-53 Rev. 5 OSCAL catalog, release 5.2.0, <https://github.com/usnistgov/oscal-content/blob/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json> (read November 9, 2026; carried from *Building Provider Notices*).
-[^ht05-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/providers/20x/key-security-indicators/> (read November 9, 2026; carried from *Building Provider Notices*).
+[^ht05-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/reference/key-security-indicators/> (read November 9, 2026; carried from *Building Provider Notices*).

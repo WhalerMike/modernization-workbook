@@ -12,8 +12,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 03"
 review-status: approved
-reviewed-sha256: 58c887631d46ad21ca86d390f8a907aa3e99253ffc5daa7803a51c8c6b4d10f2
-last-reviewed: 2027-01-01
+reviewed-sha256: d3f3dff28797af93c4f39a4fc30c9a7353884a39ab2a89adb46f1ba6e2f00a00
+last-reviewed: 2027-01-02
 ---
 # HR-Driven Identity: An Implementation Guide
 
@@ -502,7 +502,7 @@ From Lab 1 of [Chapter 05 — Certificate-Based Authentication Checks](../../pro
 
 The leaver blocks first, then revokes credentials, devices and access in parallel, reconciles, and disposes of the object last ([Book 03, Chapter 09](../b03-hr-identity/09-credentials-and-certificates.md#the-canonical-leaver-sequence)). This gate configures that order and proves the timing.
 
-![The order of a separation.](../../images/diagrams/guides/art/hri-impl-block-first.png){#fig-hri-impl-block-first fig-alt="Block First. Clean Up After. When someone leaves, the order matters. Step 1, Block: Turn off the account. End every session. Step 2, Take back: The card, the PC, the access. Step 3, Check: Is it really off? Read it back. Step 4, Delete: Last of all. HR told us late? More than three days late, and the timer skips them. Look for these each day."}
+![The order of a separation.](../../images/diagrams/guides/art/hri-impl-block-first.png){#fig-hri-impl-block-first fig-alt="Block First. Clean Up After. When someone leaves, the order matters. Step 1, Block: Turn off the account. End every session. Step 2, Take back: The card, the PC, the access. Step 3, Check: Is it really off? Read it back. Step 4, Delete: Last of all. HR told us late? The timer may skip them. Look for late entries each day."}
 
 **Prerequisites.** Gates 1, 3 and 5. The Intune and card-system custom task extensions built ([Book 19, Chapter 05](../b19-developer-workbook/05-lifecycle-workflows-custom-extensions.md); [examples/lifecycle-extensions](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/lifecycle-extensions)).
 
@@ -512,7 +512,7 @@ The leaver blocks first, then revokes credentials, devices and access in paralle
 2. **Time the leave date late in the day**, and size the tenant schedule so the block lands within the approved interval; the interval includes the schedule ([Book 03, Chapter 08](../b03-hr-identity/08-joiner-mover-leaver.md#triggers-and-schedule)).
 3. **Coordinate the two writers.** The pipeline sends `active` false no later than the leaver workflow's first run, so a later re-send can't undo the disable ([pipeline guide, sequences](hcm-entra-implementation.md#the-sequences)).
 4. **Build the emergency path.** Out-of-band block at once, then the on-demand workflow running the same sequence, never a shorter one; on-demand runs are a change, behind PIM approval ([Book 03, Chapter 08](../b03-hr-identity/08-joiner-mover-leaver.md#emergency-termination)).
-5. **Catch late separations.** A separation entered more than three days after its effective date misses the scheduled trigger; report them and run them on demand ([Book 03, Chapter 08](../b03-hr-identity/08-joiner-mover-leaver.md#triggers-and-schedule)).
+5. **Catch late separations.** A new workflow on the time-based trigger has no automatic catch-up: give it a **Within** range that covers HR's normal delay, such as seven days. A separation entered later than that range (or than three days, in a workflow created before Microsoft's change) misses the scheduled trigger; report them and run them on demand ([Book 03, Chapter 08](../b03-hr-identity/08-joiner-mover-leaver.md#triggers-and-schedule)).
 6. **Verify the block by reading it back.** A disabled account with unrevoked sessions, or a failed card revocation, is an incident. Privileged leavers need their own verified path, because the disable task doesn't support users with role assignments ([Appendix A, Partial leavers](../b03-hr-identity/appendix-a-lifecycle-rules.md#partial-leavers)).
 7. **Dispose last, under the disposition rule.** Retire or wipe devices before deleting the user; for synced users the delete happens in AD ([Book 03, Chapter 08](../b03-hr-identity/08-joiner-mover-leaver.md#deletion)).
 8. **Reach the other tracks.** The leaver hands sponsored service accounts and agents to the non-person track ([non-person guide, Step 6](non-person-identity-implementation.md#step-6-run-the-lifecycle); [Book 03, Chapter 08](../b03-hr-identity/08-joiner-mover-leaver.md#one-leaver-reaches-four-tracks)).
@@ -689,7 +689,7 @@ A finding this page addresses is ready for closure when every applicable state h
 | **`memberOf` in an assignment rule** | From November 3, 2026, the policy is quarantined and stops adding and removing assignments[^hri-auto] | Learn's read-only scan; rebuild on coded slots (Gate 4) |
 | **Overlapping automatic policies** | A user in two policies, or moving between them, can lose access[^hri-auto] | One automatic policy per package |
 | **On-demand runs** | They ignore scope and execution limits ([Book 03, Chapter 08](../b03-hr-identity/08-joiner-mover-leaver.md#guardrails-at-agency-scale)) | PIM approval, a second person, logged as a change |
-| **Late HR entry** | Past three days, the scheduled trigger skips the user | VK-HR-05; on-demand catch-up; HR timeliness as a control |
+| **Late HR entry** | Past the trigger's range, the scheduled workflow skips the user; new workflows have no automatic three-day catch-up | VK-HR-05; on-demand catch-up; HR timeliness as a control |
 | **Two writers of account state** | A late `active` true undoes the workflow's disable | Gate 1's register; the pipeline sends false first |
 | **The pass that never arrives** | The TAP task fails for a user with existing methods, sign-ins or role assignments[^hri-tap-task] | A separate rehire path; the help desk procedure as backstop |
 | **Unreachable CRL** | CBA fails for every certificate from that CA[^hri-crl] | Highly available HTTP endpoints; monitor download time and size |

@@ -4,10 +4,10 @@ subtitle: "Every source the slides and videos link to: one permanent row each, u
 description: "The Federal Modernization Workbook's register of the sources its slides and videos link to, each with a permanent address, a link to the original, its revision history and its latest weekly check."
 doc-type: reference
 fmw-eyebrow: "Reference"
-date-modified: 2026-12-10
+date-modified: 2027-01-02
 review-status: approved
-reviewed-sha256: ab119acf1ba9f354405fbf0284a04edb2ab7577f755b39e6d99ebc7fce635108
-last-reviewed: 2027-01-01
+reviewed-sha256: dd7862cec5ca420a386a755337e4ff13e3bad8cf49b541fdcca66a51d10a4d75
+last-reviewed: 2027-01-02
 ---
 
 # Source Register {.unnumbered}
@@ -128,7 +128,7 @@ This register lists 805 sources. A slide or a video description links to a sourc
 | [FedRAMP Security Decision Record](https://fedramp.gov/2026/providers/20x/rules/security-decision-record/){#fedramp-security-decision-record} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="fedramp-security-decision-record"} |
 | [FedRAMP Significant Change Notification](https://www.fedramp.gov/2026/reference/significant-change-notification/){#fedramp-significant-change} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="fedramp-significant-change"} |
 | [Important Dates for the Consolidated Rules for 2026](https://www.fedramp.gov/2026/timeline/){#important-dates-for-the-consolidated-rules} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="important-dates-for-the-consolidated-rules"} |
-| [Key Security Indicators](https://www.fedramp.gov/2026/providers/20x/key-security-indicators/){#fedramp-ksi} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="fedramp-ksi"} |
+| [Key Security Indicators](https://www.fedramp.gov/2026/reference/key-security-indicators/){#fedramp-ksi} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="fedramp-ksi"} |
 | [Using a FedRAMP Certified Cloud Service](https://www.fedramp.gov/2026/agencies/use/){#using-a-fedramp-certified-cloud-service} | Active | November 5, 2026 | [Not read yet]{.fmw-scan data-source="using-a-fedramp-certified-cloud-service"} |
 
 ## Federal Emergency Management Agency
@@ -976,6 +976,7 @@ This register lists 805 sources. A slide or a video description links to a sourc
 
 | Date | Source | Change |
 |---|---|---|
+| January 2, 2027 | [Key Security Indicators](#fedramp-ksi) | Moved: FedRAMP removed the 20x provider pages (404 since the source watch of 2026-12-07); the indicators are on one reference page, with the same 46 indicators |
 | December 10, 2026 | [FedRAMP Marketplace: Microsoft 365 GCC](#fedramp-marketplace-mso365mt) | Moved: the GCC package is now MSO365MTA (FedRAMP Certified, Class D, October 19, 2026); the MSO365MT page returns 404 |
 | December 10, 2026 | 4 sources | Added: cited in Book 02, Chapter 09, for diagnosing an object that isn't syncing |
 | December 10, 2026 | [Microsoft Entra Connect: Troubleshoot errors during synchronization](#entra-connect-tshoot-sync-errors) | Added: cited in Book 02, Chapter 10, for synchronization errors |

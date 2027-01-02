@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-27
 review-status: approved
-reviewed-sha256: 83a6a67bd3797f318af79c10aac731f6772cf91e48a06cfa6b2497f14e8c4714
-last-reviewed: 2027-01-01
+reviewed-sha256: ded80acf82f6c4aac7737942db1d850e719c20757b39580062022063790c6439
+last-reviewed: 2027-01-02
 ---
 # Chapter 01 — The Typed Change
 
@@ -484,4 +484,4 @@ KSIs are FedRAMP 20x indicators for cloud service providers. The agency lines th
 [^ht01-deployments]: Microsoft Learn, "National cloud deployments" (GCC continues using the worldwide endpoints), <https://learn.microsoft.com/graph/deployments> (read November 9, 2026; carried from *Building Provider Notices*).
 [^ht01-activate]: Microsoft Learn, "Create roleAssignmentScheduleRequests," Example 2, a user activating their eligible role, and the multifactor authentication requirement, <https://learn.microsoft.com/graph/api/rbacapplication-post-roleassignmentschedulerequests?view=graph-rest-1.0> (read November 27, 2026; carried from *Building Privileged Access*, Chapter 08).
 [^ht01-oscal]: National Institute of Standards and Technology, SP 800-53 Rev. 5 OSCAL catalog, release 5.2.0, <https://github.com/usnistgov/oscal-content/blob/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json> (read November 9, 2026; carried from *Building Provider Notices*).
-[^ht01-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/providers/20x/key-security-indicators/> (read November 9, 2026; carried from *Building Provider Notices*).
+[^ht01-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/reference/key-security-indicators/> (read November 9, 2026; carried from *Building Provider Notices*).

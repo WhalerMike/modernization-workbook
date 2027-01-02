@@ -90,7 +90,7 @@ Three consequences of this model matter for governance.
 
 Agent identities appear in a tenant whether or not anyone planned for them. Microsoft documents several sources:[^c04-governance][^c04-what-agent][^c04-creation-channels]
 
-- **Microsoft Copilot Studio.** Agents can be configured to get an agent identity automatically; Microsoft labels the automatic creation setting as preview.
+- **Microsoft Copilot Studio.** New agents get an agent identity automatically, with no opt-in setting. Some older agents still use service principals; Microsoft offers a platform migration for them.[^c04-migrate-cs]
 - **Microsoft Foundry.** The first agent in a project gets a default blueprint and agent identity shared by the project's agents; publishing an agent gives it its own blueprint and agent identity. Until an agent is published, its activity is attributed to an identity it shares with its neighbors.
 - **Azure App Service and Azure Functions** can be configured to run an app as an agent with an agent identity.
 - **Microsoft's own agents**, such as the Conditional Access optimization agent, run under agent identities in the tenant.
@@ -201,7 +201,7 @@ The last two rows are where most of the risk sits. A vendor-hosted AI service re
 [^c04-wid-faq]: Microsoft Learn, "Frequently asked questions about Microsoft Entra Workload ID," free and Premium capabilities, <https://learn.microsoft.com/entra/workload-id/workload-identities-faqs> (accessed Oct 21, 2026).
 [^c04-mi]: Microsoft Learn, "What is managed identities for Azure resources?," sections What are managed identities, Managed identity types, and Use managed identity as a Federated Identity Credential, <https://learn.microsoft.com/entra/identity/managed-identities-azure-resources/overview> (accessed Oct 21, 2026).
 [^c04-wif]: Microsoft Learn, "Workload identity federation concepts," sections Supported scenarios and How it works, <https://learn.microsoft.com/entra/workload-id/workload-identity-federation> (accessed Oct 21, 2026).
-[^c04-migrate-cs]: Microsoft Learn, "Recreate Copilot Studio agents in Microsoft Entra Agent ID," introduction (legacy Copilot Studio service principals treated as standard applications), <https://learn.microsoft.com/entra/agent-id/migrate-copilot-studio-agents-to-agent-id> (accessed Nov 9, 2026).
+[^c04-migrate-cs]: Microsoft Learn, "Recreate Copilot Studio agents in Microsoft Entra Agent ID," introduction (legacy Copilot Studio service principals treated as standard applications), <https://learn.microsoft.com/entra/agent-id/migrate-copilot-studio-agents-to-agent-id> (accessed Jan 2, 2027).
 [^c04-migrate-custom]: Microsoft Learn, "Migrate custom app registrations to Agent ID," introduction (agents on standard app registrations authenticate like any other application), <https://learn.microsoft.com/entra/agent-id/migrate-custom-app-registrations-to-agent-id> (accessed Nov 9, 2026).
 [^c04-disable]: Microsoft Learn, "Disable agent identities in your tenant," Types of identities used by AI agents, <https://learn.microsoft.com/entra/agent-id/disable-agent-identities> (accessed Oct 21, 2026).
 [^c04-protocols]: Microsoft Learn, "Authentication protocols in agents," sections "Core protocol patterns" (on behalf of users, as their own agent identity, as their own user account) and "Oauth protocols," <https://learn.microsoft.com/entra/agent-id/agent-oauth-protocols> (accessed Nov 9, 2026).

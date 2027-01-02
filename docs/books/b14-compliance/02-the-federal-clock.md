@@ -48,7 +48,7 @@ The statute gives CISA, through the Secretary of Homeland Security, two directiv
 
 FedRAMP's Consolidated Rules for 2026 launched on June 25, 2026. FedRAMP publishes their schedule on a single page, and these are the dates as it gives them today:[^c02-fr-timeline]
 
-| Date | What happens | Status on October 21, 2026 |
+| Date | What happens | Status on January 2, 2027 |
 |---|---|---|
 | July 4, 2026 | Optional early adoption: all stakeholders "should begin incrementally adopting or transitioning" | Passed |
 | July 6, 2026 | Initial Implementation Marketplace listings open | Passed |
@@ -56,15 +56,15 @@ FedRAMP's Consolidated Rules for 2026 launched on June 25, 2026. FedRAMP publish
 | August 3, 2026 | 20x Class A pipeline opens | Passed |
 | August 10, 2026 | Temporary Rev5 Program Certification pipelines open for Classes B and C (Ready conversion and lost sponsor) | Passed |
 | August 31, 2026 | 20x Class B and C pipeline opens | Passed |
-| December 7, 2026 | Vulnerability Detection and Response (VDR) and Vulnerability Evaluation and Reporting (VER) rules mandatory | Ahead |
-| January 1, 2027 | The Consolidated Rules take mandatory effect for all stakeholders | Ahead |
+| December 7, 2026 | Vulnerability Detection and Response (VDR) and Vulnerability Evaluation and Reporting (VER) rules mandatory | In effect |
+| January 1, 2027 | The Consolidated Rules take mandatory effect for all stakeholders | In effect |
 | June 11, 2027 | No new Rev5 certification applications accepted | Ahead |
 
 The December 7 date comes from a separate notice. FedRAMP brought the VDR and VER rules forward from a planned June 1, 2027 adoption to December 7, 2026, to line up with CISA's BOD 26-04. Providers that aren't yet following the rules can keep their certification under a corrective action plan through March 7, 2027; after that, FedRAMP says certification is revoked for offerings that don't follow them.[^c02-ntc0014] FedRAMP states that, based on confirmation with CISA, providers following the VDR and VER rules will meet or exceed BOD 26-04's expectations.[^c02-ntc0014] <!-- claims-ok: FedRAMP's statement, attributed -->
 
 Two corrections to how these dates are often quoted, including in the program's earlier sources:
 
-- **January 1, 2027 doesn't close Rev5 to new applications.** FedRAMP keeps accepting new Rev5 certification applications until June 11, 2027. January 1 is when the 2026 rules take mandatory effect for all stakeholders, and FedRAMP notes that specific applicability and effective dates vary in certain areas.[^c02-fr-timeline]
+- **January 1, 2027 doesn't close Rev5 to new applications.** FedRAMP keeps accepting new Rev5 certification applications until June 11, 2027. January 1 is when the 2026 rules took mandatory effect for all stakeholders, and FedRAMP notes that specific applicability and effective dates vary in certain areas.[^c02-fr-timeline]
 - **None of these dates is an agency submission window.** The Class B and C pipeline that opened on August 31, 2026 is where providers of moderate services apply. An agency doesn't submit into it. The agency's date is the one on which its providers' certification evidence starts arriving in the new form, and from then its obligation is to review it: providers supply an Ongoing Certification Report every three months, and agencies "MUST review each Ongoing Certification Report."[^c02-fr-ccm] [Book 10, Chapter 03](../b10-cloud-boundary/03-what-changed-at-fedramp.md) covers what changed for the boundary, and [Book 13, Chapter 11](../b13-governance/11-reciprocity-and-one-authorization.md) how the agency reuses the evidence.
 
 The program's earlier executive brief also said that from January 1, 2027 "all ConMon evidence must be machine-readable KSI format." That overstates the rule. The Key Security Indicators bind providers. The agency's own continuous monitoring is governed by OMB Circular A-130 and control CA-7, as [Chapter 01](01-proof-not-a-promise.md) sets out. Structuring the agency's own evidence on the same machine-readable model is the workbook's recommended design choice, made so that inherited and agency evidence can be read together. It is not a federal deadline.
@@ -188,7 +188,7 @@ Vendor support dates aren't federal deadlines, and [Book 00, Chapter 01](../b00-
 
 ![The compliance and authorization dates as of October 21, 2026: what has passed and is still in force, what falls in the next six months, and what runs from mid-2027 to 2035. Each goes into one dated register that the program re-verifies at every gate.](../../images/diagrams/b14-compliance/art/ch02-the-clock-ahead.png){#fig-ch02-the-clock-ahead fig-alt="The dates to put on your calendar, for the agency, checked against the sources on October 21, 2026. February 5, 2027: old edge devices on CISA's list are gone, BOD 26-02. February 16, 2027: logging level 2, M-26-14. March 7, 2027: check your providers, because their FedRAMP grace period for the vulnerability rules ends. July 6, 2027: logging level 3, M-26-14. August 5, 2027: all old edge devices are gone, BOD 26-02. January 2, 2030: everything can use TLS 1.3, M-26-15. December 31, 2030: quantum risk is cut as far as you can, M-26-15. Every January to March, update the list of cloud tenants under BOD 25-01. Some dates are counted from a stated number of days, so check the source before you rely on one. Dates before 2027 are in the chapter's tables."}
 
-Counted from October 21, 2026, the dates that still lie ahead are these. Dates marked as counted are the program's arithmetic from a stated period.
+These are the dates from October 21, 2026 on, when this table was first counted; those before January 2, 2027 have now passed and stay in force. Dates marked as counted are the program's arithmetic from a stated period.
 
 | Date | Instrument | Binds | What the agency needs to show |
 |---|---|---|---|

@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-27
 review-status: approved
-reviewed-sha256: aea5ab7131affdeeaf18d7df257bc79eea4ff83a5e301feaa4df1f8f21f7066e
-last-reviewed: 2027-01-01
+reviewed-sha256: 517a38032b40befb675872efb65e463b0d102a9d1ce22c0af6a5ab0bdc33679f
+last-reviewed: 2027-01-02
 ---
 # Chapter 06 — Deploying to Test and Production
 
@@ -446,4 +446,4 @@ Not yet specified: whether the one-time task loads the gMSA's profile so DPAPI c
 [^ht06-isc-authz]: SailPoint Developer, "Authentication" (personal access tokens) and "Authorization" (a token's scopes inside its user's level), <https://developer.sailpoint.com/docs/api/authentication> and <https://developer.sailpoint.com/docs/api/authorization> (read November 28, 2026).
 [^ht06-icacls]: Microsoft Learn, "icacls," <https://learn.microsoft.com/windows-server/administration/windows-commands/icacls> (carried from *Building Provider Notices*, Chapter 08; the grants are design guidance).
 [^ht06-oscal]: National Institute of Standards and Technology, SP 800-53 Rev. 5 OSCAL catalog, release 5.2.0, <https://github.com/usnistgov/oscal-content/blob/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json> (read November 9, 2026; carried from *Building Provider Notices*).
-[^ht06-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/providers/20x/key-security-indicators/> (read November 9, 2026; carried from *Building Provider Notices*).
+[^ht06-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/reference/key-security-indicators/> (read November 9, 2026; carried from *Building Provider Notices*).

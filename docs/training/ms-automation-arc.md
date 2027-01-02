@@ -9,8 +9,8 @@ research-book: "Books 05, 06"
 series-order: 4
 date-modified: 2026-11-25
 review-status: approved
-reviewed-sha256: e6eea76a9b5493bec27644a0e1cb559d05f1da7008f8ac2dab41d63e6034a768
-last-reviewed: 2027-01-01
+reviewed-sha256: 77728e51ca01af4ab074e326bfe71de8eabc8379416f4c9bb3bce4310b58cbf8
+last-reviewed: 2027-01-02
 ---
 # Microsoft Automation, Module 4: Azure Arc through Azure Resource Manager and Resource Graph {.unnumbered}
 
@@ -1251,7 +1251,7 @@ Related: [Module 1: Foundations](ms-automation-foundations.md), [Module 3: Intun
 
 [^m4-lastlogon]: Microsoft Learn, "Last-Logon-Timestamp attribute" (updated only when older than `msDS-LogonTimeSyncInterval`, initially 14 days less a random part of 5 days; in the global catalog from Windows Server 2008), <https://learn.microsoft.com/en-us/windows/win32/adschema/a-lastlogontimestamp>, accessed November 25, 2026.
 
-[^m4-ksipiy]: FedRAMP, "Policy and Inventory," Key Security Indicators, *Consolidated Rules for 2026* (KSI-PIY-GIV, Generating Inventories; related controls include CM-8, CM-8(1), CM-8(2) and CM-8(4)), <https://fedramp.gov/2026/providers/20x/key-security-indicators/policy-and-inventory/>, accessed November 25, 2026.
+[^m4-ksipiy]: FedRAMP, "Policy and Inventory," Key Security Indicators, *Consolidated Rules for 2026* (KSI-PIY-GIV, Generating Inventories; related controls include CM-8, CM-8(1), CM-8(2) and CM-8(4)), <https://www.fedramp.gov/2026/reference/key-security-indicators/#policy-and-inventory>, accessed November 25, 2026.
 [^m4-polassign]: Microsoft Learn, "Details of the policy assignment structure" (enforcement mode; updated July 30, 2026), <https://learn.microsoft.com/en-us/azure/governance/policy/concepts/assignment-structure>, accessed November 3, 2026; rechecked November 11, 2026.
 [^m4-argpolsamples]: Microsoft Learn, "Azure Resource Graph sample queries for Azure Policy" (updated March 19, 2025), <https://learn.microsoft.com/en-us/azure/governance/policy/samples/resource-graph-samples>, and the samples-by-table page (policy states by assignment), <https://learn.microsoft.com/en-us/previous-versions/azure/governance/resource-graph/samples/samples-by-table>, accessed November 3, 2026.
 [^m4-lifecycle]: Microsoft Learn, lifecycle pages for Windows Server 2012 R2, 2016, 2019, 2022 and 2025, and SQL Server 2012, 2014, 2016, 2017, 2019, 2022 and 2025, under <https://learn.microsoft.com/en-us/lifecycle/products/> (each page's Extended End Date and Extended Security Update years), accessed November 3, 2026; rechecked November 11, 2026; SQL Server 2025 added November 25, 2026. `examples/ms-automation/arc-lifecycle.json` names each page.

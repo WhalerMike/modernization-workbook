@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 3ec2f11514171653e7d098f992d5d8125724dcc30910dc3c091fd72ab2d65d85
-last-reviewed: 2027-01-01
+reviewed-sha256: 7bb15be51ad53a52f1926512bb44ab6c5a48fe61789212d5a9ad6bb0b388404a
+last-reviewed: 2027-01-02
 ---
 # Chapter 06 — The Application's Identity: Redirect URIs and Assignment
 
@@ -487,4 +487,4 @@ KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines it
 [^am06-50105]: Microsoft Learn, "Error AADSTS50105 — The signed-in user isn't assigned to a role for the application," <https://learn.microsoft.com/troubleshoot/entra/entra-id/app-integration/error-code-aadsts50105-user-not-assigned-role> (accessed Nov 11, 2026; carried from Book 18, Appendix A).
 [^am06-graph-clouds]: Microsoft Learn, "Microsoft Graph national cloud deployments," <https://learn.microsoft.com/graph/deployments> (accessed Nov 11, 2026; carried from Book 18, Appendix A).
 [^am06-oscal]: National Institute of Standards and Technology, SP 800-53 Rev. 5 OSCAL catalog, release 5.2.0, <https://github.com/usnistgov/oscal-content/blob/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json> (accessed Nov 11, 2026; carried from Book 18, Appendix A).
-[^am06-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/providers/20x/key-security-indicators/> (read November 9, 2026; carried from *Building Provider Notices*).
+[^am06-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/reference/key-security-indicators/> (read November 9, 2026; carried from *Building Provider Notices*).

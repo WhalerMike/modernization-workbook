@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: c8a50627332cc57449d4c2ea45caa3ffd4f57ca2cd088ebc6768b10a4acfae3c
-last-reviewed: 2027-01-01
+reviewed-sha256: f40a4fbe7939198ff3ea266249d9ea248d65651f5967142b2ca4dd0d47241802
+last-reviewed: 2027-01-02
 ---
 # Chapter 08 — The Monthly Evidence Run
 
@@ -497,4 +497,4 @@ The pairs are the guide's G10 row. KSIs are FedRAMP 20x indicators for cloud ser
 [^xdr08-incidents]: Microsoft Learn, "List incidents," <https://learn.microsoft.com/graph/api/security-list-incidents?view=graph-rest-1.0> (accessed November 11, 2026; carried from the guide's verification log).
 [^xdr08-hunting]: Microsoft Learn, "security: runHuntingQuery," <https://learn.microsoft.com/graph/api/security-security-runhuntingquery?view=graph-rest-1.0> (accessed November 17, 2026).
 [^xdr08-oscal]: National Institute of Standards and Technology, SP 800-53 Rev. 5 OSCAL catalog, release 5.2.0, <https://github.com/usnistgov/oscal-content/blob/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json> (control titles; read for the provider notices guide on November 9, 2026, and carried).
-[^xdr08-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/providers/20x/key-security-indicators/> (carried through the Defender XDR guide from the Security Operations and Devices books).
+[^xdr08-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/reference/key-security-indicators/> (carried through the Defender XDR guide from the Security Operations and Devices books).

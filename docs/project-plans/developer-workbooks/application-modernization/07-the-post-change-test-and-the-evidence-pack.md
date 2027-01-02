@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 83f1f5603a885676cff71edd93e1b0112b13caf4ef0842fb0434acbec1c933be
-last-reviewed: 2027-01-01
+reviewed-sha256: 9c94fdc27d94c1027aebe30b2f189272a278e4812acc4537e18f082f780bfeec
+last-reviewed: 2027-01-02
 ---
 # Chapter 07 — The Post-Change Test and the Evidence Pack
 
@@ -401,4 +401,4 @@ KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines it
 [^am07-signin]: Microsoft Learn, "signIn resource type" (Graph beta; P1 or P2 to read sign-in logs through Graph; `clientCredentialType` values; `servicePrincipalCredentialKeyId`; `signInEventTypes` filter), <https://learn.microsoft.com/graph/api/resources/signin?view=graph-rest-beta> (accessed Nov 11, 2026; carried from Book 18, Appendix A).
 [^am07-fips180]: National Institute of Standards and Technology, FIPS 180-4, *Secure Hash Standard (SHS)*, August 2015 (its Explanation lists SHA-1, SHA-224, SHA-256, SHA-384, SHA-512, SHA-512/224 and SHA-512/256), <https://csrc.nist.gov/pubs/fips/180-4/upd1/final> and <https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.180-4.pdf> (read November 24, 2026).
 [^am07-oscal]: National Institute of Standards and Technology, SP 800-53 Rev. 5 OSCAL catalog, release 5.2.0, <https://github.com/usnistgov/oscal-content/blob/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json> (accessed Nov 11, 2026; carried from Book 18, Appendix A).
-[^am07-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/providers/20x/key-security-indicators/> (read November 9, 2026; carried from *Building Provider Notices*).
+[^am07-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/reference/key-security-indicators/> (read November 9, 2026; carried from *Building Provider Notices*).

@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: db3dba742a90a8f3b61bca4f947780951e84a6ba30616366fb2fe69a02a562dd
-last-reviewed: 2027-01-01
+reviewed-sha256: aa308698f5216d74c3f74cfe2eead99a4b27cde8cbdcd800828c20ea57189bca
+last-reviewed: 2027-01-02
 ---
 # Chapter 06 — Separation Timing from the Logs
 
@@ -58,7 +58,7 @@ The audit log and the user processing results are read from Microsoft Graph: `gr
 
 - **The audit trail.** Learn's audit activity list names, in Core Directory's UserManagement category, *Disable account*, *Enable account*, *Delete user* and *Update StsRefreshTokenValidFrom Timestamp*.[^hw06-activities] The directoryAudits API returns each with `activityDateTime`, `result`, `initiatedBy` and `targetResources`.[^hw06-audits]
 - **The workflow's own record.** Each `userProcessingResult` has `processingStatus`, `scheduledDateTime`, `startedDateTime`, `completedDateTime`, `failedTasksCount` and `workflowExecutionType` (`scheduled`, `onDemand`), with the user as `subject`.[^hw06-upr] [^hw06-upr-list]
-- **The rules that move the timing.** A scheduled workflow is evaluated every three hours by default, or at the interval set in the workflow settings. It still processes a user whose trigger date passed no more than three days ago, the catch-up window; past that, the user isn't processed. An on-demand run ignores the execution conditions.[^hw06-conditions] [^hw06-understanding]
+- **The rules that move the timing.** A scheduled workflow is evaluated every three hours by default, or at the interval set in the workflow settings. A workflow created before Microsoft's change still processes a user whose trigger date passed no more than three days ago, the catch-up window; a new one has no automatic window and looks back only as far as its **Within** or **Between** range. Past that, the user isn't processed. An on-demand run ignores the execution conditions.[^hw06-conditions] [^hw06-understanding]
 - **A limit of the disable task.** *Disable user account* doesn't support users with Microsoft Entra role assignments, or members or owners of role-assignable groups.[^hw06-tasks]
 
 ### What it leaves to you
@@ -411,14 +411,14 @@ To run this read-only assessment for real, outside the lab, see [Assessments you
 | List directoryAudits | `AuditLog.Read.All`; Reports Reader, Security Reader or Security Administrator; `$filter` on `eq`, `ge`, `le`, `startswith` | v1.0 | [^hw06-audits] |
 | List userProcessingResults | `LifecycleWorkflows-Reports.Read.All`; Global Reader or Lifecycle Workflows Administrator | v1.0 | [^hw06-upr-list] |
 | userProcessingResult | `processingStatus`, `scheduledDateTime`, `startedDateTime`, `completedDateTime`, `failedTasksCount`, `workflowExecutionType` (`scheduled`, `onDemand`), `subject` | v1.0 | [^hw06-upr] |
-| Schedule and catch-up | Evaluated every three hours by default, or the interval set; a user whose trigger date passed no more than three days ago is still processed; on-demand runs ignore the execution conditions | GA (the V2 time-based trigger, in preview, has no catch-up window) | [^hw06-conditions] [^hw06-understanding] |
+| Schedule and catch-up | Evaluated every three hours by default, or the interval set; new time-based workflows have no automatic catch-up, and existing ones keep three days; on-demand runs ignore the execution conditions | GA | [^hw06-conditions] [^hw06-understanding] |
 | *Disable user account* task | Doesn't support users with role assignments, or members or owners of role-assignable groups | GA | [^hw06-tasks] |
 | Lifecycle Workflows | Available in GCC | GA | [^hw06-availability] |
 
 Places Learn says nothing or differs, recorded so a later edit doesn't loosen the code:
 
 - **What records the revocation.** Learn lists *Update StsRefreshTokenValidFrom Timestamp* but doesn't tie it to the revoke task. Lab 2 confirms it.
-- **The preview trigger.** Learn says the time-based attribute trigger V2, in preview, has no three-day catch-up window.[^hw06-conditions] ST-03 assumes the standard trigger; a workflow on V2 skips a late separation even inside three days.
+- **New workflows.** Learn says new workflows on the time-based trigger have no automatic three-day catch-up window; existing ones keep it.[^hw06-conditions] ST-03 uses `catchUpDays` in the kit's separation settings, which ships as 3, for an existing workflow. For a new one, set it to the number of days in the trigger's **Within** range, or to 0 for **Equal to**; otherwise ST-03 stays silent on separations the workflow skipped.
 
 ## Federal requirements and evidence
 

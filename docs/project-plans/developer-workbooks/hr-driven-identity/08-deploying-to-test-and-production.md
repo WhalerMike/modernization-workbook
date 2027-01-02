@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 1690cf71f564b12833f1cb1939a88d1a0736c09a4f7531dbade9aed45749a82f
-last-reviewed: 2027-01-01
+reviewed-sha256: ba1d4b84672cb955806791034be0d6bfa960c5be25cebc336d8c30c140a2b30a
+last-reviewed: 2027-01-02
 ---
 # Chapter 08 — Deploying to a Test Tenant, Then to Production
 
@@ -1133,7 +1133,7 @@ Places the sources differ or say nothing, recorded so a later edit doesn't loose
 [^hw08-wf]: Microsoft Learn, "workflow resource type" (`isEnabled`: the workflow can run on demand, or on schedule when `isSchedulingEnabled` is true; `isSchedulingEnabled` can't be true for a disabled workflow), <https://learn.microsoft.com/graph/api/resources/identitygovernance-workflow?view=graph-rest-1.0> (read November 2, 2026).
 [^hw08-wfupdate]: Microsoft Learn, "Update workflow" and "Update-MgIdentityGovernanceLifecycleWorkflow" (`isEnabled` and `isSchedulingEnabled` updatable; `LifecycleWorkflows-Workflow.ReadWrite.All`), <https://learn.microsoft.com/graph/api/identitygovernance-workflow-update?view=graph-rest-1.0>, and "Understanding lifecycle workflows," scheduling (every three hours by default), <https://learn.microsoft.com/entra/id-governance/understanding-lifecycle-workflows> (read November 2, 2026).
 [^hw08-ondemand]: Microsoft Learn, "Run a workflow on-demand" (to test before the scheduled run; up to 10 users; the workflow must be enabled; execution conditions not considered), <https://learn.microsoft.com/entra/id-governance/on-demand-workflow>, and "workflow: activate" (`LifecycleWorkflows-Workflow.Activate`; `Initialize-MgIdentityGovernanceLifecycleWorkflow`), <https://learn.microsoft.com/graph/api/identitygovernance-workflow-activate?view=graph-rest-1.0> (read November 2, 2026).
-[^hw08-lcwplan]: Microsoft Learn, "Plan a Lifecycle Workflow deployment" (pilot with a small group or a single test user; test on demand), <https://learn.microsoft.com/entra/id-governance/lifecycle-workflows-deployment>; "Create a lifecycle workflow" ("By default, a newly created workflow is disabled"), <https://learn.microsoft.com/entra/id-governance/create-lifecycle-workflow>; and "Understanding lifecycle workflows" ("newly created workflows are enabled by default"), <https://learn.microsoft.com/entra/id-governance/understanding-lifecycle-workflows> (read November 2, 2026).
+[^hw08-lcwplan]: Microsoft Learn, "Plan a Lifecycle Workflow deployment" (pilot with a small group or a single test user; test on demand), <https://learn.microsoft.com/entra/id-governance/lifecycle-workflows-deployment>; "Create a lifecycle workflow" (a workflow created in the admin center is enabled with its schedule off; a request through the API sets `isEnabled` and `isSchedulingEnabled` itself), <https://learn.microsoft.com/entra/id-governance/create-lifecycle-workflow>; and "Understanding lifecycle workflows" ("newly created workflows are enabled by default"), <https://learn.microsoft.com/entra/id-governance/understanding-lifecycle-workflows> (read November 2, 2026).
 [^hw08-users]: Microsoft Learn, "user resource type," `employeeId` (supports `$filter` with `eq`), <https://learn.microsoft.com/graph/api/resources/user?view=graph-rest-1.0> (read November 2, 2026).
 [^hw08-upr]: Microsoft Learn, "List userProcessingResults," permissions, <https://learn.microsoft.com/graph/api/identitygovernance-workflow-list-userprocessingresults?view=graph-rest-1.0> (read November 1, 2026; carried from Chapter 06).
 [^hw08-prov]: Microsoft Learn, "List provisioningObjectSummary," permissions, <https://learn.microsoft.com/graph/api/provisioningobjectsummary-list?view=graph-rest-1.0> (read November 1, 2026; carried from Chapter 01).

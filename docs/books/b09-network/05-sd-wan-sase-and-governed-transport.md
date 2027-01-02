@@ -158,7 +158,8 @@ Many agencies already license part of Microsoft's security service edge, Global 
 | Private Access: Quick Access, per-app access, private DNS, application discovery | Available (product-wide statement) | Private Access, plus P1 or P2 | Generally available; Intelligent Local Access is labeled preview in the macOS client release notes |
 | Microsoft traffic profile, universal tenant restrictions, compliant network check | Available (product-wide statement) | P1 or P2 | Generally available |
 | Internet Access: web content filtering, threat intelligence, TLS inspection | Available (product-wide statement); feature pages say nothing more | Internet Access, plus P1 or P2 | Generally available |
-| Cloud firewall for clients; Purview data loss prevention integration; Netskope integration | Not yet specified | Internet Access; Purview DLP also needs Microsoft 365 E5 or the Purview DLP add-on | Preview |
+| Cloud firewall for clients | Not yet specified | Internet Access | Generally available on Windows, iOS and Android; preview on macOS |
+| Purview data loss prevention integration; Netskope integration | Not yet specified | Internet Access; Purview DLP also needs Microsoft 365 E5 or the Purview DLP add-on | Preview |
 | Remote networks (branch IPsec tunnels) | Available (product-wide statement) | At least 50 P1 and Internet Access licenses combined | Generally available |
 
 Sources: the known limitations, overview, client and feature pages cited in this section, read November 9, 2026.[^c05-gsa-limits][^c05-gsa-overview][^c05-gsa-ia]
@@ -264,7 +265,7 @@ The licensing and government-cloud gates above apply. Several Internet Access fe
 
 - **Web content filtering** blocks or allows by web category or FQDN. For HTTPS it sees only the server name unless TLS inspection is on.[^c05-gsa-ia]
 - **Threat intelligence filtering** blocks "high-severity known malicious internet destinations" from Microsoft and third-party feeds.[^c05-gsa-ti]
-- **Cloud firewall** applies 5-tuple rules to remote network traffic through the baseline profile. For clients it is in preview.[^c05-gsa-fw]
+- **Cloud firewall** applies 5-tuple rules to remote network traffic through the baseline profile. For clients it is generally available on Windows, iOS and Android, and in preview on macOS.[^c05-gsa-fw]
 - **Data loss prevention.** Basic content policies, which block by file type, don't need Purview. Inline Purview data loss prevention is in preview, needs TLS inspection, and needs Microsoft 365 E5 or the Purview DLP add-on.[^c05-gsa-dlp]
 - **TLS inspection** decrypts at the service edge with a Microsoft-managed certificate or the agency's own intermediate. Clients must trust it. Microsoft says to establish and communicate a TLS policy to users first. It creates an editable bypass rule that excludes the Education, Finance, Government, and Health & Medicine categories.[^c05-gsa-tls] [Chapter 06](06-legacy-protocols-on-re-routed-paths.md) covers what inspection breaks.
 
@@ -583,7 +584,7 @@ None of this argues against SD-WAN. The branch already has a router with a manag
 [^c05-gsa-rn-create]: Microsoft Learn, "How to Create Remote Networks," (CPE requirements; responder mode; firewall ports), <https://learn.microsoft.com/entra/global-secure-access/how-to-create-remote-networks> (accessed Nov 9, 2026).
 [^c05-gsa-ia]: Microsoft Learn, "Learn about Microsoft Entra Internet Access," (security profiles; baseline profile; web content filtering), <https://learn.microsoft.com/entra/global-secure-access/concept-internet-access> (accessed Nov 9, 2026).
 [^c05-gsa-ti]: Microsoft Learn, "How to configure Global Secure Access threat intelligence," <https://learn.microsoft.com/entra/global-secure-access/how-to-configure-threat-intelligence> (accessed Nov 9, 2026).
-[^c05-gsa-fw]: Microsoft Learn, "Configure cloud firewall for remote networks" and "Configure cloud firewall for Global Secure Access clients (preview)," <https://learn.microsoft.com/entra/global-secure-access/how-to-configure-cloud-firewall> and <https://learn.microsoft.com/entra/global-secure-access/how-to-configure-cloud-firewall-clients> (accessed Nov 9, 2026).
+[^c05-gsa-fw]: Microsoft Learn, "Configure cloud firewall for remote networks" and "Configure cloud firewall for Global Secure Access clients," <https://learn.microsoft.com/entra/global-secure-access/how-to-configure-cloud-firewall> and <https://learn.microsoft.com/entra/global-secure-access/how-to-configure-cloud-firewall-clients> (accessed Jan 2, 2027).
 [^c05-gsa-dlp]: Microsoft Learn, "Create content policies for network content filtering," <https://learn.microsoft.com/entra/global-secure-access/how-to-network-content-filtering> (accessed Nov 9, 2026).
 [^c05-gsa-tls]: Microsoft Learn, "Configure Transport Layer Security Inspection Policies," <https://learn.microsoft.com/entra/global-secure-access/how-to-transport-layer-security> (accessed Nov 9, 2026).
 [^c05-gsa-partners]: Microsoft Learn, "Partner Ecosystem Overview," <https://learn.microsoft.com/entra/global-secure-access/partner-ecosystems-overview> (accessed Nov 9, 2026).

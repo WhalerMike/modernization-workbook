@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-27
 review-status: approved
-reviewed-sha256: 77923daf6088d1ca13a87d5beb27f6c8a58799041512826590a2a56c69ca64bc
-last-reviewed: 2027-01-01
+reviewed-sha256: d2b3c8911b8fd7b040e6ea18022f5649bbdae7c492a9e99a00f568182eed1502
+last-reviewed: 2027-01-02
 ---
 # Chapter 04 — Requests In: ServiceNow Catalog Items and the SailPoint Approval
 
@@ -369,4 +369,4 @@ KSIs are FedRAMP 20x indicators for cloud service providers; the agency lines it
 [^ht04-status]: SailPoint, Identity Security Cloud API specification v3, `listAccessRequestStatus` (`paths/access-request-status.yaml`: scope `idn:access-request-status:read`, user level `ORG_ADMIN`, filter `accessRequestId`), <https://github.com/sailpoint-oss/api-specs/blob/main/idn/v3/paths/access-request-status.yaml> (read November 27, 2026).
 [^ht04-table]: ServiceNow, "Table API," <https://www.servicenow.com/docs/bundle/zurich-api-reference/page/integrate/inbound-rest/concept/c_TableAPI.html>; "Attachment API," <https://www.servicenow.com/docs/r/MVRCUFVyKWd7vUoUukbW6g/lfpHTMPdNaq_xdajhuTwEg>; "Client credentials grant workflow," <https://www.servicenow.com/docs/r/oJu9n0q6rU~F9UHAnNCt5w/nEdqo82hKBPEeGDqhx~hqw> (read November 1, 2026; carried from *Building Ticket-to-Machine*, Chapter 02).
 [^ht04-oscal]: National Institute of Standards and Technology, SP 800-53 Rev. 5 OSCAL catalog, release 5.2.0, <https://github.com/usnistgov/oscal-content/blob/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json> (read November 9, 2026; carried from *Building Provider Notices*).
-[^ht04-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/providers/20x/key-security-indicators/> (read November 9, 2026; carried from *Building Provider Notices*).
+[^ht04-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/reference/key-security-indicators/> (read November 9, 2026; carried from *Building Provider Notices*).

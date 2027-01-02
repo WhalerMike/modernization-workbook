@@ -5204,6 +5204,7 @@ pages:
   - docs/books/b02-identity/01-why-identity-matters.md
   - docs/books/b02-identity/02-the-structural-problem.md
   - docs/books/b04-access/03-the-conditional-access-model.md
+  - docs/books/b04-access/09-access-governance.md
   - docs/books/b07-pki/03-hardening-what-stays.md
   - docs/books/b17-ai-identity/01-ai-agents-need-identities.md
   - docs/books/b17-ai-identity/04-kinds-of-ai-identity.md
@@ -17581,11 +17582,12 @@ pages:
   ms_date: '2026-09-23'
   ms_topic: how-to
   description: Learn how to prepare for the retirement of Microsoft provided SMS and Voice authentication in Microsoft Entra ID and migrate users to passkeys.
-  coverage: covered-uncited
+  coverage: cited
   note: SMS and voice disabled for staff per M-22-09.
   workbook:
   - docs/books/b02-identity/10-migrating-and-governing.md
-  cited_by: []
+  cited_by:
+  - docs/books/b02-identity/10-migrating-and-governing.md
 - path: docs/identity/authentication/concept-sspr-deploy.md
   url: https://learn.microsoft.com/entra/identity/authentication/concept-sspr-deploy
   title: Deployment considerations for Microsoft Entra self-service password reset

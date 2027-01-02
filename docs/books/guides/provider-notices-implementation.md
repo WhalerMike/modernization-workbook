@@ -12,8 +12,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 15"
 review-status: approved
-reviewed-sha256: d239b615b45f2f2f015903fd1a019353a7bd3e461980694ba9d85f7e0d7a5ac7
-last-reviewed: 2027-01-01
+reviewed-sha256: 9373c1c445bc2d0ded01cfdfc96874d23935d717d89a0219eec1ab110ef8136a
+last-reviewed: 2027-01-02
 ---
 # Provider Notices: An Implementation Guide
 
@@ -956,4 +956,4 @@ The kit's records support these controls; they don't by themselves decide them, 
 [^pn-gcp-iam]: Google Cloud, "Personalized Service Health roles and permissions" (`roles/servicehealth.viewer`), <https://docs.cloud.google.com/iam/docs/roles-permissions/servicehealth> (accessed Nov 9, 2026).
 [^pn-gcp-aw]: Google Cloud, Assured Workloads, "Supported products" (Personalized Service Health's packages), <https://docs.cloud.google.com/assured-workloads/docs/supported-products> (accessed Nov 9, 2026).
 [^pn-oscal]: National Institute of Standards and Technology, SP 800-53 Rev. 5 OSCAL catalog, release 5.2.0 (SA-9, SI-5, CM-3, CM-4, CP-2, SR-8, RA-3, CA-7, AU-9), <https://github.com/usnistgov/oscal-content/blob/main/nist.gov/SP800-53/rev5/json/NIST_SP-800-53_rev5_catalog.json> (accessed Nov 9, 2026).
-[^pn-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, indicator statements and "Related SP 800-53 Controls" by theme (supply chain risk, change management, recovery planning, monitoring, logging and auditing), <https://www.fedramp.gov/2026/providers/20x/key-security-indicators/> (accessed Nov 9, 2026).
+[^pn-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, indicator statements and "Related SP 800-53 Controls" by theme (supply chain risk, change management, recovery planning, monitoring, logging and auditing), <https://www.fedramp.gov/2026/reference/key-security-indicators/> (accessed Nov 9, 2026).

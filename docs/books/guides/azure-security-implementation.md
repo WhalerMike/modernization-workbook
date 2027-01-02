@@ -12,8 +12,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 10"
 review-status: approved
-reviewed-sha256: 1f4b964184ea72f54499866d6963f50e626478339c2ff641a039766e329142b6
-last-reviewed: 2027-01-01
+reviewed-sha256: 509afc2a35242df34d909cce5479d4747424084ab356facd8dee9ff214fe1a03
+last-reviewed: 2027-01-02
 ---
 # Azure Security Engineering
 
@@ -440,7 +440,7 @@ From Lab 1 of [Chapter 03 — DDoS Protection](../../project-plans/developer-wor
 | Report-only or audit phase | The DDoS policy in Audit for one evaluation cycle; the list of unprotected public IPs reviewed |
 | Enforcement | Ring 0: hub; ring 1: Online landing zones; ring 2: Corp landing zones with public IPs; then the policy's Modify effect |
 | Rollback | `az network vnet update ... --ddos-protection false` (Learn's disable command); the plan can't be deleted while networks are linked to it[^azs-ddos-cli] |
-| Exclusions | Public IPs on NAT gateways (unsupported);[^azs-ddos-tiers] any others by decision record with expiry |
+| Exclusions | Public IPs on Standard NAT gateways (unsupported; support for StandardV2 is in preview);[^azs-ddos-tiers] any others by decision record with expiry |
 | Telemetry | `IfUnderDDoSAttack` and the other DDoS metrics; the three log categories; alerts in Defender for Cloud[^azs-ddos-best] |
 | Evidence | The checklist below |
 | Day-two ownership | Security monitor answers the alert; platform owner owns the plan; quarterly coverage and cost review |
@@ -1165,7 +1165,7 @@ Each line has its pilot, enforcement, rollback, exception and validation step in
 [^azs-zt-netsec]: Microsoft Learn, "Azure network security Zero Trust recommendations" (the checks for DDoS Protection, Azure Firewall, Application Gateway WAF and Front Door WAF, with risk levels; automated by the Zero Trust Assessment), <https://learn.microsoft.com/azure/networking/security/zero-trust-network-security> (accessed Nov 11, 2026).
 [^azs-zt-agw-waf]: Microsoft Learn, "Zero Trust recommendations for Application Gateway WAF" (detection mode logs but forwards; only prevention blocks; request body inspection), <https://learn.microsoft.com/azure/networking/security/zero-trust-application-gateway-waf> (accessed Nov 11, 2026).
 [^azs-zt-ddos]: Microsoft Learn, "Zero Trust recommendations for Azure DDoS Protection" (every public IP in VNets protected; metrics; diagnostic logs), <https://learn.microsoft.com/azure/networking/security/zero-trust-ddos-protection> (accessed Nov 11, 2026).
-[^azs-ddos-tiers]: Microsoft Learn, "About Azure DDoS Protection tier comparison" (features by tier; Rapid Response, cost protection, WAF discount and Basic public IPs with Network Protection only; pricing per IP or per 100 IPs; infrastructure protection free; NAT gateway IPs not supported), <https://learn.microsoft.com/azure/ddos-protection/ddos-protection-sku-comparison> (accessed Nov 11, 2026).
+[^azs-ddos-tiers]: Microsoft Learn, "About Azure DDoS Protection tier comparison" (features by tier; Rapid Response, cost protection, WAF discount and Basic public IPs with Network Protection only; pricing per IP or per 100 IPs; infrastructure protection free; Standard NAT gateway IPs not supported, StandardV2 in preview), <https://learn.microsoft.com/azure/ddos-protection/ddos-protection-sku-comparison> (accessed Nov 11, 2026).
 [^azs-ddos-overview]: Microsoft Learn, "What is Azure DDoS Protection?" (layers 3 and 4; layer 7 needs a WAF), <https://learn.microsoft.com/azure/ddos-protection/ddos-protection-overview> (accessed Nov 11, 2026).
 [^azs-ddos-cli]: Microsoft Learn, "QuickStart: Create and configure Azure DDoS Network Protection using Azure CLI" (plan, linking and unlinking a virtual network; no move while protected, thresholds reset; dissociate before deleting the plan), <https://learn.microsoft.com/azure/ddos-protection/manage-ddos-protection-cli> (accessed Nov 11, 2026).
 [^azs-ddos-ip-cli]: Microsoft Learn, "QuickStart: Create and configure Azure DDoS IP Protection using Azure CLI" (`az network public-ip update --ddos-protection-mode Enabled`), <https://learn.microsoft.com/azure/ddos-protection/manage-ddos-ip-protection-cli> (accessed Nov 11, 2026).
@@ -1204,5 +1204,5 @@ Each line has its pilot, enforcement, rollback, exception and validation step in
 [^azs-oci-waf]: Oracle, OCI documentation, "Web Application Firewall overview" (OWASP protections; regional policy on a load balancer or edge policy; protection rules and rate limiting), <https://docs.oracle.com/en-us/iaas/Content/WAF/Concepts/overview.htm> (accessed Nov 11, 2026).
 [^azs-oci-nfw]: Oracle, OCI documentation, "Network Firewall overview" (powered by Palo Alto Networks; IDPS, SSL inspection, URL and FQDN filtering; reached through VCN route tables), <https://docs.oracle.com/en-us/iaas/Content/network-firewall/overview.htm> (accessed Nov 11, 2026).
 [^azs-oci-pe]: Oracle, OCI documentation, "Access to Oracle Services: private access" (a private endpoint is a private IP in a VCN subnet for an Oracle service), <https://docs.oracle.com/en-us/iaas/Content/Network/Concepts/privateaccess.htm> (accessed Nov 11, 2026).
-[^azs-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, theme pages for Cloud Native Architecture, Service Configuration, Identity and Access Management, Monitoring, Logging and Auditing, Incident Response and Recovery Planning (indicator statements and "Related SP 800-53 Controls"), <https://www.fedramp.gov/2026/providers/20x/key-security-indicators/> (accessed Nov 11, 2026).
+[^azs-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, theme pages for Cloud Native Architecture, Service Configuration, Identity and Access Management, Monitoring, Logging and Auditing, Incident Response and Recovery Planning (indicator statements and "Related SP 800-53 Controls"), <https://www.fedramp.gov/2026/reference/key-security-indicators/> (accessed Nov 11, 2026).
 [^azs-80053]: National Institute of Standards and Technology, SP 800-53 Rev. 5, *Security and Privacy Controls for Information Systems and Organizations*, and SP 800-53B, *Control Baselines*, <https://doi.org/10.6028/NIST.SP.800-53r5> and <https://doi.org/10.6028/NIST.SP.800-53B>; FIPS 200, *Minimum Security Requirements for Federal Information and Information Systems* (organizations meet the minimum requirements by selecting the SP 800-53 baseline for the system's impact level), <https://doi.org/10.6028/NIST.FIPS.200> (accessed Nov 11, 2026).

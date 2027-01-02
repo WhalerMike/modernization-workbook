@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: 0958e974d797e603c682d0e962fa658cda3d2240c46f0cee871c09b76924aebe
-last-reviewed: 2027-01-01
+reviewed-sha256: 6dd4dc21e4cc0f92459b98909049bf230429cd687d9ff5d672d183880b4691e5
+last-reviewed: 2027-01-02
 ---
 # Chapter 09 — Deploying to Test and Production
 
@@ -1160,7 +1160,7 @@ The questions only a live tenant can answer are rows 101 to 106, 113 and 114 of 
 [^pa09-sp80053]: National Institute of Standards and Technology, SP 800-53 Rev. 5, *Security and Privacy Controls for Information Systems and Organizations*, September 2020 (with release 5.2.0, August 27, 2025), <https://csrc.nist.gov/pubs/sp/800/53/r5/upd1/final> (accessed Oct 20, 2026; cited in Book 04, Chapter 10).
 [^pa09-fedramp-controls]: FedRAMP, "Full Rev5 Control Reference," *FedRAMP Consolidated Rules for 2026*, family pages, <https://www.fedramp.gov/2026/reference/controls/> (accessed Oct 21, 2026; cited in Book 13, Appendix A).
 [^pa09-ksi]: FedRAMP, "Key Security Indicators," *FedRAMP Consolidated Rules for 2026*, Ruleset Reference, <https://www.fedramp.gov/2026/reference/key-security-indicators/> (accessed Nov 2, 2026; the eleven IDs in this chapter checked on the page).
-[^pa09-ksi-providers]: FedRAMP, "Key Security Indicators," FedRAMP 20x Certification Rules, *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/providers/20x/key-security-indicators/> (accessed Oct 21, 2026; cited in Book 00, Appendix B).
+[^pa09-ksi-providers]: FedRAMP, "Key Security Indicators," FedRAMP 20x Certification Rules, *FedRAMP Consolidated Rules for 2026*, <https://www.fedramp.gov/2026/reference/key-security-indicators/> (accessed Oct 21, 2026; cited in Book 00, Appendix B).
 [^pa09-m2209]: Office of Management and Budget, M-22-09, *Moving the U.S. Government Toward Zero Trust Cybersecurity Principles*, January 26, 2022, section A, Identity (phishing-resistant MFA for agency staff, contractors and partners), pages 5 and 6, <https://www.whitehouse.gov/wp-content/uploads/2022/01/M-22-09.pdf> (read Nov 1, 2026; cited in the HR-Driven Identity implementation guide).
 [^pa09-bod]: Cybersecurity and Infrastructure Security Agency, "BOD 25-01: Implementing Secure Practices for Cloud Services Required Configurations," Microsoft Entra ID policies including MS.AAD.3.6v1 and MS.AAD.7.5v1, <https://www.cisa.gov/resources-tools/services/bod-25-01-implementing-secure-practices-cloud-services-required-configurations> (read Nov 1, 2026; cited in the HR-Driven Identity implementation guide).
 [^pa09-scuba]: CISA, ScubaGear, "Microsoft Entra ID" secure configuration baseline (`aad.md`, policies MS.AAD.7.4v1 to MS.AAD.7.8v1), <https://github.com/cisagov/ScubaGear/blob/main/PowerShell/ScubaGear/baselines/aad.md> (accessed Oct 25, 2026; cited in the Graph practice crosswalk).
