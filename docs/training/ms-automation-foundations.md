@@ -10,14 +10,16 @@ date-modified: 2026-11-01
 aliases:
   - /docs/research/ms-automation-foundations.html
 review-status: approved
-reviewed-sha256: 2eff5b8b83c8b0554e29942a82b488434bb143a5743ea547bcea53a6d3fca2fe
-last-reviewed: 2026-12-02
+reviewed-sha256: c52060e130a628d34d974adf2da4478e68637ce1c5fd7d9a8e647ae84e45b9eb
+last-reviewed: 2027-01-01
 ---
 # Microsoft Automation, Module 1: Graph and Azure Foundations {.unnumbered}
 
 **Learning path:** [Microsoft Automation](index.md#microsoft-automation-learning-path) · Module 1 of 4 · 85 minutes · Code: [examples/ms-automation](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/ms-automation) · Developer workbook: [Book 19, Chapter 02](../books/b19-developer-workbook/02-graph-clients-for-government-clouds.md)
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_MS_Automation_Module_1.pptx) · [Narrated deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_MS_Automation_Module_1_Narrated.pptx) (about 14 minutes, captions) · [▶ Watch](../presentations/watch.html?v=Training_MS_Automation_Module_1_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_MS_Automation_Module_1_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-ms-automation-module-1/Training_MS_Automation_Module_1_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-ms-automation-module-1/Training_MS_Automation_Module_1_Narrated.vtt).
+
+![The module in one picture.](../images/diagrams/training/art/tr-msa-01-opening.png){#fig-tr-msa-01-opening fig-alt="5,000 Users. The Script Says 100. Module 1. It read the first page, and it stopped. Is there another page? Keep asking until there is no more. 'Too many requests': Wait as long as it tells you. Then ask again. An empty answer: Maybe you are not allowed to see it. How does it sign in? With its own ID. Not with a password. GCC uses the same address as everyone else: A wrong address can send your key to the wrong place. The user count is an example. GCC tenants use the worldwide Microsoft Graph endpoint."}
 
 ## Unit 1: Introduction
 
@@ -137,7 +139,7 @@ A scheduled script signs in as itself, not as a person: an **app registration** 
 
 **Consent.** Application permissions take effect only after tenant-wide admin consent. Microsoft Graph application permissions need a **Privileged Role Administrator**, the least privileged role listed; in practice this typically requires a Global Administrator, and it may not be enough ([Book 04, Chapter 05](../books/b04-access/05-applications-and-workload-identities.md)). Cloud Application Administrator and Application Administrator can consent to anything *except* Microsoft Graph app roles.[^m1-consent] Plan for that approval step in the change process: it's the moment someone with privilege decides what the script may read.
 
-![The same order as the table above, as the Non-Person Identity guide draws it: managed identity, then federation, then a vaulted certificate; that guide goes further than avoiding client secrets and blocks new ones by app management policy, with documented exceptions only.](../images/diagrams/guides/svg/workload-credential-order.svg){#fig-workload-credential-order fig-alt="A decision diagram that reads from the top. An amber question asks: Does the workload run on Azure or an Arc-enabled server? A green arrow labeled yes leads right to a green box, First choice, managed identity: Azure manages and rotates the credential; nobody can read it. An arrow labeled no leads down to a second amber question: Does its platform issue tokens Entra ID can trust? A green arrow labeled yes leads right to a green box, Second choice, workload identity federation: no stored secret; issuer and subject recorded and approved. An amber arrow labeled no leads down to an amber box, Third choice, certificate: key in Key Vault or an HSM; new ones capped at 180 days by policy; rotated, then uploaded to the app. A dashed red arrow labeled exception only leads down to a red box, Client secret: new secrets blocked by the app management policy; documented exception only."}
+![The same order as the table above, as the Non-Person Identity guide draws it: managed identity, then federation, then a vaulted certificate; that guide goes further than avoiding client secrets and blocks new ones by app management policy, with documented exceptions only.](../images/diagrams/guides/art/npi-impl-key-order.png){#fig-workload-credential-order fig-alt="Which Key Should It Use? Start at the top. Go down only if you must. No key at all: A managed identity. The platform takes care of it. A promise from another platform: A federated credential. Still no key to store. A certificate: In a vault, 180 days at most, with a date to renew it. A password (client secret): Only with a yes from two offices. Six months at most. In AWS and Oracle Cloud, it is the same idea: Use the platform's own ID. Saved keys are the exception. The two offices are the identity governance office and the CISO. 180 days is the workbook's recommended cap for new certificates."}
 
 ## Unit 4: Permissions and tools
 

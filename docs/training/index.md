@@ -69,6 +69,8 @@ Training pages teach a skill step by step, in the order you should learn it. The
 
 Each page keeps its status label (draft or in review) until it is reviewed and proved. See [Status labels](../about/sources-and-verification.md#status-labels) for what each label means.
 
+![How to start.](../images/diagrams/training/art/tr-training-opening.png){#fig-tr-training-opening fig-alt="Where Do I Start? You do not have to do them all. Step 1, Find your job: Which path is about it? Step 2, Watch one video: It shows the whole path. Step 3, Get the code: One zip file. Step 4, Do the first lab: On your laptop. More than one path? There is an order we suggest. You can change it."}
+
 ## Suggested order {#suggested-order}
 
 Take the paths in this order if you're working through more than one. It is a suggestion, not a chain of prerequisites: each path's page lists what it needs, and you can start with the path your work calls for. The counts come from the module pages themselves, and each path's page starts with the same **Watch first** box: one narrated video that covers the path in one sitting.

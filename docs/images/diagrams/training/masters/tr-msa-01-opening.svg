@@ -4,7 +4,8 @@
 <desc id="figure-desc">5,000 Users. The Script Says 100. Module 1. It read the first page, and it stopped. Is there another page? Keep asking until there is no more. &quot;Too many requests&quot;: Wait as long as it tells you. Then ask again. An empty answer: Maybe you are not allowed to see it. How does it sign in? With its own ID. Not with a password. GCC uses the same address as everyone else: A wrong address can send your key to the wrong place. The user count is an example. GCC tenants use the worldwide Microsoft Graph endpoint.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-msa-01-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/./ms-automation-foundations.md</fmw:used-in>

@@ -10,12 +10,14 @@ date-modified: 2026-10-22
 aliases:
   - /docs/research/infoblox-training.html
 review-status: approved
-reviewed-sha256: 3fad7f1e0879a293e80198bb6d7e93070ccae493f866c555f7b54b4b2b2f81ad
-last-reviewed: 2026-11-18
+reviewed-sha256: 1a706b9721dcb3649f918d2a852e9a868d21589b9df1f6b286cd5c7b1ad9232a
+last-reviewed: 2027-01-01
 ---
 # Infoblox Training and Learning Paths {.unnumbered}
 
 A companion to the technical deep dive [Infoblox DDI for Federal Agencies](../evaluations/infoblox-ddi-federal.md) and to the training model in [Book 16 — People: Training & Education](../books/b16-people/index.md), whose [Chapter 06](../books/b16-people/06-vendor-training-and-labs.md) sets the rules for vendor training and labs. Every link below is official Infoblox material (or, where noted, a cloud provider's own page) and was opened on October 22, 2026. Infoblox's prices, course catalogs and trials change; confirm before you plan a budget.
+
+![Six roles, and where each one starts.](../images/diagrams/training/art/tr-infoblox-opening.png){#fig-tr-infoblox-opening fig-alt="Learn Infoblox: What do you need to know? It depends on your job. You run the main system: Grid administrator. You run one part: Division administrator. You look for trouble: Security. You write scripts: Automation. You answer the phone: Help desk. You plan it all: Architect. Sign up with your .gov email: The courses are in Infoblox's own portal. Most of them are for Infoblox customers."}
 
 ## Before you plan: four facts that shape the plan
 

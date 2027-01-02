@@ -4,7 +4,8 @@
 <desc id="figure-desc">Get Your Laptop Ready: Only put in what your path needs. PowerShell 7: Runs most of the labs. Python: Some labs need it. Git: Gets the code. Git Bash: For commands written for Linux. Then open a new window: Or your PC will not find what you just put in. No cloud and no password for the first labs: Everything in them is made up.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-lab-setup-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/./lab-setup.md</fmw:used-in>

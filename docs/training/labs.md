@@ -19,6 +19,8 @@ Every developer workbook chapter except the deployment runbooks ends with two la
 
 Every lab opens with the list of every command it runs, in order: follow it top to bottom. *commands* in the tables below links straight to that list. Start with Lab 1. Each workbook's code downloads as one zip from its section below, or from [Downloads](../downloads.md#kits).
 
+![Lab 1 and Lab 2.](../images/diagrams/training/art/tr-labs-opening.png){#fig-tr-labs-opening fig-alt="Two Kinds of Labs: Always do Lab 1 first. Lab 1: On your laptop. Nothing signs in; Nothing leaves your PC; We ran these. Lab 2: In a test system. You need a test tenant; We have not run these; It tells you how to undo it. Never in the real system: Not Lab 1. Not Lab 2."}
+
 ## Building Ticket-to-Machine {#ttm}
 
 [The workbook](../project-plans/developer-workbooks/ticket-to-machine/index.md) · [its implementation guide](../books/guides/ttm-servicenow-sailpoint.md) · [its learning path](ticket-to-machine/index.md) · [the code: ticket-to-machine-code.zip](../../downloads/ticket-to-machine-code.zip)

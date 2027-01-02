@@ -4,7 +4,8 @@
 <desc id="figure-desc">Learn Infoblox: What do you need to know? It depends on your job. You run the main system: Grid administrator. You run one part: Division administrator. You look for trouble: Security. You write scripts: Automation. You answer the phone: Help desk. You plan it all: Architect. Sign up with your .gov email: The courses are in Infoblox&#x27;s own portal. Most of them are for Infoblox customers.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-infoblox-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/./infoblox-training.md</fmw:used-in>

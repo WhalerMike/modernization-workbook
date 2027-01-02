@@ -4,7 +4,8 @@
 <desc id="figure-desc">Where Do I Start? You do not have to do them all. Step 1, Find your job: Which path is about it? Step 2, Watch one video: It shows the whole path. Step 3, Get the code: One zip file. Step 4, Do the first lab: On your laptop. More than one path? There is an order we suggest. You can change it.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-training-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/./index.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">No Problems Found. Or No Permission? Module 4. Azure gives you the same empty page for both. No problems: It looked at 200 servers. All 200 are fine. No permission: It looked at 0 servers. It could not see any; It did not tell you. So always ask: &quot;How many did you look at?&quot;: If the answer is zero, nobody looked. The server count is an example. The module covers Azure Arc through Azure Resource Graph.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-msa-04-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/./ms-automation-arc.md</fmw:used-in>
