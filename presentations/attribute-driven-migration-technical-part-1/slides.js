@@ -125,8 +125,7 @@ module.exports = (cfg) => {
   const img = (s, key, x, y, maxW, maxH) => {
     const [book, name] = key.split("/");
     const file = path.join(ROOT, "images", "diagrams", book, "png", `${name}.png`);
-    const alt = ALT[key];
-    if (!alt) throw new Error(`no fig-alt found in the chapters for ${key}`);
+    const alt = ALT[key] || require("../_build/figure-alt")(key);
     if (!fs.existsSync(file)) throw new Error(`diagram PNG missing: ${file}`);
     neutral(`alt text of ${key}`, alt);
     const b = fs.readFileSync(file);

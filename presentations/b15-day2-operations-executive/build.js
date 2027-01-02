@@ -119,8 +119,7 @@ for (const f of fs.readdirSync(BOOK).filter((n) => /^\d\d-.*\.md$/.test(n))) {
 // maxW x 3.6 and centered vertically in the 1.5–5.1 band. Returns its width so a side box can take the rest.
 const DIAG = path.join(__dirname, "..", "..", "docs", "images", "diagrams", "b15-day2-operations", "png");
 const img = (s, name, maxW) => {
-  const alt = ALT[name];
-  if (!alt) throw new Error(`no fig-alt found in the chapters for ${name}`);
+  const alt = ALT[name] || require("../_build/figure-alt")(name);
   const file = path.join(DIAG, `${name}.png`);
   const b = fs.readFileSync(file);
   const ar = b.readUInt32BE(16) / b.readUInt32BE(20);

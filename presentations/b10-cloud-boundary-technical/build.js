@@ -146,8 +146,7 @@ fs.readdirSync(BOOK).filter((f) => f.endsWith(".md")).forEach((f) => {
 });
 const img = (s, name, x, y, maxW, maxH) => {
   const file = path.join(DIAG, `${name}.png`);
-  const alt = ALT[name];
-  if (!alt) throw new Error(`no fig-alt found in the chapters for ${name}`);
+  const alt = ALT[name] || require("../_build/figure-alt")(name);
   const b = fs.readFileSync(file);
   const ar = b.readUInt32BE(16) / b.readUInt32BE(20);
   let w = maxW, h = maxW / ar;
