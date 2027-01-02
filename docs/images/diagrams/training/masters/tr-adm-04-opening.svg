@@ -4,7 +4,8 @@
 <desc id="figure-desc">Move Group Policy, One Setting at a Time: Module 4. Each setting gets one new home. Step 1, Read every old policy: What does it set? Step 2, Two that disagree? A person picks. Step 3, Write it as a file: Someone reads it. Step 4, Show me first: Nothing is made yet. Step 5, Make it: Only what we saw. The tenant does not match the file? Stop. Find out who changed it. Do not write over it.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-adm-04-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/attribute-driven-migration/04-group-policy-as-code.md</fmw:used-in>

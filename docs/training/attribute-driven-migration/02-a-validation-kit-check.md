@@ -19,6 +19,8 @@ last-reviewed: 2026-12-02
 
 **Also:** the chapter's narrated tour, about 11 minutes: [▶ Watch](../../presentations/watch.html?v=DW_ADM_03_Validation_Kit_Check_Narrated).
 
+![The module in one picture.](../../images/diagrams/training/art/tr-adm-02-opening.png){#fig-tr-adm-02-opening fig-alt="Build a Check You Can Trust: Module 2. Our example: can someone take over a cloud account? Step 1, Ask one question: 'Are both blocks on?' Step 2, Only look: It can never change a thing. Step 3, Test it: With good and bad answers. Step 4, Pass, warn or fail: And it says why. No answer is not a 'yes': If a value is missing, the check says it is off."}
+
 ## Unit 1: Introduction
 
 *5 minutes, with the objectives and prerequisites*
@@ -76,6 +78,8 @@ A **Finding** fails the check. A **Warn** needs a person but isn't a failure: he
 - [Rows and outcome](../../books/b19-developer-workbook/03-writing-a-validation-kit-check.md#rows-and-outcome).
 - [Fixtures and tests](../../books/b19-developer-workbook/03-writing-a-validation-kit-check.md#fixtures-and-tests).
 - [The safety tests](../../books/b19-developer-workbook/03-writing-a-validation-kit-check.md#the-safety-tests), including where the remediation goes instead.
+
+![How an open match can hand over a cloud account.](../../images/diagrams/training/art/tr-adm-02-wrong-person.png){#fig-tr-adm-02-wrong-person fig-alt="The Wrong Person Gets the Account: How a match can go wrong. Step 1, A cloud account: pat@agency.example. Step 2, Someone makes one in AD: With the same address. Step 3, Sync joins the two: 'These must be the same' Step 4, The AD one is in charge: Of an account it never owned. So turn both matches off: Open them only for a short, approved window. The two matches are soft match and hard match. The address is made up."}
 
 ## Unit 4: Exercise: Lab 1 (fixtures, no tenant)
 

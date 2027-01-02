@@ -4,7 +4,8 @@
 <desc id="figure-desc">Does the Canceled-Card List Work? Module 5. Check it every day. Step 1, A card is canceled: It goes on the list. Step 2, Entra gets the list: From the card maker. Step 3, Is it too big? Or too slow? Step 4, A canceled card stays out: Only if the list works. The list grows each time a card is canceled: It may fit today and not next month.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-hri-05-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/hr-driven-identity/05-certificate-based-authentication.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">&quot;Zero&quot; or &quot;We Did Not Look&quot;? They are not the same. 0: We looked at everyone. Nobody was late; That is good news. Not measured: We did not look. It could be 0; It could be 50. Never write 0 for &quot;we did not look&quot;: That is how a problem stays hidden.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-hri-07-zero</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/hr-driven-identity/07-drift-and-evidence.md</fmw:used-in>

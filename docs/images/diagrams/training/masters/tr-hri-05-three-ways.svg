@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three Ways It Goes Wrong: Two lock people out. One lets them in. No list is set: Nobody checks. A canceled card still works. The list is too big: Over 20 MB in GCC. Everyone with that card type is stuck. The list is too slow: Over 10 seconds. Everyone with that card type is stuck. The first one makes no noise: Nobody calls the help desk. So you have to go and look. The list is the certificate revocation list, CRL. The 20 MB figure is the interactive sign-in limit in the commercial service, which GCC uses.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-hri-05-three-ways</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/hr-driven-identity/05-certificate-based-authentication.md</fmw:used-in>

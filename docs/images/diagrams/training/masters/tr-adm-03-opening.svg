@@ -4,7 +4,8 @@
 <desc id="figure-desc">Keep Group Rules in Files: Module 3. One small edit can remove hundreds of people. Step 1, Write the rule in a file: With an owner. Step 2, Test it on real cases: Who should match? Who should not? Step 3, See who changes: Before it counts. Step 4, Someone says yes: Then it goes live. In trouble? You can pause rules. Keep a list, so you know which to start again.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-adm-03-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/attribute-driven-migration/03-dynamic-rules-as-code.md</fmw:used-in>

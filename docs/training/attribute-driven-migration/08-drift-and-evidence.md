@@ -19,6 +19,8 @@ last-reviewed: 2026-12-02
 
 **Also:** the chapter's narrated tour, about 11 minutes: [▶ Watch](../../presentations/watch.html?v=DW_ADM_09_Drift_Pipelines_Evidence_Narrated).
 
+![The module in one picture.](../../images/diagrams/training/art/tr-adm-08-opening.png){#fig-tr-adm-08-opening fig-alt="Yesterday and Today: Module 8. Run the checks each day, and look for what moved. New: It was not there yesterday. Look at this first. Gone: We looked, and it is fixed. Say who fixed it. We could not look: The read failed. Do not call it fixed. Then seal it and send it: The security officer can check it alone."}
+
 ## Unit 1: Introduction
 
 *5 minutes, with the objectives and prerequisites*
@@ -66,7 +68,7 @@ Drift is measured against a versioned record, not a snapshot. No closure counts 
 - [Chapter 09: where the pipeline sits](../../books/b19-developer-workbook/09-drift-pipelines-and-evidence.md#where-the-pipeline-sits).
 - [Chapter 09: what Learn's sample leaves to you](../../books/b19-developer-workbook/09-drift-pipelines-and-evidence.md#what-it-leaves-to-you).
 
-![The drift and evidence loop from Book 03, Chapter 11: a scheduled comparison of the HR record with the directories finds each drift class, the fix goes to the record or the rule, never the copy, and every step leaves evidence.](../../images/diagrams/b03-hr-identity/svg/ch11-drift-evidence-loop.svg){#fig-ch11-drift-evidence-loop fig-alt="An amber HR record box (what should be true) and a blue directories and apps box (what is true) both feed a violet scheduled comparison box (missing, stale, orphan, attribute, write and credential drift). It feeds a green close-at-the-right-end box (fix the record or the rule, never the copy). Dashed lines from both go to a grey evidence box (provenance, workflow runs, findings, metrics)."}
+![The drift and evidence loop from Book 03, Chapter 11: a scheduled comparison of the HR record with the directories finds each drift class, the fix goes to the record or the rule, never the copy, and every step leaves evidence.](../../images/diagrams/b03-hr-identity/art/ch11-drift-evidence-loop.png){#fig-ch11-drift-evidence-loop fig-alt="The HR record says what should be true. The directories and applications show what is true. A scheduled comparison of the two finds missing, stale, orphan, attribute, write and credential drift. Each finding is closed at the right end: fix the record or the rule, never the copy. The comparison and the fix both leave evidence: provenance, workflow runs, findings and metrics."}
 
 ## Unit 3: Compare, findings and the package
 

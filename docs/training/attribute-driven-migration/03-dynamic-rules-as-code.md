@@ -19,6 +19,8 @@ last-reviewed: 2026-12-02
 
 **Also:** the chapter's narrated tour, about 11 minutes: [▶ Watch](../../presentations/watch.html?v=DW_ADM_04_Dynamic_Rules_Narrated).
 
+![The module in one picture.](../../images/diagrams/training/art/tr-adm-03-opening.png){#fig-tr-adm-03-opening fig-alt="Keep Group Rules in Files: Module 3. One small edit can remove hundreds of people. Step 1, Write the rule in a file: With an owner. Step 2, Test it on real cases: Who should match? Who should not? Step 3, See who changes: Before it counts. Step 4, Someone says yes: Then it goes live. In trouble? You can pause rules. Keep a list, so you know which to start again."}
+
 ## Unit 1: Introduction
 
 *5 minutes, with the objectives and prerequisites*
@@ -65,7 +67,7 @@ Every governed rule uses one of two patterns, requires `accountEnabled`, exclude
 - [Chapter 04: where the rules sit](../../books/b19-developer-workbook/04-dynamic-rules-as-code.md#where-the-rules-sit).
 - [Chapter 04: what Learn's samples leave to you](../../books/b19-developer-workbook/04-dynamic-rules-as-code.md#what-they-leave-to-you).
 
-![The derivation chain from Book 03, Chapter 10: the rules this module keeps as code turn the codes HR sets into dynamic group membership and entitlements, and privileged access takes only eligibility from HR.](../../images/diagrams/b03-hr-identity/svg/ch10-derivation-chain.svg){#fig-ch10-derivation-chain fig-alt="Left to right: an amber personnel record box (standard attributes and the action that set them), stamped attributes (codes in native and extension attributes), dynamic groups (rules; nobody joins by hand), and a green entitlements box (apps, access packages, Conditional Access). A dashed red arrow labelled eligibility only goes from stamped attributes to a privileged access box (assigned groups and PIM; HR decides eligibility, never standing)."}
+![The derivation chain from Book 03, Chapter 10: the rules this module keeps as code turn the codes HR sets into dynamic group membership and entitlements, and privileged access takes only eligibility from HR.](../../images/diagrams/b03-hr-identity/art/ch10-derivation-chain.png){#fig-ch10-derivation-chain fig-alt="A chain in one direction. The personnel record holds standard attributes and the action that set them. Stamped attributes carry codes in native and extension attributes. Dynamic groups use rules, so nobody joins by hand. Entitlements follow: applications, access packages and Conditional Access. Privileged access is separate: HR decides eligibility only, never standing access, through assigned groups and PIM."}
 
 ## Unit 3: The library, the linter, the shadow diff and the pause
 
@@ -77,6 +79,8 @@ Each group is a JSON file with an owner, a `critical` flag and tests that name m
 - [Lint](../../books/b19-developer-workbook/04-dynamic-rules-as-code.md#lint).
 - [The shadow diff](../../books/b19-developer-workbook/04-dynamic-rules-as-code.md#the-shadow-diff).
 - [The pause manifest](../../books/b19-developer-workbook/04-dynamic-rules-as-code.md#the-pause-manifest).
+
+![Why the pause manifest matters.](../../images/diagrams/training/art/tr-adm-03-paused-on-purpose.png){#fig-tr-adm-03-paused-on-purpose fig-alt="Paused on Purpose: Do not wake it up by mistake. 'Start them all again': Every rule wakes up. Also the one we paused; Because it was wrong. Use the list: Only the right ones wake up. The list says who paused it; And why. Write the list when you pause: Not after."}
 
 ## Unit 4: Exercise: Lab 1 (fixtures, no tenant)
 

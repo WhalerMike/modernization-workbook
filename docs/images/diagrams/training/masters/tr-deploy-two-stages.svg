@@ -4,7 +4,8 @@
 <desc id="figure-desc">From Test to Production: The same steps, two times. Before each stage: Check first. Change nothing. One &quot;no&quot; stops you. Step 1, Put it in test: Turned off, or only reporting. Step 2, Does it work? On test people. Step 3, Save the proof: One record for each step. Step 4, Undo it: On purpose, then build it again. Go, or no go?: People sign: With the test proof in hand. Production: A few at a time. Check after each one. Know how to go back. The pre-flight check is read-only; in production it also refuses to run without the test stage&#x27;s passing evidence. Test deploys in a safe order, runs a smoke test on test objects, captures evidence hashed in SHA256SUMS, and rehearses the rollback for real. The ISSO keeps an evidence folder for each stage.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-deploy-two-stages</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/attribute-driven-migration/09-deploying-to-test-and-production.md</fmw:used-in>

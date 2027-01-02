@@ -4,7 +4,8 @@
 <desc id="figure-desc">A Program Cannot Click &quot;Yes&quot;: So it cannot use a role that has to be turned on. A person: Turns it on when needed. Says why; It turns off by itself. A program: It has to stay on. Give it less; Name an owner; Write down why. So the list of programs should be short: And someone reads it often. Service principals and managed identities cannot be made eligible in PIM.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-pa-06-a-program-cannot</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/privileged-access/06-pim-for-azure-resources.md</fmw:used-in>

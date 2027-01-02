@@ -4,7 +4,8 @@
 <desc id="figure-desc">Build a Check You Can Trust: Module 2. Our example: can someone take over a cloud account? Step 1, Ask one question: &quot;Are both blocks on?&quot; Step 2, Only look: It can never change a thing. Step 3, Test it: With good and bad answers. Step 4, Pass, warn or fail: And it says why. No answer is not a &quot;yes&quot;: If a value is missing, the check says it is off.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-adm-02-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/attribute-driven-migration/02-a-validation-kit-check.md</fmw:used-in>

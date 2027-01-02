@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Build the Code That Moves You Off AD: Ten modules, about 50 minutes each. Your laptop is enough. Part 1, Feed it: Modules 1 and 2. Send HR records in; Check what came out. Part 2, Rules: Modules 3 to 5. Group rules as files; PC settings as files; Server settings as files. Part 3, Move: Modules 6 and 7. Connect the servers; Close out people who leave. Part 4, Prove: Modules 8 to 10. Did anything change?; Put it in place for real; Show that AD is gone. Two books go with it: The guide (For those who run the move); Book 19 (For those who build the code). Write it as a file. Test it. Have someone read it. Then run it.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-adm-path</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/attribute-driven-migration/index.md</fmw:used-in>

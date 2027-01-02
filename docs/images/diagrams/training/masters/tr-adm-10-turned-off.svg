@@ -4,7 +4,8 @@
 <desc id="figure-desc">Turned Off Is Not Removed: What is left behind when you just pull the plug. Pulled the plug: AD still thinks it is there. Its name is still in DNS; Others still try to reach it. Removed the right way: AD knows it is gone. Its name is taken out; Nobody asks for it. No log at all? That does not mean nobody is using it. It may mean nobody is writing it down.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-adm-10-turned-off</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/attribute-driven-migration/10-proving-ad-is-retired.md</fmw:used-in>

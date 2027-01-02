@@ -4,7 +4,8 @@
 <desc id="figure-desc">Paused on Purpose: Do not wake it up by mistake. &quot;Start them all again&quot;: Every rule wakes up. Also the one we paused; Because it was wrong. Use the list: Only the right ones wake up. The list says who paused it; And why. Write the list when you pause: Not after.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-adm-03-paused-on-purpose</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/attribute-driven-migration/03-dynamic-rules-as-code.md</fmw:used-in>

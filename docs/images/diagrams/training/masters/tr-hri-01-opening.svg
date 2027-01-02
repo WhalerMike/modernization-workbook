@@ -4,7 +4,8 @@
 <desc id="figure-desc">Who Gets to Write This? Module 1. Two writers will undo each other. Step 1, List each change: On, off, move, delete. Step 2, Name one writer: For each one. Step 3, Read the log: Who really wrote it? Step 4, Someone else? Find out why. The log does not show it all: It sees Entra ID. Changes in Active Directory need their own log.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-hri-01-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/hr-driven-identity/01-one-writer-per-state.md</fmw:used-in>

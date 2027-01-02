@@ -16,6 +16,8 @@ last-reviewed: 2026-12-02
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_HR_Module_1.pptx) · [▶ Watch](../../presentations/watch.html?v=Training_HR_Module_1_Narrated) (about 13 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_HR_Module_1_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-hr-module-1/Training_HR_Module_1_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-hr-module-1/Training_HR_Module_1_Narrated.vtt).
 
+![The module in one picture.](../../images/diagrams/training/art/tr-hri-01-opening.png){#fig-tr-hri-01-opening fig-alt="Who Gets to Write This? Module 1. Two writers will undo each other. Step 1, List each change: On, off, move, delete. Step 2, Name one writer: For each one. Step 3, Read the log: Who really wrote it? Step 4, Someone else? Find out why. The log does not show it all: It sees Entra ID. Changes in Active Directory need their own log."}
+
 ## Introduction (3 minutes)
 
 Your agency's HR feed sets an account's `active` value. A Lifecycle Workflows leaver can disable the same account. A help desk technician can still edit a user's organization code. Each of those is a writer, and when two of them write the same value, the later one wins. A late `active` true from the pipeline undoes the workflow's disable; a help desk edit moves a person's access without HR knowing.
@@ -58,7 +60,7 @@ Then read why Book 03 treats a writer as an access decision:
 
 As you read, notice the row for deletion: the post-separation workflow writes it, and inbound provisioning never does.
 
-![The authority map from Book 03, Chapter 04: the HR system of record, the identity platform, and card management and PKI each own one class of fact, and consumers only derive, which is why each row in the writer register names one writer.](../../images/diagrams/b03-hr-identity/svg/ch04-authority-map.svg){#fig-ch04-authority-map fig-alt="Three authoritative boxes on the left: HR system of record (person and affiliation keys, worker type and status, position, series and grade, organization and duty station, supervisor); identity platform (accounts and UPN, sessions and authentication, group membership by rule); card management and PKI (PIV and derived credentials, device certificates). HR feeds the identity platform as a governed projection and card management through sponsorship and status. The identity platform and card management feed a green consumers box: applications and token claims, access packages and reviews, Conditional Access, SIEM and audit joins."}
+![The authority map from Book 03, Chapter 04: the HR system of record, the identity platform, and card management and PKI each own one class of fact, and consumers only derive, which is why each row in the writer register names one writer.](../../images/diagrams/b03-hr-identity/art/ch04-authority-map.png){#fig-ch04-authority-map fig-alt="Three authoritative systems. The HR system of record owns person and affiliation keys, worker type and status, position, series and grade, organization and duty station, and supervisor. The identity platform owns accounts and UPN, sessions and authentication, and group membership by rule. Card management and PKI own PIV and derived credentials and device certificates. HR feeds the identity platform as a governed projection, and card management through sponsorship and status. The consumers only derive: applications and token claims, access packages and reviews, Conditional Access, and SIEM and audit joins."}
 
 ## Unit 2: The register and the scan (6 minutes)
 
@@ -69,6 +71,8 @@ Read three sections of workbook Chapter 01:
 - [What the scan doesn't see](../../project-plans/developer-workbooks/hr-driven-identity/01-the-writer-register-as-code.md#what-the-scan-doesnt-see): writes made in Active Directory for synced users.
 
 Keep the rule table open during the lab; you'll match each finding to its rule.
+
+![One writer for each attribute.](../../images/diagrams/guides/art/hri-impl-two-writers.png){#fig-hri-impl-two-writers fig-alt="Who Gets to Write This? Two writers will undo each other. Step 1, A person leaves: HR says so. Step 2, The workflow turns them off: Good. Step 3, Another system turns them on: It had old news. Step 4, They can sign in again: Nobody meant to do it. Pick one writer for each fact. Write it down. The other one only helps if the first one fails."}
 
 ## Exercise: Lab 1, fixtures, no tenant (20 minutes)
 

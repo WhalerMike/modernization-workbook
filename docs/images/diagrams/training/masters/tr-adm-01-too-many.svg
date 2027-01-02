@@ -4,7 +4,8 @@
 <desc id="figure-desc">&quot;Turn Off 400 People&quot;? The code stops and asks. Step 1, A list comes in: It says 400 people left. Step 2, That is too many: More than our limit. Step 3, Everything waits: Nothing is sent. Step 4, A person looks: Is it real, or a bad file? You set the limit: Pick a number that is normal for you. The number is an example. The setting is max_disables_per_run.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-adm-01-too-many</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/attribute-driven-migration/01-the-hr-middleware.md</fmw:used-in>

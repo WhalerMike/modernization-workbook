@@ -4,7 +4,8 @@
 <desc id="figure-desc">How Long Were They Still In? Module 6. Two clocks start when someone leaves. Step 1, HR says &quot;left&quot;: Both clocks start. Step 2, Clock 1: blocked: The account is off, and old sign-ins are ended. Step 3, Clock 2: taken back: The card and the PC. Step 4, Under our limit? Show it for each person. No one report has this number: You put it together from four logs.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-hri-06-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/hr-driven-identity/06-separation-timing.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Server Settings You Can Repeat: Module 5. Build it twice, and get the same thing twice. Step 1, Write the settings: In a file. Step 2, Build the package. Step 3, Clean it: Take out your name and your PC&#x27;s name. Step 4, Check it: Is it on our list? Step 5, Send it out: Azure Policy does that. Why clean it? So two builds match, and nobody else reads your name.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-adm-05-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/attribute-driven-migration/05-machine-configuration.md</fmw:used-in>

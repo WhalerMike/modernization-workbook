@@ -16,6 +16,8 @@ last-reviewed: 2026-12-02
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_HR_Module_3.pptx) · [▶ Watch](../../presentations/watch.html?v=Training_HR_Module_3_Narrated) (about 13 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_HR_Module_3_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-hr-module-3/Training_HR_Module_3_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-hr-module-3/Training_HR_Module_3_Narrated.vtt).
 
+![The module in one picture.](../../images/diagrams/training/art/tr-hri-03-opening.png){#fig-tr-hri-03-opening fig-alt="Were They Ready at 8 A.M.? Module 3. Count it. Do not guess. The account is on. It has a license. It has basic access. There is a way to sign in: Until the card comes. Three out of four is 'not ready': All four, or it does not count. Keep the steps in files: So nobody can change them by hand without a second look."}
+
 ## Introduction (3 minutes)
 
 The pipeline sends a new hire's account early, disabled. On the first morning, that person needs an enabled account, a license, baseline access and a way to sign in before their PIV card is bound. Lifecycle Workflows can do all of that, but each workflow is a definition someone can change in the portal, and Learn makes every change a new version rather than an in-place update.
@@ -57,7 +59,7 @@ Read the guide's [Step 3](../../books/guides/hr-driven-identity-implementation.m
 
 Then read the design in [Book 03, Chapter 08](../../books/b03-hr-identity/08-joiner-mover-leaver.md): its [guardrails at agency scale](../../books/b03-hr-identity/08-joiner-mover-leaver.md#guardrails-at-agency-scale) and its [triggers and schedule](../../books/b03-hr-identity/08-joiner-mover-leaver.md#triggers-and-schedule).
 
-![Who does what for a joiner, from Book 03, Chapter 08: inbound provisioning creates the account from the HR event, and Lifecycle Workflows make the existing account ready, including the Temporary Access Pass task.](../../images/diagrams/b03-hr-identity/svg/ch08-provisioning-and-workflows.svg){#fig-ch08-provisioning-and-workflows fig-alt="Left to right: an amber HR event box (effective-dated personnel action); a blue inbound provisioning box (create the account, keep attributes current, enable or disable from HR status); an arrow labelled dates and status to a green Lifecycle Workflows box (pre-hire and day-one tasks, mover re-evaluation, leaver tasks and extensions); and a violet custom task extensions box (card management, Intune, applications)."}
+![Who does what for a joiner, from Book 03, Chapter 08: inbound provisioning creates the account from the HR event, and Lifecycle Workflows make the existing account ready, including the Temporary Access Pass task.](../../images/diagrams/b03-hr-identity/art/ch08-provisioning-and-workflows.png){#fig-ch08-provisioning-and-workflows fig-alt="Two Microsoft services share the work. An HR event, an effective-dated personnel action, goes to inbound provisioning, which creates the account, keeps attributes current, and enables or disables it from HR status. Dates and status pass to Lifecycle Workflows, which act only on users who already exist: pre-hire and day-one tasks, mover re-evaluation, leaver tasks. Custom task extensions carry the steps outside Entra: card management, Intune and applications."}
 
 ## Unit 2: The lint, the plan and readiness (8 minutes)
 
@@ -67,6 +69,8 @@ Read four sections of workbook Chapter 03:
 - [The lint](../../project-plans/developer-workbooks/hr-driven-identity/03-joiner-workflows-as-code.md#the-lint): JW-01 to JW-12 and JW-14, with JW-15 raised by the plan, and which come from Learn and which are design guidance.
 - [The plan](../../project-plans/developer-workbooks/hr-driven-identity/03-joiner-workflows-as-code.md#the-plan): match by display name, then create, new version, or leave alone.
 - [Day-one readiness](../../project-plans/developer-workbooks/hr-driven-identity/03-joiner-workflows-as-code.md#day-one-readiness): the four things a ready hire has.
+
+![How a new hire signs in before the card is issued.](../../images/diagrams/guides/art/hri-impl-first-morning.png){#fig-hri-impl-first-morning fig-alt="The First Morning: How a new person gets in before they have a card. Step 1, Before day one: The account is ready, but off. Step 2, Day one: It turns on. Step 3, A short pass: It goes to their manager. It ends soon. Step 4, The PIV card: Now the pass is not needed. Did it work? Count how many people were ready at the start of day one. The short pass is a Temporary Access Pass."}
 
 ## Exercise: Lab 1, fixtures, no tenant (20 minutes)
 

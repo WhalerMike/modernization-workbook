@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Power Only When You Need It: Eight modules, about 55 minutes each. Your laptop is enough. Part 1, Look: Module 1. Who has power today? Part 2, Be safe: Module 2. The emergency accounts come first. Part 3, Lock it: Modules 3 to 6. Prove it is you, again; Roles that turn off by themselves; Groups; Azure. Part 4, Keep it: Modules 7 and 8. Do they still need it?; Proof, every day. Do Module 2 before you change anything: Skip it, and you can lock everyone out (Even yourself). Nobody should be an administrator all day.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-pa-path</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/privileged-access/index.md</fmw:used-in>

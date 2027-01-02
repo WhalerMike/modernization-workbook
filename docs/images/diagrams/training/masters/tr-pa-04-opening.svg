@@ -4,7 +4,8 @@
 <desc id="figure-desc">Set Each Role Once, in a File: Module 4. Not by hand, role by role. Step 1, One file for each role: How long? Who says yes? Step 2, Compare with the tenant: What is different? Step 3, A few roles at a time: In waves. Step 4, Read it back: Does it match now? &quot;Needs a yes&quot;, but nobody is named? The code will not send that. It is how you get locked out.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-pa-04-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/privileged-access/04-pim-for-entra-roles.md</fmw:used-in>

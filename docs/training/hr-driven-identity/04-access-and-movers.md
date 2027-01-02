@@ -16,6 +16,8 @@ last-reviewed: 2026-12-02
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_HR_Module_4.pptx) · [▶ Watch](../../presentations/watch.html?v=Training_HR_Module_4_Narrated) (about 13 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_HR_Module_4_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-hr-module-4/Training_HR_Module_4_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-hr-module-4/Training_HR_Module_4_Narrated.vtt).
 
+![The module in one picture.](../../images/diagrams/training/art/tr-hri-04-opening.png){#fig-tr-hri-04-opening fig-alt="New Department, New Access: Module 4. And what did they bring along? Step 1, HR says 'she moved': A new code. Step 2, The rule gives: What the new team needs. Step 3, The rule takes: What the old team gave. Step 4, What is left? Things she asked for herself. Her boss looks at what is left: Keep it, or take it away. Each one."}
+
 ## Introduction (3 minutes)
 
 When HR moves a person to a new organization, a rule on the organization code should take away the old department's access and give the new one. Automatic assignment policies in entitlement management do that. But a rule can be wrong in ways the portal won't tell you: two policies on one package that a user matches at once, a rule that reads a display name, or a rule on `memberOf`, which Learn quarantines from November 3, 2026. And a rule can't see access the person was given by hand.
@@ -53,7 +55,7 @@ Read the guide's [Step 4](../../books/guides/hr-driven-identity-implementation.m
 
 Then read the design in [Book 03, Chapter 10](../../books/b03-hr-identity/10-from-attributes-to-access.md): its [rule patterns](../../books/b03-hr-identity/10-from-attributes-to-access.md#rule-patterns), [access packages and access reviews](../../books/b03-hr-identity/10-from-attributes-to-access.md#access-packages-and-access-reviews), and [where dynamic membership stops](../../books/b03-hr-identity/10-from-attributes-to-access.md#where-dynamic-membership-stops). [Book 03, Chapter 08, Mover](../../books/b03-hr-identity/08-joiner-mover-leaver.md#mover) says what a move must start.
 
-![Access from attributes, from Book 03, Chapter 10: the personnel record sets the attributes, rules turn them into dynamic groups and entitlements, and privileged access takes only eligibility from HR, never a standing assignment.](../../images/diagrams/b03-hr-identity/svg/ch10-derivation-chain.svg){#fig-ch10-derivation-chain fig-alt="Left to right: an amber personnel record box (standard attributes and the action that set them), stamped attributes (codes in native and extension attributes), dynamic groups (rules; nobody joins by hand), and a green entitlements box (apps, access packages, Conditional Access). A dashed red arrow labelled eligibility only goes from stamped attributes to a privileged access box (assigned groups and PIM; HR decides eligibility, never standing)."}
+![Access from attributes, from Book 03, Chapter 10: the personnel record sets the attributes, rules turn them into dynamic groups and entitlements, and privileged access takes only eligibility from HR, never a standing assignment.](../../images/diagrams/b03-hr-identity/art/ch10-derivation-chain.png){#fig-ch10-derivation-chain fig-alt="A chain in one direction. The personnel record holds standard attributes and the action that set them. Stamped attributes carry codes in native and extension attributes. Dynamic groups use rules, so nobody joins by hand. Entitlements follow: applications, access packages and Conditional Access. Privileged access is separate: HR decides eligibility only, never standing access, through assigned groups and PIM."}
 
 ## Unit 2: The lint and the residual review (8 minutes)
 
@@ -62,6 +64,8 @@ Read three sections of workbook Chapter 04:
 - [The policy files](../../project-plans/developer-workbooks/hr-driven-identity/04-access-from-attributes-and-the-mover-review.md#the-policy-files): two automatic policies on the organization code and worker type, and one request policy that grants eligibility only.
 - [The lint](../../project-plans/developer-workbooks/hr-driven-identity/04-access-from-attributes-and-the-mover-review.md#the-lint): AA-01 to AA-09, and how the evaluator checks a rule over a population to find overlap.
 - [The mover's residual review](../../project-plans/developer-workbooks/hr-driven-identity/04-access-from-attributes-and-the-mover-review.md#the-movers-residual-review): kept by rule, removed by rule after grace, package-managed, rule-managed, or sent to review.
+
+![What happens to old access after a move.](../../images/diagrams/guides/art/hri-impl-new-job.png){#fig-hri-impl-new-job fig-alt="New Job. What About the Old Access? It should not come along. Old team: It goes. By itself; After a short handover. New team: It comes. By itself; Because HR changed the code. Everything else: Someone looks. Things given by hand; Keep it, or not? Admin access has no handover time: It goes at once."}
 
 ## Exercise: Lab 1, fixtures, no tenant (20 minutes)
 

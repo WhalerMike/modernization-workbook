@@ -19,6 +19,8 @@ last-reviewed: 2026-12-02
 
 **Also:** the chapter's narrated tour, about 11 minutes: [▶ Watch](../../presentations/watch.html?v=DW_ADM_01_HR_Entra_Middleware_Narrated).
 
+![The module in one picture.](../../images/diagrams/training/art/tr-adm-01-opening.png){#fig-tr-adm-01-opening fig-alt="Stop Bad Records at the Door: Module 1. Our code checks each row before Entra ID sees it. Step 1, HR sends a list: Everyone who changed. Step 2, Check each row: Is anything missing? Step 3, Put them in order: People who leave go first. Step 4, Send the good ones: Whole records only. A bad row waits for a person: It does not stop everyone else."}
+
 ## Unit 1: Introduction
 
 *5 minutes, with the objectives and prerequisites*
@@ -68,7 +70,7 @@ The provisioning service maps attributes, matches records to users, and writes. 
 - [Chapter 01: what CSV2SCIM leaves to you](../../books/b19-developer-workbook/01-the-hr-to-entra-middleware.md#what-it-leaves-to-you), the table of gaps the hardened client closes.
 - The guide's [Gate 2](../../books/guides/attribute-driven-migration-implementation.md#gate-2-prove-the-attributes), for why the values are proved before anything reads them, and [Gate 3, step 5](../../books/guides/attribute-driven-migration-implementation.md#gate-3-map-the-attributes-through-sync), *send the whole record every time*.
 
-![Where the middleware sits, from Book 03, Chapter 05: HR records cross a replaceable boundary transformation into the middleware, which validates, sequences, normalizes to SCIM, records provenance and reconciles results before Graph /bulkUpload hands them to the provisioning service.](../../images/diagrams/b03-hr-identity/svg/ch05-provisioning-services.svg){#fig-ch05-provisioning-services fig-alt="Left to right: Core HCM (extracts, ATOM feeds, REST, SCIM); boundary transformation (source-specific, replaceable); an amber middleware box with five duties: validate (fail closed), sequence, normalize to SCIM, write provenance, reconcile results; Graph /bulkUpload (Entra provisioning service), which writes to Active Directory (hybrid users, via the provisioning agent) and Entra ID (cloud-managed users). A dashed green line from the middleware goes to an evidence store (provenance and provisioning logs)."}
+![Where the middleware sits, from Book 03, Chapter 05: HR records cross a replaceable boundary transformation into the middleware, which validates, sequences, normalizes to SCIM, records provenance and reconciles results before Graph /bulkUpload hands them to the provisioning service.](../../images/diagrams/b03-hr-identity/art/ch05-provisioning-services.png){#fig-ch05-provisioning-services fig-alt="A left-to-right pipeline. Core HCM sends data by extracts, Atom feeds, REST and SCIM. A boundary transformation, specific to the source and replaceable, converts it. The middleware performs five duties on every event: validate and fail closed, sequence, normalize to SCIM, write provenance, and reconcile results. It calls Microsoft Graph /bulkUpload, where the Entra provisioning service writes hybrid users to Active Directory through the provisioning agent and cloud-managed users to Entra ID. Provenance and provisioning logs go to an evidence store."}
 
 ## Unit 3: Fail closed, send it whole, and keep the record
 
@@ -80,6 +82,8 @@ The client takes each row and either builds a SCIM operation or refuses it with 
 - [Send the complete record every time](../../books/b19-developer-workbook/01-the-hr-to-entra-middleware.md#send-the-complete-record-every-time).
 - [Order, batch and hold](../../books/b19-developer-workbook/01-the-hr-to-entra-middleware.md#order-batch-and-hold).
 - [The provenance manifest](../../books/b19-developer-workbook/01-the-hr-to-entra-middleware.md#the-provenance-manifest).
+
+![What happens when a run would disable too many accounts.](../../images/diagrams/training/art/tr-adm-01-too-many.png){#fig-tr-adm-01-too-many fig-alt="'Turn Off 400 People'? The code stops and asks. Step 1, A list comes in: It says 400 people left. Step 2, That is too many: More than our limit. Step 3, Everything waits: Nothing is sent. Step 4, A person looks: Is it real, or a bad file? You set the limit: Pick a number that is normal for you. The number is an example. The setting is max_disables_per_run."}
 
 ## Unit 4: Exercise: Lab 1 (fixtures, no tenant)
 
