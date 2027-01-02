@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="998" viewBox="0 0 1536 998" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Three Kinds of AI, Four Questions</title>
+<desc id="figure-desc">Three Kinds of AI, Four Questions: Answer the questions before you write a rule. Copilot: It is inside. It sees what you see. AI apps we connected: They sign in with Entra. AI on a web page: We did not say yes to it. Ask these four: Which AI is allowed? Which labels may it read? Who can see too much? What do we record? The lock: &quot;You may look, but not copy&quot; stops Copilot too. A rule for Copilot: Leave these files out. A check for open files: Do this one first. A rule on the PC: Do not paste it into that site. All of it goes in the log: What was asked, and which site. The lock is the EXTRACT usage right: without it, Copilot can&#x27;t summarize the file.</desc>
+<metadata id="figure-record">
+  <fmw:id>b20-information-protection/ch11-ai-data-controls</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/b20-information-protection/11-ai-data-security.md</fmw:used-in>
+  <fmw:source>docs/books/b20-information-protection/11-ai-data-security.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="998" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Three Kinds of AI, Four Questions</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Answer the questions before you write a rule.</text>
+</g>
+<g id="copilot-134" data-name="copilot-134">
+<rect x="35" y="136" width="474" height="243" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="472" height="241.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="472" height="240" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-person-1" data-fmw-original="fmw:color:person" transform="translate(228 158) scale(1.83)"><circle cx="24" cy="13.5" r="9.5" fill="url(#ci-blue)"/><path d="M8 41.8V38.44C8 29.11 15.68 26 24 26S40 29.11 40 38.44V41.8Q40 44 37.8 44H10.2Q8 44 8 41.8Z" fill="url(#ci-blue)"/></g>
+<text x="272" y="286" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#0b3fb8" text-anchor="middle">Copilot</text>
+<text x="272" y="325.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="middle">It is inside. It sees what you see.</text>
+</g>
+<g id="ai-apps-we-connected-134" data-name="ai-apps-we-connected-134">
+<rect x="531" y="136" width="474" height="243" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="532" y="135.5" width="472" height="241.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="532" y="134" width="472" height="240" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<g id="icon-fluent-link-48-filled-1" data-fmw-icon="fluent/link_48_filled.svg" data-fmw-icon-sha256="266ddd3ad17580700148cd962a4eb6abf05f56ec6b0a5e52f88c616435ed2cc8" transform="translate(715.94 149.94) scale(2.16920)" fill="url(#ci-slate)"><path d="M33.25 13c5.84 0 10.6 4.66 10.75 10.46v.79c0 5.84-4.66 10.6-10.46 10.75h-4.79a1.75 1.75 0 0 1-.14-3.5h4.64a7.25 7.25 0 0 0 7.25-7.01v-.74a7.25 7.25 0 0 0-7.01-7.25h-4.74a1.75 1.75 0 0 1-.14-3.5h4.64m-14 0a1.75 1.75 0 0 1 .14 3.5h-4.64a7.25 7.25 0 0 0-7.25 7.01v.74a7.25 7.25 0 0 0 7.01 7.25h4.74a1.75 1.75 0 0 1 .14 3.5h-4.64C8.91 35 4.15 30.34 4 24.54v-.79C4 17.91 8.66 13.15 14.46 13h4.79M14 22.25h20a1.75 1.75 0 0 1 .14 3.5H14a1.75 1.75 0 0 1-.14-3.5zh20z"/></g>
+<text x="768" y="286" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#33475f" text-anchor="middle">AI apps we connected</text>
+<text x="768" y="325.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="middle">They sign in with Entra</text>
+</g>
+<g id="ai-on-a-web-page-134" data-name="ai-on-a-web-page-134">
+<rect x="1027" y="136" width="474" height="243" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1028" y="135.5" width="472" height="241.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1028" y="134" width="472" height="240" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-globe-1" data-fmw-original="fmw:color:globe" transform="translate(1220 158) scale(1.83)"><circle cx="24" cy="24" r="19.5" fill="#fff" stroke="#b01616" stroke-width="3.6"/><ellipse cx="24" cy="24" rx="8.6" ry="19.5" fill="none" stroke="#b01616" stroke-width="3"/><path d="M5 24H43M8 14H40M8 34H40" fill="none" stroke="#b01616" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="1264" y="286" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#b01616" text-anchor="middle">AI on a web page</text>
+<text x="1264" y="325.05" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="25.2" font-weight="400" fill="#1f2a44" text-anchor="middle">We did not say yes to it</text>
+</g>
+<g id="ask-these-four-36-400" data-name="ask-these-four-36-400">
+<rect x="35" y="402" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="401.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="400" width="1464" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-question-circle-48-filled-1" data-fmw-icon="fluent/question_circle_48_filled.svg" data-fmw-icon-sha256="9c618d0b6fa59c45781639146d1cb1ac03cc94fe1765c6768c63b7ffd3d646ca" transform="translate(48.86 414.86) scale(1.92270)" fill="url(#ci-orange)"><path d="M24 4a20 20 0 1 1 0 40 20 20 0 0 1 0-40m.25 28a1.5 1.5 0 1 0 0 3 1.5 1.5 0 0 0 0-3m0-19A6.37 6.37 0 0 0 18 19.25a1.25 1.25 0 0 0 2.47.25l.02-.12.02-.32a3.9 3.9 0 0 1 3.74-3.56A3.87 3.87 0 0 1 28 19.25c0 1.19-.42 2.04-1.62 3.4l-.2.23-1.03 1.1c-1.64 1.77-2.32 2.99-2.31 4.78a1.25 1.25 0 0 0 2.44.35l.03-.12.02-.12v-.13l.01-.16c.04-.8.4-1.49 1.28-2.5l.19-.22 1.01-1.08c1.91-2.06 2.68-3.41 2.68-5.53A6.36 6.36 0 0 0 24.25 13"/></g>
+<text x="152" y="470.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">Ask these four</text>
+<text x="152" y="507.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Which AI is allowed? Which labels may it read? Who can see too much? What do we record?</text>
+</g>
+<g id="the-lock-552" data-name="the-lock-552">
+<rect x="35" y="554" width="350" height="273" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="553.5" width="348" height="271.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="552" width="348" height="270" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-lock-closed-48-filled-1" data-fmw-icon="fluent/lock_closed_48_filled.svg" data-fmw-icon-sha256="48fb453878f67c0a1a9280b9e9df325a89266114b09b57c5590be16d1264a24a" transform="translate(157.94 567.94) scale(2.16920)" fill="url(#ci-blue)"><path d="M24 4a9 9 0 0 1 9 9v5c3.34.14 6 2.88 6 6.25v13.5C39 41.2 36.2 44 32.75 44h-17.5A6.25 6.25 0 0 1 9 37.75v-13.5a6.25 6.25 0 0 1 6-6.24V13a9 9 0 0 1 9-9m0 24.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5m0-22a6.5 6.5 0 0 0-6.5 6.5v5h13v-5A6.5 6.5 0 0 0 24 6.5"/></g>
+<text x="210" y="704" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8" text-anchor="middle">The lock</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" text-anchor="middle"><tspan x="210" y="741.9" font-weight="400" fill="#1f2a44">&quot;You may look, but not</tspan><tspan x="210" y="771.75" font-weight="400" fill="#1f2a44">copy&quot; stops Copilot too</tspan></text>
+</g>
+<g id="a-rule-for-copilot-552" data-name="a-rule-for-copilot-552">
+<rect x="407" y="554" width="350" height="273" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="408" y="553.5" width="348" height="271.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="408" y="552" width="348" height="270" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-prohibited-48-filled-1" data-fmw-icon="fluent/prohibited_48_filled.svg" data-fmw-icon-sha256="65c9e8150795cb51a2b69e8fd80b9aa5642dbc601220e5b373970c37680a550f" transform="translate(529.94 567.94) scale(2.16920)" fill="url(#ci-blue)"><path d="M34.91 10.96a17 17 0 0 0-23.95 23.95zm2.13 2.13L13.09 37.04a17 17 0 0 0 23.95-23.95M9.86 9.86a20 20 0 1 1 28.28 28.28A20 20 0 0 1 9.86 9.86"/></g>
+<text x="582" y="704" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8" text-anchor="middle">A rule for Copilot</text>
+<text x="582" y="741.9" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44" text-anchor="middle">Leave these files out</text>
+</g>
+<g id="a-check-for-open-files-552" data-name="a-check-for-open-files-552">
+<rect x="779" y="554" width="350" height="273" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="780" y="553.5" width="348" height="271.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="780" y="552" width="348" height="270" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-search-1" data-fmw-original="fmw:color:search" transform="translate(910 576) scale(1.83)"><circle cx="19.5" cy="19.5" r="13.5" fill="#fff" fill-opacity=".55" stroke="#0d55d8" stroke-width="5.4"/><path d="M30.5 30.5L42 42" fill="none" stroke="#0d55d8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="954" y="704" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8" text-anchor="middle">A check for open files</text>
+<text x="954" y="741.9" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44" text-anchor="middle">Do this one first</text>
+</g>
+<g id="a-rule-on-the-pc-552" data-name="a-rule-on-the-pc-552">
+<rect x="1151" y="554" width="350" height="273" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1152" y="553.5" width="348" height="271.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1152" y="552" width="348" height="270" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-laptop-1" data-fmw-original="fmw:color:laptop" transform="translate(1282 576) scale(1.83)"><rect x="7" y="8" width="34" height="25" rx="3.5" fill="url(#ci-blue)"/><rect x="11" y="12" width="26" height="17" rx="1.2" fill="#dff6f8"/><path d="M2 35H46V36.5A4.5 4.5 0 0 1 41.5 41H6.5A4.5 4.5 0 0 1 2 36.5Z" fill="#0d55d8"/></g>
+<text x="1326" y="704" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="27.3" font-weight="700" fill="#0b3fb8" text-anchor="middle">A rule on the PC</text>
+<text x="1326" y="741.9" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44" text-anchor="middle">Do not paste it into that site</text>
+</g>
+<g id="all-of-it-goes-in-the-log-36-850" data-name="all-of-it-goes-in-the-log-36-850">
+<rect x="35" y="852" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="851.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="850" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-eye-48-filled-1" data-fmw-icon="fluent/eye_48_filled.svg" data-fmw-icon-sha256="d619fac91ab219c880d649d5ee251267cceb6662c4bf1f01f6b40814be35e174" transform="translate(48.86 864.86) scale(1.92270)" fill="url(#ci-purple)"><path d="M41.56 26.13a1.25 1.25 0 0 0 2.38-.76C43.85 25.1 38.84 10 24 10S4.15 25.1 4.06 25.37c-.21.66.15 1.36.81 1.57s1.36-.15 1.57-.81C6.62 25.57 10.95 12.5 24 12.5s17.38 13.07 17.56 13.63M24 36a9 9 0 1 0 0-18 9 9 0 0 0 0 18"/></g>
+<text x="152" y="920.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">All of it goes in the log</text>
+<text x="152" y="957.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">What was asked, and which site</text>
+</g>
+</svg>
