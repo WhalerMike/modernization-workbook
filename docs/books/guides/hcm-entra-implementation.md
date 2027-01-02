@@ -9,8 +9,8 @@ date-modified: 2026-10-25
 aliases:
   - /docs/research/hcm-entra-implementation.html
 review-status: approved
-reviewed-sha256: f70b79050bed98bb1a666667258175f0be19ada09d6543d83539178f89031fcd
-last-reviewed: 2026-12-02
+reviewed-sha256: 27612fa06a16fe2e61171a86bbe9fe353398c707ab56fcb04a54d1bca3e7a04a
+last-reviewed: 2027-01-01
 ---
 # Building Book 03's HR Pipeline: Oracle Fusion Cloud HCM to Microsoft Entra ID {.unnumbered}
 
@@ -24,6 +24,8 @@ This guide names two vendors because Book 03's principal example does. It isn't 
 **The example code:** [examples/hcm-entra on GitHub](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/hcm-entra). Equivalent Python and PowerShell clients convert an HCM Extract row into a SCIM bulk operation using Chapter 06's mapping, validate it the way Appendix A asks, and only post to `/bulkUpload` when told to. They're **illustrative: unit-tested against fixtures, not proven against live tenants**.
 
 ## What it covers
+
+![The guide on one page.](../../images/diagrams/guides/art/hcm-opening.png){#fig-hcm-opening fig-alt="Chapter overview. Build the Pipe From HR to Entra ID: HR says it once. Every system hears it. Part 1, HR: Oracle HCM. A person is hired, moves or leaves. Part 2, The middle: Your own code. Is this record good?; Put it in the right shape; Write down what you did. Part 3, The door: Microsoft Graph. Up to 50 changes at a time. Part 4, Accounts: AD or Entra ID. Made, changed or turned off. Decide two things first: When do we hear about a future hire?; Which road do we take to HR? This guide uses two products as an example. It is not an endorsement."}
 
 | Part | Content |
 |---|---|
@@ -69,7 +71,7 @@ The guide keeps Book 03's architecture unchanged. Chapter 03 has absorbed the co
 | Lifecycle actions | Lifecycle Workflows from `employeeHireDate` and `employeeLeaveDateTime`[^he-ms-concepts] | Entra ID Governance |
 | Evidence | Provenance store; provisioning logs; workflow history | Agency evidence store |
 
-![Book 03, Chapter 05's provisioning pipeline, which the table above realizes on Oracle and Entra: Core HCM through a boundary transformation and the middleware's five duties, into Graph `/bulkUpload`, landing in Active Directory or Entra ID, with provenance in the evidence store.](../../images/diagrams/b03-hr-identity/svg/ch05-provisioning-services.svg){#fig-he-provisioning-services fig-alt="Left to right: Core HCM (extracts, ATOM feeds, REST, SCIM); boundary transformation (source-specific, replaceable); an amber middleware box with five duties: validate (fail closed), sequence, normalize to SCIM, write provenance, reconcile results; Graph /bulkUpload (Entra provisioning service), which writes to Active Directory (hybrid users, via the provisioning agent) and Entra ID (cloud-managed users). A dashed green line from the middleware goes to an evidence store (provenance and provisioning logs). The figure is reused from Book 03, Chapter 05."}
+![Book 03, Chapter 05's provisioning pipeline, which the table above realizes on Oracle and Entra: Core HCM through a boundary transformation and the middleware's five duties, into Graph `/bulkUpload`, landing in Active Directory or Entra ID, with provenance in the evidence store.](../../images/diagrams/b03-hr-identity/art/ch05-provisioning-services.png){#fig-he-provisioning-services fig-alt="A left-to-right pipeline. Core HCM sends data by extracts, Atom feeds, REST and SCIM. A boundary transformation, specific to the source and replaceable, converts it. The middleware performs five duties on every event: validate and fail closed, sequence, normalize to SCIM, write provenance, and reconcile results. It calls Microsoft Graph /bulkUpload, where the Entra provisioning service writes hybrid users to Active Directory through the provisioning agent and cloud-managed users to Entra ID. Provenance and provisioning logs go to an evidence store."}
 
 ### What the solicitation says about identity
 
@@ -141,6 +143,8 @@ Entra's guidance frames `.OwnedBy` for an HR software vendor that creates its ow
 
 The client reads `GET /auditLogs/provisioning`, filtered on `jobId`, `cycleId`, `changeId`, `sourceIdentity/id` or `activityDateTime`; filters are case-sensitive. Each entry carries `provisioningAction` (`create`, `update`, `delete`, `stageddelete`, `disable`, `other`), `provisioningStatusInfo` with error details, the processing steps and the modified properties.[^he-ms-provlist][^he-ms-provres] The list API is available in the global service and both US Government clouds.[^he-ms-provlist] Match each entry to the source event by `externalId`, retry transient failures with the complete record, and turn permanent ones into owned exceptions (Chapter 05).
 
+![Accepted is not the same as done.](../../images/diagrams/guides/art/hcm-accepted-is-not-done.png){#fig-hcm-accepted-is-not-done fig-alt="'Accepted' Does Not Mean 'Done': Go back and look. Step 1, You send it: Up to 50 changes. Step 2, 'Accepted': It is in line. That is all. Step 3, Read the log: One line for each person. Step 4, Now you know: Worked, or failed, and why. If you never read the log: A person with no account is how you find out."}
+
 <!-- pair:begin fig-learn-verify-provisioning-logs (generated by scripts/portal_script_pairs.py from data/portal-script-pairs.yml) -->
 
 ::: {.panel-tabset group="portal-script"}
@@ -167,6 +171,8 @@ Needs a tenant with the provisioning app, so there's no captured output.
 <!-- pair:end -->
 
 ### Job quarantine and the deletion threshold
+
+![Two meanings of quarantine.](../../images/diagrams/guides/art/hcm-two-quarantines.png){#fig-hcm-two-quarantines fig-alt="'Quarantine' Means Two Things: Ask which one. Ours: One bad record. It waits for a person; Everyone else goes through. Microsoft's: The whole job. It slows down or stops; Nobody goes through as planned. An easy way to cause the second one: Leave the alert email address empty."}
 
 | Trigger | What happens | Source |
 |---|---|---|
@@ -248,6 +254,8 @@ API-driven provisioning became generally available in the US Government cloud in
 
 ### Reading the feeds
 
+![Why the feed is read by publish date.](../../images/diagrams/guides/art/hcm-nobody-heard.png){#fig-hcm-nobody-heard fig-alt="The Hire Nobody Heard About: HR knew two weeks ago. Ask by 'effective date': You hear on day one. The account is late; The new person waits. Ask by 'publish date': You hear when HR enters it. There is time to get ready; Then wait for the right day. This is how the Oracle feed works: It hides future dates unless you ask for them. This is the Atom feed. Two weeks is an example."}
+
 - **Parameters.** `updated-min`/`updated-max` or `published-min`/`published-max` (lower bound exclusive, upper inclusive; ISO 8601 such as `2017-07-14T14:04:00.000Z`), `page-size`, `page`, `orderBy`, and `archive=yes` for archived entries.[^he-ora-read][^he-ora-poll]
 - **Order and failure.** Process entries chronologically, advance the last-processed timestamp only on success, and stop at the first failure.[^he-ora-poll] Entries at the same timestamp can come back on the next poll, so processing must be idempotent *(inference)*.
 - **Future-dated entries.** Hidden until effective unless polled by published date (finding 4).[^he-ora-dated]
@@ -256,6 +264,8 @@ API-driven provisioning became generally available in the US Government cloud in
 - **Keys.** Use `PersonNumber`: "PersonID can vary across environments."[^he-ora-ems]
 
 ### Lifecycle signals
+
+![How long the feed keeps its changes.](../../images/diagrams/guides/art/hcm-feed-down.png){#fig-hcm-feed-down fig-alt="How Long Can the Feed Be Down? The list of changes does not last forever. Up to 60 days: Catch up. The changes are there. 60 to 90 days: Look harder. They are in the archive. After 90 days: Gone. Compare the full list with HR. After any break, compare the full list: Do not trust that you got them all. These are the default settings of the Oracle Atom feed."}
 
 | Event | What Oracle's entitlement guide shows[^he-ora-ems] | Pipeline action *(design guidance)* |
 |---|---|---|

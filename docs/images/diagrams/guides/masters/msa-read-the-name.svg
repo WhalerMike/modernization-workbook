@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="618" viewBox="0 0 1536 618" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">How to Read the Name</title>
+<desc id="figure-desc">How to Read the Name: gmsa-hrdb-sql (an example). gmsa: What kind? A gMSA. Or dmsa for a dMSA. hrdb: Which system? Its short name, the same one everywhere. sql: Which job? Only if the system has more than one. 15 characters at most: Too long? Shorten the middle part. Lowercase letters, digits and hyphens only.</desc>
+<metadata id="figure-record">
+  <fmw:id>guides/msa-read-the-name</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/guides/msa-request-pack.md</fmw:used-in>
+  <fmw:source>docs/books/guides/msa-request-pack.md</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-slate" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4c648c"/><stop offset="1" stop-color="#33486e"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="618" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">How to Read the Name</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">gmsa-hrdb-sql (an example)</text>
+</g>
+<g id="gmsa" data-name="gmsa">
+<rect x="35" y="136" width="466" height="303" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="464" height="301.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="464" height="300" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<text x="268" y="206" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="58.8" font-weight="700" fill="#33475f" text-anchor="middle">gmsa</text>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(228.95 230.95) scale(2.44035)" fill="url(#ci-slate)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="268" y="344" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#33475f" text-anchor="middle">What kind?</text>
+<text x="268" y="384" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44" text-anchor="middle">A gMSA. Or dmsa for a dMSA.</text>
+</g>
+<g id="hrdb" data-name="hrdb">
+<rect x="535" y="136" width="466" height="303" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="536" y="135.5" width="464" height="301.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="536" y="134" width="464" height="300" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<text x="768" y="206" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="58.8" font-weight="700" fill="#0b3fb8" text-anchor="middle">hrdb</text>
+<g id="icon-fluent-tag-48-filled-1" data-fmw-icon="fluent/tag_48_filled.svg" data-fmw-icon-sha256="43fbfd7a3cca70318fb56c875cd62edc6012914d68bf9216661f27b8d12473f5" transform="translate(728.95 230.95) scale(1.62690)" fill="url(#ci-blue)"><path d="M23.49 7.24c.8-.8 1.88-1.24 3-1.24h11.26C40.1 6 42 7.9 42 10.25v11.26c0 1.12-.45 2.2-1.24 3L24.52 40.75a4.25 4.25 0 0 1-6.01 0L7.25 29.5a4.25 4.25 0 0 1 0-6.02zM33.5 17a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"/></g>
+<text x="768" y="344" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#0b3fb8" text-anchor="middle">Which system?</text>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" text-anchor="middle"><tspan x="768" y="384" font-weight="400" fill="#1f2a44">Its short name, the same one</tspan><tspan x="768" y="413.44" font-weight="400" fill="#1f2a44">everywhere</tspan></text>
+</g>
+<g id="sql" data-name="sql">
+<rect x="1035" y="136" width="466" height="303" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="1036" y="135.5" width="464" height="301.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="1036" y="134" width="464" height="300" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<text x="1268" y="206" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="58.8" font-weight="700" fill="#076540" text-anchor="middle">sql</text>
+<g id="icon-db-1" data-fmw-original="fmw:color:db" transform="translate(1235 237) scale(1.38)"><path d="M7 11V37C7 41.4 14.6 45 24 45S41 41.4 41 37V11Z" fill="url(#ci-green)"/><ellipse cx="24" cy="10.6" rx="17" ry="7.4" fill="url(#ci-green)"/><path d="M7 12.5C7 16.7 14.6 20.1 24 20.1S41 16.7 41 12.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 23C7 27.2 14.6 30.6 24 30.6S41 27.2 41 23" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/><path d="M7 33C7 37.2 14.6 40.6 24 40.6S41 37.2 41 33" fill="none" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="butt"/></g>
+<text x="1268" y="344" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="29.4" font-weight="700" fill="#076540" text-anchor="middle">Which job?</text>
+<text x="1268" y="384" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.15" font-weight="400" fill="#1f2a44" text-anchor="middle">Only if the system has more than one</text>
+</g>
+<g id="15-characters-at-most-36-470" data-name="15-characters-at-most-36-470">
+<rect x="35" y="472" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="471.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="470" width="1464" height="126" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-ruler-48-filled-1" data-fmw-icon="fluent/ruler_48_filled.svg" data-fmw-icon-sha256="69e0b43c2f7b49edff8446df8a2ff2be00831ecd1866e239bf007a9547f26896" transform="translate(48.86 484.86) scale(1.92270)" fill="url(#ci-orange)"><path d="M14.02 7.82A4.25 4.25 0 0 1 18.25 4h11.5C32.1 4 34 5.9 34 8.25v31.5C34 42.1 32.1 44 29.75 44h-11.5A4.25 4.25 0 0 1 14 39.75V8.25q0-.23.02-.43m2.48 2.43v2.5h4.25a1.25 1.25 0 1 0 0-2.5zm0 6.25V19h8.25a1.25 1.25 0 1 0 0-2.5zm0 6.25v2.5h4.25a1.25 1.25 0 1 0 0-2.5zm0 6.25v2.5h8.25a1.25 1.25 0 1 0 0-2.5zm0 6.25v2.5h4.25a1.25 1.25 0 1 0 0-2.5z"/></g>
+<text x="152" y="540.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#a04a00">15 characters at most</text>
+<text x="152" y="577.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Too long? Shorten the middle part.</text>
+</g>
+</svg>

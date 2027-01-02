@@ -9,8 +9,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: e22065a11ee8057a7ff1d14199ea448e034ce78748c9e2954f516932711485f7
-last-reviewed: 2026-12-02
+reviewed-sha256: a0a12d616f31851bc22fb45706ed553e1cde7f02df24921ee85707338c4517b7
+last-reviewed: 2027-01-01
 ---
 # Intune Track Implementation: Attribute-Driven Management of End-User Devices
 
@@ -20,6 +20,8 @@ last-reviewed: 2026-12-02
 ## In this guide
 The working path for the [Intune track](attribute-driven-migration.md#intune-track) of the attribute-driven migration: end-user devices moving from OU-linked Group Policy to Intune policy targeted by device attributes. Seven gates, each with its steps, a **Validate** step that names the validation kit checks proving it, and its rollback: prerequisites; device sources and the single writer; the targeting design; the computer half of Group Policy, moved through Book 05's migration; dangers and mitigations; cut-over waves; and operating the result, with stale-device cleanup, drift and the evidence an assessor reads. The depth is in [Book 05](../b05-devices/index.md), and this guide links to it rather than repeating it.
 :::
+
+![The guide on one page.](../../images/diagrams/guides/art/intune-track-opening.png){#fig-intune-track-opening fig-alt="Chapter overview. Move PCs Off Group Policy: A PC should get its rules from what it is. Part 1, Ready: Gate 0. What PCs do we have?; Who may change things? Part 2, Name it: Gate 1. Tag it when you buy it; One service writes the facts. Part 3, Aim: Gate 2. Rules pick the PCs; One policy per setting. Part 4, Move: Gates 3 to 5. Watch first; One office at a time; Know how to go back. Part 5, Run: Gate 6. Clean out old PCs; Check each week. Not every PC can come: Too old, or not supported? (Give it another plan, and an end date). Turn off the old rule only after the new one works."}
 
 ## How to use this guide
 
@@ -104,6 +106,8 @@ The rule for this gate comes from Book 05: each fact has one authoritative origi
 
 For new hardware, follow the Intune-first doctrine: the organizational assignment is set at the purchase order and carried by the vendor program ([Chapter 04, the five-phase process](../b05-devices/04-intune-first-onboarding.md#the-five-phase-process)).
 
+![The group tag is set when the device is ordered.](../../images/diagrams/guides/art/intune-track-tag-at-the-store.png){#fig-intune-track-tag-at-the-store fig-alt="The Tag Goes On at the Store: Not at the desk. Step 1, We order it: The order says which office. Step 2, The seller adds the tag: Before it ships. Step 3, A person opens the box: And signs in. Step 4, It sets itself up: With the right rules. No tag? It waits in 'unplaced'. It gets no special rules until we know what it is."}
+
 1. **Capture the procurement intake fields** at purchase order time ([procurement intake fields](../b05-devices/04-intune-first-onboarding.md#procurement-intake-fields)).
 2. **Have the OEM or reseller register the device** with its group tag. Supplier registration needs a one-time Global Administrator consent per supplier; record it ([registration and group tags](../b05-devices/04-intune-first-onboarding.md#registration-and-group-tags)).
 3. **Correct a tag only from the procurement record.** Group tags can also be set through Microsoft Graph's `updateDeviceProperties` action on the Autopilot device identity (v1.0), which takes `groupTag` and needs `DeviceManagementServiceConfig.ReadWrite.All`.[^iti-ap-update] If the provisioning service corrects tags, it holds that permission too; nobody edits tags by hand in the portal *(design guidance)*.
@@ -170,6 +174,8 @@ Invoke-MgGraphRequest -Method GET -Uri "https://graph.microsoft.com/v1.0/devices
 
 ### Step 1.5: close every other write path
 
+![Why only one service may write a device's attributes.](../../images/diagrams/guides/art/intune-track-who-can-write.png){#fig-intune-track-who-can-write fig-alt="Who Can Change What a PC Says? One service. Nobody else. Step 1, Someone with too much access: Changes one field. Step 2, 'This is an admin PC': It is not. Step 3, It gets admin rules: By itself. So let only one service write it: Find everyone else who can, and take that away."}
+
 A dynamic group is only as secure as the write permissions on the attributes its rule reads.[^iti-dyn-rules] So:
 
 1. **List every principal that can write device objects**: holders of `Device.ReadWrite.All` or `Directory.ReadWrite.All` application permissions (the non-person track's VK-NPI-05 lists them) and standing holders of Intune Administrator or higher.
@@ -184,7 +190,7 @@ A dynamic group is only as secure as the write permissions on the attributes its
 
 Book 05 sets the architecture: include groups, exclude groups and assignment filters, with one owning policy per setting ([Chapter 08, policy architecture](../b05-devices/08-gpo-to-intune-policy-migration.md#policy-architecture); [Chapter 07, assignment strategy](../b05-devices/07-the-gpo-sunset-program.md#assignment-strategy)). The steps below turn it into a design an engineer can build and a reviewer can check.
 
-![Gate 2's design, from Book 05, Chapter 08: device attributes drive dynamic device groups (Step 2.1), assignments add exclusions and filters (Step 2.2), one owning policy holds each setting (Step 2.4), and the compliance result flows to Conditional Access. Time-sensitive policies take Step 2.2's other path: a user group or All devices with a filter.](../../images/diagrams/b05-devices/svg/ch08-targeting-layers.svg){#fig-iti-targeting-layers fig-alt="Top to bottom. A slate card, device attributes on the Entra device object, lists region, department, security tier, device role and environment, written through Microsoft Graph. It feeds a blue card, dynamic device groups, with example rules on extensionAttribute11 and extensionAttribute12. That feeds a blue card, assignment, listing include group, exclude groups for break-glass and staging, and an assignment filter on Intune properties such as join type, ownership, model or OS SKU. The assignment feeds a green card, one owning policy per setting, listing compliance, configuration, endpoint security and app protection. A dashed violet arrow from the compliance policy leads to a violet card, Conditional Access, require device to be marked as compliant, owned by Book 04. The figure is reused from Book 05, Chapter 08."}
+![Gate 2's design, from Book 05, Chapter 08: device attributes drive dynamic device groups (Step 2.1), assignments add exclusions and filters (Step 2.2), one owning policy holds each setting (Step 2.4), and the compliance result flows to Conditional Access. Time-sensitive policies take Step 2.2's other path: a user group or All devices with a filter.](../../images/diagrams/b05-devices/art/ch08-targeting-layers.png){#fig-iti-targeting-layers fig-alt="Left to right. A gray card, device attributes on the Entra device object, lists region, department, security tier, device role and environment, written through Microsoft Graph. It feeds a blue card, dynamic device groups, with example rules on extensionAttribute11 and extensionAttribute12. That feeds a blue card, assignment, listing include group, exclude groups for break-glass and staging, and an assignment filter on Intune properties such as join type, ownership, model or OS SKU. The assignment feeds a green card, one owning policy per setting, listing compliance, configuration, endpoint security and app protection. A dashed purple arrow from the compliance policy leads to a purple card, Conditional Access, require device to be marked as compliant, owned by Book 04."}
 
 ### Step 2.1: dynamic device groups for extension-attribute rules
 
@@ -199,6 +205,8 @@ Use a dynamic device group wherever the rule has to read a device extension attr
 ### Step 2.2: assignment filters for time-sensitive assignment
 
 Dynamic device groups take processing time before a new device appears in them. For a policy that has to land as the device enrolls, Microsoft's guidance is to assign to a user group, or to **All devices** for userless devices, with an assignment filter that selects the devices at check-in; to prefer a filter where the rule needs only properties a filter can see; and not to use dynamic device groups as exclusions.[^iti-intune-assign]
+
+![When to use a group and when to use a filter.](../../images/diagrams/guides/art/intune-track-group-or-filter.png){#fig-intune-track-group-or-filter fig-alt="Group or Filter? How do I pick which PCs get a policy? A group: It can wait. It reads our own facts; Like tier, or office; A new PC takes time to show up. A filter: It cannot wait. It works as the PC joins; Like disk lock, or firewall; It cannot read our own facts. Safety settings should use a filter: A new PC should never be open, even for an hour."}
 
 1. **Decide per policy whether it's time-sensitive.** Enrollment-time security settings (BitLocker, Defender, firewall, compliance) usually are; regional variants usually aren't *(design guidance)*.
 2. **Assign time-sensitive policies** to the user group or All devices with an include filter on Intune properties such as ownership, join type, enrollment profile name, OS SKU or version ([filter examples](../b05-devices/08-gpo-to-intune-policy-migration.md#assignment-filter-examples)).[^iti-filter-props]
@@ -273,6 +281,8 @@ Move one workload at a time for each ring: compliance, then Endpoint Protection,
 ### Step 3.5: disable GPO links population by population
 
 For each population, once the owning Intune policy reports success on it, freeze the GPO, back it up with `Backup-GPO`, prove the replacement, disable that population's link with `Set-GPLink -LinkEnabled No` (not the GPO), and watch before the next population. The procedure and script are [Chapter 07, freezing and unlinking](../b05-devices/07-the-gpo-sunset-program.md#freezing-and-unlinking-gpos). Don't block inheritance on migrated OUs; it stops domain-level policy that hybrid-joined devices still need ([Phase 6](../b05-devices/08-gpo-to-intune-policy-migration.md#phase-6-verification-and-residual-cleanup)).
+
+![The Group Policy link is disabled last.](../../images/diagrams/guides/art/intune-track-old-rule-last.png){#fig-intune-track-old-rule-last fig-alt="Turn Off the Old Rule Last: And only for that office. Step 1, Old rule is on: Group Policy. Step 2, Add the new one: It only reports. Step 3, Make it real: A small group first. Step 4, Unlink the old one: Do not delete it. Something broke? Link the old one again. That is why you kept it."}
 
 **Rollback for this step.** Re-enable the link for the affected population (`-LinkEnabled Yes`), and, for co-managed devices, move the affected workload's slider back. Two facts shape it: in **Pilot Intune**, unassigning a policy doesn't remove its settings, so a rollback reassigns a policy carrying the old value; and moving a workload back to Configuration Manager can leave some state behind ([rollback](../b05-devices/08-gpo-to-intune-policy-migration.md#rollback)).
 

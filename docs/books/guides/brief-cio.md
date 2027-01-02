@@ -10,8 +10,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: 88fbc37301844ceb3e34745a2bb084f7492be06d49ac8d70203ce3d10245b295
-last-reviewed: 2026-12-02
+reviewed-sha256: c230e20e392bd18fd5eb097527e5e9a58643a31f601f8e6b91d4e2771311e404
+last-reviewed: 2027-01-01
 ---
 # For the CIO: The Clocks and the Cost {.unnumbered}
 
@@ -30,6 +30,8 @@ The pitch and the framing are this workbook's design guidance. The facts come fr
 
 <!-- form-start -->
 **The point:** the dates are set outside the agency and they all land on the same estate. One program can sequence them. Separate projects can only race them.
+
+![Four clocks on the same estate.](../../images/diagrams/guides/art/brief-cio-four-clocks.png){#fig-brief-cio-four-clocks fig-alt="Four Clocks, One Estate: You did not set these dates. Check them before you use this. November 18, 2026: Your logging plan was due (our count). January 12, 2027: Windows Server 2016 support ends. February 5, 2027: Old network gear on the CISA list goes. January 9, 2029: Windows Server 2019 support ends. One program can put them in order: Separate projects can only race. The logging plan is the OMB M-26-14 Agency Logging Plan; the old network gear is the end-of-support edge devices in CISA BOD 26-02. The first date is calculated."}
 
 **The clocks**
 

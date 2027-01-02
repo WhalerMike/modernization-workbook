@@ -24,6 +24,8 @@ last-reviewed: 2026-12-02
 How an agency runs Microsoft's Zero Trust Assessment and turns its report into evidence, as ten steps an operator can follow. First, how to read the guide, the placeholders, the track at a glance, prerequisites, government-cloud availability and the path on one page. Then the steps: decide and scope; prepare the host and protect the output; consent and roles; connect in the GCC tenant; run it; read the report; normalize the results with the kit; open the closure register and route each finding; reconcile with ScubaGear and AWS Security Hub CSPM; and re-run on a schedule and keep the evidence. Each step has its authority label, exact commands, the federal requirements and KSIs it supports, government-cloud availability, a **Validate** step and rollback. Then the control states, the decision record, RACI, evidence catalog and metrics, the dangers, rollback, a checklist and what couldn't be verified.
 :::
 
+![The guide on one page.](../../images/diagrams/guides/art/zta-impl-opening.png){#fig-zta-impl-opening fig-alt="Chapter overview. Run the Test. Then Do Something About It. Microsoft's Zero Trust Assessment, from start to proof. Part 1, Plan: Steps 1 to 3. Get a yes; A clean PC; It may only read. Part 2, Run: Steps 4 and 5. Connect to the right tenant; Run it; Lock up the report. Part 3, Read: Steps 6 and 7. Each team reads its part; Put it in our words. Part 4, Act: Steps 8 to 10. Every finding has an owner; Run it again; Keep the proof. What it is not: A grade; A replacement for ScubaGear; An alarm. A finding is a question. A person has to answer it."}
+
 ::: {.callout-tip}
 ## Watch, present or train
 **Narrated deck (about 15 minutes, captions)**: why a score isn't a verdict, what the tool checks and the four things it isn't, running it alongside ScubaGear, the ten steps, government-cloud availability, consent and the RACI, then each step from the host to the sealed evidence, the dangers and what couldn't be verified, as a Why / What / Who / How deck, on the [Presentations](../../presentations/index.md#guide-zero-trust-assessment) page, or [▶ watch it in the browser](../../presentations/watch.html?v=Guide_Zero_Trust_Assessment_Narrated). **Training:** the learning path [*The Zero Trust Assessment as Evidence*](../../training/zero-trust-assessment/index.md) teaches this guide in four modules, with labs on the kit's fixtures and in a test tenant and a knowledge check in each.
@@ -130,7 +132,7 @@ Learn's Zero Trust Assessment pages don't mention GCC. GCC uses the worldwide en
 
 : The ten steps {.striped .hover}
 
-![Steps 6 to 10 in one picture, from Book 11, Chapter 10: a tool result becomes a program decision only after it is read, scored, reconciled and owned, and each run is compared with the last.](../../images/diagrams/b11-zero-trust/svg/ch10-finding-to-program.svg){#fig-zta-finding-to-program fig-alt="Top to bottom, five cards joined by arrows. First, slate: tool results from ScubaGear and the Zero Trust Assessment. Second, blue: read before counting; only Fail, Warning, Failed and Investigate are findings, while Skipped, Planned and N/A are recorded as absence of evidence or manual checks. Third, violet: score and rank, with severity from risk and status and priority from severity divided by effort, giving P1 to P4 and quick wins. Fourth, amber: reconcile and decide, mapping each finding to a control, and either remediating it or recording an exception in the configuration file, with expiring exceptions approved by the CISO and standing ones by the authorizing official. Fifth, green: the program, plans of action and milestones per system, pillar owners remediating through change control, and re-assessment. A dashed violet arrow loops from the program back to the tool results, labeled re-run and compare. The figure is reused from Book 11, Chapter 10."}
+![Steps 6 to 10 in one picture, from Book 11, Chapter 10: a tool result becomes a program decision only after it is read, scored, reconciled and owned, and each run is compared with the last.](../../images/diagrams/b11-zero-trust/art/ch10-finding-to-program.png){#fig-zta-finding-to-program fig-alt="From a finding to a fix in five steps; do not jump from step one to step five. One, collect results from both tools. Two, read them: is it a real finding, or a test that never ran? Fail, Warning, Failed and Investigate are findings; skipped and planned checks are not. Three, rank: how bad is it and how hard is the fix? Four, decide: map it to a control, then fix it or sign an exception. Five, do: an owner, a date, a change and a new test. Test again after every round of fixes. A list of problems is not a program, because a program has owners and dates."}
 
 ## Step 1: Decide and scope {#zta-step-1}
 
@@ -183,6 +185,8 @@ The Zero Trust Assessment tests a tenant's configuration against hundreds of ite
 ## Step 2: Prepare the host and protect the output {#zta-step-2}
 
 **Authority:** Microsoft-recommended for the PowerShell version, a clean session, and limiting access to the output and removing it when no longer needed (Learn and the tool's guide, read Nov 11, 2026; Learn rechecked Dec 8, 2026). **Applies:** all tenants; Windows for full coverage.
+
+![Why the report is protected.](../../images/diagrams/guides/art/zta-impl-map-for-a-thief.png){#fig-zta-impl-map-for-a-thief fig-alt="That Report Is a Map for a Thief: It lists your weak spots. Step 1, Its own folder: New and empty. Step 2, Only a few people: Can open it. Step 3, Take its fingerprint: Before anyone opens it. Step 4, Delete it on time: When the rule says so. Never email it: And do not leave it on a laptop."}
 
 The report and the export folder hold tenant information an attacker could use. Learn says reports, exports and diagnostics can contain tenant configuration and personal information, to limit access to the output directory, and to remove them when no longer needed.[^zta-start] (Before its November 15, 2026 revision, the page said to share them only with authorized personnel, store the report securely and delete the generated folder once the assessment is complete.) The tool's guide adds that exports, support packages and extended logs can hold personal information, tenant identifiers and configuration details, and that deleting the report folder doesn't remove the separate PowerShell logging folder.[^zta-guide]
 
@@ -245,6 +249,8 @@ The report and the export folder hold tenant information an attacker could use. 
 ## Step 3: Consent and roles {#zta-step-3}
 
 **Authority:** Microsoft-recommended (Learn and the tool's guide, read Nov 11, 2026; Learn rechecked Dec 8, 2026); least privilege is Risk-based recommended. **Applies:** all tenants; Environment-dependent for the national-cloud endpoints.
+
+![Consent and running are separate jobs.](../../images/diagrams/guides/art/zta-impl-two-people.png){#fig-zta-impl-two-people fig-alt="Two People, Two Jobs: Do not use one account for both. Says yes: Once. Lets the tool read; Does not run it. Runs it: Each time. Can only read; Gets access for a short time. A new version may ask for more: Look at what it wants before you say yes."}
 
 The first connection asks an administrator to consent to the Microsoft Graph read permissions the tool needs; later runs don't ask again unless a new version adds a permission ("New scopes can require consent again," in Learn's words).[^zta-start][^zta-guide] Since Learn's November 15, 2026 revision, Learn and the tool's guide agree on who may consent and run. Before it, *Get started* named Global Administrator for the first run; Global Reader, Security Reader, Exchange Administrator and SharePoint Administrator for later runs; and 21 Graph permissions, while also saying later runs could be performed as a Global Reader.
 
@@ -448,6 +454,8 @@ The run writes `ZeroTrustAssessmentReport.html` and `ZeroTrustAssessmentReport-c
 
 **Authority:** Microsoft-recommended for reading the rubric (Learn's glossary). **Applies:** all tenants.
 
+![Four of the results, and what each one means.](../../images/diagrams/guides/art/zta-impl-skipped.png){#fig-zta-impl-skipped fig-alt="'Skipped' Is Not 'Failed': Read the word before you count. Passed: It looked, and it was fine. Failed: It looked, and it was not. Investigate: A person has to look. Skipped: It could not look. Maybe you do not have the license. Write down why it was skipped: Then it is a decision, not a gap. The tool has six statuses; the four here are the ones people mix up."}
+
 The report opens on an Overview tab, then a tab per pillar; each test shows its risk and its status, and a selected test describes what was tested and the recommended remediation.[^zta-start] Learn's page still names the Identity, Devices, Network and Data tabs; release 3.1.0's redesigned report has seven pillars.[^zta-release] Microsoft rates each recommendation on three scales:[^zta-glossary]
 
 | Scale | High | Medium | Low |
@@ -544,6 +552,8 @@ The kit records every result twice: the tool's own value, unchanged, and one of 
 ## Step 8: Open the closure register and route each finding {#zta-step-8}
 
 **Authority:** Risk-based recommended (the program's method, [Book 11, Chapters 08 and 10](../b11-zero-trust/10-evidence-not-verdicts.md#the-closure-chain)). **Applies:** every finding.
+
+![The path of one finding.](../../images/diagrams/guides/art/zta-impl-finding-to-done.png){#fig-zta-impl-finding-to-done fig-alt="From Finding to Done: Nobody's problem never gets fixed. Step 1, A finding: From the report. Step 2, An owner: By name, not 'the team' Step 3, A fix: Or a signed reason. Step 4, Test it again: Then close it. Two tools found the same thing? Fix it once. Count it once."}
 
 Every finding gets one closure-register entry with the fields of Book 11's closure chain: the finding and its tool version, the attack path, the owner, its dependencies, the change, the pilot, the enforcement, the test, the evidence, the residual risk, the reassessment and the weighting. The kit fills what the tool and the family table know and leaves the rest as placeholders a person fills; it never marks a finding ready for closure.
 
@@ -681,6 +691,8 @@ AWS also notes that a control with no corresponding resources produces a `PASSED
 ## Step 10: Re-run on a schedule and keep the evidence {#zta-step-10}
 
 **Authority:** Risk-based recommended for the cadence (the workbook's recommendation, inside the frequency CA-7 leaves to the organization); Microsoft-recommended for scheduling the assessment in operations (Learn's Global Secure Access operations guidance). **Applies:** every tenant in scope.
+
+![Comparing two runs.](../../images/diagrams/guides/art/zta-impl-what-changed.png){#fig-zta-impl-what-changed fig-alt="What Changed Since Last Time? One test is a photo. Two make a story. It was bad. Now it is good. Fixed. Say who did it. It was good. Now it is bad. It slipped back. Find out why, today. It was not there before: New. The tool may have changed, not you. Use the same version both times: Or you compare two different tests."}
 
 **Cadence** *(design guidance, from [Book 15, Chapter 12](../b15-day2-operations/12-the-day-two-runbook.md#the-cadence-by-control-family))*:
 

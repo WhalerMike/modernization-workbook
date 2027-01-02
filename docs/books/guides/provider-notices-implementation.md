@@ -12,8 +12,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 15"
 review-status: approved
-reviewed-sha256: 346b035f1fd5aedba6d7368427f340dc810eeafd5e72251e59604495f91956cc
-last-reviewed: 2026-12-02
+reviewed-sha256: d239b615b45f2f2f015903fd1a019353a7bd3e461980694ba9d85f7e0d7a5ac7
+last-reviewed: 2027-01-01
 ---
 # Provider Notices: An Implementation Guide
 
@@ -23,6 +23,8 @@ last-reviewed: 2026-12-02
 ## In this guide
 How an agency collects the notices its cloud providers send about its own tenant, account, tenancy or project, gives each one that needs action an owner, and tracks it to closure, as gated steps an operator can run. First, how to read the guide and its checks, what the collector is and where it runs, the track at a glance, prerequisites, a comparison of the five providers and the path on one page. Then seven gates: Azure Service Health, Microsoft 365, Oracle Cloud Infrastructure, AWS Health and Google Cloud, one per provider; routing notices to owners as Ticket-to-Machine tasks; and the digest and evidence. Each gate carries its federal requirements with their KSIs, the evidence the ISSO keeps, government-cloud availability, an interim path, a **Validate** step that names the kit's read-only check, a *Try it* box and rollback. Then the dangers, the evidence, rollback, a checklist and what couldn't be verified.
 :::
+
+![The guide on one page.](../../images/diagrams/guides/art/notices-impl-opening.png){#fig-notices-impl-opening fig-alt="Chapter overview. Your Cloud Provider Told You: Somebody has to read it. Part 1, Collect: Gates 1 to 5. Microsoft, Oracle, AWS, Google; At least once a week. Part 2, Sort: Gate 6. Do we have to act?; Yes: it gets an owner and a date; No: it goes in the weekly note. Part 3, Close: Gate 7. Look at the notice again; Keep the proof. The tool may only read: It can see the notices (It cannot change your cloud). The notice came in plenty of time. That only helps if it has an owner."}
 
 ## Watch or download
 
@@ -92,7 +94,7 @@ Every gate's hands-on work is a lab in the developer workbook [*Building Provide
 
 **The goal.** Every notice a provider publishes about the agency's own cloud estate is collected on a schedule, held as one record, and either given to an owner as a task with a due date or put in a weekly digest the owners read. A task closes only after the next collection shows the notice closed or the resource no longer affected (the re-read, clause C4 of the request chain), never because someone said it was done *(design guidance)*.
 
-![The track in one picture, from Book 15, Chapter 14: collect from each provider's own record, hold one notice record, route by rules to a typed task or the weekly digest, and close a task only on the next collection's re-read.](../../images/diagrams/b15-day2-operations/svg/ch14-notice-to-closure.svg){#fig-pn-notice-to-closure fig-alt="A top-to-bottom flow. A slate card, the provider's own record, lists Azure Service Health, Microsoft 365 Message center and service health, OCI Announcements, AWS Health and Google Cloud Personalized Service Health. A blue arrow leads to a blue card, weekly read-only collection, which keeps one record per notice with its kind, whether action is required, the due date and the agency's resources it names. That leads to an amber card, routing rules tried in order: security, retirement, maintenance that names the agency's resources, open incidents, then anything else marked action required. A green arrow labeled needs action leads to a green card, a typed task in the ITSM front door, with an owner, a severity and response window, the provider's own date and a contingency review flag. A dashed arrow labeled everything else leads to a slate card, the weekly digest: open notices, action required, the next 30 days, new and closed. From the task, a violet arrow leads to a violet card, re-read on the next collection: the task closes only when the provider's record shows the notice closed or the resources no longer affected. A dashed arrow from the re-read back to the task is labeled still affected, stays open. A dashed violet arrow leads from the re-read to a violet card, the evidence chain: hashed run records the ISSO keeps. The figure is reused from Book 15, Chapter 14."}
+![The track in one picture, from Book 15, Chapter 14: collect from each provider's own record, hold one notice record, route by rules to a typed task or the weekly digest, and close a task only on the next collection's re-read.](../../images/diagrams/b15-day2-operations/art/ch14-notice-to-closure.png){#fig-pn-notice-to-closure fig-alt="A Notice Comes In. Then What? From the vendor's page to a closed ticket. Step 1, Collect: Once a week, from every vendor. Step 2, Sort: Does it need us to act? Make a ticket: One owner, and the vendor's date: It goes in the same line as everything else. Put it in the weekly list: The owners read it: What is open, and what is coming. Close it when the vendor's page says it is over: Look again next week. Do not guess."}
 
 **The kinds of notice.** The kit's record has six kinds, mapped from each provider's own types:
 
@@ -134,6 +136,8 @@ Each record says whether action is required and by when, and whether the provide
 : Permissions by provider {.striped .hover}
 
 ## The five providers compared
+
+![The six kinds of notice.](../../images/diagrams/guides/art/notices-impl-six-kinds.png){#fig-notices-impl-six-kinds fig-alt="What Kind of Notice Is It? Each kind needs something different. Retirement: It is going away. Move off it. Maintenance: It will be down for a while. Change: It will work in a new way. Security: Read this one first. Incident: Something is broken today. Advice: Good to know. Not every provider says all six: Google's feed has no planned maintenance. Write down that gap."}
 
 | | Azure | Microsoft 365 | Oracle Cloud Infrastructure | AWS | Google Cloud |
 |---|---|---|---|---|---|
@@ -617,6 +621,8 @@ Two incidents, one open and one closed.
 ## Step 6: Route notices to owners {#step-6-route-notices-to-owners}
 
 A notice that needs action becomes a task with an owner; the rest go in the digest. The router compares each run with the last, so a notice the provider hasn't changed never makes a second task.
+
+![Why one person's mailbox is not enough.](../../images/diagrams/guides/art/notices-impl-one-email.png){#fig-notices-impl-one-email fig-alt="One Email to One Person: Is not a plan. Step 1, The provider sends an email: 'This ends in March' Step 2, To one person: Who set it up years ago. Step 3, They changed jobs: Nobody reads it. Step 4, March comes: It stops working. Collect it from the source, and give it to a team: Then it does not matter who left. The dates are made up."}
 
 **Prerequisites.** At least one of G1 to G5. The agency's routing file, written at work from the kit's template.
 

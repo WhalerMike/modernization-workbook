@@ -9,12 +9,12 @@ hide-description: true
 
 ## Week 1: the briefs
 
-- [For the CIO: The Clocks and the Cost](../../books/guides/brief-cio.md) (Companion guide, about 3 min). A one-page brief for the meeting that approves the pre-flight.
+- [For the CIO: The Clocks and the Cost](../../books/guides/brief-cio.md) (Companion guide, about 4 min). A one-page brief for the meeting that approves the pre-flight.
 - [For the CISO: Leavers and Account Findings](../../books/guides/brief-ciso.md) (Companion guide, about 3 min). A one-page brief for the meeting that approves the pre-flight.
 - [For the CHCO: HR 2.0 and the Contractor Source](../../books/guides/brief-chco.md) (Companion guide, about 3 min). A one-page brief for the meeting that approves the pre-flight.
 - [For the Authorizing Official: Evidence over Attestation](../../books/guides/brief-authorizing-official.md) (Companion guide, about 3 min). A one-page brief for the meeting that approves the pre-flight.
 
-*Milestone 1: about 12 min.*
+*Milestone 1: about 13 min.*
 
 ## Week 2: why, and why now
 
@@ -29,5 +29,5 @@ hide-description: true
 
 *Milestone 3: about 4 hr 38 min.*
 
-**Whole plan:** about 9 hr 58 min of reading and video, plus the labs.
+**Whole plan:** about 9 hr 59 min of reading and video, plus the labs.
 

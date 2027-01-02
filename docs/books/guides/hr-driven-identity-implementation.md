@@ -12,8 +12,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 03"
 review-status: approved
-reviewed-sha256: 4aeb8419bb5b11981134b0a620276083e6fa0563637ba21577d6fa7944853e87
-last-reviewed: 2026-12-02
+reviewed-sha256: 58c887631d46ad21ca86d390f8a907aa3e99253ffc5daa7803a51c8c6b4d10f2
+last-reviewed: 2027-01-01
 ---
 # HR-Driven Identity: An Implementation Guide
 
@@ -23,6 +23,8 @@ last-reviewed: 2026-12-02
 ## In this guide
 How an agency makes its HR system of record decide who exists in Microsoft Entra ID and what they can reach, as gated steps an operator can run. First, how to read the guide and what it hands to other pages, where agencies start, the track at a glance, prerequisites and the path on one page. Then seven gates: fix who writes each account state and attribute; bring employees and contractors in from their sources; make joiners ready on day one; assign access from attributes and review what a move leaves behind; bind PIV credentials to HR events; time separations and deprovisioning; and keep the record true with drift checks and evidence. Each gate carries its federal requirements and the evidence an ISSO keeps, each feature's availability in GCC, an interim path, a **Validate** step and rollback. Then the dangers, the evidence, rollback, a checklist and what couldn't be verified.
 :::
+
+![The guide on one page.](../../images/diagrams/guides/art/hri-impl-opening.png){#fig-hri-impl-opening fig-alt="Chapter overview. Let HR Start It. Let Machines Finish It. A person joins, moves or leaves. Their accounts should follow. Part 1, Get it clean: Gates 1 and 2. One writer for each fact; A source for contractors, too. Part 2, Join: Gate 3. Ready on day one; No tickets. Part 3, Move: Gate 4. New job, new access; Old access goes. Part 4, Leave: Gates 5 and 6. Block first; Then the card and the PC. Part 5, Prove it: Gate 7. Look for strays; Count the days. Count these: Ready on day one?; How long to block a leaver?; Accounts with no person? HR has the facts first. Everything else should listen."}
 
 ## Watch or download
 
@@ -98,7 +100,7 @@ This guide assumes the starting state below *(design guidance: the common case, 
 - every entitlement resolves to a rule, an attribute and a record, and a move leaves nothing unreviewed;
 - every separation blocks access within the approved interval, revokes the credential, and leaves evidence an assessor can read.
 
-![What drives every step of this track, from Book 03, Chapter 08: the nature-of-action family on each SF-50 classifies the HR event into one identity event, and nonpay status is not a separation.](../../images/diagrams/b03-hr-identity/svg/ch08-personnel-action-lifecycle.svg){#fig-hri-personnel-action-lifecycle fig-alt="An amber box on the left, SF-50 nature of action: first digit sets the family; effective date sets the time. Seven arrows fan out to: 1xx accessions, joiner; 5xx conversions, conversion; 7xx position, duty station and name changes, mover; 4xx nonpay or nonduty status, not a leaver; 2xx return to duty, reinstate; 3xx separations, leaver, block first; 001 and 002 corrections and cancellations, reverse or re-derive with evidence. The figure is reused from Book 03, Chapter 08."}
+![What drives every step of this track, from Book 03, Chapter 08: the nature-of-action family on each SF-50 classifies the HR event into one identity event, and nonpay status is not a separation.](../../images/diagrams/b03-hr-identity/art/ch08-personnel-action-lifecycle.png){#fig-hri-personnel-action-lifecycle fig-alt="The first digit of the nature-of-action code on an SF-50 sets the identity event, and the effective date sets the time. 1xx, accessions: joiner; the account is ready before day one. 5xx, conversions: same person and key, with access worked out again. 7xx, position, duty station and name changes: mover; attributes are updated and remaining access reviewed. 4xx, nonpay or nonduty status: not a leaver; the person is kept and the account restricted by policy. 2xx, return to duty: reinstate and lift restrictions. 3xx, separations: leaver; block first, then revoke. 001 and 002, cancellations and corrections: reverse, or work it out again, with evidence. This is a proposed interpretation, not an OPM rule."}
 
 ## Prerequisites {#prerequisites}
 
@@ -128,6 +130,8 @@ The [Identity Lifecycle & Provisioning plan](../../project-plans/identity-lifecy
 ## Step 1: Name one writer for every state and attribute {#step-1-name-one-writer-for-every-state-and-attribute}
 
 A rule that reads an attribute hands the access decision to whoever can write it ([Book 03, Chapter 06](../b03-hr-identity/06-canonical-attribute-schema.md#writers)). Account state is the same: the pipeline's `active` value and Lifecycle Workflows' enable, disable and delete tasks can both write it, for cloud and synced users alike ([Book 03, Chapter 04](../b03-hr-identity/04-attribute-authority.md#operating-rules)).
+
+![One writer for each attribute.](../../images/diagrams/guides/art/hri-impl-two-writers.png){#fig-hri-impl-two-writers fig-alt="Who Gets to Write This? Two writers will undo each other. Step 1, A person leaves: HR says so. Step 2, The workflow turns them off: Good. Step 3, Another system turns them on: It had old news. Step 4, They can sign in again: Nobody meant to do it. Pick one writer for each fact. Write it down. The other one only helps if the first one fails."}
 
 **Prerequisites.** The signed slot register ([ADM Gate 1](attribute-driven-migration-implementation.md#gate-1-schema-and-slots)) and the authority map (plan task I1.2).
 
@@ -192,6 +196,8 @@ The KSI column in each gate's table names the FedRAMP 20x Key Security Indicator
 
 Employees come from HR through the pipeline. Contractors aren't in Federal HR 2.0's scope and need their own source, mapped into the same canonical record ([Book 03, Chapter 06](../b03-hr-identity/06-canonical-attribute-schema.md#contractors-and-vendors-the-population-hrit-doesnt-cover)).
 
+![The earliest end date decides when a contractor's access ends.](../../images/diagrams/guides/art/hri-impl-earliest-end.png){#fig-hri-impl-earliest-end fig-alt="Contractors: Which Date Comes First? The first one wins. The contract ends. The suitability decision is withdrawn. The card is canceled. The sponsor leaves, and nobody takes over. The sponsor does not answer the review. Whichever one happens first, access stops that day: Do not wait for the date in a spreadsheet."}
+
 **Prerequisites.** Gate 1. The contractor source decision (plan decision D-I3), informed by the [evaluation's recommendation](../../evaluations/oracle-contingent-worker-contractor-source.md#part-6-recommendation): an agency-owned contractor system of record now, with the Oracle contingent worker as a later source swap.
 
 **Steps.**
@@ -244,6 +250,8 @@ Employees come from HR through the pipeline. Contractors aren't in Federal HR 2.
 ## Step 3: Make joiners ready on day one {#step-3-make-joiners-ready-on-day-one}
 
 The account exists, disabled, before day one, because the pipeline sent it early ([Book 03, Appendix C](../b03-hr-identity/appendix-c-acceptance-and-cutover.md#acceptance)). This gate makes everything else ready by the start of the first day and measures it.
+
+![How a new hire signs in before the card is issued.](../../images/diagrams/guides/art/hri-impl-first-morning.png){#fig-hri-impl-first-morning fig-alt="The First Morning: How a new person gets in before they have a card. Step 1, Before day one: The account is ready, but off. Step 2, Day one: It turns on. Step 3, A short pass: It goes to their manager. It ends soon. Step 4, The PIV card: Now the pass is not needed. Did it work? Count how many people were ready at the start of day one. The short pass is a Temporary Access Pass."}
 
 **Prerequisites.** Gate 2 for the population. Entra ID Governance licenses. The tenant's Temporary Access Pass policy enabled.
 
@@ -343,6 +351,8 @@ Run from `examples/validation-kit` on the kit's own fixtures ([the same output a
 ## Step 4: Assign access from attributes and review what a move leaves {#step-4-assign-access-from-attributes-and-review-what-a-move-leaves}
 
 Dynamic groups carry rule-decided access ([ADM Gate 4](attribute-driven-migration-implementation.md#gate-4-the-dynamic-group-library-and-administrative-units)). Access packages carry what a rule can't decide alone, with approvals that route to the supervisor of record, and reviews of what remains ([Book 03, Chapter 10](../b03-hr-identity/10-from-attributes-to-access.md#access-packages-and-access-reviews)).
+
+![What happens to old access after a move.](../../images/diagrams/guides/art/hri-impl-new-job.png){#fig-hri-impl-new-job fig-alt="New Job. What About the Old Access? It should not come along. Old team: It goes. By itself; After a short handover. New team: It comes. By itself; Because HR changed the code. Everything else: Someone looks. Things given by hand; Keep it, or not? Admin access has no handover time: It goes at once."}
 
 **Prerequisites.** Gate 3. The code lists owned by HR. The dynamic group library designed.
 
@@ -491,6 +501,8 @@ From Lab 1 of [Chapter 05 — Certificate-Based Authentication Checks](../../pro
 ## Step 6: Time separations and deprovisioning {#step-6-time-separations-and-deprovisioning}
 
 The leaver blocks first, then revokes credentials, devices and access in parallel, reconciles, and disposes of the object last ([Book 03, Chapter 09](../b03-hr-identity/09-credentials-and-certificates.md#the-canonical-leaver-sequence)). This gate configures that order and proves the timing.
+
+![The order of a separation.](../../images/diagrams/guides/art/hri-impl-block-first.png){#fig-hri-impl-block-first fig-alt="Block First. Clean Up After. When someone leaves, the order matters. Step 1, Block: Turn off the account. End every session. Step 2, Take back: The card, the PC, the access. Step 3, Check: Is it really off? Read it back. Step 4, Delete: Last of all. HR told us late? More than three days late, and the timer skips them. Look for these each day."}
 
 **Prerequisites.** Gates 1, 3 and 5. The Intune and card-system custom task extensions built ([Book 19, Chapter 05](../b19-developer-workbook/05-lifecycle-workflows-custom-extensions.md); [examples/lifecycle-extensions](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/lifecycle-extensions)).
 

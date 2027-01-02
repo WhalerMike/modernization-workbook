@@ -12,8 +12,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 09"
 review-status: approved
-reviewed-sha256: 94128e53a6a14056442e01b92f97bf20a49cbb261f138df1ee61385d4f6aac78
-last-reviewed: 2026-12-02
+reviewed-sha256: 9ce943f5fdcab17544f56bffdd224d20d48fb3c370084d5c178abd150c9cabcd
+last-reviewed: 2027-01-01
 ---
 # Distribution Point Consolidation: An Implementation Guide
 
@@ -23,6 +23,8 @@ last-reviewed: 2026-12-02
 ## In this guide
 How to consolidate a Configuration Manager estate from a distribution point in every office to a small hub tier, and then retire the hub tier when the five gates close. Eleven steps, from Step 0, the analysis of the existing estate, to Step 10, the last distribution point retired and its site roles cleaned up. Each step gives copy-paste commands, what they print, how to roll them back, the Microsoft Learn page each command comes from, and the federal requirements, KSIs and evidence it produces. The [scripts kit](#the-kit) does the reading, sizing and planning; [Lab 1](#lab-1) runs it on a fictional estate with no hierarchy, and [Lab 2](#lab-2) on a test hierarchy. Whether to do this at all is the [decision guide](dp-consolidation.md)'s question; when, is the [Content Delivery Modernization](../../project-plans/content-delivery.md) plan's.
 :::
+
+![The guide on one page.](../../images/diagrams/guides/art/dpc-impl-opening.png){#fig-dpc-impl-opening fig-alt="Chapter overview. Close the Office Servers, One at a Time: Every change can be undone. Part 1, Look: Steps 0 to 2. What do we have?; How many do we need?; Get a yes. Part 2, Build: Steps 3 to 5. Servers at the hubs; Point offices at them; Let PCs share. Part 3, Move: Step 6. A few offices at a time. Part 4, Finish: Steps 7 to 10. Apps and updates move to Intune; The last server goes. Each script works this way: First it shows you; Then you say 'apply'; It saves how to go back. Nothing is removed until it has served nobody for 30 days."}
 
 ::: {.callout-warning}
 ## Not run against a live hierarchy
@@ -377,6 +379,8 @@ Set-Location '<KitFolder>'
 
 Peer cache sources serve clients in their own current boundary group only, and can divide content into parts so each part crosses the WAN once.[^dpi-peercache] Peer cache uses TCP 8003 and, for the Windows PE broadcast, UDP 8004; Delivery Optimization peers on TCP 7680 ([Book 09, Chapter 11](../b09-network/11-field-office-wan-transformation.md#keeping-content-local-without-a-server)). The CISO decides first whether branch segments allow that traffic; peering is an optimization, so a no only means clients pull from the hub.
 
+![Where a client looks for content.](../../images/diagrams/guides/art/dpc-impl-where-a-pc-looks.png){#fig-dpc-impl-where-a-pc-looks fig-alt="Where Does a PC Look First? When it needs an app. Step 1, A PC next to it: In the same office. Step 2, Its own hub: If no neighbor has it. Step 3, Another hub: If that one does not answer. PCs cannot see each other? Your network may block it. Open the ports for this, in the office only."}
+
 ### Step 5.1: choose peer cache sources and collections {#step-5-1}
 
 Choose two or more always-on desktop clients per office, with disk space and a wired connection, as Learn advises.[^dpi-peercache] Put them in `<PeerSourceCollection>`, and the wave's office clients in `<OfficeClientCollection>`, in the console. Turn on partial download: **Administration** > **Site Configuration** > **Sites** > **Hierarchy Settings** > **General** > **Configure client peer cache sources to divide content into parts**.[^dpi-peercache]
@@ -412,6 +416,8 @@ Turn on the **Client Peer Cache** optional feature if it isn't on, then open **M
 ## Step 6: the pilot wave, then office waves {#step-6}
 
 Each office DP goes through the same five moves: check, drain, watch, remove, decommission. The pilot wave is the first two offices in `waves.csv`; later waves start only after the [go/no-go](#go-no-go) for the pilot.
+
+![How one office moves.](../../images/diagrams/guides/art/dpc-impl-one-office.png){#fig-dpc-impl-one-office fig-alt="How One Office Moves: Slowly, and only after a check. Step 1, Check: Is the line ready? Is the hub ready? Step 2, Drain: New work goes to the hub. Step 3, Watch: 30 days with no use. Step 4, Remove: Now take it out. Someone still used it? Stop. Find out who, and why. The count starts again."}
 
 ### Step 6.1: check {#step-6-1}
 
@@ -670,7 +676,7 @@ Set-Location '<KitFolder>'
 
 The exit code is 0 only when all five are closed. Any open gate keeps the tier, in whatever month that is ([decision guide](dp-consolidation.md#retirement-gates)).
 
-![The five gates `Test-DpcRetirementGates.ps1` judges, from Book 09, Chapter 11: the last distribution point retires only when all five have closed, and any open gate keeps the hub tier.](../../images/diagrams/b09-network/svg/ch11-retirement-gates.svg){#fig-dpci-retirement-gates fig-alt="An amber box at the top, the 24-DP hub content tier labeled interim, consolidated not permanent, leads down through five slate gate boxes in sequence. Gate 1, app content: client apps and Office Click-to-Run workloads on Intune, and no deployment still sourced from Configuration Manager. Gate 2, update content: Windows Update and device configuration workloads on Intune, and Configuration Manager software updates turned off in client settings. Gate 3, OS provisioning: task-sequence imaging replaced by Windows Autopilot, not a co-management workload. Gate 4, caching role: no Connected Cache instance still running on distribution-point hardware. Gate 5, compliance evidence: no control evidence still sourced from the Configuration Manager site database. Gate 5 leads, labeled all closed, to a green box: retire the last distribution point when all five are closed, in whatever month that is. A dashed red arrow labeled open gate leads from the gate sequence to a red box: any gate open, keep the tier and don't force the cutover. The figure is reused from Book 09, Chapter 11."}
+![The five gates `Test-DpcRetirementGates.ps1` judges, from Book 09, Chapter 11: the last distribution point retires only when all five have closed, and any open gate keeps the hub tier.](../../images/diagrams/b09-network/art/ch11-retirement-gates.png){#fig-dpci-retirement-gates fig-alt="When to switch off the last distribution point: five gates and no date. One, applications come from Intune and nothing is still deployed from Configuration Manager. Two, updates come from Intune and Configuration Manager software updates are turned off. Three, new PCs are set up by Autopilot and not by task-sequence imaging. Four, no Connected Cache still runs on these servers. Five, compliance evidence no longer comes from the Configuration Manager site database. When all five are closed, retire the last server in whatever month that is. If any one is open, keep the 24 and do not force it."}
 
 ### Step 10.2: retire the hub and source DPs {#step-10-2}
 

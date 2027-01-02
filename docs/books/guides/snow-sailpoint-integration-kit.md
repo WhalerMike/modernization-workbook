@@ -9,8 +9,8 @@ date-modified: 2026-10-24
 aliases:
   - /docs/research/snow-sailpoint-integration-kit.html
 review-status: approved
-reviewed-sha256: 3268f1153031d6ea4f4152bfcff926cdde32f31fa47385e59f8615a7d65d6236
-last-reviewed: 2026-11-23
+reviewed-sha256: 293ecbc1a55c4da2ee4f0efc8bee3e00f386b148e62ea1d0f7b08b1765489e88
+last-reviewed: 2027-01-01
 ---
 # Integrating ServiceNow and SailPoint: An Implementation Example (Pass 1) {.unnumbered}
 
@@ -41,9 +41,11 @@ Pass 1 doesn't actuate anything. The fix itself, the change record that authoriz
 4. **Close on evidence.** A *before update* business rule watches the state field (`changes()` tells a rule that a field was modified[^sn-ge]) and moves any close to *Awaiting verification*. The re-read client reads waiting records through the Table API (`sysparm_query`, `sysparm_limit`, `sysparm_offset`),[^sn-table] re-reads the subject, and writes the result with a `PATCH` and an evidence file through the Attachment API (`table_name`, `table_sys_id`, `file_name`).[^sn-attach]
 5. **Measure.** The drift client reads Microsoft Graph users and, optionally, the Entra audit log, and ISC identities and uncorrelated accounts, then compares each to the HR extract.
 
-![The kit's five steps: three SailPoint events, one workflow each, one ServiceNow front door, a finding that holds the clock, and a close that waits for the re-read.](../../images/diagrams/guides/svg/snow-sailpoint-kit-pipeline.svg){#fig-snow-sailpoint-kit-pipeline fig-alt="A top-to-bottom diagram in two boxes. The blue SailPoint Identity Security Cloud box holds three step-1 Detect cards: Native Change Account Updated, which becomes an unauthorized_write finding; Identity Attributes Changed, which becomes an attribute_drift finding; and Provisioning Action Completed, a closure signal. All three lead to step 2, Raise: one ISC workflow per trigger, whose one action, an HTTP Request step, posts the event to ServiceNow. An arrow labeled HTTP POST enters the violet ServiceNow box at the Scripted REST API, the one front door; a slate card outside the box, step 5, Measure, the drift client, which joins the HR extract, Microsoft Graph and ISC on employeeId and reports Book 03's drift classes, posts to the same endpoint with --push-to-servicenow, shown as a dashed arrow. The API creates step 3, Hold the clock, the identity finding: owner, priority and due date by the program's tempo, de-duplicated while open, and an intended state, what a re-read must find. When a person closes it or the closure signal arrives, step 4, Close on evidence, a business rule, turns any close into Awaiting verification, where the re-read client reads the subject again: the ISC account or identity, or the Entra user. On a match the record is closed with evidence, an evidence hash and a JSON attachment; on a mismatch it is reopened with a work note listing what differs."}
+![The kit's five steps: three SailPoint events, one workflow each, one ServiceNow front door, a finding that holds the clock, and a close that waits for the re-read.](../../images/diagrams/guides/art/snow-sailpoint-kit-pipeline.png){#fig-snow-sailpoint-kit-pipeline fig-alt="From an Alert to a Closed Task: SailPoint sees it. ServiceNow tracks it. Step 1, Something changed: SailPoint sees it. Step 2, A task opens: It has an owner and a due date. Step 3, A person fixes it: And says 'done' Step 4, Is it really done? A script looks again. Step 5, Now it closes: With proof. Not really done? The task opens again, and says what is still wrong. And a second look: Another script compares HR, Entra ID and SailPoint, and reports what does not match. Three SailPoint events each have a workflow that posts to one ServiceNow entry point. The third event, provisioning completed, is the signal to check a task before it closes."}
 
 ## Build 1: drift to a typed task
+
+![One task for a repeated alert.](../../images/diagrams/guides/art/snow-kit-same-alert.png){#fig-snow-kit-same-alert fig-alt="The Same Alert, Five Times: One task, not five. Without the rule: Five tasks. Five people look; Four waste their time. With the rule: One task. It counts to five; It adds a note each time. How does it know? Same source, same person, same kind of problem, and the first one is still open."}
 
 | ISC trigger | Trigger ID | Finding | Intended state the script derives |
 |---|---|---|---|

@@ -12,8 +12,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 09"
 review-status: approved
-reviewed-sha256: cc6c61ceabbfe6d18466b208fd8af06d2d9f72c62efa0f93732eccc959fabab4
-last-reviewed: 2026-12-02
+reviewed-sha256: 83e5cc98273f4a1501438c0dba9feb1c49568126bf5789d61f075ab354c0925b
+last-reviewed: 2027-01-01
 ---
 # Global Secure Access & Zero Trust Network Engineering: An Implementation Guide
 
@@ -23,6 +23,8 @@ last-reviewed: 2026-12-02
 ## In this guide
 How an agency on Microsoft 365 GCC deploys Microsoft's security service edge, Global Secure Access, as the identity-aware network layer of its Zero Trust program, and proves each piece works. First, how to read the guide, where each of the twelve topics lives, government-cloud availability and licensing feature by feature, how the design lines up with CISA's TIC 3.0 Remote User and Branch Office use cases, and the reference architecture. Then twelve steps: the decision and licensing, the architecture, the Windows client, Microsoft traffic, internet traffic, private applications, the compliant network check, universal tenant restrictions, TLS inspection, privileged protocols, coexistence and migration, and telemetry and evidence. Each step has Microsoft Learn's commands, a **Validate** step, the How-section order of [Book 00, Appendix D](../b00-orientation/appendix-d-control-states-and-evidence.md#how-section-template) (prerequisites, pilot, report-only, enforcement, rollback, exclusions, telemetry, evidence, day-two ownership) and the requirements it supports. Then the RACI, the evidence catalog, the metrics, the requirements and KSIs by step, the dangers, rollback, the implementation checklist and what couldn't be verified.
 :::
+
+![The guide on one page.](../../images/diagrams/guides/art/gsa-impl-opening.png){#fig-gsa-impl-opening fig-alt="Chapter overview. Check the Person, Not the Network: A VPN says 'you are inside'. This asks who you are, each time. Part 1, Decide: Steps 1 and 2. Which parts do we need?; Draw where traffic goes. Part 2, Connect: Steps 3 to 5. Put the client on PCs; Microsoft traffic first; Then the internet. Part 3, Reach apps: Steps 6 and 10. One app at a time; Admin servers, with strong sign-in. Part 4, Tighten: Steps 7 to 9. Only from our network; Only our tenants; Look inside the traffic. Part 5, Move: Steps 11 and 12. Off the old VPN; Keep the logs. Turn on the logs early: Before you block anything (Or you will not know what you broke). Nothing gets blocked until its new path works."}
 
 ::: {.callout-tip}
 ## Watch, present or train
@@ -168,7 +170,7 @@ The table is a starting point for the decision record, not a recommendation. Pri
 
 ## The reference architecture {#reference-architecture}
 
-![Global Secure Access as a reference architecture: managed endpoints and branches send traffic to the Microsoft service edge, which enforces what Microsoft Entra ID decides and brokers private access through outbound-only connectors.](../../images/diagrams/guides/svg/gsa-reference-architecture.svg){#fig-gsa-reference-architecture fig-alt="Four trust zones and planes. Top left, a slate cluster for managed endpoints and branches holds the Global Secure Access client on Windows, deployed by Intune, with three traffic profiles and device compliance, and a clientless remote network over IPsec and BGP that carries no Private Access. Top right, a blue control-plane cluster for Microsoft Entra ID holds Conditional Access (compliant network, tenant restrictions, authentication strength and continuous access evaluation) and the Global Secure Access settings policy plane (traffic and security profiles, TLS, signaling, universal tenant restrictions). Blue arrows labeled tunnel, IPsec and token, policy run into a violet data-plane cluster, the Microsoft service edge in commercial Azure regions, which handles Microsoft traffic with source IP and tenant tagging, internet traffic with TLS inspection, web filtering and threat intelligence, and private traffic as a per-app broker. From the edge, a violet arrow labeled brokered reaches a dashed slate cluster for the agency private network with two or more connectors per group, outbound 443 only, which reach applications and administrative hosts with per-app segments and a domain controller sensor. Green and amber arrows reach Microsoft 365 and the internet, and a violet arrow labeled logs reaches a green evidence card for Log Analytics and Sentinel, with traffic, sign-in and audit logs and CISA telemetry under TIC 3.0."}
+![Global Secure Access as a reference architecture: managed endpoints and branches send traffic to the Microsoft service edge, which enforces what Microsoft Entra ID decides and brokers private access through outbound-only connectors.](../../images/diagrams/guides/art/gsa-reference-architecture.png){#fig-gsa-reference-architecture fig-alt="Who Does What on the Way: Four parts, each with its own job. Your PC or office: It sends the traffic: Through the client, or a tunnel from the office. Microsoft's edge: It enforces: It lets you through, or it stops you. Where you are going: The app or website: Microsoft 365, the web, or your own apps. Entra ID: It decides: Who, on which PC, for what. Your own apps do not open a door to the internet: A small connector inside calls out to the edge. It all goes in the log: Who went where, and when. The client carries Microsoft, internet and private traffic. An office tunnel does not carry private traffic."}
 
 This is the first of the six artifacts. The trust boundaries and planes it shows, and who owns each, are:
 
@@ -189,6 +191,8 @@ This is the first of the six artifacts. The trust boundaries and planes it shows
 ## The control states and the closure chain {#control-states}
 
 **Control states.** <!-- Book 00, Appendix D: Designed, Configured, Enforced, Evidenced, Operated -->
+
+![The order the steps are done in.](../../images/diagrams/guides/art/gsa-what-order.png){#fig-gsa-what-order fig-alt="In What Order? Not by number. The logs come early. First: Decide, draw it, and turn on the logs (Steps 1, 2, 12). Then: Put the client on PCs. Send Microsoft traffic. (Steps 3, 4). Then: Only our network, and only our tenants (Steps 7, 8). Then: Your own apps, then admin servers (Steps 6, 10). Last: The web, then look inside it, then leave the VPN (Steps 5, 9, 11)."}
 
 | State | This page | Evidence |
 |---|---|---|
@@ -541,6 +545,8 @@ NetworkAccessTraffic
 
 **Authority:** Microsoft-recommended (Quick Access as a transition, then per-app access). **Applies:** License-dependent: Private Access or Suite; Environment-dependent: GCC; client required (remote networks can't carry Private Access).
 
+![One application segment for each app.](../../images/diagrams/guides/art/gsa-one-door-each.png){#fig-gsa-one-door-each fig-alt="One Door for Each App: Not one door for the whole building. A VPN: You are inside. You may reach far more than you need; So may a thief with your password. Private Access: You reach one app. This host, this port, nothing else; Checked each time. Quick Access is a bridge, not a home: Move each app out of it until it is empty."}
+
 [Book 09, Chapter 05](../b09-network/05-sd-wan-sase-and-governed-transport.md#private-access-as-the-vpn-and-directaccess-replacement) holds the design: Quick Access as the bridge, application discovery to find what is used, per-app applications with their own assignments and Conditional Access, connectors (outbound only, two per group, sizing, unattended registration) and private DNS. This step is the per-app build, with Learn's Graph tutorial.[^gsai-graph-pa]
 
 **6.1 Create the application** from the custom application template and mark it a Private Access app:
@@ -640,6 +646,8 @@ Three points are particular to SQL Server:
 ## Step 7: Compliant network {#step-7-compliant-network}
 
 **Authority:** Microsoft-recommended. **Applies:** GCC; Entra ID P1 or P2 with the Microsoft traffic profile; not for Private Access apps.
+
+![What can go wrong with the compliant network check.](../../images/diagrams/guides/art/gsa-compliant-network-dangers.png){#fig-gsa-compliant-network-dangers fig-alt="'Are You on Our Network?' Has New Dangers: What if the network part fails? Someone turns off the client: They cannot sign in again. The service is down: Nobody can, until you switch the rule off. You turn off signaling first: People can be blocked. Turn off the rules first. A new PC is setting itself up: It cannot, unless you left Intune out of the rule. Practice with the emergency script: Before you need it."}
 
 The compliant network check passes only for users connected through this tenant's Global Secure Access, from the client or a remote network; it denies a replayed refresh token at authentication and, with services that support Continuous Access Evaluation such as Microsoft Graph, rejects a replayed access token in near real time ([Book 04, Chapter 07](../b04-access/07-the-conditional-access-policy-library.md#optional-family-conditional-access-on-network-traffic)).[^gsai-compliant]
 
@@ -741,6 +749,8 @@ Universal Continuous Access Evaluation is the data-plane half: the Windows clien
 
 **Authority:** Microsoft-recommended. **Applies:** GCC; Microsoft traffic profile; Global Secure Access Administrator and Security Administrator to enable.
 
+![Tenant restrictions, in one picture.](../../images/diagrams/guides/art/gsa-whose-account.png){#fig-gsa-whose-account fig-alt="Which Company's Account Is That? Your PC, but someone else's login. Our account: Let it in. The normal way. A partner we chose: Let it in. It is on the list. Any other company: Stop it. This is how data walks out. Start with 'no one', then add the partners: Not the other way around. This is universal tenant restrictions, which enforces the tenant restrictions v2 policy."}
+
 Universal tenant restrictions apply the tenant restrictions v2 policy to devices with the client or on a remote network, without a proxy; users can then sign in only to tenants and applications the policy allows.[^gsai-utr] The protection reaches the authentication plane and the Microsoft Graph data plane, not the SharePoint or Exchange data plane, which only device-side signaling reaches ([Book 09, Chapter 12](../b09-network/12-microsoft-365-traffic.md#tenant-restrictions-the-case-an-assessor-will-build)).
 
 **8.1 The TRv2 policy comes first**: default block, with partner policies for the agency's own other tenants and each approved partner, as [Book 04, Appendix C](../b04-access/appendix-c-partner-access-profile-entra.md#tenant-restrictions-v2-the-outbound-edge) sets it. Read it back:
@@ -783,6 +793,8 @@ A known issue: an administrator of an allowed partner tenant may see "Access den
 ## Step 9: TLS inspection {#step-9-tls-inspection}
 
 **Authority:** Risk-based recommended, with privacy constraints. **Applies:** License-dependent: Internet Access or Suite; Environment-dependent: GCC.
+
+![What TLS inspection gives, and what it breaks.](../../images/diagrams/guides/art/gsa-looking-inside.png){#fig-gsa-looking-inside fig-alt="Looking Inside Locked Traffic: It helps. It also breaks things. Step 1, Tell people: Before you start. Step 2, Trust first: Put the certificate on each PC. Step 3, Leave some alone: Health, banks, and apps that break. Step 4, Then look: With a small group. More than 1 in 100 fail? Stop. Something is wrong. This is TLS inspection. Learn treats a failure rate above 1 percent as a systemic problem."}
 
 TLS inspection decrypts HTTPS at the service edge so full URLs, files and content can be filtered, then re-encrypts; it is a prerequisite for URL rules, file and content policies and AI prompt inspection.[^gsai-tls-concept] It is also the step most likely to break applications and to read content the agency shouldn't, so it comes after filtering works on server names alone.
 
@@ -917,6 +929,8 @@ For RDP, connect to `<admin-host-fqdn>` with the client on: the sign-in log for 
 ## Step 11: Coexistence and migration {#step-11-coexistence-and-migration}
 
 **Authority:** Microsoft-recommended (phased waves with a rollback plan). **Applies:** GCC; every agency with a VPN, proxy or SSE in place.
+
+![Moving off the VPN one application at a time.](../../images/diagrams/guides/art/gsa-leave-the-vpn.png){#fig-gsa-leave-the-vpn fig-alt="Leave the VPN One App at a Time: Not in one weekend. Step 1, Move one app: To a small group. Step 2, Wait: Does it still work? Step 3, Then close the VPN road: For that app only. Step 4, Next app: Until none are left. How big are the groups? Us, then under 20 people, then 1 in 10, then everyone."}
 
 [Book 09, Chapter 05](../b09-network/05-sd-wan-sase-and-governed-transport.md#coexistence-with-cisco-zscaler-palo-alto-networks-netskope-and-infoblox) holds the coexistence patterns (each traffic type to one SSE or the other, with mutual bypasses), the DirectAccess retirement sequence, and the endpoint protection exclusions; [Chapter 11](../b09-network/11-field-office-wan-transformation.md#remote-networks-to-a-security-service-edge) holds remote networks for branches. This step is the cutover plan around them.
 

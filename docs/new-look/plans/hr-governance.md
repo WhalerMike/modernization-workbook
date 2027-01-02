@@ -28,9 +28,9 @@ hide-description: true
 
 ## Week 4: the HCM pipeline
 
-- [Building Book 03's HR Pipeline: Oracle Fusion Cloud HCM to Microsoft Entra ID](../../books/guides/hcm-entra-implementation.md) (Implementation guide, about 47 min). An implementation guide: reading Core HCM through HCM Extracts and Atom feeds, the middleware's five duties, the /bulkUpload contract, the two landing zones, Lifecycle Workflows, and the evidence the pipeline has to leave.
+- [Building Book 03's HR Pipeline: Oracle Fusion Cloud HCM to Microsoft Entra ID](../../books/guides/hcm-entra-implementation.md) (Implementation guide, about 49 min). An implementation guide: reading Core HCM through HCM Extracts and Atom feeds, the middleware's five duties, the /bulkUpload contract, the two landing zones, Lifecycle Workflows, and the evidence the pipeline has to leave.
 
-*Milestone 4: about 47 min.*
+*Milestone 4: about 49 min.*
 
-**Whole plan:** about 21 hr 32 min of reading and video, plus the labs.
+**Whole plan:** about 21 hr 34 min of reading and video, plus the labs.
 

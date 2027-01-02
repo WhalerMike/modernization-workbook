@@ -16,6 +16,8 @@ aliases:
 
 A companion briefing to [Book 08 — DNS, DHCP & IPAM](../b08-ddi/index.md), for CIOs, CISOs, network and DDI leads, and acquisition teams. It turns the book's argument into a buyer's and an operator's view: which federal requirements land on DNS, DHCP and IPAM, the capabilities a platform must deliver to support them, the evidence to check before buying any product, and how an agency's divisions can manage their own DNS, DHCP and IPAM without breaking central governance. It recommends no product; vendors appear only as examples.
 
+![The page in one picture.](../../images/diagrams/guides/art/exp-ddi-opening.png){#fig-exp-ddi-opening fig-alt="Chapter overview. What Must This Platform Do? DNS, DHCP and the list of addresses. Ask before you buy. Part 1, Why: The rules ask for it. No rule names a product; The rules name what it must do. Part 2, What: Four jobs. Answer names, and sign them; Block bad names; Know every address; Write it all down. Part 3, Proof: Check it yourself. Look it up at the source. Part 4, Who: Share the work. Each team gets its own part. Three short names: DNS (Turns a name into an address); DHCP (Gives each PC an address); IPAM (The list of all addresses). This page does not pick a product. It tells you what to ask."}
+
 ## Watch or download
 
 {{< fmw-video B08_DDI_Requirements_Narrated >}}
@@ -34,6 +36,10 @@ A companion briefing to [Book 08 — DNS, DHCP & IPAM](../b08-ddi/index.md), for
 - **Who:** divisions get a fenced, deny-by-default scope over their own address space, zones and servers; separate views handle overlapping address space; approvals work only if nothing goes around them; four delegation patterns with their trade-offs; a worked four-division example (illustrative design); and who decides, under Book 08's responsibility matrix.
 
 A STIG is one of the common secure configurations a Moderate agency can choose for its CM-6 settings, like a CIS Benchmark, a vendor guide or another documented baseline. It isn't required, and its settings need tailoring and testing first ([Book 12, Chapter 07](../b12-security-operations/07-patch-configuration-and-baselines.md#the-baseline-lifecycle)).
+
+![What to look up before buying.](../../images/diagrams/guides/art/exp-ddi-check-before-you-buy.png){#fig-exp-ddi-check-before-you-buy fig-alt="Do Not Take Their Word for It: Look each one up before you buy. FedRAMP: Is this product on the list? All of it? Locking it down: Is there a guide to set it up safely? Cryptography: Is its certificate still active? CDM list: Is it an approved product? Bad news: How fast do they fix holes? License: What costs extra? Write the date next to each answer: It was true that day. It may change."}
+
+![What a team runs itself, and what stays central.](../../images/diagrams/guides/art/exp-ddi-own-yard.png){#fig-exp-ddi-own-yard fig-alt="Your Own Yard, With a Fence: How teams can run their own part. Inside your fence: Your team can change. Your own addresses; Your own names; Your own servers. Outside your fence: Closed, unless we open it. Other teams' addresses; The signing keys; The rules for everyone. One way in: A yes only counts if nobody can go around it."}
 
 ## Status and review
 

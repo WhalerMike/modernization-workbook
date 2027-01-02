@@ -12,8 +12,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 10"
 review-status: approved
-reviewed-sha256: 20d2e96d8cabeb13b8e98e2c54675b99e1d197fc075179ada4f2fae000bd3734
-last-reviewed: 2026-12-02
+reviewed-sha256: 1f4b964184ea72f54499866d6963f50e626478339c2ff641a039766e329142b6
+last-reviewed: 2027-01-01
 ---
 # Azure Security Engineering
 
@@ -25,6 +25,8 @@ last-reviewed: 2026-12-02
 ## In this guide
 How an agency engineers the security of its Azure estate on top of the landing zone [Book 10](../b10-cloud-boundary/index.md) designs, as gated steps an operator can run. First, how to read the guide, where each topic is covered, the placeholders, prerequisites and commercial Azure availability, a comparison with AWS, Google Cloud and Oracle Cloud Infrastructure, the reference architecture and the decision record. Then ten steps: the landing-zone security baseline, the public exposure inventory, DDoS protection, the web application firewall, Front Door and Application Gateway, Azure Firewall and segmentation, Private Link and DNS, managed identities and Key Vault, Azure Policy and drift, and operations and evidence. Each step carries its authority label, copy-paste commands from Microsoft Learn, the How template of [Book 00, Appendix D](../b00-orientation/appendix-d-control-states-and-evidence.md#how-section-template), a **Validate** step and an evidence checklist. Then the RACI, the evidence catalog, the metrics, the requirements and KSIs, the dangers, rollback, the implementation checklist and what couldn't be verified.
 :::
+
+![The guide on one page.](../../images/diagrams/guides/art/azsec-opening.png){#fig-azsec-opening fig-alt="Chapter overview. Lock Each Azure Service: A good house plan does not lock the doors. You have to. Part 1, Know: Steps 1 and 2. Basic rules for all; What can the internet see? Part 2, The front: Steps 3 to 5. Stop floods; Stop bad requests; One way in. Part 3, Inside: Steps 6 to 8. What may leave?; Private roads; Keys in a vault. Part 4, Keep it: Steps 9 and 10. Make it a rule; Prove it each month. Prove each one: Try to get around it (Did it stop you?). If you cannot list it, you cannot protect it."}
 
 ::: {.callout-tip}
 ## Watch, present or train
@@ -168,7 +170,7 @@ The workbook's estate spans clouds ([Book 12, Chapter 08](../b12-security-operat
 
 Three trust boundaries and the control planes that govern and watch them. Traffic from the internet meets the Microsoft edge first (Front Door with its WAF, or a regional Application Gateway whose public IP is under DDoS Network Protection). The platform hub holds the shared inspection and name resolution. The workload landing zone holds the workload, which has no public IP, sends its default route to the firewall and reaches PaaS and Key Vault only through private endpoints *(design guidance)*.
 
-![Reference architecture for Azure security engineering: three trust boundaries and the control planes.](../../images/diagrams/guides/svg/azure-security-reference-architecture.svg){#fig-azs-reference fig-alt="At the top, a red Internet card for users, attackers and DDoS traffic, beside a violet control-planes boundary holding Azure Policy with initiatives at the intermediate root and exemptions with expiry, Entra ID with PIM for Azure roles, and Log Analytics, Sentinel and Defender for Cloud. Two red HTTPS arrows leave the internet: one to Front Door Premium with WAF inside trust boundary 1, the Microsoft edge, which applies the default rule set, bot rules, rate limits and built-in L3 and L4 DDoS protection; the other, labeled regional, to Application Gateway WAF_v2 in prevention mode inside trust boundary 2, the platform connectivity hub, whose public IP is under DDoS Network Protection. The hub also holds Azure Firewall Premium for egress and east-west traffic with threat intelligence and IDPS in deny mode and TLS inspection, and the central privatelink private DNS zones. Trust boundary 3, the workload landing zone, a subscription, holds the workload with a managed identity, no public IP and a default route to the firewall, private endpoints with PaaS public access off, and Key Vault with RBAC, purge protection, rotation and AuditEvent logs. Front Door reaches the private endpoints over Private Link; Application Gateway forwards to the workload; the workload's 0.0.0.0/0 route goes to the firewall; the private endpoints register in the private DNS zones."}
+![Reference architecture for Azure security engineering: three trust boundaries and the control planes.](../../images/diagrams/guides/art/azure-security-reference-architecture.png){#fig-azs-reference fig-alt="The Way In, and the Way Out: Every request crosses a line you can guard. Step 1, The internet: Anyone. Step 2, The edge: Floods and bad requests stop here. Step 3, Your app: It trusts only the edge. Step 4, Its data: No public door. And what goes out? It all passes one firewall, which checks where it is going. All of it is logged: In one place. The edge is Azure Front Door or Application Gateway, with a web application firewall and DDoS protection. The firewall for outbound traffic is Azure Firewall. Data services are reached through Private Link."}
 
 ## Decision record template {#decision-record}
 
@@ -274,6 +276,8 @@ Steps 1 and 2 come first; Steps 3 to 8 can run in parallel by workload once the 
 ## Step 2: Public exposure inventory {#step-2-public-exposure-inventory}
 
 Nothing in Steps 3 to 5 can be proved complete without a list of what is exposed. Learn recommends an inventory of every public IP and its protection status, kept with Resource Graph, and a quarterly review of which IPs still need protection.[^azs-ddos-secure][^azs-ddos-cost] The register adds the owner, the DNS names and certificates that point at each exposure, and whether a WAF covers it.
+
+![What goes on the public exposure inventory.](../../images/diagrams/guides/art/azsec-what-can-it-see.png){#fig-azsec-what-can-it-see fig-alt="What Can the Internet See? Make the list first. Public addresses: Each IP. Front doors: Each website. Storage and databases: Left open by mistake? Old names: They point to nothing. Each one needs an owner: No owner? That is the first thing to fix. Make the list again each week: New things show up."}
 
 **Authority:** Mandated (FIPS 200 requires federal systems to apply the SP 800-53 baseline for their impact level, and CM-8, system component inventory, is in the Moderate baseline);[^azs-80053] Microsoft-recommended for the Resource Graph inventory and quarterly review (Learn as cited). The register's shape is the program's *(design guidance)*.
 **Applies:** all subscriptions.
@@ -462,6 +466,8 @@ From Lab 1 of [Chapter 03 — DDoS Protection](../../project-plans/developer-wor
 
 Azure WAF runs on Front Door (global) and Application Gateway WAF_v2 (regional) as a WAF policy of managed rules, custom rules and settings. In detection mode it only logs; only prevention mode blocks.[^azs-zt-agw-waf] Microsoft's Zero Trust recommendations for both check prevention mode, request body inspection, the default rule set, the bot protection rule set, rate limiting, a JavaScript challenge and diagnostic logging, and for Application Gateway the HTTP DDoS rule set; Front Door adds a CAPTCHA challenge.[^azs-zt-netsec] Learn recommends the latest Default Rule Set, 2.2 at the time of reading, validated in log mode before blocking.[^azs-agw-secure]
 
+![Detection mode and prevention mode.](../../images/diagrams/guides/art/azsec-watching-is-not-stopping.png){#fig-azsec-watching-is-not-stopping fig-alt="Watching Is Not Stopping: Your web firewall has two settings. Detection: It writes it down. The bad request still gets in; Good for the first weeks. Prevention: It stops it. The bad request goes no further; This is the goal. Tune it, then switch: Let good requests through first. This is Azure Web Application Firewall."}
+
 **Authority:** Microsoft-recommended (Learn as cited); supports SP 800-53 SC-7 and SI-10. **Applies:** License-dependent (Front Door managed rules need Premium).[^azs-afd-cli]
 
 **Steps (Application Gateway).** Learn's CLI; the defaults are `Microsoft_DefaultRuleSet` version 2.1, so name the version you've validated:[^azs-waf-cli]
@@ -557,6 +563,8 @@ module wafPolicy 'br/public:avm/res/network/application-gateway-web-application-
 ## Step 5: Front Door and Application Gateway {#step-5-front-door-and-application-gateway}
 
 Front Door is global and sits at the Microsoft edge with built-in L3/L4 DDoS protection; Application Gateway is regional, in the agency's virtual network.[^azs-afd-overview] Either works with the WAF of Step 4. What this step adds is the rest of the ingress engineering: an origin nothing can reach around the edge, TLS, health probes, logs and failover.
+
+![Traffic that goes around the front door.](../../images/diagrams/guides/art/azsec-back-door.png){#fig-azsec-back-door fig-alt="Did You Leave the Back Door Open? A guard at the front does not help, then. A visitor: Two ways to your app. Through the front door: Checked: Floods and bad requests stop there. Straight to the app: Not checked: If it answers, you have a problem. Try it yourself: Go straight to the app's own address. It should say no."}
 
 **Selection** *(design guidance)*: Front Door Premium for internet-facing applications that need global reach, Private Link origins or managed WAF rules; Application Gateway WAF_v2 for regional applications, for traffic that must enter through the agency's own virtual network, or where Front Door isn't available in the region; both (Front Door in front of Application Gateway, reached over Private Link) where the application needs regional inspection too.[^azs-afd-pl] Migrate any classic Front Door before March 31, 2027.[^azs-afd-classic]
 
@@ -696,6 +704,8 @@ Front Door is global and sits at the Microsoft edge with built-in L3/L4 DDoS pro
 
 A private endpoint gives a PaaS resource an address in the agency's virtual network; DNS decides whether clients use it. Name resolution is where private endpoints fail: the zone must exist, be linked to the virtual network and hold the record, and on-premises DNS must forward to Azure.[^azs-kv-pl] [Book 08](../b08-ddi/index.md) owns the agency's DNS authority; this step adds the Azure side.
 
+![How a private endpoint changes the answer DNS gives.](../../images/diagrams/guides/art/azsec-private-road.png){#fig-azsec-private-road fig-alt="Same Name, Private Road: How to take the public door away. Step 1, Your server asks: 'Where is my storage?' Step 2, Your own DNS answers: With an inside address. Step 3, It stays inside: It never touches the internet. Forgot the DNS part? It still gets the public address, and now that is closed. This is Private Link with a private DNS zone."}
+
 **Authority:** Microsoft-recommended (public access disabled with private endpoints; central zones registered by policy).[^azs-kv-secure][^azs-pl-scale] **Applies:** all subscriptions; the zone names are on Learn's list.[^azs-pe-dns]
 
 **Steps.**
@@ -753,6 +763,8 @@ A private endpoint gives a PaaS resource an address in the agency's virtual netw
 ## Step 8: Managed identities and Key Vault {#step-8-managed-identities-and-key-vault}
 
 Managed identities are covered in the [service account guide](service-account-migration.md#migration-c): a workload that moves to Azure gets a user-assigned managed identity, an Arc-enabled server uses its system-assigned identity, and CI/CD uses workload identity federation. Follow it; this step covers the vault those identities read. Learn recommends one vault per application, region and environment; RBAC, not legacy access policies; PIM for administrators; soft delete and purge protection; autorotation; audit logging, Defender for Key Vault and alerts; private endpoints with public access disabled; and tested backups.[^azs-kv-secure]
+
+![Who can reach the key vault.](../../images/diagrams/guides/art/azsec-key-vault.png){#fig-azsec-key-vault fig-alt="Who Can Open the Key Vault? Programs, not passwords. A program with its own identity: It reads only the key it needs (Yes). An administrator: For a short time, with a yes (Yes). Anyone on the internet: It has no public door (No). Delete it for good: There is a waiting time (No). Every look is written down: Who, what key, and when. The waiting time is purge protection."}
 
 **Authority:** Microsoft-recommended (Learn as cited); supports SP 800-53 SC-12, SC-28 and IA-5. **Applies:** all subscriptions; Defender for Key Vault is License-dependent.
 
@@ -831,6 +843,8 @@ Managed identities are covered in the [service account guide](service-account-mi
 ## Step 9: Policy and drift {#step-9-policy-and-drift}
 
 [Book 10, Chapter 05](../b10-cloud-boundary/05-the-landing-zone.md#enforcing-without-breaking-things) sets the rollout (audit first, then deny) and [Book 13, Chapter 02](../b13-governance/02-drift-is-the-primary-threat.md) explains why drift is the threat. This step turns Steps 3 to 8 into policy, holds the exceptions to an expiry, and files the evidence.
+
+![Every policy exemption has an end date.](../../images/diagrams/guides/art/azsec-exception-end-date.png){#fig-azsec-exception-end-date fig-alt="An Exception Needs an End Date: Or it becomes the rule. Step 1, 'We need to skip this': Why? Step 2, Someone says yes: And signs it. Step 3, It has a date: It turns off by itself. Step 4, Still need it? Ask again. Look for the ones with no date: They are where the trouble is."}
 
 **Authority:** Microsoft-recommended (built-in definitions, `DoNotEnforce` before enforcement, exemptions with categories and expiry).[^azs-enforcement][^azs-exemption] **Applies:** all subscriptions; Environment-dependent (built-in availability by cloud).
 

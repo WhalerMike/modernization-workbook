@@ -15,6 +15,8 @@ aliases:
 
 Federal HR 2.0 puts an agency's core HR records in Oracle Fusion Cloud HCM, a SaaS service, and [Book 03](../b03-hr-identity/index.md) builds HR-driven identity on it: middleware reads changes from Oracle and posts them to Microsoft Entra ID's API-driven inbound provisioning, which feeds Entra accounts, Lifecycle Workflows and, while it exists, Active Directory. This explainer asks what that pipeline needs from DNS when the agency also runs Azure, AWS (including the Amazon Connect contact center), VMware and its own data centers, and whether that three- to five-way estate can break it.
 
+![The page in one picture.](../../images/diagrams/guides/art/exp-hrdns-opening.png){#fig-exp-hrdns-opening fig-alt="Chapter overview. Can Five Networks Break the HR Feed? Not if every name has one owner. Part 1, HR: Oracle. Someone is hired; A public name. Part 2, Our code: In the middle. It picks up the change; It looks up both names. Part 3, Microsoft: Entra ID. A public name; The account is made. Our own names are different: Inside names stay inside; One hub sends each question to the right place. Never make your own copy of a name that belongs to Oracle or Microsoft."}
+
 ## Watch or download
 
 {{< fmw-video Research_HR_Identity_DNS_Narrated >}}
@@ -32,6 +34,10 @@ Federal HR 2.0 puts an agency's core HR records in Oracle Fusion Cloud HCM, a Sa
 - **GCC uses the worldwide names.** Microsoft Graph and sign-in, and the provisioning agent's endpoints, are the commercial ones in GCC, and the agent must not sit behind TLS inspection.
 - **The clouds disagree on precedence.** When a private zone and a forwarding rule both cover a name, AWS follows the rule, Azure uses the private zone and ignores the rule, and Oracle checks its private views first. One owner per name, with forwarding to it, is the only design that behaves the same everywhere.
 - **Hub, not mesh.** Pairwise forwarding between five environments means up to twenty one-way rule sets; a hub (a DDI grid or one resolver hub) means about five, with one place to log every query. The three- to five-way estate doesn't break HR-driven identity as long as no one shadows a vendor's domain and every private zone has one owner.
+
+![Each cloud settles a conflict between a private zone and a forwarding rule in its own way.](../../images/diagrams/guides/art/exp-hrdns-which-wins.png){#fig-exp-hrdns-which-wins fig-alt="Two Answers. Which One Wins? A private list says one thing. A forwarding rule says another. AWS: The rule wins. The private list is skipped. Azure: The private list wins. The rule is skipped. Oracle: It looks in its private lists first. Then it tries the rules. So never have two: Give each name one owner. Send every question to that owner."}
+
+![A mesh of forwarding rules, and a hub.](../../images/diagrams/guides/art/exp-hrdns-hub-not-web.png){#fig-exp-hrdns-hub-not-web fig-alt="Use a Hub, Not a Web: With five networks. Everyone to everyone: Up to 20 sets of rules. Hard to check; No one place to look. Everyone to one hub: About 5 sets of rules. Easy to check; One place keeps the log. Where does 20 come from? Each of 5 networks points at the other 4."}
 
 ## Status and review
 

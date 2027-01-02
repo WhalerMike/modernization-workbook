@@ -14,8 +14,8 @@ research-type: implementation guide
 research-book: "Books 13, 15"
 date-modified: 2026-11-28
 review-status: approved
-reviewed-sha256: 29bb7d044161957518dc42cbd4db1e2e78ebd8392c0893d119b918ae8135043d
-last-reviewed: 2026-12-02
+reviewed-sha256: 9637438f89876ca53a434e6ce0126d50f9aa94672d323f6911a9fa9b82c535e9
+last-reviewed: 2027-01-01
 ---
 # ServiceNow and SailPoint, Click by Click: The Vendor Setup {.unnumbered}
 
@@ -45,6 +45,8 @@ The [Ticket-to-Machine guide](ttm-servicenow-sailpoint.md) says *what* each gate
 
 : Four parts, in build order {.striped .hover}
 
+![The four parts, in build order.](../../images/diagrams/guides/art/vendor-setup-opening.png){#fig-vendor-setup-opening fig-alt="Chapter overview. Connect SailPoint and ServiceNow: Four parts, in this order. Practice in a test system first. Part 1, Part A: SailPoint can see. HR: who works here; AD and Entra ID: their accounts; Did something change? Part 2, Part B: ServiceNow's front door. People ask here; Problems land here. Part 3, Part C: Do the work. A flow makes the change; A change record for it. Part 4, Part D: Service accounts. A form for each request; Checked before a person looks. Before you start: We read these steps. We have not run them (Check each button name in your version). Let it look first. Let it change things later."}
+
 Do Parts A to C in a SailPoint sandbox tenant and a ServiceNow sub-production instance first, with synthetic data, as the Ticket-to-Machine guide's [prerequisites](ttm-servicenow-sailpoint.md#prerequisites) say.
 
 ## Part A: SailPoint sources {#part-a}
@@ -60,6 +62,8 @@ The vendor page's screenshots show where the client ID appears and the bulk-dele
 ### A2. Register SailPoint's app in Entra ID
 
 SailPoint's Entra connector signs in as an app registration in your tenant. Use Microsoft Learn's path and labels, which follow the current Entra admin center; SailPoint's page still says portal.azure.com.[^vs-sp-entra-prereq]
+
+![Who can consent to SailPoint's permissions.](../../images/diagrams/guides/art/vendor-who-can-consent.png){#fig-vendor-who-can-consent fig-alt="Who Can Say Yes to SailPoint? Most app administrators cannot. SailPoint asks: 'May I read your users?' These cannot say yes: Application and Cloud App admins. This one can: Privileged Role Administrator: For a short time, with PIM. SailPoint's app needs owners, too: Two owners and a sponsor, like any other app. This is admin consent for Microsoft Graph application permissions."}
 
 1. **Register it.** As at least an Application Developer, in the Entra admin center: **Entra ID** > **App registrations** > **New registration**. A **Name** in your naming standard (SailPoint's example is *SailPointAzureADManagement*); **Supported account types**: **Single tenant only**; no redirect URI (the connector doesn't use one); **Register**. Record the **Application (client) ID** from **Overview**.[^vs-learn-register]
 2. **Give it a certificate, not a secret.** SailPoint recommends its *JWT Certificate Credentials* grant, and Learn says secrets shouldn't be used in production. Issue the certificate from the agency's PKI (SailPoint's example builds a self-signed one), then **Certificates & secrets** > **Certificates** > **Upload certificate**, choose the `.cer`, `.pem` or `.crt` file, **Add**, and record the **Thumbprint**. Keep the private key and its password for step A3.[^vs-sp-entra-prereq][^vs-learn-creds]
@@ -96,6 +100,8 @@ SailPoint's Entra connector signs in as an app registration in your tenant. Use 
 ![The enterprise application's Permissions page, where a Privileged Role Administrator can review and grant consent. Image: Microsoft Learn, [Grant tenant-wide admin consent to an application](https://learn.microsoft.com/entra/identity/enterprise-apps/grant-admin-consent), CC BY 4.0.](../../images/learn/identity-enterprise-apps-grant-admin-consent/grant-tenant-wide-admin-consent.png){#fig-vs-grant-consent-enterprise fig-alt="Screenshot of an enterprise application's Permissions page in the Microsoft Entra admin center. Breadcrumb Home > Enterprise applications | All applications > Microsoft Entra SAML Toolkit 1; title Microsoft Entra SAML Toolkit 1 | Permissions. The left menu lists Manage items (Properties, Owners, Roles and administrators, Users and groups, Single sign-on, Provisioning, Self-service, Custom security attributes), Security items (Conditional Access, Permissions, selected, Token encryption) and Activity items. The page explains that an administrator can grant permissions on behalf of all users or directly to the app, with a blue Grant admin consent for Contoso button outlined in red. Below, Admin consent and User consent tabs and a table of Microsoft Graph permissions: offline_access and openid (Delegated) and Application.Read.All (Application)."}
 
 5. **Record the app** as a non-person identity with two owners and a sponsor, on the [non-person identity track](non-person-identity-implementation.md#step-1-inventory-every-non-person-identity).
+
+![Read permissions first, write permissions later.](../../images/diagrams/guides/art/vendor-look-then-change.png){#fig-vendor-look-then-change fig-alt="Look First. Change Later. What SailPoint may do in Entra ID. At first: It can read. Users; Groups; Apps and roles. Later, if you need it: It can change. Turn a user off; Add a person to a group; One more permission for each. Do not take the shortcut: One permission that covers everything is too much. The shortcut permissions are Directory.Read.All and Directory.ReadWrite.All."}
 
 ### A3. Create the Entra ID source in ISC
 
@@ -173,6 +179,8 @@ HR is the authoritative source; Entra and AD accounts correlate to the identitie
 4. **Run an aggregation.** Changes are found only when an aggregation compares new data with stored data; nothing is real-time. Each changed account, correlated or not, fires one **Native Change Account Created**, **Updated** or **Deleted** event.
 
 The help page has no screenshot of this panel, so the exact checkbox labels weren't confirmed. The setting also has an API, which [Chapter 04's Lab 2](../../project-plans/developer-workbooks/ticket-to-machine/04-drift-to-a-typed-task.md#lab-2-a-sailpoint-sandbox-and-a-servicenow-developer-instance) uses; SailPoint's API specification requires the Admin user level for it. It isn't available on Non-Employee Lifecycle Management sources. Search the audit trail with `name:"Update Native Change Detected"`.[^vs-ncd]
+
+![Native Change Detection finds a change at the next aggregation.](../../images/diagrams/guides/art/vendor-next-look.png){#fig-vendor-next-look fig-alt="Found on the Next Look, Not Right Away: How SailPoint sees a change. Step 1, Someone changes AD: By hand. Step 2, Nothing happens yet: SailPoint has not looked. Step 3, It looks: On a schedule. Step 4, It tells you: Now a ticket opens. How often should it look? That is the longest time a change can hide. The feature is Native Change Detection."}
 
 ## Part B: ServiceNow's front door {#part-b}
 

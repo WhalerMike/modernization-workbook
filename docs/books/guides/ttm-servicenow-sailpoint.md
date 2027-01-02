@@ -9,8 +9,8 @@ date-modified: 2026-11-01
 aliases:
   - /docs/research/ttm-servicenow-sailpoint.html
 review-status: approved
-reviewed-sha256: 087c228bd53a458c3317ffdb933a2196c8d8b4d1f1f7d3592f6d1b62aa438040
-last-reviewed: 2026-12-02
+reviewed-sha256: c9be9447dd7a8fb1495ce0e199e40633b7f1e49525de2c5e9d7c02145edb46d1
+last-reviewed: 2027-01-01
 ---
 # Ticket-to-Machine on ServiceNow and SailPoint: An Example Implementation Guide {.unnumbered}
 
@@ -26,7 +26,9 @@ last-reviewed: 2026-12-02
 Book 13's five-step loop (test, detect drift, raise a typed task, actuate on the native surface, close with evidence) built for identity on ServiceNow and SailPoint ISC. Where agencies usually start, the loop at a glance with the four places the products fall short of it, and the prerequisites. Then seven gates: confirm the authorization boundary; decide one writer per attribute and one approver per authority class; connect the sources and measure the starting drift; open the front door so findings and requests become typed tasks; actuate on the native surface by lane; close only on a re-read; and operate the tempo with the identity fixes and the evidence. Each gate carries the federal requirements it supports and the evidence an ISSO keeps, the availability of each product and feature it uses, an interim path, a **Validate** step and its rollback. Then the dangers, the evidence, rollback, a checklist and what couldn't be verified.
 :::
 
-![The loop on ServiceNow and SailPoint: Core HCM is the source of authority and feeds SailPoint Identity Security Cloud by aggregation; SailPoint governs identities and entitlements and provisions Entra ID and AD through connectors; SailPoint and ServiceNow exchange tickets and requests; ServiceNow is the front door and the record, and uses its Entra spoke for simple tasks; a re-read on the next aggregation or native-change event, not the ticket status, closes the record; disconnected applications become declared exceptions through Service Desk tickets.](../../images/diagrams/b13-governance/svg/ttm-snow-sailpoint.svg){fig-alt="Diagram. Core HCM, the source of authority where HR corrects facts, feeds SailPoint Identity Security Cloud by aggregation. SailPoint (identity governance: aggregates HR and runs lifecycle states, access requests and certifications, and native change detection) exchanges tickets and requests with ServiceNow (the front door and record: catalog, cases and change records, approvals per authority class, one closure record). SailPoint provisions Entra ID and AD through connectors; ServiceNow reaches Entra through its Entra spoke for A0 and A1 tasks. Entra and AD lead to a re-read on the next aggregation or a native-change event, not ticket status, and the evidence closes the ServiceNow record. A dashed red line from SailPoint leads to a declared exception: a disconnected application handled by a Service Desk ticket, a recorded session and an end date."}
+![The guide on one page.](../../images/diagrams/guides/art/ttm-snow-opening.png){#fig-ttm-snow-opening fig-alt="Chapter overview. Two Products, One Loop: The ticket starts it. A second look ends it. Part 1, Ready: Gates 1 and 2. May we use these?; One writer. One approver. Part 2, See: Gate 3. Where do things not match? Part 3, Ask: Gate 4. Every request comes in one door. Part 4, Do: Gate 5. A machine makes the change. Part 5, Prove: Gates 6 and 7. Look again, then close; How long did it take? Why two are not enough: Neither one checks that the work is really done (You have to add that step). This guide uses two products as an example. It is not a recommendation."}
+
+![The loop on ServiceNow and SailPoint: Core HCM is the source of authority and feeds SailPoint Identity Security Cloud by aggregation; SailPoint governs identities and entitlements and provisions Entra ID and AD through connectors; SailPoint and ServiceNow exchange tickets and requests; ServiceNow is the front door and the record, and uses its Entra spoke for simple tasks; a re-read on the next aggregation or native-change event, not the ticket status, closes the record; disconnected applications become declared exceptions through Service Desk tickets.](../../images/diagrams/guides/art/ttm-snow-who-does-what.png){fig-alt="Who Does What? One loop, from HR and back. Step 1, HR: Has the true facts. Step 2, SailPoint: Compares, and makes the change. Step 3, Entra ID and AD: The account changes. Step 4, Look again: Is it right now? Step 5, ServiceNow: Closes the record. Requests start in ServiceNow too: It asks for a yes, then hands the work to SailPoint. No connection to an app? A person does it by hand, writes it down, and it has an end date. ServiceNow also has its own connection to Entra for simple, low-risk tasks."}
 
 ## Watch or download
 
@@ -251,6 +253,8 @@ The KSI column names the FedRAMP 20x Key Security Indicators whose related SP 80
 ## Step 2: Decide the writers and the approvers {#step-2-decide-the-writers-and-the-approvers}
 
 This gate closes gaps 2 and 4 on paper before anything is connected. Every later gate builds what it decides.
+
+![Two paths that can write to an account.](../../images/diagrams/guides/art/ttm-snow-two-doors.png){#fig-ttm-snow-two-doors fig-alt="Two Doors Into the Same Room: Both can change an account. Door 1: Entra, from HR. Name, job, manager. Door 2: SailPoint. Groups and access. Never let both write the same field: They will undo each other. Give each field one writer. The split shown is an example. The agency decides which door writes each field."}
 
 **Prerequisites.** Gate 1 passed; the [program attribute map](../b03-hr-identity/06-canonical-attribute-schema.md#program-attribute-map) and Book 15's [authority classes](../b15-day2-operations/03-intake-triage-and-routing.md#triage-by-required-authority) adopted.
 

@@ -11,8 +11,8 @@ lifecycle_review: 2027-04-01
 aliases:
   - /docs/project-plans/developer-workbooks/attribute-driven-migration/implementation-guide.html
 review-status: approved
-reviewed-sha256: 4e113d2ee2a459d5daa29239fa976642bbd141190d7da15aa1da617e72bad016
-last-reviewed: 2026-12-02
+reviewed-sha256: 0077566dd371a1c694318a4466a7aa63f2466818fb62f4e90258b3616306533d
+last-reviewed: 2027-01-01
 ---
 # Attribute-Driven Migration: An Implementation Guide
 
@@ -22,6 +22,8 @@ last-reviewed: 2026-12-02
 ## In this guide
 The shared foundation of the [Attribute-Driven Migration guide](attribute-driven-migration.md), as gated steps you can run, in the order the two technical deep-dive decks present them. First, how to use the guide, a worked identifier that runs through every gate, the path on one page and the prerequisites. Then ten gates. Gate 0 reads the OU tree. Gate 1 fixes the schema and the coded slots. Gate 2 proves the attributes, and Gate 3 maps them through sync. Gate 4 builds the dynamic group library and administrative units. Gate 5 sets the Conditional Access personas and the conventions the device, server and non-person tracks build on. Gate 6 binds PIV certificates. Gate 7 proves a mover across the tracks. Gate 8 cuts over by attribute query and retires the OU tree, and Gate 9 keeps the attributes true. Each gate has prerequisites, steps, a **Validate** step, rollback and evidence. Where a track has its own implementation guide, this guide hands off to it rather than repeating it. Then where the kits stop, rollback, and a checklist.
 :::
+
+![The guide on one page.](../../images/diagrams/guides/art/admi-opening.png){#fig-admi-opening fig-alt="Chapter overview. Build the Base That All Four Share: Ten gates, before anyone trusts a rule. Part 1, Read: Gate 0. What does the old tree do? Part 2, Facts: Gates 1 and 2. Name each fact, and its writer; Prove it is true. Part 3, Rules: Gates 3 to 5. Bring facts to the cloud; Rules make the groups; Rules decide access. Part 4, Sign-in: Gate 6. Cards work with the cloud. Part 5, Move: Gates 7 to 9. One office at a time; Then keep watching. Follow one person the whole way: MP0042137 (An example. The same number in every system.). The folder tree can go when nothing reads it any more."}
 
 ::: {.callout-tip}
 ## Download, present and schedule
@@ -39,7 +41,7 @@ The shared foundation of the [Attribute-Driven Migration guide](attribute-driven
 This guide is for the people who **run** the migration: what has to be true at each gate, and how to prove it. Its companion, [Book 19 — Building the Attribute-Driven Migration](../b19-developer-workbook/index.md), is a developer workbook for the people who **build the software** the gates rely on: the HR middleware, Graph clients, validation kit checks, rule libraries, workflow extensions and drift pipelines, each with labs and tests. [This workbook or the implementation guide?](../b19-developer-workbook/index.md#workbook-or-guide) compares the two.
 :::
 
-![Where this guide sits among the project's pieces, from Book 19: the project plan schedules its ten gates, the developer workbook's code chapters build what each gate needs, and each gate's Validate step runs a validation kit check from the code.](../../images/diagrams/developer-workbooks/svg/adm-pieces.svg){#fig-admi-adm-pieces fig-alt="Six boxes. The project plan, top left, sets the gates of this implementation guide, top center, which runs the migration as ten gates from reading the OU tree to keeping attributes true. An arrow from the guide down to the developer workbook, Book 19, center, is labeled what each gate needs built; the workbook's nine chapters are code first. An arrow from the workbook down to the code, bottom center, the repository's examples folder with its kits and pinned Microsoft samples, is labeled chapters build on it, with tests. A line from the guide around the left side to the code is labeled each gate's Validate step runs a validation kit check. On the right, presentations, decks and narrated videos, receive arrows from the guide, decks follow the gates, and from the workbook, a tour per chapter. The code points right to one download, attribute-driven-migration-code.zip, every folder with its tests. The figure is reused from the Book 19 index."}
+![Where this guide sits among the project's pieces, from Book 19: the project plan schedules its ten gates, the developer workbook's code chapters build what each gate needs, and each gate's Validate step runs a validation kit check from the code.](../../images/diagrams/guides/art/admi-how-pieces-fit.png){#fig-admi-adm-pieces fig-alt="How the Pieces Fit: Plan, guide, code and slides for one move. Step 1, The plan: Says when. Step 2, This guide: Says what to do, in ten gates. Step 3, The workbook: Shows how to build it. Step 4, The code: Does it, and checks it. Want to see it first? Watch the videos. They follow the same gates. One download has all the code: With its tests. The workbook is Book 19, a developer workbook. The guide checks each gate with a validation kit check from the code."}
 
 ## How to use this guide {#how-to-use-this-guide}
 
@@ -165,6 +167,8 @@ The gates are this guide's numbering. The companion guide numbers [stages](attri
 
 *Plan tasks AT0.1 to AT0.4 and ATG0. Companion guide [Stage 0](attribute-driven-migration.md#stage-0-read-what-the-ou-tree-encodes); deck Part 1, slide 12.*
 
+![The four jobs an organizational unit did, and where each one goes.](../../images/diagrams/guides/art/admi-what-the-folder-did.png){#fig-admi-what-the-folder-did fig-alt="What Did That Folder Do? It did up to four jobs. Move each one. It gave people settings: Intune and Conditional Access. It said who could help them: Administrative units. It showed where they work: A fact on the account. It kept things safe from others: Roles and groups. Do not copy the folders: Copy what they were for."}
+
 The target has to reproduce intent, not structure, and you can't reproduce what you haven't read. The OU tree did four jobs at once: delegation, policy scope, accountability and security scope ([Book 01, Chapter 04](../b01-transformation-arc/04-identity-transformation.md#the-identity-claim)). This gate is entirely read-only.
 
 **Prerequisites.** Tier A read access to the forest, as the Start Kit's README sets out; a Git repository for the inventory.
@@ -242,6 +246,8 @@ Every later mechanism reads these values, so this gate decides where each attrib
 ## Gate 2: prove the attributes {#gate-2-prove-the-attributes}
 
 *Plan tasks AT2.1 to AT2.3, decision D-AT3, gate ATG2. Companion guide [Stage 2](attribute-driven-migration.md#stage-2-prove-the-attributes-are-true-before-anything-depends-on-them); deck Part 1, slide 19.*
+
+![Prove the attributes before a rule depends on them.](../../images/diagrams/guides/art/admi-prove-it-first.png){#fig-admi-prove-it-first fig-alt="Prove It Before You Use It: Bad facts move faster than bad tickets. Step 1, Count: How many accounts have the fact? Step 2, Match: Does each one fit a real person? Step 3, Fix: In HR, not here. Step 4, Now turn on a rule: Not before. An account with no person? Find its owner, or turn it off."}
 
 A bad HR record becomes bad access faster than any ticket queue. Everything downstream trusts these values, so they're proved true before any rule reads them ([Book 03, Chapter 12](../b03-hr-identity/12-execution-plan.md#sequencing-principle)).
 
@@ -336,6 +342,8 @@ This gate covers the plumbing between HR, AD and Entra ID while they coexist. It
 ## Gate 4: the dynamic group library and administrative units {#gate-4-the-dynamic-group-library-and-administrative-units}
 
 *Plan tasks AT4.1 to AT4.4, decision D-AT4, gate ATG4. Companion guide [Stage 4](attribute-driven-migration.md#stage-4-materialize-ou-subtrees-as-dynamic-groups), [Stage 5](attribute-driven-migration.md#stage-5-delegate-with-administrative-units) and [dynamic user group dangers](attribute-driven-migration.md#dynamic-user-groups-hr-track); deck Part 1, slides 21 to 26.*
+
+![Comparing the old group with the new one.](../../images/diagrams/guides/art/admi-two-groups.png){#fig-admi-two-groups fig-alt="Two Groups, Side by Side: Before the new one counts. The old group: People add names. 128 people; It still opens the files. The new group: A rule adds names. 131 people; It opens nothing yet. Who are the other three? Explain each one. Then switch. The numbers are an example."}
 
 Instead of asking who sits under the Finance branch, you ask who carries the Finance code. Whoever can write an attribute controls the access it grants, so this gate comes after Gate 2's removal of the other writers.
 

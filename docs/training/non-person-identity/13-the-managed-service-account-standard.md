@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Books 02, 13"
 series-order: 13
 review-status: approved
-reviewed-sha256: 1bcf3019b3d570aeabf3dbf301b5e0e26ea3b2170d1089e81bb36a0fd0cdfbba
-last-reviewed: 2026-12-02
+reviewed-sha256: a8cbaaa8b38b1c7aa9776c590431e4fbd3279914c0bcf48f912d0661b76bc0c6
+last-reviewed: 2027-01-01
 ---
 # Module 13: Run the managed service account standard {.unnumbered}
 
@@ -60,7 +60,7 @@ Read the callout [Machines run the steps; people decide](../../books/guides/msa-
 
 Read the standard's [steps](../../books/guides/msa-request-pack.md#msa-standard-steps), S1 to S11. Follow one gMSA through them: requested and checked (S1), decided (S2), approved and recorded (S3), created by the plan (S4), installed and restricted (S5), aggregated and closed on a re-read (S6), watched (S7), certified (S8), handed over when an owner leaves (S9), and retired (S10).
 
-![One gMSA through the standard, from the service account guide: S1 to S11, request to retirement, with people deciding and approving (amber) and the pipeline and scheduled runs doing the rest (blue).](../../images/diagrams/guides/svg/msa-standard-lifecycle.svg){#fig-msa-standard-lifecycle fig-alt="Eleven step cards in four rows of three, read left to right, colored by who acts: amber where a person decides or acts, blue where a machine or script runs the step. Row 1: S1 Request, amber, the owner asks in the access management tool and Chapter 12 checks every field; S2 Decide, amber, the application owner, where the decision path gives the target and Chapter 03 records it; S3 Approve, amber, approvers in SailPoint, while ServiceNow records the change and never approves. Row 2: S4 Create, blue, the pipeline, where gmsa-msapipe runs the approved plan: the gMSA, AES256, 30 days and its retriever group; S5 Install and restrict, blue, hosts and Group Policy, with Test-ADServiceAccount on each host and no privileged group; S6 Register and close, blue, SailPoint and Chapter 12, where the task closes only on the re-read of AD and SailPoint. Row 3: S7 Watch, blue, scheduled runs of Defender for Identity, VK-NPI-06 and Chapter 06, where an unrequested gMSA is drift; S8 Attest, amber, the two owners, through SailPoint certification by risk tier, where a revoke opens a task; S9 Owner change and orphans, blue, the HR-driven workflow, a transfer on the owner's HR event, and an orphan disabled first, then 30 days to claim. Row 4: S10 Retire, amber, the pipeline then a person: disable and move, after 90 days a person uninstalls and deletes, and a dMSA's old account is never deleted; S11 Move to Entra, blue, Chapter 05, Migration C, reached by a dashed arrow from S7 labeled workload moves. A note says blue means a machine or script runs the step and amber means a person decides or acts."}
+![One gMSA through the standard, from the service account guide: S1 to S11, request to retirement, with people deciding and approving (amber) and the pipeline and scheduled runs doing the rest (blue).](../../images/diagrams/guides/art/msa-standard-lifecycle.png){#fig-msa-standard-lifecycle fig-alt="One Account, From Start to End: Orange: a person. Blue: a machine. S1. Ask: The owner (a person). S2. Decide: The app owner (a person). S3. Approve: In SailPoint (a person). S4. Make it: The pipeline (a machine). S5. Install it: Each server (a machine). S6. Record it: Then close the ticket (a machine). S7. Watch it: On a schedule (a machine). S8. Check it again: The two owners (a person). S9. New owner? Hand it over (a person). S10. Retire it: A person deletes it (a machine). S11. Move it to Entra: When the app can (a person). Need to change it later? One change at a time, and it goes through S3 to S6 again. A person deletes the account at the end of S10; a script turns it off and moves it first."}
 
 ## Exercise: Lab 1, fixtures, no tenant (20 minutes)
 

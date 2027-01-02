@@ -13,8 +13,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 13"
 review-status: approved
-reviewed-sha256: 788ec22fa5770a9d47e3f2d72fceef393186530714d803b6dd61d07a056ccdb5
-last-reviewed: 2026-12-02
+reviewed-sha256: e25420cd8547e1d0429d95b6fe501fc44a4a92a36cb948409bf6aaaeb77bfc0f
+last-reviewed: 2027-01-01
 ---
 # Building an internal Ticket-to-Machine task catalog {.unnumbered}
 
@@ -24,6 +24,8 @@ last-reviewed: 2026-12-02
 ## In this guide
 What the task catalog pack is, and the one-way split between this public workbook and your agency's work. The steps to fill it in, the seven checks, and the common task types. How to use Copilot to draft and review rows. Where to keep the filled catalog and how to label it. Then the rules for a task an AI agent performs, and what couldn't be verified.
 :::
+
+![The five questions each row answers.](../../images/diagrams/guides/art/ttm-catalog-five-questions.png){#fig-ttm-catalog-five-questions fig-alt="Five Questions for Every Task: If you cannot answer one, it is not ready. Who asks? Who says yes? What runs? And as who? How do we check? We look again. What do we keep? The proof. One row for each task: Start with the ones you do every week."}
 
 ::: {.callout-important}
 ## Program design, with fictional examples
@@ -35,6 +37,8 @@ The lanes, severities and response windows come from [Book 13, Appendix B](../b1
 **[ticket-to-machine-task-catalog.zip](../../../downloads/ticket-to-machine-task-catalog.zip)**: the workbook `catalog_template.xlsx` (no macros), `catalog_template.csv`, 27 worked examples in `examples.csv`, the Copilot prompt sheet `copilot-prompts.md`, and `check_catalog.py` with its tests. It also carries the [integration kit's](snow-sailpoint-integration-kit.md) Python clients, because the checker reads its vocabulary from the kit's `finding_contract.py`. Rebuilt on every site deploy from [`examples/ttm-task-catalog`](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/ttm-task-catalog).
 
 ## Two sides, one direction
+
+![The catalog goes one way.](../../images/diagrams/guides/art/ttm-catalog-stays-with-you.png){#fig-ttm-catalog-stays-with-you fig-alt="Your List Stays With You: It goes one way. Step 1, This website: A blank form and made-up examples. Step 2, You download it: At work. Step 3, You fill it in: It stays at work. Never send it back: Your list shows how your systems are run. Do not paste it anywhere outside."}
 
 | This public workbook | Your agency |
 |---|---|
@@ -51,7 +55,7 @@ Nothing comes back. Don't open an issue or a pull request with your rows, and do
 3. **Add your tasks** on the Tasks sheet, one row per task. Every enumerated column has a drop-down. The values come from the integration kit's [finding contract](snow-sailpoint-integration-kit.md) and from Book 13, Appendix B.
 4. **Name the five clauses** of the [request chain](../b13-governance/appendix-b-ticket-to-machine-reference.md#the-five-clause-request-chain) for each task: who asks (C1), who approves (C2), what runs and as which identity (C3), the re-read that proves closure (C4), and the evidence kept (C5). The response window fills in from the severity: P1 immediate, P2 1 hour, P3 24 hours, P4 72 hours.
 
-   ![The five clauses each row names, from Book 13, Chapter 04: originate (C1), authorize (C2), execute just in time (C3), close with provenance (C4) and emit evidence (C5). An operation that skips one is a drift finding, not a change.](../../images/diagrams/b13-governance/svg/ch04-five-clause-path.svg){#fig-ttm-five-clause-path fig-alt="A vertical chain of five cards. One, violet, originate from the source of truth: a divergence between the record and the estate creates the work. Two, amber, authorize from the authority model: owner and approver resolve from the record, and standing grants carry scope and expiry. Three, blue, execute with least privilege, just in time: a separate execution identity activates a scoped, time-boxed role. Four, green, close with provenance: verification payload, timestamp and identity of the checking mechanism. Five, green, emit verified evidence automatically: an integrity-protected closure record into continuous monitoring. A dashed violet arrow labeled next comparison returns from five to one. Beside clause three, a dashed red arrow leads to a red card: any clause skipped, unauthorized, a drift finding, not a change. The figure is reused from Book 13, Chapter 04."}
+   ![The five clauses each row names, from Book 13, Chapter 04: originate (C1), authorize (C2), execute just in time (C3), close with provenance (C4) and emit evidence (C5). An operation that skips one is a drift finding, not a change.](../../images/diagrams/b13-governance/art/ch04-five-clause-path.png){#fig-ttm-five-clause-path fig-alt="One path for every change; skip a step and it is not a change, it is a finding. One, start from the record: something does not match. Two, get it approved by the owner the record names. Three, do it with borrowed rights, just this job and just for now. Four, prove it worked: check again and keep the result. Five, send the proof by machine, not by hand. The next comparison starts it again. Urgent work has no second path; low-risk jobs can be approved ahead of time, with a limit and a review date."}
 
 5. **Map controls and KSIs** from the Controls sheet. It suggests NIST SP 800-53 controls for each task type, and the FedRAMP 20x indicators the workbook already maps to them. KSIs are provider-side indicators: your agency doesn't report them, but lines its own evidence up with what its providers report ([Book 00, Appendix B](../b00-orientation/appendix-b-engagement-archetype.md)). Your ISSO decides the final controls.
 6. **Fix every row the Checks sheet marks FIX.** The seven checks need no macros and no code. A row needs a fix when:
@@ -116,6 +120,8 @@ Notes on the Microsoft tasks, from Microsoft Learn:
 ## When an AI agent does the work
 
 Some agencies route requests through ServiceNow Otto. ServiceNow describes Otto as an AI experience that combines Now Assist, Moveworks and AI Experience, routes work to the right agent and executes it to completion. Its actions are governed by AI Control Tower, which can log each AI interaction and enforce enterprise policies. ServiceNow says Otto starts in EmployeeWorks and AI Control Tower and rolls out across its products in the year ahead.[^cat-otto] Otto is also available in the Virtual Agent,[^cat-otto-va] and ServiceNow offers a service to migrate an existing Virtual Agent to it.[^cat-otto-migrate]
+
+![When an agent may do a task.](../../images/diagrams/guides/art/ttm-catalog-ai-agent.png){#fig-ttm-catalog-ai-agent fig-alt="May an AI Agent Do This Task? Only if all three are true. A person answers for it: By name. A person says yes first: For the big ones. Something else checks: Not the agent itself. 'I did it' is not proof: Not from a person, and not from an agent."}
 
 **Government cloud.** We found no ServiceNow or FedRAMP source that says Otto or Now Assist is available in ServiceNow's Government Community Cloud. Confirm availability in the government cloud with the FedRAMP Marketplace and with ServiceNow before relying on it, as [Ticket-to-Machine on ServiceNow and SailPoint](ttm-servicenow-sailpoint.md) says for SailPoint features.
 

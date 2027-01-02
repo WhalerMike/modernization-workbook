@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:fmw="https://whalermike.github.io/modernization-workbook/ns/figure" width="1536" height="1122" viewBox="0 0 1536 1122" role="img" aria-labelledby="figure-title figure-desc">
+<title id="figure-title">Where Should This Identity Go? Ask in order. Stop at the first yes.</title>
+<desc id="figure-desc">Where Should This Identity Go? Ask in order. Stop at the first yes. 1. Is it unused, or does nobody own it? Retire it. 2. Is it in Azure, or moving there? A managed identity. 3. Is it on a platform that can vouch for it? A federated credential (no key). 4. Is it on premises, but calls Microsoft cloud services? Azure Arc&#x27;s identity, or an app with a certificate. 5. Is it a gMSA or dMSA that stays? Keep it, with an end date. 6. Can it only be an old-style account? Keep it, if the official agrees, with an end date. 7. Is every server on Windows Server 2025? A dMSA. 8. None of these? A gMSA. Does it also need Kerberos for something with no cloud version? Then it goes on the &quot;island&quot; list too, with an end date. The eight questions follow the service account guide&#x27;s decision path. A workload that calls the cloud and also needs Kerberos takes question 4&#x27;s answer and then goes on from question 5 for its second identity. A dMSA also needs a Windows Server 2025 domain controller. An old-style single-server managed account (sMSA) is replaced by a gMSA. An account with unconstrained delegation is moved to constrained delegation first.</desc>
+<metadata id="figure-record">
+  <fmw:id>guides/service-identity-decision-path</fmw:id>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
+  <fmw:version>1</fmw:version>
+  <fmw:updated>2026-12-31</fmw:updated>
+  <fmw:used-in>docs/books/guides/non-person-identity-implementation.md</fmw:used-in>
+  <fmw:source>docs/books/guides/non-person-identity-implementation.md</fmw:source>
+  <fmw:source>docs/images/diagrams/guides/svg/service-identity-decision-path.svg (the diagram it replaces)</fmw:source>
+</metadata>
+<defs><linearGradient id="tB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf4fe"/></linearGradient><linearGradient id="tG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#e9f9f0"/></linearGradient><linearGradient id="tP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f3eefe"/></linearGradient><linearGradient id="tA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fffaf0"/><stop offset="1" stop-color="#fdeccb"/></linearGradient><linearGradient id="tR" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#fdecec"/></linearGradient><linearGradient id="ci-blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2c86f5"/><stop offset="1" stop-color="#0d55d8"/></linearGradient><linearGradient id="ci-purple" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7436ee"/><stop offset="1" stop-color="#4a14c6"/></linearGradient><linearGradient id="ci-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15945c"/><stop offset="1" stop-color="#08734b"/></linearGradient><linearGradient id="cl-green" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2fae78"/><stop offset="1" stop-color="#15945c"/></linearGradient><linearGradient id="ci-orange" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ea6f0c"/><stop offset="1" stop-color="#cf5200"/></linearGradient><linearGradient id="ci-red" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e03b3a"/><stop offset="1" stop-color="#b01616"/></linearGradient><linearGradient id="tS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaeff6"/></linearGradient></defs>
+<rect id="background" width="1536" height="1122" fill="#ffffff"/>
+<g id="heading" data-name="heading">
+<text x="768" y="60" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="52.5" font-weight="700" fill="#0a1a78" text-anchor="middle" letter-spacing="-.2">Where Should This Identity Go?</text>
+<text x="768" y="101" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="400" fill="#1f3f9a" text-anchor="middle" letter-spacing="-.1">Ask in order. Stop at the first yes.</text>
+</g>
+<g id="is-it-unused-or-does-nobody-own-it" data-name="is-it-unused-or-does-nobody-own-it">
+<rect x="35" y="136" width="762" height="91" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="135.5" width="760" height="89.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="134" width="760" height="88" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="82" cy="178" r="24" fill="#fff"/>
+<text x="82" y="186.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#5b6f8c" text-anchor="middle">1</text>
+<text x="124" y="187" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b2a5b">Is it unused, or does nobody own it?</text>
+</g>
+<g id="retire-it0" data-name="retire-it0">
+<rect x="879" y="136" width="622" height="91" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="880" y="135.5" width="620" height="89.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="880" y="134" width="620" height="88" rx="11" fill="url(#tR)" stroke="#e46a6a" stroke-width="2.2"/>
+<g id="icon-fluent-archive-48-filled-1" data-fmw-icon="fluent/archive_48_filled.svg" data-fmw-icon-sha256="fc7bf5cb388bd6c247e787641ed08f9ac109e23b4023ac67b8e17b03b8dc6469" transform="translate(893.24 147.24) scale(1.28180)" fill="url(#ci-red)"><path d="M8 17.4q.48.1 1 .1h30q.52 0 1-.1v18.35C40 39.2 37.2 42 33.75 42h-19.5A6.25 6.25 0 0 1 8 35.75zM20.25 22a1.25 1.25 0 1 0 0 2.5h7.5a1.25 1.25 0 1 0 0-2.5zM39 6a3 3 0 0 1 3 3v3.5a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3z"/></g>
+<text x="966" y="187" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#b01616">Retire it</text>
+</g>
+<g id="is-it-in-azure-or-moving-there" data-name="is-it-in-azure-or-moving-there">
+<rect x="35" y="240" width="762" height="91" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="239.5" width="760" height="89.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="238" width="760" height="88" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="82" cy="282" r="24" fill="#fff"/>
+<text x="82" y="290.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#5b6f8c" text-anchor="middle">2</text>
+<text x="124" y="291" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b2a5b">Is it in Azure, or moving there?</text>
+</g>
+<g id="a-managed-identity1" data-name="a-managed-identity1">
+<rect x="879" y="240" width="622" height="91" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="880" y="239.5" width="620" height="89.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="880" y="238" width="620" height="88" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-cloud-1" data-fmw-original="fmw:color:cloud" transform="translate(898 256) scale(1.08)"><path d="M13 40A10.5 10.5 0 0 1 11.6 19.1A13.5 13.5 0 0 1 37.4 18.4A11 11 0 0 1 36 40Z" fill="url(#ci-green)"/></g>
+<text x="966" y="291" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#076540">A managed identity</text>
+</g>
+<g id="is-it-on-a-platform-that-can-vouch-for-it" data-name="is-it-on-a-platform-that-can-vouch-for-it">
+<rect x="35" y="344" width="762" height="91" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="343.5" width="760" height="89.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="342" width="760" height="88" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="82" cy="386" r="24" fill="#fff"/>
+<text x="82" y="394.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#5b6f8c" text-anchor="middle">3</text>
+<text x="124" y="395" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b2a5b">Is it on a platform that can vouch for it?</text>
+</g>
+<g id="a-federated-credential-no-key-2" data-name="a-federated-credential-no-key-2">
+<rect x="879" y="344" width="622" height="91" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="880" y="343.5" width="620" height="89.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="880" y="342" width="620" height="88" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-fluent-link-48-filled-1" data-fmw-icon="fluent/link_48_filled.svg" data-fmw-icon-sha256="266ddd3ad17580700148cd962a4eb6abf05f56ec6b0a5e52f88c616435ed2cc8" transform="translate(893.24 355.24) scale(1.28180)" fill="url(#ci-green)"><path d="M33.25 13c5.84 0 10.6 4.66 10.75 10.46v.79c0 5.84-4.66 10.6-10.46 10.75h-4.79a1.75 1.75 0 0 1-.14-3.5h4.64a7.25 7.25 0 0 0 7.25-7.01v-.74a7.25 7.25 0 0 0-7.01-7.25h-4.74a1.75 1.75 0 0 1-.14-3.5h4.64m-14 0a1.75 1.75 0 0 1 .14 3.5h-4.64a7.25 7.25 0 0 0-7.25 7.01v.74a7.25 7.25 0 0 0 7.01 7.25h4.74a1.75 1.75 0 0 1 .14 3.5h-4.64C8.91 35 4.15 30.34 4 24.54v-.79C4 17.91 8.66 13.15 14.46 13h4.79M14 22.25h20a1.75 1.75 0 0 1 .14 3.5H14a1.75 1.75 0 0 1-.14-3.5zh20z"/></g>
+<text x="966" y="395" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#076540">A federated credential (no key)</text>
+</g>
+<g id="is-it-on-premises-but-calls-microsoft-cloud-services" data-name="is-it-on-premises-but-calls-microsoft-cloud-services">
+<rect x="35" y="448" width="762" height="91" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="447.5" width="760" height="89.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="446" width="760" height="88" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="82" cy="490" r="24" fill="#fff"/>
+<text x="82" y="498.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#5b6f8c" text-anchor="middle">4</text>
+<text x="124" y="499" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b2a5b">Is it on premises, but calls Microsoft cloud services?</text>
+</g>
+<g id="azure-arcs-identity-or-an-app-with-a-certificate3" data-name="azure-arcs-identity-or-an-app-with-a-certificate3">
+<rect x="879" y="448" width="622" height="91" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="880" y="447.5" width="620" height="89.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="880" y="446" width="620" height="88" rx="11" fill="url(#tG)" stroke="#22a86d" stroke-width="2.2"/>
+<g id="icon-apps-1" data-fmw-original="fmw:color:apps" transform="translate(898 464) scale(1.08)"><rect x="4" y="4" width="18.5" height="18.5" rx="3" fill="url(#ci-green)"/><rect x="25.5" y="4" width="18.5" height="18.5" rx="3" fill="url(#cl-green)"/><rect x="4" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#cl-green)"/><rect x="25.5" y="25.5" width="18.5" height="18.5" rx="3" fill="url(#ci-green)"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="966" y="484" font-weight="700" fill="#076540">Azure Arc&#x27;s identity, or an app with a</tspan><tspan x="966" y="514" font-weight="700" fill="#076540">certificate</tspan></text>
+</g>
+<g id="is-it-a-gmsa-or-dmsa-that-stays" data-name="is-it-a-gmsa-or-dmsa-that-stays">
+<rect x="35" y="552" width="762" height="91" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="551.5" width="760" height="89.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="550" width="760" height="88" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="82" cy="594" r="24" fill="#fff"/>
+<text x="82" y="602.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#5b6f8c" text-anchor="middle">5</text>
+<text x="124" y="603" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b2a5b">Is it a gMSA or dMSA that stays?</text>
+</g>
+<g id="keep-it-with-an-end-date4" data-name="keep-it-with-an-end-date4">
+<rect x="879" y="552" width="622" height="91" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="880" y="551.5" width="620" height="89.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="880" y="550" width="620" height="88" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-calendar-ltr-48-filled-1" data-fmw-icon="fluent/calendar_ltr_48_filled.svg" data-fmw-icon-sha256="bd50b4aacec7025e03addee40cfbae64062cc109a9719b76b61f80c25eaf55e0" transform="translate(893.24 563.24) scale(1.28180)" fill="url(#ci-orange)"><path d="M6 12.25C6 8.8 8.8 6 12.25 6h23.5C39.2 6 42 8.8 42 12.25V14H6zm0 4.25v19.25C6 39.2 8.8 42 12.25 42h23.5C39.2 42 42 39.2 42 35.75V16.5zm12 7a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0m6 2.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0M15.5 34a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5m11-2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0"/></g>
+<text x="966" y="603" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#a04a00">Keep it, with an end date</text>
+</g>
+<g id="can-it-only-be-an-old-style-account" data-name="can-it-only-be-an-old-style-account">
+<rect x="35" y="656" width="762" height="91" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="655.5" width="760" height="89.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="654" width="760" height="88" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="82" cy="698" r="24" fill="#fff"/>
+<text x="82" y="706.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#5b6f8c" text-anchor="middle">6</text>
+<text x="124" y="707" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b2a5b">Can it only be an old-style account?</text>
+</g>
+<g id="keep-it-if-the-official-agrees-with-an-end-date5" data-name="keep-it-if-the-official-agrees-with-an-end-date5">
+<rect x="879" y="656" width="622" height="91" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="880" y="655.5" width="620" height="89.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="880" y="654" width="620" height="88" rx="11" fill="url(#tA)" stroke="#e08a35" stroke-width="2.2"/>
+<g id="icon-fluent-signature-32-filled-1" data-fmw-icon="fluent/signature_32_filled.svg" data-fmw-icon-sha256="90315fe1985179d59b299339e3adbf09ef143ba56dbe47f0598f5e70ea27602a" transform="translate(893.24 667.24) scale(1.92270)" fill="url(#ci-orange)"><path d="M24.54 3.46a5 5 0 0 0-7.07 0L4.39 16.54a3 3 0 0 0-.8 1.45l-1.56 6.79a1 1 0 0 0 1.2 1.2L10 24.41a3 3 0 0 0 1.45-.8l10.87-10.88.2.2a1.5 1.5 0 0 1 0 2.12l-3.24 3.23a1 1 0 0 0 1.42 1.42l3.23-3.23a3.5 3.5 0 0 0 0-4.95l-.2-.2.8-.8a5 5 0 0 0 0-7.07M8.56 29.9a8.8 8.8 0 0 1-4.71-2.53l2.42-.55c.7.5 1.61.93 2.62 1.1 1.54.27 3.43-.07 5.4-2.03a33 33 0 0 1 2.85-2.57c.78-.6 1.5-1.05 2.19-1.23.76-.2 1.5-.08 2.09.44.5.45.8 1.12 1.03 1.78l.03.1c.41 1.22.62 1.84.83 2.22q.14.24.2.28t.3.14s.12.04.45-.13q.47-.26 1.18-.83l.27-.22c.38-.3.8-.65 1.23-.94a6 6 0 0 1 1.82-.9 1 1 0 0 1 .48 1.94q-.48.12-1.16.6-.53.38-1.08.83l-.31.25c-.47.37-1 .78-1.52 1.05a2.55 2.55 0 0 1-2.92-.25q-.44-.36-.69-.85c-.3-.55-.56-1.34-.92-2.38l-.09-.27c-.2-.59-.36-.83-.46-.92-.02-.02-.05-.06-.24 0-.3.07-.76.31-1.48.87q-1.04.81-2.67 2.41c-2.42 2.4-4.94 2.96-7.14 2.59"/></g>
+<text font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25"><tspan x="966" y="692" font-weight="700" fill="#a04a00">Keep it, if the official agrees, with an</tspan><tspan x="966" y="722" font-weight="700" fill="#a04a00">end date</tspan></text>
+</g>
+<g id="is-every-server-on-windows-server-2025" data-name="is-every-server-on-windows-server-2025">
+<rect x="35" y="760" width="762" height="91" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="759.5" width="760" height="89.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="758" width="760" height="88" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="82" cy="802" r="24" fill="#fff"/>
+<text x="82" y="810.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#5b6f8c" text-anchor="middle">7</text>
+<text x="124" y="811" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b2a5b">Is every server on Windows Server 2025?</text>
+</g>
+<g id="a-dmsa6" data-name="a-dmsa6">
+<rect x="879" y="760" width="622" height="91" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="880" y="759.5" width="620" height="89.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="880" y="758" width="620" height="88" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-1" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(893.24 771.24) scale(1.92270)" fill="url(#ci-blue)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="966" y="811" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b3fb8">A dMSA</text>
+</g>
+<g id="none-of-these" data-name="none-of-these">
+<rect x="35" y="864" width="762" height="91" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="863.5" width="760" height="89.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="862" width="760" height="88" rx="11" fill="url(#tS)" stroke="#8fa3bd" stroke-width="2.2"/>
+<circle cx="82" cy="906" r="24" fill="#fff"/>
+<text x="82" y="914.64" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.46" font-weight="700" fill="#5b6f8c" text-anchor="middle">8</text>
+<text x="124" y="915" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b2a5b">None of these?</text>
+</g>
+<g id="a-gmsa7" data-name="a-gmsa7">
+<rect x="879" y="864" width="622" height="91" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="880" y="863.5" width="620" height="89.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="880" y="862" width="620" height="88" rx="11" fill="url(#tB)" stroke="#2f7fe8" stroke-width="2.2"/>
+<g id="icon-fluent-key-32-filled-2" data-fmw-icon="fluent/key_32_filled.svg" data-fmw-icon-sha256="08ee63524627bfe7b7b1adf4f6b160273d093c7e9251e8186254e0e68e7ebd7e" transform="translate(893.24 875.24) scale(1.92270)" fill="url(#ci-blue)"><path d="M15 23v1a1 1 0 0 1-1 1h-2v1a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.59A2 2 0 0 1 4.59 22l7.73-7.74A8 8 0 1 1 20 20h-2v2a1 1 0 0 1-1 1zm7-11a2 2 0 1 0 0-4 2 2 0 0 0 0 4"/></g>
+<text x="966" y="915" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="26.25" font-weight="700" fill="#0b3fb8">A gMSA</text>
+</g>
+<g id="does-it-also-need-kerberos-for-something-with-no-cloud-version-36-974" data-name="does-it-also-need-kerberos-for-something-with-no-cloud-version-36-974">
+<rect x="35" y="976" width="1466" height="129" rx="12" fill="#0b2a5b" opacity=".05"/>
+<rect x="36" y="975.5" width="1464" height="127.5" rx="11" fill="#0b2a5b" opacity=".08"/>
+<rect x="36" y="974" width="1464" height="126" rx="11" fill="url(#tP)" stroke="#8250f0" stroke-width="2.2"/>
+<g id="icon-fluent-map-24-filled-1" data-fmw-icon="fluent/map_24_filled.svg" data-fmw-icon-sha256="43424810d4514c8017251cb40b8856878fdf9cc8463ad8f958afded2ab12165c" transform="translate(48.86 988.86) scale(3.84540)" fill="url(#ci-purple)"><path d="M8.5 4.36v12.46l-4.32 3.04a.75.75 0 0 1-1.17-.5L3 19.24V8.62q0-.33.24-.55L3.32 8zm12.5.29v10.73q0 .33-.24.55l-.08.07-5.18 3.64V7.17l4.32-3.03a.75.75 0 0 1 1.17.5m-11-.3 4 2.82v12.47l-4-2.82z"/></g>
+<text x="152" y="1044.72" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="28.35" font-weight="700" fill="#5a1fcf">Does it also need Kerberos for something with no cloud version?</text>
+<text x="152" y="1081.22" font-family="Inter Tight, Inter, Segoe UI, Arial, sans-serif" font-size="24.68" font-weight="400" fill="#1f2a44">Then it goes on the &quot;island&quot; list too, with an end date</text>
+</g>
+<g id="flow" data-name="flow">
+<path d="M800 178L857.1 178" stroke="#c81e1e" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M854.5 165L874 178L854.5 191Z" fill="#c81e1e"/>
+<path d="M800 282L857.1 282" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M854.5 269L874 282L854.5 295Z" fill="#0a7a4b"/>
+<path d="M800 386L857.1 386" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M854.5 373L874 386L854.5 399Z" fill="#0a7a4b"/>
+<path d="M800 490L857.1 490" stroke="#0a7a4b" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M854.5 477L874 490L854.5 503Z" fill="#0a7a4b"/>
+<path d="M800 594L857.1 594" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M854.5 581L874 594L854.5 607Z" fill="#d96a10"/>
+<path d="M800 698L857.1 698" stroke="#d96a10" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M854.5 685L874 698L854.5 711Z" fill="#d96a10"/>
+<path d="M800 802L857.1 802" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M854.5 789L874 802L854.5 815Z" fill="#1158dc"/>
+<path d="M800 906L857.1 906" stroke="#1158dc" stroke-width="7" fill="none" stroke-linejoin="round"/>
+<path d="M854.5 893L874 906L854.5 919Z" fill="#1158dc"/>
+</g>
+</svg>

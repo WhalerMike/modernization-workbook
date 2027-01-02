@@ -12,8 +12,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 12"
 review-status: approved
-reviewed-sha256: cf55ff9a9e56a18e0334b4477c43499cd8a52e8a03a5275c2d75ea3565fdd858
-last-reviewed: 2026-12-02
+reviewed-sha256: bcba33436f48d131c59846fb6598e2eeddedbe13fedeabf0bf2cdc0018ff7e3a
+last-reviewed: 2027-01-01
 ---
 # Defender XDR Engineering & Operations: An Implementation Guide
 
@@ -23,6 +23,8 @@ last-reviewed: 2026-12-02
 ## In this guide
 How an agency turns Microsoft Defender XDR from a license into hardened Windows endpoints, tuned detections and repeatable response, as gated steps an operator can run. First, how to read the guide, what the books already cover, the reference architecture with its trust boundaries and control planes, government-cloud availability feature by feature, a decision record, the RACI and the path on one page. Then ten gates, one for each topic: service architecture and access, endpoint onboarding, endpoint prevention, Attack Surface Reduction, exposure management, XDR incidents, advanced hunting, identity and cloud-app signals, automation, and operations and evidence. Each gate carries its prerequisites, pilot, audit phase, enforcement, rollback, exclusions, telemetry, evidence and day-two owner, with copy-paste commands and a **Validate** step. Then the metrics, the evidence catalog, the requirements and KSIs, the dangers, rollback, the implementation checklist and what couldn't be verified. Windows clients and Windows Server only; macOS and Linux are out of scope.
 :::
+
+![The guide on one page.](../../images/diagrams/guides/art/xdr-impl-opening.png){#fig-xdr-impl-opening fig-alt="Chapter overview. A License Is Not a Shield: Buying Defender is step one. These ten gates do the rest. Part 1, Set up: Gates 1 and 2. Who may see what?; Is it on every PC? Part 2, Block: Gates 3 and 4. Stop bad files and sites; Close the usual tricks. Part 3, Find: Gates 5 to 8. Weak spots; Alerts someone answers; Our own rules. Part 4, Act: Gates 9 and 10. What may act by itself?; Prove it each month. Each change goes slowly: Watch; Warn; Block. 'Turned on' and 'working' are two different things."}
 
 ::: {.callout-tip}
 ## Watch, present or train
@@ -123,7 +125,7 @@ A finding this page addresses is ready for closure when every applicable state h
 
 ## Reference architecture {#reference-architecture}
 
-![Defender XDR's reference architecture: the control and identity planes and the Defender XDR service sit in Microsoft's service boundary; the endpoints, servers and SOC tools sit in the agency's boundary.](../../images/diagrams/guides/svg/defender-xdr-architecture.svg){#fig-defender-xdr-architecture fig-alt="Three stacked boxes. Top, blue, the Microsoft service boundary for the control and identity planes: Intune with endpoint security policies and EDR onboarding and compliance; Defender portal settings with unified RBAC, device groups, automation levels and exclusions; and Entra ID with admin roles through PIM, Conditional Access and risk. Middle, slate, the agency boundary: Windows clients with antivirus, firewall, Attack Surface Reduction, network protection, controlled folder access, the sensor and tamper protection; Windows Server 2019 and later with Defender for Servers through Arc, security settings management and the Defender for Identity sensor on domain controllers; and SOC tools with the Sentinel workspace, gated automation, ticketing and the evidence store. Policy arrows run from Intune to the clients and from the Defender portal to the servers; an admin sign-in arrow runs from Entra ID to the SOC tools. Bottom, green, the Microsoft service boundary for the tenant's GCC instance: Defender XDR, which correlates Endpoint, Identity, Office 365 and Cloud Apps alerts into incidents, holds 30 days of advanced hunting, vulnerability management and Secure Score, and serves the Graph security API on the cloud's own host. Telemetry arrows run from the clients and servers to Defender XDR, and a two-way arrow labeled incidents and API reads joins Defender XDR and the SOC tools."}
+![Defender XDR's reference architecture: the control and identity planes and the Defender XDR service sit in Microsoft's service boundary; the endpoints, servers and SOC tools sit in the agency's boundary.](../../images/diagrams/guides/art/defender-xdr-architecture.png){#fig-defender-xdr-architecture fig-alt="Where Everything Sits: Some of it is yours. Some of it is Microsoft's. Yours: PCs and servers (Each one has a sensor); Your security team (With Sentinel and tickets). Microsoft's: Intune, Entra ID (They set the rules, and who may change them); Defender XDR (It puts alerts together into one case). What goes back and forth? Rules go to your PCs. What the PCs see goes to Defender. In GCC, use the GCC addresses: The wrong one returns nothing, and it looks like good news. Defender keeps 30 days of detail for hunting."}
 
 **Trust boundaries.** Two boundaries matter. The agency's boundary holds the devices, the SOC's Sentinel workspace, automation and the evidence store. Microsoft's service boundary holds the Defender XDR service and its control planes; for a GCC tenant it has its own GCC service endpoints.[^xdr-usgov] Every arrow that crosses the boundary is authenticated by Entra ID, and every administrator who crosses it holds a role through PIM ([Book 04](../b04-access/index.md)).
 
@@ -282,6 +284,8 @@ Defender XDR's components are Defender for Endpoint, Defender for Identity, Defe
 
 Onboarding by management plane: Windows clients through Intune's EDR policy (ES-004 in [Book 05, Chapter 08](../b05-devices/08-gpo-to-intune-policy-migration.md#es-004-endpoint-detection-and-response)), Windows Server through Defender for Servers on Arc ([Book 05, Chapter 09](../b05-devices/09-servers-under-azure-arc.md) and [Book 12, Chapter 06](../b12-security-operations/06-vulnerability-management.md#defender-vulnerability-management-on-arc-enabled-servers)). This gate proves the sensor is on and healthy everywhere it should be.
 
+![Four answers to record for each device.](../../images/diagrams/guides/art/xdr-is-it-working.png){#fig-xdr-is-it-working fig-alt="Is It Really Working? Four answers for each PC. Active: It talks to us. Inactive: Quiet for 7 days. No sensor data: It is there, but it says nothing. Not on the list: Nobody put it on. Count against your own list of PCs: Not against Defender's list. It knows only the ones it met."}
+
 ### Prerequisites
 Devices enrolled in Intune; the Intune–Defender for Endpoint connection; Endpoint Security Manager for the EDR policy.[^xdr-onboard-intune] Government-cloud: Windows 11, Windows 10 21H1 and later, Windows Server 2019 and 2022 and later are supported in GCC; Windows Server 2019 needs KB4586839 *before* onboarding so it reaches the right environment.[^xdr-mde-gov] Firewalls allow the government URL list, standard or streamlined (preview).[^xdr-mde-gov]
 
@@ -357,6 +361,8 @@ Operator, weekly: every device not **Active** for 7 days is a ticket; the platfo
 ## Step 3: Endpoint prevention {#step-3-endpoint-prevention}
 
 Antivirus (ES-001), firewall (ES-003) and tamper protection carry Book 05's values; this gate adds network protection, web protection and controlled folder access, all through an audit phase, and proves each one on the device and across the fleet. The setting values stay in [Book 05, Chapter 08](../b05-devices/08-gpo-to-intune-policy-migration.md#es-001-antivirus); don't copy them here.
+
+![Two tools managing one setting.](../../images/diagrams/guides/art/xdr-two-bosses.png){#fig-xdr-two-bosses fig-alt="Two Bosses, One Setting: Group Policy and Intune both want to decide. Step 1, Intune says 'block': You check the portal. Step 2, Group Policy says 'watch': An old rule you forgot. Step 3, Group Policy wins: And Intune does not tell you. One setting, one boss: Take it out of Group Policy, or decide on paper who wins."}
 
 ### Prerequisites
 Gate 2 on the ring. Tamper protection through Intune needs onboarding to Defender for Endpoint ([Book 05, Chapter 08](../b05-devices/08-gpo-to-intune-policy-migration.md#es-001-antivirus)). Network protection needs Defender Antivirus in active mode, behavior monitoring and cloud protection with working connectivity.[^xdr-np-evaluate] On Windows Server 2019 and later, network protection also needs `AllowNetworkProtectionOnWinServer`; on high-UDP server roles (domain controllers, DNS, file, SQL Server), set `AllowDatagramProcessingOnWinServer` to false.[^xdr-np-configure] Government-cloud: these are Defender for Endpoint capabilities, available in all three clouds;[^xdr-mde-gov] Windows web content filtering is not yet specified there.
@@ -452,6 +458,8 @@ Platform owner; weekly review of blocks and tampering attempts by the SOC; quart
 ## Step 4: Attack Surface Reduction {#step-4-attack-surface-reduction}
 
 Book 05's ES-005 names the rules and runs the same three stages, audit, warn and block, with warn skipped for the rules that don't support it. This guide carries the procedure for each stage: audit to see what would be blocked, warn to show users the block with a way to proceed, then block *(risk-based recommended)*. Microsoft's own position is that standard protection rules can go to block without extensive testing and other rules are tested in audit first.[^xdr-asr-overview]
+
+![How each attack surface reduction rule goes live.](../../images/diagrams/guides/art/xdr-watch-warn-block.png){#fig-xdr-watch-warn-block fig-alt="Watch. Warn. Block. How each rule goes live. Step 1, Watch: 30 days. Who would it stop? Step 2, Warn: 14 days. People see a message. Step 3, Block: Small group first, then everyone. 'Unblock' is not a way out: An administrator has to say yes. Does a good program get stopped? Let that one file through. Do not turn off the rule. This is for Attack Surface Reduction rules. Some rules do not support warn, so they go from watch to block. The days are the workbook's minimums."}
 
 ### Prerequisites
 Gate 2 and Gate 3's antivirus on the ring; cloud-delivered protection for the rules that need it ([Book 05, ES-005](../b05-devices/08-gpo-to-intune-policy-migration.md#es-005-attack-surface-reduction)). Warn mode needs Windows 10 1809 or later, Defender Antivirus platform 4.18.2008.9 and engine 1.1.17400.5 or later; it isn't available in Configuration Manager, and on older Windows a warn rule acts as block.[^xdr-asr-overview] Two rules don't support warn: *Block credential stealing from the Windows local security authority subsystem* and *Block Office applications from injecting code into other processes*; they go audit to block.[^xdr-asr-overview] Government-cloud: Attack Surface Reduction is a Defender for Endpoint capability, available in GCC;[^xdr-mde-gov] the report and advanced hunting need Plan 2.[^xdr-asr-test]
@@ -600,6 +608,8 @@ The remediation program, its clock and the CISA Known Exploited Vulnerabilities 
 ## Step 6: XDR incidents {#step-6-xdr-incidents}
 
 Defender XDR correlates alerts that share attack techniques or an attacker into one incident.[^xdr-graph-incidents] The response ladder, isolation and the incident response plan are [Book 12, Chapter 11](../b12-security-operations/11-detection-engineering-and-response.md); this gate fixes severity, triage, evidence and hand-off.
+
+![How quickly each severity is handled.](../../images/diagrams/guides/art/xdr-how-fast.png){#fig-xdr-how-fast fig-alt="How Fast Must We Look? It depends on how bad it is. High: Within 1 hour (A person says 'cut it off'). Medium: Within 24 hours (An analyst decides). Low: Within 72 hours (Is it just noise?). Every case gets an ending: Real, or not? Write it down. These times are the workbook's recommendation."}
 
 ### Prerequisites
 Gates 1 and 2; the incident response plan; Sentinel onboarded to the Defender portal if the agency uses it, so there is one queue ([Book 12, Chapter 05](../b12-security-operations/05-from-log-warehouse-to-detection.md#what-defender-xdr-contributes)).
@@ -794,6 +804,8 @@ Defender for Identity's sensors on domain controllers, AD FS, AD CS and Entra Co
 
 Book 12's ladder decides what may act without a person; this gate sets Defender's own automation to match it. Two settings matter: the remediation level of each device group (automated investigation and response), and the exclusions for automatic attack disruption.
 
+![What automation may do without a person.](../../images/diagrams/guides/art/xdr-what-may-it-do.png){#fig-xdr-what-may-it-do fig-alt="What May It Do by Itself? Let it fix a PC. Do not let it stop a server. A PC: Yes, after a trial. It can clean up; It can cut it off. A server: Ask a person. People may need it now. Emergency accounts: Never. You need them on the worst day. First two weeks: it asks, you say yes: Then you know if you can trust it."}
+
 ### Prerequisites
 Gates 1, 2 and 6; Global Administrator or Security Administrator to change device groups;[^xdr-disruption] the authorizing official's recorded decision on attack disruption as an L4 class ([Book 12, Chapter 11](../b12-security-operations/11-detection-engineering-and-response.md#the-response-ladder)). For the **Contain User** action the sensor must be at least v10.8470.[^xdr-disruption] Government-cloud: attack disruption's availability is not yet specified; automated investigation isn't listed as a gap.[^xdr-mde-gov]
 
@@ -853,6 +865,8 @@ SOC lead with the platform owner; exclusions reviewed quarterly.
 <!-- labs:end -->
 
 ## Step 10: Operations and evidence {#step-10-operations-and-evidence}
+
+![Testing detection with a safe alarm.](../../images/diagrams/guides/art/xdr-safe-alarm.png){#fig-xdr-safe-alarm fig-alt="Prove That It Works: Set off a safe alarm, on purpose. Step 1, Plan it: On your own team's PCs. Step 2, Set it off: A safe test. Step 3, Did it show up? Where you expected? Step 4, File it: That is your proof. A rule that never went off is not finished: You do not know if it works."}
 
 The operating rhythm is Book 12's ([Chapter 12](../b12-security-operations/12-evidence-metrics-and-continuous-monitoring.md#the-reporting-rhythm)); this gate produces Defender's part of it. Health, coverage, tuning, exceptions, exercises and the assessor package, each on a cadence *(risk-based recommended)*:
 

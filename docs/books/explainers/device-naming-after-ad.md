@@ -15,6 +15,8 @@ aliases:
 
 While a device is joined to Active Directory, AD quietly does two jobs at once: the device takes its name from the domain, and it registers its own DNS record with a Kerberos-signed update to AD-integrated DNS. When AD retires, both jobs need a new owner. This explainer, written for architects still learning the area, shows who takes each one, what breaks if nobody does, and what an agency must do before, during and after the cutover.
 
+![The page in one picture.](../../images/diagrams/guides/art/exp-naming-opening.png){#fig-exp-naming-opening fig-alt="Chapter overview. Who Names the PC Now? Active Directory did two jobs. Both need a new owner. Part 1, Before: Active Directory did it. It gave the PC its name; It let the PC list itself in DNS. Part 2, Job 1: the name: It comes from setup. PCs: Autopilot or Intune; Servers: the build script; Cloud servers: when you make them. Part 3, Job 2: the DNS record: Something we trust writes it. PCs: the DHCP server; Servers: the same build script. Names still matter: The help desk looks up names; Certificates hold names; Names join our records. Say who does each job before you turn Active Directory off."}
+
 ## Watch or download
 
 {{< fmw-video Research_Device_Naming_Narrated >}}
@@ -31,6 +33,10 @@ While a device is joined to Active Directory, AD quietly does two jobs at once: 
 - **The DNS record should come from DHCP or the pipeline, not the device.** Without Kerberos, a device can't sign its own update to a secure-only zone, and Windows tries an unsigned update first, so the zone should accept updates only from the DHCP servers and the provisioning pipeline. DHCP registers the device's name for the life of its lease (DHCPv4 option 81; DHCPv6 option 39) and removes the records when the lease ends; servers get records from the same pipeline run that builds them.
 - **Three gaps catch agencies out.** IPv6 addresses a device assigns itself (SLAAC and temporary "privacy" addresses) never reach a DHCP server, so endpoints get no AAAA records by design. Remote and VPN clients are resolved through services such as Microsoft's Global Secure Access but aren't documented as registered. And on migration, Infoblox's default ownership-record mode doesn't recognize records Microsoft DHCP created, so updates fail until the mode and the existing records are reconciled; rotating Wi-Fi addresses on Macs break the same ownership check.
 - **Names still matter after AD**, for help desk tools, Kerberos islands, certificates with DNS names, and as the join key in the workbook's evidence contract (Book 12), so the checklist keeps them unique, registered and clean.
+
+![How the DHCP server registers a PC's name.](../../images/diagrams/guides/art/exp-naming-dhcp-writes.png){#fig-exp-naming-dhcp-writes fig-alt="The PC Cannot Sign for Itself Now: So it should not write its own DNS record. Step 1, A PC joins the network: 'I need an address' Step 2, The DHCP server gives one: And asks its name. Step 3, The DHCP server writes the record: DNS trusts this server. Step 4, The PC leaves: The record is removed. Do not let PCs write their own: With no proof of who is asking, anyone could take a name. The record is removed when the lease ends."}
+
+![Three gaps to plan for.](../../images/diagrams/guides/art/exp-naming-three-gaps.png){#fig-exp-naming-three-gaps fig-alt="Three Gaps That Catch People: Plan for them now. IPv6: It picks its own address. DHCP never hears about it; So no record is made. At home: Another service finds it. Like Global Secure Access; Do not count on a DNS record. Old records: 'That one is not mine'. The new server will not change them; Clean them up when you move. None of these is a mistake you made: They are how the parts work. Write down what you will do about each. The old-records gap is Infoblox's default ownership-record mode, which does not recognize records that Microsoft DHCP made."}
 
 ## Status and review
 

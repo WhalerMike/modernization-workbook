@@ -12,8 +12,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 10"
 review-status: approved
-reviewed-sha256: 432a800f4afffaffdb8b7589f6d6339e48069aef343dee43af84310fe7de8be8
-last-reviewed: 2026-12-02
+reviewed-sha256: 3c2860cb6a46e0e2259b30072dfc74701c43c6845545e8791ea4227b09f941ee
+last-reviewed: 2027-01-01
 ---
 # GitHub Enterprise Server on Hyper-V: An Implementation Guide
 
@@ -23,6 +23,8 @@ last-reviewed: 2026-12-02
 ## In this guide
 How an agency on Microsoft 365 GCC (Moderate) runs GitHub Enterprise Server on premises when a requirement is GitHub: which Git server WD-186 gives which requirement, the access request, a Windows Server 2022 Hyper-V host, the appliance's virtual machine, its first configuration and sign-in through Microsoft Entra ID, GitHub Actions with an object store inside the boundary, Windows self-hosted runners under gMSAs in restricted runner groups, then backup, upgrades, the federal requirements and KSIs, the RACI, the dangers and what couldn't be verified.
 :::
+
+![The guide on one page.](../../images/diagrams/guides/art/ghes-opening.png){#fig-ghes-opening fig-alt="Chapter overview. GitHub on Your Own Servers: For when a rule says 'GitHub' and the code must stay in your building. Part 1, First: Ask why. Does a rule name GitHub? (If not, use Gitea); Get the license (One for each person). Part 2, The server: Hyper-V. Windows Server 2022 (The newest one GitHub lists); GitHub's own image; Only the ports you use. Part 3, Sign-in: Entra ID. Only people you choose; With MFA. Part 4, The workers: Runners. On their own servers; Only for named projects. Keep it alive: Back it up (And test a restore); Upgrade on time (Each release has an end date). We wrote these steps from GitHub's and Microsoft's pages. We have not run them yet."}
 
 ::: {.callout-tip}
 ## Code, labs and training
@@ -38,6 +40,8 @@ This guide has no kit, labs, learning path or deck yet, and no GitHub Enterprise
 | GitHub, on premises (GitHub's API, its Actions workflows, its pull request and review model) | GitHub Enterprise Server on Hyper-V, with Windows self-hosted runners on their own servers | This guide |
 | A small internal Git service | Gitea behind IIS on Windows Server 2025, another instance of WD-177's design | [The Platform Host: An Implementation Guide](platform-host-implementation.md) |
 | The program's authoritative repository | Gitea behind IIS on Windows Server 2025 (WD-177, unchanged) | [The Platform Host: An Implementation Guide](platform-host-implementation.md) |
+
+![Which Git server each requirement calls for.](../../images/diagrams/guides/art/ghes-which-git-server.png){#fig-ghes-which-git-server fig-alt="Which Git Server Do You Need? Start with the rule, not the product. The rule says 'GitHub', on your own servers: GitHub Enterprise Server. You need a small Git service: Gitea. It is the program's main record: Gitea, on the platform host. Want to move the main record to GitHub? That is a new decision. Write it down first."}
 
 GitHub Enterprise Server isn't the platform host. The platform host keeps its closed interface list ([Book 10, Appendix B](../b10-cloud-boundary/appendix-b-platform-host-interfaces.md)), and moving the authoritative repository to GitHub Enterprise Server is a recorded decision that supersedes WD-177.
 
@@ -180,6 +184,8 @@ GitHub Actions on Enterprise Server needs external blob storage, has no GitHub-h
 ## Step 6: Windows self-hosted runners {#step-6}
 
 **Owner:** infrastructure lead; the program steward for the runner groups. **Authority:** *GitHub-documented* for registration and groups; the runner's source for the service account; *Design guidance* for the gMSA. *Not run.*
+
+![Runners belong on servers of their own.](../../images/diagrams/guides/art/ghes-runner-on-its-own.png){#fig-ghes-runner-on-its-own fig-alt="Do Not Run Jobs on the Main Server: A job can run any code. Give it its own place. On the GitHub server: Do not. A bad job sits next to your code; It may reach everything there. On a server of its own: Do this. A bad job finds very little; It runs as a gMSA, not a person; Only named projects can use it. Best: a fresh start each time: The worker does one job and then signs off. The workers are self-hosted runners. An ephemeral runner takes one job and then unregisters."}
 
 1. **A runner server, not the appliance.** A Windows Server 2022 virtual machine on the host from Step 1, domain-joined, in the runner OU, with the runner servers in `DL-gMSA-ghesrunner-Hosts`. Install and test the gMSA, as the platform host guide's Step 1 does:[^ghes-gmsa]
 
