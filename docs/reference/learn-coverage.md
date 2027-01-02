@@ -56,11 +56,11 @@ The data lives in [`data/learn-coverage/`](https://github.com/WhalerMike/moderni
 | Side | Pages | Cited | Covered, not cited | Not covered | Out of scope | Not reviewed yet |
 |---|---:|---:|---:|---:|---:|---:|
 | Windows Server identity | 561 | 167 | 22 | 12 | 360 | 0 |
-| Microsoft Entra | 2,511 | 1,040 | 435 | 363 | 671 | 2 |
+| Microsoft Entra | 2,511 | 1,041 | 434 | 363 | 671 | 2 |
 | Windows Server releases | 45 | 6 | 4 | 6 | 29 | 0 |
 | Windows Server security | 47 | 8 | 15 | 10 | 14 | 0 |
 | Windows Server file server and SMB | 26 | 3 | 1 | 11 | 11 | 0 |
-| **All sides** | 3,190 | 1,224 | 477 | 402 | 1,085 | 2 |
+| **All sides** | 3,190 | 1,225 | 476 | 402 | 1,085 | 2 |
 
 ## Windows Server identity {#windows-server-identity}
 
@@ -694,7 +694,7 @@ From [MicrosoftDocs/entra-docs](https://github.com/MicrosoftDocs/entra-docs), fo
 | [app-provisioning](#entra-app-provisioning) | 89 | 45 | 31 | 9 | 4 | 0 |
 | [app-proxy](#entra-app-proxy) | 62 | 9 | 20 | 22 | 11 | 0 |
 | [architecture](#entra-architecture) | 150 | 80 | 26 | 17 | 27 | 0 |
-| [authentication](#entra-authentication) | 164 | 87 | 40 | 9 | 28 | 0 |
+| [authentication](#entra-authentication) | 164 | 88 | 39 | 9 | 28 | 0 |
 | [backup](#entra-backup) | 13 | 5 | 0 | 7 | 1 | 0 |
 | [conditional-access](#entra-conditional-access) | 74 | 59 | 5 | 8 | 2 | 0 |
 | [devices](#entra-devices) | 58 | 25 | 9 | 23 | 1 | 0 |
@@ -1158,7 +1158,7 @@ From [MicrosoftDocs/entra-docs](https://github.com/MicrosoftDocs/entra-docs), fo
 | [Combined registration for SSPR and Microsoft Entra multifactor authentication](https://learn.microsoft.com/entra/identity/authentication/concept-registration-mfa-sspr-combined) | [Book 16, Chapter 07 — End-User Training for the Modernized Estate](../books/b16-people/07-end-user-training.md) | Cited |
 | [Create a resilient access control management strategy](https://learn.microsoft.com/entra/identity/authentication/concept-resilient-controls) | [Book 02, Chapter 10 — Migrating and Governing](../books/b02-identity/10-migrating-and-governing.md); [Book 04, Chapter 03 — The Conditional Access Model](../books/b04-access/03-the-conditional-access-model.md); and 1 more | Cited |
 | [Frequently asked questions about SMS and voice retirement](https://learn.microsoft.com/entra/identity/authentication/concept-sms-voice-retirement-faq) | [Book 02, Chapter 10 — Migrating and Governing](../books/b02-identity/10-migrating-and-governing.md) | Covered, not cited |
-| [Passkeys by default and retirement of Microsoft-provided SMS and voice authentication](https://learn.microsoft.com/entra/identity/authentication/concept-sms-voice-retirement) | [Book 02, Chapter 10 — Migrating and Governing](../books/b02-identity/10-migrating-and-governing.md) | Covered, not cited |
+| [Passkeys by default and retirement of Microsoft-provided SMS and voice authentication](https://learn.microsoft.com/entra/identity/authentication/concept-sms-voice-retirement) | [Book 02, Chapter 10 — Migrating and Governing](../books/b02-identity/10-migrating-and-governing.md) | Cited |
 | [Deployment considerations for Microsoft Entra self-service password reset](https://learn.microsoft.com/entra/identity/authentication/concept-sspr-deploy) | [Book 02, Chapter 10 — Migrating and Governing](../books/b02-identity/10-migrating-and-governing.md); [Book 16, Chapter 07 — End-User Training for the Modernized Estate](../books/b16-people/07-end-user-training.md) | Covered, not cited |
 | [Self-service password reset deep dive](https://learn.microsoft.com/entra/identity/authentication/concept-sspr-howitworks) | [Book 15, Chapter 01 — Modernization Succeeds or Fails at the Help Desk](../books/b15-day2-operations/01-the-help-desk-decides.md); [Book 15, Chapter 03 — Intake, Triage and Routing](../books/b15-day2-operations/03-intake-triage-and-routing.md); and 1 more | Cited |
 | [License self-service password reset](https://learn.microsoft.com/entra/identity/authentication/concept-sspr-licensing) | [Book 02, Chapter 10 — Migrating and Governing](../books/b02-identity/10-migrating-and-governing.md); [Book 16, Chapter 07 — End-User Training for the Modernized Estate](../books/b16-people/07-end-user-training.md) | Covered, not cited |
@@ -1854,7 +1854,7 @@ From [MicrosoftDocs/entra-docs](https://github.com/MicrosoftDocs/entra-docs), fo
 | [Archive for Microsoft Entra releases and announcements](https://learn.microsoft.com/entra/fundamentals/whats-new-archive) | [Book 02, Chapter 03 — Active Directory and Entra ID, Side by Side](../books/b02-identity/03-ad-and-entra-side-by-side.md); [Book 02, Appendix C — Identity Assessment Module](../books/b02-identity/appendix-c-identity-assessment-module.md); and 5 more | Cited |
 | [Microsoft Entra Ignite 2025: Key Announcements and Updates](https://learn.microsoft.com/entra/fundamentals/whats-new-ignite-2025) | — | Out of scope |
 | [What's new](https://learn.microsoft.com/entra/fundamentals/whats-new-overview) | — | Out of scope |
-| [Microsoft Entra releases and announcements](https://learn.microsoft.com/entra/fundamentals/whats-new) | [Book 02, Chapter 01 — Why Identity Matters](../books/b02-identity/01-why-identity-matters.md); [Book 02, Chapter 02 — The Structural Problem](../books/b02-identity/02-the-structural-problem.md); and 14 more | Cited |
+| [Microsoft Entra releases and announcements](https://learn.microsoft.com/entra/fundamentals/whats-new) | [Book 02, Chapter 01 — Why Identity Matters](../books/b02-identity/01-why-identity-matters.md); [Book 02, Chapter 02 — The Structural Problem](../books/b02-identity/02-the-structural-problem.md); and 15 more | Cited |
 | [Configure Microsoft Entra agent identities for increased security](https://learn.microsoft.com/entra/fundamentals/zero-trust-ai) | [Book 17, Chapter 06 — Credentials, Least Privilege and Access Policy for AI](../books/b17-ai-identity/06-credentials-and-least-privilege.md) | Covered, not cited |
 | [Security guidance - Monitor and detect cyberthreats](https://learn.microsoft.com/entra/fundamentals/zero-trust-monitor-detect) | [Book 12, Chapter 11 — Detection Engineering and Response Automation](../books/b12-security-operations/11-detection-engineering-and-response.md) | Covered, not cited |
 | [Security guidance - Protect engineering systems](https://learn.microsoft.com/entra/fundamentals/zero-trust-protect-engineering-systems) | [Book 08, Chapter 06 — DNS Identity, Certificates and DNSSEC](../books/b08-ddi/06-dns-identity-and-dnssec.md); [Book 11, Chapter 06 — Beyond Microsoft 365: Networks, Other Clouds and Virtualized Estates](../books/b11-zero-trust/06-beyond-microsoft-365.md) | Cited |
@@ -4245,7 +4245,6 @@ Pages a reviewer marked **not covered** (the workbook should cover the topic and
 | [Microsoft Entra multifactor authentication overview](https://learn.microsoft.com/entra/identity/authentication/concept-mfa-howitworks) | Microsoft Entra, authentication | [Book 02, Chapter 10 — Migrating and Governing](../books/b02-identity/10-migrating-and-governing.md); [Book 16, Chapter 07 — End-User Training for the Modernized Estate](../books/b16-people/07-end-user-training.md) | Entra MFA, Authenticator and authentication-methods policy. |
 | [Microsoft Entra multifactor authentication versions and consumption plans](https://learn.microsoft.com/entra/identity/authentication/concept-mfa-licensing) | Microsoft Entra, authentication | [Book 02, Chapter 10 — Migrating and Governing](../books/b02-identity/10-migrating-and-governing.md); [Book 16, Chapter 07 — End-User Training for the Modernized Estate](../books/b16-people/07-end-user-training.md) | Entra MFA, Authenticator and authentication-methods policy. |
 | [Frequently asked questions about SMS and voice retirement](https://learn.microsoft.com/entra/identity/authentication/concept-sms-voice-retirement-faq) | Microsoft Entra, authentication | [Book 02, Chapter 10 — Migrating and Governing](../books/b02-identity/10-migrating-and-governing.md) | SMS and voice disabled for staff per M-22-09. |
-| [Passkeys by default and retirement of Microsoft-provided SMS and voice authentication](https://learn.microsoft.com/entra/identity/authentication/concept-sms-voice-retirement) | Microsoft Entra, authentication | [Book 02, Chapter 10 — Migrating and Governing](../books/b02-identity/10-migrating-and-governing.md) | SMS and voice disabled for staff per M-22-09. |
 | [Deployment considerations for Microsoft Entra self-service password reset](https://learn.microsoft.com/entra/identity/authentication/concept-sspr-deploy) | Microsoft Entra, authentication | [Book 02, Chapter 10 — Migrating and Governing](../books/b02-identity/10-migrating-and-governing.md); [Book 16, Chapter 07 — End-User Training for the Modernized Estate](../books/b16-people/07-end-user-training.md) | Self-service password reset. |
 | [License self-service password reset](https://learn.microsoft.com/entra/identity/authentication/concept-sspr-licensing) | Microsoft Entra, authentication | [Book 02, Chapter 10 — Migrating and Governing](../books/b02-identity/10-migrating-and-governing.md); [Book 16, Chapter 07 — End-User Training for the Modernized Estate](../books/b16-people/07-end-user-training.md) | Self-service password reset. |
 | [Self-service password reset policies](https://learn.microsoft.com/entra/identity/authentication/concept-sspr-policy) | Microsoft Entra, authentication | [Book 02, Chapter 10 — Migrating and Governing](../books/b02-identity/10-migrating-and-governing.md); [Book 16, Chapter 07 — End-User Training for the Modernized Estate](../books/b16-people/07-end-user-training.md) | Self-service password reset. |
