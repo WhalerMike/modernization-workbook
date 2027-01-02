@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Books 02, 04, 17"
 series-order: 2
 review-status: approved
-reviewed-sha256: 23920c9b4a4bb4c2fb2eccb324fb9ef081f57f058cd43b3c05f0c43e9513d521
-last-reviewed: 2026-12-02
+reviewed-sha256: 1c11f2d3edb3443353f408e83ff3d7428620ba625bf6498a0a032af298c48936
+last-reviewed: 2027-01-01
 ---
 # Module 2: Owners, sponsors and the orphan rule {.unnumbered}
 
@@ -17,6 +17,8 @@ last-reviewed: 2026-12-02
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_NPI_Module_2.pptx) · [▶ Watch](../../presentations/watch.html?v=Training_NPI_Module_2_Narrated) (about 14 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_NPI_Module_2_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-npi-module-2/Training_NPI_Module_2_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-npi-module-2/Training_NPI_Module_2_Narrated.vtt).
 
 **Also:** the chapter's narrated tour, about 11 minutes: [▶ Watch](../../presentations/watch.html?v=DW_NPI_02_Ownership_Orphan_Rule_Narrated).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-npi-02-opening.png){#fig-tr-npi-02-opening fig-alt="Who Answers for This Account? Module 2. Owners can act as the app, so choose them well. Step 1, Check the owners: Two people, both still here. Step 2, None? It is an orphan. Step 3, Make a plan: What to turn off, and when. Step 4, A second person says yes: Then it runs. A guest does not count. Another app does not count. An owner is an enabled person in your own tenant."}
 
 ## Introduction (3 minutes)
 
@@ -65,7 +67,7 @@ Read the workbook chapter in this order:
 - [The orphan rule as a plan](../../project-plans/developer-workbooks/non-person-identity/02-ownership-and-the-orphan-rule.md#the-orphan-rule-as-a-plan): each action, and which ones write.
 - [The separate write path](../../project-plans/developer-workbooks/non-person-identity/02-ownership-and-the-orphan-rule.md#the-separate-write-path): the approved hash, the seven-day limit, the allowed bodies, and why a person, not an app, runs it.
 
-![Every non-person identity has two technical owners, a business approver and a federal sponsor; an owner's HR event starts a transfer, and an identity with no owner is disabled first, then given 30 days to be claimed or retired.](../../images/diagrams/guides/svg/npi-ownership-and-orphan-rule.svg){#fig-npi-ownership-and-orphan-rule fig-alt="A flow diagram. A blue frame labeled Every non-person identity's record holds three blue boxes. Technical owners, two named people: never a service account; they manage configuration and credentials. Business approver, in the registry: and in the app's serviceManagementReference. Sponsor, a federal employee: mastered in HR; answers for purpose and retirement. A violet arrow runs from the technical owners box to a violet box, Owner change: owner's HR mover or leaver event, which starts a transfer at least 10 business days ahead. That box leads to a green box, Transfer: the business approver nominates a successor, and the identity governance office approves. A dashed red arrow labeled none named also runs from the technical owners box to a red box, Orphan, no named owner: reclassified Tier 1; the governance office owns it for now; a ticket opens. An amber arrow leads to an amber box, Disable first, disabled, nothing deleted: once the identity governance officer confirms the finding. That leads to an amber box, 30 days to claim it. From there a green arrow labeled claimed goes to a green box, Claimed: owners named and recorded. A red arrow labeled nobody claims it goes to a red box, Retired: decommission, disable first, then delete."}
+![Every non-person identity has two technical owners, a business approver and a federal sponsor; an owner's HR event starts a transfer, and an identity with no owner is disabled first, then given 30 days to be claimed or retired.](../../images/diagrams/guides/art/npi-impl-owners-and-sponsor.png){#fig-npi-ownership-and-orphan-rule fig-alt="Who Answers for Each Identity? Different people, different jobs. Two owners: They run it. They look after the keys; They must be people; One leaves? One is left. One sponsor: Says why it exists. A federal employee; Not a contractor alone; Says when to end it. The business approver: Says yes to changes. Goes in the record; Not in the Owners list. Why not in the Owners list? Anyone on that list can add a key, and act as the app."}
 
 ## Exercise: Lab 1, fixtures, no tenant (22 minutes)
 

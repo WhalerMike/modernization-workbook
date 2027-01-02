@@ -7,14 +7,16 @@ research-type: training module
 research-book: "Books 02, 13"
 series-order: 15
 review-status: approved
-reviewed-sha256: 2acbd8d4bc26c2421b536df8297103e3f7bf983c7b2839948ce788f1dc7893de
-last-reviewed: 2026-12-02
+reviewed-sha256: 3f603ca3cdd02b0e0b2cdcd80165473fd436fe88f1d6265665695d3f00e13e72
+last-reviewed: 2027-01-01
 ---
 # Module 15: Your first gMSA: set up the forest, then create a new gMSA {.unnumbered}
 
 *Part of the [Non-Person Identity learning path](index.md). The companion guide's [Set it up once](../../books/guides/msa-request-pack.md#msa-standard-setup) and [A new gMSA for a new workload](../../books/guides/msa-request-pack.md#msa-standard-new-gmsa), with workbook Chapters [06](../../project-plans/developer-workbooks/non-person-identity/06-gmsa-dmsa-and-the-kerberos-island.md) and [12](../../project-plans/developer-workbooks/non-person-identity/12-the-managed-service-account-standard.md). About 60 minutes. Take it before Module 8.*
 
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-npi-module-15) · [▶ Watch](../../presentations/watch.html?v=Training_NPI_Module_15_Narrated) (about 12 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_NPI_Module_15_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-npi-module-15/Training_NPI_Module_15_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-npi-module-15/Training_NPI_Module_15_Narrated.vtt).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-npi-15-opening.png){#fig-tr-npi-15-opening fig-alt="Make Your First gMSA: Module 15. Get the forest ready once. Then it is quick. Step 1, One key for the forest: Then wait 10 hours. Step 2, A place for them: And who may make them. Step 3, Make the account: For one app. Step 4, Test each server: It must say 'True' Step 5, Start the app: Nobody types a password. Make only one key for the forest: A second one can break the accounts you already have. The key is the KDS root key."}
 
 ## Introduction (3 minutes)
 
@@ -60,6 +62,8 @@ Read the standard's [Set it up once](../../books/guides/msa-request-pack.md#msa-
 4. **The pipeline's gMSA, `gmsa-msapipe`.** Created by hand once, by the standard, with its own `DL-gMSA-msapipe-Hosts` group of the pipeline's runner hosts, both in `<tier0-service-account-ou>`, then added to `DL-gMSA-Creators`. If its group sat in `<retriever-group-ou>`, the pipeline could add a computer to it, and that computer could then read the pipeline's own password ([recommendation WD-187](../../about/decision-register.md#wd-187)). Every gMSA after it is created by the pipeline through Chapter 06's approved plan.
 
 Notice who does what: a person with Domain Admins does the setup once; after that, nobody needs Domain Admins to create a gMSA.
+
+![Why the forest waits after the key is made.](../../images/diagrams/training/art/tr-npi-15-ten-hours.png){#fig-tr-npi-15-ten-hours fig-alt="Why Wait Ten Hours? Every domain controller needs the key first. Step 1, You make the key: On one server. Step 2, It copies itself: To all the others. Step 3, Now any of them can help: Your app starts. There is a way to skip the wait: Only in a lab with one domain controller. Never in production."}
 
 ## Unit 2: A new gMSA for a new application (10 minutes)
 

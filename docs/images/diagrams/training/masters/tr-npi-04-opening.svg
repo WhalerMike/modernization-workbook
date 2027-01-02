@@ -4,7 +4,8 @@
 <desc id="figure-desc">Set the Rules for Keys: Module 4. The tenant can say no for you. Step 1, Read the rules we have: Do not loosen any. Step 2, Block new passwords: For new apps. Step 3, Limit new certificates: 180 days at most. Step 4, Plan each renewal: With the owner. Apps that already have a password keep working: The rule stops new ones. You still have to replace the old ones.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-npi-04-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/non-person-identity/04-credential-rules.md</fmw:used-in>

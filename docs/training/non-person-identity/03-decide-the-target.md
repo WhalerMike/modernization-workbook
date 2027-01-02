@@ -7,7 +7,7 @@ research-type: training module
 research-book: "Books 02, 04"
 series-order: 3
 review-status: approved
-reviewed-sha256: 20c65f15791cc5f5bee784e8244d3c20b4ff021587750d7136ad28809cad74ac
+reviewed-sha256: a9d1c31b58f0e344b72704393677a4fc996b9999aff3cdfe9089704dc07bc599
 last-reviewed: 2027-01-01
 ---
 # Module 3: Decide each identity's target {.unnumbered}
@@ -17,6 +17,8 @@ last-reviewed: 2027-01-01
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_NPI_Module_3.pptx) · [▶ Watch](../../presentations/watch.html?v=Training_NPI_Module_3_Narrated) (about 13 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_NPI_Module_3_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-npi-module-3/Training_NPI_Module_3_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-npi-module-3/Training_NPI_Module_3_Narrated.vtt).
 
 **Also:** the chapter's narrated tour, about 11 minutes: [▶ Watch](../../presentations/watch.html?v=DW_NPI_03_Migration_Path_Matrix_Narrated).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-npi-03-opening.png){#fig-tr-npi-03-opening fig-alt="Where Should Each One Go? Module 3. Five places, and one short stay. Retire it: Nobody needs it. gMSA or dMSA: It still needs Kerberos. Windows changes the password. Managed identity: It runs in Azure, or on an Arc server. Federated credential: Another system already vouches for it. Certificate: Nothing else fits. Not ready for any of these? It can stay for a short time, with a signed yes and an end date."}
 
 ## Introduction (3 minutes)
 
@@ -64,6 +66,8 @@ Read the workbook chapter in this order:
 - [The proposal (NP2.1)](../../project-plans/developer-workbooks/non-person-identity/03-the-migration-path-matrix-as-code.md#the-proposal-np2.1): matrix rows M01 to M19.
 - [The disposition (D-NP3) and the waves (NP2.2)](../../project-plans/developer-workbooks/non-person-identity/03-the-migration-path-matrix-as-code.md#the-disposition-d-np3-and-the-waves-np2.2): NPI-MAT-01 to -09, and how each wave's rollback is built.
 - [Gate 2](../../project-plans/developer-workbooks/non-person-identity/03-the-migration-path-matrix-as-code.md#gate-2): met only with no open Finding.
+
+![The proposal, the disposition and the gate check are separate.](../../images/diagrams/training/art/tr-npi-03-three-jobs.png){#fig-tr-npi-03-three-jobs fig-alt="Three Jobs, Three Hands: Do not mix them up. Step 1, The table suggests: 'This could be a managed identity' Step 2, The owner decides: One account at a time. Step 3, The security officer checks: Is anything still open? A suggestion is not a decision: Nothing moves until the owner has said so."}
 
 ## Exercise: Lab 1, fixtures, no tenant (20 minutes)
 

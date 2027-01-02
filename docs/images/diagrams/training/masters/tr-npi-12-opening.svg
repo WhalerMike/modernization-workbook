@@ -4,7 +4,8 @@
 <desc id="figure-desc">Move One Account by Hand: Module 12. So you know what the script does. Step 1, Make the new one. Step 2, Test it on each server: It must say &quot;True&quot; Step 3, Switch the service: In one quiet hour. Step 4, Watch for 30 days: Nobody uses the old one? Step 5, Turn the old one off: Delete it much later. It said &quot;False&quot;? Stop. Fix that server before you switch.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-npi-12-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/non-person-identity/12-service-account-migration.md</fmw:used-in>

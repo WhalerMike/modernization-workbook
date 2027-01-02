@@ -4,7 +4,8 @@
 <desc id="figure-desc">Who May Use This Door? Be exact when you trust another system. Too wide: &quot;Anyone from GitHub&quot;. Any project in the world; Could ask to come in. Just right: &quot;This project, this branch&quot;. Only our own pipeline; Nobody else. How do you check? The rule must name the subject, not only the audience. This is the trust policy of an AWS IAM role for GitHub&#x27;s OIDC issuer: a condition on the audience alone is a finding.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-npi-14-who-may-use-this-door</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/non-person-identity/14-workload-identity-across-aws-govcloud-and-oci.md</fmw:used-in>

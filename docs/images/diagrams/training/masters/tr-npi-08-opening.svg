@@ -4,7 +4,8 @@
 <desc id="figure-desc">Some Still Need Kerberos: Module 8. Let Windows look after the password. Step 1, A plain account: A password nobody changes. Step 2, Move it to a gMSA or dMSA: Windows changes it. Step 3, Put it on the island list: With an end date. Step 4, One day, move it off: Then AD can go. This is a stop on the way: These accounts only work while Active Directory is running.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-npi-08-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/non-person-identity/08-gmsa-dmsa-and-the-kerberos-island.md</fmw:used-in>

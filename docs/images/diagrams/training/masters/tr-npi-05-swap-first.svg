@@ -4,7 +4,8 @@
 <desc id="figure-desc">Swap First, Then Remove: So nothing breaks. Step 1, It has the big one: &quot;Every site&quot; Step 2, Add the small one: &quot;Only this site&quot; Step 3, Check it is there: Look again. Step 4, Now take the big one away: The app still works. The other way around? The app stops in the gap between the two.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-npi-05-swap-first</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/non-person-identity/05-least-privilege.md</fmw:used-in>

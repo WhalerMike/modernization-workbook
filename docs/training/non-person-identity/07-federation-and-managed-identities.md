@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Books 02, 04"
 series-order: 7
 review-status: approved
-reviewed-sha256: 88fc20af06c3693f7a4746c6b576a2dbe6cb98498c45082b0ae9ae54da601b30
-last-reviewed: 2026-12-02
+reviewed-sha256: 7966056f8790a118f7ecbb147f3f795d4d586e6e4904d69231f9d5be22524466
+last-reviewed: 2027-01-01
 ---
 # Module 7: Convert to managed identities and federation {.unnumbered}
 
@@ -17,6 +17,8 @@ last-reviewed: 2026-12-02
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_NPI_Module_7.pptx) · [▶ Watch](../../presentations/watch.html?v=Training_NPI_Module_7_Narrated) (about 15 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_NPI_Module_7_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-npi-module-7/Training_NPI_Module_7_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-npi-module-7/Training_NPI_Module_7_Narrated.vtt).
 
 **Also:** the chapter's narrated tour, about 12 minutes: [▶ Watch](../../presentations/watch.html?v=DW_NPI_05_Workload_Federation_Narrated).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-npi-07-opening.png){#fig-tr-npi-07-opening fig-alt="Stop Using Keys at All: Module 7. Let the place it runs speak for it. Step 1, Runs in Azure? Use a managed identity. Step 2, Runs somewhere that gives tokens? Like GitHub. Trust that token. Step 3, Neither? Use a certificate. Then run old and new side by side: For 30 days. Turn the old one off. Do not delete it."}
 
 ## Introduction (3 minutes)
 
@@ -70,7 +72,7 @@ Read the workbook chapter in this order:
 - [The plan](../../project-plans/developer-workbooks/non-person-identity/05-workload-identity-federation-and-managed-identities.md#the-plan): the actions, and the evidence for a clean run *(design guidance for the thresholds)*.
 - [The separate write path](../../project-plans/developer-workbooks/non-person-identity/05-workload-identity-federation-and-managed-identities.md#the-separate-write-path): the approved hash, one write at a time, never a `DELETE`, and a person with Cloud Application Administrator and Managed Identity Contributor.
 
-![A federated credential in use: Entra ID swaps the workload's own token for an access token only when issuer, subject and audience match exactly, and the old credential stays on for a 30-day parallel run.](../../images/diagrams/guides/svg/npi-federated-credential-exchange.svg){#fig-npi-federated-credential-exchange fig-alt="Sequence diagram with four participants: the workload (a GitHub Actions job, Kubernetes pod or other OIDC host), the external issuer (the platform's own identity provider), Microsoft Entra ID (an app registration or user-assigned managed identity), and the protected resource (Microsoft Graph, Azure or another Entra-protected API). A violet note says that before the credential is created, the program compares its issuer, subject and audience with what the workload will present, tests the exchange against a fake, and then creates it one write at a time. Step 1: the workload requests a token from the external issuer. Step 2: the issuer returns a token carrying iss, sub and aud. Step 3: the workload sends Entra ID a client credentials request with that token as the assertion. Step 4, a blue note over Entra ID and the resource: Entra ID matches the token to the federated credential, issuer to iss, subject to sub, and audience to api://AzureADTokenExchange, exactly and case for case, and validates the token against the issuer's OIDC URL. Step 5: Entra ID returns an access token to the workload. Step 6: the workload calls the protected resource with the access token. A red note says a wrong subject is accepted at creation without error and only the exchange fails, and that a new credential may fail with AADSTS70021 for a few minutes while it propagates. An amber frame labeled Parallel run, 30 days (program) holds two notes. First, the legacy account or secret stays enabled while the new identity's sign-ins in Entra ID and the legacy account's logons on the domain controllers are watched. Second, after a clean 30 days and the owner's approval the legacy account is disabled, never deleted, and a secret is removed only after the new credential has carried production traffic."}
+![A federated credential in use: Entra ID swaps the workload's own token for an access token only when issuer, subject and audience match exactly, and the old credential stays on for a 30-day parallel run.](../../images/diagrams/training/art/tr-npi-07-three-must-match.png){#fig-npi-federated-credential-exchange fig-alt="Three Things Must Match: Letter for letter. Even capital letters. Who made the token? The issuer. Who is it for? The subject: this repository, this branch. Who will read it? The audience: Microsoft Entra. 'Production' is not 'production': Entra saves it with no error. It fails later, when the app tries to sign in. So test it before you make it: Compare it with the token the app will really send. A federated credential works by token exchange: the workload presents a token from its own platform, Microsoft Entra ID checks the issuer, the subject and the audience, and returns an access token. No secret is stored."}
 
 ## Exercise: Lab 1, fixtures, no tenant (20 minutes)
 

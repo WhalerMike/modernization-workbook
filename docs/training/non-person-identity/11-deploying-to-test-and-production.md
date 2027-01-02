@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Books 02, 04"
 series-order: 11
 review-status: approved
-reviewed-sha256: 3cb75746a7a0ff372665801d2c3602bdba2de7b8f017d00cbee50ed2f20f5cfe
-last-reviewed: 2026-12-02
+reviewed-sha256: e5bf1a40f951d8e74228c302acad3ea56122a5a1d1384ae1bf4e3836aec4bc5b
+last-reviewed: 2027-01-01
 ---
 # Module 11: Deploy to test, then production {.unnumbered}
 
@@ -22,6 +22,8 @@ last-reviewed: 2026-12-02
 ## Chapter 11 is approved, not run against a live tenant
 Chapter 11 is approved, but **nobody has run its runbook against a live tenant, subscription or forest** ([status](../../project-plans/developer-workbooks/non-person-identity/11-deploying-to-test-and-production.md#status-a-runbook-nobody-has-run-against-a-live-tenant)). Its deploy scripts are tested against fictional tenants served by a fake, and their dry-run output is real. Every live result in the chapter is labeled **Expected**. This module's Lab 1 runs only the dry run.
 :::
+
+![The module in one picture.](../../images/diagrams/training/art/tr-npi-11-opening.png){#fig-tr-npi-11-opening fig-alt="Now Do It for Real: Module 11. First in test. Then in production. Step 1, Safe to start? Look, change nothing. Step 2, Do it in test: The risky part goes last. Step 3, Undo it, on purpose: So you know you can. Step 4, Go, or no go? People sign. Step 5, Production: One ring at a time. Nobody has run this on a live tenant yet: What you see in the lab comes from a practice copy."}
 
 ## Introduction (3 minutes)
 

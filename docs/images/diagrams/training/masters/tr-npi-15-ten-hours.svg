@@ -4,7 +4,8 @@
 <desc id="figure-desc">Why Wait Ten Hours? Every domain controller needs the key first. Step 1, You make the key: On one server. Step 2, It copies itself: To all the others. Step 3, Now any of them can help: Your app starts. There is a way to skip the wait: Only in a lab with one domain controller. Never in production.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-npi-15-ten-hours</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/non-person-identity/15-your-first-gmsa.md</fmw:used-in>

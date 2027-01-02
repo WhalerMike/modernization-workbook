@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Books 02, 04, 17"
 series-order: 10
 review-status: approved
-reviewed-sha256: 4d807f0183c09dff97bea293fb01d9f3703776b2cf3d161b63f749cb92a00b36
-last-reviewed: 2026-12-06
+reviewed-sha256: 96d6ce169be9064d49c90e7c1072c714bcd898bbae5605dc71ac66d7a7c23539
+last-reviewed: 2027-01-01
 ---
 # Module 10: Find drift and file the evidence {.unnumbered}
 
@@ -17,6 +17,8 @@ last-reviewed: 2026-12-06
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_NPI_Module_10.pptx) · [▶ Watch](../../presentations/watch.html?v=Training_NPI_Module_10_Narrated) (about 16 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_NPI_Module_10_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-npi-module-10/Training_NPI_Module_10_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-npi-module-10/Training_NPI_Module_10_Narrated.vtt).
 
 **Also:** the chapter's narrated tour, about 11 minutes: [▶ Watch](../../presentations/watch.html?v=DW_NPI_10_Drift_Evidence_Narrated).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-npi-10-opening.png){#fig-tr-npi-10-opening fig-alt="Did Anything Change? Module 10. Keep it true, and prove it. Step 1, The list we agreed on: Someone signed it. Step 2, The list today: Read it again. Step 3, What is different? A new key? A lost owner? Step 4, Send the proof: To the security officer. Never compare with a list nobody approved: Or you will call a mistake 'normal'"}
 
 ## Introduction (3 minutes)
 
@@ -68,12 +70,14 @@ Read the workbook chapter in this order:
 - [The register drift findings](../../project-plans/developer-workbooks/non-person-identity/10-drift-and-evidence.md#the-register-drift-findings): NPI-DRF-01 to -09, and what "inside the pipeline" means.
 - [The review cycle](../../project-plans/developer-workbooks/non-person-identity/10-drift-and-evidence.md#the-review-cycle) and [the annual vintage comparison](../../project-plans/developer-workbooks/non-person-identity/10-drift-and-evidence.md#the-annual-vintage-comparison).
 
-![The drift loop from Book 13, Chapter 06: observed state is compared with the approved, versioned record, classified, given a severity and acted on within the ladder's ceiling.](../../images/diagrams/b13-governance/svg/ch06-drift-pipeline.svg){#fig-ch06-drift-pipeline fig-alt="At the top, a green authoritative record card, desired state at a known version, and a slate observed state card, collected by adapters, read-only, both feed a violet compare and classify card: schema, semantic, provenance, authorization or identity, with severity P1 to P4 from the class and whether the claim is in active use. From it a red arrow leads to a red card, P1 halt and alert, never auto-remediated, a named role decides; and another arrow leads to an amber card, P2 to P4 on the clock, action up to the operation class's ladder ceiling. The amber card branches to three pills: L2 Advise, plan only; L3 Gated actuation, the default ceiling; and with a dashed arrow L4 Autonomous, enumerated classes only. The P1 card and all three pills lead to a blue remediation contract card: class, severity, timestamps, action, evidence and escalation path, written to the evidence chain."}
+![The drift loop from Book 13, Chapter 06: observed state is compared with the approved, versioned record, classified, given a severity and acted on within the ladder's ceiling.](../../images/diagrams/b13-governance/art/ch06-drift-pipeline.png){#fig-ch06-drift-pipeline fig-alt="What the drift engine does: compare, sort, act and write it down. How it should be comes from the record at a known version. How it is comes from the systems, read without touching them. Compare, and sort what is different: which of the five kinds is it, and is it in use right now? P1, critical: stop and call a person; the machine never fixes these by itself. P2 to P4: fix it within the limits set for that job; most need a yes first, and a few listed ones do not. Write it down every time in a remediation contract: what it was, when, what was done, the proof, and who to call next."}
 
 ## Unit 3: What the ISSO receives (8 minutes)
 
 - [The package and the chain](../../project-plans/developer-workbooks/non-person-identity/10-drift-and-evidence.md#the-package-and-the-chain): what the packager checks before it writes, and why it doesn't sign.
 - [What the ISSO receives](../../project-plans/developer-workbooks/non-person-identity/10-drift-and-evidence.md#what-the-isso-receives): the period, the controls table and the Gate 7 table.
+
+![How the evidence packages are chained.](../../images/diagrams/training/art/tr-npi-10-fingerprints.png){#fig-tr-npi-10-fingerprints fig-alt="How Do You Know Nobody Changed It? Each package carries a fingerprint. Step 1, Monday: Files and their fingerprint. Step 2, Tuesday: Its own, and Monday's. Step 3, Wednesday: Its own, and Tuesday's. Change one letter on Monday: Its fingerprint no longer matches. Everyone can see it. The security officer can check it alone: With a simple tool, and without asking you."}
 
 ## Exercise: Lab 1, fixtures, no tenant (30 minutes)
 

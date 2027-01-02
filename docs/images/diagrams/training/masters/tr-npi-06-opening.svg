@@ -4,7 +4,8 @@
 <desc id="figure-desc">Say Where an App Can Sign In From: Module 6. This rule can only block. Step 1, Name the apps: One by one, not by group. Step 2, Only report: It writes down what it would block. Step 3, A person reads the report: Is every app clear? Step 4, Turn it on: One small ring at a time. An app was going to be blocked? Do not turn it on. Find out why first.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-npi-06-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/non-person-identity/06-conditional-access.md</fmw:used-in>

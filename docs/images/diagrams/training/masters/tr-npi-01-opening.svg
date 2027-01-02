@@ -4,7 +4,8 @@
 <desc id="figure-desc">First, Find Them All: Module 1. Look everywhere. Change nothing. Step 1, Active Directory: Old service accounts. Step 2, Entra ID and Azure: Apps and managed identities. Step 3, One list: Owner, keys, risk. Step 4, A first idea: Where could each one go? You decide nothing yet: The list is always longer than you think.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-npi-01-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/non-person-identity/01-inventory.md</fmw:used-in>

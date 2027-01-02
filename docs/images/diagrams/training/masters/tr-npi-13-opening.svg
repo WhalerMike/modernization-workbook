@@ -4,7 +4,8 @@
 <desc id="figure-desc">The Same Way, Every Time: Module 13. People decide. Machines do the steps. Step 1, Someone asks: In one place. Step 2, Someone says yes: For every request. Step 3, A script makes it: With the same settings. Step 4, It is checked again: Every few months. Step 5, Nobody needs it? Turn it off. Why a script? It does not skip a step, and it writes down what it did.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-npi-13-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/non-person-identity/13-the-managed-service-account-standard.md</fmw:used-in>

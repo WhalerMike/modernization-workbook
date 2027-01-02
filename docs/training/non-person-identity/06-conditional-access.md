@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Books 02, 04"
 series-order: 6
 review-status: approved
-reviewed-sha256: a0fe97a9cfb0086128ea7deca4c6c03d9e603a7e61aa7391feea6970f1a7ec1b
-last-reviewed: 2026-12-02
+reviewed-sha256: 7c82097cf5e7ca7672772d0fa6521ca8bc2f9f8211390b8fe1e9bf9d76d50525
+last-reviewed: 2027-01-01
 ---
 # Module 6: Conditional Access for workload identities {.unnumbered}
 
@@ -17,6 +17,8 @@ last-reviewed: 2026-12-02
 **Watch:** the narrated deck for this module: [Deck](https://github.com/WhalerMike/modernization-workbook/releases/download/edition-2026.12.4/Training_NPI_Module_6.pptx) · [▶ Watch](../../presentations/watch.html?v=Training_NPI_Module_6_Narrated) (about 15 minutes, captions) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_NPI_Module_6_Narrated.mp4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-npi-module-6/Training_NPI_Module_6_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-npi-module-6/Training_NPI_Module_6_Narrated.vtt).
 
 **Also:** the chapter's narrated tour, about 11 minutes: [▶ Watch](../../presentations/watch.html?v=DW_NPI_08_Workload_CA_Narrated).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-npi-06-opening.png){#fig-tr-npi-06-opening fig-alt="Say Where an App Can Sign In From: Module 6. This rule can only block. Step 1, Name the apps: One by one, not by group. Step 2, Only report: It writes down what it would block. Step 3, A person reads the report: Is every app clear? Step 4, Turn it on: One small ring at a time. An app was going to be blocked? Do not turn it on. Find out why first."}
 
 ## Introduction (3 minutes)
 
@@ -73,7 +75,7 @@ Read the workbook chapter in this order:
 - [The sign-in reader](../../project-plans/developer-workbooks/non-person-identity/08-conditional-access-for-workload-identities.md#the-sign-in-reader): the beta filter, the header for report-only results, and the four statuses.
 - [Least privilege](../../project-plans/developer-workbooks/non-person-identity/08-conditional-access-for-workload-identities.md#least-privilege): three tasks, three sets of permissions.
 
-![A workload identity Conditional Access policy reaches only single-tenant service principals assigned directly, blocks on location or service principal risk, and is enforced only after report-only, a sign-in review and the CISO's decision.](../../images/diagrams/guides/svg/npi-workload-conditional-access.svg){#fig-npi-workload-conditional-access fig-alt="A diagram in three bands. The top band is a slate frame labeled Who a workload identity policy can target. It holds three boxes. A red box, Not covered: managed identity, governed by role assignments and access reviews. A blue box in the middle, In scope: single-tenant service principal, registered in this tenant and assigned directly, not through a group. A red box, Not covered: Microsoft, SaaS and multitenant apps. Two blue arrows run from the in-scope box down to two blue boxes. Condition, Location: block outside the networks it runs from (CA015). Condition, Service principal risk: block at high risk from ID Protection (CA037). A line of text below them reads: Block is the only grant control. Creating or changing these policies needs Workload ID Premium. The bottom band is four numbered boxes joined by arrows, left to right. 1, Report-only (amber): every policy is created this way. 2, Sign-in review (violet): service principal sign-ins, at least 14 days. 3, CISO decision (amber): D-NP5, enforce, extend, or enforce with exclusions. 4, Enforce (green): ring by ring, each after the one before."}
+![A workload identity Conditional Access policy reaches only single-tenant service principals assigned directly, blocks on location or service principal risk, and is enforced only after report-only, a sign-in review and the CISO's decision.](../../images/diagrams/guides/art/npi-impl-conditional-access-limits.png){#fig-npi-workload-conditional-access fig-alt="What Conditional Access Can Do for an App: Less than it can do for a person. It can: Block it from unknown places (By IP address); Block it when it looks risky (Entra ID watches for that); Just watch first (Report-only). It cannot: Ask it for a second factor (It is not a person); Cover managed identities (Or apps from other companies); Work through a group (Pick each app by itself). You need Workload ID Premium: We start with the riskiest apps. It covers single-tenant service principals that are registered in your own tenant."}
 
 ## Exercise: Lab 1, fixtures, no tenant (25 minutes)
 
