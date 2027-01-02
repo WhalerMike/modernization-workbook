@@ -335,6 +335,14 @@ Entra CBA is a relying party, not a CA ([Book 02, Chapter 04](../b02-identity/04
 
 Required high affinity, Require CRL validation and CA scoping each block sign-ins they don't recognize, so none of them is switched on tenant-wide in one step. They roll out with the CBA pilot in [Chapter 06](06-device-and-user-certificates.md#staged-rollout), whose rings, emergency access exclusion and backout triggers apply to each. The authority for all four is Microsoft-recommended, from the Learn pages cited; none is a federal mandate in its own right, though they support the phishing-resistant authentication M-22-09 asks for ([Chapter 09](09-federal-workforce-credentials.md)).
 
+## Key takeaways
+
+1. The CA you're leaving has to be well defended until the day it's gone.
+2. Fix and verify every Critical and High misconfiguration before any certificate workload migrates.
+3. CA auditing is off by default, and it needs two settings. Neither works without the other.
+4. Remove every template that no remaining workload needs.
+5. Cloud PKI removes much of the old attack surface and adds an administrative one of its own.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 02 — What AD CS Holds Up](02-what-ad-cs-holds-up.md) · [Book index](index.md) · [Next: Chapter 04 — The Target PKI: Cloud PKI, AD CS and Federal PKI →](04-the-target-pki.md)

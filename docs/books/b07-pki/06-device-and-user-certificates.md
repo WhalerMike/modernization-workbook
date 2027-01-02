@@ -428,6 +428,14 @@ Many agencies run AD FS only to do certificate authentication. Entra CBA removes
 
 The device side leaves a list of certificates Intune can't deliver: domain controllers, LDAPS, NPS and other servers. The user side leaves a set of CAs Entra ID must trust and CRLs it must reach. [Chapter 07](07-coexistence-and-migration.md) runs both AD CS and the cloud issuers side by side while those lists shrink, and sequences the cutover. For the lifecycle and token context behind CBA, see the Federal Compliance book on [certificates, tokens and cryptographic identity](https://github.com/WhalerMike/modernization-workbook/blob/main/docs/compliance/Vol_I_Book_03_Certificates_Tokens_Cryptographic_Identity.md).
 
+## Key takeaways
+
+1. Intune puts certificates on devices. Entra ID decides whether a certificate proves who someone is. Each fails differently.
+2. Deploy the trusted certificate profile first, because every other profile depends on it.
+3. With SCEP, the private key never leaves the device. With PKCS, the connector server generates it.
+4. A key stored in a TPM and a key attested by a TPM are different claims.
+5. Domain controllers, LDAPS, NPS and other servers need another way to get certificates, because Intune can't deliver theirs.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 05 — Who Owns the Certificate Estate](05-who-owns-the-certificate-estate.md) · [Book index](index.md) · [Next: Chapter 07 — Coexistence and Migration →](07-coexistence-and-migration.md)

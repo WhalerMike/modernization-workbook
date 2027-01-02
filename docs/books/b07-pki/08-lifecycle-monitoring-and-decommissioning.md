@@ -374,6 +374,14 @@ The control text below is NIST SP 800-53 Rev. 5.[^c08-sp80053] The evidence colu
 | SC-17(a) | Issue certificates under an organization-defined certificate policy, or obtain them from an approved service provider | The approved certificate policy; the published-template inventory against it; CA audit events 4886, 4887 and 4888; CLM issuance records; Federal PKI as the approved provider for PIV |
 | SC-17(b) | Include only approved trust anchors in managed trust stores | Entra trust store exports and audit logs; Intune trusted certificate profiles; Group Policy-published roots; NTAuthCertificates contents; trust store drift findings |
 
+## Key takeaways
+
+1. A certificate estate fails at its next expiry or its next stale CRL.
+2. Public TLS lifetimes are falling to 47 days, so manual renewal won't keep up.
+3. Revocation fails silently. Relying parties trust a certificate until they fetch a newer CRL.
+4. Whoever holds the private key of an application credential is the application.
+5. Retire only the CAs and role services that no longer serve a retained certificate class.
+
 ## Where to go next
 
 - [Appendix A — Cloud PKI and CBA Deployment Checklists](appendix-a-deployment-checklists.md) turns this book into task lists with owners.

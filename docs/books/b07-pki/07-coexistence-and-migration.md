@@ -319,6 +319,14 @@ A finding this page addresses is ready for closure when every applicable state h
 
 For the federal policy context behind the move to phishing-resistant, certificate-based sign-in, see the Federal Compliance book on [certificates, tokens and cryptographic identity](https://github.com/WhalerMike/modernization-workbook/blob/main/docs/compliance/Vol_I_Book_03_Certificates_Tokens_Cryptographic_Identity.md).
 
+## Key takeaways
+
+1. For most of the migration, both PKIs are in production.
+2. Most coexistence outages are revocation outages, so every CRL has to be reachable from wherever its certificates are checked.
+3. Don't revoke early. Existing certificates renew as before until their population moves.
+4. Each wave has an entry gate, an exit gate and a rollback that has been rehearsed.
+5. No rollback depends on a component that the same wave retires.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 06 — Device and User Certificates: Intune and Entra CBA](06-device-and-user-certificates.md) · [Book index](index.md) · [Next: Chapter 08 — Lifecycle, Monitoring and Decommissioning →](08-lifecycle-monitoring-and-decommissioning.md)

@@ -184,6 +184,13 @@ Two facts from the vendor documentation and the FedRAMP Marketplace shape how th
 - **Its CA account is privileged.** To enroll through a Microsoft CA, Certificate Manager, Self-Hosted uses an account with Read, Issue and Manage Certificates, and Request Certificates permissions on the CA.[^c04-tpf-msca] Issue and Manage Certificates is the AD CS certificate-manager right, so the account falls under the ESC7 review in [Chapter 03](03-hardening-what-stays.md), and [Chapter 05](05-who-owns-the-certificate-estate.md) scopes it.
 - **The SaaS edition has no FedRAMP listing.** In the FedRAMP Marketplace dataset as of October 20, 2026, Palo Alto Networks' authorized packages for the identity platform it acquired, now named Idira, cover privileged access management, access management and endpoint privilege management. None of them is Certificate Manager or Next-Generation Trust Security.[^c04-fedramp] Until a certificate-management package is authorized, the workbook recommends deploying **Certificate Manager, Self-Hosted** inside the agency's own authorization boundary, alongside the CAs it manages. That's the workbook's recommendation, to be revisited when the Marketplace changes.
 
+## Key takeaways
+
+1. No single product replaces AD CS. The target uses several issuers, each for the subjects only it can serve.
+2. Cloud PKI issues to managed devices. AD CS stays for what's anchored in the domain.
+3. PIV certificates come from the Federal PKI, and the migration doesn't change their issuer.
+4. Server, public TLS and appliance certificates need a lifecycle platform of their own.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Chapter 03 — Hardening What Stays](03-hardening-what-stays.md) · [Book index](index.md) · [Next: Chapter 05 — Who Owns the Certificate Estate →](05-who-owns-the-certificate-estate.md)

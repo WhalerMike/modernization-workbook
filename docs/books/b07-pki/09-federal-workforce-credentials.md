@@ -291,6 +291,12 @@ Controls are NIST SP 800-53 Rev. 5 (release 5.2.0), all in the Moderate baseline
 
 Key Security Indicators are FedRAMP 20x indicators for cloud service providers: the agency aligns these records with what Microsoft and its other providers report against them for their own offerings, and doesn't report KSIs itself ([Book 00, Appendix B](../b00-orientation/appendix-b-engagement-archetype.md)). HSPD-12, FIPS 201-3, M-19-17 and M-22-09 have no indicator of their own; they're met through the controls in the same rows.
 
+## Key takeaways
+
+1. The cloud doesn't replace the federal workforce credential. It's one more place the agency accepts it.
+2. Every place that accepts the credential has to stop the day the card ends.
+3. SP 800-63-4 measures identity proofing, authentication and federation separately.
+
 ## Where to go next
 
 - [Book 03, Chapter 09](../b03-hr-identity/09-credentials-and-certificates.md) runs the credential through joiner, mover and leaver, including the contractor path.
