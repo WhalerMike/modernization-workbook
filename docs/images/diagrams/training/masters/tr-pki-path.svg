@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Certificates Do Not Move With the Folder: Seven modules, about 6 hours 20 minutes with the first labs. Part 1, Know: Modules 1 and 2. What do we have?; Fix what has to stay. Part 2, Plan: Module 3. Four makers; Who renews each one? Part 3, Move: Modules 4 and 5. PCs and people; Old and new, side by side. Part 4, Finish: Modules 6 and 7. Renew by itself; Turn the old one off; ID cards. What makes it hard: They fail on their own clock (Months after the move, when the old one runs out). A certificate keeps working until its last day. Then it stops.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-pki-path</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/pki/index.md</fmw:used-in>

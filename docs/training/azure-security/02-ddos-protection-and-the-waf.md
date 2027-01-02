@@ -7,14 +7,16 @@ research-type: training module
 research-book: "Book 10"
 series-order: 2
 review-status: approved
-reviewed-sha256: b69b9a2f5027b957e96481c5ae69907c35a60f50d50d4faed21fc0b1b939fc23
-last-reviewed: 2026-12-02
+reviewed-sha256: d13242552eebe40b74e3d16747a701f77943a226780d3afc199cc29f6887cac4
+last-reviewed: 2027-01-01
 ---
 # Module 2: DDoS protection and the web application firewall {.unnumbered}
 
 *Part of the [Azure Security Engineering learning path](index.md). Guide [Step 3](../../books/guides/azure-security-implementation.md#step-3-ddos-protection) and [Step 4](../../books/guides/azure-security-implementation.md#step-4-web-application-firewall). About 50 minutes, plus the lab.*
 
 **Watch:** the narrated deck for this module (about 13 minutes, captions): [▶ Watch](../../presentations/watch.html?v=Training_AZS_Module_2_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_AZS_Module_2_Narrated.mp4) · [Deck source](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-azs-module-2) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-azs-module-2/Training_AZS_Module_2_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-azs-module-2/Training_AZS_Module_2_Narrated.vtt). The deck files join the next edition.
+
+![The module in one picture.](../../images/diagrams/training/art/tr-azsec-02-opening.png){#fig-tr-azsec-02-opening fig-alt="Two Kinds of Attack, Two Shields: Module 2. You need both. A flood: Too much traffic. DDoS protection stops it; It does not read the request. A bad request: It looks normal, but it is not. The web firewall reads it; And stops it. Want to test the flood shield? Only through a partner Microsoft has approved, and only on your own addresses."}
 
 ## Introduction (3 minutes) {#azs-m2-introduction}
 
@@ -73,6 +75,8 @@ Read the DDoS and WAF rows of the guide's [availability table](../../books/guide
 On other clouds, the guide's [comparison](../../books/guides/azure-security-implementation.md#other-clouds) names AWS Shield and AWS WAF, Google Cloud Armor, and OCI WAF as a regional policy on a load balancer or at the edge; DDoS protection on Oracle Cloud Infrastructure isn't compared there.
 
 **Watch.** The guide's narrated deck covers this module in slides 9 and 10, *DDoS protection on every public IP* and *the WAF, from detection to prevention*. [▶ Watch the guide's video](../../presentations/watch.html?v=Guide_Azure_Security_Narrated), or read  in the [script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/guide-azure-security/Guide_Azure_Security_Narration_Script.md).
+
+![Detection mode and prevention mode.](../../images/diagrams/guides/art/azsec-watching-is-not-stopping.png){#fig-azsec-watching-is-not-stopping fig-alt="Watching Is Not Stopping: Your web firewall has two settings. Detection: It writes it down. The bad request still gets in; Good for the first weeks. Prevention: It stops it. The bad request goes no further; This is the goal. Tune it, then switch: Let good requests through first. This is Azure Web Application Firewall."}
 
 ## Exercise: Lab 1, fixtures, no subscription {#azs-m2-lab-1}
 

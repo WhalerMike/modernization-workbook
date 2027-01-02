@@ -7,14 +7,16 @@ research-type: training module
 research-book: "Book 10"
 series-order: 4
 review-status: approved
-reviewed-sha256: 851d125802150fd224315d41f808969b3b9700824fd42cb489664a1c0c691821
-last-reviewed: 2026-11-28
+reviewed-sha256: 5584d69232a21f890684a0b3c18c6efd648011503049692f3deaf0beeaaaf013
+last-reviewed: 2027-01-01
 ---
 # Module 4: Private Link, DNS and Key Vault {.unnumbered}
 
 *Part of the [Azure Security Engineering learning path](index.md). Guide [Step 7](../../books/guides/azure-security-implementation.md#step-7-private-link-and-dns) and [Step 8](../../books/guides/azure-security-implementation.md#step-8-managed-identities-and-key-vault). About 50 minutes, plus the lab.*
 
 **Watch:** the narrated deck for this module (about 11 minutes, captions): [▶ Watch](../../presentations/watch.html?v=Training_AZS_Module_4_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_AZS_Module_4_Narrated.mp4) · [Deck source](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-azs-module-4) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-azs-module-4/Training_AZS_Module_4_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-azs-module-4/Training_AZS_Module_4_Narrated.vtt). The deck files join the next edition.
+
+![The module in one picture.](../../images/diagrams/training/art/tr-azsec-04-opening.png){#fig-tr-azsec-04-opening fig-alt="Take It Off the Internet: Module 4. Storage, databases, and the key vault. Step 1, Give it an inside address. Step 2, Tell your DNS: Or nobody will find it. Step 3, Close the public door: After the inside one works. Step 4, Try from outside: It must say no. Think a key was stolen? Make a new one and move the apps to it first. Turn the old one off last."}
 
 ## Introduction (3 minutes) {#azs-m4-introduction}
 
@@ -55,7 +57,7 @@ Read the guide's [Step 7](../../books/guides/azure-security-implementation.md#st
 - **Public access off** once the private path works; for Key Vault, the firewall's default action is deny.
 - **The exfiltration path.** Traffic to a private endpoint can bypass the firewall; where inspection is required, Learn's troubleshooting route sends the endpoint's /32 through it.
 
-![Why name resolution decides whether a private endpoint works, from Book 08, Chapter 07: every origin forwards the service's public zone to one resolution point inside Azure.](../../images/diagrams/b08-ddi/svg/ch07-private-endpoint-forwarding.svg){#fig-ch07-private-endpoint-forwarding fig-alt="On-premises resolvers, a Route 53 VPC Resolver outbound rule, a Cloud DNS forwarding zone and the branch SD-WAN path all forward the service's public zone, such as blob.core.windows.net, to the Azure DNS Private Resolver inbound endpoint, which answers from the Private DNS zone privatelink.blob.core.windows.net linked to its virtual network with the private endpoint address."}
+![Why name resolution decides whether a private endpoint works, from Book 08, Chapter 07: every origin forwards the service's public zone to one resolution point inside Azure.](../../images/diagrams/b08-ddi/art/ch07-private-endpoint-forwarding.png){#fig-ch07-private-endpoint-forwarding fig-alt="For a private endpoint, every origin forwards the service's public name, such as blob.core.windows.net, to the Azure DNS Private Resolver inbound endpoint: on premises through conditional forwarders at the agency resolvers, AWS through a Route 53 outbound rule in the VPC Resolver, Google Cloud through a forwarding zone in Cloud DNS, and the branch SD-WAN path through the agency resolver. The resolver answers from the private DNS zone privatelink.blob.core.windows.net, linked to its network, with the private address, so traffic stays private."}
 
 ## Unit 2: Key Vault (12 minutes) {#azs-m4-unit-2}
 
@@ -73,6 +75,8 @@ Read the Private Link and Key Vault rows of the guide's [availability table](../
 On other clouds, the guide's [comparison](../../books/guides/azure-security-implementation.md#other-clouds) names Google Cloud's Private Service Connect and OCI private endpoints, a private IP in a VCN subnet for an Oracle service; AWS PrivateLink isn't compared there.
 
 **Watch.** The guide's narrated deck covers this module in slides 13 and 14, *Private Link works only if DNS does* and *vaults behind RBAC, with purge protection*. [▶ Watch the guide's video](../../presentations/watch.html?v=Guide_Azure_Security_Narrated), or read  in the [script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/guide-azure-security/Guide_Azure_Security_Narration_Script.md).
+
+![How a private endpoint changes the answer DNS gives.](../../images/diagrams/guides/art/azsec-private-road.png){#fig-azsec-private-road fig-alt="Same Name, Private Road: How to take the public door away. Step 1, Your server asks: 'Where is my storage?' Step 2, Your own DNS answers: With an inside address. Step 3, It stays inside: It never touches the internet. Forgot the DNS part? It still gets the public address, and now that is closed. This is Private Link with a private DNS zone."}
 
 ## Exercise: Lab 1, fixtures, no subscription {#azs-m4-lab-1}
 

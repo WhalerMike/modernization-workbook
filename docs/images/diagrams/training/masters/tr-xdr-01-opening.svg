@@ -4,7 +4,8 @@
 <desc id="figure-desc">Is It Really On? Module 1. Check every PC, not just the list. Step 1, Who may see it? Roles you turn on when you need them. Step 2, Put it on the PCs: Intune sends it out. Step 3, Ask each one: &quot;Are you there?&quot; Step 4, Keep the answer: With the date. Some features are not in GCC yet: Write that down. It is not a failure.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-xdr-01-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/defender-xdr/01-architecture-access-and-onboarding.md</fmw:used-in>

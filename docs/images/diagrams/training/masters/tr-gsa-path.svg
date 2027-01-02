@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. A Network That Knows Who You Are: Six modules. About 4 hours 35 minutes of reading, plus labs in a test tenant. Part 1, Get ready: Modules 1 and 2. Which parts do we want?; Turn on the logs first; Put the app on each PC. Part 2, Sign-in: Module 3. Only from our own path; Only to our own tenant. Part 3, Apps and web: Modules 4 and 5. One door for each app; Safer web. Part 4, Move: Module 6. A few people at a time; Know how to go back; Keep the proof. A VPN asks one question: &quot;Are you on the network?&quot; (This asks who you are, on which PC, and for which app). Turn nothing on that blocks until you can see what it would block.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-gsa-path</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/global-secure-access/index.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">One Way In, One Way Out: Module 3. Nothing goes around. Step 1, Someone comes in: From the internet. Step 2, The front door: Checks them. Step 3, Your app: Answers only the front door. Step 4, The way out: One firewall checks it. Trusting the front door&#x27;s address is not enough: Every customer shares those addresses. Check the ID too. The ID is the X-Azure-FDID header, checked together with the AzureFrontDoor.Backend service tag where Private Link is not supported.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-azsec-03-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/azure-security/03-the-edge-and-the-egress.md</fmw:used-in>

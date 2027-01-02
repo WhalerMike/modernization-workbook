@@ -4,7 +4,8 @@
 <desc id="figure-desc">Let the Machine Remember: Module 6. People forget dates. PCs and people: Intune renews them. Domain controllers: The old maker renews them. Servers, network gear, websites: The certificate tool renews them. ID cards and signing keys: People do these, on a schedule. Website certificates will last 47 days at most: Nobody can keep up with that by hand.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-pki-06-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/pki/06-lifecycle-monitoring-and-decommissioning.md</fmw:used-in>

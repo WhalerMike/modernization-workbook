@@ -7,14 +7,16 @@ research-type: training module
 research-book: "Book 10"
 series-order: 3
 review-status: approved
-reviewed-sha256: 32907cd5181f50b4f55a90aac9860d035676b69310fb3af672ef57e6629d46d1
-last-reviewed: 2026-11-28
+reviewed-sha256: 33a5880043200c51f5e7dd7206ae706eef0d9473f74f5772a57615658cd43d21
+last-reviewed: 2027-01-01
 ---
 # Module 3: The edge and the egress {.unnumbered}
 
 *Part of the [Azure Security Engineering learning path](index.md). Guide [Step 5](../../books/guides/azure-security-implementation.md#step-5-front-door-and-application-gateway) and [Step 6](../../books/guides/azure-security-implementation.md#step-6-firewall-and-segmentation). About 55 minutes, plus the lab.*
 
 **Watch:** the narrated deck for this module (about 13 minutes, captions): [▶ Watch](../../presentations/watch.html?v=Training_AZS_Module_3_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_AZS_Module_3_Narrated.mp4) · [Deck source](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-azs-module-3) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-azs-module-3/Training_AZS_Module_3_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-azs-module-3/Training_AZS_Module_3_Narrated.vtt). The deck files join the next edition.
+
+![The module in one picture.](../../images/diagrams/training/art/tr-azsec-03-opening.png){#fig-tr-azsec-03-opening fig-alt="One Way In, One Way Out: Module 3. Nothing goes around. Step 1, Someone comes in: From the internet. Step 2, The front door: Checks them. Step 3, Your app: Answers only the front door. Step 4, The way out: One firewall checks it. Trusting the front door's address is not enough: Every customer shares those addresses. Check the ID too. The ID is the X-Azure-FDID header, checked together with the AzureFrontDoor.Backend service tag where Private Link is not supported."}
 
 ## Introduction (3 minutes) {#azs-m3-introduction}
 
@@ -63,7 +65,7 @@ Read the guide's [Step 6](../../books/guides/azure-security-implementation.md#st
 - **TLS inspection** needs an intermediate CA certificate in Key Vault that clients trust; it doesn't decrypt the Education, Finance, Government and Health categories.
 - **East-west** *(design guidance)*: spoke-to-spoke traffic through the hub firewall, not direct peering, and NSGs that deny by default in each spoke.
 
-![The guide's reference architecture: three trust boundaries and the control planes, with the edge in front of the workloads and the firewall on the way out.](../../images/diagrams/guides/svg/azure-security-reference-architecture.svg){#fig-azure-security-reference-architecture fig-alt="At the top, a red Internet card for users, attackers and DDoS traffic, beside a violet control-planes boundary holding Azure Policy with initiatives at the intermediate root and exemptions with expiry, Entra ID with PIM for Azure roles, and Log Analytics, Sentinel and Defender for Cloud. Two red HTTPS arrows leave the internet: one to Front Door Premium with WAF inside trust boundary 1, the Microsoft edge, which applies the default rule set, bot rules, rate limits and built-in L3 and L4 DDoS protection; the other, labeled regional, to Application Gateway WAF_v2 in prevention mode inside trust boundary 2, the platform connectivity hub, whose public IP is under DDoS Network Protection. The hub also holds Azure Firewall Premium for egress and east-west traffic with threat intelligence and IDPS in deny mode and TLS inspection, and the central privatelink private DNS zones. Trust boundary 3, the workload landing zone, a subscription, holds the workload with a managed identity, no public IP and a default route to the firewall, private endpoints with PaaS public access off, and Key Vault with RBAC, purge protection, rotation and AuditEvent logs. Front Door reaches the private endpoints over Private Link; Application Gateway forwards to the workload; the workload's 0.0.0.0/0 route goes to the firewall; the private endpoints register in the private DNS zones."}
+![The guide's reference architecture: three trust boundaries and the control planes, with the edge in front of the workloads and the firewall on the way out.](../../images/diagrams/guides/art/azure-security-reference-architecture.png){#fig-azure-security-reference-architecture fig-alt="The Way In, and the Way Out: Every request crosses a line you can guard. Step 1, The internet: Anyone. Step 2, The edge: Floods and bad requests stop here. Step 3, Your app: It trusts only the edge. Step 4, Its data: No public door. And what goes out? It all passes one firewall, which checks where it is going. All of it is logged: In one place. The edge is Azure Front Door or Application Gateway, with a web application firewall and DDoS protection. The firewall for outbound traffic is Azure Firewall. Data services are reached through Private Link."}
 
 ## Unit 3: Where agencies are (5 minutes) {#azs-m3-unit-3}
 
@@ -72,6 +74,8 @@ Read the Front Door, Private Link and Azure Firewall rows of the guide's [availa
 On other clouds, the guide's [comparison](../../books/guides/azure-security-implementation.md#other-clouds) names OCI Network Firewall, built on Palo Alto Networks, with IDPS, TLS inspection and URL filtering, reached through VCN route tables; AWS Network Firewall and Google Cloud NGFW aren't compared there.
 
 **Watch.** The guide's narrated deck covers this module in slides 11 and 12, *an origin nothing can reach around the edge* and *egress through Azure Firewall, then deny*. [▶ Watch the guide's video](../../presentations/watch.html?v=Guide_Azure_Security_Narrated), or read  in the [script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/guide-azure-security/Guide_Azure_Security_Narration_Script.md).
+
+![Traffic that goes around the front door.](../../images/diagrams/guides/art/azsec-back-door.png){#fig-azsec-back-door fig-alt="Did You Leave the Back Door Open? A guard at the front does not help, then. A visitor: Two ways to your app. Through the front door: Checked: Floods and bad requests stop there. Straight to the app: Not checked: If it answers, you have a problem. Try it yourself: Go straight to the app's own address. It should say no."}
 
 ## Exercise: Lab 1, fixtures, no subscription {#azs-m3-lab-1}
 

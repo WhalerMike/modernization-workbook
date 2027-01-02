@@ -7,14 +7,16 @@ research-type: training module
 research-book: "Book 12"
 series-order: 2
 review-status: approved
-reviewed-sha256: 7c8694d31885ca8d15e4d3ce7baa043c01864ca535510be7205fa5f1a08e5279
-last-reviewed: 2026-11-28
+reviewed-sha256: 36e346d0e43ad8c8b30ad44565496545a5f83f50ea7ee5cb9bd0e05ea2fbb575
+last-reviewed: 2027-01-01
 ---
 # Module 2: Prevention and Attack Surface Reduction {.unnumbered}
 
 *Part of the [Defender XDR learning path](index.md). Guide [Step 3](../../books/guides/defender-xdr-implementation.md#step-3-endpoint-prevention) and [Step 4](../../books/guides/defender-xdr-implementation.md#step-4-attack-surface-reduction). About 50 minutes, plus Lab 1 and Lab 2.*
 
 **Watch:** the narrated deck for this module (about 13 minutes, captions): [▶ Watch](../../presentations/watch.html?v=Training_XDR_Module_2_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_XDR_Module_2_Narrated.mp4) · [Deck source](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-xdr-module-2) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-xdr-module-2/Training_XDR_Module_2_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-xdr-module-2/Training_XDR_Module_2_Narrated.vtt). The deck files join the next edition.
+
+![The module in one picture.](../../images/diagrams/training/art/tr-xdr-02-opening.png){#fig-tr-xdr-02-opening fig-alt="Watch, Warn, Then Block: Module 2. If you block first, you break things. Step 1, Watch: What would it stop? Step 2, Fix: Let the good apps through. Step 3, Block for a few: Then for more. Step 4, Check the PC: Is it really on? Too many calls to the help desk? Go back one step. Better still, let that one app through. Some settings have no 'watch' step: Know which ones before you start."}
 
 ## Introduction (3 minutes) {#xdr-m2-introduction}
 
@@ -58,7 +60,7 @@ Warn shows the user the block with a way to proceed. It needs Windows 10 1809 or
 
 Rule modes are `0` off, `1` block, `2` audit, `5` not configured and `6` warn. Rollback sets a rule back one stage, and Microsoft's advice is that an exclusion is better than a step back.
 
-![Every attack surface reduction rule moves from audit through warn into block ring by ring, except the two rules that don't support warn, and a rollback steps one stage back.](../../images/diagrams/guides/svg/xdr-asr-audit-warn-block.svg){#fig-xdr-asr-audit-warn-block fig-alt="Four stages run left to right, joined by arrows. First, a slate card: turn off any related rule already in block or warn. Second, a blue card for audit, mode 2, on ring 1: all rules at once for 30 days or more, and each hit gets an exclusion, a fix or a decision. Third, an amber card for warn, mode 6, on ring 1 then ring 2: 14 days, Windows 10 1809 or later, and Unblock needs administrator approval. Fourth, a green card for block, mode 1, on rings 1 to 3: blocks per rule stable and help desk volume under the threshold. A red dashed arrow leaves the audit card for a red card labeled no warn mode, which says two rules go from audit straight to block: LSASS credential stealing and Office code injection. A second red dashed arrow runs from that card to the block card. An amber dashed arrow runs from the block card to an amber rollback card: one stage back, block to warn or warn to audit, in the same policy, and better still a per-rule exclusion recorded in the register with an owner and an expiry. Below, a table lists the rule mode values: 0 off, 1 block, 2 audit, 5 not configured, 6 warn."}
+![Every attack surface reduction rule moves from audit through warn into block ring by ring, except the two rules that don't support warn, and a rollback steps one stage back.](../../images/diagrams/guides/art/xdr-watch-warn-block.png){#fig-xdr-asr-audit-warn-block fig-alt="Watch. Warn. Block. How each rule goes live. Step 1, Watch: 30 days. Who would it stop? Step 2, Warn: 14 days. People see a message. Step 3, Block: Small group first, then everyone. 'Unblock' is not a way out: An administrator has to say yes. Does a good program get stopped? Let that one file through. Do not turn off the rule. This is for Attack Surface Reduction rules. Some rules do not support warn, so they go from watch to block. The days are the workbook's minimums."}
 
 ## Unit 3: Exclusions, and what the server report doesn't prove (6 minutes) {#xdr-m2-unit-3}
 

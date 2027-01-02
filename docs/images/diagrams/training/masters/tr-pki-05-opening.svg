@@ -4,7 +4,8 @@
 <desc id="figure-desc">Old and New, Side by Side: Module 5. This is most of the project. Step 1, Trust both makers: Before anyone gets a new one. Step 2, Both lists must work: The lists of canceled ones. Step 3, Move at renewal: Not all at once. Step 4, Turn the old one off: When the last one runs out. Do not take the old profile away to &quot;undo&quot;: That can take the certificate away too.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-pki-05-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/pki/05-coexistence-and-migration.md</fmw:used-in>

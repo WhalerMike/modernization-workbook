@@ -4,7 +4,8 @@
 <desc id="figure-desc">Fix the Old One First: Module 2. It is still in charge while you move. Step 1, Look for weak spots: The tool finds four kinds. Step 2, Look for the rest by hand: There are eight in all. Step 3, Turn on the log: It takes two settings. Step 4, Fix, then look again: Is every one gone? Do not just count: &quot;Two fewer&quot; can hide a new one. Compare them one by one. The eight are ESC1 to ESC8; the kit checks ESC1, ESC2, ESC4 and ESC6.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-pki-02-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/pki/02-hardening-what-stays.md</fmw:used-in>

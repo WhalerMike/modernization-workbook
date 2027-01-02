@@ -7,14 +7,16 @@ research-type: training module
 research-book: "Book 12"
 series-order: 3
 review-status: approved
-reviewed-sha256: 3c7bb92fcedeecbfb6a8f7a5cf782a971bff7e64c62a8676a32804bf228327ab
-last-reviewed: 2026-12-02
+reviewed-sha256: 4989b7e03511900b1193e2fd841cde349b953392adfe4d99f3bdc8b6a863a6bb
+last-reviewed: 2027-01-01
 ---
 # Module 3: Exposure and incidents {.unnumbered}
 
 *Part of the [Defender XDR learning path](index.md). Guide [Step 5](../../books/guides/defender-xdr-implementation.md#step-5-exposure-management) and [Step 6](../../books/guides/defender-xdr-implementation.md#step-6-xdr-incidents). About 35 minutes, plus Lab 1 and Lab 2.*
 
 **Watch:** the narrated deck for this module (about 11 minutes, captions): [▶ Watch](../../presentations/watch.html?v=Training_XDR_Module_3_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_XDR_Module_3_Narrated.mp4) · [Deck source](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-xdr-module-3) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-xdr-module-3/Training_XDR_Module_3_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-xdr-module-3/Training_XDR_Module_3_Narrated.vtt). The deck files join the next edition.
+
+![The module in one picture.](../../images/diagrams/training/art/tr-xdr-03-opening.png){#fig-tr-xdr-03-opening fig-alt="Two Lines of Work: Module 3. Each one needs someone at the front. Holes to fix: Who fixes it?. Can the internet reach it?; Is it on an important PC?; Then it goes first. Alarms to answer: Who looks at it?. How bad is it?; Stop it from spreading; Write down what it was. A hole with no owner: Is its own problem. Find the owner first."}
 
 ## Introduction (3 minutes) {#xdr-m3-introduction}
 
@@ -49,7 +51,7 @@ Read the guide's [Step 5](../../books/guides/defender-xdr-implementation.md#step
 
 The interim path prioritizes by `ExposureLevel` and `IsInternetFacing` from `DeviceInfo`, by Defender Vulnerability Management's recommendations, and by the Tier 0 inventory from [Access and Privilege](../../books/b04-access/index.md) as the critical-asset list. Every device group or tag maps to a remediation owner; a vulnerability without an owner is a finding against CM-8, not just RA-5 *(risk-based recommended)*. The `DeviceTvm*` tables stay in Defender: they aren't ingested into Sentinel, so a Sentinel query that names them returns nothing.
 
-![The interim path without Exposure Management, as Book 12, Chapter 06 draws it: the scan follows the inventory, the daily join gives each finding a deadline, the fix happens on its own platform, and the record proves it.](../../images/diagrams/b12-security-operations/svg/ch06-scan-to-record.svg){#fig-ch06-scan-to-record fig-alt="Three rows of two cards, read as a zigzag. Top row, left: a slate card, authoritative inventory, CM-8, IPAM and device records keyed by asset identity, with exposure tags; right: a blue card, Defender Vulnerability Management on Arc-enabled servers and endpoints, producing CVE-by-asset findings. An arrow from inventory to the Defender card is labelled scan scope. Middle row, right, below the Defender card: a violet card, daily join, combining findings with the CISA KEV catalog, CISA Vulnrichment exploitation metadata and the asset's exposure, and assigning a BOD 26-04 deadline. Middle row, left: an amber card, remediation queue, one row per CVE and asset with start date, deadline and forensic-triage flag. Bottom row, left: a green card, platform-native actuation, Chapter 07, Update Manager, Systems Manager, Satellite and others; right: a violet card, compliance record, detected, due, fixed and outcome per finding, feeding the CDM dashboard and the authorization package. Arrows run from the scanner down to the join, from the join left to the queue, from the queue down to actuation labelled handoff, from actuation across to the record labelled remediation status, and a dashed arrow from the scanner down to the record labelled verified closed."}
+![The interim path without Exposure Management, as Book 12, Chapter 06 draws it: the scan follows the inventory, the daily join gives each finding a deadline, the fix happens on its own platform, and the record proves it.](../../images/diagrams/b12-security-operations/art/ch06-scan-to-record.png){#fig-ch06-scan-to-record fig-alt="From the list to the record: a finding is not done until it is seen to be gone. One, start with your asset list: every machine and whether the internet can reach it. Two, scan the same list every day with Defender Vulnerability Management. Three, add what CISA knows from the KEV catalog and its exploitation data: is it being used in attacks and how bad is it. Four, queue one line for each flaw on each machine, with a start date and a due date. Five, fix it with that platform's own tool, covered in Chapter 07. Six, record when it was found, due and fixed, for the CDM dashboard and your package. The next scan decides if it is closed, and not the person who ran the patch."}
 
 ## Unit 2: One queue, one table (10 minutes) {#xdr-m3-unit-2}
 
@@ -64,6 +66,8 @@ Read the guide's [Step 6](../../books/guides/defender-xdr-implementation.md#step
 : The program's severity table, from the guide's Step 6 {.striped .hover}
 
 A High incident goes to the IR lead and the ISSO, with the US-CERT reporting decision made under the incident response plan. Servers and privileged or emergency accounts are never contained by a playbook; a human decides. Every incident closes with a classification and a determination, which the Graph incident record carries with `assignedTo` and comments. Containment is reversible from the Action center; an incident closed by mistake is reopened with a comment.
+
+![What automation never contains by itself.](../../images/diagrams/training/art/tr-xdr-03-needs-a-person.png){#fig-tr-xdr-03-needs-a-person fig-alt="Some Things Need a Person: The machine may not cut these off by itself. Servers: Many people need them. Administrators: You may need them to fix it. Emergency accounts: Your last way in. A normal PC? The machine can cut it off. You can put it back."}
 
 ## Exercise: Lab 1, fixtures, no tenant (20 minutes) {#xdr-m3-lab-1}
 

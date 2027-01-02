@@ -4,7 +4,8 @@
 <desc id="figure-desc">Is This Certificate Really Yours? Module 4. The name is not enough any more. Weak: It only has a name. Names can be copied; Domain controllers say no now. Strong: It has your own number. Only one account has it; It gets in. Making certificates in a new place? Tell Intune to add the number. Try it with a new profile, not the one people use. The number is the account&#x27;s security identifier, SID.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-pki-04-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/pki/04-device-and-user-certificates.md</fmw:used-in>

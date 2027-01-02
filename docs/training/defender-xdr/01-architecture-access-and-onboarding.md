@@ -7,14 +7,16 @@ research-type: training module
 research-book: "Book 12"
 series-order: 1
 review-status: approved
-reviewed-sha256: d976ac264f1435e386b224880e60ea43756362e2c30f88f68d221f54b6d0fb6d
-last-reviewed: 2026-12-02
+reviewed-sha256: 8ef444424d22b6b4573e7dcf5e27c654b19e4da1a044be4341d329cb34af6218
+last-reviewed: 2027-01-01
 ---
 # Module 1: Architecture, access and onboarding {.unnumbered}
 
 *Part of the [Defender XDR learning path](index.md). Guide [Step 1](../../books/guides/defender-xdr-implementation.md#step-1-service-architecture-and-access) and [Step 2](../../books/guides/defender-xdr-implementation.md#step-2-endpoint-onboarding). About 40 minutes, plus Lab 1 and Lab 2.*
 
 **Watch:** the narrated deck for this module (about 14 minutes, captions): [▶ Watch](../../presentations/watch.html?v=Training_XDR_Module_1_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_XDR_Module_1_Narrated.mp4) · [Deck source](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-xdr-module-1) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-xdr-module-1/Training_XDR_Module_1_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-xdr-module-1/Training_XDR_Module_1_Narrated.vtt). The deck files join the next edition.
+
+![The module in one picture.](../../images/diagrams/training/art/tr-xdr-01-opening.png){#fig-tr-xdr-01-opening fig-alt="Is It Really On? Module 1. Check every PC, not just the list. Step 1, Who may see it? Roles you turn on when you need them. Step 2, Put it on the PCs: Intune sends it out. Step 3, Ask each one: 'Are you there?' Step 4, Keep the answer: With the date. Some features are not in GCC yet: Write that down. It is not a failure."}
 
 ## Introduction (3 minutes) {#xdr-m1-introduction}
 
@@ -52,7 +54,7 @@ Read the guide's [reference architecture](../../books/guides/defender-xdr-implem
 
 Intune is Microsoft's recommended tool for distributing Defender for Endpoint settings, and it assigns them to Entra **device** groups, never user groups. Settings Intune doesn't hold (automation levels, device groups, attack disruption exclusions, custom detections) live in the Defender portal. Servers in Azure, AWS, Google Cloud or Oracle Cloud Infrastructure reach Defender through Defender for Servers and Azure Arc, as [Devices, Chapter 09](../../books/b05-devices/09-servers-under-azure-arc.md) describes. The rule to remember: one control plane per setting.
 
-![The guide's reference architecture: the control and identity planes and the Defender XDR service sit in Microsoft's service boundary, and the endpoints, servers and SOC tools sit in the agency's boundary.](../../images/diagrams/guides/svg/defender-xdr-architecture.svg){#fig-defender-xdr-architecture fig-alt="Three stacked boxes. Top, blue, the Microsoft service boundary for the control and identity planes: Intune with endpoint security policies and EDR onboarding and compliance; Defender portal settings with unified RBAC, device groups, automation levels and exclusions; and Entra ID with admin roles through PIM, Conditional Access and risk. Middle, slate, the agency boundary: Windows clients with antivirus, firewall, Attack Surface Reduction, network protection, controlled folder access, the sensor and tamper protection; Windows Server 2019 and later with Defender for Servers through Arc, security settings management and the Defender for Identity sensor on domain controllers; and SOC tools with the Sentinel workspace, gated automation, ticketing and the evidence store. Policy arrows run from Intune to the clients and from the Defender portal to the servers; an admin sign-in arrow runs from Entra ID to the SOC tools. Bottom, green, the Microsoft service boundary for the tenant's GCC instance: Defender XDR, which correlates Endpoint, Identity, Office 365 and Cloud Apps alerts into incidents, holds 30 days of advanced hunting, vulnerability management and Secure Score, and serves the Graph security API on the cloud's own host. Telemetry arrows run from the clients and servers to Defender XDR, and a two-way arrow labeled incidents and API reads joins Defender XDR and the SOC tools."}
+![The guide's reference architecture: the control and identity planes and the Defender XDR service sit in Microsoft's service boundary, and the endpoints, servers and SOC tools sit in the agency's boundary.](../../images/diagrams/guides/art/defender-xdr-architecture.png){#fig-defender-xdr-architecture fig-alt="Where Everything Sits: Some of it is yours. Some of it is Microsoft's. Yours: PCs and servers (Each one has a sensor); Your security team (With Sentinel and tickets). Microsoft's: Intune, Entra ID (They set the rules, and who may change them); Defender XDR (It puts alerts together into one case). What goes back and forth? Rules go to your PCs. What the PCs see goes to Defender. In GCC, use the GCC addresses: The wrong one returns nothing, and it looks like good news. Defender keeps 30 days of detail for hunting."}
 
 ## Unit 2: What GCC has (7 minutes) {#xdr-m1-unit-2}
 
@@ -65,6 +67,8 @@ Read the guide's [Step 1](../../books/guides/defender-xdr-implementation.md#step
 ## Unit 4: Onboarding and sensor health (8 minutes) {#xdr-m1-unit-4}
 
 Read the guide's [Step 2](../../books/guides/defender-xdr-implementation.md#step-2-endpoint-onboarding). Windows clients onboard through Intune's EDR policy (ES-004 in [Devices, Chapter 08](../../books/b05-devices/08-gpo-to-intune-policy-migration.md#es-004-endpoint-detection-and-response)), ring 0 first, then ring 1. In GCC, Windows Server 2019 needs KB4586839 *before* onboarding so it reaches the right environment. A device the sensor can't reach goes in the exception register with a compensating control. The sensor-health values are **Active**, **Inactive**, **No sensor data**, **Impaired communications** and **Misconfigured**; every device not Active for seven days is a ticket. To roll back, offboard with the offboarding package: it expires seven days after download, and onboarding and offboarding are never deployed to the same device.
+
+![Four answers to record for each device.](../../images/diagrams/guides/art/xdr-is-it-working.png){#fig-xdr-is-it-working fig-alt="Is It Really Working? Four answers for each PC. Active: It talks to us. Inactive: Quiet for 7 days. No sensor data: It is there, but it says nothing. Not on the list: Nobody put it on. Count against your own list of PCs: Not against Defender's list. It knows only the ones it met."}
 
 ## Exercise: Lab 1, fixtures, no tenant (25 minutes) {#xdr-m1-lab-1}
 

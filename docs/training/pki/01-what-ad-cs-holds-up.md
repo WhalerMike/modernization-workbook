@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 07"
 series-order: 1
 review-status: approved
-reviewed-sha256: 4e383dde5862dded59f69815009454b1ddfd24d98d151b110f1a5243331d074e
-last-reviewed: 2026-12-02
+reviewed-sha256: 5179dd7d3316d72e89397b49f7a30a9b9974ff2aa53f8e5ac206f4267378046e
+last-reviewed: 2027-01-01
 ---
 # Module 1: What AD CS holds up: the inventory {.unnumbered}
 
 *Part of the [PKI and Certificates learning path](index.md). Book 07, [Chapter 01](../../books/b07-pki/01-why-certificates-outlive-every-migration.md), [Chapter 02](../../books/b07-pki/02-what-ad-cs-holds-up.md) and [Appendix B](../../books/b07-pki/appendix-b-template-migration-matrix.md). About 50 minutes.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-pki-01-opening.png){#fig-tr-pki-01-opening fig-alt="The Trouble Comes Later: Module 1. Not on the day you move. Step 1, Moving day: All is well. Step 2, Three months later: Still fine. Step 3, A certificate runs out: The old server cannot renew it. Step 4, Something stops: And nobody knows why. So make the list now: Every maker, every pattern, every owner. The times are an example."}
 
 ## Introduction (3 minutes)
 
@@ -81,7 +83,7 @@ Store every inventory run as a dated record so drift is visible between runs. [M
 
 Read [Chapter 02](../../books/b07-pki/02-what-ad-cs-holds-up.md), sections *Classifying every use case* and *The use-case map*, then skim [Appendix B](../../books/b07-pki/appendix-b-template-migration-matrix.md)'s matrix. Three questions, in order: is the consumer being retired (RETIRE)? Does an Intune or Entra path replace it (MIGRATE)? Does it depend on Active Directory itself (BRIDGE)? Anything left is RETAIN, a short list with a name next to every entry.
 
-![Three questions, asked in order, classify each template and use case: RETIRE if the consumer is going away, MIGRATE if an Intune or Entra path replaces it, BRIDGE if it depends on AD itself, and RETAIN otherwise.](../../images/diagrams/b07-pki/svg/ch02-classification.svg){#fig-ch02-classification fig-alt="Top to bottom. A slate pill: one template and the use case it serves. Question 1, amber: is the consumer being retired? Yes leads to RETIRE, slate: let it expire; remove from autoenrollment; archive the template; keep decryption keys. No leads to question 2, amber: does an Intune or Entra path replace it, meaning Cloud PKI SCEP to a managed device or Entra CBA? Yes, in green, leads to MIGRATE: deploy the new profile; don't renew from AD CS. No leads to question 3, amber: does it depend on AD itself, such as domain controllers, NTAuth or NPS? Yes leads to BRIDGE, amber: AD CS keeps issuing until AD or the service retires. No, in red, leads to RETAIN: no cloud equivalent; record as debt with an owner and review date."}
+![Three questions, asked in order, classify each template and use case: RETIRE if the consumer is going away, MIGRATE if an Intune or Entra path replaces it, BRIDGE if it depends on AD itself, and RETAIN otherwise.](../../images/diagrams/b07-pki/art/ch02-classification.png){#fig-ch02-classification fig-alt="Three questions classify one template and the use case it serves, in order. One: is the consumer being retired? Yes means RETIRE: let it expire, stop autoenrollment, archive the template and keep decryption keys. Two: does an Intune or Entra path replace it? Yes means MIGRATE: deploy the new profile and do not renew from AD CS. Three: does it depend on AD or a server the cloud cannot reach? Yes means BRIDGE: AD CS keeps issuing until AD or the service retires. No to all three means RETAIN: there is no cloud equivalent, so record it as debt with an owner and a review date."}
 
 Three facts drive most of Appendix B's rows. Cloud PKI issues only through SCEP, only to Intune-enrolled devices; Intune doesn't manage Windows Server, so every server certificate is BRIDGE or RETAIN; and PKCS profiles move *delivery* to Intune, not *issuance* off AD CS. The kit's `Get-FMPTemplateClassification` matches each template's name against Appendix B's rows for the AD CS default templates and copies the row's class and target as a starting point. An EKU or a name can suggest a class, but the template's owner makes the call, so every row says who acts next: **Owner confirms** for a default template, **Owner classifies** for a custom one.
 

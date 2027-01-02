@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 09"
 series-order: 5
 review-status: approved
-reviewed-sha256: 803c29f6e74f15545b34ef8770918c5abe8bb5afdb13475297db76675cf39183
-last-reviewed: 2026-12-02
+reviewed-sha256: 9a72cea0fe14f2e969927114a6ca4b9825fc55692da28bc185846e055aa1e6ad
+last-reviewed: 2027-01-01
 ---
 # Module 5: Internet Access and TLS inspection {.unnumbered}
 
@@ -17,6 +17,8 @@ last-reviewed: 2026-12-02
 **Watch:** the narrated deck for this module (about 12 minutes, captions): [▶ Watch](../../presentations/watch.html?v=Training_GSA_Module_5_Narrated) · [MP4](https://github.com/WhalerMike/modernization-workbook/releases/download/videos-2026-10-23/Training_GSA_Module_5_Narrated.mp4) · [Deck source](https://github.com/WhalerMike/modernization-workbook/tree/main/presentations/training-gsa-module-5) · [Script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-gsa-module-5/Training_GSA_Module_5_Narration_Script.md) · [Captions](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/training-gsa-module-5/Training_GSA_Module_5_Narrated.vtt). The deck files join the next edition.
 
 , in its [video](../../presentations/watch.html?v=Guide_Global_Secure_Access_Narrated) or its [narration script](https://github.com/WhalerMike/modernization-workbook/blob/main/presentations/guide-global-secure-access/Guide_Global_Secure_Access_Narration_Script.md).
+
+![The module in one picture.](../../images/diagrams/training/art/tr-gsa-05-opening.png){#fig-tr-gsa-05-opening fig-alt="Safer Web, One Step at a Time: Module 5. Looking inside comes last. Step 1, Make a list: What to block. Step 2, Put it in a profile: A set of rules. Step 3, Give it to a few people: With a sign-in rule. Step 4, Look inside the traffic: Last of all. Looking inside can break apps: And some things are private, like health and money. Ask the privacy office first."}
 
 ## Introduction (3 minutes) {#gsa-m5-intro}
 
@@ -65,7 +67,7 @@ Trust comes before activation, because an expired inspection certificate disable
 
 **Where agencies are.** Internet Access and TLS inspection need an Internet Access or Microsoft Entra Suite license. Both are generally available and available in GCC by Learn's product-wide statement; the cloud firewall for clients and the Explicit Forward Proxy are preview, with GCC availability *not yet specified* ([availability](../../books/guides/global-secure-access-implementation.md#availability)). An agency that keeps its current gateway records `retain-current` or `coexist` for the internet function in Module 1's decision record.
 
-![Conditional Access links a security profile, the service edge evaluates matching profiles by priority with the baseline profile last, and TLS inspection is the last piece turned on.](../../images/diagrams/guides/svg/gsa-internet-access-policy-order.svg){#fig-gsa-internet-access-policy-order fig-alt="A flow diagram whose card tags give the guide step that turns each piece on. Top left, a blue area labeled Microsoft Entra ID decides holds the Conditional Access policy (Step 5.4): its target is all internet resources, its session control is the security profile, it applies to the pilot group, and the profile goes in the token. Top right, a slate area labeled On the client, before the edge holds two amber cards. QUIC on UDP 443 (Step 5.6) is not forwarded end to end; an Intune firewall rule blocks it and browsers fall back to TCP. Custom bypass (Step 5.7) goes direct and isn't evaluated; each entry has an owner, a reason and an expiry; for branches it is set on the branch equipment. Below, a violet area labeled Service edge evaluates, in priority order holds three cards. The Conditional Access policy has a blue arrow labeled links to the green pilot security profile (Steps 5.2 and 5.3, priority 100): web content filtering, policies by priority, first matching rule wins. An arrow labeled then leads from the pilot profile to the green baseline profile, last (Step 5.5, priority 65,000): it covers all traffic, needs no Conditional Access, and holds threat intelligence filtering. Above the pilot profile, an amber TLS inspection card (Step 9, turned on last) has a dashed arrow labeled decrypts for pointing to the pilot profile. Without it, only the server name is filtered; with it, the full URL, files and content can be filtered; it is linked to the pilot profile, not the baseline. Both profiles have green arrows to Allow, to the site, and red arrows to Block, connection reset."}
+![Conditional Access links a security profile, the service edge evaluates matching profiles by priority with the baseline profile last, and TLS inspection is the last piece turned on.](../../images/diagrams/training/art/tr-gsa-05-which-rule-first.png){#fig-gsa-internet-access-policy-order fig-alt="Which Rule Goes First? The lowest number wins. Skips the path: A few things go straight out. Each has an owner and an end date. (First). 100: your profile: The rules for this group of people (Next). 65,000: the rule for all: It catches everything that is left (Last). Without looking inside: You can only see the name of the site. Not the page, and not the file. Some browsers use a faster road, QUIC: Close it on the PC. Then they use the normal one. Security profiles are evaluated by priority, with the baseline profile last at 65,000; 100 is the pilot profile's priority in the guide. Within a profile, the first matching rule wins. A Conditional Access policy links the pilot profile to its group; the baseline needs no policy. TLS inspection is linked to the pilot profile and turned on last. QUIC uses UDP port 443."}
 
 ## Exercise: Lab 1, fixtures, no tenant {#gsa-m5-lab-1}
 *About 20 minutes per chapter. No tenant: it runs on a laptop.*

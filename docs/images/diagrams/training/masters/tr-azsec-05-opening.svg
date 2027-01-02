@@ -4,7 +4,8 @@
 <desc id="figure-desc">Keep It Locked: Module 5. Things slip back when nobody looks. Step 1, Turn it into a rule: It only watches at first. Step 2, Look at what it finds: With the owners. Step 3, Turn the rule on: Now it says no. Step 4, Fix the old ones: The rule can do it. Count what is safe, not what is set: &quot;48 of 50 are safe&quot; tells you more than &quot;the rule is on&quot; The numbers are an example.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-azsec-05-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/azure-security/05-policy-drift-and-evidence.md</fmw:used-in>

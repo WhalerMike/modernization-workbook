@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 07"
 series-order: 6
 review-status: approved
-reviewed-sha256: b6c3c021fb0006ee73799ed45fc13d960fe63fdda87b440283daf8803dc28a39
-last-reviewed: 2026-12-02
+reviewed-sha256: 3335494197a8b571a25cb10b449c59c812601aadde3021d8e50ae498da07c360
+last-reviewed: 2027-01-01
 ---
 # Module 6: Lifecycle, monitoring and decommissioning {.unnumbered}
 
 *Part of the [PKI and Certificates learning path](index.md). Book 07, [Chapter 08](../../books/b07-pki/08-lifecycle-monitoring-and-decommissioning.md) and [Appendix C](../../books/b07-pki/appendix-c-anatomy-of-the-clm-platform.md), with the guide [Certificate Lifecycle on CyberArk Certificate Manager](../../books/guides/cyberark-certificate-lifecycle.md). About 55 minutes.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-pki-06-opening.png){#fig-tr-pki-06-opening fig-alt="Let the Machine Remember: Module 6. People forget dates. PCs and people: Intune renews them. Domain controllers: The old maker renews them. Servers, network gear, websites: The certificate tool renews them. ID cards and signing keys: People do these, on a schedule. Website certificates will last 47 days at most: Nobody can keep up with that by hand."}
 
 ## Introduction (3 minutes)
 
@@ -49,7 +51,7 @@ After this module, you'll be able to:
 
 Read [Chapter 08](../../books/b07-pki/08-lifecycle-monitoring-and-decommissioning.md), section *Renewal at scale as lifetimes shrink*. The CA/Browser Forum's schedule takes publicly trusted TLS certificates from 398 days to 200 days in March 2026, 100 days in March 2027 and 47 days in March 2029. The rule that follows is that no certificate class may depend on a person remembering a date. Three engines do the renewing:
 
-![The certificate lifecycle the program operates: discover, inventory with an owner, issue under policy, renew before expiry, and revoke or let expire, with monitoring feeding every stage back into the inventory.](../../images/diagrams/b07-pki/svg/ch08-lifecycle-loop.svg){#fig-ch08-lifecycle-loop fig-alt="A vertical flow of five cards with a monitoring card beside it. Discover, in slate: CLM discovery scans, the Intune certificates report, and AD CS and Cloud PKI issuance records. Inventory with an owner, in blue: every certificate has a class, an issuer and one renewal owner. Issue under policy, in blue: Intune SCEP and PKCS, AD CS autoenrollment, and CyberArk Certificate Manager with ACME where the endpoint supports it. Renew before expiry, in green: the Intune renewal threshold, autoenrollment and CLM renewal, each with a new key pair. Revoke or let expire, in amber: routine retirement by non-renewal, and revocation published to the CRL for compromise. A violet monitoring card, listing CA audit events, CRL health, CBA sign-in failures, Defender for Identity findings and drift, has dashed arrows back to the inventory card. An arrow also loops from renew back to issue."}
+![The certificate lifecycle the program operates: discover, inventory with an owner, issue under policy, renew before expiry, and revoke or let expire, with monitoring feeding every stage back into the inventory.](../../images/diagrams/b07-pki/art/ch08-lifecycle-loop.png){#fig-ch08-lifecycle-loop fig-alt="The five stages of a certificate's life. Discover it through scans, Intune reports and CA records. Own it, with a class, an issuer and one renewal owner. Issue it by policy, through Intune, autoenrollment or the lifecycle platform. Renew it before expiry, with a new key pair, which loops back to issue. End it: let it expire, or revoke it if compromised. All the time, watch CA audit events, CRL health, certificate sign-in failures, Defender for Identity findings and drift, and send findings back to the inventory and its owner."}
 
 - **Intune certificate profiles** renew user and device certificates on managed devices at the profile's threshold.
 - **AD CS autoenrollment** renews domain controller certificates, which also serve LDAPS.
@@ -71,7 +73,7 @@ Read [Appendix C](../../books/b07-pki/appendix-c-anatomy-of-the-clm-platform.md)
 
 Read [Chapter 08](../../books/b07-pki/08-lifecycle-monitoring-and-decommissioning.md), section *Decommissioning AD CS*. Decommissioning is wave 6, and it applies only to the CAs and role services that no longer serve a retained certificate class. Domain controller, LDAPS and RADIUS certificates usually keep at least one AD CS issuing CA alive for as long as domain controllers exist.
 
-![The AD CS decommissioning sequence, from the cutover gate to the final record, with the steps that must wait for the last certificate to expire.](../../images/diagrams/b07-pki/svg/ch08-adcs-decommission.svg){#fig-ch08-adcs-decommission fig-alt="A vertical sequence that starts with an amber gate pill: cutover complete, 30-day rollback window passed, and retained classes documented. Step 1, in slate: confirm no dependents, using the CLM inventory, the CA database and the Entra and Intune chains. Step 2, in slate: stop new issuance by removing templates from the CA, unlinking autoenrollment and denying pending requests. Step 3, in violet: back up and archive the CA database and key. Step 4, in amber: revoke outstanding certificates for cessation of operation, set the CRL lifetime past the last revoked certificate's expiry, and publish the final CRL. Step 5, in slate: uninstall the role services, with NDES, enrollment web services and web enrollment before the CA. Step 6, in red: clean up trust by removing the CA from the Entra trust store, Intune trusted certificate profiles, NTAuthCertificates and the CLM platform. Step 7, in green: keep the CDP and AIA endpoints serving until the last certificate expires, then remove the remaining Active Directory objects and the database. Step 8, in slate: clean up domain controllers, only after they hold certificates from a retained CA. Step 9, in green: record the decommission in the evidence repository. A side note in amber says that under BYOCA, the root and any CA that signed the Cloud PKI issuing CA stay."}
+![The AD CS decommissioning sequence, from the cutover gate to the final record, with the steps that must wait for the last certificate to expire.](../../images/diagrams/b07-pki/art/ch08-adcs-decommission.png){#fig-ch08-adcs-decommission fig-alt="The gate to start: cutover is complete, 30 days have passed without incident, and what stays is documented. Nine steps. One, confirm nothing still depends on the CA. Two, stop issuing: remove templates, unlink autoenrollment and deny requests. Three, back up the database and key and archive them. Four, revoke and publish a last CRL, valid past the last revoked certificate. Five, uninstall NDES and web services before the CA. Six, remove trust from Entra, Intune, NTAuth and the lifecycle platform. Seven, keep the CRL and AIA addresses answering until the last expiry. Eight, clean up domain controllers once they hold new certificates. Nine, record it in the evidence repository. With bring your own CA, the root stays, and so does any CA that signed the cloud issuing CA; both keep publishing CRLs."}
 
 The gate: cutover complete, 30 days of rollback with no incidents, and every retained class documented and running on the CAs that remain. Three of the nine steps are what Lab 1 reads:
 
@@ -80,6 +82,8 @@ The gate: cutover complete, 30 days of rollback with no incidents, and every ret
 - **Step 7, keep the endpoints until the last certificate expires.** The AIA, CDP and CA objects stay in AD, and the HTTP endpoints keep serving the final CRL, until then.
 
 The kit's `Get-FMPIssuedCertificateReport` reads one `certutil -view` export per CA, the same export Module 1's Lab 2 made, and reports the unexpired certificates per template, those expiring within 60 days, and the last expiry. Given a CA's final CRL with `-FinalCrlPath`, it checks that CRL's next update against that last expiry. Pass only the final CRL of a CA you're retiring: a working CA's regular CRL is always shorter than its certificates.
+
+![The order for retiring a certification authority.](../../images/diagrams/training/art/tr-pki-06-when-to-turn-off.png){#fig-tr-pki-06-when-to-turn-off fig-alt="When Can You Turn It Off? Not when you stop using it. Step 1, Stop making new ones. Step 2, Who still has one? Look in its own records. Step 3, Wait for the last day: Of the last one. Step 4, Now turn it off: And keep the last list up. Turn it off too soon: And good certificates stop working, because nobody can check them."}
 
 ## Exercise: Lab 1, decommission readiness on fictional exports (15 minutes) {#pki-lab-1}
 

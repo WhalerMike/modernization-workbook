@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 07"
 series-order: 7
 review-status: approved
-reviewed-sha256: a97d09849e82828e8407c3d08b6d482ec282de9033a0ceed19f5d40e845fc649
-last-reviewed: 2026-12-02
+reviewed-sha256: 4e37ae3fec70b72e3ada0a3be25636d89ab3a172582adbfb4f0c9aab0f2c3e65
+last-reviewed: 2027-01-01
 ---
 # Module 7: PIV and derived PIV {.unnumbered}
 
 *Part of the [PKI and Certificates learning path](index.md). Book 07, [Chapter 09](../../books/b07-pki/09-federal-workforce-credentials.md). About 50 minutes.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-pki-07-opening.png){#fig-tr-pki-07-opening fig-alt="The Card Stays. The Checker Changes. Module 7. Four settings make the cloud check it well. Trust the maker: And read its canceled list. Match one card to one person: With a value only it has. Count it as two checks: Card, and PIN. Ask for it: No weaker way in. Someone leaves? Turn the account off first. The canceled list takes time to arrive."}
 
 ## Introduction (3 minutes)
 
@@ -48,7 +50,7 @@ After this module, you'll be able to:
 
 Read [Chapter 09](../../books/b07-pki/09-federal-workforce-credentials.md), section *HSPD-12 and FIPS 201-3: what the PIV credential is*. HSPD-12 set the government-wide standard for identification issued to employees and contractors, FIPS 201-3 is that standard, and OMB M-19-17 makes PIV the primary means of identification and authentication to federal systems and facilities.
 
-![The PIV credential sits under cloud authentication: policy defines it, the Federal PKI issues it, Entra CBA accepts it, and Conditional Access enforces the strength, for the agency's own users and for users arriving from other agencies and partners. The HR leaver gate blocks sign-in at once and revokes the card.](../../images/diagrams/b07-pki/svg/ch09-piv-under-cloud.svg){#fig-ch09-piv-under-cloud fig-alt="A top-to-bottom flow. A violet card, HSPD-12 and FIPS 201-3, one credential for employees and contractors that M-19-17 makes primary, points down to a blue card, PIV card, holding the PIV authentication certificate from a Federal PKI issuing CA under the Common Policy root. The PIV card points right to a blue card, derived PIV credential, bound by proving possession of the card and delivered to a phone through Intune. Both credentials point down to a blue card, Entra certificate-based authentication, with a trust store and a CRL per CA, username binding and authentication binding; the edges are labeled PIV auth certificate and own policy OID. To its left a red card, HR leaver gate, separation: disable and revoke sessions now, and revoke the card and every derived credential. Dashed red arrows run from it to the PIV card, labeled revoke then CRL, and to Entra CBA. Entra CBA points down to a green card, Conditional Access, requiring the phishing-resistant MFA authentication strength. Two slate cards feed Conditional Access with dashed arrows: on the left, another agency's Entra tenant, B2B collaboration with inbound trust of its MFA claim; on the right, a partner SAML or WS-Fed provider, guest federation with the MFA grant control rather than a strength. Conditional Access points down to a green card, agency applications, using SAML or OIDC with Entra as the agency's identity provider."}
+![The PIV credential sits under cloud authentication: policy defines it, the Federal PKI issues it, Entra CBA accepts it, and Conditional Access enforces the strength, for the agency's own users and for users arriving from other agencies and partners. The HR leaver gate blocks sign-in at once and revokes the card.](../../images/diagrams/b07-pki/art/ch09-piv-under-cloud.png){#fig-ch09-piv-under-cloud fig-alt="HSPD-12 and FIPS 201-3 set one credential for employees and contractors, and OMB M-19-17 makes it the primary one. The PIV card, from the Federal PKI, holds the PIV authentication certificate. A derived PIV credential on a phone is bound by proving possession of the card and delivered through Intune. Both go to Microsoft Entra ID certificate-based authentication, which checks trust and the CRL, matches one user and counts the factors. Conditional Access then requires phishing-resistant MFA for the agency's own people, and leads to agency applications over SAML or OIDC. The HR leaver gate acts at separation: it disables the account and revokes sessions, and revokes the card and derived credentials. Another agency on its own Entra ID comes in through trust of its MFA, and a partner through SAML or WS-Fed with the MFA grant rather than a strength."}
 
 For logical access, the certificate that matters is the **PIV authentication certificate**: its key is generated on the card and can't be exported, it works over the contact interface only, and the certificate asserts the Federal Common Policy's `id-fpki-common-authentication` policy. That policy OID is what Entra's authentication binding keys on to treat the certificate as multifactor. The card authentication certificate works contactless and without a PIN, so it's a physical-access credential and never multifactor.
 

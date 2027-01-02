@@ -4,7 +4,8 @@
 <desc id="figure-desc">The Trouble Comes Later: Module 1. Not on the day you move. Step 1, Moving day: All is well. Step 2, Three months later: Still fine. Step 3, A certificate runs out: The old server cannot renew it. Step 4, Something stops: And nobody knows why. So make the list now: Every maker, every pattern, every owner. The times are an example.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-pki-01-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/pki/01-what-ad-cs-holds-up.md</fmw:used-in>

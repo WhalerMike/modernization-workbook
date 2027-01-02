@@ -4,7 +4,8 @@
 <desc id="figure-desc">A Stolen Sign-In Is No Use: Module 3. It only works from our own path. Our PC: It comes in on our path. The path is known; The person gets in. A thief, somewhere else: He has a copy of the sign-in. He is not on our path; He is stopped. And the other way around: Our PC cannot sign in to a tenant we did not allow.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-gsa-03-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/global-secure-access/03-compliant-network-and-tenant-restrictions.md</fmw:used-in>

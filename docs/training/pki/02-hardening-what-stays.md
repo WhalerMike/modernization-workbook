@@ -7,12 +7,14 @@ research-type: training module
 research-book: "Book 07"
 series-order: 2
 review-status: approved
-reviewed-sha256: e80b27d4388b8191bea47446e2a30e48e9395eda8f69baad33456b3a8710b9eb
-last-reviewed: 2026-12-02
+reviewed-sha256: e98742a9e5171d1edf6dc4bb74b7ef6be21bab9ac240e673e8769d3c7827f07d
+last-reviewed: 2027-01-01
 ---
 # Module 2: Hardening what stays {.unnumbered}
 
 *Part of the [PKI and Certificates learning path](index.md). Book 07, [Chapter 03](../../books/b07-pki/03-hardening-what-stays.md). About 55 minutes.*
+
+![The module in one picture.](../../images/diagrams/training/art/tr-pki-02-opening.png){#fig-tr-pki-02-opening fig-alt="Fix the Old One First: Module 2. It is still in charge while you move. Step 1, Look for weak spots: The tool finds four kinds. Step 2, Look for the rest by hand: There are eight in all. Step 3, Turn on the log: It takes two settings. Step 4, Fix, then look again: Is every one gone? Do not just count: 'Two fewer' can hide a new one. Compare them one by one. The eight are ESC1 to ESC8; the kit checks ESC1, ESC2, ESC4 and ESC6."}
 
 ## Introduction (3 minutes)
 
@@ -52,7 +54,7 @@ Read [Chapter 03](../../books/b07-pki/03-hardening-what-stays.md), sections *The
 
 Read [Chapter 03](../../books/b07-pki/03-hardening-what-stays.md), sections *ESC1* to *ESC8*. Each class lives at one of four control points, and each has its own detection source.
 
-![Where the eight misconfiguration classes live, and which source detects each one.](../../images/diagrams/b07-pki/svg/ch03-esc-control-points.svg){#fig-ch03-esc-control-points fig-alt="Four slate cards in a row represent the four AD CS control points. Certificate template objects in Active Directory hold ESC1 requester-supplied subject, ESC2 Any Purpose or no EKU, ESC3 enrollment agent templates, and ESC4 template ACL and owner. Public Key Services objects in the configuration partition hold ESC5, PKI object ACLs including NTAuthCertificates and Enrollment Services. CA configuration on the CA server holds ESC6, the EDITF_ATTRIBUTESUBJECTALTNAME2 flag, and ESC7, CA permissions Manage CA and Issue and Manage Certificates. HTTP enrollment endpoints in IIS hold ESC8, Web Enrollment and Certificate Enrollment Web Service without HTTPS and Extended Protection. Below them, violet cards show the detection sources: Defender for Identity template assessments for ESC1 to ESC4; directory service change auditing event 5136 on domain controllers for ESC5, which has no Defender for Identity assessment; and Defender for Identity CA assessments, which need a sensor on the AD CS server, plus CA audit events 4882, 4890 and 4892 for ESC6 to ESC8. A green card at the bottom reads remediate Critical and High before any workload migrates."}
+![Where the eight misconfiguration classes live, and which source detects each one.](../../images/diagrams/b07-pki/art/ch03-esc-control-points.png){#fig-ch03-esc-control-points fig-alt="The eight ESC weakness classes sit in four control points. Templates in Active Directory hold ESC1, requester names the subject; ESC2, any purpose or none; ESC3, enrollment agents; and ESC4, template permissions. PKI objects in the configuration partition hold ESC5, object permissions, including NTAuthCertificates and Enrollment Services. CA settings on the CA server hold ESC6, the subject name flag, and ESC7, CA permissions. Web enrollment endpoints in IIS hold ESC8, no HTTPS or no Extended Protection. ESC1 to ESC4 are found by Defender for Identity template assessments; ESC5 by manual review and event 5136, because no assessment covers it; ESC6 to ESC8 by CA assessments, which need a sensor on the CA, and by events 4882, 4890 and 4892. Fix Critical and High findings first: no workload migrates until they are fixed and verified."}
 
 The Start Kit's `Get-FMPPKIAssessment` checks four of the eight, read-only:
 
@@ -71,7 +73,7 @@ ESC3 (enrollment agent templates), ESC5 (Public Key Services object ACLs), ESC7 
 
 Read [Chapter 03](../../books/b07-pki/03-hardening-what-stays.md), section *Turn on CA auditing*. AD CS produces no audit evidence by default, and two settings are needed, neither of which works without the other: the CA's audit filter, which selects the CA operations to audit (`127` is every category), and the **Audit Certification Services** advanced audit subcategory, set by Group Policy, which lets Windows generate the events.
 
-![CA audit evidence needs both the CA audit filter and the OS audit policy, and the local log has to outlive any collection outage.](../../images/diagrams/b07-pki/svg/ch03-ca-audit-path.svg){#fig-ch03-ca-audit-path fig-alt="A left-to-right flow. Two slate cards on the left feed a single CA card: the CA audit filter, AuditFilter 127, selects which CA operations are audited, and the Audit Certification Services advanced audit subcategory, set by GPO to Success and Failure, lets Windows generate the events. The CA card shows the local Security log, sized so collection outages don't overwrite evidence. An arrow leads to a violet card for Windows Event Forwarding to a collector, which forwards to a violet SIEM card that alerts on the baseline events 4870, 4882, 4885, 4886, 4887, 4888, 4890, 4892, 4896 and 4897. A separate slate card for domain controllers, with Audit Directory Service Changes and a SACL on Public Key Services producing event 5136, also feeds the SIEM card. A dashed violet line from the Defender for Identity sensor on the CA reads posture assessments and alerts."}
+![CA audit evidence needs both the CA audit filter and the OS audit policy, and the local log has to outlive any collection outage.](../../images/diagrams/b07-pki/art/ch03-ca-audit-path.png){#fig-ch03-ca-audit-path fig-alt="How CA audit evidence reaches the SIEM. Two settings are needed together: the CA audit filter, AuditFilter 127, selects which operations are audited, and the Certification Services audit subcategory, set by Group Policy, lets Windows write the events. The CA's Security log is sized to survive a collection outage. Windows Event Forwarding sends events to a collector and then to the SIEM, which alerts on ten baseline events: 4870, 4882, 4885 to 4888, 4890, 4892, 4896 and 4897. Domain controllers also send event 5136, from directory change auditing and a SACL on Public Key Services. A Defender for Identity sensor on the CA reads the same evidence for its posture assessments and alerts."}
 
 The Start Kit records each CA's audit filter in the inventory, as `AuditFilter`. It can't see the operating system's audit policy, so a CA showing `127` still needs the GPO export as evidence. A CA left unaudited is a finding, not an exception. Microsoft recommends generating each baseline event in a nonproduction test before writing the collection rule, so an assumed event doesn't become a blind spot.
 
@@ -84,6 +86,8 @@ Read [Chapter 03](../../books/b07-pki/03-hardening-what-stays.md), sections *The
 - **Post-change validation.** The assessment for the class clears, and a legitimate request from the workload still succeeds.
 
 For the templates that stay, remove every template no BRIDGE or RETAIN workload needs from each CA's issuance list. That is also Microsoft's usual first rollback step, so it's reversible.
+
+![How ESC1 works.](../../images/diagrams/training/art/tr-pki-02-i-am-the-boss.png){#fig-tr-pki-02-i-am-the-boss fig-alt="'I Am the Boss,' Says the Form: The weak spot to fix first. Step 1, Anyone can ask: For this certificate. Step 2, They write the name: Any name they like. Step 3, It says 'administrator': Nobody checks. Step 4, Now they can sign in: As the administrator. Change one thing, and it stops: Do not let the person who asks write the name. This is ESC1: a template that lets low-privileged users enroll, lets the requester supply the subject, allows sign-in, and needs no approval."}
 
 ## Exercise: Lab 1, findings on a fictional snapshot (15 minutes) {#pki-lab-1}
 You read the kit's findings on the fictional Contoso PKI, see why one template is ESC1, fix a copy of the snapshot, and prove the fix with a second run. Do it after [Module 1's Lab 1](01-what-ad-cs-holds-up.md#pki-lab-1); Step 1 runs its assessment again, into this lab's own results folder.

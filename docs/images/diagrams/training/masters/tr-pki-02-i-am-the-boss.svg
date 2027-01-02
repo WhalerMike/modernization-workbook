@@ -4,7 +4,8 @@
 <desc id="figure-desc">&quot;I Am the Boss,&quot; Says the Form: The weak spot to fix first. Step 1, Anyone can ask: For this certificate. Step 2, They write the name: Any name they like. Step 3, It says &quot;administrator&quot;: Nobody checks. Step 4, Now they can sign in: As the administrator. Change one thing, and it stops: Do not let the person who asks write the name. This is ESC1: a template that lets low-privileged users enroll, lets the requester supply the subject, allows sign-in, and needs no approval.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-pki-02-i-am-the-boss</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/pki/02-hardening-what-stays.md</fmw:used-in>

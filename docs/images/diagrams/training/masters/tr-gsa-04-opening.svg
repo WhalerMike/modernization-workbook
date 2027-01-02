@@ -4,7 +4,8 @@
 <desc id="figure-desc">The App, Not the Whole Network: Module 4. Each person gets only the doors they need. Step 1, Pick one app: Its server and its port. Step 2, Give it a group: Who may use it? Step 3, Add a rule: Which PC? How do they sign in? Step 4, Try it: It opens. Nothing else does. &quot;Quick Access&quot; opens a lot at once: It is a bridge. Make it smaller each month until it is gone.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-gsa-04-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/global-secure-access/04-private-apps-and-admin-paths.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">You Cannot Lock What You Cannot List: Module 1. Start with what the internet can see. Step 1, Set the basic rules: They only watch for now. Step 2, Send the logs: To one place. Step 3, List what is open: Addresses, sites, storage. Step 4, Name an owner: For every line. That list is a map for a thief: Keep it inside. Never in a public place.</desc>
 <metadata id="figure-record">
   <fmw:id>training/tr-azsec-01-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/training/azure-security/01-the-baseline-and-the-exposure-register.md</fmw:used-in>
