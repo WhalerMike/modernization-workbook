@@ -162,6 +162,12 @@ Three working conclusions follow, and they shape everything after this chapter.
 
 The case for modernizing now is not that something breaks on a particular date. It is that the estate's governance was never written down, the dates that bind the estate now belong to OMB, CISA, FedRAMP and the vendors, and the only way to meet them without losing the governance is to recover it deliberately, once, in one program. [Chapter 02](02-how-to-use-this-workbook.md) explains how the workbook is built to help.
 
+## Key takeaways
+
+1. Much of an agency's day-to-day governance was never written down. Active Directory supplied it through where objects sit.
+2. The modernization schedule is now set from outside, by federal policy and by vendor support dates.
+3. Separate projects with separate sponsors and finish lines leave the shared governance problem unsolved. It takes one program.
+
 ::: {.callout-tip}
 ## Continue the book
 [← Previous: Book index](index.md) · [Next: Chapter 02 — How to Use This Workbook →](02-how-to-use-this-workbook.md)
