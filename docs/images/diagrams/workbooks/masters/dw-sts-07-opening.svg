@@ -4,7 +4,8 @@
 <desc id="figure-desc">Who Was Watching on Tuesday? Chapter 7. The old tool left. The new one was not on yet. It reads: Each PC, each day. When did the old one stop?; When did the new one start? It checks: Is there a day with no one?. What did the old one leave? You get: The open days. And keys that still work. You searched and found nothing: Did the same search find it before? Tuesday is an example.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-sts-07-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/security-tool-selection/07-the-change-and-the-retirement.md</fmw:used-in>

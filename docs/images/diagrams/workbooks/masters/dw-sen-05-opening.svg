@@ -4,7 +4,8 @@
 <desc id="figure-desc">The Rule You Read, the Rule That Runs: Chapter 5. Are they the same? It reads: Our rule files. Someone read each one. It compares with: The rules that run. Is one changed?; Is one turned off?; Is one not ours? You get: Each one that is different. And what is different in it. Do not change the file to match: Find out who changed the rule first.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-sen-05-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/microsoft-sentinel/05-rules-as-code.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">What Goes Around the Filter? Chapter 7. The filter is easy. The holes are hard. It reads: The rules for the web. And each exception. It checks: Can it slip past?. By another kind of traffic?; By an old exception? You get: The holes. Each with an owner; Each with an end date. We open some traffic to look inside: Use a key made only for that. And know when it ends. The other kind of traffic is QUIC. Opening traffic is TLS inspection, from a dedicated certification authority.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-gsa-07-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/global-secure-access/07-internet-access-and-tls-inspection.md</fmw:used-in>

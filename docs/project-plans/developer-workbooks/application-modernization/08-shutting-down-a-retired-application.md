@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: bc1913f46149112b31f8a3c735926f04963b60d087049d17bdf2d58f02fa174b
-last-reviewed: 2026-12-02
+reviewed-sha256: 55ffc7d2f065fdeb3af79f6e72ab2b909c43f1033b40dda16a2a69e91e513fb0
+last-reviewed: 2027-01-01
 ---
 # Chapter 08 — Shutting Down a Retired or Replaced Application
 
@@ -22,6 +22,8 @@ last-reviewed: 2026-12-02
 ## In this chapter
 The end of an application's life: [Book 18, Appendix B](../../../books/b18-application-modernization/appendix-b-shutting-down-a-retired-application.md)'s six gates, run by the [`examples/app-retirement`](https://github.com/WhalerMike/modernization-workbook/tree/main/examples/app-retirement) kit. You start with what the appendix and Microsoft Learn give you, then read how the kit checks each gate, what it prints for the owning teams, and what it leaves to them. Lab 1 writes the decommission plan for a fictional application on a laptop; Lab 2 switches off a throwaway app registration in a test tenant and writes its plan from the live sign-in state. The appendix holds the procedure, who signs each gate and the commands; this chapter doesn't repeat them.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-am-08-opening.png){#fig-dw-am-08-opening fig-alt="It Will Not Delete Anything: Chapter 8. It writes the list. Other people do the work. It reads: Everything the app uses. From each system, not memory. It checks: Six gates. Is it quiet?; Are the records safe?; Did we wait 30 days? You get: A page for each team. The commands to copy; And who signs. Nobody signed in this month? That may not be the whole story. Read the app's own log too."}
 
 ## Goal and audience
 

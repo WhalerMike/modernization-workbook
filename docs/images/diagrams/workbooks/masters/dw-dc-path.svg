@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Build One Page for the Morning: Four chapters. Part 1, Plan it: Chapter 1. One row for each check. Part 2, Build it: Chapter 2. From files, not by hand. Part 3, Test it: Chapter 3. What would it show? Part 4, Go live: Chapter 4. Test, then production. Twelve checks, twelve tabs: Some tabs are only a link (When the data is in another portal). If the logs stop, the page must say so.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-dc-path</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/daily-checks/index.md</fmw:used-in>

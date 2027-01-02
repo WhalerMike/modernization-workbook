@@ -4,7 +4,8 @@
 <desc id="figure-desc">We Pay for This. Who Reads It? Chapter 6. And what did we lose when we cut? It reads: How much each log costs. In one month. It checks: Does anyone use it?. Does a rule read it?; Did we test after the cut? You get: What you could cut. And cuts nobody tested. A cheap log that no rule can read: Was it worth it?</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-sen-06-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/microsoft-sentinel/06-cost-without-blind-spots.md</fmw:used-in>

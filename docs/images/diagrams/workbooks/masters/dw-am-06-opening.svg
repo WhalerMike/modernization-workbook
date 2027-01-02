@@ -4,7 +4,8 @@
 <desc id="figure-desc">Two Jobs for Each App: Chapter 6. Clean the address list. Then say who may come in. It reads: The app in Entra. Its list of addresses; Who can sign in. It checks: Is each address ours?. Or did we give it up?; Or does it only look like ours? You get: A plan to approve. It runs only with a yes. First add the people. Then close the door. The other way, everyone is locked out. The addresses are redirect URIs. The second job is requiring assignment.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-am-06-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/application-modernization/06-the-applications-identity-redirect-uris-and-assignment.md</fmw:used-in>

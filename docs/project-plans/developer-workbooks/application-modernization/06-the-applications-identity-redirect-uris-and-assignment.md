@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: d895b04bbbd02ff3bcf9b18f12b0d5e743c6af978aa0c86034ed84b4d18f04f3
-last-reviewed: 2026-12-02
+reviewed-sha256: 3ec2f11514171653e7d098f992d5d8125724dcc30910dc3c091fd72ab2d65d85
+last-reviewed: 2027-01-01
 ---
 # Chapter 06 — The Application's Identity: Redirect URIs and Assignment
 
@@ -22,6 +22,8 @@ last-reviewed: 2026-12-02
 ## In this chapter
 [Book 18, Appendix A](../../../books/b18-application-modernization/appendix-a-identity-remediation-work-packages.md)'s work packages for one application's own Microsoft Entra identity. You start with what Microsoft Learn says about redirect URIs and assignment, and what Appendix A asks. Then you read the kit's `AppModernization` module: the snapshot, the work package list, WP4 and WP5 as plans, and the one write path. WP1 to WP3 aren't rebuilt here: *Building Non-Person Identity* builds them, and the work package list points there. Lab 1 runs on a fictional application; Lab 2 uses a test app registration in a test tenant.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-am-06-opening.png){#fig-dw-am-06-opening fig-alt="Two Jobs for Each App: Chapter 6. Clean the address list. Then say who may come in. It reads: The app in Entra. Its list of addresses; Who can sign in. It checks: Is each address ours?. Or did we give it up?; Or does it only look like ours? You get: A plan to approve. It runs only with a yes. First add the people. Then close the door. The other way, everyone is locked out. The addresses are redirect URIs. The second job is requiring assignment."}
 
 ## Goal and audience
 

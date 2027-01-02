@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-27
 review-status: approved
-reviewed-sha256: 416fd2d8f87c76086779f50e46203b55704e6a7217749e16768b914a8332f902
-last-reviewed: 2026-12-02
+reviewed-sha256: aea5ab7131affdeeaf18d7df257bc79eea4ff83a5e301feaa4df1f8f21f7066e
+last-reviewed: 2027-01-01
 ---
 # Chapter 06 — Deploying to Test and Production
 
@@ -27,6 +27,8 @@ The runbook that takes the kit from the labs of Chapters 01 to 05 to the platfor
 ## Status: a runbook nobody has run against a live tenant
 Every command below was written against the kit's code and Microsoft Learn's, ServiceNow's and SailPoint's documentation. The dry run on the fixtures ran on November 27, 2026. Nothing has run on a live host, tenant, instance or SailPoint tenant. Each live result is written as an expectation.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-hd-06-opening.png){#fig-dw-hd-06-opening fig-alt="Five Jobs on One Server: Chapter 6. Four that read. One that writes. Four jobs that read: They share one account. They run on a schedule; They cannot change anything. One job that writes: It has its own account. Every five minutes; Never the same one as the readers. Take them all off once, in test: Then you know how."}
 
 ## Goal and audience
 

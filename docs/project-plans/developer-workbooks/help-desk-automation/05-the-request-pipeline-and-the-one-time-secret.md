@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-27
 review-status: approved
-reviewed-sha256: 441a753a1efae839309f43134091cca735b1e392da326f2aa4ee19bee329c3b9
-last-reviewed: 2026-12-02
+reviewed-sha256: 166dfb520c9a0f6f578e7ffb03b9e9fe88cecfb94ae0e28f097ee47531c1709a
+last-reviewed: 2027-01-01
 ---
 # Chapter 05 — The Request Pipeline and the One-Time Secret
 
@@ -22,6 +22,8 @@ last-reviewed: 2026-12-02
 ## In this chapter
 The machine half of [WD-182](../../../about/decision-register.md#wd-182). You start with what Microsoft Learn says about each write the four tasks make, and the permission and role each needs, then read `Invoke-HtRequestQueue`: how it reads the queue [Chapter 04](04-requests-in-servicenow-and-sailpoint.md) fills, re-reads the approval (the re-read rule [*Building Ticket-to-Machine*, Chapter 05](../ticket-to-machine/05-the-re-read-rule.md) teaches, applied to the approval instead of the result), refuses, acts and writes back. Then the one-time secret: who sees it, where it never goes, and the job that clears it. Lab 1 works the fixture queue as a dry run and then for real against the fixtures, proves the secret is in no evidence file, and runs and registers the pipeline as the platform host would, refusing the assessment gMSA. Lab 2 works one typed change end to end through a developer instance, a SailPoint sandbox and a test tenant, and puts it back.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-hd-05-opening.png){#fig-dw-hd-05-opening fig-alt="Do It, Wait, or Say No: Chapter 5. What the machine does with each one. It reads: The jobs in the line. Every five minutes. It checks: Ask SailPoint again. Is it a yes?; From another person?; Is this an administrator? You get: Do it, wait, or say no. With the reason; And the proof. The new password: It goes in one box only. Never in a log or an email."}
 
 ## Goal and audience
 

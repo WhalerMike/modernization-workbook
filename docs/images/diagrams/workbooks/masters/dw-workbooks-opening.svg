@@ -4,7 +4,8 @@
 <desc id="figure-desc">For People Who Write the Code: Every workbook here works the same way. Step 1, Start with Microsoft: What is there? Step 2, Find what is missing: We build only that. Step 3, Try it on your laptop: Nothing signs in. Step 4, Then in a test system: Never in the real one. Step 5, Keep the proof: For the security officer. One workbook for each kind of work: Pick the one you need. You do not have to read them all.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-workbooks-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/./index.md</fmw:used-in>

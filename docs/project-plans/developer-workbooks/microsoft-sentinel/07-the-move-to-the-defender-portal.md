@@ -22,6 +22,8 @@ last-reviewed: 2026-12-16
 The code behind the guide's [G7 Move to the Defender portal](../../../books/guides/sentinel-implementation.md#step-7-move-to-the-defender-portal). `Invoke-SnMove` lists what is left to do before the move, and checks the result afterward. Lab 1 finds two automation rules that the move would break. Lab 2 checks a test workspace.
 :::
 
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sen-07-opening.png){#fig-dw-sen-07-opening fig-alt="What Will Break on Moving Day? Chapter 7. Look before, and look again after. It reads: Everything that waits for an alert. Rules, tickets and reports. It checks: Will it still work?. Does it read the title?; Does it ask who made it? You get: Fix these first. Then send one test alert; Follow it to the end. You tested it in the test system only: Test it in the real one too."}
+
 ## Goal and audience
 
 For the SOC lead and the developer who owns the automation. By the end you know what the move will break, and you have a test that shows the new chain works.

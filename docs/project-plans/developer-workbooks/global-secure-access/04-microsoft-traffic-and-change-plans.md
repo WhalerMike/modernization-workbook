@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 464ab4efb21ab4dc063fc4d55c0e81f0c484f3027b6ea5cbe72dcc4b87b276aa
-last-reviewed: 2026-12-02
+reviewed-sha256: f4829749f71bb3297aa28d900fe0a1ab21beb588cb90b557cdfb673e91b12085
+last-reviewed: 2027-01-01
 ---
 # Chapter 04 — Microsoft Traffic and Change Plans
 
@@ -33,6 +33,8 @@ The code behind the guide's [Step 4: Microsoft traffic](../../../books/guides/gl
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-gsa-04-opening.png){#fig-dw-gsa-04-opening fig-alt="Write It. Read It. Then Do It. Chapter 4. The first time the code changes something. It reads: What we want. And what is there now. It writes: A plan to read. Only the differences; Someone says yes. Then: The change. Just what the plan says. Nobody read the plan? Then it does not run. The first change turns on the Microsoft traffic profile."}
 
 ## Goal and audience
 

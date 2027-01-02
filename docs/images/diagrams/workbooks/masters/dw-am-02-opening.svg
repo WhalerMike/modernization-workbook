@@ -4,7 +4,8 @@
 <desc id="figure-desc">One Rule for Every Odd Value: Chapter 2. Old data has odd dates, codes and spaces. It reads: The old tables. With all their odd values. It checks: One rule for each. No rule? Stop; Would it round? Stop. You get: New tables. All of it, or none of it; Safe to run again. Half the data went in: That is worse than none. So it goes in all at once.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-am-02-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/application-modernization/02-moving-the-data-the-transform-and-the-load.md</fmw:used-in>

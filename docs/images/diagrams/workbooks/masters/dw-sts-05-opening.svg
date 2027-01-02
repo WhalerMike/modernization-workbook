@@ -4,7 +4,8 @@
 <desc id="figure-desc">Write Down the Misses: Chapter 5. And the hours, on the same day. It reads: The test results. What it caught; What it missed. It checks: Was it fair?. Same help for both?; Two active on one PC? You get: Numbers for both. Caught, hours, and cost. &quot;We tested it again and it passed&quot;: Write down the first try too.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-sts-05-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/security-tool-selection/05-detections-effort-and-cost.md</fmw:used-in>

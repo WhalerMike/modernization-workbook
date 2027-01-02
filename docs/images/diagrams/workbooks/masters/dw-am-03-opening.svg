@@ -4,7 +4,8 @@
 <desc id="figure-desc">Break It on Purpose: Chapter 3. Then see if the checks catch it. It reads: Old and new, side by side. Every row, every time. It checks: Three checks. Count the rows; Compare the values; Add up the totals. You get: Which row is wrong. By its number only; Never what is in it. Someone deleted a row in the old system: The small daily check cannot see that. The daily check is a delta run from the last watermark.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-am-03-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/application-modernization/03-proving-the-move.md</fmw:used-in>

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Can We Even Find This? Chapter 3. For each kind of data we said we have. It reads: Our list of data. What is it? Who owns it? It checks: Can Purview find it?. Is the name spelled right?; Does it have an owner? You get: How much, and where. A count, not a full list. One wrong letter in the name: It finds nothing, and it does not tell you why.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-ip-03-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/information-protection/03-the-data-inventory.md</fmw:used-in>

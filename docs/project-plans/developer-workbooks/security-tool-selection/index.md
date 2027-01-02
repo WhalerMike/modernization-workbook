@@ -25,6 +25,8 @@ last-reviewed: 2026-12-15
 
 *A developer workbook for the security tool selection implementation guide*
 
+![The workbook in one picture.](../../../images/diagrams/workbooks/art/dw-sts-path.png){#fig-dw-sts-path fig-alt="Chapter overview. A Choice Others Can Check: Nine chapters. The code checks the facts. People choose. Part 1, Before: Chapters 1 to 3. What do we own?; What do we need?; May we use it? Part 2, Test: Chapters 4 and 5. How many PCs?; What did it catch? Part 3, Choose: Chapters 6 and 7. Write it down; Change over. Part 4, After: Chapters 8 and 9. Is it still right?; Test, then production. Every chapter has two labs: Lab 1 (One made-up agency picks a tool); Lab 2 (Your own test, or your own choice). No chapter tells you which tool to buy."}
+
 ::: {.callout-important appearance="default"}
 ## Status: draft
 All nine chapters are written and wait for the editor's review. The code is illustrative. Its tests pass on fictional files, and it hasn't been run in a live tenant. Microsoft and FedRAMP facts were checked on December 15, 2026, and the verification log is in the repository.

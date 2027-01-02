@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 1a5d8c5d7b3e0f95f9e47c5a1609276e3723a492b771a57ddddb1a9a67fb1974
-last-reviewed: 2026-11-25
+reviewed-sha256: a8f47e9063c795657f0550d41bb3fe861b1889882fbc40139f713ee905e839d7
+last-reviewed: 2027-01-01
 ---
 # Chapter 01 — The Contract and the Schema the Service Owns
 
@@ -22,6 +22,8 @@ last-reviewed: 2026-11-25
 ## In this chapter
 The service at the center of [Book 18's target architecture](../../../books/b18-application-modernization/03-the-target-reference-architecture.md): API-first, with one contract, errors a machine can read, and a schema the service owns. You start with what Book 18 and the standards it cites ask for, then read how the kit enforces each: a contract test that fails on an undocumented endpoint or an unimplemented path, problem details for every error, and one Flyway file as the only source of the schema. Lab 1 runs the tests on a laptop against a PostgreSQL 18 server the tests start; Lab 2 runs the service against a test server.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-am-01-opening.png){#fig-dw-am-01-opening fig-alt="Break the Build, Not the Promise: Chapter 1. A test reads the promise and the app, both ways. It reads: The promise file. What can you ask for?; What comes back? It checks: The same as the code?. Is something extra?; Is something missing? You get: Green, or stop. Every error looks the same. Someone added a door and told nobody: The test finds it before your users do. The promise file is the OpenAPI contract. Errors are problem details bodies."}
 
 ## Goal and audience
 

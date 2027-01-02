@@ -22,6 +22,8 @@ last-reviewed: 2026-12-16
 The code behind the guide's [G8 Operate and keep evidence](../../../books/guides/sentinel-implementation.md#step-8-operate-and-keep-evidence). `Invoke-SnOperate` compares two snapshots, `Invoke-SnCaseRun` runs every check, and `Invoke-SnEvidence` keeps the record. Lab 1 finds two changes nobody wrote down. Lab 2 compares two snapshots of a test workspace.
 :::
 
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sen-08-opening.png){#fig-dw-sen-08-opening fig-alt="Two Changes Nobody Wrote Down: Chapter 8. Find them each month. It reads: Two pictures. Last month, and now. It checks: What is different?. Is there a note about it? You get: A record for the month. Keep the bad ones too. You threw away the old picture: Now nobody can see what changed. Two is what the chapter's lab finds."}
+
 ## Goal and audience
 
 For the developer, the detection engineer and the ISSO. By the end a change that nobody recorded shows up within a month, and an assessor can check every file behind the report.

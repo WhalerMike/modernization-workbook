@@ -19,12 +19,14 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 462bdde9b25cb4dcf877f1adc59f607458515f4f32381f33100fa939688e1c50
-last-reviewed: 2026-12-02
+reviewed-sha256: 5b96ee88f99d70a3404d08679d016b5c8cee10eaf91a440f825fcd41979ba8ad
+last-reviewed: 2027-01-01
 ---
 # Building Application Modernization {.unnumbered}
 
 *A developer workbook for Book 18's reference implementation and its identity remediation work packages*
+
+![The workbook in one picture.](../../../images/diagrams/workbooks/art/dw-am-path.png){#fig-dw-am-path fig-alt="Chapter overview. Build One New App, and Close One Old One: Eight chapters. Part 1, Build: Chapters 1 and 2. A promise, tested; The data moved. Part 2, Test: Chapters 3 to 5. Did it all arrive?; An AI that only asks; Can everyone use it? Part 3, Protect: Chapters 6 and 7. Who can sign in?; A sealed folder. Part 4, Close: Chapter 8. Turn off the old app. Every chapter has two labs: Lab 1 (On your laptop, with made-up data); Lab 2 (In a test system). The code is a real app. You can run it."}
 
 ::: {.callout-important appearance="default"}
 ## Status: written, waiting for review

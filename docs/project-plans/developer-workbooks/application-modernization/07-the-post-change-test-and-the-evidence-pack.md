@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 3b5393156b514bd39d5e1800109979b93188bf36bf022336cd82d0b92badcdcc
-last-reviewed: 2026-12-02
+reviewed-sha256: 83f1f5603a885676cff71edd93e1b0112b13caf4ef0842fb0434acbec1c933be
+last-reviewed: 2027-01-01
 ---
 # Chapter 07 — The Post-Change Test and the Evidence Pack
 
@@ -22,6 +22,8 @@ last-reviewed: 2026-12-02
 ## In this chapter
 [Appendix A's WP6](../../../books/b18-application-modernization/appendix-a-identity-remediation-work-packages.md#wp6-post-change-test) and its standard evidence pack, and the evidence record every chapter of this workbook writes. You start with what the appendix asks the post-change test and the pack to hold, then read the kit's sign-in check, the seal and the chained records. Lab 1 finishes the fictional application from Chapter 06 and seals its pack; Lab 2 does the same for the test app registration from Chapter 06's Lab 2.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-am-07-opening.png){#fig-dw-am-07-opening fig-alt="Fifty Apps, Fifty Folders: Chapter 7. All the same inside, so anyone can read them. It reads: Before and after. The settings; The sign-ins. It checks: Is this error new?. Did our change do it? You get: A sealed folder. One for each app. No test in the folder? Then do not seal it yet. Fifty is the chapter's example."}
 
 ## Goal and audience
 

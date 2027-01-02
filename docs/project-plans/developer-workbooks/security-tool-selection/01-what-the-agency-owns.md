@@ -22,6 +22,8 @@ last-reviewed: 2026-12-15
 The code behind the guide's [G1 Record what the agency owns](../../../books/guides/security-tool-selection-implementation.md#step-1-record-what-the-agency-owns). `Export-TsSnapshot` writes a dated snapshot, and `Invoke-TsInventory` checks the tool register against it. Lab 1 finds an owned tool nobody listed and a tool nobody owns. Lab 2 reads a test tenant's licenses.
 :::
 
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sts-01-opening.png){#fig-dw-sts-01-opening fig-alt="The Tool You Forgot You Own: Chapter 1. Look at the licenses, not at your memory. It reads: Our list of tools. And the licenses in the tenant. It checks: Do they agree?. Did we forget one?; Does someone own each one? You get: A list that is right. And what is not turned on. It is in the license: That does not mean it works."}
+
 ## Goal and audience
 
 For the developer who supports the license manager and the CISO's office. By the end you can give every security function one of the guide's four marks, with the license data behind it.

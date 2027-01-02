@@ -4,7 +4,8 @@
 <desc id="figure-desc">Take a Picture of the Settings: Chapter 2. Every other check reads the picture. It reads: Purview. The only time it is asked. It checks: Is it the right tenant?. It stops if it is not. You get: One dated folder. Sealed; It says what it read. The picture shows how you protect things: Keep it in a safe place.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-ip-02-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/information-protection/02-the-baseline-export.md</fmw:used-in>

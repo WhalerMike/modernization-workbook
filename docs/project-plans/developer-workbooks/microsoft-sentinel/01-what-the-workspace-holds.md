@@ -22,6 +22,8 @@ last-reviewed: 2026-12-16
 The code behind the guide's [G1 Record what exists](../../../books/guides/sentinel-implementation.md#step-1-record-what-exists). `Export-SnSnapshot` copies the workspace's settings to dated files, and `Invoke-SnInventory` lists what nobody has explained. Lab 1 finds a table, a rule and a person with no explanation. Lab 2 reads a test workspace.
 :::
 
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sen-01-opening.png){#fig-dw-sen-01-opening fig-alt="Who Made This Rule? Chapter 1. Its name is 'test rule, delete me.' It still runs. It reads: A copy of the settings. Logs, rules and people. It checks: Can we explain each one?. Who made it?; Who can get in? You get: What nobody can explain. Ask about each one. Do not make up an answer: Just so the row looks done."}
+
 ## Goal and audience
 
 For the developer who supports security engineering. By the end you can list what a workspace holds, who can change it and which parts nobody can explain.

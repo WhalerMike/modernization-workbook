@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 40e57f96669179b1f0e1486f4d23e09566030bb41e2aa1001c45457f6dfb337b
-last-reviewed: 2026-12-02
+reviewed-sha256: d17ec9a075a6051bfcaf94930476f7c2d532341ffc2dee6193aa49f5d7d5c7d8
+last-reviewed: 2027-01-01
 ---
 # Chapter 03 — The Client and Its Coverage
 
@@ -33,6 +33,8 @@ The code behind the guide's [Step 3: Client deployment](../../../books/guides/gl
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-gsa-03-opening.png){#fig-dw-gsa-03-opening fig-alt="Is the App on, and Working? Chapter 3. Ask each PC. It reads: Each PC. Is the app there?; Is it connected? It checks: Is it set up right?. Is it an old one?; Is a browser going around it? You get: How many are ready. Out of all our PCs. 'We have 900 PCs on it': Out of how many? The number is an example."}
 
 ## Goal and audience
 

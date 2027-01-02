@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: b838b620d95f5486ec5e0548818e1917edf5bd83aeeec078ecd50962fd0e6610
-last-reviewed: 2026-12-02
+reviewed-sha256: 09b74bfaf810031a8f08bf4ad3f856ffdba85c24b1d21fdf8ea487e06c8bb3ad
+last-reviewed: 2027-01-01
 ---
 # Chapter 04 — Labels, Policies and Containers
 
@@ -33,6 +33,8 @@ The code behind the guide's [G2 The label taxonomy](../../../books/guides/inform
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-ip-04-opening.png){#fig-dw-ip-04-opening fig-alt="The Label Looks the Same: Chapter 4. But one more person can open the file. It reads: The labels in Purview. Who can open each one? It compares with: The labels in our plan. Line by line. You get: What is different. An extra person?; An extra label? There is a label we did not plan: Do not delete it. Stop showing it, and find out why."}
 
 ## Goal and audience
 

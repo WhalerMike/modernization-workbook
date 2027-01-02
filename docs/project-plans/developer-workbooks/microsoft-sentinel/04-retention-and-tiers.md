@@ -22,6 +22,8 @@ last-reviewed: 2026-12-16
 The code behind the guide's [G4 Set retention and tiers](../../../books/guides/sentinel-implementation.md#step-4-set-retention-and-tiers). `Invoke-SnRetention` compares every table with its row on the register. Lab 1 finds two tables that keep too little and an export that is turned off. Lab 2 sets one test table and puts it back.
 :::
 
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sen-04-opening.png){#fig-dw-sen-04-opening fig-alt="Will It Still Be There? Chapter 4. When you need a log from last year. It reads: How long we keep each log. In Sentinel. It compares with: What we said in the list. How many days to search?; How many days to keep? You get: The ones that are too short. Fix them now; Not after an attack. You changed the setting today: That does not bring back the old logs."}
+
 ## Goal and audience
 
 For the developer, the records officer and the ISSO. By the end you can show that the workspace keeps what the agency decided to keep.

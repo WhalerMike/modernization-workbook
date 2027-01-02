@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-27
 review-status: approved
-reviewed-sha256: 2417c26c7427465455bfc6a936dc3faed654ccae5fa6bfb947d37bb6fd2b74e7
-last-reviewed: 2026-12-02
+reviewed-sha256: 77923daf6088d1ca13a87d5beb27f6c8a58799041512826590a2a56c69ca64bc
+last-reviewed: 2027-01-01
 ---
 # Chapter 04 — Requests In: ServiceNow Catalog Items and the SailPoint Approval
 
@@ -22,6 +22,8 @@ last-reviewed: 2026-12-02
 ## In this chapter
 Four of [Book 15, Chapter 12](../../../books/b15-day2-operations/12-the-day-two-runbook.md)'s tasks start with a request: [a password reset](../../../books/b15-day2-operations/12-the-day-two-runbook.md#password-reset), [an authenticator reset](../../../books/b15-day2-operations/12-the-day-two-runbook.md#authenticator-mfa-reset), [a cloud account](../../../books/b15-day2-operations/12-the-day-two-runbook.md#creating-an-account) and [a typed change](../../../books/b15-day2-operations/12-the-day-two-runbook.md#running-a-script-for-a-requester). [WD-182](../../../about/decision-register.md#wd-182) decides how they arrive: as ServiceNow catalog items with typed variables only, handed to the agency's system access management tool, which submits each to SailPoint as a request for that task's access profile, whose approval scheme decides it. This chapter reads the kit's templates for both systems: `servicenow/` and `sailpoint/access-profiles.json`, and the file that ties them to the code, `config/request-items.json`. It doesn't repeat how the kit's clients reach ServiceNow and SailPoint: [*Building Ticket-to-Machine*, Chapter 02](../ticket-to-machine/02-servicenow-client-and-least-privilege.md) and [Chapter 03](../ticket-to-machine/03-sailpoint-client-and-scopes.md) teach that. Lab 1 reads the templates and the fixture queue. Lab 2 creates the four access profiles in a SailPoint sandbox, checks a developer instance's catalog items against the template, and deletes the profiles.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-hd-04-opening.png){#fig-dw-hd-04-opening fig-alt="Four Forms, and Who Says Yes: Chapter 4. ServiceNow asks. SailPoint decides. It reads: Four forms. A change, or a password; A sign-in app, or an account. It checks: Is it really you?. The desk checks for a reset; You cannot check yourself. You get: A yes in SailPoint. Each form has its own. Someone added a box where you can type anything: Now a command can come in. The machine says no to it. The four forms are a typed user change, a password reset, an authenticator reset and a cloud account."}
 
 ## Goal and audience
 

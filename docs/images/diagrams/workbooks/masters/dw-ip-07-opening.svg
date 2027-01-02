@@ -4,7 +4,8 @@
 <desc id="figure-desc">Does the Log Really Work? Chapter 7. Do something on purpose. Then look for it. It reads: A test you did. With a test account; At a time you wrote down. It checks: Is it in the log?. How long did it take? You get: The log works. Or it is late; Or it is missing. Late is not the same as missing: Wait, and look again, before you call it broken.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-ip-07-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/information-protection/07-audit-and-the-synthetic-events.md</fmw:used-in>

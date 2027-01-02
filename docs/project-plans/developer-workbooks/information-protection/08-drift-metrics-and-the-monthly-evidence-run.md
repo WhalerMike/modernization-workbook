@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: ae808111a05b4405e6d7315d1c922155b1625a1091d4158a19ec82d4478084a1
-last-reviewed: 2026-12-02
+reviewed-sha256: dc9044ee0017c4d85e2f2a7fc1acaa458cce20321c8d06a7818492836c794b80
+last-reviewed: 2027-01-01
 ---
 # Chapter 08 — Drift, Metrics and the Monthly Evidence Run
 
@@ -33,6 +33,8 @@ The code behind the guide's [G12 Operations and evidence](../../../books/guides/
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-ip-08-opening.png){#fig-dw-ip-08-opening fig-alt="Who Said Yes to This? Chapter 8. The log knows who did it. Only a ticket knows who agreed. It reads: Last month and now. And the tickets. It checks: What is different?. Is there a ticket for it?; Was it there before? You get: A sealed month. With numbers we measured. We did not measure it: Then say so. Do not write zero."}
 
 ## Goal and audience
 

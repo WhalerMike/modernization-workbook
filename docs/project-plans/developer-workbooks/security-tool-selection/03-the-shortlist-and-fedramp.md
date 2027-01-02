@@ -22,6 +22,8 @@ last-reviewed: 2026-12-15
 The code behind the guide's [G3 Shortlist and check authorization](../../../books/guides/security-tool-selection-implementation.md#step-3-shortlist-and-check-authorization). `Invoke-TsAuthorization` compares the shortlist with the FedRAMP listings in the snapshot. Lab 1 drops two candidates. Lab 2 looks up a real listing in the public data.
 :::
 
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sts-03-opening.png){#fig-dw-sts-03-opening fig-alt="Is It the Same Product? Chapter 3. The name on the offer, and the name on the list. It reads: The FedRAMP list. And our short list. It checks: Name by name. Is it the government one?; Is its class high enough? You get: Who can stay. And who is out, and why. It was on the list last month: Look again before you sign. The comparison uses each offering's FedRAMP ID, status and class."}
+
 ## Goal and audience
 
 For the developer who supports the ISSO. By the end you have a dated FedRAMP status for every cloud candidate, taken from the Marketplace and not from the vendor.

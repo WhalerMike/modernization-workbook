@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 74f73f36ea2d1e33e4566b4473e91a42584fd65bcf7f46f37c9b9abf79495f70
-last-reviewed: 2026-12-02
+reviewed-sha256: b94cd0e4388612dd5a2479f5c21bfd7979e61ac63731674878379a7a461fd6cf
+last-reviewed: 2027-01-01
 ---
 # Chapter 01 — Decision, Licensing and GCC Availability
 
@@ -33,6 +33,8 @@ The code behind the guide's [Step 1: Decision and licensing](../../../books/guid
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-gsa-01-opening.png){#fig-dw-gsa-01-opening fig-alt="May We Use This Part? Chapter 1. 'It is in GCC' is not true for every part. It reads: A decision for each part. And the licenses we own. It checks: Is it still true?. Do we have the license?; Is this part in GCC? You get: Good, old, or not true. And what to do until then. You read that page months ago: Read it again. It changes."}
 
 ## Goal and audience
 

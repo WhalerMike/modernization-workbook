@@ -4,7 +4,8 @@
 <desc id="figure-desc">Build It From Files: Chapter 2. So nobody can change it quietly. It reads: Our files. One question for each tab. It checks: Ten checks. Are all twelve tabs there?; Is someone&#x27;s ID inside? You get: One page, ready to go in. The same every time. Someone changed it in the portal: The ten checks will find it.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-dc-02-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/daily-checks/02-the-workbook-template-and-its-validator.md</fmw:used-in>

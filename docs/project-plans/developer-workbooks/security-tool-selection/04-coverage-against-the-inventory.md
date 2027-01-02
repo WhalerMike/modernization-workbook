@@ -22,6 +22,8 @@ last-reviewed: 2026-12-15
 The code behind the coverage comparison in the guide's [G5 Run the tools side by side](../../../books/guides/security-tool-selection-implementation.md#step-5-run-the-tools-side-by-side), which [G7](../../../books/guides/security-tool-selection-implementation.md#step-7-make-the-change-safely) runs again at full scope. `Invoke-TsCoverage` compares each tool's device export with the inventory. Lab 1 finds a device that went silent and a device nobody registered. Lab 2 exports a test tenant's devices.
 :::
 
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sts-04-opening.png){#fig-dw-sts-04-opening fig-alt="It Says 100 Percent: Chapter 4. Of the PCs it knows. It reads: The PCs in each tool. And our own list. It checks: Side by side. Who is missing?; Who went quiet?; Who is on no list? You get: The true number. For each kind of device. Did you make your list from one of the tools? Then that tool will always win."}
+
 ## Goal and audience
 
 For the developer who supports the pilot lead. By the end you can state each tool's coverage as a share of the devices the agency knows it has, and name every device that isn't covered.

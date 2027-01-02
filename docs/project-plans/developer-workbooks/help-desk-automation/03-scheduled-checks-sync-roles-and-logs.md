@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-27
 review-status: approved
-reviewed-sha256: b080f128e1681a110cb15cf77b92997479fa1a868031396f89be25264de0a18c
-last-reviewed: 2026-12-02
+reviewed-sha256: 6107287f74e30e50aea7de8e347d13707c93d78da56696290a275ce7e3422bf6
+last-reviewed: 2027-01-01
 ---
 # Chapter 03 — Scheduled Checks: Synchronization, Roles and Log Forwarding
 
@@ -22,6 +22,8 @@ last-reviewed: 2026-12-02
 ## In this chapter
 Three of [Book 15, Chapter 12](../../../books/b15-day2-operations/12-the-day-two-runbook.md)'s tasks are standing operations: [the morning synchronization check](../../../books/b15-day2-operations/12-the-day-two-runbook.md#the-morning-synchronization-check), [event-log handling](../../../books/b15-day2-operations/12-the-day-two-runbook.md#event-log-handling) and [custom administrative roles](../../../books/b15-day2-operations/12-the-day-two-runbook.md#custom-administrative-roles). This chapter builds each as a read-only job: `Invoke-HtSyncCheck`, `Test-HtLogForwarding` and `Invoke-HtRoleReview`, and the one runner the platform host's scheduled tasks call, `deploy/Invoke-HtScheduledRun.ps1`. It also reads the data collection rule, `deploy/eventlog-dcr.json`, that replaces the event-log share. Lab 1 runs every job on the fixtures, twice for the synchronization check so it can show what changed, and prints the four tasks the registration script would create. Lab 2 runs the three jobs against a test tenant and subscription with read permissions only. [Chapter 06](06-deploying-to-test-and-production.md) registers them on the host.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-hd-03-opening.png){#fig-dw-hd-03-opening fig-alt="Three Jobs Before You Arrive: Chapter 3. They only read. It reads: On a schedule. The sync, each morning; The server logs, each morning; The roles, each Monday. It checks: What is new?. Since the last time. You get: A folder with the date. A problem gets a ticket. No folder for today? That is the first thing to look at."}
 
 ## Goal and audience
 

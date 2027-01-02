@@ -19,12 +19,14 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: c3edbcfbc722f474b1e56b68a3240f9429567adf495d174a72228f228e2b784e
-last-reviewed: 2026-12-06
+reviewed-sha256: d4a5e9edd3f9bded534df97ac91bb563fe583d9f9bba75ffd926776e1f273b6b
+last-reviewed: 2027-01-01
 ---
 # Building Information Protection {.unnumbered}
 
 *A developer workbook for the information protection implementation guide*
+
+![The workbook in one picture.](../../../images/diagrams/workbooks/art/dw-ip-path.png){#fig-dw-ip-path fig-alt="Chapter overview. Is the Data Really Protected? Nine chapters. The code only reads. Part 1, Read: Chapters 1 to 3. Who can look?; Take a picture; What data is there? Part 2, Compare: Chapters 4 and 5. The labels; The locks. Part 3, Watch: Chapters 6 and 7. What is stopped?; Does the log work? Part 4, Prove: Chapters 8 and 9. Each month; Test, then production. The tool is Microsoft Purview: The plan is a file (The code compares Purview with it). If they are not the same, someone has to say why."}
 
 ::: {.callout-important appearance="default"}
 ## Status: approved

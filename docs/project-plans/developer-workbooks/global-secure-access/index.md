@@ -19,12 +19,14 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 3869e0111dddaa5d6ab157a428fa19dffc3e2430503021b527abf5c3304f96b5
-last-reviewed: 2026-12-02
+reviewed-sha256: 167002b54f7f7f7369038a441f6ce079a7142eecfdcf8c42142aba4828686275
+last-reviewed: 2027-01-01
 ---
 # Building Global Secure Access {.unnumbered}
 
 *A developer workbook for the Global Secure Access implementation guide*
+
+![The workbook in one picture.](../../../images/diagrams/workbooks/art/dw-gsa-path.png){#fig-dw-gsa-path fig-alt="Chapter overview. Build the Checks for the New Network Door: Nine chapters. Part 1, Get ready: Chapters 1 to 3. Decide, in writing; Logs first; Is the app on each PC? Part 2, Turn it on: Chapters 4 and 5. Microsoft 365; Only from our network. Part 3, Go further: Chapters 6 and 7. Our own apps; The internet. Part 4, Group by group: Chapters 8 and 9. Go, or not yet?; Test, then production. How a change is made: As a plan (Someone reads it and says yes); With a fingerprint (If the plan changes, it will not run). Logs first. Then people."}
 
 ::: {.callout-important appearance="default"}
 ## Status: approved

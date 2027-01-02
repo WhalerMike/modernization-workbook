@@ -22,6 +22,8 @@ last-reviewed: 2026-12-15
 The code behind the rest of the guide's [G5 Run the tools side by side](../../../books/guides/security-tool-selection-implementation.md#step-5-run-the-tools-side-by-side). `Invoke-TsPilot` checks test results, effort and cost against the pilot plan. Lab 1 finds a device with two active antivirus products and a comparison that isn't fair. Lab 2 records one device's mode.
 :::
 
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sts-05-opening.png){#fig-dw-sts-05-opening fig-alt="Write Down the Misses: Chapter 5. And the hours, on the same day. It reads: The test results. What it caught; What it missed. It checks: Was it fair?. Same help for both?; Two active on one PC? You get: Numbers for both. Caught, hours, and cost. 'We tested it again and it passed': Write down the first try too."}
+
 ## Goal and audience
 
 For the developer who supports the pilot lead. By the end every test in the plan has a result for every tool, each result leads to a file, and nobody can quietly compare a first-year price with a three-year one.

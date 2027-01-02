@@ -22,6 +22,8 @@ last-reviewed: 2026-12-16
 The code behind the guide's [G5 Deploy rules as code](../../../books/guides/sentinel-implementation.md#step-5-deploy-rules-as-code). Each rule is one file, which both the deployment and the check read. `Invoke-SnRules` reports every difference. Lab 1 finds four rules that no longer match and two that nobody reviewed. Lab 2 deploys the library to a test workspace and changes a rule by hand.
 :::
 
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sen-05-opening.png){#fig-dw-sen-05-opening fig-alt="The Rule You Read, the Rule That Runs: Chapter 5. Are they the same? It reads: Our rule files. Someone read each one. It compares with: The rules that run. Is one changed?; Is one turned off?; Is one not ours? You get: Each one that is different. And what is different in it. Do not change the file to match: Find out who changed the rule first."}
+
 ## Goal and audience
 
 For the detection engineer and the developer who runs the pipeline. By the end nobody can change a rule in the portal without the monthly run showing it.

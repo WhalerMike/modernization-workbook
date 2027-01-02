@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: e8a773ce2c2f960b4cd8d0c6aebb30f640c4875fceb8d99620e4f63f31403fb3
-last-reviewed: 2026-12-02
+reviewed-sha256: 62f6ce38b239100beace8e78f001dc1bcd2d60f2f9f24dae861f3fd5d6b9ddde
+last-reviewed: 2027-01-01
 ---
 # Chapter 02 — The Workbook Template and Its Validator
 
@@ -33,6 +33,8 @@ The code behind the guide's [Step 2](../../../books/guides/daily-checks-dashboar
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-dc-02-opening.png){#fig-dw-dc-02-opening fig-alt="Build It From Files: Chapter 2. So nobody can change it quietly. It reads: Our files. One question for each tab. It checks: Ten checks. Are all twelve tabs there?; Is someone's ID inside? You get: One page, ready to go in. The same every time. Someone changed it in the portal: The ten checks will find it."}
 
 ## Goal and audience
 

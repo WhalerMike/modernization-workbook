@@ -4,7 +4,8 @@
 <desc id="figure-desc">Let It Look. Do Not Let It Fix. Chapter 9. It runs by itself each month. So it may only read. Step 1, Make its account: One role, only to read. Step 2, Run it in test: Keep the proof. Step 3, Run it each month: By itself. Step 4, A person reads it: And decides. It stopped running in March. Did you notice? Put a check on the check. March is an example.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-sen-09-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/microsoft-sentinel/09-deploying-to-test-and-production.md</fmw:used-in>

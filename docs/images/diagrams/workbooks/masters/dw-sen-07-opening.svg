@@ -4,7 +4,8 @@
 <desc id="figure-desc">What Will Break on Moving Day? Chapter 7. Look before, and look again after. It reads: Everything that waits for an alert. Rules, tickets and reports. It checks: Will it still work?. Does it read the title?; Does it ask who made it? You get: Fix these first. Then send one test alert; Follow it to the end. You tested it in the test system only: Test it in the real one too.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-sen-07-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/microsoft-sentinel/07-the-move-to-the-defender-portal.md</fmw:used-in>

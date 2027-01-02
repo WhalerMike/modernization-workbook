@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 8d322ad2d158fc372cfc0af1307eee5771a23419278bff53a8a8f09fec99d2ac
-last-reviewed: 2026-12-02
+reviewed-sha256: d8b433e104d273715af6030f6c9d96498ffde1b790105372f793595fbe9dec48
+last-reviewed: 2027-01-01
 ---
 # Chapter 05 — The Compliant Network and Tenant Restrictions
 
@@ -33,6 +33,8 @@ The code behind the guide's [Step 7: Compliant network](../../../books/guides/gl
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-gsa-05-opening.png){#fig-dw-gsa-05-opening fig-alt="Are We Ready to Say 'Only From Here'? Chapter 5. Too early, and you lock people out. It reads: What the test rule saw. Who would be blocked? It checks: Is it safe now?. Is the app on every PC?; Can the emergency account in? You get: Ready, or not yet. And who still needs help. What if the service stops? Have a way to turn this rule off."}
 
 ## Goal and audience
 

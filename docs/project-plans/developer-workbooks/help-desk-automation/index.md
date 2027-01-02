@@ -19,12 +19,14 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-27
 review-status: approved
-reviewed-sha256: 3dc8fa82cfe0c1a3f0a79126246f782f1610436522625b47c75cf6a46714be2d
-last-reviewed: 2026-12-02
+reviewed-sha256: d62f6fcbd61ca7601729ce46ed32a38e52ccd181fba20124a035fd7b3d71fca2
+last-reviewed: 2027-01-01
 ---
 # Building Help Desk Automation {.unnumbered}
 
 *A developer workbook for the help desk automation kit and Book 15, Chapter 12's everyday tasks*
+
+![The workbook in one picture.](../../../images/diagrams/workbooks/art/dw-hd-path.png){#fig-dw-hd-path fig-alt="Chapter overview. Build a Help Desk That Cannot Be Fooled: Six chapters. Part 1, The form: Chapter 1. Pick from a list. Part 2, Just look: Chapters 2 and 3. Who wants which app?; Three morning checks. Part 3, Do the work: Chapters 4 and 5. Get a yes; Then the machine works. Part 4, Go live: Chapter 6. Test, then production. Almost every chapter has two labs: Lab 1 (On your laptop, with made-up people); Lab 2 (In a test system). You choose. You do not write commands."}
 
 ::: {.callout-important appearance="default"}
 ## Status: pending review

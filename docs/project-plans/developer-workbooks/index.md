@@ -13,14 +13,16 @@ listing:
     sort-ui: false
     filter-ui: false
 review-status: approved
-reviewed-sha256: e3b40a5ece7bf839ae78136881acb2676fea13b54eba8df4917d206da2ad3318
-last-reviewed: 2026-11-28
+reviewed-sha256: 4700ec0a8fba30243bf1147e721f16eb32ca3dabba5f3f4c193b4ce4a8f4bc2e
+last-reviewed: 2027-01-01
 ---
 # Developer Workbooks {.unnumbered}
 
 The [project plans](../index.md) say what each project delivers and when. A developer workbook is for the people who write the project's software: the middleware between systems, the checks that prove each gate, the rules and policies kept as code, and the pipelines that hand evidence to the ISSO. Each one starts from Microsoft Learn and from Microsoft's own samples where they exist, builds only what those leave out, and keeps that code, with its tests, in the repository's [`examples`](https://github.com/WhalerMike/modernization-workbook/tree/main/examples) folder.
 
 Every page is held for the owner's review: until a page is approved it is listed in the weekly source watch issue, and an approved page that changes goes back on that list.
+
+![How every workbook works.](../../images/diagrams/workbooks/art/dw-workbooks-opening.png){#fig-dw-workbooks-opening fig-alt="For People Who Write the Code: Every workbook here works the same way. Step 1, Start with Microsoft: What is there? Step 2, Find what is missing: We build only that. Step 3, Try it on your laptop: Nothing signs in. Step 4, Then in a test system: Never in the real one. Step 5, Keep the proof: For the security officer. One workbook for each kind of work: Pick the one you need. You do not have to read them all."}
 
 ## The workbooks
 

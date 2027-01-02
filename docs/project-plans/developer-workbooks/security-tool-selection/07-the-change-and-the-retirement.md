@@ -22,6 +22,8 @@ last-reviewed: 2026-12-15
 The code behind the guide's [G7 Make the change safely](../../../books/guides/security-tool-selection-implementation.md#step-7-make-the-change-safely) and [G8 Retire the overlap](../../../books/guides/security-tool-selection-implementation.md#step-8-retire-the-overlap-and-reassess). `Invoke-TsChange` looks for a gap in watching, and `Invoke-TsRetirement` looks for what's left of the old tool. Lab 1 finds two unwatched days and a forgotten API key. Lab 2 takes the software list before a retirement.
 :::
 
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sts-07-opening.png){#fig-dw-sts-07-opening fig-alt="Who Was Watching on Tuesday? Chapter 7. The old tool left. The new one was not on yet. It reads: Each PC, each day. When did the old one stop?; When did the new one start? It checks: Is there a day with no one?. What did the old one leave? You get: The open days. And keys that still work. You searched and found nothing: Did the same search find it before? Tuesday is an example."}
+
 ## Goal and audience
 
 For the developer who supports the platform owner. By the end you can show that monitoring never stopped, and that nothing of the old tool remains with access to the agency's systems.

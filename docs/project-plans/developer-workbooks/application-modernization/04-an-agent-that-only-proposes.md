@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 8118d438126a21bc377a3f7d0570251d1d927e3745335ac4682767b6ea3ec6ad
-last-reviewed: 2026-11-27
+reviewed-sha256: 52519624963d753a4674e7d697a4e6648a1607f91be77bf3d7e5ef094ac72d36
+last-reviewed: 2027-01-01
 ---
 # Chapter 04 — An Agent That Only Proposes
 
@@ -22,6 +22,8 @@ last-reviewed: 2026-11-27
 ## In this chapter
 The agent pattern of [Book 18, Chapter 05](../../../books/b18-application-modernization/05-generative-and-agentic-ai.md), in code. You start with what the chapter and the federal rules ask of an agent that calls tools, then read the kit's agent loop and its guards. Lab 1 runs triage on a fictional case, reads the pending proposal and the audit, shows a decision in the agent's own name refused, and makes the model misbehave on purpose. Lab 2 runs triage and a decision against the service on a test database.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-am-04-opening.png){#fig-dw-am-04-opening fig-alt="It Can Ask. It Cannot Do. Chapter 4. Our code stands between the AI and the data. It reads: What the AI asks for. One tool at a time. It checks: Our code decides. Is it on the list?; Is the number real?; Too many tries? Stop. You get: An idea for a person. And a line in the log. The AI says yes to its own idea: Our code says no."}
 
 ## Goal and audience
 

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Break the Build, Not the Promise: Chapter 1. A test reads the promise and the app, both ways. It reads: The promise file. What can you ask for?; What comes back? It checks: The same as the code?. Is something extra?; Is something missing? You get: Green, or stop. Every error looks the same. Someone added a door and told nobody: The test finds it before your users do. The promise file is the OpenAPI contract. Errors are problem details bodies.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-am-01-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/application-modernization/01-the-contract-and-the-schema-the-service-owns.md</fmw:used-in>

@@ -22,6 +22,8 @@ last-reviewed: 2026-12-15
 The runbook behind the guide's [G8 reassessment](../../../books/guides/security-tool-selection-implementation.md#step-8-retire-the-overlap-and-reassess). You read the settings template, the preflight and the scheduled run. Lab 1 runs the runbook's tests. Lab 2 runs the preflight and one scheduled run in a test tenant, then sets out the production step.
 :::
 
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sts-09-opening.png){#fig-dw-sts-09-opening fig-alt="The Check Runs by Itself. The Choice Never Does. Chapter 9. A tool can tell you that something changed. It cannot decide. Step 1, Get it ready: It can only read. Step 2, Run it in test: Keep the proof. Step 3, Run it on a schedule: It tells you what changed. Step 4, People decide: Do we look again? Someone has to read it: Write down who."}
+
 ## Goal and audience
 
 For the developer who deploys the kit and the operator who owns the schedule. By the end a monthly read-only run reports what changed since the last decision, and production starts only from evidence that test passed.

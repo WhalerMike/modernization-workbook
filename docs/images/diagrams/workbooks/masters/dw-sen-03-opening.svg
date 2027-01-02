@@ -4,7 +4,8 @@
 <desc id="figure-desc">Who Went Quiet? Chapter 3. A quiet log gives no error. It reads: Each log. When did the last one come?; How many came? It checks: Against our limit. Is it too quiet?; Did one sender stop? You get: What stopped. And did the alarm ring? You made the limit very long: Now the alarm will never ring.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-sen-03-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/microsoft-sentinel/03-proving-delivery.md</fmw:used-in>

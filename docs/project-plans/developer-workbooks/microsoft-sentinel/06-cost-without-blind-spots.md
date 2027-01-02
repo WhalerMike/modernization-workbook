@@ -22,6 +22,8 @@ last-reviewed: 2026-12-16
 The code behind the guide's [G6 Control the cost](../../../books/guides/sentinel-implementation.md#step-6-control-the-cost). `Invoke-SnCost` finds paid data that nobody reads, and savings that nobody tested. Lab 1 explains the drop that Chapter 03 found. Lab 2 measures a test workspace.
 :::
 
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sen-06-opening.png){#fig-dw-sen-06-opening fig-alt="We Pay for This. Who Reads It? Chapter 6. And what did we lose when we cut? It reads: How much each log costs. In one month. It checks: Does anyone use it?. Does a rule read it?; Did we test after the cut? You get: What you could cut. And cuts nobody tested. A cheap log that no rule can read: Was it worth it?"}
+
 ## Goal and audience
 
 For security engineering and the budget owner. By the end each large table has a reason, and each saving has a test behind it.

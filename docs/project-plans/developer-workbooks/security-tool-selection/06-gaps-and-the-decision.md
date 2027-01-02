@@ -22,6 +22,8 @@ last-reviewed: 2026-12-15
 The code behind the guide's [G6 Record the gaps and decide](../../../books/guides/security-tool-selection-implementation.md#step-6-record-the-gaps-and-decide). `Invoke-TsDecision` lists what each tool missed, writes the numbers, and checks the agency's records against them. Lab 1 finds a draft that was signed before the pilot ended. Lab 2 checks a decision of your own.
 :::
 
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sts-06-opening.png){#fig-dw-sts-06-opening fig-alt="Where Did This Number Come From? Chapter 6. Someone you do not know should be able to find out. It reads: The paper we will sign. And all the test files. It checks: Number by number. Is it in a file?; Was the test finished? You get: Ready to sign, or not. Each gap has an end date. We chose first, and wrote this after: The dates will show it."}
+
 ## Goal and audience
 
 For the developer who supports the CISO. By the end the decision record's numbers are the runs' numbers, and every missed *must* has an approver and a review date.

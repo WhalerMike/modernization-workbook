@@ -22,6 +22,8 @@ last-reviewed: 2026-12-16
 The runbook behind the guide's [G8 operating rhythm](../../../books/guides/sentinel-implementation.md#step-8-operate-and-keep-evidence). You read the settings template, the preflight and the scheduled run. Lab 1 runs the runbook's tests. Lab 2 runs the preflight and one scheduled run against a test workspace, then sets out the production step.
 :::
 
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sen-09-opening.png){#fig-dw-sen-09-opening fig-alt="Let It Look. Do Not Let It Fix. Chapter 9. It runs by itself each month. So it may only read. Step 1, Make its account: One role, only to read. Step 2, Run it in test: Keep the proof. Step 3, Run it each month: By itself. Step 4, A person reads it: And decides. It stopped running in March. Did you notice? Put a check on the check. March is an example."}
+
 ## Goal and audience
 
 For the developer who deploys the kit and the operator who owns the schedule. By the end a monthly read-only run reports every difference, and production starts only from evidence that test passed.

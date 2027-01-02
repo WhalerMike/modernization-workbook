@@ -22,6 +22,8 @@ last-reviewed: 2026-12-15
 The code behind the guide's [G2 Write the requirement](../../../books/guides/security-tool-selection-implementation.md#step-2-write-the-requirement) and [G4 Plan the pilot](../../../books/guides/security-tool-selection-implementation.md#step-4-plan-the-pilot). `Invoke-TsRequirement` reads both records. Lab 1 checks a faulty draft and then the signed record. Lab 2 checks a record of your own.
 :::
 
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-sts-02-opening.png){#fig-dw-sts-02-opening fig-alt="First the Mark. Then the Test. Chapter 2. What is a pass? Say it before you see the scores. It reads: What we need, and how to test. Who wrote it? When? It checks: Is it fair?. Could only one tool pass?; Is everything a 'must'? You get: Locked. A later change will show. You moved the mark in the middle: Then it is not a test."}
+
 ## Goal and audience
 
 For the developer who supports the CISO and the pilot lead. By the end you can show that the rules of the pilot were set, signed and unchanged before either tool ran.

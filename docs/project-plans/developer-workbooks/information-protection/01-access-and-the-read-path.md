@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 75afe08cdf3db023a2234bb550e340501a79ab2e657c08535d8c2455adaf6356
-last-reviewed: 2026-12-02
+reviewed-sha256: 71818b1220d60b22662e98d310779ada5099cd220c13e491c09f476a993044f0
+last-reviewed: 2027-01-01
 ---
 # Chapter 01 — Access and the Read Path
 
@@ -33,6 +33,8 @@ The code behind the access half of the guide's [G1 Classes, decisions and invent
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-ip-01-opening.png){#fig-dw-ip-01-opening fig-alt="Who Can See Everything? Chapter 1. And are you in the right tenant? It reads: Who is in each role. From three read-only shells. It checks: Against our list. Is it the right tenant?; Is someone in there all day? You get: Who should not be there. Or who is not on the list. A clean answer from the wrong place: Looks just like a good one."}
 
 ## Goal and audience
 

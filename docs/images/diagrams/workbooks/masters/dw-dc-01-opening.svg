@@ -4,7 +4,8 @@
 <desc id="figure-desc">Where Is the Answer? Chapter 1. For each of the twelve checks. It reads: Twelve daily checks. From the runbook. It checks: Where does it live?. In our logs?; In another portal?; Is it in GCC? You get: One row for each. And how far to trust it. It shows only half of the answer: Then the tab must say so.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-dc-01-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/daily-checks/01-the-daily-checks-and-where-each-lives.md</fmw:used-in>

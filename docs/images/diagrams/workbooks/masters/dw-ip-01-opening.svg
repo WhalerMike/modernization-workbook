@@ -4,7 +4,8 @@
 <desc id="figure-desc">Who Can See Everything? Chapter 1. And are you in the right tenant? It reads: Who is in each role. From three read-only shells. It checks: Against our list. Is it the right tenant?; Is someone in there all day? You get: Who should not be there. Or who is not on the list. A clean answer from the wrong place: Looks just like a good one.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-ip-01-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/information-protection/01-access-and-the-read-path.md</fmw:used-in>

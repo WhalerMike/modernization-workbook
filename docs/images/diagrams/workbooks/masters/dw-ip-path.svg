@@ -4,7 +4,8 @@
 <desc id="figure-desc">Chapter overview. Is the Data Really Protected? Nine chapters. The code only reads. Part 1, Read: Chapters 1 to 3. Who can look?; Take a picture; What data is there? Part 2, Compare: Chapters 4 and 5. The labels; The locks. Part 3, Watch: Chapters 6 and 7. What is stopped?; Does the log work? Part 4, Prove: Chapters 8 and 9. Each month; Test, then production. The tool is Microsoft Purview: The plan is a file (The code compares Purview with it). If they are not the same, someone has to say why.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-ip-path</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/information-protection/index.md</fmw:used-in>

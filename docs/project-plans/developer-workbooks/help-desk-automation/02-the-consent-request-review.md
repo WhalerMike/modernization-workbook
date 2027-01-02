@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-27
 review-status: approved
-reviewed-sha256: f2c1c3557f6387d551af421d0c964e3f207e4526448831207465b8d55d0b20fd
-last-reviewed: 2026-12-02
+reviewed-sha256: 356dc2bd57faca677a8557503062afbeb24400601433a4543ad1e249f163532f
+last-reviewed: 2027-01-01
 ---
 # Chapter 02 — The Consent Request Review
 
@@ -22,6 +22,8 @@ last-reviewed: 2026-12-02
 ## In this chapter
 [Book 15, Chapter 12, task 3](../../../books/b15-day2-operations/12-the-day-two-runbook.md#admin-consent-for-a-third-party-application) puts the verdict on an admin consent request with the identity governance approver, after the service's authorization is recorded, and never with the help desk. This chapter builds the part a machine can do: list every pending request, how long it has waited and what it asks for. You start with Learn's *List appConsentRequests* and its filter, then read `Get-HtPendingConsentRequest`, its limits file and its two findings. Lab 1 reviews the fixture tenant, tightens the limit, and runs the review as the platform host's scheduled job would. Lab 2 reads a test tenant's real requests with the read-only permission and nothing else.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-hd-02-opening.png){#fig-dw-hd-02-opening fig-alt="Who Has Been Waiting? Chapter 2. For a yes to use an app. It reads: Every open request. With one right, only to read. It checks: Two questions. Does it want a lot?; Did it wait too long? You get: A short list for today. For identity governance. This job must never say yes: So it does not get the right to."}
 
 ## Goal and audience
 

@@ -4,7 +4,8 @@
 <desc id="figure-desc">Pick One From the List: Chapter 1. Eight checks before one small change. It reads: Three things, no more. Which change?; Which person?; What value? It checks: Eight checks. Is it on the list?; Is the person still active? You get: A plan with a fingerprint. Yes? One call. One change. Someone else changed it while you waited: It looks again, and it stops. The checks are HT-01 to HT-08.</desc>
 <metadata id="figure-record">
   <fmw:id>workbooks/dw-hd-01-opening</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 1, 2027</fmw:approved-by>
   <fmw:version>1</fmw:version>
   <fmw:updated>2026-12-31</fmw:updated>
   <fmw:used-in>docs/project-plans/developer-workbooks/help-desk-automation/01-the-typed-change.md</fmw:used-in>

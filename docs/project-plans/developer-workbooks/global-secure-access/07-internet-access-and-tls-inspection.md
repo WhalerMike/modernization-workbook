@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: f32275f0a53e811661641c3e1fab740d33aaf5a704e6235b6c08d4a0fd156675
-last-reviewed: 2026-12-02
+reviewed-sha256: 32380a923273b1e19df2a7c22d59cda25c82b664f76a198f37f11f79854cc393
+last-reviewed: 2027-01-01
 ---
 # Chapter 07 — Internet Access, QUIC and TLS Inspection
 
@@ -33,6 +33,8 @@ The code behind the guide's [Step 5: Internet traffic](../../../books/guides/glo
 :::
 
 <!-- tour:end -->
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-gsa-07-opening.png){#fig-dw-gsa-07-opening fig-alt="What Goes Around the Filter? Chapter 7. The filter is easy. The holes are hard. It reads: The rules for the web. And each exception. It checks: Can it slip past?. By another kind of traffic?; By an old exception? You get: The holes. Each with an owner; Each with an end date. We open some traffic to look inside: Use a key made only for that. And know when it ends. The other kind of traffic is QUIC. Opening traffic is TLS inspection, from a dedicated certification authority."}
 
 ## Goal and audience
 

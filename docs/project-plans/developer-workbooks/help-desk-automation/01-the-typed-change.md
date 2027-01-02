@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-27
 review-status: approved
-reviewed-sha256: c8a39272e003ce9e563e206c9b483f6d23212545f055a7585052f249fadf4770
-last-reviewed: 2026-11-28
+reviewed-sha256: 83a6a67bd3797f318af79c10aac731f6772cf91e48a06cfa6b2497f14e8c4714
+last-reviewed: 2027-01-01
 ---
 # Chapter 01 — The Typed Change
 
@@ -22,6 +22,8 @@ last-reviewed: 2026-11-28
 ## In this chapter
 [Book 15, Chapter 12, task 5](../../../books/b15-day2-operations/12-the-day-two-runbook.md#running-a-script-for-a-requester) says "parameters travel; commands don't." This chapter builds it for a change to one user. You start with what Microsoft Learn's *Update user* page gives you and what it leaves out, then read the kit's list of typed changes (`config/typed-changes.json`), its eight checks (HT-01 to HT-08) and the two functions that plan a change and apply it only with the approved plan's SHA-256. Lab 1 plans a change on the fixtures, watches the checks refuse four bad requests, applies the plan, and shows that a wrong hash, an edited plan and a value someone changed since are all refused. Lab 2 does the same to one cloud-only test user in a test tenant, under a role activated through Privileged Identity Management, and puts the value back.
 :::
+
+![The chapter in one picture.](../../../images/diagrams/workbooks/art/dw-hd-01-opening.png){#fig-dw-hd-01-opening fig-alt="Pick One From the List: Chapter 1. Eight checks before one small change. It reads: Three things, no more. Which change?; Which person?; What value? It checks: Eight checks. Is it on the list?; Is the person still active? You get: A plan with a fingerprint. Yes? One call. One change. Someone else changed it while you waited: It looks again, and it stops. The checks are HT-01 to HT-08."}
 
 ## Goal and audience
 
