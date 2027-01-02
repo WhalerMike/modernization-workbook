@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 13fad255f1671be10f3692adad400fcb09ce6868cbbdaa592ae47f084659ed51
-last-reviewed: 2027-01-01
+reviewed-sha256: e358f1a041e190588392091b92a0f27f81013f670079261c82beb2321e0cac67
+last-reviewed: 2027-01-02
 ---
 # Chapter 04 — AWS Health
 

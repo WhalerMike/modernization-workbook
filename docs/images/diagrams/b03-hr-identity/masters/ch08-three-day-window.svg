@@ -4,7 +4,8 @@
 <desc id="figure-desc">Two timelines around a last day at work. An older workflow still catches a late entry for three days, then misses it. A new workflow set to an exact day runs on that day only, and anything entered later is missed. To catch late entries, set a new workflow to Within, for example 7 days. Each day, list anyone whose date has passed and who was never processed, and run those on demand.</desc>
 <metadata id="figure-record">
   <fmw:id>b03-hr-identity/ch08-three-day-window</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 2, 2027</fmw:approved-by>
   <fmw:version>2</fmw:version>
   <fmw:updated>2027-01-02</fmw:updated>
   <fmw:used-in>docs/books/b03-hr-identity/08-joiner-mover-leaver.md</fmw:used-in>

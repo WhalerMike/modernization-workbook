@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 7fe0bcfe7deef920ff1297226c6dc8e09fcd50c539551643846e331a7c4253ed
-last-reviewed: 2027-01-01
+reviewed-sha256: 9832727f58534e033b8b10cc8daa1ed800bd27030d8625175305a903893ff6c6
+last-reviewed: 2027-01-02
 ---
 # Chapter 03 — Proving the Move
 

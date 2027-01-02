@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 3ec2f11514171653e7d098f992d5d8125724dcc30910dc3c091fd72ab2d65d85
-last-reviewed: 2027-01-01
+reviewed-sha256: 7bb15be51ad53a52f1926512bb44ab6c5a48fe61789212d5a9ad6bb0b388404a
+last-reviewed: 2027-01-02
 ---
 # Chapter 06 — The Application's Identity: Redirect URIs and Assignment
 

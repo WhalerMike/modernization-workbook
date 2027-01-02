@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: c3d4a5a25c065520580c18e14ba5f37963e922a38814f2c489aff9aecae92dcd
-last-reviewed: 2027-01-01
+reviewed-sha256: 3776c66713e9be9878a3c34a95547a4ff649289e52a2e21904d59d7c6c915b25
+last-reviewed: 2027-01-02
 ---
 # Chapter 05 — The Front End, Its Accessibility Check and the Containers
 

@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: a904d8fbc83f8a7e7031f46c2732bbb34bd34be88836889e635aab5469e81479
-last-reviewed: 2027-01-01
+reviewed-sha256: 4005dd39e1d2e92e33619174f623a961f2bb8a7e1d95dbd8c1c07b0810ce8db7
+last-reviewed: 2027-01-02
 ---
 # Chapter 05 — Google Cloud Personalized Service Health
 

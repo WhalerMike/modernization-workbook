@@ -9,8 +9,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-04-01
 review-status: approved
-reviewed-sha256: 9e1d688e32d52ba3929e1c36faf07ade654c3d88560d6ac6492fbe5eb4d063b7
-last-reviewed: 2027-01-01
+reviewed-sha256: f9e13866f46530b86ce7ae3e92201159e5f53da716d04bef3ae6f7159718c5f2
+last-reviewed: 2027-01-02
 ---
 # Attribute-Driven Migration from Active Directory to Microsoft Entra ID
 

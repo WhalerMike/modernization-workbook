@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 50c4144d33313e7235812551b177e6a9ce3aeffc438c73c456b76b32fe320df5
-last-reviewed: 2027-01-01
+reviewed-sha256: f914936ab43bf587a843d97d9a896f81b85f0b6524da65906b1981452cc8528a
+last-reviewed: 2027-01-02
 ---
 # Chapter 07 — The Weekly Digest and Evidence
 

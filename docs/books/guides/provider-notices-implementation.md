@@ -12,8 +12,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 15"
 review-status: approved
-reviewed-sha256: d239b615b45f2f2f015903fd1a019353a7bd3e461980694ba9d85f7e0d7a5ac7
-last-reviewed: 2027-01-01
+reviewed-sha256: 9373c1c445bc2d0ded01cfdfc96874d23935d717d89a0219eec1ab110ef8136a
+last-reviewed: 2027-01-02
 ---
 # Provider Notices: An Implementation Guide
 

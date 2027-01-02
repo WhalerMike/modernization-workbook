@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: a8f47e9063c795657f0550d41bb3fe861b1889882fbc40139f713ee905e839d7
-last-reviewed: 2027-01-01
+reviewed-sha256: c4a06aa084bea85e501bebb02275b38b9709ba67dcea8c0dfb43ab8a472e7dad
+last-reviewed: 2027-01-02
 ---
 # Chapter 01 — The Contract and the Schema the Service Owns
 

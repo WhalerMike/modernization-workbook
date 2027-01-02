@@ -4,7 +4,8 @@
 <desc id="figure-desc">Three discovery instruments on the left: Find-DbaInstance from dbatools, which sweeps the network and directory; a forest-wide setspn query for MSSQLSvc names; and Microsoft assessment tools, Azure Catalyst and the SSMS migration component. All three feed one estate inventory that is re-run rather than kept as a snapshot and that holds version, edition, build and host OS, domain state, the engine service account, and facts about each database. The inventory then feeds rationalization in Chapter 05.</desc>
 <metadata id="figure-record">
   <fmw:id>b06-data-platform/book-02-ch02-discovery-instruments</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 2, 2027</fmw:approved-by>
   <fmw:version>2</fmw:version>
   <fmw:updated>2027-01-02</fmw:updated>
   <fmw:used-in>docs/books/b06-data-platform/04-the-estate-inventory.md</fmw:used-in>

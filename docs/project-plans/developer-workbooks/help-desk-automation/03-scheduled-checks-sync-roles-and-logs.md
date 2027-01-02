@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-27
 review-status: approved
-reviewed-sha256: 6107287f74e30e50aea7de8e347d13707c93d78da56696290a275ce7e3422bf6
-last-reviewed: 2027-01-01
+reviewed-sha256: c9fa4ef04040931eb22147f7b6d9f2c7ab16d38860ff9916faef16e5a2433423
+last-reviewed: 2027-01-02
 ---
 # Chapter 03 — Scheduled Checks: Synchronization, Roles and Log Forwarding
 

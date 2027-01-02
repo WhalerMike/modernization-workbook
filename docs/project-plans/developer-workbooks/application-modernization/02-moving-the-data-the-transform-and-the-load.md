@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 8b0adc515b372589586aef5ee393f181f67c0bb09dbe0061eaa6219a56f13a4a
-last-reviewed: 2027-01-01
+reviewed-sha256: 93343f9977eef98570b65138a4be2c73c478560b1bb8dda31f0dc15cfa340eab
+last-reviewed: 2027-01-02
 ---
 # Chapter 02 — Moving the Data: the Transform and the Load
 

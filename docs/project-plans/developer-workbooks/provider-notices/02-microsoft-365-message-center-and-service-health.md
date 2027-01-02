@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: a3a5821df26fcef4aa776e90cfcec4e95bdeb427851d962e0d3d9f946af79c5c
-last-reviewed: 2027-01-01
+reviewed-sha256: d0ec2188d1bc7e784f9fa680430cae25379efeb832157d1ed1ebccee520f0701
+last-reviewed: 2027-01-02
 ---
 # Chapter 02 — Microsoft 365 Message Center and Service Health
 

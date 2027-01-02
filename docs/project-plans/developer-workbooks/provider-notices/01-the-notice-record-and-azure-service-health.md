@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 3329d215bd01c68d9b8835d5f7c3fd96b8324b7705f5cb74fc824b638152161a
-last-reviewed: 2027-01-01
+reviewed-sha256: b09b21bef126450d97d5915a53ad9a513912c461c162e06d5e13302b41bf0505
+last-reviewed: 2027-01-02
 ---
 # Chapter 01 — The Notice Record and Azure Service Health
 

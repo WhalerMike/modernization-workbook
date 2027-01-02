@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 4faf68b67efe0dd414f5b13ca694a2a48d063e78385450d373994e12f6055f83
-last-reviewed: 2027-01-01
+reviewed-sha256: 9809d22df37794d3851f9d500a0fd7d00ff87a9e27141e3134c54fa46d3c431b
+last-reviewed: 2027-01-02
 ---
 # Chapter 06 — Routing to Owners and Ticket-to-Machine Tasks
 

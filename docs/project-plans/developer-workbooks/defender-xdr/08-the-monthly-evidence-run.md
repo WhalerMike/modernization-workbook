@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: c8a50627332cc57449d4c2ea45caa3ffd4f57ca2cd088ebc6768b10a4acfae3c
-last-reviewed: 2027-01-01
+reviewed-sha256: f40a4fbe7939198ff3ea266249d9ea248d65651f5967142b2ca4dd0d47241802
+last-reviewed: 2027-01-02
 ---
 # Chapter 08 — The Monthly Evidence Run
 

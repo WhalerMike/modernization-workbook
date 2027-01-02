@@ -12,8 +12,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 03"
 review-status: approved
-reviewed-sha256: 58c887631d46ad21ca86d390f8a907aa3e99253ffc5daa7803a51c8c6b4d10f2
-last-reviewed: 2027-01-01
+reviewed-sha256: d3f3dff28797af93c4f39a4fc30c9a7353884a39ab2a89adb46f1ba6e2f00a00
+last-reviewed: 2027-01-02
 ---
 # HR-Driven Identity: An Implementation Guide
 

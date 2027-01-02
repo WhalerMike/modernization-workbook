@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 55ffc7d2f065fdeb3af79f6e72ab2b909c43f1033b40dda16a2a69e91e513fb0
-last-reviewed: 2027-01-01
+reviewed-sha256: de64b114b45f42bb9611ff34cb5a4ecc88d7c4bba7f85dc1fbf43dd0bad74296
+last-reviewed: 2027-01-02
 ---
 # Chapter 08 — Shutting Down a Retired or Replaced Application
 

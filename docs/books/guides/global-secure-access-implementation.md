@@ -12,8 +12,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 09"
 review-status: approved
-reviewed-sha256: 83e5cc98273f4a1501438c0dba9feb1c49568126bf5789d61f075ab354c0925b
-last-reviewed: 2027-01-01
+reviewed-sha256: 1e1ba4b73c5d2d756e406299d70d9a1d4ffc00a6eb6c8b4ea034bfb2994a41bf
+last-reviewed: 2027-01-02
 ---
 # Global Secure Access & Zero Trust Network Engineering: An Implementation Guide
 

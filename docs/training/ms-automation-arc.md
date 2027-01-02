@@ -9,8 +9,8 @@ research-book: "Books 05, 06"
 series-order: 4
 date-modified: 2026-11-25
 review-status: approved
-reviewed-sha256: e6eea76a9b5493bec27644a0e1cb559d05f1da7008f8ac2dab41d63e6034a768
-last-reviewed: 2027-01-01
+reviewed-sha256: 77728e51ca01af4ab074e326bfe71de8eabc8379416f4c9bb3bce4310b58cbf8
+last-reviewed: 2027-01-02
 ---
 # Microsoft Automation, Module 4: Azure Arc through Azure Resource Manager and Resource Graph {.unnumbered}
 

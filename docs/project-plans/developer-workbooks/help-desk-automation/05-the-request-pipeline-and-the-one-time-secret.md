@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-27
 review-status: approved
-reviewed-sha256: 166dfb520c9a0f6f578e7ffb03b9e9fe88cecfb94ae0e28f097ee47531c1709a
-last-reviewed: 2027-01-01
+reviewed-sha256: 8aecb2b0721a5cafe0aba9cbce7e22f3153e4903a58721e07e15c36c07e2acc4
+last-reviewed: 2027-01-02
 ---
 # Chapter 05 — The Request Pipeline and the One-Time Secret
 

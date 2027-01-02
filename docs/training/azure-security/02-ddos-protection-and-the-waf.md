@@ -7,8 +7,8 @@ research-type: training module
 research-book: "Book 10"
 series-order: 2
 review-status: approved
-reviewed-sha256: d13242552eebe40b74e3d16747a701f77943a226780d3afc199cc29f6887cac4
-last-reviewed: 2027-01-01
+reviewed-sha256: 6e0ce1c8d9e067375e47148bf3c4458f28cdc6906a007389e1275e1d2451bfb2
+last-reviewed: 2027-01-02
 ---
 # Module 2: DDoS protection and the web application firewall {.unnumbered}
 

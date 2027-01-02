@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 52519624963d753a4674e7d697a4e6648a1607f91be77bf3d7e5ef094ac72d36
-last-reviewed: 2027-01-01
+reviewed-sha256: f63b18b37e5fbf1bb6e394a27c474993015b9be11c9c3aaf4c2c629e773b42fd
+last-reviewed: 2027-01-02
 ---
 # Chapter 04 — An Agent That Only Proposes
 

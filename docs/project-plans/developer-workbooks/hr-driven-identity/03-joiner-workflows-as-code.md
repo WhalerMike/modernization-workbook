@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: 57ffa3d9deb1323d40c7cec302f8ee1079febff8f8b31ed805566e47fba8f6e0
-last-reviewed: 2027-01-01
+reviewed-sha256: f25cbe6553ea513640d73ff21b48584af214aaa0684661c2e5e50f7733cc08ee
+last-reviewed: 2027-01-02
 ---
 # Chapter 03 — Joiner Workflows as Code and the Temporary Access Pass Bridge
 

@@ -12,8 +12,8 @@ research-status: draft
 research-type: implementation guide
 research-book: "Book 10"
 review-status: approved
-reviewed-sha256: 1f4b964184ea72f54499866d6963f50e626478339c2ff641a039766e329142b6
-last-reviewed: 2027-01-01
+reviewed-sha256: 509afc2a35242df34d909cce5479d4747424084ab356facd8dee9ff214fe1a03
+last-reviewed: 2027-01-02
 ---
 # Azure Security Engineering
 

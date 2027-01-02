@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-27
 review-status: approved
-reviewed-sha256: 83a6a67bd3797f318af79c10aac731f6772cf91e48a06cfa6b2497f14e8c4714
-last-reviewed: 2027-01-01
+reviewed-sha256: ded80acf82f6c4aac7737942db1d850e719c20757b39580062022063790c6439
+last-reviewed: 2027-01-02
 ---
 # Chapter 01 — The Typed Change
 

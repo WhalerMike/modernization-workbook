@@ -4,7 +4,8 @@
 <desc id="figure-desc">Two timelines for one hire, entered two weeks before the start date. Read by effective date, which is the default, the feed shows the hire only on the start date, so pre-hire steps set further ahead never run. Read by published date, the hire arrives when HR enters it, and the account, licenses and pass are ready for day one.</desc>
 <metadata id="figure-record">
   <fmw:id>b03-hr-identity/ch05-read-by-published-date</fmw:id>
-  <fmw:status>draft</fmw:status>
+  <fmw:status>approved</fmw:status>
+  <fmw:approved-by>Michael F. Stratton, January 2, 2027</fmw:approved-by>
   <fmw:version>2</fmw:version>
   <fmw:updated>2027-01-02</fmw:updated>
   <fmw:used-in>docs/books/b03-hr-identity/05-the-provisioning-pipeline.md</fmw:used-in>

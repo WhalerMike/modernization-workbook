@@ -11,8 +11,8 @@ lifecycle: active
 tiers_adopted: []
 lifecycle_review: 2027-05-01
 review-status: approved
-reviewed-sha256: f5c87d9fd1f34c757049433b15df4857a2793e45bb98041ab5f7c95c1b2ea11e
-last-reviewed: 2027-01-01
+reviewed-sha256: a68012efec82a6406958fa654a368416ee0cc0c676dc693e2925933faa464fd3
+last-reviewed: 2027-01-02
 ---
 # Chapter 03 — Oracle Cloud Infrastructure Announcements
 
